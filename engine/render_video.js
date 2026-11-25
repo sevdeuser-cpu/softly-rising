@@ -26,7 +26,11 @@ const MIME = { '.html': 'text/html', '.js': 'text/javascript', '.json': 'applica
     const t0 = Date.now();
     for (let i = 0; i < N; i++) {
       await p.evaluate(t => window.setFrame(t), i / fps);
-      const buf = await p.screenshot({ type: 'jpeg', quality: 93 });
+      let buf;   // slow machines (or a busy CPU) can blow past Playwright's 30 s default: wait longer and retry
+      for (let tries = 0; ; tries++) {
+        try { buf = await p.screenshot({ type: 'jpeg', quality: 93, timeout: 120000 }); break; }
+        catch (e) { if (tries >= 2) throw e; console.error(`frame ${i}: screenshot retry ${tries + 1}`); }
+      }
       if (!ff.stdin.write(buf)) await new Promise(r => ff.stdin.once('drain', r));
       if (i % 300 === 0) console.log(`frame ${i}/${N}  ${((Date.now() - t0) / 1000).toFixed(0)}s`);
     }

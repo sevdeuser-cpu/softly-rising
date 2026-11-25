@@ -1,0 +1,642 @@
+{
+ "duration": 48.344,
+ "segments": [
+  {
+   "id": "hook",
+   "text": "One number is hiding in the day you were born.",
+   "start": 0.12,
+   "end": 2.905,
+   "words": [
+    {
+     "w": "One",
+     "t": 0.12
+    },
+    {
+     "w": "number",
+     "t": 0.356
+    },
+    {
+     "w": "is",
+     "t": 0.734
+    },
+    {
+     "w": "hiding",
+     "t": 0.922
+    },
+    {
+     "w": "in",
+     "t": 1.3
+    },
+    {
+     "w": "the",
+     "t": 1.489
+    },
+    {
+     "w": "day",
+     "t": 1.725
+    },
+    {
+     "w": "you",
+     "t": 1.961
+    },
+    {
+     "w": "were",
+     "t": 2.197
+    },
+    {
+     "w": "born.",
+     "t": 2.48
+    }
+   ]
+  },
+  {
+   "id": "how",
+   "text": "Born on the twenty-eighth? Two plus eight is ten. One plus zero, one. That's your number.",
+   "start": 3.125,
+   "end": 9.676,
+   "words": [
+    {
+     "w": "Born",
+     "t": 3.125
+    },
+    {
+     "w": "on",
+     "t": 3.467
+    },
+    {
+     "w": "the",
+     "t": 3.695
+    },
+    {
+     "w": "twenty-eighth?",
+     "t": 3.98
+    },
+    {
+     "w": "Two",
+     "t": 4.948
+    },
+    {
+     "w": "plus",
+     "t": 5.233
+    },
+    {
+     "w": "eight",
+     "t": 5.575
+    },
+    {
+     "w": "is",
+     "t": 5.973
+    },
+    {
+     "w": "ten.",
+     "t": 6.201
+    },
+    {
+     "w": "One",
+     "t": 6.657
+    },
+    {
+     "w": "plus",
+     "t": 6.942
+    },
+    {
+     "w": "zero,",
+     "t": 7.284
+    },
+    {
+     "w": "one.",
+     "t": 7.796
+    },
+    {
+     "w": "That's",
+     "t": 8.252
+    },
+    {
+     "w": "your",
+     "t": 8.708
+    },
+    {
+     "w": "number.",
+     "t": 9.05
+    }
+   ]
+  },
+  {
+   "id": "n1",
+   "title": "ONE",
+   "glyph": "\u2726",
+   "sub": "1 \u00b7 10 \u00b7 19 \u00b7 28",
+   "text": "One, the spark. You start what others only dream about.",
+   "start": 9.896,
+   "end": 13.841,
+   "words": [
+    {
+     "w": "One,",
+     "t": 9.896
+    },
+    {
+     "w": "the",
+     "t": 10.335
+    },
+    {
+     "w": "spark.",
+     "t": 10.609
+    },
+    {
+     "w": "You",
+     "t": 11.156
+    },
+    {
+     "w": "start",
+     "t": 11.43
+    },
+    {
+     "w": "what",
+     "t": 11.814
+    },
+    {
+     "w": "others",
+     "t": 12.143
+    },
+    {
+     "w": "only",
+     "t": 12.581
+    },
+    {
+     "w": "dream",
+     "t": 12.91
+    },
+    {
+     "w": "about.",
+     "t": 13.293
+    }
+   ]
+  },
+  {
+   "id": "n2",
+   "title": "TWO",
+   "glyph": "\u2726",
+   "sub": "2 \u00b7 11 \u00b7 20 \u00b7 29",
+   "text": "Two, the bridge. People find each other through you.",
+   "start": 14.061,
+   "end": 17.162,
+   "words": [
+    {
+     "w": "Two,",
+     "t": 14.061
+    },
+    {
+     "w": "the",
+     "t": 14.426
+    },
+    {
+     "w": "bridge.",
+     "t": 14.654
+    },
+    {
+     "w": "People",
+     "t": 15.155
+    },
+    {
+     "w": "find",
+     "t": 15.52
+    },
+    {
+     "w": "each",
+     "t": 15.794
+    },
+    {
+     "w": "other",
+     "t": 16.067
+    },
+    {
+     "w": "through",
+     "t": 16.386
+    },
+    {
+     "w": "you.",
+     "t": 16.797
+    }
+   ]
+  },
+  {
+   "id": "n3",
+   "title": "THREE",
+   "glyph": "\u2726",
+   "sub": "3 \u00b7 12 \u00b7 21 \u00b7 30",
+   "text": "Three, the voice. Your words light up a room.",
+   "start": 17.381,
+   "end": 20.415,
+   "words": [
+    {
+     "w": "Three,",
+     "t": 17.381
+    },
+    {
+     "w": "the",
+     "t": 17.879
+    },
+    {
+     "w": "voice.",
+     "t": 18.127
+    },
+    {
+     "w": "Your",
+     "t": 18.625
+    },
+    {
+     "w": "words",
+     "t": 18.923
+    },
+    {
+     "w": "light",
+     "t": 19.271
+    },
+    {
+     "w": "up",
+     "t": 19.619
+    },
+    {
+     "w": "a",
+     "t": 19.818
+    },
+    {
+     "w": "room.",
+     "t": 19.968
+    }
+   ]
+  },
+  {
+   "id": "n4",
+   "title": "FOUR",
+   "glyph": "\u2726",
+   "sub": "4 \u00b7 13 \u00b7 22 \u00b7 31",
+   "text": "Four, the anchor. When the storm comes, they hold on to you.",
+   "start": 20.635,
+   "end": 24.578,
+   "words": [
+    {
+     "w": "Four,",
+     "t": 20.635
+    },
+    {
+     "w": "the",
+     "t": 21.073
+    },
+    {
+     "w": "anchor.",
+     "t": 21.317
+    },
+    {
+     "w": "When",
+     "t": 21.852
+    },
+    {
+     "w": "the",
+     "t": 22.144
+    },
+    {
+     "w": "storm",
+     "t": 22.387
+    },
+    {
+     "w": "comes,",
+     "t": 22.728
+    },
+    {
+     "w": "they",
+     "t": 23.215
+    },
+    {
+     "w": "hold",
+     "t": 23.507
+    },
+    {
+     "w": "on",
+     "t": 23.799
+    },
+    {
+     "w": "to",
+     "t": 23.994
+    },
+    {
+     "w": "you.",
+     "t": 24.188
+    }
+   ]
+  },
+  {
+   "id": "n5",
+   "title": "FIVE",
+   "glyph": "\u2726",
+   "sub": "5 \u00b7 14 \u00b7 23",
+   "text": "Five, the wind. You were born to be free.",
+   "start": 24.798,
+   "end": 27.507,
+   "words": [
+    {
+     "w": "Five,",
+     "t": 24.798
+    },
+    {
+     "w": "the",
+     "t": 25.226
+    },
+    {
+     "w": "wind.",
+     "t": 25.463
+    },
+    {
+     "w": "You",
+     "t": 25.891
+    },
+    {
+     "w": "were",
+     "t": 26.129
+    },
+    {
+     "w": "born",
+     "t": 26.414
+    },
+    {
+     "w": "to",
+     "t": 26.699
+    },
+    {
+     "w": "be",
+     "t": 26.889
+    },
+    {
+     "w": "free.",
+     "t": 27.079
+    }
+   ]
+  },
+  {
+   "id": "n6",
+   "title": "SIX",
+   "glyph": "\u2726",
+   "sub": "6 \u00b7 15 \u00b7 24",
+   "text": "Six, the heart. You take care of everyone.",
+   "start": 27.727,
+   "end": 30.468,
+   "words": [
+    {
+     "w": "Six,",
+     "t": 27.727
+    },
+    {
+     "w": "the",
+     "t": 28.112
+    },
+    {
+     "w": "heart.",
+     "t": 28.352
+    },
+    {
+     "w": "You",
+     "t": 28.833
+    },
+    {
+     "w": "take",
+     "t": 29.074
+    },
+    {
+     "w": "care",
+     "t": 29.362
+    },
+    {
+     "w": "of",
+     "t": 29.651
+    },
+    {
+     "w": "everyone.",
+     "t": 29.843
+    }
+   ]
+  },
+  {
+   "id": "n7",
+   "title": "SEVEN",
+   "glyph": "\u2726",
+   "sub": "7 \u00b7 16 \u00b7 25",
+   "text": "Seven, the seeker. You see what others walk past.",
+   "start": 30.688,
+   "end": 33.989,
+   "words": [
+    {
+     "w": "Seven,",
+     "t": 30.688
+    },
+    {
+     "w": "the",
+     "t": 31.196
+    },
+    {
+     "w": "seeker.",
+     "t": 31.45
+    },
+    {
+     "w": "You",
+     "t": 32.008
+    },
+    {
+     "w": "see",
+     "t": 32.262
+    },
+    {
+     "w": "what",
+     "t": 32.516
+    },
+    {
+     "w": "others",
+     "t": 32.821
+    },
+    {
+     "w": "walk",
+     "t": 33.227
+    },
+    {
+     "w": "past.",
+     "t": 33.532
+    }
+   ]
+  },
+  {
+   "id": "n8",
+   "title": "EIGHT",
+   "glyph": "\u2726",
+   "sub": "8 \u00b7 17 \u00b7 26",
+   "text": "Eight, the climber. You were built to rise.",
+   "start": 34.209,
+   "end": 36.673,
+   "words": [
+    {
+     "w": "Eight,",
+     "t": 34.209
+    },
+    {
+     "w": "the",
+     "t": 34.634
+    },
+    {
+     "w": "climber.",
+     "t": 34.846
+    },
+    {
+     "w": "You",
+     "t": 35.356
+    },
+    {
+     "w": "were",
+     "t": 35.568
+    },
+    {
+     "w": "built",
+     "t": 35.823
+    },
+    {
+     "w": "to",
+     "t": 36.121
+    },
+    {
+     "w": "rise.",
+     "t": 36.291
+    }
+   ]
+  },
+  {
+   "id": "n9",
+   "title": "NINE",
+   "glyph": "\u2726",
+   "sub": "9 \u00b7 18 \u00b7 27",
+   "text": "Nine, the old soul. You've loved this world before.",
+   "start": 36.893,
+   "end": 40.324,
+   "words": [
+    {
+     "w": "Nine,",
+     "t": 36.893
+    },
+    {
+     "w": "the",
+     "t": 37.354
+    },
+    {
+     "w": "old",
+     "t": 37.61
+    },
+    {
+     "w": "soul.",
+     "t": 37.866
+    },
+    {
+     "w": "You've",
+     "t": 38.327
+    },
+    {
+     "w": "loved",
+     "t": 38.736
+    },
+    {
+     "w": "this",
+     "t": 39.095
+    },
+    {
+     "w": "world",
+     "t": 39.402
+    },
+    {
+     "w": "before.",
+     "t": 39.761
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "text": "What's your number? Comment it, and send this to someone who shares it.",
+   "start": 40.544,
+   "end": 44.724,
+   "words": [
+    {
+     "w": "What's",
+     "t": 40.544
+    },
+    {
+     "w": "your",
+     "t": 40.911
+    },
+    {
+     "w": "number?",
+     "t": 41.187
+    },
+    {
+     "w": "Comment",
+     "t": 41.692
+    },
+    {
+     "w": "it,",
+     "t": 42.106
+    },
+    {
+     "w": "and",
+     "t": 42.427
+    },
+    {
+     "w": "send",
+     "t": 42.657
+    },
+    {
+     "w": "this",
+     "t": 42.932
+    },
+    {
+     "w": "to",
+     "t": 43.208
+    },
+    {
+     "w": "someone",
+     "t": 43.392
+    },
+    {
+     "w": "who",
+     "t": 43.805
+    },
+    {
+     "w": "shares",
+     "t": 44.035
+    },
+    {
+     "w": "it.",
+     "t": 44.402
+    }
+   ]
+  }
+ ],
+ "hook": [
+  "ONE NUMBER",
+  "is hiding in",
+  "YOUR BIRTHDAY"
+ ],
+ "keys": [
+  "number",
+  "gift",
+  "one",
+  "spark",
+  "bridge",
+  "voice",
+  "anchor",
+  "wind",
+  "heart",
+  "seeker",
+  "rise",
+  "soul",
+  "start",
+  "light",
+  "hold",
+  "free",
+  "everyone",
+  "see",
+  "before"
+ ]
+}

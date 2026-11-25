@@ -1,0 +1,508 @@
+{
+ "duration": 48.525,
+ "segments": [
+  {
+   "id": "hook",
+   "text": "The biggest full moon of the year rises on December twenty-fourth.",
+   "start": 0.12,
+   "end": 4.846,
+   "words": [
+    {
+     "w": "The",
+     "t": 0.12
+    },
+    {
+     "w": "biggest",
+     "t": 0.419
+    },
+    {
+     "w": "full",
+     "t": 0.957
+    },
+    {
+     "w": "moon",
+     "t": 1.316
+    },
+    {
+     "w": "of",
+     "t": 1.675
+    },
+    {
+     "w": "the",
+     "t": 1.915
+    },
+    {
+     "w": "year",
+     "t": 2.214
+    },
+    {
+     "w": "rises",
+     "t": 2.573
+    },
+    {
+     "w": "on",
+     "t": 2.991
+    },
+    {
+     "w": "December",
+     "t": 3.231
+    },
+    {
+     "w": "twenty-fourth.",
+     "t": 3.829
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "text": "The Cold Moon, in Cancer. And it comes to close one chapter for every sign.",
+   "start": 5.066,
+   "end": 10.697,
+   "words": [
+    {
+     "w": "The",
+     "t": 5.066
+    },
+    {
+     "w": "Cold",
+     "t": 5.356
+    },
+    {
+     "w": "Moon,",
+     "t": 5.704
+    },
+    {
+     "w": "in",
+     "t": 6.227
+    },
+    {
+     "w": "Cancer.",
+     "t": 6.459
+    },
+    {
+     "w": "And",
+     "t": 7.098
+    },
+    {
+     "w": "it",
+     "t": 7.388
+    },
+    {
+     "w": "comes",
+     "t": 7.62
+    },
+    {
+     "w": "to",
+     "t": 8.026
+    },
+    {
+     "w": "close",
+     "t": 8.258
+    },
+    {
+     "w": "one",
+     "t": 8.665
+    },
+    {
+     "w": "chapter",
+     "t": 8.955
+    },
+    {
+     "w": "for",
+     "t": 9.477
+    },
+    {
+     "w": "every",
+     "t": 9.768
+    },
+    {
+     "w": "sign.",
+     "t": 10.174
+    }
+   ]
+  },
+  {
+   "id": "fire",
+   "title": "FIRE SIGNS",
+   "glyph": "\u2648 \u264c \u2650",
+   "sub": "the rush",
+   "el": "fire",
+   "text": "Aries, Leo, Sagittarius: it closes the rush. You're allowed to rest now.",
+   "start": 10.916,
+   "end": 16.595,
+   "words": [
+    {
+     "w": "Aries,",
+     "t": 10.916
+    },
+    {
+     "w": "Leo,",
+     "t": 11.534
+    },
+    {
+     "w": "Sagittarius:",
+     "t": 12.028
+    },
+    {
+     "w": "it",
+     "t": 12.83
+    },
+    {
+     "w": "closes",
+     "t": 13.077
+    },
+    {
+     "w": "the",
+     "t": 13.571
+    },
+    {
+     "w": "rush.",
+     "t": 13.879
+    },
+    {
+     "w": "You're",
+     "t": 14.435
+    },
+    {
+     "w": "allowed",
+     "t": 14.928
+    },
+    {
+     "w": "to",
+     "t": 15.484
+    },
+    {
+     "w": "rest",
+     "t": 15.731
+    },
+    {
+     "w": "now.",
+     "t": 16.101
+    }
+   ]
+  },
+  {
+   "id": "earth",
+   "title": "EARTH SIGNS",
+   "glyph": "\u2649 \u264d \u2651",
+   "sub": "the weight",
+   "el": "earth",
+   "text": "Taurus, Virgo, Capricorn: it closes the weight. Put down what was never yours to carry.",
+   "start": 16.815,
+   "end": 23.703,
+   "words": [
+    {
+     "w": "Taurus,",
+     "t": 16.815
+    },
+    {
+     "w": "Virgo,",
+     "t": 17.504
+    },
+    {
+     "w": "Capricorn:",
+     "t": 18.13
+    },
+    {
+     "w": "it",
+     "t": 18.819
+    },
+    {
+     "w": "closes",
+     "t": 19.069
+    },
+    {
+     "w": "the",
+     "t": 19.57
+    },
+    {
+     "w": "weight.",
+     "t": 19.883
+    },
+    {
+     "w": "Put",
+     "t": 20.572
+    },
+    {
+     "w": "down",
+     "t": 20.885
+    },
+    {
+     "w": "what",
+     "t": 21.261
+    },
+    {
+     "w": "was",
+     "t": 21.637
+    },
+    {
+     "w": "never",
+     "t": 21.95
+    },
+    {
+     "w": "yours",
+     "t": 22.388
+    },
+    {
+     "w": "to",
+     "t": 22.827
+    },
+    {
+     "w": "carry.",
+     "t": 23.077
+    }
+   ]
+  },
+  {
+   "id": "air",
+   "title": "AIR SIGNS",
+   "glyph": "\u264a \u264e \u2652",
+   "sub": "the noise",
+   "el": "air",
+   "text": "Gemini, Libra, Aquarius: it closes the noise. The thought you keep replaying finally goes quiet.",
+   "start": 23.923,
+   "end": 31.626,
+   "words": [
+    {
+     "w": "Gemini,",
+     "t": 23.923
+    },
+    {
+     "w": "Libra,",
+     "t": 24.635
+    },
+    {
+     "w": "Aquarius:",
+     "t": 25.283
+    },
+    {
+     "w": "it",
+     "t": 25.93
+    },
+    {
+     "w": "closes",
+     "t": 26.189
+    },
+    {
+     "w": "the",
+     "t": 26.707
+    },
+    {
+     "w": "noise.",
+     "t": 27.03
+    },
+    {
+     "w": "The",
+     "t": 27.677
+    },
+    {
+     "w": "thought",
+     "t": 28.001
+    },
+    {
+     "w": "you",
+     "t": 28.584
+    },
+    {
+     "w": "keep",
+     "t": 28.907
+    },
+    {
+     "w": "replaying",
+     "t": 29.296
+    },
+    {
+     "w": "finally",
+     "t": 30.008
+    },
+    {
+     "w": "goes",
+     "t": 30.59
+    },
+    {
+     "w": "quiet.",
+     "t": 30.979
+    }
+   ]
+  },
+  {
+   "id": "water",
+   "title": "WATER SIGNS",
+   "glyph": "\u264b \u264f \u2653",
+   "sub": "the old tide",
+   "el": "water",
+   "text": "Cancer, Scorpio, Pisces: this moon is yours. Let the old tide go out, and take what hurts with it.",
+   "start": 31.846,
+   "end": 39.754,
+   "words": [
+    {
+     "w": "Cancer,",
+     "t": 31.846
+    },
+    {
+     "w": "Scorpio,",
+     "t": 32.531
+    },
+    {
+     "w": "Pisces:",
+     "t": 33.278
+    },
+    {
+     "w": "this",
+     "t": 33.776
+    },
+    {
+     "w": "moon",
+     "t": 34.15
+    },
+    {
+     "w": "is",
+     "t": 34.523
+    },
+    {
+     "w": "yours.",
+     "t": 34.773
+    },
+    {
+     "w": "Let",
+     "t": 35.395
+    },
+    {
+     "w": "the",
+     "t": 35.707
+    },
+    {
+     "w": "old",
+     "t": 36.018
+    },
+    {
+     "w": "tide",
+     "t": 36.329
+    },
+    {
+     "w": "go",
+     "t": 36.703
+    },
+    {
+     "w": "out,",
+     "t": 36.952
+    },
+    {
+     "w": "and",
+     "t": 37.45
+    },
+    {
+     "w": "take",
+     "t": 37.762
+    },
+    {
+     "w": "what",
+     "t": 38.135
+    },
+    {
+     "w": "hurts",
+     "t": 38.509
+    },
+    {
+     "w": "with",
+     "t": 38.945
+    },
+    {
+     "w": "it.",
+     "t": 39.318
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "text": "What's your sign? Comment it, and send this to someone who needs to let go.",
+   "start": 39.974,
+   "end": 44.905,
+   "words": [
+    {
+     "w": "What's",
+     "t": 39.974
+    },
+    {
+     "w": "your",
+     "t": 40.381
+    },
+    {
+     "w": "sign?",
+     "t": 40.686
+    },
+    {
+     "w": "Comment",
+     "t": 41.143
+    },
+    {
+     "w": "it,",
+     "t": 41.601
+    },
+    {
+     "w": "and",
+     "t": 41.956
+    },
+    {
+     "w": "send",
+     "t": 42.211
+    },
+    {
+     "w": "this",
+     "t": 42.516
+    },
+    {
+     "w": "to",
+     "t": 42.821
+    },
+    {
+     "w": "someone",
+     "t": 43.024
+    },
+    {
+     "w": "who",
+     "t": 43.481
+    },
+    {
+     "w": "needs",
+     "t": 43.735
+    },
+    {
+     "w": "to",
+     "t": 44.091
+    },
+    {
+     "w": "let",
+     "t": 44.295
+    },
+    {
+     "w": "go.",
+     "t": 44.549
+    }
+   ]
+  }
+ ],
+ "hook": [
+  "THE BIGGEST",
+  "full moon of the year",
+  "DEC 24"
+ ],
+ "keys": [
+  "biggest",
+  "moon",
+  "cold",
+  "cancer",
+  "close",
+  "closes",
+  "rush",
+  "rest",
+  "weight",
+  "carry",
+  "noise",
+  "quiet",
+  "tide",
+  "hurts",
+  "yours",
+  "go"
+ ]
+}

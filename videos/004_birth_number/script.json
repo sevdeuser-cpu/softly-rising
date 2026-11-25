@@ -1,0 +1,20 @@
+{
+ "title": "The Gift Hidden in the Day You Were Born (1 to 9)",
+ "voice": "af_nicole:0.7,af_heart:0.3", "speed": 1.12,
+ "hook": ["ONE NUMBER", "is hiding in", "YOUR BIRTHDAY"],
+ "keys": ["number","gift","one","spark","bridge","voice","anchor","wind","heart","seeker","rise","soul","start","light","hold","free","everyone","see","before"],
+ "segments": [
+  {"id":"hook","text":"One number is hiding in the day you were born."},
+  {"id":"how","text":"Born on the twenty-eighth? Two plus eight is ten. One plus zero, one. That's your number."},
+  {"id":"n1","title":"ONE","glyph":"✦","sub":"1 · 10 · 19 · 28","text":"One, the spark. You start what others only dream about."},
+  {"id":"n2","title":"TWO","glyph":"✦","sub":"2 · 11 · 20 · 29","text":"Two, the bridge. People find each other through you."},
+  {"id":"n3","title":"THREE","glyph":"✦","sub":"3 · 12 · 21 · 30","text":"Three, the voice. Your words light up a room."},
+  {"id":"n4","title":"FOUR","glyph":"✦","sub":"4 · 13 · 22 · 31","text":"Four, the anchor. When the storm comes, they hold on to you."},
+  {"id":"n5","title":"FIVE","glyph":"✦","sub":"5 · 14 · 23","text":"Five, the wind. You were born to be free."},
+  {"id":"n6","title":"SIX","glyph":"✦","sub":"6 · 15 · 24","text":"Six, the heart. You take care of everyone."},
+  {"id":"n7","title":"SEVEN","glyph":"✦","sub":"7 · 16 · 25","text":"Seven, the seeker. You see what others walk past."},
+  {"id":"n8","title":"EIGHT","glyph":"✦","sub":"8 · 17 · 26","text":"Eight, the climber. You were built to rise."},
+  {"id":"n9","title":"NINE","glyph":"✦","sub":"9 · 18 · 27","text":"Nine, the old soul. You've loved this world before."},
+  {"id":"cta","text":"What's your number? Comment it, and send this to someone who shares it."}
+ ]
+}

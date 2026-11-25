@@ -1,0 +1,15 @@
+{
+ "title": "The Biggest Full Moon of 2026 Is Coming (Dec 24)",
+ "voice": "af_nicole:0.7,af_heart:0.3", "speed": 1.1,
+ "hook": ["THE BIGGEST", "full moon of the year", "DEC 24"],
+ "keys": ["biggest","moon","cold","cancer","close","closes","rush","rest","weight","carry","noise","quiet","tide","hurts","yours","go"],
+ "segments": [
+  {"id":"hook","text":"The biggest full moon of the year rises on December twenty-fourth."},
+  {"id":"intro","text":"The Cold Moon, in Cancer. And it comes to close one chapter for every sign."},
+  {"id":"fire","title":"FIRE SIGNS","glyph":"♈ ♌ ♐","sub":"the rush","el":"fire","text":"Aries, Leo, Sagittarius: it closes the rush. You're allowed to rest now."},
+  {"id":"earth","title":"EARTH SIGNS","glyph":"♉ ♍ ♑","sub":"the weight","el":"earth","text":"Taurus, Virgo, Capricorn: it closes the weight. Put down what was never yours to carry."},
+  {"id":"air","title":"AIR SIGNS","glyph":"♊ ♎ ♒","sub":"the noise","el":"air","text":"Gemini, Libra, Aquarius: it closes the noise. The thought you keep replaying finally goes quiet."},
+  {"id":"water","title":"WATER SIGNS","glyph":"♋ ♏ ♓","sub":"the old tide","el":"water","text":"Cancer, Scorpio, Pisces: this moon is yours. Let the old tide go out, and take what hurts with it."},
+  {"id":"cta","text":"What's your sign? Comment it, and send this to someone who needs to let go."}
+ ]
+}

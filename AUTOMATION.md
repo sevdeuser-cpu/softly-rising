@@ -11,7 +11,9 @@
    title/glyph/sub), whisper voice `af_nicole:0.7,af_heart:0.3`, speed ~1.1; total ≤ 58 s (check build_voice output; trim text if longer).
    Write a NEW scene library `engine/scenes_<slug>.js` (reuse `woman`, `man`, `planet`, `emblem`-style helpers, heart/star;
    each item gets its own acted mini-scene — no copy-paste scenes from earlier videos).
-5. `./make_video.sh <id> scenes_<slug>.js <cover_t> '<cover lines>'`; then extract 6–8 stills and LOOK at them
+5. `./make_video.sh <id> scenes_<slug>.js <cover_t> '<cover lines>'` (on the Windows PC a 50 s video renders in ~25 min:
+   run `sound/build_voice.py` + `sound/design.py` first, then `render_batch.ps1` as a detached process, and don't render
+   stills while it runs); then extract 6–8 stills and LOOK at them
    (overlaps, text over characters, empty frames). Fix and re-render if anything is off.
 6. Write `videos/<id>/metadata.md`: title (≤70 chars, emoji at end), description (item list + CTA + "Heal. Glow. Rise." + 5 hashtags),
    tags, pinned comment.
