@@ -4,10 +4,10 @@ Layers: dreamy chord bed (changes per segment), wind air, stardust, transition w
 per-segment bell accents (rising pentatonic), hook bloom, signature sting on the end card,
 voice-driven ducking, then master.
 """
-import json, sys
+import json, os, sys
 import numpy as np, soundfile as sf
 from scipy import signal
-sys.path.insert(0, "/home/user/softly-rising/sound")
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from synth import (SR, note, pad_voice, fm_bell, sparkle_cloud, air_swell, sub_bloom, lowpass_sweep,
                    env_adsr, reverb, place, stereo, rng)
 from signature import signature, HIT

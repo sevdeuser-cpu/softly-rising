@@ -1,6 +1,6 @@
 """Script -> per-segment TTS -> voice.wav + timeline.json (segment & word timings)."""
-import json, sys, re, numpy as np, soundfile as sf
-sys.path.insert(0, "/home/user/softly-rising/sound")
+import json, os, sys, re, numpy as np, soundfile as sf
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from tts_local import tts
 from scipy.signal import resample_poly
 SR = 48000

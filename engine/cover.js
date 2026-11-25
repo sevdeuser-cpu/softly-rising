@@ -1,7 +1,7 @@
 // usage: node engine/cover.js "<scene.html?scenes=..>" <videoDir> <t> <out.png> '<json lines>'
 const { chromium } = require('playwright'); const http = require('http'); const fs = require('fs'); const path = require('path');
 const ROOT = path.resolve(__dirname, '..');
-const MIME = { '.html':'text/html','.js':'text/javascript','.json':'application/json','.woff2':'font/woff2','.png':'image/png','.jpg':'image/jpeg' };
+const MIME = { '.html':'text/html','.js':'text/javascript','.json':'application/json','.woff2':'font/woff2','.ttf':'font/ttf','.png':'image/png','.jpg':'image/jpeg' };
 (async () => {
   const [scene, vdir, t, out, lines] = process.argv.slice(2);
   const srv = http.createServer((q, r) => { const f = path.join(ROOT, decodeURIComponent(q.url.split('?')[0]));

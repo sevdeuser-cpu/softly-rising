@@ -1,7 +1,7 @@
 """Temporary local TTS (Kokoro) until Google Cloud TTS key is available."""
-import sys, numpy as np, soundfile as sf
+import os, sys, numpy as np, soundfile as sf
 from kokoro_onnx import Kokoro
-M = "/home/user/softly-rising/models/"
+M = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "models") + os.sep
 _k = None
 def tts(text, voice="af_heart", speed=0.92):
     global _k

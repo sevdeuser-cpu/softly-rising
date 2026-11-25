@@ -4,6 +4,8 @@
 @font-face{font-family:"Cormorant";font-weight:600;src:url("../node_modules/@fontsource/cormorant-garamond/files/cormorant-garamond-latin-600-normal.woff2")}
 @font-face{font-family:"Cormorant";font-weight:500;font-style:italic;src:url("../node_modules/@fontsource/cormorant-garamond/files/cormorant-garamond-latin-500-italic.woff2")}
 @font-face{font-family:"Jost";font-weight:400;src:url("../node_modules/@fontsource/jost/files/jost-latin-400-normal.woff2")}
+/* bundled so zodiac glyphs (♈–♓) render as flat text on every OS, never as colour emoji */
+@font-face{font-family:"DejaVu Sans";src:url("../node_modules/dejavu-fonts-ttf/ttf/DejaVuSans.ttf") format("truetype")}
 *{box-sizing:border-box;margin:0;padding:0}
 html,body{width:1080px;height:1920px;overflow:hidden;background:#2a1633}
 #stage{position:absolute;inset:0}
@@ -11,7 +13,7 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#2a1633}
 #label{position:absolute;left:0;right:0;top:230px;text-align:center}
 #label .n{font:600 96px Cinzel;letter-spacing:.08em;filter:drop-shadow(0 0 16px rgba(246,212,154,.5)) drop-shadow(0 3px 3px rgba(42,22,51,.8))}
 #label .n span{display:inline-block;background:linear-gradient(180deg,#fff6e2,#f6d49a 55%,#d49a5a);-webkit-background-clip:text;background-clip:text;color:transparent}
-#label .c{font:400 26px Jost;letter-spacing:.4em;color:#ffc79a;margin-top:10px}
+#label .c{font:400 26px Jost,"DejaVu Sans";letter-spacing:.4em;color:#ffc79a;margin-top:10px}
 #cap{position:absolute;left:80px;right:80px;top:1440px;text-align:center;font:600 72px/1.15 Cormorant;color:#fff4e6;text-shadow:0 0 22px rgba(42,22,51,.95),0 3px 6px rgba(30,12,36,.9)}
 #cap span{display:inline-block;margin:0 .12em}
 #pbar{position:absolute;left:150px;right:150px;top:170px;display:flex;gap:10px}

@@ -1,6 +1,8 @@
 # Daily run — 2 Shorts per day (instructions for the scheduled task)
 
-1. `cd /home/user/softly-rising` (clone `sevdeuser-cpu/softly-rising` there if missing); `git pull`; run `./setup.sh` if `models/` or `node_modules/` is missing.
+1. `cd` to the repo root (cloud: `/home/user/softly-rising`; user's Windows PC: `~/OneDrive/Masaüstü/softly-rising`, run the
+   `.sh` scripts with Git Bash) — clone `sevdeuser-cpu/softly-rising` there if missing; `git pull`; run `./setup.sh` if `models/`
+   or `node_modules/` is missing. On Windows use `python` (there is no `python3`) and set `PYTHONUTF8=1`.
 2. Read `BRIEF.md` (all decisions are final unless the user changed them in chat) and `content/published.json`.
 3. Choose **2 topics** from `content/backlog.md`, following the pillar ratio (40/25/20/15) based on what was published
    recently; never repeat a published topic; the two videos must be from **different pillars**.
