@@ -1,5 +1,18 @@
 # Topic backlog (pick by pillar rotation; mark used topics in content/published.json)
 
+## Shortlist Nov 27 – Dec 12, 2026 (chosen 2026-11-26; ★ = strongest)
+- ★ P1 · How each sign says "I miss you" (without saying it): sequel to 002, same proven format
+- ★ P1 · What each sign needs to hear before 2026 ends: year-end, very shareable (post Dec 1–15)
+- ★ P2/3 · Which moon phase were you born under? (8 phases, how to find yours): personal, comment trigger
+- ★ P2 · Angel numbers 111–999: what each one is telling you (huge search demand)
+- P1 · The text each sign never sends
+- P1 · What each sign does at 2 AM when they can't sleep
+- P1 · Each sign as a winter night (seasonal mood, a cozy scene per sign)
+- P2 · Your birth month's secret flower (12 traditional birth flowers, factual)
+- P4 · Why the zodiac starts in March, not January (spring equinox; old Roman new year in March), factual
+- P4 · Ophiuchus, the 13th sign: real constellation, not a zodiac sign (precession), comment magnet
+- P4 · The longest night: how ancient people welcomed the winter solstice (post Dec 18–19, pairs with the solstice video)
+
 ## Pillar 1 — Zodiac & relationships (40%) · 12-sign list, "01/12" counter, one acted mini-scene per sign
 - What each sign does when they're secretly hurt
 - The text each sign sends at 2 AM
