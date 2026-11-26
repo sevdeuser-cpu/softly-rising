@@ -12,3 +12,4 @@ out/voice_tests/
 /*.zip
 videos/*/tts_cache/
 videos/_demo/
+videos/_demo2/

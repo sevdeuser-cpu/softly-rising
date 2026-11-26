@@ -149,8 +149,10 @@ SETS.forest=function(t){ // twilight forest: layered pines and round trees, ligh
 let CUR_SET=null;   // story mode: a segment may set its own location ("set" in script.json)
 function mountains(t){return (SETS[CUR_SET||LOOK.set]||SETS.mountains)(t)}
 // motion styles: which transitions rotate, and how the camera breathes
-const MOTIONS={classic:['whip','zoom','iris','whipR','zoom','iris','whip','zoom','iris'],dreamy:['dissolve','dissolve','iris','dissolve'],
-  snappy:['slideUp','flip','slideL','flip','slideUp'],storybook:['page','page','page']};
+const MOTIONS={classic:['push','rings','shapes','pushV','bloom','rings','pushR'],dreamy:['bloom','stardust','bloom','ink'],
+  snappy:['shapes','push','shapes','pushR','pushV'],storybook:['ink','bloom','ink','stardust'],
+  legacy:['whip','zoom','iris','whipR','zoom','iris'],demo:['shapes','push','bloom','stardust','rings','ink','pushV']};   // pro transitions live in lib_transitions.js (TRX); "legacy" keeps the old set
+const TW=.35;   // half-length of a transition window (s)
 function setMountains(t){
   const dx=Math.sin(t*.05)*12;
   const ridge=(y,amp,seed,col,ofs)=>{let d=`M${-40+ofs},2400 L${-40+ofs},${y}`;for(let x=-40;x<=1120;x+=60){d+=` L${x+ofs},${y-amp*(.5+.5*Math.sin(x*.011+seed)+.35*Math.sin(x*.027+seed*2))+Math.sin(x*.23+seed)*3}`}return `<path d="${d} L${1120+ofs},2400Z" fill="${col}" filter="url(#ppr)"/>`};
@@ -255,11 +257,12 @@ window.setFrame=(t)=>{
   const nextCut=C[k+1], dtN=nextCut!=null? t-nextCut : 99, dtC=t-C[k];
   let a=null,b=null,p=0,type=null;
   const TR=MOTIONS[LOOK.motion]||TRANS;
-  if(k>0 && dtC<.3){a=k-1;b=k;p=(dtC+.3)/.6;type=TR[(k-1)%TR.length]}
-  else if(nextCut!=null && dtN>-.3){a=k;b=k+1;p=(dtN+.3)/.6;type=TR[k%TR.length]}
+  if(k>0 && dtC<TW){a=k-1;b=k;p=(dtC+TW)/(2*TW);type=TR[(k-1)%TR.length]}
+  else if(nextCut!=null && dtN>-TW){a=k;b=k+1;p=(dtN+TW)/(2*TW);type=TR[k%TR.length]}
   if(type){
     const q=eio(p);
-    if(type==='dissolve'){ // soft crossfade through a warm light leak
+    if(window.TRX&&TRX[type]) html+=TRX[type](a,b,p,t);
+    else if(type==='dissolve'){ // soft crossfade through a warm light leak
       html+=`<g transform="translate(540 820) scale(${1+.04*q}) translate(-540 -820)">${sceneSVG(a,t)}</g><g opacity="${q}" transform="translate(540 820) scale(${1.04-.04*q}) translate(-540 -820)">${sceneSVG(b,t)}</g>`+
         `<rect width="1080" height="1920" fill="url(#leak)" opacity="${Math.sin(p*Math.PI)*.9}"/><defs><radialGradient id="leak" cx="${.2+.6*p}" cy=".35" r=".8"><stop offset="0" stop-color="#fff1d6"/><stop offset=".5" stop-color="${PAL.hz2}" stop-opacity=".5"/><stop offset="1" stop-color="${PAL.hz}" stop-opacity="0"/></radialGradient></defs>`;}
     else if(type==='slideUp'||type==='slideL'){ // the next scene slides in over the old one, with a shadow edge
@@ -318,5 +321,5 @@ window.setFrame=(t)=>{
   if(e>0)cap.innerHTML='';
 };
 </script>
-<script src="lib_cast.js"></script><script src="lib_props.js"></script>
+<script src="lib_cast.js"></script><script src="lib_props.js"></script><script src="lib_transitions.js"></script>
 </body></html>
