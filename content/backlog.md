@@ -23,6 +23,16 @@
 - The last digit of your birth year and your element (Chinese 5 elements, factual)
 
 ## Pillar 3 — Sky calendar (20%) · ALWAYS verify with `python3 tools/sky_events.py 75`
+### Dated events (computed with ephem on 2026-11-26) — publish 2–4 days before, never after
+- Dec 9 · New Moon in Sagittarius 17° → "new moon intention for each sign" (post Dec 6–7)
+- Dec 11–13 · Saturn direct (8° Aries), Neptune direct (2° Aries), Jupiter stations retrograde (27° Leo) — three planets turn in one week (post Dec 9–10)
+- Dec 13→14 night · Geminid meteor shower peak, Moon only ~20% and setting early = dark sky; parent body asteroid 3200 Phaethon (post Dec 10–12)
+- Dec 21 20:50 UTC · Winter solstice, Sun enters Capricorn — longest night (post Dec 18–19)
+- Dec 24 · Cold Moon in Cancer = video 003, already rendered (post ~Dec 21)
+- Jan 3→4 night · Quadrantids, Moon ~13% (post Jan 1–2)
+- Jan 7 · New Moon in Capricorn · Jan 10 · Mars stations retrograde (10° Virgo) · Jan 22 · Wolf Moon in Leo
+- No Mercury retrograde before Feb 2027: don't make Mercury-retrograde content until then
+
 - Upcoming full moon (traditional name + sign), what it "closes" for each element
 - New moon intentions for each sign
 - Solstice / equinox — what the turning sky means
