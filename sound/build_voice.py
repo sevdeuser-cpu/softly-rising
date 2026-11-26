@@ -24,6 +24,6 @@ for seg in S["segments"]:
 pieces.append(np.zeros(int(TAIL * SR)))
 voice = np.concatenate(pieces)
 sf.write(f"{d}/voice.wav", voice, SR)
-json.dump({"duration": round(len(voice) / SR, 3), "segments": tl, **{k: S[k] for k in ("hook", "keys") if k in S}}, open(f"{d}/timeline.json", "w"), indent=1)
+json.dump({"duration": round(len(voice) / SR, 3), "segments": tl, **{k: S[k] for k in ("hook", "keys", "look") if k in S}}, open(f"{d}/timeline.json", "w"), indent=1)
 print("duration", round(len(voice) / SR, 2))
 for s in tl: print(f'{s["id"]:8s} {s["start"]:6.2f} -> {s["end"]:6.2f}')
