@@ -3,7 +3,9 @@ const { chromium } = require('playwright'); const http = require('http'); const 
 const ROOT = path.resolve(__dirname, '..');
 const MIME = { '.html':'text/html','.js':'text/javascript','.json':'application/json','.woff2':'font/woff2','.ttf':'font/ttf','.png':'image/png','.jpg':'image/jpeg' };
 (async () => {
-  const [scene, vdir, t, out, lines] = process.argv.slice(2);
+  const [scene, vdir, t, out, raw] = process.argv.slice(2);
+  // lines: JSON array, or "LINE;~small line;LINE" (Windows PowerShell 5.1 mangles quotes in native-exe args)
+  let lines; try { lines = JSON.stringify(JSON.parse(raw)); } catch { lines = JSON.stringify(raw.split(';')); }
   const srv = http.createServer((q, r) => { const f = path.join(ROOT, decodeURIComponent(q.url.split('?')[0]));
     fs.readFile(f, (e, d) => { if (e) { r.writeHead(404); return r.end(); } r.writeHead(200, { 'Content-Type': MIME[path.extname(f)] || 'application/octet-stream' }); r.end(d); }); });
   await new Promise(r => srv.listen(0, r));

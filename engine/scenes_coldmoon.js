@@ -77,9 +77,10 @@ var SCENES = {
   },
   earth(u, D, t) { // she carries a stack of stones, sets it down, the stones dissolve into light
     let s = medal('earth', 540, MEY, 92);
-    const x = GX - 120, down = eio((u - 3.9) / 1.1), dis = cl((u - 5.8) / 1.4)   /* "put down" … "never yours" */, arm = lerp(64, 10, down), bob = (1 - down) * Math.abs(Math.sin(u * 6)) * 5;
-    const [hx, hy] = handR(x, GY, 64), [lx] = handL(x, GY, 64), cx0 = (hx + lx) / 2, cy0 = hy - 10, gx = x + 270, gyy = GY + 380;
-    const stones = [[160, 54, '#9c7a44'], [132, 48, '#b8955e'], [104, 42, '#d3b27a']];
+    const x = GX - 120, down = eio((u - 3.9) / 1.1), dis = cl((u - 5.8) / 1.4)   /* "put down" … "never yours" */, arm = lerp(28, 10, down), bob = (1 - down) * Math.abs(Math.sin(u * 6)) * 5;
+    // carried at waist height so the stack stays below her chin
+    const [hx, hy] = handR(x, GY, 28), [lx] = handL(x, GY, 28), cx0 = (hx + lx) / 2, cy0 = hy - 8, gx = x + 270, gyy = GY + 380;
+    const stones = [[124, 40, '#9c7a44'], [102, 34, '#b8955e'], [80, 28, '#d3b27a']];
     s += woman(x, GY - bob, SC, { la: arm, ra: arm, lean: (1 - down) * 5, look: 2 + dis * 14 }, t);   // stones in front of her
     let yy = 0;
     stones.forEach(([w, h, c], i) => { const sx = lerp(cx0, gx, down), sy = lerp(cy0 - yy - bob, gyy - yy, down) - Math.sin(down * Math.PI) * 40, o = 1 - cl(dis * 1.4 - i * .2);
