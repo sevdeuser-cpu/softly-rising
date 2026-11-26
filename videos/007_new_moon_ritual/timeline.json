@@ -1,0 +1,402 @@
+{
+ "duration": 30.656,
+ "segments": [
+  {
+   "id": "hook",
+   "text": "The new moon is the softest night of the month to start again.",
+   "start": 0.12,
+   "end": 4.207,
+   "words": [
+    {
+     "w": "The",
+     "t": 0.12
+    },
+    {
+     "w": "new",
+     "t": 0.382
+    },
+    {
+     "w": "moon",
+     "t": 0.644
+    },
+    {
+     "w": "is",
+     "t": 0.958
+    },
+    {
+     "w": "the",
+     "t": 1.168
+    },
+    {
+     "w": "softest",
+     "t": 1.43
+    },
+    {
+     "w": "night",
+     "t": 1.902
+    },
+    {
+     "w": "of",
+     "t": 2.268
+    },
+    {
+     "w": "the",
+     "t": 2.478
+    },
+    {
+     "w": "month",
+     "t": 2.74
+    },
+    {
+     "w": "to",
+     "t": 3.107
+    },
+    {
+     "w": "start",
+     "t": 3.316
+    },
+    {
+     "w": "again.",
+     "t": 3.683
+    }
+   ]
+  },
+  {
+   "id": "s1",
+   "title": "LIGHT A CANDLE",
+   "glyph": "\u2726",
+   "sub": "clear the space",
+   "text": "One. Light a candle, and clear a little space.",
+   "start": 4.427,
+   "end": 7.198,
+   "words": [
+    {
+     "w": "One.",
+     "t": 4.427
+    },
+    {
+     "w": "Light",
+     "t": 4.785
+    },
+    {
+     "w": "a",
+     "t": 5.097
+    },
+    {
+     "w": "candle,",
+     "t": 5.231
+    },
+    {
+     "w": "and",
+     "t": 5.723
+    },
+    {
+     "w": "clear",
+     "t": 5.947
+    },
+    {
+     "w": "a",
+     "t": 6.259
+    },
+    {
+     "w": "little",
+     "t": 6.393
+    },
+    {
+     "w": "space.",
+     "t": 6.751
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "title": "WRITE IT DOWN",
+   "glyph": "\u2726",
+   "sub": "just one",
+   "text": "Two. Write one intention. Just one.",
+   "start": 7.418,
+   "end": 10.018,
+   "words": [
+    {
+     "w": "Two.",
+     "t": 7.418
+    },
+    {
+     "w": "Write",
+     "t": 7.851
+    },
+    {
+     "w": "one",
+     "t": 8.23
+    },
+    {
+     "w": "intention.",
+     "t": 8.501
+    },
+    {
+     "w": "Just",
+     "t": 9.26
+    },
+    {
+     "w": "one.",
+     "t": 9.585
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "title": "AS IF IT'S TRUE",
+   "glyph": "\u2726",
+   "sub": "present tense",
+   "text": "Three. Write it as if it's already true. I am, not I want.",
+   "start": 10.238,
+   "end": 14.668,
+   "words": [
+    {
+     "w": "Three.",
+     "t": 10.238
+    },
+    {
+     "w": "Write",
+     "t": 10.792
+    },
+    {
+     "w": "it",
+     "t": 11.18
+    },
+    {
+     "w": "as",
+     "t": 11.401
+    },
+    {
+     "w": "if",
+     "t": 11.623
+    },
+    {
+     "w": "it's",
+     "t": 11.844
+    },
+    {
+     "w": "already",
+     "t": 12.176
+    },
+    {
+     "w": "true.",
+     "t": 12.675
+    },
+    {
+     "w": "I",
+     "t": 13.173
+    },
+    {
+     "w": "am,",
+     "t": 13.339
+    },
+    {
+     "w": "not",
+     "t": 13.727
+    },
+    {
+     "w": "I",
+     "t": 14.004
+    },
+    {
+     "w": "want.",
+     "t": 14.17
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "title": "SAY IT ALOUD",
+   "glyph": "\u2726",
+   "sub": "three breaths",
+   "text": "Four. Read it out loud, and take three slow breaths.",
+   "start": 14.888,
+   "end": 18.523,
+   "words": [
+    {
+     "w": "Four.",
+     "t": 14.888
+    },
+    {
+     "w": "Read",
+     "t": 15.362
+    },
+    {
+     "w": "it",
+     "t": 15.678
+    },
+    {
+     "w": "out",
+     "t": 15.889
+    },
+    {
+     "w": "loud,",
+     "t": 16.153
+    },
+    {
+     "w": "and",
+     "t": 16.627
+    },
+    {
+     "w": "take",
+     "t": 16.89
+    },
+    {
+     "w": "three",
+     "t": 17.206
+    },
+    {
+     "w": "slow",
+     "t": 17.575
+    },
+    {
+     "w": "breaths.",
+     "t": 17.891
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "title": "KEEP IT",
+   "glyph": "\u2726",
+   "sub": "until the full moon",
+   "text": "Five. Fold it, and keep it until the next full moon.",
+   "start": 18.743,
+   "end": 22.317,
+   "words": [
+    {
+     "w": "Five.",
+     "t": 18.743
+    },
+    {
+     "w": "Fold",
+     "t": 19.202
+    },
+    {
+     "w": "it,",
+     "t": 19.509
+    },
+    {
+     "w": "and",
+     "t": 19.866
+    },
+    {
+     "w": "keep",
+     "t": 20.121
+    },
+    {
+     "w": "it",
+     "t": 20.428
+    },
+    {
+     "w": "until",
+     "t": 20.632
+    },
+    {
+     "w": "the",
+     "t": 20.989
+    },
+    {
+     "w": "next",
+     "t": 21.245
+    },
+    {
+     "w": "full",
+     "t": 21.551
+    },
+    {
+     "w": "moon.",
+     "t": 21.857
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "text": "Save this for the new moon, and comment one word for your intention.",
+   "start": 22.537,
+   "end": 27.036,
+   "words": [
+    {
+     "w": "Save",
+     "t": 22.537
+    },
+    {
+     "w": "this",
+     "t": 22.851
+    },
+    {
+     "w": "for",
+     "t": 23.165
+    },
+    {
+     "w": "the",
+     "t": 23.426
+    },
+    {
+     "w": "new",
+     "t": 23.688
+    },
+    {
+     "w": "moon,",
+     "t": 23.949
+    },
+    {
+     "w": "and",
+     "t": 24.42
+    },
+    {
+     "w": "comment",
+     "t": 24.682
+    },
+    {
+     "w": "one",
+     "t": 25.152
+    },
+    {
+     "w": "word",
+     "t": 25.414
+    },
+    {
+     "w": "for",
+     "t": 25.728
+    },
+    {
+     "w": "your",
+     "t": 25.989
+    },
+    {
+     "w": "intention.",
+     "t": 26.303
+    }
+   ]
+  }
+ ],
+ "hook": [
+  "NEW MOON",
+  "ritual in",
+  "60 SECONDS"
+ ],
+ "keys": [
+  "new",
+  "moon",
+  "candle",
+  "space",
+  "one",
+  "intention",
+  "true",
+  "am",
+  "aloud",
+  "breaths",
+  "keep",
+  "full",
+  "start"
+ ],
+ "look": {
+  "palette": "moonlit",
+  "set": "room",
+  "caption": "italic",
+  "motion": "dreamy"
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "title": "A New Moon Ritual in 60 Seconds",
+ "voice": "af_nicole:0.7,af_heart:0.3", "speed": 1.08,
+ "look": {"palette": "moonlit", "set": "room", "caption": "italic", "motion": "dreamy"},
+ "hook": ["NEW MOON", "ritual in", "60 SECONDS"],
+ "keys": ["new","moon","candle","space","one","intention","true","am","aloud","breaths","keep","full","start"],
+ "segments": [
+  {"id":"hook","text":"The new moon is the softest night of the month to start again."},
+  {"id":"s1","title":"LIGHT A CANDLE","glyph":"✦","sub":"clear the space","text":"One. Light a candle, and clear a little space."},
+  {"id":"s2","title":"WRITE IT DOWN","glyph":"✦","sub":"just one","text":"Two. Write one intention. Just one."},
+  {"id":"s3","title":"AS IF IT'S TRUE","glyph":"✦","sub":"present tense","text":"Three. Write it as if it's already true. I am, not I want."},
+  {"id":"s4","title":"SAY IT ALOUD","glyph":"✦","sub":"three breaths","text":"Four. Read it out loud, and take three slow breaths."},
+  {"id":"s5","title":"KEEP IT","glyph":"✦","sub":"until the full moon","text":"Five. Fold it, and keep it until the next full moon."},
+  {"id":"cta","text":"Save this for the new moon, and comment one word for your intention."}
+ ]
+}

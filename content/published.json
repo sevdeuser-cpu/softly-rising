@@ -4,5 +4,7 @@
  {"id":"003_cold_moon","pillar":3,"title":"The Biggest Full Moon of 2026 Is Coming (Dec 24)","date":"2026-11-25","status":"scheduled","publish_on":"2026-12-21"},
  {"id":"004_birth_number","pillar":2,"title":"The Gift Hidden in the Day You Were Born (1-9)","date":"2026-11-25"},
  {"id":"005_zodiac_miss_you","pillar":1,"title":"How Each Zodiac Sign Says I Miss You (Without Saying It)","date":"2026-11-26"},
- {"id":"006_birth_moon_phase","pillar":2,"title":"Which Moon Phase Were You Born Under?","date":"2026-11-26"}
+ {"id":"006_birth_moon_phase","pillar":2,"title":"Which Moon Phase Were You Born Under?","date":"2026-11-26"},
+ {"id":"007_new_moon_ritual","pillar":6,"title":"A New Moon Ritual in 60 Seconds","date":"2026-11-26","publish_on":"2026-12-06","look":"moonlit/room/italic/dreamy"},
+ {"id":"008_habit_to_leave","pillar":5,"title":"The Habit Each Zodiac Sign Should Leave in 2026","date":"2026-11-26","look":"dawn/sea/clean/snappy"}
 ]

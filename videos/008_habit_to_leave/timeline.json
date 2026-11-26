@@ -1,0 +1,626 @@
+{
+ "duration": 54.967,
+ "segments": [
+  {
+   "id": "hook",
+   "text": "Every sign has one habit to leave behind in 2026.",
+   "start": 0.12,
+   "end": 5.476,
+   "words": [
+    {
+     "w": "Every",
+     "t": 0.12
+    },
+    {
+     "w": "sign",
+     "t": 0.725
+    },
+    {
+     "w": "has",
+     "t": 1.243
+    },
+    {
+     "w": "one",
+     "t": 1.675
+    },
+    {
+     "w": "habit",
+     "t": 2.107
+    },
+    {
+     "w": "to",
+     "t": 2.712
+    },
+    {
+     "w": "leave",
+     "t": 3.057
+    },
+    {
+     "w": "behind",
+     "t": 3.662
+    },
+    {
+     "w": "in",
+     "t": 4.353
+    },
+    {
+     "w": "2026.",
+     "t": 4.699
+    }
+   ]
+  },
+  {
+   "id": "aries",
+   "title": "ARIES",
+   "glyph": "\u2648",
+   "sub": "leave the rush",
+   "text": "Aries, leave the rush. Not everything is a race.",
+   "start": 5.696,
+   "end": 9.183,
+   "words": [
+    {
+     "w": "Aries,",
+     "t": 5.696
+    },
+    {
+     "w": "leave",
+     "t": 6.241
+    },
+    {
+     "w": "the",
+     "t": 6.623
+    },
+    {
+     "w": "rush.",
+     "t": 6.895
+    },
+    {
+     "w": "Not",
+     "t": 7.385
+    },
+    {
+     "w": "everything",
+     "t": 7.658
+    },
+    {
+     "w": "is",
+     "t": 8.311
+    },
+    {
+     "w": "a",
+     "t": 8.529
+    },
+    {
+     "w": "race.",
+     "t": 8.693
+    }
+   ]
+  },
+  {
+   "id": "taurus",
+   "title": "TAURUS",
+   "glyph": "\u2649",
+   "sub": "leave the old comfort",
+   "text": "Taurus, leave the comfort zone you've outgrown.",
+   "start": 9.403,
+   "end": 12.147,
+   "words": [
+    {
+     "w": "Taurus,",
+     "t": 9.403
+    },
+    {
+     "w": "leave",
+     "t": 9.915
+    },
+    {
+     "w": "the",
+     "t": 10.24
+    },
+    {
+     "w": "comfort",
+     "t": 10.473
+    },
+    {
+     "w": "zone",
+     "t": 10.891
+    },
+    {
+     "w": "you've",
+     "t": 11.17
+    },
+    {
+     "w": "outgrown.",
+     "t": 11.542
+    }
+   ]
+  },
+  {
+   "id": "gemini",
+   "title": "GEMINI",
+   "glyph": "\u264a",
+   "sub": "leave the half-starts",
+   "text": "Gemini, leave the half-finished ideas. Pick one.",
+   "start": 12.367,
+   "end": 15.991,
+   "words": [
+    {
+     "w": "Gemini,",
+     "t": 12.367
+    },
+    {
+     "w": "leave",
+     "t": 13.02
+    },
+    {
+     "w": "the",
+     "t": 13.436
+    },
+    {
+     "w": "half-finished",
+     "t": 13.733
+    },
+    {
+     "w": "ideas.",
+     "t": 14.565
+    },
+    {
+     "w": "Pick",
+     "t": 15.159
+    },
+    {
+     "w": "one.",
+     "t": 15.515
+    }
+   ]
+  },
+  {
+   "id": "cancer",
+   "title": "CANCER",
+   "glyph": "\u264b",
+   "sub": "leave the extra weight",
+   "text": "Cancer, stop carrying everyone's feelings home.",
+   "start": 16.211,
+   "end": 19.045,
+   "words": [
+    {
+     "w": "Cancer,",
+     "t": 16.211
+    },
+    {
+     "w": "stop",
+     "t": 16.748
+    },
+    {
+     "w": "carrying",
+     "t": 17.041
+    },
+    {
+     "w": "everyone's",
+     "t": 17.53
+    },
+    {
+     "w": "feelings",
+     "t": 18.117
+    },
+    {
+     "w": "home.",
+     "t": 18.606
+    }
+   ]
+  },
+  {
+   "id": "leo",
+   "title": "LEO",
+   "glyph": "\u264c",
+   "sub": "leave the waiting",
+   "text": "Leo, stop waiting for applause. You already shine.",
+   "start": 19.265,
+   "end": 22.751,
+   "words": [
+    {
+     "w": "Leo,",
+     "t": 19.265
+    },
+    {
+     "w": "stop",
+     "t": 19.694
+    },
+    {
+     "w": "waiting",
+     "t": 20.016
+    },
+    {
+     "w": "for",
+     "t": 20.499
+    },
+    {
+     "w": "applause.",
+     "t": 20.767
+    },
+    {
+     "w": "You",
+     "t": 21.464
+    },
+    {
+     "w": "already",
+     "t": 21.732
+    },
+    {
+     "w": "shine.",
+     "t": 22.214
+    }
+   ]
+  },
+  {
+   "id": "virgo",
+   "title": "VIRGO",
+   "glyph": "\u264d",
+   "sub": "leave the endless list",
+   "text": "Virgo, leave the endless list. Rest counts too.",
+   "start": 22.971,
+   "end": 26.341,
+   "words": [
+    {
+     "w": "Virgo,",
+     "t": 22.971
+    },
+    {
+     "w": "leave",
+     "t": 23.514
+    },
+    {
+     "w": "the",
+     "t": 23.895
+    },
+    {
+     "w": "endless",
+     "t": 24.166
+    },
+    {
+     "w": "list.",
+     "t": 24.656
+    },
+    {
+     "w": "Rest",
+     "t": 25.145
+    },
+    {
+     "w": "counts",
+     "t": 25.471
+    },
+    {
+     "w": "too.",
+     "t": 25.906
+    }
+   ]
+  },
+  {
+   "id": "libra",
+   "title": "LIBRA",
+   "glyph": "\u264e",
+   "sub": "leave the fake yes",
+   "text": "Libra, stop saying yes when you mean no.",
+   "start": 26.561,
+   "end": 29.093,
+   "words": [
+    {
+     "w": "Libra,",
+     "t": 26.561
+    },
+    {
+     "w": "stop",
+     "t": 27.039
+    },
+    {
+     "w": "saying",
+     "t": 27.325
+    },
+    {
+     "w": "yes",
+     "t": 27.708
+    },
+    {
+     "w": "when",
+     "t": 27.947
+    },
+    {
+     "w": "you",
+     "t": 28.233
+    },
+    {
+     "w": "mean",
+     "t": 28.472
+    },
+    {
+     "w": "no.",
+     "t": 28.759
+    }
+   ]
+  },
+  {
+   "id": "scorpio",
+   "title": "SCORPIO",
+   "glyph": "\u264f",
+   "sub": "leave the grudge",
+   "text": "Scorpio, put down the grudge. It's heavy.",
+   "start": 29.313,
+   "end": 32.083,
+   "words": [
+    {
+     "w": "Scorpio,",
+     "t": 29.313
+    },
+    {
+     "w": "put",
+     "t": 29.918
+    },
+    {
+     "w": "down",
+     "t": 30.169
+    },
+    {
+     "w": "the",
+     "t": 30.472
+    },
+    {
+     "w": "grudge.",
+     "t": 30.723
+    },
+    {
+     "w": "It's",
+     "t": 31.277
+    },
+    {
+     "w": "heavy.",
+     "t": 31.579
+    }
+   ]
+  },
+  {
+   "id": "sagittarius",
+   "title": "SAGITTARIUS",
+   "glyph": "\u2650",
+   "sub": "leave the escape",
+   "text": "Sagittarius, stop running from what's hard.",
+   "start": 32.303,
+   "end": 35.258,
+   "words": [
+    {
+     "w": "Sagittarius,",
+     "t": 32.303
+    },
+    {
+     "w": "stop",
+     "t": 33.179
+    },
+    {
+     "w": "running",
+     "t": 33.507
+    },
+    {
+     "w": "from",
+     "t": 34.0
+    },
+    {
+     "w": "what's",
+     "t": 34.328
+    },
+    {
+     "w": "hard.",
+     "t": 34.766
+    }
+   ]
+  },
+  {
+   "id": "capricorn",
+   "title": "CAPRICORN",
+   "glyph": "\u2651",
+   "sub": "leave the overtime",
+   "text": "Capricorn, stop working through every sunset.",
+   "start": 35.478,
+   "end": 38.641,
+   "words": [
+    {
+     "w": "Capricorn,",
+     "t": 35.478
+    },
+    {
+     "w": "stop",
+     "t": 36.269
+    },
+    {
+     "w": "working",
+     "t": 36.608
+    },
+    {
+     "w": "through",
+     "t": 37.116
+    },
+    {
+     "w": "every",
+     "t": 37.625
+    },
+    {
+     "w": "sunset.",
+     "t": 38.02
+    }
+   ]
+  },
+  {
+   "id": "aquarius",
+   "title": "AQUARIUS",
+   "glyph": "\u2652",
+   "sub": "leave the mask",
+   "text": "Aquarius, stop hiding your feelings behind jokes.",
+   "start": 38.861,
+   "end": 42.281,
+   "words": [
+    {
+     "w": "Aquarius,",
+     "t": 38.861
+    },
+    {
+     "w": "stop",
+     "t": 39.59
+    },
+    {
+     "w": "hiding",
+     "t": 39.926
+    },
+    {
+     "w": "your",
+     "t": 40.375
+    },
+    {
+     "w": "feelings",
+     "t": 40.711
+    },
+    {
+     "w": "behind",
+     "t": 41.272
+    },
+    {
+     "w": "jokes.",
+     "t": 41.721
+    }
+   ]
+  },
+  {
+   "id": "pisces",
+   "title": "PISCES",
+   "glyph": "\u2653",
+   "sub": "leave the someday",
+   "text": "Pisces, leave the daydream. Start the real thing.",
+   "start": 42.501,
+   "end": 45.857,
+   "words": [
+    {
+     "w": "Pisces,",
+     "t": 42.501
+    },
+    {
+     "w": "leave",
+     "t": 43.078
+    },
+    {
+     "w": "the",
+     "t": 43.445
+    },
+    {
+     "w": "daydream.",
+     "t": 43.707
+    },
+    {
+     "w": "Start",
+     "t": 44.389
+    },
+    {
+     "w": "the",
+     "t": 44.756
+    },
+    {
+     "w": "real",
+     "t": 45.018
+    },
+    {
+     "w": "thing.",
+     "t": 45.333
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "text": "Which one is yours? Comment your sign, and send this to someone starting fresh.",
+   "start": 46.077,
+   "end": 51.347,
+   "words": [
+    {
+     "w": "Which",
+     "t": 46.077
+    },
+    {
+     "w": "one",
+     "t": 46.446
+    },
+    {
+     "w": "is",
+     "t": 46.71
+    },
+    {
+     "w": "yours?",
+     "t": 46.92
+    },
+    {
+     "w": "Comment",
+     "t": 47.447
+    },
+    {
+     "w": "your",
+     "t": 47.922
+    },
+    {
+     "w": "sign,",
+     "t": 48.238
+    },
+    {
+     "w": "and",
+     "t": 48.712
+    },
+    {
+     "w": "send",
+     "t": 48.976
+    },
+    {
+     "w": "this",
+     "t": 49.292
+    },
+    {
+     "w": "to",
+     "t": 49.608
+    },
+    {
+     "w": "someone",
+     "t": 49.819
+    },
+    {
+     "w": "starting",
+     "t": 50.293
+    },
+    {
+     "w": "fresh.",
+     "t": 50.82
+    }
+   ]
+  }
+ ],
+ "hook": [
+  "ONE HABIT",
+  "to leave behind",
+  "IN 2026"
+ ],
+ "keys": [
+  "rush",
+  "race",
+  "comfort",
+  "pick",
+  "carrying",
+  "shine",
+  "rest",
+  "no",
+  "grudge",
+  "heavy",
+  "hard",
+  "sunset",
+  "feelings",
+  "start",
+  "habit",
+  "leave"
+ ],
+ "look": {
+  "palette": "dawn",
+  "set": "sea",
+  "caption": "clean",
+  "motion": "snappy"
+ }
+}

@@ -82,12 +82,13 @@ const PALETTES={
   rising:{},
   moonlit:{sky0:"#2e2340",sky1:"#4b3b66",sky2:"#7d6b9e",hz:"#b9a6d6",hz2:"#ece2f7",m1:"#6e5a8a",m2:"#54446e",m3:"#3f3354",gnd:"#30273f"},
   ember:{sky0:"#2a0f1c",sky1:"#4e1a2c",sky2:"#8a2c3c",hz:"#d9603e",hz2:"#ffb36b",m1:"#7a2f3f",m2:"#5e2233",m3:"#471a29",gnd:"#34121f"},
-  dawn:{sky0:"#b77593",sky1:"#d99aa6",sky2:"#efb9a2",hz:"#ffd3a0",hz2:"#fff1d2",m1:"#c28aa0",m2:"#a87089",m3:"#8b5a75",gnd:"#6b4560",stars:0},
+  dawn:{sky0:"#b77593",sky1:"#d99aa6",sky2:"#efb9a2",hz:"#ffd3a0",hz2:"#fff1d2",m1:"#c28aa0",m2:"#a87089",m3:"#8b5a75",gnd:"#6b4560",stars:0,label:"#5e2f4c"},
   mist:{sky0:"#4a3346",sky1:"#7a5670",sky2:"#b98aa0",hz:"#e6b7c0",hz2:"#f7dfe2",m1:"#9c7489",m2:"#83607a",m3:"#6a4c64",gnd:"#523a4f",fog:"#f7e6ea",stars:.4}};
 const LOOK={palette:'rising',set:'mountains',caption:'pop',motion:'classic'};
 function applyLook(l){if(!l)return; if(typeof l==='string'){const [p,s,c,m]=l.split(',');l={palette:p,set:s,caption:c,motion:m}}
   Object.keys(LOOK).forEach(k=>{if(l[k])LOOK[k]=l[k]}); Object.assign(C,PALETTES[LOOK.palette]||{});
-  if(LOOK.caption!=='pop') document.getElementById('cap').className='cap-'+LOOK.caption;}
+  if(LOOK.caption!=='pop') document.getElementById('cap').className='cap-'+LOOK.caption;
+  if(C.label){const lc=document.querySelector('#label .c');lc.style.color=C.label;lc.style.fontWeight='600';lc.style.textShadow='0 0 12px rgba(255,241,210,.8)'}}   /* light skies need a dark sub-label */
 const lighter=(op=.18)=>`<rect x="-40" y="0" width="1160" height="2400" fill="#fff" opacity="${op}"/>`;
 const floor=(y)=>`<path d="M-40,${y} L1120,${y} L1120,2400 L-40,2400Z" fill="${C.gnd}" filter="url(#ppr)"/>`;
 const SETS={

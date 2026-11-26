@@ -1,0 +1,23 @@
+{
+ "title": "The Habit Each Zodiac Sign Should Leave in 2026",
+ "voice": "af_nicole:0.7,af_heart:0.3", "speed": 1.12,
+ "look": {"palette": "dawn", "set": "sea", "caption": "clean", "motion": "snappy"},
+ "hook": ["ONE HABIT", "to leave behind", "IN 2026"],
+ "keys": ["rush","race","comfort","pick","carrying","shine","rest","no","grudge","heavy","hard","sunset","feelings","start","habit","leave"],
+ "segments": [
+  {"id":"hook","text":"Every sign has one habit to leave behind in 2026."},
+  {"id":"aries","title":"ARIES","glyph":"♈","sub":"leave the rush","text":"Aries, leave the rush. Not everything is a race."},
+  {"id":"taurus","title":"TAURUS","glyph":"♉","sub":"leave the old comfort","text":"Taurus, leave the comfort zone you've outgrown."},
+  {"id":"gemini","title":"GEMINI","glyph":"♊","sub":"leave the half-starts","text":"Gemini, leave the half-finished ideas. Pick one."},
+  {"id":"cancer","title":"CANCER","glyph":"♋","sub":"leave the extra weight","text":"Cancer, stop carrying everyone's feelings home."},
+  {"id":"leo","title":"LEO","glyph":"♌","sub":"leave the waiting","text":"Leo, stop waiting for applause. You already shine."},
+  {"id":"virgo","title":"VIRGO","glyph":"♍","sub":"leave the endless list","text":"Virgo, leave the endless list. Rest counts too."},
+  {"id":"libra","title":"LIBRA","glyph":"♎","sub":"leave the fake yes","text":"Libra, stop saying yes when you mean no."},
+  {"id":"scorpio","title":"SCORPIO","glyph":"♏","sub":"leave the grudge","text":"Scorpio, put down the grudge. It's heavy."},
+  {"id":"sagittarius","title":"SAGITTARIUS","glyph":"♐","sub":"leave the escape","text":"Sagittarius, stop running from what's hard."},
+  {"id":"capricorn","title":"CAPRICORN","glyph":"♑","sub":"leave the overtime","text":"Capricorn, stop working through every sunset."},
+  {"id":"aquarius","title":"AQUARIUS","glyph":"♒","sub":"leave the mask","text":"Aquarius, stop hiding your feelings behind jokes."},
+  {"id":"pisces","title":"PISCES","glyph":"♓","sub":"leave the someday","text":"Pisces, leave the daydream. Start the real thing."},
+  {"id":"cta","text":"Which one is yours? Comment your sign, and send this to someone starting fresh."}
+ ]
+}
