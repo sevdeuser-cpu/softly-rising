@@ -13,4 +13,6 @@ $PY sound/design.py videos/$ID
 mkdir -p out/covers
 node engine/render_video.js "engine/scene_vector.html?scenes=$SCN" videos/$ID out/$ID.mp4
 COVER_TOP=${COVER_TOP:-1490} node engine/cover.js "engine/scene_vector.html?scenes=$SCN" videos/$ID $CT out/covers/${ID}_cover.png "$CL"
-echo "OK out/$ID.mp4 out/covers/${ID}_cover.png"
+# title/description/tags travel with the video (Windows line endings so Notepad shows them right)
+[ -s videos/$ID/metadata.md ] && sed 's/$/\r/' videos/$ID/metadata.md > out/${ID}_metadata.txt
+echo "OK out/$ID.mp4 out/covers/${ID}_cover.png out/${ID}_metadata.txt"

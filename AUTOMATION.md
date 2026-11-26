@@ -16,7 +16,8 @@
    stills while it runs); then extract 6–8 stills and LOOK at them
    (overlaps, text over characters, empty frames). Fix and re-render if anything is off.
 6. Write `videos/<id>/metadata.md`: title (≤70 chars, emoji at end), description (item list + CTA + "Heal. Glow. Rise." + 5 hashtags),
-   tags, pinned comment.
+   tags, pinned comment. Always also save it next to the video as `out/<id>_metadata.txt` (CRLF); the user uploads
+   from the `out` folder and needs the title/description there.
 7. Append to `content/published.json`, commit (no mp4/wav), push to `main`.
 8. Send to the user with SendUserFile: both mp4s, both covers, both metadata.md. Reply in Turkish, short:
    titles, pillars, durations, and anything that needs their decision.

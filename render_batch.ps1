@@ -9,6 +9,8 @@ foreach ($j in $Jobs) {
   $url = "engine/scene_vector.html?scenes=$scn"
   node engine/render_video.js $url "videos/$id" "out/$id.mp4"
   node engine/cover.js $url "videos/$id" $ct "out/covers/${id}_cover.png" $cl   # cover lines as "LINE;~small;LINE" (no quotes: PS 5.1 mangles them)
+  # title/description/tags travel with the video
+  if (Test-Path "videos/$id/metadata.md") { Get-Content -Encoding utf8 "videos/$id/metadata.md" | Set-Content -Encoding utf8 "out/${id}_metadata.txt" }
   "DONE $id"
 }
 "ALL DONE"
