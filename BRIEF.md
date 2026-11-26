@@ -32,6 +32,12 @@ Referans: @astrohanetr (format ilhamı; içerik kopyalanmaz). İçerik ayakları
 6. **Spiritüel** (%20) — ay ritüelleri, niyet/manifest, sezgi, enerji, tarot/kristal anlamları (gelenek olarak anlatılır)
 Spiritüel/gelişim sınırı: sağlık/tedavi iddiası yok ("kristal iyileştirir" denmez), para vaadi yok; ritüel = yansıma ve niyet.
 
+## ÖNCELİKLİ KARAR (2026-11-26, en son): ilk Shorts'ların tarzına dön
+- Kullanıcı: "İlk yaptığın Shorts'lar iyiydi; son yaptıkların olmadı; yeni geçişler çok yapay."
+- Referans tarz = 001–006: rising hour paleti, dağlar, Cormorant altyazı, **classic geçişler** (whip / zoom / iris).
+- `motion` her zaman `classic`. `pro`/`demo` geçişleri (lib_transitions.js) ve dreamy/snappy/storybook sadece kullanıcı isterse.
+- Aşağıdaki "format çeşitliliği" ve "görsel çeşitlilik" bölümleri bu karar netleşene kadar beklemede: kullanıcıya hangisinin kalacağı sorulacak.
+
 ## Format çeşitliliği (karar 2026-11-26) — her Short liste değil; hikâye anlatılır
 - Kullanıcı: "Shorts hep aynı tarzda, bir hikâye anlatılsın; burçlar + spiritüel yaşam, hep aynı tarz olmasın."
 - Formatlar (döner; her 3 Short'tan en az 1'i hikâye):

@@ -149,10 +149,10 @@ SETS.forest=function(t){ // twilight forest: layered pines and round trees, ligh
 let CUR_SET=null;   // story mode: a segment may set its own location ("set" in script.json)
 function mountains(t){return (SETS[CUR_SET||LOOK.set]||SETS.mountains)(t)}
 // motion styles: which transitions rotate, and how the camera breathes
-const MOTIONS={classic:['push','rings','shapes','pushV','bloom','rings','pushR'],dreamy:['bloom','stardust','bloom','ink'],
-  snappy:['shapes','push','shapes','pushR','pushV'],storybook:['ink','bloom','ink','stardust'],
-  legacy:['whip','zoom','iris','whipR','zoom','iris'],demo:['shapes','push','bloom','stardust','rings','ink','pushV']};   // pro transitions live in lib_transitions.js (TRX); "legacy" keeps the old set
-const TW=.35;   // half-length of a transition window (s)
+const MOTIONS={classic:['whip','zoom','iris','whipR','zoom','iris','whip','zoom','iris'],   // the original 001–006 transitions = default (user's choice 2026-11-26)
+  dreamy:['dissolve','dissolve','iris','dissolve'],snappy:['slideUp','flip','slideL','flip','slideUp'],storybook:['page','page','page'],
+  pro:['shapes','push','bloom','stardust','rings','ink'],demo:['shapes','push','bloom','stardust','rings','ink','pushV']};   // experimental, opt-in only
+const TW=.3;   // half-length of a transition window (s)
 function setMountains(t){
   const dx=Math.sin(t*.05)*12;
   const ridge=(y,amp,seed,col,ofs)=>{let d=`M${-40+ofs},2400 L${-40+ofs},${y}`;for(let x=-40;x<=1120;x+=60){d+=` L${x+ofs},${y-amp*(.5+.5*Math.sin(x*.011+seed)+.35*Math.sin(x*.027+seed*2))+Math.sin(x*.23+seed)*3}`}return `<path d="${d} L${1120+ofs},2400Z" fill="${col}" filter="url(#ppr)"/>`};
