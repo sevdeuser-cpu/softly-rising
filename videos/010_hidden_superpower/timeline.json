@@ -1,0 +1,591 @@
+{
+ "duration": 44.669,
+ "segments": [
+  {
+   "id": "hook",
+   "text": "Every zodiac sign has a hidden superpower. Here's yours.",
+   "start": 0.12,
+   "end": 4.468,
+   "words": [
+    {
+     "w": "Every",
+     "t": 0.12
+    },
+    {
+     "w": "zodiac",
+     "t": 0.555
+    },
+    {
+     "w": "sign",
+     "t": 1.052
+    },
+    {
+     "w": "has",
+     "t": 1.424
+    },
+    {
+     "w": "a",
+     "t": 1.735
+    },
+    {
+     "w": "hidden",
+     "t": 1.921
+    },
+    {
+     "w": "superpower.",
+     "t": 2.418
+    },
+    {
+     "w": "Here's",
+     "t": 3.35
+    },
+    {
+     "w": "yours.",
+     "t": 3.847
+    }
+   ]
+  },
+  {
+   "id": "aries",
+   "title": "ARIES",
+   "glyph": "\u2648",
+   "sub": "fire \u00b7 mars",
+   "text": "Aries can start a fire in any heart.",
+   "start": 4.688,
+   "end": 6.932,
+   "words": [
+    {
+     "w": "Aries",
+     "t": 4.688
+    },
+    {
+     "w": "can",
+     "t": 5.022
+    },
+    {
+     "w": "start",
+     "t": 5.261
+    },
+    {
+     "w": "a",
+     "t": 5.595
+    },
+    {
+     "w": "fire",
+     "t": 5.738
+    },
+    {
+     "w": "in",
+     "t": 6.025
+    },
+    {
+     "w": "any",
+     "t": 6.216
+    },
+    {
+     "w": "heart.",
+     "t": 6.455
+    }
+   ]
+  },
+  {
+   "id": "taurus",
+   "title": "TAURUS",
+   "glyph": "\u2649",
+   "sub": "earth \u00b7 venus",
+   "text": "Taurus makes anything grow, even hope.",
+   "start": 7.152,
+   "end": 9.828,
+   "words": [
+    {
+     "w": "Taurus",
+     "t": 7.152
+    },
+    {
+     "w": "makes",
+     "t": 7.589
+    },
+    {
+     "w": "anything",
+     "t": 7.971
+    },
+    {
+     "w": "grow,",
+     "t": 8.517
+    },
+    {
+     "w": "even",
+     "t": 9.009
+    },
+    {
+     "w": "hope.",
+     "t": 9.336
+    }
+   ]
+  },
+  {
+   "id": "gemini",
+   "title": "GEMINI",
+   "glyph": "\u264a",
+   "sub": "air \u00b7 mercury",
+   "text": "Gemini can be in two worlds at once.",
+   "start": 10.048,
+   "end": 12.577,
+   "words": [
+    {
+     "w": "Gemini",
+     "t": 10.048
+    },
+    {
+     "w": "can",
+     "t": 10.478
+    },
+    {
+     "w": "be",
+     "t": 10.747
+    },
+    {
+     "w": "in",
+     "t": 10.963
+    },
+    {
+     "w": "two",
+     "t": 11.178
+    },
+    {
+     "w": "worlds",
+     "t": 11.447
+    },
+    {
+     "w": "at",
+     "t": 11.878
+    },
+    {
+     "w": "once.",
+     "t": 12.093
+    }
+   ]
+  },
+  {
+   "id": "cancer",
+   "title": "CANCER",
+   "glyph": "\u264b",
+   "sub": "water \u00b7 moon",
+   "text": "Cancer turns any place into home.",
+   "start": 12.797,
+   "end": 14.809,
+   "words": [
+    {
+     "w": "Cancer",
+     "t": 12.797
+    },
+    {
+     "w": "turns",
+     "t": 13.18
+    },
+    {
+     "w": "any",
+     "t": 13.516
+    },
+    {
+     "w": "place",
+     "t": 13.755
+    },
+    {
+     "w": "into",
+     "t": 14.091
+    },
+    {
+     "w": "home.",
+     "t": 14.378
+    }
+   ]
+  },
+  {
+   "id": "leo",
+   "title": "LEO",
+   "glyph": "\u264c",
+   "sub": "fire \u00b7 sun",
+   "text": "Leo brings the light into every room.",
+   "start": 15.029,
+   "end": 17.63,
+   "words": [
+    {
+     "w": "Leo",
+     "t": 15.029
+    },
+    {
+     "w": "brings",
+     "t": 15.306
+    },
+    {
+     "w": "the",
+     "t": 15.749
+    },
+    {
+     "w": "light",
+     "t": 16.025
+    },
+    {
+     "w": "into",
+     "t": 16.413
+    },
+    {
+     "w": "every",
+     "t": 16.745
+    },
+    {
+     "w": "room.",
+     "t": 17.132
+    }
+   ]
+  },
+  {
+   "id": "virgo",
+   "title": "VIRGO",
+   "glyph": "\u264d",
+   "sub": "earth \u00b7 mercury",
+   "text": "Virgo can heal what others call broken.",
+   "start": 17.85,
+   "end": 20.346,
+   "words": [
+    {
+     "w": "Virgo",
+     "t": 17.85
+    },
+    {
+     "w": "can",
+     "t": 18.207
+    },
+    {
+     "w": "heal",
+     "t": 18.461
+    },
+    {
+     "w": "what",
+     "t": 18.767
+    },
+    {
+     "w": "others",
+     "t": 19.073
+    },
+    {
+     "w": "call",
+     "t": 19.48
+    },
+    {
+     "w": "broken.",
+     "t": 19.786
+    }
+   ]
+  },
+  {
+   "id": "libra",
+   "title": "LIBRA",
+   "glyph": "\u264e",
+   "sub": "air \u00b7 venus",
+   "text": "Libra brings balance to any storm.",
+   "start": 20.566,
+   "end": 22.631,
+   "words": [
+    {
+     "w": "Libra",
+     "t": 20.566
+    },
+    {
+     "w": "brings",
+     "t": 20.902
+    },
+    {
+     "w": "balance",
+     "t": 21.286
+    },
+    {
+     "w": "to",
+     "t": 21.719
+    },
+    {
+     "w": "any",
+     "t": 21.911
+    },
+    {
+     "w": "storm.",
+     "t": 22.151
+    }
+   ]
+  },
+  {
+   "id": "scorpio",
+   "title": "SCORPIO",
+   "glyph": "\u264f",
+   "sub": "water \u00b7 pluto",
+   "text": "Scorpio sees clearly in the dark.",
+   "start": 22.851,
+   "end": 25.017,
+   "words": [
+    {
+     "w": "Scorpio",
+     "t": 22.851
+    },
+    {
+     "w": "sees",
+     "t": 23.315
+    },
+    {
+     "w": "clearly",
+     "t": 23.625
+    },
+    {
+     "w": "in",
+     "t": 24.089
+    },
+    {
+     "w": "the",
+     "t": 24.295
+    },
+    {
+     "w": "dark.",
+     "t": 24.553
+    }
+   ]
+  },
+  {
+   "id": "sagittarius",
+   "title": "SAGITTARIUS",
+   "glyph": "\u2650",
+   "sub": "fire \u00b7 jupiter",
+   "text": "Sagittarius always finds the way.",
+   "start": 25.237,
+   "end": 27.614,
+   "words": [
+    {
+     "w": "Sagittarius",
+     "t": 25.237
+    },
+    {
+     "w": "always",
+     "t": 25.991
+    },
+    {
+     "w": "finds",
+     "t": 26.455
+    },
+    {
+     "w": "the",
+     "t": 26.86
+    },
+    {
+     "w": "way.",
+     "t": 27.15
+    }
+   ]
+  },
+  {
+   "id": "capricorn",
+   "title": "CAPRICORN",
+   "glyph": "\u2651",
+   "sub": "earth \u00b7 saturn",
+   "text": "Capricorn can climb any mountain.",
+   "start": 27.834,
+   "end": 30.023,
+   "words": [
+    {
+     "w": "Capricorn",
+     "t": 27.834
+    },
+    {
+     "w": "can",
+     "t": 28.421
+    },
+    {
+     "w": "climb",
+     "t": 28.688
+    },
+    {
+     "w": "any",
+     "t": 29.062
+    },
+    {
+     "w": "mountain.",
+     "t": 29.329
+    }
+   ]
+  },
+  {
+   "id": "aquarius",
+   "title": "AQUARIUS",
+   "glyph": "\u2652",
+   "sub": "air \u00b7 uranus",
+   "text": "Aquarius can see the future first.",
+   "start": 30.243,
+   "end": 32.382,
+   "words": [
+    {
+     "w": "Aquarius",
+     "t": 30.243
+    },
+    {
+     "w": "can",
+     "t": 30.74
+    },
+    {
+     "w": "see",
+     "t": 30.989
+    },
+    {
+     "w": "the",
+     "t": 31.238
+    },
+    {
+     "w": "future",
+     "t": 31.486
+    },
+    {
+     "w": "first.",
+     "t": 31.884
+    }
+   ]
+  },
+  {
+   "id": "pisces",
+   "title": "PISCES",
+   "glyph": "\u2653",
+   "sub": "water \u00b7 neptune",
+   "text": "Pisces can walk through dreams.",
+   "start": 32.602,
+   "end": 34.431,
+   "words": [
+    {
+     "w": "Pisces",
+     "t": 32.602
+    },
+    {
+     "w": "can",
+     "t": 32.977
+    },
+    {
+     "w": "walk",
+     "t": 33.212
+    },
+    {
+     "w": "through",
+     "t": 33.493
+    },
+    {
+     "w": "dreams.",
+     "t": 33.915
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "text": "Which power is yours? Comment your sign, and send this to someone with a secret superpower.",
+   "start": 34.651,
+   "end": 41.049,
+   "words": [
+    {
+     "w": "Which",
+     "t": 34.651
+    },
+    {
+     "w": "power",
+     "t": 35.044
+    },
+    {
+     "w": "is",
+     "t": 35.437
+    },
+    {
+     "w": "yours?",
+     "t": 35.661
+    },
+    {
+     "w": "Comment",
+     "t": 36.222
+    },
+    {
+     "w": "your",
+     "t": 36.728
+    },
+    {
+     "w": "sign,",
+     "t": 37.064
+    },
+    {
+     "w": "and",
+     "t": 37.569
+    },
+    {
+     "w": "send",
+     "t": 37.85
+    },
+    {
+     "w": "this",
+     "t": 38.187
+    },
+    {
+     "w": "to",
+     "t": 38.523
+    },
+    {
+     "w": "someone",
+     "t": 38.748
+    },
+    {
+     "w": "with",
+     "t": 39.253
+    },
+    {
+     "w": "a",
+     "t": 39.59
+    },
+    {
+     "w": "secret",
+     "t": 39.758
+    },
+    {
+     "w": "superpower.",
+     "t": 40.207
+    }
+   ]
+  }
+ ],
+ "hook": [
+  "EVERY SIGN",
+  "has a hidden",
+  "SUPERPOWER"
+ ],
+ "keys": [
+  "superpower",
+  "fire",
+  "grow",
+  "two",
+  "home",
+  "light",
+  "heal",
+  "balance",
+  "dark",
+  "truth",
+  "climb",
+  "future",
+  "dreams",
+  "aries",
+  "taurus",
+  "gemini",
+  "cancer",
+  "leo",
+  "virgo",
+  "libra",
+  "scorpio",
+  "sagittarius",
+  "capricorn",
+  "aquarius",
+  "pisces"
+ ],
+ "look": {
+  "palette": "rising",
+  "set": "mountains",
+  "caption": "pop",
+  "motion": "classic"
+ }
+}

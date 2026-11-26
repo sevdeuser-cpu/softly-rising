@@ -1,0 +1,23 @@
+{
+ "title": "Each Zodiac Sign's Hidden Superpower",
+ "voice": "af_nicole:0.7,af_heart:0.3", "speed": 1.12,
+ "look": {"palette": "rising", "set": "mountains", "caption": "pop", "motion": "classic"},
+ "hook": ["EVERY SIGN", "has a hidden", "SUPERPOWER"],
+ "keys": ["superpower","fire","grow","two","home","light","heal","balance","dark","truth","climb","future","dreams","aries","taurus","gemini","cancer","leo","virgo","libra","scorpio","sagittarius","capricorn","aquarius","pisces"],
+ "segments": [
+  {"id":"hook","text":"Every zodiac sign has a hidden superpower. Here's yours."},
+  {"id":"aries","title":"ARIES","glyph":"♈","sub":"fire · mars","text":"Aries can start a fire in any heart."},
+  {"id":"taurus","title":"TAURUS","glyph":"♉","sub":"earth · venus","text":"Taurus makes anything grow, even hope."},
+  {"id":"gemini","title":"GEMINI","glyph":"♊","sub":"air · mercury","text":"Gemini can be in two worlds at once."},
+  {"id":"cancer","title":"CANCER","glyph":"♋","sub":"water · moon","text":"Cancer turns any place into home."},
+  {"id":"leo","title":"LEO","glyph":"♌","sub":"fire · sun","text":"Leo brings the light into every room."},
+  {"id":"virgo","title":"VIRGO","glyph":"♍","sub":"earth · mercury","text":"Virgo can heal what others call broken."},
+  {"id":"libra","title":"LIBRA","glyph":"♎","sub":"air · venus","text":"Libra brings balance to any storm."},
+  {"id":"scorpio","title":"SCORPIO","glyph":"♏","sub":"water · pluto","text":"Scorpio sees clearly in the dark."},
+  {"id":"sagittarius","title":"SAGITTARIUS","glyph":"♐","sub":"fire · jupiter","text":"Sagittarius always finds the way."},
+  {"id":"capricorn","title":"CAPRICORN","glyph":"♑","sub":"earth · saturn","text":"Capricorn can climb any mountain."},
+  {"id":"aquarius","title":"AQUARIUS","glyph":"♒","sub":"air · uranus","text":"Aquarius can see the future first."},
+  {"id":"pisces","title":"PISCES","glyph":"♓","sub":"water · neptune","text":"Pisces can walk through dreams."},
+  {"id":"cta","text":"Which power is yours? Comment your sign, and send this to someone with a secret superpower."}
+ ]
+}
