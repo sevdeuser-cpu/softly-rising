@@ -23,15 +23,45 @@
 - İkamet ülkesi: Türkiye · video dili: English · kategori: Entertainment · çocuklara özel değil
 
 ## Konsept: Astroloji Shorts (referans videoların formatında, bize özgü renk ve karakterle)
-Referans: @astrohanetr (format ilhamı; içerik kopyalanmaz). İçerik ayakları:
-1. Burç & ilişki listeleri (%40) — 12 burç, "01/12" sayaç, sahne başına mini hikâye
-2. Doğum günü / haftanın günü / numeroloji (%25)
-3. Gökyüzü takvimi: dolunay isimleri, retrolar, tutulmalar (%20)
-4. Gerçek bilgi & mit: gün isimleri gezegenlerden, takımyıldız mitleri (%15)
+Referans: @astrohanetr (format ilhamı; içerik kopyalanmaz). İçerik ayakları (güncellendi 2026-11-26: astroloji + kişisel gelişim + spiritüel):
+1. Burç & ilişki listeleri (%25) — 12 burç, "01/12" sayaç, sahne başına mini hikâye
+2. Doğum günü / numeroloji / ay evresi (%10)
+3. Gökyüzü takvimi: dolunay isimleri, retrolar, tutulmalar (%15)
+4. Gerçek bilgi & mit: takımyıldız mitleri, astronomi gerçekleri (%10)
+5. **Kişisel gelişim** (%20) — burca göre ya da genel: bırakılacak alışkanlıklar, özgüven, sınır koyma, yıl sonu/yeni başlangıç
+6. **Spiritüel** (%20) — ay ritüelleri, niyet/manifest, sezgi, enerji, tarot/kristal anlamları (gelenek olarak anlatılır)
+Spiritüel/gelişim sınırı: sağlık/tedavi iddiası yok ("kristal iyileştirir" denmez), para vaadi yok; ritüel = yansıma ve niyet.
+
+## Görsel çeşitlilik (karar 2026-11-26) — her video bir öncekinden farklı görünür
+- Sabit imza: kız (ana karakter), altın Cinzel başlık, SR kapanış + imza ses. Diğer her şey döner.
+- `script.json` → `"look": {"palette","set","caption","motion"}`:
+  palette: rising · moonlit · ember · dawn · mist — set: mountains · balcony · rooftop · sea · garden · room · forest —
+  caption: pop · italic · bodoni · clean · fraunces — motion: classic · dreamy (çözülme+ışık) · snappy (kayma/kart çevirme) · storybook (sayfa çevirme).
+- **Rotasyon kuralı:** art arda iki video aynı palette, set veya motion kullanmaz; caption da döner.
+- **Kadro** (`engine/lib_cast.js`): kız + erkek + mira (kıvırcık, koyu ten), nana (gümüş topuz, şal), kai (kısa saç, hardal kazak),
+  ren (küt saç, gözlük), noor (başörtülü/sargılı saç), kedi. Her videoda kızın yanında en az bir farklı yardımcı karakter; dönüşümlü.
+- **Konu → mekân / obje / hareket:**
+  | Konu | Mekân | Palet | Hareket | Objeler (`engine/lib_props.js`) |
+  |---|---|---|---|---|
+  | aşk & ilişki | garden, balcony | rising, ember, mist | classic, snappy | envelope, tea, phone, heart |
+  | ay & gökyüzü | sea, balcony | moonlit | dreamy | crystalBall, candle |
+  | kişisel gelişim / kariyer | rooftop, mountains, sea | dawn, ember | snappy | journal, plant, hourglass, key, note, mirror |
+  | öz bakım / iyileşme | room | mist, dawn | dreamy | candle, tea, journal, plant |
+  | spiritüel / sezgi / ritüel | forest, room | moonlit, mist | dreamy | candle, crystal, incense, tarot, dreamcatcher |
+  | bilgi & mit | balcony, mountains | rising, moonlit | storybook | tarot, hourglass, key |
 
 Viral bileşenler: kendini bulma (burç/gün), duygusal onay, yorum tetikleyici ("comment your day"),
 paylaşım tetikleyici ("send this to…"), ilk 1 sn kanca, ilerleme sayacı.
 Kaçınılacaklar: felaket/siyaset tahmini, para/sağlık vaadi, şablon tekrar (her video farklı sahneler).
+
+## Uzun videolar (karar 2026-11-26)
+- Stil: **anime cel-shading** (gölge/ışık/kontur ışığı), 16:9, aynı "rising hour" paleti ve aynı kız (sarı dalgalı saç,
+  şeftali kurdele, şampanya elbise). Shorts düz vektör kalır. Test: `engine/style_tests/anime.html`.
+- Kız üç görünüşle kullanılır: arkadan, profil ve önden anime yüz (karar 2026-11-26, taslak `engine/style_tests/anime_faces.html`).
+- Erkek karakter (mor gömlek, koyu saç) Shorts'taki gibi hikâye gerektiğinde eklenir: aşk, arkadaşlık, ortaklık anları
+  (karar 2026-11-26, taslak `engine/style_tests/anime_man.html`). Video hem kadın hem erkek izleyiciye hitap eder.
+- Belirli bir anime/oyun karakterine veya sahnesine benzetilmez; karakter ve mekânlar bize ait.
+- İlk uzun video: "2027 for Every Sign" (12–14 dk), plan: `content/longform_2027_plan.md`.
 
 ## Para
 Shorts RPM düşük → gelir: uzun video hunisi, kişiye özel rapor (PDF, otomatik), affiliate, TikTok (uygunsa).

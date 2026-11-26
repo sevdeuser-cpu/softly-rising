@@ -49,6 +49,7 @@ const C={ // SOFTLY RISING signature palette: "the rising hour" — aubergine sk
   gold:"#f6d49a",gold2:"#fff3dc",rose:"#ff8f7a",skin:"#f6d2bd",skin2:"#e6b8a0",
   hair:"#e9c27f",hairS:"#c99a5c",bow:"#f49f86",dress:"#f6e3c6",dress2:"#e4c59e",
   hair2:"#3a2230",shirt:"#5e3560",pants:"#3a2140",cream:"#fff6ea"};
+const PAL=C;   // palette alias: setFrame() has a local C (cut times)
 const GLYPH={sun:"☉",moon:"☽",mars:"♂",mercury:"☿",jupiter:"♃",venus:"♀",saturn:"♄"};
 const ORDER=["sun","moon","mars","mercury","jupiter","venus","saturn"];
 const ABBR=["SUN","MON","TUE","WED","THU","FRI","SAT"];
@@ -83,8 +84,8 @@ const PALETTES={
   ember:{sky0:"#2a0f1c",sky1:"#4e1a2c",sky2:"#8a2c3c",hz:"#d9603e",hz2:"#ffb36b",m1:"#7a2f3f",m2:"#5e2233",m3:"#471a29",gnd:"#34121f"},
   dawn:{sky0:"#b77593",sky1:"#d99aa6",sky2:"#efb9a2",hz:"#ffd3a0",hz2:"#fff1d2",m1:"#c28aa0",m2:"#a87089",m3:"#8b5a75",gnd:"#6b4560",stars:0},
   mist:{sky0:"#4a3346",sky1:"#7a5670",sky2:"#b98aa0",hz:"#e6b7c0",hz2:"#f7dfe2",m1:"#9c7489",m2:"#83607a",m3:"#6a4c64",gnd:"#523a4f",fog:"#f7e6ea",stars:.4}};
-const LOOK={palette:'rising',set:'mountains',caption:'pop'};
-function applyLook(l){if(!l)return; if(typeof l==='string'){const [p,s,c]=l.split(',');l={palette:p,set:s,caption:c}}
+const LOOK={palette:'rising',set:'mountains',caption:'pop',motion:'classic'};
+function applyLook(l){if(!l)return; if(typeof l==='string'){const [p,s,c,m]=l.split(',');l={palette:p,set:s,caption:c,motion:m}}
   Object.keys(LOOK).forEach(k=>{if(l[k])LOOK[k]=l[k]}); Object.assign(C,PALETTES[LOOK.palette]||{});
   if(LOOK.caption!=='pop') document.getElementById('cap').className='cap-'+LOOK.caption;}
 const lighter=(op=.18)=>`<rect x="-40" y="0" width="1160" height="2400" fill="#fff" opacity="${op}"/>`;
@@ -124,7 +125,30 @@ const SETS={
       let px,py; if(k<3){px=330;py=1290+(3-k)*95}else if(k>14){px=750;py=1290+(k-14)*95}else{const q=(k-3)/11;px=(1-q)*(1-q)*330+2*(1-q)*q*540+q*q*750;py=(1-q)*(1-q)*1290+2*(1-q)*q*1040+q*q*1290}
       s+=`<circle cx="${px+(rnd(k)-.5)*14}" cy="${py}" r="${10+rnd(k+2)*6}" fill="${k%3?C.rose:C.hz2}"/><ellipse cx="${px+12}" cy="${py+8}" rx="10" ry="4" fill="#8a9a6a"/>`}
     return s;}};
+SETS.room=function(t){ // cozy room: wall with a big arched window onto the sky, curtains, shelf, rug — for self-care / journaling / rituals
+  const wall=C.m3, W=`M-200,-400 L1300,-400 L1300,2400 L-200,2400Z M300,1380 L300,900 Q540,600 780,900 L780,1380Z`;
+  let s=`<path d="${W}" fill="${wall}" fill-rule="evenodd"/><path d="${W}" fill="#fff" opacity=".05" fill-rule="evenodd"/>`;
+  s+=`<path d="M300,1380 L300,900 Q540,600 780,900 L780,1380" fill="none" stroke="${C.gold}" stroke-width="16" filter="url(#ppr)"/><line x1="540" y1="760" x2="540" y2="1380" stroke="${C.gold}" stroke-width="8"/><line x1="300" y1="1100" x2="780" y2="1100" stroke="${C.gold}" stroke-width="8"/>`;
+  s+=`<rect x="270" y="1376" width="540" height="22" rx="6" fill="${C.m1}" filter="url(#ppr)"/>`;
+  const sw=Math.sin(t*.8)*8;[[250,1],[830,-1]].forEach(([cx,d])=>s+=`<path d="M${cx},700 C${cx+d*40},900 ${cx+d*(30+sw)},1200 ${cx+d*(60+sw)},1460 L${cx-d*70},1460 L${cx-d*70},700Z" fill="${C.rose}" opacity=".85" filter="url(#ppr)"/>`);
+  s+=`<rect x="-40" y="680" width="1160" height="22" rx="8" fill="${C.gold}" opacity=".9"/>`;
+  s+=floor(1470)+`<path d="M-40,1470 L1120,1470 L1120,1490 L-40,1490Z" fill="#000" opacity=".15"/>`;
+  for(let k=0;k<8;k++)s+=`<line x1="${-40+k*170}" y1="1490" x2="${-300+k*240}" y2="2400" stroke="#000" stroke-opacity=".08" stroke-width="3"/>`;
+  s+=`<ellipse cx="540" cy="1680" rx="420" ry="70" fill="${C.sky2}" opacity=".55"/><ellipse cx="540" cy="1680" rx="380" ry="56" fill="none" stroke="${C.gold}" stroke-width="3" opacity=".5"/>`;
+  s+=`<rect x="60" y="1250" width="170" height="14" rx="4" fill="${C.m1}" filter="url(#ppr)"/>`+PROP.plant(110,1250,.9,1,t)+PROP.candle(190,1250,.8,t);
+  s+=`<rect x="850" y="1250" width="170" height="14" rx="4" fill="${C.m1}" filter="url(#ppr)"/>`+PROP.crystal(900,1250,.7,'#c9b6f0',t)+PROP.candle(975,1250,.7,t);
+  return s;};
+SETS.forest=function(t){ // twilight forest: layered pines and round trees, light beams, fireflies — for spiritual / intuition topics
+  let s='';for(let k=0;k<4;k++)s+=`<path d="M${120+k*260},400 L${40+k*260},1500 L${200+k*260},1500Z" fill="${C.hz2}" opacity=".06"/>`;
+  [[1320,C.m1,.9],[1390,C.m2,1.1],[1440,C.m3,1.3]].forEach(([base,col,sz],L)=>{for(let i=0;i<10;i++){const x=i*125-40+(L%2)*60+rnd(i+L*20)*40,h=(160+rnd(i+L*7)*140)*sz;
+    s+=(i+L)%3?`<path d="M${x},${base-h} L${x-h*.32},${base} L${x+h*.32},${base}Z" fill="${col}" filter="url(#ppr)"/>`:`<rect x="${x-6}" y="${base-h*.5}" width="12" height="${h*.5}" fill="${col}"/><circle cx="${x}" cy="${base-h*.6}" r="${h*.32}" fill="${col}" filter="url(#ppr)"/>`}});
+  s+=floor(1470);
+  for(let i=0;i<26;i++){const x=(rnd(i)*1100+Math.sin(t*.5+i)*40)%1100,y=1050+rnd(i+5)*560+Math.cos(t*.7+i)*25,a=.4+.6*Math.abs(Math.sin(t*1.6+i*2));s+=`<circle cx="${x}" cy="${y}" r="4" fill="#fff1a8" opacity="${a}" filter="url(#glow)"/>`}
+  return s;};
 function mountains(t){return (SETS[LOOK.set]||SETS.mountains)(t)}
+// motion styles: which transitions rotate, and how the camera breathes
+const MOTIONS={classic:['whip','zoom','iris','whipR','zoom','iris','whip','zoom','iris'],dreamy:['dissolve','dissolve','iris','dissolve'],
+  snappy:['slideUp','flip','slideL','flip','slideUp'],storybook:['page','page','page']};
 function setMountains(t){
   const dx=Math.sin(t*.05)*12;
   const ridge=(y,amp,seed,col,ofs)=>{let d=`M${-40+ofs},2400 L${-40+ofs},${y}`;for(let x=-40;x<=1120;x+=60){d+=` L${x+ofs},${y-amp*(.5+.5*Math.sin(x*.011+seed)+.35*Math.sin(x*.027+seed*2))+Math.sin(x*.23+seed)*3}`}return `<path d="${d} L${1120+ofs},2400Z" fill="${col}" filter="url(#ppr)"/>`};
@@ -208,10 +232,13 @@ function sceneSVG(k,t,blurX){ // one full scene layer (mountains + body), camera
   const body=SCENES[sg.id](u,D,t);
   // camera: slow push-in + punch on key words
   let cam=1+.07*eio(u/Math.max(D,1));
-  for(const g of groups) if(g.seg===sg) for(const w of g.words){const d=t-w.t; if(KEY.test(w.w.replace(/[^\w']/g,''))&&d>0&&d<.4) cam+=.035*Math.sin(d/.4*Math.PI)}
+  const punch=LOOK.motion==='snappy'?.07:LOOK.motion==='dreamy'?.015:.035;
+  for(const g of groups) if(g.seg===sg) for(const w of g.words){const d=t-w.t; if(KEY.test(w.w.replace(/[^\w']/g,''))&&d>0&&d<.4) cam+=punch*Math.sin(d/.4*Math.PI)}
+  // dreamy floats, storybook drifts sideways, snappy holds still between punches
+  const fx=LOOK.motion==='dreamy'?Math.sin(t*.45)*10:LOOK.motion==='storybook'?lerp(-18,18,eio(u/Math.max(D,1))):0, fy=LOOK.motion==='dreamy'?Math.sin(t*.6)*7:0;
   const cy=820+LIFT*0;
   const f=blurX?`filter="url(#mb)"`:'';
-  return `<g ${f}><g transform="translate(540 ${cy}) scale(${cam}) translate(-540 ${-cy}) translate(0,${LIFT})">`+mountains(t)+body+`</g></g>`;
+  return `<g ${f}><g transform="translate(${fx} ${fy}) translate(540 ${cy}) scale(${cam}) translate(-540 ${-cy}) translate(0,${LIFT})">`+mountains(t)+body+`</g></g>`;
 }
 window.setFrame=(t)=>{
   const segs=TL.segments, C=cuts();
@@ -221,10 +248,26 @@ window.setFrame=(t)=>{
   let html=sky(t)+`<defs><filter id="mb" x="-20%" y="0" width="140%" height="100%"><feGaussianBlur stdDeviation="38 0"/></filter></defs>`;
   const nextCut=C[k+1], dtN=nextCut!=null? t-nextCut : 99, dtC=t-C[k];
   let a=null,b=null,p=0,type=null;
-  if(k>0 && dtC<.3){a=k-1;b=k;p=(dtC+.3)/.6;type=TRANS[(k-1)%TRANS.length]}
-  else if(nextCut!=null && dtN>-.3){a=k;b=k+1;p=(dtN+.3)/.6;type=TRANS[k%TRANS.length]}
+  const TR=MOTIONS[LOOK.motion]||TRANS;
+  if(k>0 && dtC<.3){a=k-1;b=k;p=(dtC+.3)/.6;type=TR[(k-1)%TR.length]}
+  else if(nextCut!=null && dtN>-.3){a=k;b=k+1;p=(dtN+.3)/.6;type=TR[k%TR.length]}
   if(type){
     const q=eio(p);
+    if(type==='dissolve'){ // soft crossfade through a warm light leak
+      html+=`<g transform="translate(540 820) scale(${1+.04*q}) translate(-540 -820)">${sceneSVG(a,t)}</g><g opacity="${q}" transform="translate(540 820) scale(${1.04-.04*q}) translate(-540 -820)">${sceneSVG(b,t)}</g>`+
+        `<rect width="1080" height="1920" fill="url(#leak)" opacity="${Math.sin(p*Math.PI)*.9}"/><defs><radialGradient id="leak" cx="${.2+.6*p}" cy=".35" r=".8"><stop offset="0" stop-color="#fff1d6"/><stop offset=".5" stop-color="${PAL.hz2}" stop-opacity=".5"/><stop offset="1" stop-color="${PAL.hz}" stop-opacity="0"/></radialGradient></defs>`;}
+    else if(type==='slideUp'||type==='slideL'){ // the next scene slides in over the old one, with a shadow edge
+      const v=type==='slideUp', o=(1-q);
+      html+=`<g transform="translate(${v?0:-200*q},${v?-260*q:0})" opacity="${1-q*.4}">${sceneSVG(a,t)}</g><g transform="translate(${v?0:1080*o},${v?1920*o:0})">${v?`<rect y="-40" width="1080" height="40" fill="#000" opacity=".25" filter="url(#blur8)"/>`:`<rect x="-40" width="40" height="1920" fill="#000" opacity=".25" filter="url(#blur8)"/>`}${sky(t)}${sceneSVG(b,t)}</g>`;}
+    else if(type==='flip'){ // card flip: squash to a sliver, swap, open up
+      const sx=Math.abs(Math.cos(p*Math.PI)), first=p<.5;
+      html+=`<rect width="1080" height="1920" fill="${PAL.sky0}"/><g transform="translate(540 0) scale(${Math.max(.02,sx)} 1) translate(-540 0)">${sky(t)}${first?sceneSVG(a,t):sceneSVG(b,t)}</g><rect width="1080" height="1920" fill="${PAL.gold2}" opacity="${.15*(1-sx)}"/>`;}
+    else if(type==='page'){ // storybook page turn: a page edge sweeps right→left revealing the next scene
+      const ex=1080*(1-q), curl=60*Math.sin(p*Math.PI);
+      html+=sceneSVG(a,t)+`<defs><clipPath id="pg"><rect x="${ex}" y="0" width="${1080-ex+5}" height="1920"/></clipPath></defs><g clip-path="url(#pg)">${sky(t)}${sceneSVG(b,t)}</g>`+
+        `<path d="M${ex},0 Q${ex-curl},960 ${ex},1920 L${ex-curl*1.6},1920 Q${ex-curl*2.2},960 ${ex-curl*1.6},0Z" fill="${PAL.cream}" opacity="${.9*Math.sin(p*Math.PI)}"/>`+
+        `<rect x="${ex}" y="0" width="30" height="1920" fill="#000" opacity="${.18*Math.sin(p*Math.PI)}" filter="url(#blur8)"/>`;}
+    else
     if(type==='whip'||type==='whipR'){const dir=type==='whip'?-1:1, blur=Math.sin(p*Math.PI)>.35;
       html+=`<g transform="translate(${dir*1080*q},0)">${sceneSVG(a,t,blur)}</g><g transform="translate(${-dir*1080*(1-q)},0)">${sceneSVG(b,t,blur)}</g>`;}
     else if(type==='zoom'){
@@ -268,4 +311,6 @@ window.setFrame=(t)=>{
   ['e1','e2','e3'].forEach((id,j)=>{const q=eb((t-SND.sig_hit-.1-j*.3)/.5),el=document.getElementById(id);el.style.opacity=cl((t-SND.sig_hit-.1-j*.3)/.2);el.style.transform=`translateY(${(1-q)*24}px)`});
   if(e>0)cap.innerHTML='';
 };
-</script></body></html>
+</script>
+<script src="lib_cast.js"></script><script src="lib_props.js"></script>
+</body></html>

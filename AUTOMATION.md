@@ -4,13 +4,15 @@
    `.sh` scripts with Git Bash) — clone `sevdeuser-cpu/softly-rising` there if missing; `git pull`; run `./setup.sh` if `models/`
    or `node_modules/` is missing. On Windows use `python` (there is no `python3`) and set `PYTHONUTF8=1`.
 2. Read `BRIEF.md` (all decisions are final unless the user changed them in chat) and `content/published.json`.
-3. Choose **2 topics** from `content/backlog.md`, following the pillar ratio (40/25/20/15) based on what was published
+3. Choose **2 topics** from `content/backlog.md`, following the pillar ratio in BRIEF.md (6 pillars) based on what was published
    recently; never repeat a published topic; the two videos must be from **different pillars**.
    Sky-calendar topics: verify dates/signs with `python3 tools/sky_events.py 75` and only cover events still ahead.
 4. For each video: create `videos/<NNN_slug>/script.json` (English, gender-neutral "you", hook lines, keys, items with
    title/glyph/sub), whisper voice `af_nicole:0.7,af_heart:0.3`, speed ~1.1; total ≤ 58 s (check build_voice output; trim text if longer).
-   Write a NEW scene library `engine/scenes_<slug>.js` (reuse `woman`, `man`, `planet`, `emblem`-style helpers, heart/star;
-   each item gets its own acted mini-scene — no copy-paste scenes from earlier videos).
+   Write a NEW scene library `engine/scenes_<slug>.js` (reuse `woman`, `man`, `person` (cast), `cat`, `PROP.*`, `emblem`-style
+   helpers, heart/star; each item gets its own acted mini-scene — no copy-paste scenes from earlier videos).
+   Set `"look"` in script.json from BRIEF's topic → set/palette/motion table; check the last video's look in its script.json
+   and never repeat its palette, set or motion. Use at least one supporting cast member besides the girl.
 5. `./make_video.sh <id> scenes_<slug>.js <cover_t> '<cover lines>'` (on the Windows PC a 50 s video renders in ~25 min:
    run `sound/build_voice.py` + `sound/design.py` first, then `render_batch.ps1` as a detached process, and don't render
    stills while it runs); then extract 6–8 stills and LOOK at them

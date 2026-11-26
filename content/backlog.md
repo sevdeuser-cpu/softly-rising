@@ -13,6 +13,24 @@
 - P4 · Ophiuchus, the 13th sign: real constellation, not a zodiac sign (precession), comment magnet
 - P4 · The longest night: how ancient people welcomed the winter solstice (post Dec 18–19, pairs with the solstice video)
 
+## Pillar 5 — Personal growth (20%) · astrology-framed or universal, no health/money promises
+- ★ The habit each sign should leave in 2026
+- ★ What your sign needs to stop apologizing for
+- How each sign can protect their energy (boundaries)
+- The quiet confidence of each sign
+- 5 signs you're outgrowing your old life
+- What each sign is learning right now (the lesson of the year)
+- Write this tonight: 3 questions to close the year (journaling prompt)
+
+## Pillar 6 — Spiritual (20%) · rituals as reflection/intention, traditions told as traditions
+- ★ A new moon ritual in 60 seconds (paper, candle, one intention): pair with Dec 9 New Moon
+- ★ Signs the universe is telling you to slow down
+- What each sign should manifest for 2027
+- Crystal for each zodiac sign and what it traditionally means
+- Your intuition is talking: 5 quiet signals
+- The tarot card for each sign (Major Arcana)
+- Full moon release: what to write and let go (pair with Dec 24 Cold Moon)
+
 ## Pillar 1 — Zodiac & relationships (40%) · 12-sign list, "01/12" counter, one acted mini-scene per sign
 - What each sign does when they're secretly hurt
 - The text each sign sends at 2 AM

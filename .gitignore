@@ -10,3 +10,5 @@ out/*.mp4
 out/*.zip
 out/voice_tests/
 /*.zip
+videos/*/tts_cache/
+videos/_demo/
