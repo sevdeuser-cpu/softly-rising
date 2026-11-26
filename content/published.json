@@ -6,5 +6,6 @@
  {"id":"005_zodiac_miss_you","pillar":1,"title":"How Each Zodiac Sign Says I Miss You (Without Saying It)","date":"2026-11-26"},
  {"id":"006_birth_moon_phase","pillar":2,"title":"Which Moon Phase Were You Born Under?","date":"2026-11-26"},
  {"id":"007_new_moon_ritual","pillar":6,"title":"A New Moon Ritual in 60 Seconds","date":"2026-11-26","publish_on":"2026-12-06","look":"moonlit/room/italic/dreamy"},
- {"id":"008_habit_to_leave","pillar":5,"title":"The Habit Each Zodiac Sign Should Leave in 2026","date":"2026-11-26","look":"dawn/sea/clean/snappy"}
+ {"id":"008_habit_to_leave","pillar":5,"title":"The Habit Each Zodiac Sign Should Leave in 2026","date":"2026-11-26","look":"dawn/sea/clean/snappy"},
+ {"id":"009_tale_borrowed_moon","pillar":6,"format":"story","title":"The Girl Who Borrowed the Moon (a zodiac fairytale)","date":"2026-11-26","look":"rising/balcony+room+rooftop+sea/fraunces/storybook"}
 ]

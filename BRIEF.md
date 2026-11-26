@@ -32,6 +32,18 @@ Referans: @astrohanetr (format ilhamı; içerik kopyalanmaz). İçerik ayakları
 6. **Spiritüel** (%20) — ay ritüelleri, niyet/manifest, sezgi, enerji, tarot/kristal anlamları (gelenek olarak anlatılır)
 Spiritüel/gelişim sınırı: sağlık/tedavi iddiası yok ("kristal iyileştirir" denmez), para vaadi yok; ritüel = yansıma ve niyet.
 
+## Format çeşitliliği (karar 2026-11-26) — her Short liste değil; hikâye anlatılır
+- Kullanıcı: "Shorts hep aynı tarzda, bir hikâye anlatılsın; burçlar + spiritüel yaşam, hep aynı tarz olmasın."
+- Formatlar (döner; her 3 Short'tan en az 1'i hikâye):
+  1. **Star Tales** — özgün mini masal (başı/ortası/sonu, sonda bir burca veya spiritüel derse bağlanır). Sayaç/madalyon yok,
+     her sahnenin kendi mekânı (`"set"`) ve kamera planı (`"cam": {"from":[ölçek,x,y],"to":[…]}`), `"gap": 0.45` ile nefesli anlatım,
+     `motion: storybook`. Örnek: 009 "The Girl Who Borrowed the Moon".
+  2. **POV hikâye** — "POV: you're a Scorpio and…" ikinci tekil şahıs, tek karakterin bir günü/anı.
+  3. **Burçlar tek hikâyede** — 12 burç aynı olayda (aynı partide, aynı yolculukta) karakter olarak.
+  4. **Mektup** — "a letter from the moon / from your future self" kâğıt üstünde el yazısı.
+  5. **Liste** — mevcut "01/12" formatı (artık sadece biri).
+  6. **Mit anlatımı** — gerçek takımyıldız mitleri storybook hareketiyle.
+
 ## Görsel çeşitlilik (karar 2026-11-26) — her video bir öncekinden farklı görünür
 - Sabit imza: kız (ana karakter), altın Cinzel başlık, SR kapanış + imza ses. Diğer her şey döner.
 - `script.json` → `"look": {"palette","set","caption","motion"}`:
@@ -58,6 +70,8 @@ Kaçınılacaklar: felaket/siyaset tahmini, para/sağlık vaadi, şablon tekrar 
 - Stil: **anime cel-shading** (gölge/ışık/kontur ışığı), 16:9, aynı "rising hour" paleti ve aynı kız (sarı dalgalı saç,
   şeftali kurdele, şampanya elbise). Shorts düz vektör kalır. Test: `engine/style_tests/anime.html`.
 - Kız üç görünüşle kullanılır: arkadan, profil ve önden anime yüz (karar 2026-11-26, taslak `engine/style_tests/anime_faces.html`).
+  Önden yüz "sevimli/yumuşak" sürüm: yuvarlak yüz, kısa çene, büyük yumuşak gözler (3 parıltı), ince kaş, belirgin allık (`engine/anime/anime_lib.js`).
+- Uzun videoda da Shorts'taki yardımcı kadro (mira, nana, kai, ren, noor, kedi; anime hâlleri `engine/anime/cast_long.js`) ve her burca bir "2027 ritüeli".
 - Erkek karakter (mor gömlek, koyu saç) Shorts'taki gibi hikâye gerektiğinde eklenir: aşk, arkadaşlık, ortaklık anları
   (karar 2026-11-26, taslak `engine/style_tests/anime_man.html`). Video hem kadın hem erkek izleyiciye hitap eder.
 - Belirli bir anime/oyun karakterine veya sahnesine benzetilmez; karakter ve mekânlar bize ait.

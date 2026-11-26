@@ -1,0 +1,20 @@
+{
+ "title": "The Girl Who Borrowed the Moon (a zodiac fairytale)",
+ "format": "story",
+ "voice": "af_nicole:0.7,af_heart:0.3", "speed": 1.0, "gap": 0.45,
+ "look": {"palette": "rising", "set": "balcony", "caption": "fraunces", "motion": "storybook"},
+ "hook": ["THE GIRL WHO", "borrowed", "THE MOON"],
+ "keys": ["moon","alone","listened","beside","dark","child","sailor","go","light","inside","cancer","watches"],
+ "segments": [
+  {"id":"hook","set":"balcony","cam":{"from":[1,540,960],"to":[1.12,540,900]},"text":"Once, a girl asked the moon for one thing: to never feel alone again."},
+  {"id":"window","set":"room","cam":{"from":[1.55,420,1060],"to":[1.35,470,1000]},"text":"Every night, she whispered to it from her window. And every night, it listened."},
+  {"id":"descend","set":"balcony","cam":{"from":[1,540,960],"to":[1.25,560,1080]},"text":"Until one night, the moon came down, and sat beside her."},
+  {"id":"offer","set":"balcony","cam":{"from":[1.45,560,1120],"to":[1.55,560,1130]},"text":"I can stay, it said. But the sky will be dark for everyone else."},
+  {"id":"town","set":"rooftop","cam":{"from":[1.25,330,1000],"to":[1.75,760,940]},"text":"She looked out at the sleeping town, and saw a child, afraid of the dark."},
+  {"id":"sailor","set":"sea","cam":{"from":[1.1,540,1000],"to":[1.35,620,1060]},"text":"And far away, a sailor, lost at sea."},
+  {"id":"letgo","set":"balcony","cam":{"from":[1.75,520,1110],"to":[1.6,520,1060]},"text":"So she let it go."},
+  {"id":"rise","set":"balcony","cam":{"from":[1.4,540,1080],"to":[1,540,960]},"text":"The moon rose, and gave her something back: a little of its light, to keep inside."},
+  {"id":"cancer","set":"balcony","cam":{"from":[1,540,960],"to":[1.08,540,860]},"text":"They say she was the first Cancer. The sign the moon still watches over."},
+  {"id":"cta","set":"balcony","text":"Would your sign have let it go? Tell me in the comments."}
+ ]
+}

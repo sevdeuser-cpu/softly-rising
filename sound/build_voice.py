@@ -7,6 +7,7 @@ SR = 48000
 d = sys.argv[1]
 S = json.load(open(f"{d}/script.json"))
 LEAD, GAP, TAIL = 0.12, 0.22, 3.4          # tight pacing: short gaps between lines
+GAP = S.get("gap", GAP)   # stories breathe: longer pause between sentences
 pieces, t, tl = [np.zeros(int(LEAD * SR))], LEAD, []
 for seg in S["segments"]:
     a, sr = tts(seg["text"], S["voice"], S["speed"])

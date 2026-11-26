@@ -1,0 +1,720 @@
+{
+ "duration": 51.048,
+ "segments": [
+  {
+   "id": "hook",
+   "set": "balcony",
+   "cam": {
+    "from": [
+     1,
+     540,
+     960
+    ],
+    "to": [
+     1.12,
+     540,
+     900
+    ]
+   },
+   "text": "Once, a girl asked the moon for one thing: to never feel alone again.",
+   "start": 0.12,
+   "end": 4.9,
+   "words": [
+    {
+     "w": "Once,",
+     "t": 0.12
+    },
+    {
+     "w": "a",
+     "t": 0.614
+    },
+    {
+     "w": "girl",
+     "t": 0.779
+    },
+    {
+     "w": "asked",
+     "t": 1.109
+    },
+    {
+     "w": "the",
+     "t": 1.493
+    },
+    {
+     "w": "moon",
+     "t": 1.768
+    },
+    {
+     "w": "for",
+     "t": 2.098
+    },
+    {
+     "w": "one",
+     "t": 2.372
+    },
+    {
+     "w": "thing:",
+     "t": 2.647
+    },
+    {
+     "w": "to",
+     "t": 3.032
+    },
+    {
+     "w": "never",
+     "t": 3.252
+    },
+    {
+     "w": "feel",
+     "t": 3.636
+    },
+    {
+     "w": "alone",
+     "t": 3.966
+    },
+    {
+     "w": "again.",
+     "t": 4.35
+    }
+   ]
+  },
+  {
+   "id": "window",
+   "set": "room",
+   "cam": {
+    "from": [
+     1.55,
+     420,
+     1060
+    ],
+    "to": [
+     1.35,
+     470,
+     1000
+    ]
+   },
+   "text": "Every night, she whispered to it from her window. And every night, it listened.",
+   "start": 5.35,
+   "end": 10.69,
+   "words": [
+    {
+     "w": "Every",
+     "t": 5.35
+    },
+    {
+     "w": "night,",
+     "t": 5.716
+    },
+    {
+     "w": "she",
+     "t": 6.24
+    },
+    {
+     "w": "whispered",
+     "t": 6.501
+    },
+    {
+     "w": "to",
+     "t": 7.077
+    },
+    {
+     "w": "it",
+     "t": 7.287
+    },
+    {
+     "w": "from",
+     "t": 7.496
+    },
+    {
+     "w": "her",
+     "t": 7.81
+    },
+    {
+     "w": "window.",
+     "t": 8.072
+    },
+    {
+     "w": "And",
+     "t": 8.648
+    },
+    {
+     "w": "every",
+     "t": 8.91
+    },
+    {
+     "w": "night,",
+     "t": 9.276
+    },
+    {
+     "w": "it",
+     "t": 9.8
+    },
+    {
+     "w": "listened.",
+     "t": 10.009
+    }
+   ]
+  },
+  {
+   "id": "descend",
+   "set": "balcony",
+   "cam": {
+    "from": [
+     1,
+     540,
+     960
+    ],
+    "to": [
+     1.25,
+     560,
+     1080
+    ]
+   },
+   "text": "Until one night, the moon came down, and sat beside her.",
+   "start": 11.14,
+   "end": 14.964,
+   "words": [
+    {
+     "w": "Until",
+     "t": 11.14
+    },
+    {
+     "w": "one",
+     "t": 11.502
+    },
+    {
+     "w": "night,",
+     "t": 11.76
+    },
+    {
+     "w": "the",
+     "t": 12.277
+    },
+    {
+     "w": "moon",
+     "t": 12.535
+    },
+    {
+     "w": "came",
+     "t": 12.845
+    },
+    {
+     "w": "down,",
+     "t": 13.155
+    },
+    {
+     "w": "and",
+     "t": 13.62
+    },
+    {
+     "w": "sat",
+     "t": 13.879
+    },
+    {
+     "w": "beside",
+     "t": 14.137
+    },
+    {
+     "w": "her.",
+     "t": 14.55
+    }
+   ]
+  },
+  {
+   "id": "offer",
+   "set": "balcony",
+   "cam": {
+    "from": [
+     1.45,
+     560,
+     1120
+    ],
+    "to": [
+     1.55,
+     560,
+     1130
+    ]
+   },
+   "text": "I can stay, it said. But the sky will be dark for everyone else.",
+   "start": 15.414,
+   "end": 20.318,
+   "words": [
+    {
+     "w": "I",
+     "t": 15.414
+    },
+    {
+     "w": "can",
+     "t": 15.587
+    },
+    {
+     "w": "stay,",
+     "t": 15.875
+    },
+    {
+     "w": "it",
+     "t": 16.395
+    },
+    {
+     "w": "said.",
+     "t": 16.625
+    },
+    {
+     "w": "But",
+     "t": 17.145
+    },
+    {
+     "w": "the",
+     "t": 17.433
+    },
+    {
+     "w": "sky",
+     "t": 17.722
+    },
+    {
+     "w": "will",
+     "t": 18.01
+    },
+    {
+     "w": "be",
+     "t": 18.357
+    },
+    {
+     "w": "dark",
+     "t": 18.587
+    },
+    {
+     "w": "for",
+     "t": 18.934
+    },
+    {
+     "w": "everyone",
+     "t": 19.222
+    },
+    {
+     "w": "else.",
+     "t": 19.799
+    }
+   ]
+  },
+  {
+   "id": "town",
+   "set": "rooftop",
+   "cam": {
+    "from": [
+     1.25,
+     330,
+     1000
+    ],
+    "to": [
+     1.75,
+     760,
+     940
+    ]
+   },
+   "text": "She looked out at the sleeping town, and saw a child, afraid of the dark.",
+   "start": 20.768,
+   "end": 25.845,
+   "words": [
+    {
+     "w": "She",
+     "t": 20.768
+    },
+    {
+     "w": "looked",
+     "t": 21.036
+    },
+    {
+     "w": "out",
+     "t": 21.463
+    },
+    {
+     "w": "at",
+     "t": 21.73
+    },
+    {
+     "w": "the",
+     "t": 21.944
+    },
+    {
+     "w": "sleeping",
+     "t": 22.211
+    },
+    {
+     "w": "town,",
+     "t": 22.746
+    },
+    {
+     "w": "and",
+     "t": 23.227
+    },
+    {
+     "w": "saw",
+     "t": 23.494
+    },
+    {
+     "w": "a",
+     "t": 23.761
+    },
+    {
+     "w": "child,",
+     "t": 23.922
+    },
+    {
+     "w": "afraid",
+     "t": 24.456
+    },
+    {
+     "w": "of",
+     "t": 24.883
+    },
+    {
+     "w": "the",
+     "t": 25.097
+    },
+    {
+     "w": "dark.",
+     "t": 25.364
+    }
+   ]
+  },
+  {
+   "id": "sailor",
+   "set": "sea",
+   "cam": {
+    "from": [
+     1.1,
+     540,
+     1000
+    ],
+    "to": [
+     1.35,
+     620,
+     1060
+    ]
+   },
+   "text": "And far away, a sailor, lost at sea.",
+   "start": 26.295,
+   "end": 28.963,
+   "words": [
+    {
+     "w": "And",
+     "t": 26.295
+    },
+    {
+     "w": "far",
+     "t": 26.557
+    },
+    {
+     "w": "away,",
+     "t": 26.818
+    },
+    {
+     "w": "a",
+     "t": 27.289
+    },
+    {
+     "w": "sailor,",
+     "t": 27.446
+    },
+    {
+     "w": "lost",
+     "t": 28.021
+    },
+    {
+     "w": "at",
+     "t": 28.335
+    },
+    {
+     "w": "sea.",
+     "t": 28.544
+    }
+   ]
+  },
+  {
+   "id": "letgo",
+   "set": "balcony",
+   "cam": {
+    "from": [
+     1.75,
+     520,
+     1110
+    ],
+    "to": [
+     1.6,
+     520,
+     1060
+    ]
+   },
+   "text": "So she let it go.",
+   "start": 29.413,
+   "end": 30.55,
+   "words": [
+    {
+     "w": "So",
+     "t": 29.413
+    },
+    {
+     "w": "she",
+     "t": 29.595
+    },
+    {
+     "w": "let",
+     "t": 29.822
+    },
+    {
+     "w": "it",
+     "t": 30.05
+    },
+    {
+     "w": "go.",
+     "t": 30.232
+    }
+   ]
+  },
+  {
+   "id": "rise",
+   "set": "balcony",
+   "cam": {
+    "from": [
+     1.4,
+     540,
+     1080
+    ],
+    "to": [
+     1,
+     540,
+     960
+    ]
+   },
+   "text": "The moon rose, and gave her something back: a little of its light, to keep inside.",
+   "start": 31.0,
+   "end": 37.097,
+   "words": [
+    {
+     "w": "The",
+     "t": 31.0
+    },
+    {
+     "w": "moon",
+     "t": 31.294
+    },
+    {
+     "w": "rose,",
+     "t": 31.645
+    },
+    {
+     "w": "and",
+     "t": 32.173
+    },
+    {
+     "w": "gave",
+     "t": 32.466
+    },
+    {
+     "w": "her",
+     "t": 32.818
+    },
+    {
+     "w": "something",
+     "t": 33.111
+    },
+    {
+     "w": "back:",
+     "t": 33.755
+    },
+    {
+     "w": "a",
+     "t": 34.107
+    },
+    {
+     "w": "little",
+     "t": 34.283
+    },
+    {
+     "w": "of",
+     "t": 34.752
+    },
+    {
+     "w": "its",
+     "t": 34.986
+    },
+    {
+     "w": "light,",
+     "t": 35.279
+    },
+    {
+     "w": "to",
+     "t": 35.866
+    },
+    {
+     "w": "keep",
+     "t": 36.1
+    },
+    {
+     "w": "inside.",
+     "t": 36.452
+    }
+   ]
+  },
+  {
+   "id": "cancer",
+   "set": "balcony",
+   "cam": {
+    "from": [
+     1,
+     540,
+     960
+    ],
+    "to": [
+     1.08,
+     540,
+     860
+    ]
+   },
+   "text": "They say she was the first Cancer. The sign the moon still watches over.",
+   "start": 37.547,
+   "end": 43.222,
+   "words": [
+    {
+     "w": "They",
+     "t": 37.547
+    },
+    {
+     "w": "say",
+     "t": 37.921
+    },
+    {
+     "w": "she",
+     "t": 38.233
+    },
+    {
+     "w": "was",
+     "t": 38.545
+    },
+    {
+     "w": "the",
+     "t": 38.856
+    },
+    {
+     "w": "first",
+     "t": 39.168
+    },
+    {
+     "w": "Cancer.",
+     "t": 39.605
+    },
+    {
+     "w": "The",
+     "t": 40.291
+    },
+    {
+     "w": "sign",
+     "t": 40.603
+    },
+    {
+     "w": "the",
+     "t": 40.977
+    },
+    {
+     "w": "moon",
+     "t": 41.289
+    },
+    {
+     "w": "still",
+     "t": 41.663
+    },
+    {
+     "w": "watches",
+     "t": 42.1
+    },
+    {
+     "w": "over.",
+     "t": 42.661
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "set": "balcony",
+   "text": "Would your sign have let it go? Tell me in the comments.",
+   "start": 43.672,
+   "end": 47.198,
+   "words": [
+    {
+     "w": "Would",
+     "t": 43.672
+    },
+    {
+     "w": "your",
+     "t": 44.01
+    },
+    {
+     "w": "sign",
+     "t": 44.3
+    },
+    {
+     "w": "have",
+     "t": 44.59
+    },
+    {
+     "w": "let",
+     "t": 44.88
+    },
+    {
+     "w": "it",
+     "t": 45.121
+    },
+    {
+     "w": "go?",
+     "t": 45.315
+    },
+    {
+     "w": "Tell",
+     "t": 45.653
+    },
+    {
+     "w": "me",
+     "t": 45.943
+    },
+    {
+     "w": "in",
+     "t": 46.136
+    },
+    {
+     "w": "the",
+     "t": 46.329
+    },
+    {
+     "w": "comments.",
+     "t": 46.571
+    }
+   ]
+  }
+ ],
+ "hook": [
+  "THE GIRL WHO",
+  "borrowed",
+  "THE MOON"
+ ],
+ "keys": [
+  "moon",
+  "alone",
+  "listened",
+  "beside",
+  "dark",
+  "child",
+  "sailor",
+  "go",
+  "light",
+  "inside",
+  "cancer",
+  "watches"
+ ],
+ "look": {
+  "palette": "rising",
+  "set": "balcony",
+  "caption": "fraunces",
+  "motion": "storybook"
+ }
+}

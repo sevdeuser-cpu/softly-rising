@@ -13,6 +13,18 @@
 - P4 · Ophiuchus, the 13th sign: real constellation, not a zodiac sign (precession), comment magnet
 - P4 · The longest night: how ancient people welcomed the winter solstice (post Dec 18–19, pairs with the solstice video)
 
+## Story formats (rotate: at least 1 in 3 Shorts is a story) — see BRIEF "Format çeşitliliği"
+- Star Tales: Why Scorpio keeps one secret forever (a tale of a locked garden)
+- Star Tales: The girl who planted a star (Virgo, patience, a sprout that becomes a constellation)
+- Star Tales: The wind that wanted a home (Aquarius / freedom vs belonging)
+- Star Tales: The lion who was afraid of the dark (Leo, courage is quiet)
+- POV: you're a Pisces and you dream about someone the night before you meet them
+- POV: you're a Capricorn and you finally take a day off
+- The 12 signs at the same party: what each one does (one continuous scene)
+- A letter from the moon to the one who can't sleep
+- A letter from your future self (end of year)
+- Myth: Orion and the scorpion, the real story behind Scorpio (storybook)
+
 ## Pillar 5 — Personal growth (20%) · astrology-framed or universal, no health/money promises
 - ★ The habit each sign should leave in 2026
 - ★ What your sign needs to stop apologizing for
