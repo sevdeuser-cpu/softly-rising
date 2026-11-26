@@ -1,0 +1,561 @@
+{
+ "duration": 44.5,
+ "segments": [
+  {
+   "id": "hook",
+   "text": "The moon looked different on the night you were born.",
+   "start": 0.12,
+   "end": 2.945,
+   "words": [
+    {
+     "w": "The",
+     "t": 0.12
+    },
+    {
+     "w": "moon",
+     "t": 0.334
+    },
+    {
+     "w": "looked",
+     "t": 0.591
+    },
+    {
+     "w": "different",
+     "t": 0.933
+    },
+    {
+     "w": "on",
+     "t": 1.404
+    },
+    {
+     "w": "the",
+     "t": 1.575
+    },
+    {
+     "w": "night",
+     "t": 1.789
+    },
+    {
+     "w": "you",
+     "t": 2.089
+    },
+    {
+     "w": "were",
+     "t": 2.303
+    },
+    {
+     "w": "born.",
+     "t": 2.56
+    }
+   ]
+  },
+  {
+   "id": "how",
+   "text": "Search your birth date and moon phase. Then find yours.",
+   "start": 3.165,
+   "end": 7.281,
+   "words": [
+    {
+     "w": "Search",
+     "t": 3.165
+    },
+    {
+     "w": "your",
+     "t": 3.636
+    },
+    {
+     "w": "birth",
+     "t": 3.988
+    },
+    {
+     "w": "date",
+     "t": 4.4
+    },
+    {
+     "w": "and",
+     "t": 4.753
+    },
+    {
+     "w": "moon",
+     "t": 5.047
+    },
+    {
+     "w": "phase.",
+     "t": 5.399
+    },
+    {
+     "w": "Then",
+     "t": 5.987
+    },
+    {
+     "w": "find",
+     "t": 6.34
+    },
+    {
+     "w": "yours.",
+     "t": 6.693
+    }
+   ]
+  },
+  {
+   "id": "p0",
+   "title": "NEW MOON",
+   "glyph": "☾",
+   "sub": "the beginner",
+   "phase": 0,
+   "text": "New Moon: you begin what others never dare to.",
+   "start": 7.501,
+   "end": 10.491,
+   "words": [
+    {
+     "w": "New",
+     "t": 7.501
+    },
+    {
+     "w": "Moon:",
+     "t": 7.763
+    },
+    {
+     "w": "you",
+     "t": 8.078
+    },
+    {
+     "w": "begin",
+     "t": 8.34
+    },
+    {
+     "w": "what",
+     "t": 8.707
+    },
+    {
+     "w": "others",
+     "t": 9.022
+    },
+    {
+     "w": "never",
+     "t": 9.442
+    },
+    {
+     "w": "dare",
+     "t": 9.809
+    },
+    {
+     "w": "to.",
+     "t": 10.124
+    }
+   ]
+  },
+  {
+   "id": "p1",
+   "title": "WAXING CRESCENT",
+   "glyph": "☾",
+   "sub": "the believer",
+   "phase": 0.125,
+   "text": "Waxing Crescent: you keep hoping, even in the dark.",
+   "start": 10.711,
+   "end": 14.18,
+   "words": [
+    {
+     "w": "Waxing",
+     "t": 10.711
+    },
+    {
+     "w": "Crescent:",
+     "t": 11.145
+    },
+    {
+     "w": "you",
+     "t": 11.687
+    },
+    {
+     "w": "keep",
+     "t": 11.958
+    },
+    {
+     "w": "hoping,",
+     "t": 12.283
+    },
+    {
+     "w": "even",
+     "t": 12.879
+    },
+    {
+     "w": "in",
+     "t": 13.204
+    },
+    {
+     "w": "the",
+     "t": 13.421
+    },
+    {
+     "w": "dark.",
+     "t": 13.692
+    }
+   ]
+  },
+  {
+   "id": "p2",
+   "title": "FIRST QUARTER",
+   "glyph": "☾",
+   "sub": "the fighter",
+   "phase": 0.25,
+   "text": "First Quarter: you push through what stops everyone else.",
+   "start": 14.4,
+   "end": 18.05,
+   "words": [
+    {
+     "w": "First",
+     "t": 14.4
+    },
+    {
+     "w": "Quarter:",
+     "t": 14.776
+    },
+    {
+     "w": "you",
+     "t": 15.259
+    },
+    {
+     "w": "push",
+     "t": 15.527
+    },
+    {
+     "w": "through",
+     "t": 15.849
+    },
+    {
+     "w": "what",
+     "t": 16.333
+    },
+    {
+     "w": "stops",
+     "t": 16.655
+    },
+    {
+     "w": "everyone",
+     "t": 17.03
+    },
+    {
+     "w": "else.",
+     "t": 17.567
+    }
+   ]
+  },
+  {
+   "id": "p3",
+   "title": "WAXING GIBBOUS",
+   "glyph": "☾",
+   "sub": "the perfecter",
+   "phase": 0.375,
+   "text": "Waxing Gibbous: you polish everything until it shines.",
+   "start": 18.27,
+   "end": 21.896,
+   "words": [
+    {
+     "w": "Waxing",
+     "t": 18.27
+    },
+    {
+     "w": "Gibbous:",
+     "t": 18.723
+    },
+    {
+     "w": "you",
+     "t": 19.233
+    },
+    {
+     "w": "polish",
+     "t": 19.517
+    },
+    {
+     "w": "everything",
+     "t": 19.97
+    },
+    {
+     "w": "until",
+     "t": 20.65
+    },
+    {
+     "w": "it",
+     "t": 21.047
+    },
+    {
+     "w": "shines.",
+     "t": 21.273
+    }
+   ]
+  },
+  {
+   "id": "p4",
+   "title": "FULL MOON",
+   "glyph": "☾",
+   "sub": "the light",
+   "phase": 0.5,
+   "text": "Full Moon: people feel it when you walk in.",
+   "start": 22.116,
+   "end": 24.773,
+   "words": [
+    {
+     "w": "Full",
+     "t": 22.116
+    },
+    {
+     "w": "Moon:",
+     "t": 22.412
+    },
+    {
+     "w": "people",
+     "t": 22.707
+    },
+    {
+     "w": "feel",
+     "t": 23.1
+    },
+    {
+     "w": "it",
+     "t": 23.395
+    },
+    {
+     "w": "when",
+     "t": 23.592
+    },
+    {
+     "w": "you",
+     "t": 23.887
+    },
+    {
+     "w": "walk",
+     "t": 24.133
+    },
+    {
+     "w": "in.",
+     "t": 24.428
+    }
+   ]
+  },
+  {
+   "id": "p5",
+   "title": "WANING GIBBOUS",
+   "glyph": "☾",
+   "sub": "the teacher",
+   "phase": 0.625,
+   "text": "Waning Gibbous: you share everything you learn.",
+   "start": 24.993,
+   "end": 27.815,
+   "words": [
+    {
+     "w": "Waning",
+     "t": 24.993
+    },
+    {
+     "w": "Gibbous:",
+     "t": 25.396
+    },
+    {
+     "w": "you",
+     "t": 25.849
+    },
+    {
+     "w": "share",
+     "t": 26.101
+    },
+    {
+     "w": "everything",
+     "t": 26.454
+    },
+    {
+     "w": "you",
+     "t": 27.059
+    },
+    {
+     "w": "learn.",
+     "t": 27.311
+    }
+   ]
+  },
+  {
+   "id": "p6",
+   "title": "LAST QUARTER",
+   "glyph": "☾",
+   "sub": "the healer",
+   "phase": 0.75,
+   "text": "Last Quarter: you know exactly when to let go.",
+   "start": 28.035,
+   "end": 31.165,
+   "words": [
+    {
+     "w": "Last",
+     "t": 28.035
+    },
+    {
+     "w": "Quarter:",
+     "t": 28.364
+    },
+    {
+     "w": "you",
+     "t": 28.858
+    },
+    {
+     "w": "know",
+     "t": 29.133
+    },
+    {
+     "w": "exactly",
+     "t": 29.462
+    },
+    {
+     "w": "when",
+     "t": 29.957
+    },
+    {
+     "w": "to",
+     "t": 30.286
+    },
+    {
+     "w": "let",
+     "t": 30.506
+    },
+    {
+     "w": "go.",
+     "t": 30.78
+    }
+   ]
+  },
+  {
+   "id": "p7",
+   "title": "WANING CRESCENT",
+   "glyph": "☾",
+   "sub": "the mystic",
+   "phase": 0.875,
+   "text": "Waning Crescent: you feel things before they happen.",
+   "start": 31.385,
+   "end": 34.576,
+   "words": [
+    {
+     "w": "Waning",
+     "t": 31.385
+    },
+    {
+     "w": "Crescent:",
+     "t": 31.796
+    },
+    {
+     "w": "you",
+     "t": 32.311
+    },
+    {
+     "w": "feel",
+     "t": 32.569
+    },
+    {
+     "w": "things",
+     "t": 32.877
+    },
+    {
+     "w": "before",
+     "t": 33.289
+    },
+    {
+     "w": "they",
+     "t": 33.701
+    },
+    {
+     "w": "happen.",
+     "t": 34.01
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "text": "Which moon were you born under? Comment it, and send this to someone born under yours.",
+   "start": 34.796,
+   "end": 40.88,
+   "words": [
+    {
+     "w": "Which",
+     "t": 34.796
+    },
+    {
+     "w": "moon",
+     "t": 35.187
+    },
+    {
+     "w": "were",
+     "t": 35.522
+    },
+    {
+     "w": "you",
+     "t": 35.857
+    },
+    {
+     "w": "born",
+     "t": 36.136
+    },
+    {
+     "w": "under?",
+     "t": 36.47
+    },
+    {
+     "w": "Comment",
+     "t": 37.029
+    },
+    {
+     "w": "it,",
+     "t": 37.531
+    },
+    {
+     "w": "and",
+     "t": 37.922
+    },
+    {
+     "w": "send",
+     "t": 38.201
+    },
+    {
+     "w": "this",
+     "t": 38.536
+    },
+    {
+     "w": "to",
+     "t": 38.87
+    },
+    {
+     "w": "someone",
+     "t": 39.094
+    },
+    {
+     "w": "born",
+     "t": 39.596
+    },
+    {
+     "w": "under",
+     "t": 39.931
+    },
+    {
+     "w": "yours.",
+     "t": 40.322
+    }
+   ]
+  }
+ ],
+ "hook": [
+  "THE MOON",
+  "on the night of",
+  "YOUR BIRTH"
+ ],
+ "keys": [
+  "moon",
+  "phase",
+  "born",
+  "begin",
+  "hoping",
+  "push",
+  "shine",
+  "feel",
+  "share",
+  "go",
+  "before",
+  "new",
+  "full"
+ ]
+}

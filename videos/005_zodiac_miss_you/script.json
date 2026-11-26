@@ -1,0 +1,22 @@
+{
+ "title": "How Each Zodiac Sign Says I Miss You (Without Saying It)",
+ "voice": "af_nicole:0.7,af_heart:0.3", "speed": 1.12,
+ "hook": ["EVERY SIGN", "says I miss you", "IN SILENCE"],
+ "keys": ["door","food","memes","rereads","photo","tea","song","online","ticket","weekend","moon","dreams","miss","aries","taurus","gemini","cancer","leo","virgo","libra","scorpio","sagittarius","capricorn","aquarius","pisces"],
+ "segments": [
+  {"id":"hook","text":"Every zodiac sign says I miss you, without ever saying it."},
+  {"id":"aries","title":"ARIES","glyph":"♈","sub":"fire · mars","text":"Aries shows up at your door. No warning."},
+  {"id":"taurus","title":"TAURUS","glyph":"♉","sub":"earth · venus","text":"Taurus sends you a photo of the food you love."},
+  {"id":"gemini","title":"GEMINI","glyph":"♊","sub":"air · mercury","text":"Gemini sends you twenty memes in a row."},
+  {"id":"cancer","title":"CANCER","glyph":"♋","sub":"water · moon","text":"Cancer rereads your old messages at night."},
+  {"id":"leo","title":"LEO","glyph":"♌","sub":"fire · sun","text":"Leo posts a photo of you two. No caption."},
+  {"id":"virgo","title":"VIRGO","glyph":"♍","sub":"earth · mercury","text":"Virgo still remembers how you take your tea."},
+  {"id":"libra","title":"LIBRA","glyph":"♎","sub":"air · venus","text":"Libra plays your song, on repeat."},
+  {"id":"scorpio","title":"SCORPIO","glyph":"♏","sub":"water · pluto","text":"Scorpio checks if you're online, and waits."},
+  {"id":"sagittarius","title":"SAGITTARIUS","glyph":"♐","sub":"fire · jupiter","text":"Sagittarius sends you a ticket. Just come."},
+  {"id":"capricorn","title":"CAPRICORN","glyph":"♑","sub":"earth · saturn","text":"Capricorn clears a whole weekend for you."},
+  {"id":"aquarius","title":"AQUARIUS","glyph":"♒","sub":"air · uranus","text":"Aquarius texts you at three AM: look at the moon."},
+  {"id":"pisces","title":"PISCES","glyph":"♓","sub":"water · neptune","text":"Pisces dreams about you, and tells you in the morning."},
+  {"id":"cta","text":"Which one misses like you? Comment your sign, and send this to the one you miss."}
+ ]
+}

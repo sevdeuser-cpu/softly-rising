@@ -1,0 +1,681 @@
+{
+ "duration": 50.33,
+ "segments": [
+  {
+   "id": "hook",
+   "text": "Every zodiac sign says I miss you, without ever saying it.",
+   "start": 0.12,
+   "end": 3.993,
+   "words": [
+    {
+     "w": "Every",
+     "t": 0.12
+    },
+    {
+     "w": "zodiac",
+     "t": 0.486
+    },
+    {
+     "w": "sign",
+     "t": 0.905
+    },
+    {
+     "w": "says",
+     "t": 1.219
+    },
+    {
+     "w": "I",
+     "t": 1.533
+    },
+    {
+     "w": "miss",
+     "t": 1.69
+    },
+    {
+     "w": "you,",
+     "t": 2.004
+    },
+    {
+     "w": "without",
+     "t": 2.423
+    },
+    {
+     "w": "ever",
+     "t": 2.894
+    },
+    {
+     "w": "saying",
+     "t": 3.208
+    },
+    {
+     "w": "it.",
+     "t": 3.627
+    }
+   ]
+  },
+  {
+   "id": "aries",
+   "title": "ARIES",
+   "glyph": "♈",
+   "sub": "fire · mars",
+   "text": "Aries shows up at your door. No warning.",
+   "start": 4.213,
+   "end": 7.118,
+   "words": [
+    {
+     "w": "Aries",
+     "t": 4.213
+    },
+    {
+     "w": "shows",
+     "t": 4.597
+    },
+    {
+     "w": "up",
+     "t": 4.98
+    },
+    {
+     "w": "at",
+     "t": 5.2
+    },
+    {
+     "w": "your",
+     "t": 5.419
+    },
+    {
+     "w": "door.",
+     "t": 5.748
+    },
+    {
+     "w": "No",
+     "t": 6.241
+    },
+    {
+     "w": "warning.",
+     "t": 6.46
+    }
+   ]
+  },
+  {
+   "id": "taurus",
+   "title": "TAURUS",
+   "glyph": "♉",
+   "sub": "earth · venus",
+   "text": "Taurus sends you a photo of the food you love.",
+   "start": 7.338,
+   "end": 10.469,
+   "words": [
+    {
+     "w": "Taurus",
+     "t": 7.338
+    },
+    {
+     "w": "sends",
+     "t": 7.763
+    },
+    {
+     "w": "you",
+     "t": 8.134
+    },
+    {
+     "w": "a",
+     "t": 8.399
+    },
+    {
+     "w": "photo",
+     "t": 8.558
+    },
+    {
+     "w": "of",
+     "t": 8.93
+    },
+    {
+     "w": "the",
+     "t": 9.142
+    },
+    {
+     "w": "food",
+     "t": 9.407
+    },
+    {
+     "w": "you",
+     "t": 9.726
+    },
+    {
+     "w": "love.",
+     "t": 9.991
+    }
+   ]
+  },
+  {
+   "id": "gemini",
+   "title": "GEMINI",
+   "glyph": "♊",
+   "sub": "air · mercury",
+   "text": "Gemini sends you twenty memes in a row.",
+   "start": 10.689,
+   "end": 13.395,
+   "words": [
+    {
+     "w": "Gemini",
+     "t": 10.689
+    },
+    {
+     "w": "sends",
+     "t": 11.122
+    },
+    {
+     "w": "you",
+     "t": 11.501
+    },
+    {
+     "w": "twenty",
+     "t": 11.771
+    },
+    {
+     "w": "memes",
+     "t": 12.204
+    },
+    {
+     "w": "in",
+     "t": 12.583
+    },
+    {
+     "w": "a",
+     "t": 12.8
+    },
+    {
+     "w": "row.",
+     "t": 12.962
+    }
+   ]
+  },
+  {
+   "id": "cancer",
+   "title": "CANCER",
+   "glyph": "♋",
+   "sub": "water · moon",
+   "text": "Cancer rereads your old messages at night.",
+   "start": 13.615,
+   "end": 16.392,
+   "words": [
+    {
+     "w": "Cancer",
+     "t": 13.615
+    },
+    {
+     "w": "rereads",
+     "t": 14.042
+    },
+    {
+     "w": "your",
+     "t": 14.523
+    },
+    {
+     "w": "old",
+     "t": 14.843
+    },
+    {
+     "w": "messages",
+     "t": 15.11
+    },
+    {
+     "w": "at",
+     "t": 15.644
+    },
+    {
+     "w": "night.",
+     "t": 15.858
+    }
+   ]
+  },
+  {
+   "id": "leo",
+   "title": "LEO",
+   "glyph": "♌",
+   "sub": "fire · sun",
+   "text": "Leo posts a photo of you two. No caption.",
+   "start": 16.612,
+   "end": 19.779,
+   "words": [
+    {
+     "w": "Leo",
+     "t": 16.612
+    },
+    {
+     "w": "posts",
+     "t": 16.9
+    },
+    {
+     "w": "a",
+     "t": 17.303
+    },
+    {
+     "w": "photo",
+     "t": 17.476
+    },
+    {
+     "w": "of",
+     "t": 17.879
+    },
+    {
+     "w": "you",
+     "t": 18.109
+    },
+    {
+     "w": "two.",
+     "t": 18.397
+    },
+    {
+     "w": "No",
+     "t": 18.858
+    },
+    {
+     "w": "caption.",
+     "t": 19.088
+    }
+   ]
+  },
+  {
+   "id": "virgo",
+   "title": "VIRGO",
+   "glyph": "♍",
+   "sub": "earth · mercury",
+   "text": "Virgo still remembers how you take your tea.",
+   "start": 19.999,
+   "end": 22.725,
+   "words": [
+    {
+     "w": "Virgo",
+     "t": 19.999
+    },
+    {
+     "w": "still",
+     "t": 20.346
+    },
+    {
+     "w": "remembers",
+     "t": 20.693
+    },
+    {
+     "w": "how",
+     "t": 21.238
+    },
+    {
+     "w": "you",
+     "t": 21.486
+    },
+    {
+     "w": "take",
+     "t": 21.734
+    },
+    {
+     "w": "your",
+     "t": 22.031
+    },
+    {
+     "w": "tea.",
+     "t": 22.329
+    }
+   ]
+  },
+  {
+   "id": "libra",
+   "title": "LIBRA",
+   "glyph": "♎",
+   "sub": "air · venus",
+   "text": "Libra plays your song, on repeat.",
+   "start": 22.945,
+   "end": 25.15,
+   "words": [
+    {
+     "w": "Libra",
+     "t": 22.945
+    },
+    {
+     "w": "plays",
+     "t": 23.296
+    },
+    {
+     "w": "your",
+     "t": 23.646
+    },
+    {
+     "w": "song,",
+     "t": 23.947
+    },
+    {
+     "w": "on",
+     "t": 24.398
+    },
+    {
+     "w": "repeat.",
+     "t": 24.598
+    }
+   ]
+  },
+  {
+   "id": "scorpio",
+   "title": "SCORPIO",
+   "glyph": "♏",
+   "sub": "water · pluto",
+   "text": "Scorpio checks if you're online, and waits.",
+   "start": 25.37,
+   "end": 28.231,
+   "words": [
+    {
+     "w": "Scorpio",
+     "t": 25.37
+    },
+    {
+     "w": "checks",
+     "t": 25.838
+    },
+    {
+     "w": "if",
+     "t": 26.254
+    },
+    {
+     "w": "you're",
+     "t": 26.462
+    },
+    {
+     "w": "online,",
+     "t": 26.878
+    },
+    {
+     "w": "and",
+     "t": 27.451
+    },
+    {
+     "w": "waits.",
+     "t": 27.711
+    }
+   ]
+  },
+  {
+   "id": "sagittarius",
+   "title": "SAGITTARIUS",
+   "glyph": "♐",
+   "sub": "fire · jupiter",
+   "text": "Sagittarius sends you a ticket. Just come.",
+   "start": 28.451,
+   "end": 31.45,
+   "words": [
+    {
+     "w": "Sagittarius",
+     "t": 28.451
+    },
+    {
+     "w": "sends",
+     "t": 29.173
+    },
+    {
+     "w": "you",
+     "t": 29.562
+    },
+    {
+     "w": "a",
+     "t": 29.84
+    },
+    {
+     "w": "ticket.",
+     "t": 30.006
+    },
+    {
+     "w": "Just",
+     "t": 30.617
+    },
+    {
+     "w": "come.",
+     "t": 30.95
+    }
+   ]
+  },
+  {
+   "id": "capricorn",
+   "title": "CAPRICORN",
+   "glyph": "♑",
+   "sub": "earth · saturn",
+   "text": "Capricorn clears a whole weekend for you.",
+   "start": 31.67,
+   "end": 34.019,
+   "words": [
+    {
+     "w": "Capricorn",
+     "t": 31.67
+    },
+    {
+     "w": "clears",
+     "t": 32.177
+    },
+    {
+     "w": "a",
+     "t": 32.545
+    },
+    {
+     "w": "whole",
+     "t": 32.683
+    },
+    {
+     "w": "weekend",
+     "t": 33.006
+    },
+    {
+     "w": "for",
+     "t": 33.42
+    },
+    {
+     "w": "you.",
+     "t": 33.651
+    }
+   ]
+  },
+  {
+   "id": "aquarius",
+   "title": "AQUARIUS",
+   "glyph": "♒",
+   "sub": "air · uranus",
+   "text": "Aquarius texts you at three AM: look at the moon.",
+   "start": 34.239,
+   "end": 37.954,
+   "words": [
+    {
+     "w": "Aquarius",
+     "t": 34.239
+    },
+    {
+     "w": "texts",
+     "t": 34.848
+    },
+    {
+     "w": "you",
+     "t": 35.274
+    },
+    {
+     "w": "at",
+     "t": 35.579
+    },
+    {
+     "w": "three",
+     "t": 35.822
+    },
+    {
+     "w": "AM:",
+     "t": 36.249
+    },
+    {
+     "w": "look",
+     "t": 36.492
+    },
+    {
+     "w": "at",
+     "t": 36.858
+    },
+    {
+     "w": "the",
+     "t": 37.101
+    },
+    {
+     "w": "moon.",
+     "t": 37.406
+    }
+   ]
+  },
+  {
+   "id": "pisces",
+   "title": "PISCES",
+   "glyph": "♓",
+   "sub": "water · neptune",
+   "text": "Pisces dreams about you, and tells you in the morning.",
+   "start": 38.174,
+   "end": 41.406,
+   "words": [
+    {
+     "w": "Pisces",
+     "t": 38.174
+    },
+    {
+     "w": "dreams",
+     "t": 38.549
+    },
+    {
+     "w": "about",
+     "t": 38.923
+    },
+    {
+     "w": "you,",
+     "t": 39.251
+    },
+    {
+     "w": "and",
+     "t": 39.626
+    },
+    {
+     "w": "tells",
+     "t": 39.86
+    },
+    {
+     "w": "you",
+     "t": 40.188
+    },
+    {
+     "w": "in",
+     "t": 40.422
+    },
+    {
+     "w": "the",
+     "t": 40.61
+    },
+    {
+     "w": "morning.",
+     "t": 40.844
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "text": "Which one misses like you? Comment your sign, and send this to the one you miss.",
+   "start": 41.626,
+   "end": 46.71,
+   "words": [
+    {
+     "w": "Which",
+     "t": 41.626
+    },
+    {
+     "w": "one",
+     "t": 41.971
+    },
+    {
+     "w": "misses",
+     "t": 42.218
+    },
+    {
+     "w": "like",
+     "t": 42.613
+    },
+    {
+     "w": "you?",
+     "t": 42.909
+    },
+    {
+     "w": "Comment",
+     "t": 43.304
+    },
+    {
+     "w": "your",
+     "t": 43.748
+    },
+    {
+     "w": "sign,",
+     "t": 44.044
+    },
+    {
+     "w": "and",
+     "t": 44.489
+    },
+    {
+     "w": "send",
+     "t": 44.735
+    },
+    {
+     "w": "this",
+     "t": 45.031
+    },
+    {
+     "w": "to",
+     "t": 45.328
+    },
+    {
+     "w": "the",
+     "t": 45.525
+    },
+    {
+     "w": "one",
+     "t": 45.772
+    },
+    {
+     "w": "you",
+     "t": 46.019
+    },
+    {
+     "w": "miss.",
+     "t": 46.265
+    }
+   ]
+  }
+ ],
+ "hook": [
+  "EVERY SIGN",
+  "says I miss you",
+  "IN SILENCE"
+ ],
+ "keys": [
+  "door",
+  "food",
+  "memes",
+  "rereads",
+  "photo",
+  "tea",
+  "song",
+  "online",
+  "ticket",
+  "weekend",
+  "moon",
+  "dreams",
+  "miss",
+  "aries",
+  "taurus",
+  "gemini",
+  "cancer",
+  "leo",
+  "virgo",
+  "libra",
+  "scorpio",
+  "sagittarius",
+  "capricorn",
+  "aquarius",
+  "pisces"
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "title": "Which Moon Phase Were You Born Under?",
+ "voice": "af_nicole:0.7,af_heart:0.3", "speed": 1.1,
+ "hook": ["THE MOON", "on the night of", "YOUR BIRTH"],
+ "keys": ["moon","phase","born","begin","hoping","push","shine","feel","share","go","before","new","full"],
+ "segments": [
+  {"id":"hook","text":"The moon looked different on the night you were born."},
+  {"id":"how","text":"Search your birth date and moon phase. Then find yours."},
+  {"id":"p0","title":"NEW MOON","glyph":"☾","sub":"the beginner","phase":0,"text":"New Moon: you begin what others never dare to."},
+  {"id":"p1","title":"WAXING CRESCENT","glyph":"☾","sub":"the believer","phase":0.125,"text":"Waxing Crescent: you keep hoping, even in the dark."},
+  {"id":"p2","title":"FIRST QUARTER","glyph":"☾","sub":"the fighter","phase":0.25,"text":"First Quarter: you push through what stops everyone else."},
+  {"id":"p3","title":"WAXING GIBBOUS","glyph":"☾","sub":"the perfecter","phase":0.375,"text":"Waxing Gibbous: you polish everything until it shines."},
+  {"id":"p4","title":"FULL MOON","glyph":"☾","sub":"the light","phase":0.5,"text":"Full Moon: people feel it when you walk in."},
+  {"id":"p5","title":"WANING GIBBOUS","glyph":"☾","sub":"the teacher","phase":0.625,"text":"Waning Gibbous: you share everything you learn."},
+  {"id":"p6","title":"LAST QUARTER","glyph":"☾","sub":"the healer","phase":0.75,"text":"Last Quarter: you know exactly when to let go."},
+  {"id":"p7","title":"WANING CRESCENT","glyph":"☾","sub":"the mystic","phase":0.875,"text":"Waning Crescent: you feel things before they happen."},
+  {"id":"cta","text":"Which moon were you born under? Comment it, and send this to someone born under yours."}
+ ]
+}
