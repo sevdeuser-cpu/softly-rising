@@ -13,11 +13,9 @@
    helpers, heart/star; each item gets its own acted mini-scene — no copy-paste scenes from earlier videos).
    FIRST read BRIEF "EN SON KARARLAR": original 001–006 look, SOFT crossfade transitions (classic = soft), girl + man only,
    one story per topic (not sign-by-sign lists), script approved by the user first; talk to the user in Turkish only.
-   do not use pro/dreamy/snappy/storybook transitions unless the user asks.
-   Pick a FORMAT too (BRIEF "Format çeşitliliği", on hold until the user confirms): at least 1 of every 3 Shorts is a story (Star Tales / POV / letter / myth),
-   never two lists in a row. Stories: no titles/counter, per-segment `"set"` + `"cam"`, `"gap": 0.45`, `"format": "story"`.
-   Set `"look"` in script.json from BRIEF's topic → set/palette/motion table; check the last video's look in its script.json
-   and never repeat its palette, set or motion. Use at least one supporting cast member besides the girl.
+   Keep `"look": {"palette":"rising","set":"mountains","caption":"pop","motion":"classic"}` unless the user asks otherwise;
+   no pro/dreamy/snappy/storybook transitions, no extra cast besides the girl and the man. Each video gets its own
+   topic-specific illustrated scenes (see 010/013), and a few sample frames go to the user before the full render.
 5. `./make_video.sh <id> scenes_<slug>.js <cover_t> '<cover lines>'` (on the Windows PC a 50 s video renders in ~25 min:
    run `sound/build_voice.py` + `sound/design.py` first, then `render_batch.ps1` as a detached process, and don't render
    stills while it runs); then extract 6–8 stills and LOOK at them
