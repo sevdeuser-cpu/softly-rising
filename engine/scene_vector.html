@@ -149,10 +149,11 @@ SETS.forest=function(t){ // twilight forest: layered pines and round trees, ligh
 let CUR_SET=null;   // story mode: a segment may set its own location ("set" in script.json)
 function mountains(t){return (SETS[CUR_SET||LOOK.set]||SETS.mountains)(t)}
 // motion styles: which transitions rotate, and how the camera breathes
-const MOTIONS={classic:['whip','zoom','iris','whipR','zoom','iris','whip','zoom','iris'],   // the original 001–006 transitions = default (user's choice 2026-11-26)
+const MOTIONS={classic:['soft'],   // user 2026-11-27: transitions must be soft → gentle crossfade by default
+  legacy:['whip','zoom','iris','whipR','zoom','iris','whip','zoom','iris'],   // the original 001–006 transitions = default (user's choice 2026-11-26)
   dreamy:['dissolve','dissolve','iris','dissolve'],snappy:['slideUp','flip','slideL','flip','slideUp'],storybook:['page','page','page'],
   pro:['shapes','push','bloom','stardust','rings','ink'],demo:['shapes','push','bloom','stardust','rings','ink','pushV']};   // experimental, opt-in only
-const TW=.3;   // half-length of a transition window (s)
+const TW=.35;   // half-length of a transition window (s)
 function setMountains(t){
   const dx=Math.sin(t*.05)*12;
   const ridge=(y,amp,seed,col,ofs)=>{let d=`M${-40+ofs},2400 L${-40+ofs},${y}`;for(let x=-40;x<=1120;x+=60){d+=` L${x+ofs},${y-amp*(.5+.5*Math.sin(x*.011+seed)+.35*Math.sin(x*.027+seed*2))+Math.sin(x*.23+seed)*3}`}return `<path d="${d} L${1120+ofs},2400Z" fill="${col}" filter="url(#ppr)"/>`};
@@ -261,7 +262,10 @@ window.setFrame=(t)=>{
   else if(nextCut!=null && dtN>-TW){a=k;b=k+1;p=(dtN+TW)/(2*TW);type=TR[k%TR.length]}
   if(type){
     const q=eio(p);
-    if(window.TRX&&TRX[type]) html+=TRX[type](a,b,p,t);
+    if(type==='soft'){ // gentle crossfade: the old scene fades out, the new one fades in, with a barely-there settle
+      const f=p*p*(3-2*p);
+      html+=sceneSVG(a,t)+`<g opacity="${f}" transform="translate(540 960) scale(${1.02-.02*f}) translate(-540 -960)">${sky(t)}${sceneSVG(b,t)}</g>`;}   // old scene stays opaque underneath: no washed-out middle frame
+    else if(window.TRX&&TRX[type]) html+=TRX[type](a,b,p,t);
     else if(type==='dissolve'){ // soft crossfade through a warm light leak
       html+=`<g transform="translate(540 820) scale(${1+.04*q}) translate(-540 -820)">${sceneSVG(a,t)}</g><g opacity="${q}" transform="translate(540 820) scale(${1.04-.04*q}) translate(-540 -820)">${sceneSVG(b,t)}</g>`+
         `<rect width="1080" height="1920" fill="url(#leak)" opacity="${Math.sin(p*Math.PI)*.9}"/><defs><radialGradient id="leak" cx="${.2+.6*p}" cy=".35" r=".8"><stop offset="0" stop-color="#fff1d6"/><stop offset=".5" stop-color="${PAL.hz2}" stop-opacity=".5"/><stop offset="1" stop-color="${PAL.hz}" stop-opacity="0"/></radialGradient></defs>`;}

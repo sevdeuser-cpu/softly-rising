@@ -32,7 +32,17 @@ Referans: @astrohanetr (format ilhamı; içerik kopyalanmaz). İçerik ayakları
 6. **Spiritüel** (%20) — ay ritüelleri, niyet/manifest, sezgi, enerji, tarot/kristal anlamları (gelenek olarak anlatılır)
 Spiritüel/gelişim sınırı: sağlık/tedavi iddiası yok ("kristal iyileştirir" denmez), para vaadi yok; ritüel = yansıma ve niyet.
 
-## ÖNCELİKLİ KARAR (2026-11-26, en son): ilk Shorts'ların tarzına dön
+## EN SON KARARLAR (2026-11-27)
+- **Geçişler yumuşak:** varsayılan `classic` = yumuşak çapraz geçiş (`soft`, ~0,7 sn). Savrulma/zoom/daire (`legacy`) ve
+  "pro" efektler kullanılmaz.
+- **Format:** burç burç liste değil; kullanıcının verdiği konu tek bir hikâye/senaryo olarak anlatılır (örnek: 013).
+  Seslendirme teknik detay değil, izleyicinin iç dünyasında hissedeceği ve yapacağı şeyleri söyler ("you").
+  Tarih geçen olaylarda "tomorrow" değil tarih söylenir ("On November 28th").
+- **Karakterler:** ana kız + mor gömlekli erkek. İkinci bir kadın (Mira vb.) kullanılmaz.
+- Önce senaryo (Türkçe çevirisiyle) → onay → örnek kareler → onay → render.
+- Kullanıcıyla her şey **Türkçe** (sorular, seçenekler, açıklamalar).
+
+## ÖNCELİKLİ KARAR (2026-11-26): ilk Shorts'ların tarzına dön
 - Kullanıcı: "İlk yaptığın Shorts'lar iyiydi; son yaptıkların olmadı; yeni geçişler çok yapay."
 - Referans tarz = 001–006: rising hour paleti, dağlar, Cormorant altyazı, **classic geçişler** (whip / zoom / iris).
 - `motion` her zaman `classic`. `pro`/`demo` geçişleri (lib_transitions.js) ve dreamy/snappy/storybook sadece kullanıcı isterse.

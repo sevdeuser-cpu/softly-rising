@@ -11,7 +11,8 @@
    title/glyph/sub), whisper voice `af_nicole:0.7,af_heart:0.3`, speed ~1.1; total ≤ 58 s (check build_voice output; trim text if longer).
    Write a NEW scene library `engine/scenes_<slug>.js` (reuse `woman`, `man`, `person` (cast), `cat`, `PROP.*`, `emblem`-style
    helpers, heart/star; each item gets its own acted mini-scene — no copy-paste scenes from earlier videos).
-   FIRST read BRIEF "ÖNCELİKLİ KARAR": default to the original 001–006 style (rising · mountains · pop · classic transitions);
+   FIRST read BRIEF "EN SON KARARLAR": original 001–006 look, SOFT crossfade transitions (classic = soft), girl + man only,
+   one story per topic (not sign-by-sign lists), script approved by the user first; talk to the user in Turkish only.
    do not use pro/dreamy/snappy/storybook transitions unless the user asks.
    Pick a FORMAT too (BRIEF "Format çeşitliliği", on hold until the user confirms): at least 1 of every 3 Shorts is a story (Star Tales / POV / letter / myth),
    never two lists in a row. Stories: no titles/counter, per-segment `"set"` + `"cam"`, `"gap": 0.45`, `"format": "story"`.

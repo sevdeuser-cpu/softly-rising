@@ -1,5 +1,5 @@
 // Scenes for "November 28: the sky is on your side" — one gentle story (Venus–Jupiter day) in the original framing:
-// rising palette, mountains, the girl + Mira, word-pop captions, classic transitions. No counter, no medallion.
+// rising palette, mountains, the girl + the man, word-pop captions, classic transitions. No counter, no medallion.
 var handR = (x, y, a, sc = SC) => [x + (-13 + 53 * Math.sin(a * Math.PI / 180)) * sc, y + (62 + 53 * Math.cos(a * Math.PI / 180)) * sc];
 var handL = (x, y, a, sc = SC) => [x + (13 - 53 * Math.sin(a * Math.PI / 180)) * sc, y + (62 + 53 * Math.cos(a * Math.PI / 180)) * sc];
 var glowDot = (x, y, r, col, op = 1) => `<circle cx="${x}" cy="${y}" r="${r * 3}" fill="${col}" opacity="${.18 * op}" filter="url(#blur8)"/><circle cx="${x}" cy="${y}" r="${r}" fill="${col}" opacity="${op}"/>`;
@@ -30,16 +30,16 @@ var SCENES = {
     for (let k = 0; k < 6; k++) { const q = cl((gone - .4 - k * .08) / .5); if (q > 0 && q < 1) s += glowDot(GIRL + 34 + (rnd(k) - .5) * 60, GY + 70 - q * 220, 3, '#fff6ea', 1 - q); }
     return s;
   },
-  kind(u, D, t) { // she turns to Mira and says the kind thing; a heart of light floats between them
+  kind(u, D, t) { // she turns to the man and says the kind thing; a heart of light floats between them
     const turn = eo((u - .2) / .5), f = eio((u - 1.6) / 1.4);
-    let s = woman(GIRL, GY, SC, { la: 14, ra: lerp(14, 60, turn), look: 4 }, t) + person(MIRA, GY, SC, { la: 14, ra: 14, look: lerp(0, 10, f) }, t, { who: 'mira', flip: true });
+    let s = woman(GIRL, GY, SC, { la: 14, ra: lerp(14, 60, turn), look: 4 }, t) + man(MIRA, GY, SC, { la: 14, ra: 14, look: lerp(0, 10, f) }, t, { flip: true });
     if (f > 0) s += heartGlow(lerp(GIRL + 70, MIRA - 50, f), GY + 40 - Math.sin(f * Math.PI) * 110, 1.4 + .4 * Math.sin(u * 6));
     if (f >= .98) s += aura(MIRA, GY + 160, 150, C.rose, .25);
     return s;
   },
-  send(u, D, t) { // she taps send — the message becomes a light that flies off; then Mira offers a coffee, she nods yes
+  send(u, D, t) { // she taps send — the message becomes a light that flies off; then the man offers a coffee, she nods yes
     const [hx, hy] = handR(GIRL, GY, 80), tap = eb((u - .5) / .3), fly = eio((u - .8) / 1.0), offer = eio((u - 1.5) / .6), yes = Math.sin(cl((u - 2.0) / .6) * Math.PI * 2) * 6;
-    let s = person(MIRA, GY, SC, { la: 14, ra: lerp(14, 80, offer), look: 4 }, t, { who: 'mira', flip: true }) + woman(GIRL, GY, SC, { la: 14, ra: 80, look: -6 * (1 - offer) + yes }, t);
+    let s = man(MIRA, GY, SC, { la: 14, ra: lerp(14, 80, offer), look: 4 }, t, { flip: true }) + woman(GIRL, GY, SC, { la: 14, ra: 80, look: -6 * (1 - offer) + yes }, t);
     s += `<g transform="translate(${hx + 20},${hy - 40}) scale(.55)" filter="url(#ppr)"><rect x="-70" y="-125" width="140" height="250" rx="22" fill="#2f1d36"/><rect x="-60" y="-110" width="120" height="220" rx="12" fill="${C.cream}"/>
       <rect x="-50" y="${20 - 60 * cl(fly * 2)}" width="100" height="40" rx="14" fill="${C.hz2}" opacity="${1 - fly}"/><circle cx="34" cy="80" r="${16 + 6 * tap}" fill="${C.rose}"/><path d="M28,80 l12,-6 l-4,12Z" fill="#fff"/></g>`;
     if (fly > 0 && fly < 1) s += heartGlow(lerp(hx + 20, 980, fly), lerp(hy - 60, 760, fly), .9, 1 - fly * .3);
@@ -47,10 +47,10 @@ var SCENES = {
     if (offer > 0) s += `<g transform="translate(${cx},${my - 10}) scale(${offer})" filter="url(#ppr)"><path d="M-20,-30 L20,-30 L16,26 L-16,26Z" fill="#fff6ea"/><rect x="-23" y="-38" width="46" height="10" rx="4" fill="${C.rose}"/>${[0, 1].map(k => `<path d="M${-6 + k * 12},${-44 - ((u * 30 + k * 10) % 20)} q-5,-8 0,-16" stroke="#fff6ea" stroke-width="3" fill="none" opacity=".6"/>`).join('')}</g>`;
     return s;
   },
-  help(u, D, t) { // a heavy box; Mira takes the other end; they walk off together, laughing
+  help(u, D, t) { // a heavy box; the man takes the other end; they walk off together, laughing
     const take = eo((u - .6) / .5), walk = eio((u - 1.4) / 2.0), dx = walk * 220, bob = Math.abs(Math.sin(u * 8)) * 5 * walk;
     const gx = GIRL + dx - 20, mx = lerp(MIRA + 60, GIRL + 210, take) + dx;
-    let s = woman(gx, GY - bob, SC, { la: 70, ra: 70, look: 4, lean: 6 * (1 - take) }, t) + person(mx, GY - bob, SC, { la: lerp(14, 70, take), ra: lerp(14, 70, take), look: 4 }, t, { who: 'mira', flip: true });
+    let s = woman(gx, GY - bob, SC, { la: 70, ra: 70, look: 4, lean: 6 * (1 - take) }, t) + man(mx, GY - bob, SC, { la: lerp(14, 70, take), ra: lerp(14, 70, take), look: 4 }, t, { flip: true });
     const bx = (gx + Math.min(mx, gx + 230)) / 2 + 10, by = GY + 150 - 20 * take - bob;
     s += `<g filter="url(#ppr)"><rect x="${bx - 70}" y="${by - 50}" width="140" height="100" rx="8" fill="#c98a5a"/><rect x="${bx - 70}" y="${by - 50}" width="140" height="18" rx="6" fill="#a87048"/><rect x="${bx - 10}" y="${by - 50}" width="20" height="100" fill="#e7c98e"/></g>`;
     for (let k = 0; k < 4; k++) { const q = cl((u - 2.2 - k * .3) / .9); if (q > 0 && q < 1) s += `<text x="${bx - 60 + k * 40}" y="${by - 90 - q * 120}" font-family="Cormorant" font-style="italic" font-size="${36 + k * 4}" fill="${C.gold2}" opacity="${1 - q}">ha</text>`; }
@@ -72,8 +72,8 @@ var SCENES = {
     for (let k = 0; k < 9; k++) { const ph = cl((u - 2.2 - k * .15) / 1.4); if (ph > 0 && ph < 1) s += glowDot(lerp(dx + 90, GIRL + 10, ph), lerp(dy + 150 + (rnd(k) - .5) * 160, GY + 140, ph) - Math.sin(ph * Math.PI) * 80, 5, k % 2 ? C.gold2 : '#fff6ea', Math.sin(ph * Math.PI)); }
     return s + woman(GIRL - 40, GY, SC, { la: 14, ra: lerp(14, 70, open), look: 6 }, t);
   },
-  cta(u, D, t) { // Venus and Jupiter side by side above; she and Mira look up together
+  cta(u, D, t) { // Venus and Jupiter side by side above; she and the man look up together
     return aura(545, 770 - LIFT, 220, '#ffe7c4', .28) + planet('venus', 470, 780, 46, 1, t) + planet('jupiter', 620, 760, 58, 1, t) +
-      woman(GX - 120, GY, SC, { la: 14, ra: 30, look: 14 }, t) + person(GX + 120, GY, SC, { la: 30, ra: 14, look: 14 }, t, { who: 'mira', flip: true });
+      woman(GX - 120, GY, SC, { la: 14, ra: 30, look: 14 }, t) + man(GX + 120, GY, SC, { la: 30, ra: 14, look: 14 }, t, { flip: true });
   },
 };
