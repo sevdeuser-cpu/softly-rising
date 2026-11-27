@@ -1,0 +1,19 @@
+{
+ "title": "November 28: The Sky Is on Your Side",
+ "format": "story",
+ "voice": "af_nicole:0.7,af_heart:0.3", "speed": 1.04, "gap": 0.35,
+ "look": {"palette": "rising", "set": "mountains", "caption": "pop", "motion": "classic"},
+ "hook": ["NOVEMBER 28", "the sky is", "ON YOUR SIDE"],
+ "keys": ["sky","side","love","luck","feel","lighter","smaller","sign","kind","send","yes","help","easy","seen","open","door"],
+ "segments": [
+  {"id":"hook","text":"On November 28th, the sky is on your side."},
+  {"id":"meet","text":"Two gentle planets meet, love and luck, and something in you will feel it first."},
+  {"id":"lighter","text":"Maybe you'll wake up a little lighter. Maybe an old worry will feel smaller."},
+  {"id":"kind","text":"That's your sign. Say the kind thing you've been holding back."},
+  {"id":"send","text":"Send the message. Say yes to the small invitation."},
+  {"id":"help","text":"Let someone help you. Let something good be easy, for once."},
+  {"id":"seen","text":"And when the evening comes, don't hide. Let yourself be seen."},
+  {"id":"door","text":"Nothing has to be loud. Just leave the door open."},
+  {"id":"cta","text":"If you're ready, comment open. And send this to someone who needs it on the 28th."}
+ ]
+}

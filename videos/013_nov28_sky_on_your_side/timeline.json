@@ -1,0 +1,530 @@
+{
+ "duration": 46.881,
+ "segments": [
+  {
+   "id": "hook",
+   "text": "On November 28th, the sky is on your side.",
+   "start": 0.12,
+   "end": 3.659,
+   "words": [
+    {
+     "w": "On",
+     "t": 0.12
+    },
+    {
+     "w": "November",
+     "t": 0.373
+    },
+    {
+     "w": "28th,",
+     "t": 1.005
+    },
+    {
+     "w": "the",
+     "t": 1.574
+    },
+    {
+     "w": "sky",
+     "t": 1.89
+    },
+    {
+     "w": "is",
+     "t": 2.206
+    },
+    {
+     "w": "on",
+     "t": 2.458
+    },
+    {
+     "w": "your",
+     "t": 2.711
+    },
+    {
+     "w": "side.",
+     "t": 3.09
+    }
+   ]
+  },
+  {
+   "id": "meet",
+   "text": "Two gentle planets meet, love and luck, and something in you will feel it first.",
+   "start": 4.009,
+   "end": 10.269,
+   "words": [
+    {
+     "w": "Two",
+     "t": 4.009
+    },
+    {
+     "w": "gentle",
+     "t": 4.316
+    },
+    {
+     "w": "planets",
+     "t": 4.807
+    },
+    {
+     "w": "meet,",
+     "t": 5.359
+    },
+    {
+     "w": "love",
+     "t": 5.911
+    },
+    {
+     "w": "and",
+     "t": 6.28
+    },
+    {
+     "w": "luck,",
+     "t": 6.587
+    },
+    {
+     "w": "and",
+     "t": 7.139
+    },
+    {
+     "w": "something",
+     "t": 7.446
+    },
+    {
+     "w": "in",
+     "t": 8.121
+    },
+    {
+     "w": "you",
+     "t": 8.366
+    },
+    {
+     "w": "will",
+     "t": 8.673
+    },
+    {
+     "w": "feel",
+     "t": 9.041
+    },
+    {
+     "w": "it",
+     "t": 9.409
+    },
+    {
+     "w": "first.",
+     "t": 9.655
+    }
+   ]
+  },
+  {
+   "id": "lighter",
+   "text": "Maybe you'll wake up a little lighter. Maybe an old worry will feel smaller.",
+   "start": 10.619,
+   "end": 15.828,
+   "words": [
+    {
+     "w": "Maybe",
+     "t": 10.619
+    },
+    {
+     "w": "you'll",
+     "t": 11.002
+    },
+    {
+     "w": "wake",
+     "t": 11.441
+    },
+    {
+     "w": "up",
+     "t": 11.77
+    },
+    {
+     "w": "a",
+     "t": 11.989
+    },
+    {
+     "w": "little",
+     "t": 12.154
+    },
+    {
+     "w": "lighter.",
+     "t": 12.593
+    },
+    {
+     "w": "Maybe",
+     "t": 13.251
+    },
+    {
+     "w": "an",
+     "t": 13.634
+    },
+    {
+     "w": "old",
+     "t": 13.854
+    },
+    {
+     "w": "worry",
+     "t": 14.128
+    },
+    {
+     "w": "will",
+     "t": 14.512
+    },
+    {
+     "w": "feel",
+     "t": 14.841
+    },
+    {
+     "w": "smaller.",
+     "t": 15.17
+    }
+   ]
+  },
+  {
+   "id": "kind",
+   "text": "That's your sign. Say the kind thing you've been holding back.",
+   "start": 16.178,
+   "end": 19.788,
+   "words": [
+    {
+     "w": "That's",
+     "t": 16.178
+    },
+    {
+     "w": "your",
+     "t": 16.548
+    },
+    {
+     "w": "sign.",
+     "t": 16.826
+    },
+    {
+     "w": "Say",
+     "t": 17.242
+    },
+    {
+     "w": "the",
+     "t": 17.474
+    },
+    {
+     "w": "kind",
+     "t": 17.705
+    },
+    {
+     "w": "thing",
+     "t": 17.983
+    },
+    {
+     "w": "you've",
+     "t": 18.307
+    },
+    {
+     "w": "been",
+     "t": 18.677
+    },
+    {
+     "w": "holding",
+     "t": 18.955
+    },
+    {
+     "w": "back.",
+     "t": 19.371
+    }
+   ]
+  },
+  {
+   "id": "send",
+   "text": "Send the message. Say yes to the small invitation.",
+   "start": 20.138,
+   "end": 23.827,
+   "words": [
+    {
+     "w": "Send",
+     "t": 20.138
+    },
+    {
+     "w": "the",
+     "t": 20.484
+    },
+    {
+     "w": "message.",
+     "t": 20.772
+    },
+    {
+     "w": "Say",
+     "t": 21.464
+    },
+    {
+     "w": "yes",
+     "t": 21.752
+    },
+    {
+     "w": "to",
+     "t": 22.04
+    },
+    {
+     "w": "the",
+     "t": 22.271
+    },
+    {
+     "w": "small",
+     "t": 22.559
+    },
+    {
+     "w": "invitation.",
+     "t": 22.962
+    }
+   ]
+  },
+  {
+   "id": "help",
+   "text": "Let someone help you. Let something good be easy, for once.",
+   "start": 24.177,
+   "end": 28.26,
+   "words": [
+    {
+     "w": "Let",
+     "t": 24.177
+    },
+    {
+     "w": "someone",
+     "t": 24.442
+    },
+    {
+     "w": "help",
+     "t": 24.92
+    },
+    {
+     "w": "you.",
+     "t": 25.238
+    },
+    {
+     "w": "Let",
+     "t": 25.662
+    },
+    {
+     "w": "something",
+     "t": 25.927
+    },
+    {
+     "w": "good",
+     "t": 26.51
+    },
+    {
+     "w": "be",
+     "t": 26.829
+    },
+    {
+     "w": "easy,",
+     "t": 27.041
+    },
+    {
+     "w": "for",
+     "t": 27.518
+    },
+    {
+     "w": "once.",
+     "t": 27.783
+    }
+   ]
+  },
+  {
+   "id": "seen",
+   "text": "And when the evening comes, don't hide. Let yourself be seen.",
+   "start": 28.61,
+   "end": 32.777,
+   "words": [
+    {
+     "w": "And",
+     "t": 28.61
+    },
+    {
+     "w": "when",
+     "t": 28.874
+    },
+    {
+     "w": "the",
+     "t": 29.191
+    },
+    {
+     "w": "evening",
+     "t": 29.454
+    },
+    {
+     "w": "comes,",
+     "t": 29.929
+    },
+    {
+     "w": "don't",
+     "t": 30.457
+    },
+    {
+     "w": "hide.",
+     "t": 30.826
+    },
+    {
+     "w": "Let",
+     "t": 31.301
+    },
+    {
+     "w": "yourself",
+     "t": 31.564
+    },
+    {
+     "w": "be",
+     "t": 32.092
+    },
+    {
+     "w": "seen.",
+     "t": 32.303
+    }
+   ]
+  },
+  {
+   "id": "door",
+   "text": "Nothing has to be loud. Just leave the door open.",
+   "start": 33.127,
+   "end": 36.685,
+   "words": [
+    {
+     "w": "Nothing",
+     "t": 33.127
+    },
+    {
+     "w": "has",
+     "t": 33.628
+    },
+    {
+     "w": "to",
+     "t": 33.906
+    },
+    {
+     "w": "be",
+     "t": 34.128
+    },
+    {
+     "w": "loud.",
+     "t": 34.35
+    },
+    {
+     "w": "Just",
+     "t": 34.851
+    },
+    {
+     "w": "leave",
+     "t": 35.184
+    },
+    {
+     "w": "the",
+     "t": 35.573
+    },
+    {
+     "w": "door",
+     "t": 35.851
+    },
+    {
+     "w": "open.",
+     "t": 36.185
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "text": "If you're ready, comment open. And send this to someone who needs it on the 28th.",
+   "start": 37.035,
+   "end": 43.131,
+   "words": [
+    {
+     "w": "If",
+     "t": 37.035
+    },
+    {
+     "w": "you're",
+     "t": 37.27
+    },
+    {
+     "w": "ready,",
+     "t": 37.739
+    },
+    {
+     "w": "comment",
+     "t": 38.325
+    },
+    {
+     "w": "open.",
+     "t": 38.852
+    },
+    {
+     "w": "And",
+     "t": 39.38
+    },
+    {
+     "w": "send",
+     "t": 39.673
+    },
+    {
+     "w": "this",
+     "t": 40.024
+    },
+    {
+     "w": "to",
+     "t": 40.376
+    },
+    {
+     "w": "someone",
+     "t": 40.61
+    },
+    {
+     "w": "who",
+     "t": 41.138
+    },
+    {
+     "w": "needs",
+     "t": 41.431
+    },
+    {
+     "w": "it",
+     "t": 41.841
+    },
+    {
+     "w": "on",
+     "t": 42.076
+    },
+    {
+     "w": "the",
+     "t": 42.31
+    },
+    {
+     "w": "28th.",
+     "t": 42.603
+    }
+   ]
+  }
+ ],
+ "hook": [
+  "NOVEMBER 28",
+  "the sky is",
+  "ON YOUR SIDE"
+ ],
+ "keys": [
+  "sky",
+  "side",
+  "love",
+  "luck",
+  "feel",
+  "lighter",
+  "smaller",
+  "sign",
+  "kind",
+  "send",
+  "yes",
+  "help",
+  "easy",
+  "seen",
+  "open",
+  "door"
+ ],
+ "look": {
+  "palette": "rising",
+  "set": "mountains",
+  "caption": "pop",
+  "motion": "classic"
+ }
+}
