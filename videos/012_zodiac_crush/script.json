@@ -1,0 +1,23 @@
+{
+ "title": "How Each Zodiac Sign Acts When They Have a Crush",
+ "voice": "af_nicole:0.7,af_heart:0.3", "speed": 1.12,
+ "look": {"palette": "rising", "set": "mountains", "caption": "pop", "motion": "classic"},
+ "hook": ["EVERY SIGN", "with a", "CRUSH"],
+ "keys": ["asks","snacks","hundred","coffee","main","rewrites","everyone","stares","laugh","future","song","kids","crush","aries","taurus","gemini","cancer","leo","virgo","libra","scorpio","sagittarius","capricorn","aquarius","pisces"],
+ "segments": [
+  {"id":"hook","text":"How each zodiac sign acts when they have a crush."},
+  {"id":"aries","title":"ARIES","glyph":"♈","sub":"fire · mars","text":"Aries just asks them out. Today."},
+  {"id":"taurus","title":"TAURUS","glyph":"♉","sub":"earth · venus","text":"Taurus brings them snacks. Every single day."},
+  {"id":"gemini","title":"GEMINI","glyph":"♊","sub":"air · mercury","text":"Gemini texts them a hundred times an hour."},
+  {"id":"cancer","title":"CANCER","glyph":"♋","sub":"water · moon","text":"Cancer already knows their coffee order."},
+  {"id":"leo","title":"LEO","glyph":"♌","sub":"fire · sun","text":"Leo suddenly becomes the main character."},
+  {"id":"virgo","title":"VIRGO","glyph":"♍","sub":"earth · mercury","text":"Virgo rewrites one text for an hour."},
+  {"id":"libra","title":"LIBRA","glyph":"♎","sub":"air · venus","text":"Libra flirts with everyone, except them."},
+  {"id":"scorpio","title":"SCORPIO","glyph":"♏","sub":"water · pluto","text":"Scorpio stares, then acts like they don't care."},
+  {"id":"sagittarius","title":"SAGITTARIUS","glyph":"♐","sub":"fire · jupiter","text":"Sagittarius makes them laugh until they cry."},
+  {"id":"capricorn","title":"CAPRICORN","glyph":"♑","sub":"earth · saturn","text":"Capricorn quietly plans a whole future together."},
+  {"id":"aquarius","title":"AQUARIUS","glyph":"♒","sub":"air · uranus","text":"Aquarius sends them a song instead of feelings."},
+  {"id":"pisces","title":"PISCES","glyph":"♓","sub":"water · neptune","text":"Pisces has already named their kids."},
+  {"id":"cta","text":"Be honest, which one are you? Comment your sign, and send this to your crush."}
+ ]
+}

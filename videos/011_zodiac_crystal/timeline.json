@@ -1,0 +1,603 @@
+{
+ "duration": 52.685,
+ "segments": [
+  {
+   "id": "hook",
+   "text": "Every zodiac sign has its own crystal. Here's yours.",
+   "start": 0.12,
+   "end": 4.151,
+   "words": [
+    {
+     "w": "Every",
+     "t": 0.12
+    },
+    {
+     "w": "zodiac",
+     "t": 0.548
+    },
+    {
+     "w": "sign",
+     "t": 1.036
+    },
+    {
+     "w": "has",
+     "t": 1.403
+    },
+    {
+     "w": "its",
+     "t": 1.708
+    },
+    {
+     "w": "own",
+     "t": 2.013
+    },
+    {
+     "w": "crystal.",
+     "t": 2.319
+    },
+    {
+     "w": "Here's",
+     "t": 3.052
+    },
+    {
+     "w": "yours.",
+     "t": 3.54
+    }
+   ]
+  },
+  {
+   "id": "aries",
+   "title": "ARIES",
+   "glyph": "\u2648",
+   "sub": "carnelian",
+   "text": "Aries: carnelian, the stone of courage.",
+   "start": 4.371,
+   "end": 7.252,
+   "words": [
+    {
+     "w": "Aries:",
+     "t": 4.371
+    },
+    {
+     "w": "carnelian,",
+     "t": 4.783
+    },
+    {
+     "w": "the",
+     "t": 5.606
+    },
+    {
+     "w": "stone",
+     "t": 5.9
+    },
+    {
+     "w": "of",
+     "t": 6.311
+    },
+    {
+     "w": "courage.",
+     "t": 6.546
+    }
+   ]
+  },
+  {
+   "id": "taurus",
+   "title": "TAURUS",
+   "glyph": "\u2649",
+   "sub": "rose quartz",
+   "text": "Taurus: rose quartz, for a softer kind of love.",
+   "start": 7.472,
+   "end": 10.975,
+   "words": [
+    {
+     "w": "Taurus:",
+     "t": 7.472
+    },
+    {
+     "w": "rose",
+     "t": 7.939
+    },
+    {
+     "w": "quartz,",
+     "t": 8.289
+    },
+    {
+     "w": "for",
+     "t": 8.931
+    },
+    {
+     "w": "a",
+     "t": 9.223
+    },
+    {
+     "w": "softer",
+     "t": 9.398
+    },
+    {
+     "w": "kind",
+     "t": 9.866
+    },
+    {
+     "w": "of",
+     "t": 10.216
+    },
+    {
+     "w": "love.",
+     "t": 10.449
+    }
+   ]
+  },
+  {
+   "id": "gemini",
+   "title": "GEMINI",
+   "glyph": "\u264a",
+   "sub": "citrine",
+   "text": "Gemini: citrine, bright like a clear morning.",
+   "start": 11.195,
+   "end": 14.662,
+   "words": [
+    {
+     "w": "Gemini:",
+     "t": 11.195
+    },
+    {
+     "w": "citrine,",
+     "t": 11.69
+    },
+    {
+     "w": "bright",
+     "t": 12.433
+    },
+    {
+     "w": "like",
+     "t": 12.929
+    },
+    {
+     "w": "a",
+     "t": 13.3
+    },
+    {
+     "w": "clear",
+     "t": 13.486
+    },
+    {
+     "w": "morning.",
+     "t": 13.919
+    }
+   ]
+  },
+  {
+   "id": "cancer",
+   "title": "CANCER",
+   "glyph": "\u264b",
+   "sub": "moonstone",
+   "text": "Cancer: moonstone, calm as the tide.",
+   "start": 14.882,
+   "end": 17.465,
+   "words": [
+    {
+     "w": "Cancer:",
+     "t": 14.882
+    },
+    {
+     "w": "moonstone,",
+     "t": 15.332
+    },
+    {
+     "w": "calm",
+     "t": 16.118
+    },
+    {
+     "w": "as",
+     "t": 16.455
+    },
+    {
+     "w": "the",
+     "t": 16.679
+    },
+    {
+     "w": "tide.",
+     "t": 16.96
+    }
+   ]
+  },
+  {
+   "id": "leo",
+   "title": "LEO",
+   "glyph": "\u264c",
+   "sub": "tiger's eye",
+   "text": "Leo: tiger's eye, for golden confidence.",
+   "start": 17.685,
+   "end": 20.67,
+   "words": [
+    {
+     "w": "Leo:",
+     "t": 17.685
+    },
+    {
+     "w": "tiger's",
+     "t": 17.984
+    },
+    {
+     "w": "eye,",
+     "t": 18.521
+    },
+    {
+     "w": "for",
+     "t": 18.998
+    },
+    {
+     "w": "golden",
+     "t": 19.297
+    },
+    {
+     "w": "confidence.",
+     "t": 19.774
+    }
+   ]
+  },
+  {
+   "id": "virgo",
+   "title": "VIRGO",
+   "glyph": "\u264d",
+   "sub": "moss agate",
+   "text": "Virgo: moss agate, the stone of quiet growth.",
+   "start": 20.89,
+   "end": 24.223,
+   "words": [
+    {
+     "w": "Virgo:",
+     "t": 20.89
+    },
+    {
+     "w": "moss",
+     "t": 21.299
+    },
+    {
+     "w": "agate,",
+     "t": 21.65
+    },
+    {
+     "w": "the",
+     "t": 22.235
+    },
+    {
+     "w": "stone",
+     "t": 22.527
+    },
+    {
+     "w": "of",
+     "t": 22.936
+    },
+    {
+     "w": "quiet",
+     "t": 23.17
+    },
+    {
+     "w": "growth.",
+     "t": 23.58
+    }
+   ]
+  },
+  {
+   "id": "libra",
+   "title": "LIBRA",
+   "glyph": "\u264e",
+   "sub": "lapis lazuli",
+   "text": "Libra: lapis lazuli, a sky full of truth.",
+   "start": 24.443,
+   "end": 27.984,
+   "words": [
+    {
+     "w": "Libra:",
+     "t": 24.443
+    },
+    {
+     "w": "lapis",
+     "t": 24.911
+    },
+    {
+     "w": "lazuli,",
+     "t": 25.378
+    },
+    {
+     "w": "a",
+     "t": 26.113
+    },
+    {
+     "w": "sky",
+     "t": 26.314
+    },
+    {
+     "w": "full",
+     "t": 26.648
+    },
+    {
+     "w": "of",
+     "t": 27.048
+    },
+    {
+     "w": "truth.",
+     "t": 27.316
+    }
+   ]
+  },
+  {
+   "id": "scorpio",
+   "title": "SCORPIO",
+   "glyph": "\u264f",
+   "sub": "obsidian",
+   "text": "Scorpio: obsidian, a mirror of protection.",
+   "start": 28.204,
+   "end": 31.506,
+   "words": [
+    {
+     "w": "Scorpio:",
+     "t": 28.204
+    },
+    {
+     "w": "obsidian,",
+     "t": 28.775
+    },
+    {
+     "w": "a",
+     "t": 29.601
+    },
+    {
+     "w": "mirror",
+     "t": 29.791
+    },
+    {
+     "w": "of",
+     "t": 30.3
+    },
+    {
+     "w": "protection.",
+     "t": 30.554
+    }
+   ]
+  },
+  {
+   "id": "sagittarius",
+   "title": "SAGITTARIUS",
+   "glyph": "\u2650",
+   "sub": "turquoise",
+   "text": "Sagittarius: turquoise, for safe journeys.",
+   "start": 31.726,
+   "end": 34.76,
+   "words": [
+    {
+     "w": "Sagittarius:",
+     "t": 31.726
+    },
+    {
+     "w": "turquoise,",
+     "t": 32.5
+    },
+    {
+     "w": "for",
+     "t": 33.333
+    },
+    {
+     "w": "safe",
+     "t": 33.63
+    },
+    {
+     "w": "journeys.",
+     "t": 33.987
+    }
+   ]
+  },
+  {
+   "id": "capricorn",
+   "title": "CAPRICORN",
+   "glyph": "\u2651",
+   "sub": "garnet",
+   "text": "Capricorn: garnet, for steady strength.",
+   "start": 34.98,
+   "end": 37.404,
+   "words": [
+    {
+     "w": "Capricorn:",
+     "t": 34.98
+    },
+    {
+     "w": "garnet,",
+     "t": 35.536
+    },
+    {
+     "w": "for",
+     "t": 36.091
+    },
+    {
+     "w": "steady",
+     "t": 36.343
+    },
+    {
+     "w": "strength.",
+     "t": 36.747
+    }
+   ]
+  },
+  {
+   "id": "aquarius",
+   "title": "AQUARIUS",
+   "glyph": "\u2652",
+   "sub": "amethyst",
+   "text": "Aquarius: amethyst, for a peaceful mind.",
+   "start": 37.624,
+   "end": 40.555,
+   "words": [
+    {
+     "w": "Aquarius:",
+     "t": 37.624
+    },
+    {
+     "w": "amethyst,",
+     "t": 38.21
+    },
+    {
+     "w": "for",
+     "t": 38.972
+    },
+    {
+     "w": "a",
+     "t": 39.265
+    },
+    {
+     "w": "peaceful",
+     "t": 39.441
+    },
+    {
+     "w": "mind.",
+     "t": 40.027
+    }
+   ]
+  },
+  {
+   "id": "pisces",
+   "title": "PISCES",
+   "glyph": "\u2653",
+   "sub": "aquamarine",
+   "text": "Pisces: aquamarine, a little piece of the sea.",
+   "start": 40.775,
+   "end": 43.955,
+   "words": [
+    {
+     "w": "Pisces:",
+     "t": 40.775
+    },
+    {
+     "w": "aquamarine,",
+     "t": 41.213
+    },
+    {
+     "w": "a",
+     "t": 42.036
+    },
+    {
+     "w": "little",
+     "t": 42.2
+    },
+    {
+     "w": "piece",
+     "t": 42.639
+    },
+    {
+     "w": "of",
+     "t": 43.022
+    },
+    {
+     "w": "the",
+     "t": 43.242
+    },
+    {
+     "w": "sea.",
+     "t": 43.516
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "text": "Do you have yours? Comment your sign, and save this for your next crystal.",
+   "start": 44.175,
+   "end": 49.065,
+   "words": [
+    {
+     "w": "Do",
+     "t": 44.175
+    },
+    {
+     "w": "you",
+     "t": 44.38
+    },
+    {
+     "w": "have",
+     "t": 44.638
+    },
+    {
+     "w": "yours?",
+     "t": 44.947
+    },
+    {
+     "w": "Comment",
+     "t": 45.461
+    },
+    {
+     "w": "your",
+     "t": 45.925
+    },
+    {
+     "w": "sign,",
+     "t": 46.234
+    },
+    {
+     "w": "and",
+     "t": 46.697
+    },
+    {
+     "w": "save",
+     "t": 46.954
+    },
+    {
+     "w": "this",
+     "t": 47.263
+    },
+    {
+     "w": "for",
+     "t": 47.572
+    },
+    {
+     "w": "your",
+     "t": 47.829
+    },
+    {
+     "w": "next",
+     "t": 48.138
+    },
+    {
+     "w": "crystal.",
+     "t": 48.447
+    }
+   ]
+  }
+ ],
+ "hook": [
+  "EVERY SIGN",
+  "has its own",
+  "CRYSTAL"
+ ],
+ "keys": [
+  "crystal",
+  "carnelian",
+  "courage",
+  "rose",
+  "love",
+  "citrine",
+  "joy",
+  "moonstone",
+  "calm",
+  "tiger's",
+  "confidence",
+  "agate",
+  "growth",
+  "lapis",
+  "truth",
+  "obsidian",
+  "protection",
+  "turquoise",
+  "journeys",
+  "garnet",
+  "strength",
+  "amethyst",
+  "peace",
+  "aquamarine",
+  "sea"
+ ],
+ "look": {
+  "palette": "rising",
+  "set": "mountains",
+  "caption": "pop",
+  "motion": "classic"
+ }
+}

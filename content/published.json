@@ -8,5 +8,8 @@
  {"id":"007_new_moon_ritual","pillar":6,"title":"A New Moon Ritual in 60 Seconds","date":"2026-11-26","publish_on":"2026-12-06","look":"moonlit/room/italic/dreamy"},
  {"id":"008_habit_to_leave","pillar":5,"title":"The Habit Each Zodiac Sign Should Leave in 2026","date":"2026-11-26","look":"dawn/sea/clean/snappy"},
  {"id":"009_tale_borrowed_moon","pillar":6,"format":"story","title":"The Girl Who Borrowed the Moon (a zodiac fairytale)","date":"2026-11-26","look":"rising/balcony+room+rooftop+sea/fraunces/storybook"},
- {"id":"010_hidden_superpower","pillar":1,"title":"Each Zodiac Sign's Hidden Superpower","date":"2026-11-27","look":"original (rising/mountains/pop/classic) + topic scenes"}
+ {"id":"010_hidden_superpower","pillar":1,"title":"Each Zodiac Sign's Hidden Superpower","date":"2026-11-27","look":"original (rising/mountains/pop/classic) + topic scenes"},
+ {"id":"011_zodiac_crystal","pillar":6,"title":"Your Zodiac Crystal and What It Means","date":"2026-11-27","status":"on_hold_not_rendered"},
+ {"id":"012_zodiac_crush","pillar":1,"title":"How Each Zodiac Sign Acts When They Have a Crush","date":"2026-11-27","status":"on_hold_not_rendered"},
+ {"id":"013_nov28_sky_on_your_side","pillar":3,"format":"story","title":"November 28: The Sky Is on Your Side","date":"2026-11-27","publish_on":"2026-11-27","look":"original"}
 ]

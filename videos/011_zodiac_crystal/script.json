@@ -1,0 +1,23 @@
+{
+ "title": "Your Zodiac Crystal and What It Means",
+ "voice": "af_nicole:0.7,af_heart:0.3", "speed": 1.1,
+ "look": {"palette": "rising", "set": "mountains", "caption": "pop", "motion": "classic"},
+ "hook": ["EVERY SIGN", "has its own", "CRYSTAL"],
+ "keys": ["crystal","carnelian","courage","rose","love","citrine","joy","moonstone","calm","tiger's","confidence","agate","growth","lapis","truth","obsidian","protection","turquoise","journeys","garnet","strength","amethyst","peace","aquamarine","sea"],
+ "segments": [
+  {"id":"hook","text":"Every zodiac sign has its own crystal. Here's yours."},
+  {"id":"aries","title":"ARIES","glyph":"♈","sub":"carnelian","text":"Aries: carnelian, the stone of courage."},
+  {"id":"taurus","title":"TAURUS","glyph":"♉","sub":"rose quartz","text":"Taurus: rose quartz, for a softer kind of love."},
+  {"id":"gemini","title":"GEMINI","glyph":"♊","sub":"citrine","text":"Gemini: citrine, bright like a clear morning."},
+  {"id":"cancer","title":"CANCER","glyph":"♋","sub":"moonstone","text":"Cancer: moonstone, calm as the tide."},
+  {"id":"leo","title":"LEO","glyph":"♌","sub":"tiger's eye","text":"Leo: tiger's eye, for golden confidence."},
+  {"id":"virgo","title":"VIRGO","glyph":"♍","sub":"moss agate","text":"Virgo: moss agate, the stone of quiet growth."},
+  {"id":"libra","title":"LIBRA","glyph":"♎","sub":"lapis lazuli","text":"Libra: lapis lazuli, a sky full of truth."},
+  {"id":"scorpio","title":"SCORPIO","glyph":"♏","sub":"obsidian","text":"Scorpio: obsidian, a mirror of protection."},
+  {"id":"sagittarius","title":"SAGITTARIUS","glyph":"♐","sub":"turquoise","text":"Sagittarius: turquoise, for safe journeys."},
+  {"id":"capricorn","title":"CAPRICORN","glyph":"♑","sub":"garnet","text":"Capricorn: garnet, for steady strength."},
+  {"id":"aquarius","title":"AQUARIUS","glyph":"♒","sub":"amethyst","text":"Aquarius: amethyst, for a peaceful mind."},
+  {"id":"pisces","title":"PISCES","glyph":"♓","sub":"aquamarine","text":"Pisces: aquamarine, a little piece of the sea."},
+  {"id":"cta","text":"Do you have yours? Comment your sign, and save this for your next crystal."}
+ ]
+}
