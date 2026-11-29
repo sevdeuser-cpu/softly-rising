@@ -13,3 +13,6 @@ out/voice_tests/
 videos/*/tts_cache/
 videos/_demo/
 videos/_demo2/
+videos/_cloud_*/
+engine/_cloud_*.js
+out/_cloud_*

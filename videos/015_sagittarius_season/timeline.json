@@ -1,0 +1,540 @@
+{
+ "duration": 40.312,
+ "segments": [
+  {
+   "id": "hook",
+   "text": "Right now, the Sun is in Sagittarius, the sign of the traveler.",
+   "start": 0.12,
+   "end": 4.428,
+   "words": [
+    {
+     "w": "Right",
+     "t": 0.12
+    },
+    {
+     "w": "now,",
+     "t": 0.488
+    },
+    {
+     "w": "the",
+     "t": 0.908
+    },
+    {
+     "w": "Sun",
+     "t": 1.171
+    },
+    {
+     "w": "is",
+     "t": 1.433
+    },
+    {
+     "w": "in",
+     "t": 1.644
+    },
+    {
+     "w": "Sagittarius,",
+     "t": 1.854
+    },
+    {
+     "w": "the",
+     "t": 2.694
+    },
+    {
+     "w": "sign",
+     "t": 2.957
+    },
+    {
+     "w": "of",
+     "t": 3.272
+    },
+    {
+     "w": "the",
+     "t": 3.482
+    },
+    {
+     "w": "traveler.",
+     "t": 3.745
+    }
+   ]
+  },
+  {
+   "id": "ask",
+   "cam": {
+    "from": [
+     1,
+     540,
+     960
+    ],
+    "to": [
+     1.2,
+     540,
+     1040
+    ]
+   },
+   "text": "And every year, it asks you one question: where have you been afraid to go?",
+   "start": 4.708,
+   "end": 9.457,
+   "words": [
+    {
+     "w": "And",
+     "t": 4.708
+    },
+    {
+     "w": "every",
+     "t": 4.961
+    },
+    {
+     "w": "year,",
+     "t": 5.314
+    },
+    {
+     "w": "it",
+     "t": 5.769
+    },
+    {
+     "w": "asks",
+     "t": 5.971
+    },
+    {
+     "w": "you",
+     "t": 6.274
+    },
+    {
+     "w": "one",
+     "t": 6.527
+    },
+    {
+     "w": "question:",
+     "t": 6.779
+    },
+    {
+     "w": "where",
+     "t": 7.284
+    },
+    {
+     "w": "have",
+     "t": 7.638
+    },
+    {
+     "w": "you",
+     "t": 7.941
+    },
+    {
+     "w": "been",
+     "t": 8.194
+    },
+    {
+     "w": "afraid",
+     "t": 8.497
+    },
+    {
+     "w": "to",
+     "t": 8.901
+    },
+    {
+     "w": "go?",
+     "t": 9.103
+    }
+   ]
+  },
+  {
+   "id": "shelf",
+   "set": "room",
+   "text": "She had a dream she'd put on a shelf. Too far. Too late. Too much.",
+   "start": 9.737,
+   "end": 14.456,
+   "words": [
+    {
+     "w": "She",
+     "t": 9.737
+    },
+    {
+     "w": "had",
+     "t": 9.999
+    },
+    {
+     "w": "a",
+     "t": 10.261
+    },
+    {
+     "w": "dream",
+     "t": 10.418
+    },
+    {
+     "w": "she'd",
+     "t": 10.786
+    },
+    {
+     "w": "put",
+     "t": 11.153
+    },
+    {
+     "w": "on",
+     "t": 11.415
+    },
+    {
+     "w": "a",
+     "t": 11.624
+    },
+    {
+     "w": "shelf.",
+     "t": 11.782
+    },
+    {
+     "w": "Too",
+     "t": 12.306
+    },
+    {
+     "w": "far.",
+     "t": 12.568
+    },
+    {
+     "w": "Too",
+     "t": 12.988
+    },
+    {
+     "w": "late.",
+     "t": 13.25
+    },
+    {
+     "w": "Too",
+     "t": 13.722
+    },
+    {
+     "w": "much.",
+     "t": 13.984
+    }
+   ]
+  },
+  {
+   "id": "down",
+   "set": "room",
+   "cam": {
+    "from": [
+     1.3,
+     380,
+     1000
+    ],
+    "to": [
+     1.2,
+     420,
+     1040
+    ]
+   },
+   "text": "Then one morning, she took it down, and dusted it off.",
+   "start": 14.736,
+   "end": 18.072,
+   "words": [
+    {
+     "w": "Then",
+     "t": 14.736
+    },
+    {
+     "w": "one",
+     "t": 15.014
+    },
+    {
+     "w": "morning,",
+     "t": 15.245
+    },
+    {
+     "w": "she",
+     "t": 15.801
+    },
+    {
+     "w": "took",
+     "t": 16.033
+    },
+    {
+     "w": "it",
+     "t": 16.311
+    },
+    {
+     "w": "down,",
+     "t": 16.497
+    },
+    {
+     "w": "and",
+     "t": 16.914
+    },
+    {
+     "w": "dusted",
+     "t": 17.145
+    },
+    {
+     "w": "it",
+     "t": 17.516
+    },
+    {
+     "w": "off.",
+     "t": 17.701
+    }
+   ]
+  },
+  {
+   "id": "first",
+   "cam": {
+    "from": [
+     1.25,
+     330,
+     1080
+    ],
+    "to": [
+     1.15,
+     520,
+     1040
+    ]
+   },
+   "text": "She didn't plan the whole road. She just took the first step.",
+   "start": 18.352,
+   "end": 22.025,
+   "words": [
+    {
+     "w": "She",
+     "t": 18.352
+    },
+    {
+     "w": "didn't",
+     "t": 18.587
+    },
+    {
+     "w": "plan",
+     "t": 18.964
+    },
+    {
+     "w": "the",
+     "t": 19.247
+    },
+    {
+     "w": "whole",
+     "t": 19.482
+    },
+    {
+     "w": "road.",
+     "t": 19.812
+    },
+    {
+     "w": "She",
+     "t": 20.236
+    },
+    {
+     "w": "just",
+     "t": 20.471
+    },
+    {
+     "w": "took",
+     "t": 20.754
+    },
+    {
+     "w": "the",
+     "t": 21.036
+    },
+    {
+     "w": "first",
+     "t": 21.272
+    },
+    {
+     "w": "step.",
+     "t": 21.601
+    }
+   ]
+  },
+  {
+   "id": "fly",
+   "cam": {
+    "from": [
+     1.1,
+     480,
+     1000
+    ],
+    "to": [
+     1,
+     620,
+     960
+    ]
+   },
+   "text": "The second step was easier. The third one felt like flying.",
+   "start": 22.305,
+   "end": 26.586,
+   "words": [
+    {
+     "w": "The",
+     "t": 22.305
+    },
+    {
+     "w": "second",
+     "t": 22.59
+    },
+    {
+     "w": "step",
+     "t": 23.047
+    },
+    {
+     "w": "was",
+     "t": 23.389
+    },
+    {
+     "w": "easier.",
+     "t": 23.675
+    },
+    {
+     "w": "The",
+     "t": 24.303
+    },
+    {
+     "w": "third",
+     "t": 24.588
+    },
+    {
+     "w": "one",
+     "t": 24.988
+    },
+    {
+     "w": "felt",
+     "t": 25.273
+    },
+    {
+     "w": "like",
+     "t": 25.615
+    },
+    {
+     "w": "flying.",
+     "t": 25.958
+    }
+   ]
+  },
+  {
+   "id": "brave",
+   "text": "So this season, don't wait to be ready. Be brave for ten seconds, and go.",
+   "start": 26.866,
+   "end": 32.009,
+   "words": [
+    {
+     "w": "So",
+     "t": 26.866
+    },
+    {
+     "w": "this",
+     "t": 27.078
+    },
+    {
+     "w": "season,",
+     "t": 27.396
+    },
+    {
+     "w": "don't",
+     "t": 27.979
+    },
+    {
+     "w": "wait",
+     "t": 28.35
+    },
+    {
+     "w": "to",
+     "t": 28.669
+    },
+    {
+     "w": "be",
+     "t": 28.881
+    },
+    {
+     "w": "ready.",
+     "t": 29.093
+    },
+    {
+     "w": "Be",
+     "t": 29.623
+    },
+    {
+     "w": "brave",
+     "t": 29.835
+    },
+    {
+     "w": "for",
+     "t": 30.206
+    },
+    {
+     "w": "ten",
+     "t": 30.471
+    },
+    {
+     "w": "seconds,",
+     "t": 30.736
+    },
+    {
+     "w": "and",
+     "t": 31.373
+    },
+    {
+     "w": "go.",
+     "t": 31.638
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "text": "Subscribe, and take the next step with us.",
+   "start": 32.289,
+   "end": 34.832,
+   "words": [
+    {
+     "w": "Subscribe,",
+     "t": 32.289
+    },
+    {
+     "w": "and",
+     "t": 32.936
+    },
+    {
+     "w": "take",
+     "t": 33.168
+    },
+    {
+     "w": "the",
+     "t": 33.445
+    },
+    {
+     "w": "next",
+     "t": 33.676
+    },
+    {
+     "w": "step",
+     "t": 33.954
+    },
+    {
+     "w": "with",
+     "t": 34.231
+    },
+    {
+     "w": "us.",
+     "t": 34.508
+    }
+   ]
+  }
+ ],
+ "hook": [
+  "SAGITTARIUS",
+  "season is",
+  "CALLING YOU"
+ ],
+ "keys": [
+  "sagittarius",
+  "traveler",
+  "afraid",
+  "dream",
+  "shelf",
+  "first",
+  "step",
+  "easier",
+  "flying",
+  "brave",
+  "go",
+  "next"
+ ],
+ "look": {
+  "palette": "rising",
+  "set": "mountains",
+  "caption": "pop",
+  "motion": "classic"
+ }
+}
