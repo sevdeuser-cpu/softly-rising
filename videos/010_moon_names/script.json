@@ -1,0 +1,22 @@
+{
+ "title": "Why Every Full Moon Has a Name",
+ "voice": "af_nicole:0.7,af_heart:0.3", "speed": 1.15,
+ "hook": ["EVERY FULL MOON", "has a", "NAME"],
+ "keys": ["wolf","snow","worm","pink","flower","strawberry","buck","sturgeon","harvest","hunter's","beaver","cold","moon","name","story"],
+ "segments": [
+  {"id":"hook","text":"Every full moon has a name, and each one tells a story."},
+  {"id":"jan","title":"JANUARY","glyph":"✦","sub":"wolf moon","text":"January's Wolf Moon, for wolves howling in the cold."},
+  {"id":"feb","title":"FEBRUARY","glyph":"✦","sub":"snow moon","text":"February's Snow Moon, for the heaviest snows."},
+  {"id":"mar","title":"MARCH","glyph":"✦","sub":"worm moon","text":"March's Worm Moon, as the ground softens."},
+  {"id":"apr","title":"APRIL","glyph":"✦","sub":"pink moon","text":"April's Pink Moon, for pink wildflowers."},
+  {"id":"may","title":"MAY","glyph":"✦","sub":"flower moon","text":"May's Flower Moon, when everything blooms."},
+  {"id":"jun","title":"JUNE","glyph":"✦","sub":"strawberry moon","text":"June's Strawberry Moon, for the berry harvest."},
+  {"id":"jul","title":"JULY","glyph":"✦","sub":"buck moon","text":"July's Buck Moon, for new antlers."},
+  {"id":"aug","title":"AUGUST","glyph":"✦","sub":"sturgeon moon","text":"August's Sturgeon Moon, for great lake fish."},
+  {"id":"sep","title":"SEPTEMBER","glyph":"✦","sub":"harvest moon","text":"September's Harvest Moon, lighting late fields."},
+  {"id":"oct","title":"OCTOBER","glyph":"✦","sub":"hunter's moon","text":"October's Hunter's Moon, before winter comes."},
+  {"id":"nov","title":"NOVEMBER","glyph":"✦","sub":"beaver moon","text":"November's Beaver Moon, as beavers build."},
+  {"id":"dec","title":"DECEMBER","glyph":"✦","sub":"cold moon","text":"And December's Cold Moon, on the longest nights."},
+  {"id":"cta","text":"Which moon were you born under? Comment your month."}
+ ]
+}

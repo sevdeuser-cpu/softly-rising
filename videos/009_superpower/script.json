@@ -1,0 +1,22 @@
+{
+ "title": "Each Zodiac Sign's Hidden Superpower",
+ "voice": "af_nicole:0.7,af_heart:0.3", "speed": 1.12,
+ "hook": ["EVERY SIGN", "has a hidden", "SUPERPOWER"],
+ "keys": ["storm","calm","room","hug","lights","detail","fight","lie","hope","never","future","dreams","superpower","sign","aries","taurus","gemini","cancer","leo","virgo","libra","scorpio","sagittarius","capricorn","aquarius","pisces"],
+ "segments": [
+  {"id":"hook","text":"Every zodiac sign has a hidden superpower. Here's yours."},
+  {"id":"aries","title":"ARIES","glyph":"♈","sub":"fire · mars","text":"Aries walks into the storm first."},
+  {"id":"taurus","title":"TAURUS","glyph":"♉","sub":"earth · venus","text":"Taurus stays calm when everything shakes."},
+  {"id":"gemini","title":"GEMINI","glyph":"♊","sub":"air · mercury","text":"Gemini can read any room in seconds."},
+  {"id":"cancer","title":"CANCER","glyph":"♋","sub":"water · moon","text":"Cancer heals people with one hug."},
+  {"id":"leo","title":"LEO","glyph":"♌","sub":"fire · sun","text":"Leo lights up every room they walk into."},
+  {"id":"virgo","title":"VIRGO","glyph":"♍","sub":"earth · mercury","text":"Virgo remembers every tiny detail."},
+  {"id":"libra","title":"LIBRA","glyph":"♎","sub":"air · venus","text":"Libra can end any fight."},
+  {"id":"scorpio","title":"SCORPIO","glyph":"♏","sub":"water · pluto","text":"Scorpio sees right through a lie."},
+  {"id":"sagittarius","title":"SAGITTARIUS","glyph":"♐","sub":"fire · jupiter","text":"Sagittarius finds hope on the worst day."},
+  {"id":"capricorn","title":"CAPRICORN","glyph":"♑","sub":"earth · saturn","text":"Capricorn never, ever gives up."},
+  {"id":"aquarius","title":"AQUARIUS","glyph":"♒","sub":"air · uranus","text":"Aquarius sees the future before it happens."},
+  {"id":"pisces","title":"PISCES","glyph":"♓","sub":"water · neptune","text":"Pisces dreams things into reality."},
+  {"id":"cta","text":"Which superpower is yours? Comment your sign, and tag someone who has it."}
+ ]
+}

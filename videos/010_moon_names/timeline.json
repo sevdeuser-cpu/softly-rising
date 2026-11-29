@@ -1,0 +1,583 @@
+{
+ "duration": 48.226,
+ "segments": [
+  {
+   "id": "hook",
+   "text": "Every full moon has a name, and each one tells a story.",
+   "start": 0.12,
+   "end": 3.831,
+   "words": [
+    {
+     "w": "Every",
+     "t": 0.12
+    },
+    {
+     "w": "full",
+     "t": 0.481
+    },
+    {
+     "w": "moon",
+     "t": 0.79
+    },
+    {
+     "w": "has",
+     "t": 1.099
+    },
+    {
+     "w": "a",
+     "t": 1.357
+    },
+    {
+     "w": "name,",
+     "t": 1.511
+    },
+    {
+     "w": "and",
+     "t": 1.975
+    },
+    {
+     "w": "each",
+     "t": 2.233
+    },
+    {
+     "w": "one",
+     "t": 2.542
+    },
+    {
+     "w": "tells",
+     "t": 2.8
+    },
+    {
+     "w": "a",
+     "t": 3.161
+    },
+    {
+     "w": "story.",
+     "t": 3.315
+    }
+   ]
+  },
+  {
+   "id": "jan",
+   "title": "JANUARY",
+   "glyph": "\u2726",
+   "sub": "wolf moon",
+   "text": "January's Wolf Moon, for wolves howling in the cold.",
+   "start": 4.051,
+   "end": 7.702,
+   "words": [
+    {
+     "w": "January's",
+     "t": 4.051
+    },
+    {
+     "w": "Wolf",
+     "t": 4.659
+    },
+    {
+     "w": "Moon,",
+     "t": 4.991
+    },
+    {
+     "w": "for",
+     "t": 5.489
+    },
+    {
+     "w": "wolves",
+     "t": 5.766
+    },
+    {
+     "w": "howling",
+     "t": 6.208
+    },
+    {
+     "w": "in",
+     "t": 6.706
+    },
+    {
+     "w": "the",
+     "t": 6.928
+    },
+    {
+     "w": "cold.",
+     "t": 7.204
+    }
+   ]
+  },
+  {
+   "id": "feb",
+   "title": "FEBRUARY",
+   "glyph": "\u2726",
+   "sub": "snow moon",
+   "text": "February's Snow Moon, for the heaviest snows.",
+   "start": 7.922,
+   "end": 10.809,
+   "words": [
+    {
+     "w": "February's",
+     "t": 7.922
+    },
+    {
+     "w": "Snow",
+     "t": 8.53
+    },
+    {
+     "w": "Moon,",
+     "t": 8.834
+    },
+    {
+     "w": "for",
+     "t": 9.29
+    },
+    {
+     "w": "the",
+     "t": 9.543
+    },
+    {
+     "w": "heaviest",
+     "t": 9.796
+    },
+    {
+     "w": "snows.",
+     "t": 10.303
+    }
+   ]
+  },
+  {
+   "id": "mar",
+   "title": "MARCH",
+   "glyph": "\u2726",
+   "sub": "worm moon",
+   "text": "March's Worm Moon, as the ground softens.",
+   "start": 11.029,
+   "end": 13.898,
+   "words": [
+    {
+     "w": "March's",
+     "t": 11.029
+    },
+    {
+     "w": "Worm",
+     "t": 11.516
+    },
+    {
+     "w": "Moon,",
+     "t": 11.841
+    },
+    {
+     "w": "as",
+     "t": 12.328
+    },
+    {
+     "w": "the",
+     "t": 12.545
+    },
+    {
+     "w": "ground",
+     "t": 12.815
+    },
+    {
+     "w": "softens.",
+     "t": 13.248
+    }
+   ]
+  },
+  {
+   "id": "apr",
+   "title": "APRIL",
+   "glyph": "\u2726",
+   "sub": "pink moon",
+   "text": "April's Pink Moon, for pink wildflowers.",
+   "start": 14.118,
+   "end": 17.062,
+   "words": [
+    {
+     "w": "April's",
+     "t": 14.118
+    },
+    {
+     "w": "Pink",
+     "t": 14.637
+    },
+    {
+     "w": "Moon,",
+     "t": 14.984
+    },
+    {
+     "w": "for",
+     "t": 15.503
+    },
+    {
+     "w": "pink",
+     "t": 15.792
+    },
+    {
+     "w": "wildflowers.",
+     "t": 16.139
+    }
+   ]
+  },
+  {
+   "id": "may",
+   "title": "MAY",
+   "glyph": "\u2726",
+   "sub": "flower moon",
+   "text": "May's Flower Moon, when everything blooms.",
+   "start": 17.282,
+   "end": 19.811,
+   "words": [
+    {
+     "w": "May's",
+     "t": 17.282
+    },
+    {
+     "w": "Flower",
+     "t": 17.616
+    },
+    {
+     "w": "Moon,",
+     "t": 17.998
+    },
+    {
+     "w": "when",
+     "t": 18.427
+    },
+    {
+     "w": "everything",
+     "t": 18.714
+    },
+    {
+     "w": "blooms.",
+     "t": 19.286
+    }
+   ]
+  },
+  {
+   "id": "jun",
+   "title": "JUNE",
+   "glyph": "\u2726",
+   "sub": "strawberry moon",
+   "text": "June's Strawberry Moon, for the berry harvest.",
+   "start": 20.031,
+   "end": 22.696,
+   "words": [
+    {
+     "w": "June's",
+     "t": 20.031
+    },
+    {
+     "w": "Strawberry",
+     "t": 20.399
+    },
+    {
+     "w": "Moon,",
+     "t": 20.95
+    },
+    {
+     "w": "for",
+     "t": 21.363
+    },
+    {
+     "w": "the",
+     "t": 21.593
+    },
+    {
+     "w": "berry",
+     "t": 21.823
+    },
+    {
+     "w": "harvest.",
+     "t": 22.144
+    }
+   ]
+  },
+  {
+   "id": "jul",
+   "title": "JULY",
+   "glyph": "\u2726",
+   "sub": "buck moon",
+   "text": "July's Buck Moon, for new antlers.",
+   "start": 22.916,
+   "end": 25.123,
+   "words": [
+    {
+     "w": "July's",
+     "t": 22.916
+    },
+    {
+     "w": "Buck",
+     "t": 23.308
+    },
+    {
+     "w": "Moon,",
+     "t": 23.602
+    },
+    {
+     "w": "for",
+     "t": 24.044
+    },
+    {
+     "w": "new",
+     "t": 24.289
+    },
+    {
+     "w": "antlers.",
+     "t": 24.534
+    }
+   ]
+  },
+  {
+   "id": "aug",
+   "title": "AUGUST",
+   "glyph": "\u2726",
+   "sub": "sturgeon moon",
+   "text": "August's Sturgeon Moon, for great lake fish.",
+   "start": 25.343,
+   "end": 28.168,
+   "words": [
+    {
+     "w": "August's",
+     "t": 25.343
+    },
+    {
+     "w": "Sturgeon",
+     "t": 25.848
+    },
+    {
+     "w": "Moon,",
+     "t": 26.352
+    },
+    {
+     "w": "for",
+     "t": 26.806
+    },
+    {
+     "w": "great",
+     "t": 27.058
+    },
+    {
+     "w": "lake",
+     "t": 27.411
+    },
+    {
+     "w": "fish.",
+     "t": 27.714
+    }
+   ]
+  },
+  {
+   "id": "sep",
+   "title": "SEPTEMBER",
+   "glyph": "\u2726",
+   "sub": "harvest moon",
+   "text": "September's Harvest Moon, lighting late fields.",
+   "start": 28.388,
+   "end": 31.683,
+   "words": [
+    {
+     "w": "September's",
+     "t": 28.388
+    },
+    {
+     "w": "Harvest",
+     "t": 29.127
+    },
+    {
+     "w": "Moon,",
+     "t": 29.638
+    },
+    {
+     "w": "lighting",
+     "t": 30.149
+    },
+    {
+     "w": "late",
+     "t": 30.717
+    },
+    {
+     "w": "fields.",
+     "t": 31.058
+    }
+   ]
+  },
+  {
+   "id": "oct",
+   "title": "OCTOBER",
+   "glyph": "\u2726",
+   "sub": "hunter's moon",
+   "text": "October's Hunter's Moon, before winter comes.",
+   "start": 31.903,
+   "end": 34.81,
+   "words": [
+    {
+     "w": "October's",
+     "t": 31.903
+    },
+    {
+     "w": "Hunter's",
+     "t": 32.474
+    },
+    {
+     "w": "Moon,",
+     "t": 32.993
+    },
+    {
+     "w": "before",
+     "t": 33.46
+    },
+    {
+     "w": "winter",
+     "t": 33.876
+    },
+    {
+     "w": "comes.",
+     "t": 34.291
+    }
+   ]
+  },
+  {
+   "id": "nov",
+   "title": "NOVEMBER",
+   "glyph": "\u2726",
+   "sub": "beaver moon",
+   "text": "November's Beaver Moon, as beavers build.",
+   "start": 35.03,
+   "end": 37.871,
+   "words": [
+    {
+     "w": "November's",
+     "t": 35.03
+    },
+    {
+     "w": "Beaver",
+     "t": 35.686
+    },
+    {
+     "w": "Moon,",
+     "t": 36.123
+    },
+    {
+     "w": "as",
+     "t": 36.614
+    },
+    {
+     "w": "beavers",
+     "t": 36.833
+    },
+    {
+     "w": "build.",
+     "t": 37.324
+    }
+   ]
+  },
+  {
+   "id": "dec",
+   "title": "DECEMBER",
+   "glyph": "\u2726",
+   "sub": "cold moon",
+   "text": "And December's Cold Moon, on the longest nights.",
+   "start": 38.091,
+   "end": 41.291,
+   "words": [
+    {
+     "w": "And",
+     "t": 38.091
+    },
+    {
+     "w": "December's",
+     "t": 38.353
+    },
+    {
+     "w": "Cold",
+     "t": 38.982
+    },
+    {
+     "w": "Moon,",
+     "t": 39.297
+    },
+    {
+     "w": "on",
+     "t": 39.769
+    },
+    {
+     "w": "the",
+     "t": 39.979
+    },
+    {
+     "w": "longest",
+     "t": 40.242
+    },
+    {
+     "w": "nights.",
+     "t": 40.714
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "text": "Which moon were you born under? Comment your month.",
+   "start": 41.511,
+   "end": 44.606,
+   "words": [
+    {
+     "w": "Which",
+     "t": 41.511
+    },
+    {
+     "w": "moon",
+     "t": 41.844
+    },
+    {
+     "w": "were",
+     "t": 42.13
+    },
+    {
+     "w": "you",
+     "t": 42.416
+    },
+    {
+     "w": "born",
+     "t": 42.654
+    },
+    {
+     "w": "under?",
+     "t": 42.94
+    },
+    {
+     "w": "Comment",
+     "t": 43.416
+    },
+    {
+     "w": "your",
+     "t": 43.844
+    },
+    {
+     "w": "month.",
+     "t": 44.13
+    }
+   ]
+  }
+ ],
+ "hook": [
+  "EVERY FULL MOON",
+  "has a",
+  "NAME"
+ ],
+ "keys": [
+  "wolf",
+  "snow",
+  "worm",
+  "pink",
+  "flower",
+  "strawberry",
+  "buck",
+  "sturgeon",
+  "harvest",
+  "hunter's",
+  "beaver",
+  "cold",
+  "moon",
+  "name",
+  "story"
+ ]
+}

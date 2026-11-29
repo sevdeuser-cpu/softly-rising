@@ -5,7 +5,7 @@
 - The text each sign sends at 2 AM
 - ~~How each sign apologizes (without saying sorry)~~ (done: 007)
 - What each sign needs after a breakup
-- Each sign's hidden superpower
+- ~~Each sign's hidden superpower~~ (done: 009)
 - What each sign's silence really means
 - The one thing each sign can't resist
 - How each sign acts when they have a crush
@@ -30,7 +30,7 @@
 - Eclipses 2027: Feb 6 annular solar eclipse, Aug 2 total solar eclipse (Spain/N. Africa/Egypt)
 
 ## Pillar 4 — Real facts & myths (15%) · must be factually correct
-- Why full moons have names (Wolf, Snow, Worm, Strawberry…)
+- ~~Why full moons have names~~ (done: 010)
 - The 13th sign: Ophiuchus and Earth's wobble (precession)
 - The real Greek myth behind Scorpio (Orion & the scorpion)
 - Gemini: the twins Castor & Pollux
