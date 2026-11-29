@@ -11,5 +11,7 @@
  {"id":"010_hidden_superpower","pillar":1,"title":"Each Zodiac Sign's Hidden Superpower","date":"2026-11-27","look":"original (rising/mountains/pop/classic) + topic scenes"},
  {"id":"011_zodiac_crystal","pillar":6,"title":"Your Zodiac Crystal and What It Means","date":"2026-11-27","status":"on_hold_not_rendered"},
  {"id":"012_zodiac_crush","pillar":1,"title":"How Each Zodiac Sign Acts When They Have a Crush","date":"2026-11-27","status":"on_hold_not_rendered"},
- {"id":"013_nov28_sky_on_your_side","pillar":3,"format":"story","title":"November 28: The Sky Is on Your Side","date":"2026-11-27","publish_on":"2026-11-27","look":"original"}
+ {"id":"013_nov28_sky_on_your_side","pillar":3,"format":"story","title":"November 28: The Sky Is on Your Side","date":"2026-11-27","publish_on":"2026-11-27","look":"original"},
+ {"id":"014_letter_from_the_moon","pillar":6,"format":"story/letter","title":"A Letter from the Moon","date":"2026-11-29","look":"original + soft"},
+ {"id":"015_sagittarius_season","pillar":5,"format":"story/journey","title":"Sagittarius Season Is Calling You","date":"2026-11-29","look":"original + soft"}
 ]
