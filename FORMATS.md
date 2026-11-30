@@ -1,6 +1,6 @@
 # Video formats — FIXED ROTATION
 
-Order (repeat forever): **storybook → chat → tarot → goldink → countdown → storybook → …**
+Order (repeat forever): **storybook → chat → tarot → goldink → countdown → calendar → storybook → …**
 Each daily run takes the NEXT TWO formats after the last one recorded in content/published.json (`format` field).
 Pick the topic to fit the format (e.g. "3 signs" lists → countdown/goldink/any; texting topics → chat).
 
@@ -21,5 +21,8 @@ Script fields per format:
 | 4 | Gold Ink | `engine/format_goldink.html` | `ink` (music box, pen scratching, ink drops) | dark paper star chart; rings, glyph & constellation draw live; stamped date tag; handwritten line; ink-bleed page transitions; no characters | sky events, "3 signs", myths & facts |
 | 5 | Countdown | `engine/format_countdown.html` | `pulse` (ticking clock, drum roll → big hit + crash) | spinning rays; giant #N swells, white flash + camera shake on reveal; medallion burst + confetti; podium finale | "3 signs who…", rankings |
 
+| 6 | Calendar | `engine/format_calendar.html` | `ink` + wax-seal stamp hits | a December/monthly calendar page drops in; camera pans & zooms day to day; gold circle + wax seal with the sign glyph stamps the date; seals accumulate; finale = full sealed calendar + save/send/subscribe | "your sign's day", payback/lucky days, monthly dates |
+
+Calendar items: `sign`, `day` (date number), `title` (SIGN), `line` (the sky reason, shown on screen); spoken text stays short.
 Script fields: Gold Ink items: `title` (SIGN), `sign`, `date`, `line`. Countdown items: `title`, `sign`, `rank` (3,2,1 in that order), `line`.
 Covers for format engines = a strong frame of the video (make_video.sh does this when the engine is a .html).

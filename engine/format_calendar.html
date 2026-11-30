@@ -1,0 +1,89 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:"Cinzel";font-weight:600;src:url("../node_modules/@fontsource/cinzel/files/cinzel-latin-600-normal.woff2")}
+@font-face{font-family:"Cormorant";font-weight:500;font-style:italic;src:url("../node_modules/@fontsource/cormorant-garamond/files/cormorant-garamond-latin-500-italic.woff2")}
+@font-face{font-family:"Jost";font-weight:400;src:url("../node_modules/@fontsource/jost/files/jost-latin-400-normal.woff2")}
+@font-face{font-family:"Jost";font-weight:500;src:url("../node_modules/@fontsource/jost/files/jost-latin-500-normal.woff2")}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#24102a}
+#bg{position:absolute;inset:0;background:radial-gradient(90% 60% at 50% 45%,#5a2a5a 0%,#2e1434 60%,#1a0a1e 100%)}
+#cam{position:absolute;left:0;top:0;width:1080px;height:1920px;transform-origin:0 0}
+.page{position:absolute;left:60px;top:440px;width:960px;height:1060px;border-radius:26px;background:linear-gradient(180deg,#fbf3e6,#f1e2ca);box-shadow:0 40px 100px rgba(0,0,0,.55)}
+.rings{position:absolute;left:0;right:0;top:-26px;display:flex;justify-content:space-around;padding:0 120px}
+.rings i{width:26px;height:60px;border-radius:13px;background:linear-gradient(180deg,#d9c3a0,#8a6a44);display:block}
+.mh{position:absolute;left:0;right:0;top:40px;text-align:center;font:600 72px Cinzel;color:#5a2346;letter-spacing:.06em}
+.wd{position:absolute;left:40px;right:40px;top:150px;display:grid;grid-template-columns:repeat(7,1fr);text-align:center;font:500 30px Jost;color:#c4577f;letter-spacing:.1em}
+.cell{position:absolute;width:126px;height:136px;border-top:2px solid #e2cfb4;font:500 40px Jost;color:#5a2346;padding:10px 0 0 14px}
+#top{position:absolute;left:0;right:0;top:120px;text-align:center}
+#line{z-index:2}
+#top .n{font:600 92px Cinzel;color:#fff6ea;text-shadow:0 4px 20px rgba(0,0,0,.5)}
+#top .d{font:500 36px Jost;letter-spacing:.35em;color:#ffc79a;margin-top:8px}
+#line{position:absolute;left:60px;right:60px;top:1560px;text-align:center;font:500 italic 64px Cormorant;color:#fff6ea;text-shadow:0 3px 12px rgba(0,0,0,.6)}
+.pill{position:absolute;left:50%;transform:translateX(-50%);padding:16px 34px;border-radius:40px;background:rgba(255,246,234,.95);color:#5a2346;font:500 36px Jost;white-space:nowrap}
+#sub{position:absolute;left:50%;top:1730px;transform:translateX(-50%);padding:18px 44px 18px 32px;border-radius:60px;background:linear-gradient(180deg,#ff8f7a,#e9617a);color:#fff6ea;font:600 42px Cinzel;letter-spacing:.08em;box-shadow:0 0 40px rgba(255,143,122,.6),0 6px 0 #b8445e;opacity:0;white-space:nowrap}
+#end{position:absolute;inset:0;opacity:0;background:radial-gradient(90% 60% at 50% 42%,rgba(90,42,90,.7),rgba(26,10,30,.97))}
+#pp{position:absolute;left:290px;top:520px;width:500px;height:500px;border-radius:50%;overflow:hidden;box-shadow:0 0 80px rgba(246,212,154,.45),0 0 0 3px rgba(246,212,154,.6)}
+#pp img{width:100%;height:100%;object-fit:cover}
+.etxt{position:absolute;left:0;right:0;text-align:center}
+</style></head><body>
+<div id="bg"></div><div id="cam"></div>
+<div id="shT" style="position:absolute;left:0;right:0;top:0;height:420px;background:linear-gradient(180deg,rgba(36,16,42,.97) 55%,rgba(36,16,42,0));opacity:0"></div><div id="shB" style="position:absolute;left:0;right:0;bottom:0;height:520px;background:linear-gradient(0deg,rgba(36,16,42,.97) 60%,rgba(36,16,42,0));opacity:0"></div><div id="top"></div><div id="line"></div><div id="extra"></div>
+<div id="sub">🔔 SUBSCRIBE</div>
+<div id="end"><div id="pp"><img src="../assets/pp.png"></div>
+ <div class="etxt" id="e1" style="top:1090px;font:600 88px Cinzel;color:#f6d690">The Softly Rising</div>
+ <div class="etxt" id="e2" style="top:1210px;font:400 30px Jost;letter-spacing:.45em;color:#ffd9cf">HEAL · GLOW · RISE</div>
+ <div class="etxt" id="e3" style="top:1290px;font:500 italic 52px Cormorant;color:#fff4e6">subscribe for your daily sky 🔔</div></div>
+<script>
+const ZG={aries:"♈",taurus:"♉",gemini:"♊",cancer:"♋",leo:"♌",virgo:"♍",libra:"♎",scorpio:"♏",sagittarius:"♐",capricorn:"♑",aquarius:"♒",pisces:"♓"};
+const EC={aries:"#d9453a",leo:"#d9453a",sagittarius:"#d9453a",taurus:"#8a6a2e",virgo:"#8a6a2e",capricorn:"#8a6a2e",gemini:"#5a5fb0",libra:"#5a5fb0",aquarius:"#5a5fb0",cancer:"#2f7fa0",scorpio:"#2f7fa0",pisces:"#2f7fa0"};
+const cl=x=>Math.min(1,Math.max(0,x)), eo=x=>1-Math.pow(1-cl(x),3), eio=x=>{x=cl(x);return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2};
+const eb=x=>{x=cl(x);const c1=1.70158,c3=c1+1;return 1+c3*Math.pow(x-1,3)+c1*Math.pow(x-1,2)};
+const FIRST=2; // Dec 1 2026 = Tuesday (week starts Sunday)
+const cellXY=d=>{const i=d-1+FIRST;return [60+40+(i%7)*126, 440+200+Math.floor(i/7)*136]};  // top-left of cell (screen coords)
+let TL,SND;
+window.init=async()=>{const q=new URLSearchParams(location.search),v='../'+q.get('v')+'/';TL=await (await fetch(v+'timeline.json')).json();SND=await (await fetch(v+'sound_info.json')).json();};
+function seal(sign,x,y,r,p,rot){ // wax seal with the sign glyph
+  return `<div style="position:absolute;left:${x-r}px;top:${y-r}px;width:${2*r}px;height:${2*r}px;border-radius:50%;background:radial-gradient(circle at 35% 30%,${EC[sign]}ee,${EC[sign]} 60%,#00000055);box-shadow:0 ${6*p}px ${12*p}px rgba(0,0,0,.35),inset 0 0 0 ${r*.12}px rgba(255,255,255,.18);transform:scale(${p}) rotate(${rot}deg);display:flex;align-items:center;justify-content:center;font:${r*1.05}px 'DejaVu Sans';color:#fff6ea">${ZG[sign]}</div>`;}
+function page(t,curIdx,u,showAll){
+  const items=TL.segments.filter(x=>x.sign);
+  let h=`<div class="page"><div class="rings">${'<i></i>'.repeat(6)}</div><div class="mh">DECEMBER 2026</div><div class="wd"><span>S</span><span>M</span><span>T</span><span>W</span><span>T</span><span>F</span><span>S</span></div></div>`;
+  for(let d=1;d<=31;d++){const [x,y]=cellXY(d);h+=`<div class="cell" style="left:${x}px;top:${y}px">${d}</div>`;}
+  // seals already placed (and the current one being stamped)
+  const byDay={};
+  items.forEach((it,i)=>{if(!showAll&&i>curIdx)return;(byDay[it.day]=byDay[it.day]||[]).push([it,i]);});
+  Object.entries(byDay).forEach(([d,arr])=>{const [x,y]=cellXY(+d);arr.forEach(([it,i],j)=>{
+    const n=arr.length, cx=x+63+(n>1?(j-(n-1)/2)*40:0), cy=y+86+(n>1?(j%2)*-8:0), r=n>1?26:38;
+    let p=1,rot=(i*37)%30-15; if(!showAll&&i===curIdx){p=u<.45?0:eb((u-.45)/.35); }
+    if(!showAll&&i===curIdx&&u>=.3){const L=2*Math.PI*64; h+=`<svg style="position:absolute;left:${x-2}px;top:${y+4}px" width="130" height="130"><circle cx="65" cy="65" r="58" fill="none" stroke="#c99a3a" stroke-width="5" stroke-dasharray="${L*eo((u-.3)/.4)} ${L}" transform="rotate(-90 65 65)"/></svg>`;}
+    if(p>0)h+=seal(it.sign,cx,cy,r,p,rot);});});
+  return h;}
+window.setFrame=(t)=>{
+  const segs=TL.segments, items=segs.filter(x=>x.sign); let k=0; for(let i=0;i<segs.length;i++) if(t>=segs[i].start-.1) k=i;
+  const s=segs[k], u=t-s.start, idx=items.indexOf(s);
+  const cam=document.getElementById('cam');
+  let sc=1,tx=0,ty=0;
+  if(s.id==='hook'){ const drop=eb(u/.7); cam.style.transform=`translate(0,${(1-drop)*-900}px) rotate(${(1-drop)*-6}deg)`; cam.innerHTML=page(t,-1,0,false); }
+  else if(s.sign){
+    const focus=d=>{const [x,y]=cellXY(d);return [x+63,y+68]};
+    const [fx,fy]=focus(s.day), prev=items[idx-1], [px,py]=prev?focus(prev.day):[540,1000];
+    const m=eio((u+.1)/.6), cx=px+(fx-px)*m, cy=py+(fy-py)*m;
+    sc=1.75-.4*Math.sin(m*Math.PI)*(prev?1:0)+ .03*cl(u/3);
+    tx=540-cx*sc; ty=1000-cy*sc;
+    cam.style.transform=`translate(${tx}px,${ty}px) scale(${sc})`; cam.innerHTML=page(t,idx,u,false);
+  } else { // CTA: pull back to the full, sealed calendar
+    const z=eo(u/.9); sc=1.0-.04*z; cam.style.transform=`translate(${540-540*sc}px,${(1000-1000*sc)-40*z}px) scale(${sc})`; cam.innerHTML=page(t,99,u,true);
+  }
+  const T=document.getElementById('top'),L=document.getElementById('line'),X=document.getElementById('extra');
+  if(s.id==='hook'){T.innerHTML=`<div class="n" style="font-size:110px;transform:scale(${eb(u/.5)})">DECEMBER</div><div class="d" style="font:500 italic 70px Cormorant;letter-spacing:0;color:#fff6ea;opacity:${eo((u-.4)/.4)}">pays you</div><div class="n" style="font-size:130px;color:#ffc79a;opacity:${eo((u-.8)/.4)}">BACK</div>`;T.style.top='60px';L.textContent='';X.innerHTML='';}
+  else if(s.sign){T.style.top='130px';T.innerHTML=`<div class="n" style="opacity:${eo(u/.3)};transform:translateY(${(1-eo(u/.3))*-30}px)">${ZG[s.sign]} ${s.title}</div><div class="d" style="opacity:${eo((u-.2)/.3)}">PAYBACK DAY · DEC ${s.day}</div>`;
+    const n=Math.floor(cl((u-.6)/1.2)*s.line.length); L.textContent=s.line.slice(0,n); X.innerHTML=`<div class="pill" style="top:300px;font:500 28px Jost;letter-spacing:.2em;padding:10px 26px;opacity:${eo(u/.3)*.9}">${String(idx+1).padStart(2,'0')} / 12</div>`;}
+  else {T.style.top='120px';T.innerHTML=`<div class="n" style="font-size:72px;opacity:${eo(u/.4)}">SUN + RISING</div><div class="d" style="opacity:${eo((u-.2)/.4)}">CHECK BOTH SIGNS</div>`;L.textContent='';
+    X.innerHTML=`<div class="pill" style="top:1560px;opacity:${eo((u-.6)/.4)}">🔖 save · it'll remind you</div><div class="pill" style="top:1650px;opacity:${eo((u-1.2)/.4)}">➤ send to your sign twin</div>`;}
+  const sh=s.sign?eo(u/.3):0; document.getElementById('shT').style.opacity=sh; document.getElementById('shB').style.opacity=sh;
+  const SB=document.getElementById('sub');
+  if(s.id==='cta'){const q=eb((u-1.8)/.45);SB.style.opacity=cl((u-1.8)/.15);SB.style.transform=`translateX(-50%) scale(${(.5+.5*q)*(1+.04*Math.sin(u*6))})`;SB.style.top='1760px';} else SB.style.opacity=0;
+  const e=eo((t-SND.sig_start-.2)/.9);document.getElementById('end').style.opacity=e; if(e>0){SB.style.opacity=0;}
+  document.getElementById('pp').style.transform=`scale(${.8+.2*eb((t-SND.sig_start-.2)/.8)})`;
+  ['e1','e2','e3'].forEach((id,j)=>{const q=eb((t-SND.sig_hit-.1-j*.3)/.5),el=document.getElementById(id);el.style.opacity=cl((t-SND.sig_hit-.1-j*.3)/.2);el.style.transform=`translateY(${(1-q)*24}px)`});
+};
+</script></body></html>

@@ -279,8 +279,14 @@ def build_styled(d, tl, voice, style):
         fx = place(fx, pen_scratch(2.0, .9), .2)
         for s_ in segs[1:]:
             fx = place(fx, whoosh(.45) * .5, max(0, s_["start"] - .35))
-            fx = place(fx, ink_drop(.8), s_["start"])
-            fx = place(fx, pen_scratch(1.6, 1.0), s_["start"] + .15)
+            if tl.get("format") == "calendar" and s_.get("sign"):   # wax-seal stamp lands 0.45 s in
+                fx = place(fx, pen_scratch(.5, .8), s_["start"] + .3)
+                fx = place(fx, kick(.75) + clap(.25)[:int(.4 * SR)] if False else kick(.75), s_["start"] + .45)
+                fx = place(fx, ink_drop(.6), s_["start"] + .47)
+                fx = place(fx, sparkle_cloud(.8, density=18, fmin=2500, fmax=6000, seed=50 + int(s_["start"] * 10)) * .5, s_["start"] + .5)
+            else:
+                fx = place(fx, ink_drop(.8), s_["start"])
+                fx = place(fx, pen_scratch(1.6, 1.0), s_["start"] + .15)
     else:  # mystic
         music += drone(total)[:n] * .5
         music += sparkle_cloud(total, start=.5, density=1.5, fmin=1500, fmax=3500, seed=31)[:n] * .4

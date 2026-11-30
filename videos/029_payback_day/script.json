@@ -1,0 +1,119 @@
+{
+ "title": "December Pays You Back: Your Sign's Payback Day",
+ "format": "calendar",
+ "style": "ink",
+ "voice": "af_nicole:0.7,af_heart:0.3",
+ "speed": 1.12,
+ "hook": [
+  "DECEMBER",
+  "pays you",
+  "BACK"
+ ],
+ "keys": [],
+ "segments": [
+  {
+   "id": "hook",
+   "text": "December is about to pay you back. Here's your day."
+  },
+  {
+   "id": "aries",
+   "sign": "aries",
+   "day": 11,
+   "title": "ARIES",
+   "line": "Saturn turns direct in your sign",
+   "text": "Aries, the eleventh. Saturn finally moves forward."
+  },
+  {
+   "id": "taurus",
+   "sign": "taurus",
+   "day": 4,
+   "title": "TAURUS",
+   "line": "Venus brings someone closer",
+   "text": "Taurus, the fourth. Venus brings someone closer."
+  },
+  {
+   "id": "gemini",
+   "sign": "gemini",
+   "day": 9,
+   "title": "GEMINI",
+   "line": "a new chapter with someone",
+   "text": "Gemini, the ninth. A new chapter with someone."
+  },
+  {
+   "id": "cancer",
+   "sign": "cancer",
+   "day": 24,
+   "title": "CANCER",
+   "line": "the full moon in your sign",
+   "text": "Cancer, the twenty-fourth. You put down a year of weight."
+  },
+  {
+   "id": "leo",
+   "sign": "leo",
+   "day": 13,
+   "title": "LEO",
+   "line": "Jupiter hands you a second chance",
+   "text": "Leo, the thirteenth. A second chance."
+  },
+  {
+   "id": "virgo",
+   "sign": "virgo",
+   "day": 21,
+   "title": "VIRGO",
+   "line": "after a month of Mars, joy returns",
+   "text": "Virgo, the twenty-first. Joy comes back."
+  },
+  {
+   "id": "libra",
+   "sign": "libra",
+   "day": 4,
+   "title": "LIBRA",
+   "line": "Venus shows you your worth",
+   "text": "Libra, the fourth. Your worth is seen."
+  },
+  {
+   "id": "scorpio",
+   "sign": "scorpio",
+   "day": 4,
+   "title": "SCORPIO",
+   "line": "Venus enters your sign",
+   "text": "Scorpio, the fourth. Everything comes to you."
+  },
+  {
+   "id": "sagittarius",
+   "sign": "sagittarius",
+   "day": 9,
+   "title": "SAGITTARIUS",
+   "line": "the new moon in your sign",
+   "text": "Sagittarius, the ninth. Your new year starts early."
+  },
+  {
+   "id": "capricorn",
+   "sign": "capricorn",
+   "day": 21,
+   "title": "CAPRICORN",
+   "line": "the Sun returns to your sign",
+   "text": "Capricorn, the twenty-first. Your light returns."
+  },
+  {
+   "id": "aquarius",
+   "sign": "aquarius",
+   "day": 9,
+   "title": "AQUARIUS",
+   "line": "the people who truly see you",
+   "text": "Aquarius, the ninth. Your people arrive."
+  },
+  {
+   "id": "pisces",
+   "sign": "pisces",
+   "day": 13,
+   "title": "PISCES",
+   "line": "Neptune, your ruler, moves forward",
+   "text": "Pisces, the thirteenth. The fog lifts."
+  },
+  {
+   "id": "cta",
+   "text": "Save this so it reminds you. Send it to your sign twin, and subscribe for January."
+  }
+ ]
+}
