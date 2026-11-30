@@ -19,5 +19,8 @@
 7. Write `videos/<id>/metadata.md`: title (≤70 chars, emoji at end), description (item list + CTA + "Heal. Glow. Rise." + 5 hashtags),
    tags, pinned comment.
 8. Append to `content/published.json`, commit (no mp4/wav), push to `main`.
-9. Send to the user with SendUserFile: both mp4s, both covers, both metadata.md. Reply in Turkish, short:
+9. Before sending, make DELIVERY copies (the user can't open big files / zips): re-encode each mp4 with
+   `ffmpeg -i out/<id>.mp4 -c:v libx264 -preset medium -crf 21 -maxrate 6M -bufsize 12M -pix_fmt yuv420p -c:a aac -b:a 192k -movflags +faststart <scratch>/<id>.mp4`
+   (~10–25 MB) and copy metadata.md to `<id>_baslik_aciklama.txt`. Never send zips.
+   Send with SendUserFile: both small mp4s, both covers, both .txt files. Reply in Turkish, short:
    titles, pillars, durations, and anything that needs their decision.
