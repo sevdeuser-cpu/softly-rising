@@ -29,6 +29,8 @@ Referans: @astrohanetr (format ilhamı; içerik kopyalanmaz). İçerik ayakları
 3. Gökyüzü takvimi: dolunay isimleri, retrolar, tutulmalar (%20)
 4. Gerçek bilgi & mit: gün isimleri gezegenlerden, takımyıldız mitleri (%15)
 
+Kapanış: HER videoda abone çağrısı (seslendirme + ekranda 🔔 SUBSCRIBE butonu) + yorum/paylaşım çağrısı.
+Yükleme: kullanıcı günde 1 burç + 1 diğer kategori videosunu karışık yüklüyor; günlük görev 2 video/gün devam.
 Viral bileşenler: kendini bulma (burç/gün), duygusal onay, yorum tetikleyici ("comment your day"),
 paylaşım tetikleyici ("send this to…"), ilk 1 sn kanca, ilerleme sayacı.
 Kaçınılacaklar: felaket/siyaset tahmini, para/sağlık vaadi, şablon tekrar (her video farklı sahneler).

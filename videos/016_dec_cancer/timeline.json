@@ -1,5 +1,5 @@
 {
- "duration": 32.174,
+ "duration": 35.045,
  "segments": [
   {
    "id": "hook",
@@ -315,53 +315,77 @@
   {
    "id": "cta",
    "sign": "cancer",
-   "text": "Cancer, save this, and comment a heart if you felt it.",
+   "text": "Cancer, subscribe so you never miss your sign's forecast. And comment a heart if you felt it.",
    "start": 24.874,
-   "end": 28.554,
+   "end": 31.425,
    "words": [
     {
      "w": "Cancer,",
      "t": 24.874
     },
     {
-     "w": "save",
-     "t": 25.436
+     "w": "subscribe",
+     "t": 25.49
     },
     {
-     "w": "this,",
-     "t": 25.743
-    },
-    {
-     "w": "and",
-     "t": 26.203
-    },
-    {
-     "w": "comment",
-     "t": 26.458
-    },
-    {
-     "w": "a",
-     "t": 26.918
-    },
-    {
-     "w": "heart",
-     "t": 27.072
-    },
-    {
-     "w": "if",
-     "t": 27.43
+     "w": "so",
+     "t": 26.106
     },
     {
      "w": "you",
-     "t": 27.634
+     "t": 26.33
+    },
+    {
+     "w": "never",
+     "t": 26.61
+    },
+    {
+     "w": "miss",
+     "t": 27.002
+    },
+    {
+     "w": "your",
+     "t": 27.338
+    },
+    {
+     "w": "sign's",
+     "t": 27.673
+    },
+    {
+     "w": "forecast.",
+     "t": 28.121
+    },
+    {
+     "w": "And",
+     "t": 28.849
+    },
+    {
+     "w": "comment",
+     "t": 29.129
+    },
+    {
+     "w": "a",
+     "t": 29.633
+    },
+    {
+     "w": "heart",
+     "t": 29.801
+    },
+    {
+     "w": "if",
+     "t": 30.193
+    },
+    {
+     "w": "you",
+     "t": 30.417
     },
     {
      "w": "felt",
-     "t": 27.89
+     "t": 30.697
     },
     {
      "w": "it.",
-     "t": 28.196
+     "t": 31.033
     }
    ]
   }

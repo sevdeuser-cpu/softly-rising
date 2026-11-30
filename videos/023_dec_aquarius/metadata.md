@@ -18,7 +18,7 @@ Exact times (UTC): New Moon Dec 9 00:51 · Solstice Dec 21 20:49 · Full Moon De
 Whole-sign houses from your Sun sign — check your rising sign's video too!
 
 💬 Aquarius, which date are you waiting for? Comment below.
-✨ Follow The Softly Rising for all 12 signs and your daily sky.
+🔔 Subscribe so you never miss your sign's forecast — all 12 signs, every month.
 
 Heal. Glow. Rise.
 

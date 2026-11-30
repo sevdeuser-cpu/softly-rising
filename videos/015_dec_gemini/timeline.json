@@ -1,5 +1,5 @@
 {
- "duration": 33.095,
+ "duration": 36.414,
  "segments": [
   {
    "id": "hook",
@@ -315,49 +315,69 @@
   {
    "id": "cta",
    "sign": "gemini",
-   "text": "Gemini, which date are you waiting for? Tell me below.",
+   "text": "Gemini, subscribe so next month's forecast finds you first. Which date are you waiting for?",
    "start": 25.798,
-   "end": 29.475,
+   "end": 32.794,
    "words": [
     {
      "w": "Gemini,",
      "t": 25.798
     },
     {
-     "w": "which",
-     "t": 26.368
+     "w": "subscribe",
+     "t": 26.479
     },
     {
-     "w": "date",
-     "t": 26.73
+     "w": "so",
+     "t": 27.16
     },
     {
-     "w": "are",
-     "t": 27.041
+     "w": "next",
+     "t": 27.408
+    },
+    {
+     "w": "month's",
+     "t": 27.779
+    },
+    {
+     "w": "forecast",
+     "t": 28.336
+    },
+    {
+     "w": "finds",
+     "t": 28.955
     },
     {
      "w": "you",
-     "t": 27.3
+     "t": 29.389
+    },
+    {
+     "w": "first.",
+     "t": 29.698
+    },
+    {
+     "w": "Which",
+     "t": 30.317
+    },
+    {
+     "w": "date",
+     "t": 30.751
+    },
+    {
+     "w": "are",
+     "t": 31.122
+    },
+    {
+     "w": "you",
+     "t": 31.432
     },
     {
      "w": "waiting",
-     "t": 27.559
+     "t": 31.741
     },
     {
      "w": "for?",
-     "t": 28.025
-    },
-    {
-     "w": "Tell",
-     "t": 28.439
-    },
-    {
-     "w": "me",
-     "t": 28.75
-    },
-    {
-     "w": "below.",
-     "t": 28.957
+     "t": 32.299
     }
    ]
   }

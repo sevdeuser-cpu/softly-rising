@@ -1,5 +1,5 @@
 {
- "duration": 32.203,
+ "duration": 33.735,
  "segments": [
   {
    "id": "hook",
@@ -303,53 +303,61 @@
   {
    "id": "cta",
    "sign": "taurus",
-   "text": "Taurus, save this for later, and send it to another Taurus.",
+   "text": "Taurus, subscribe for your reading every month, and send this to another Taurus.",
    "start": 24.42,
-   "end": 28.583,
+   "end": 30.115,
    "words": [
     {
      "w": "Taurus,",
      "t": 24.42
     },
     {
-     "w": "save",
-     "t": 25.015
-    },
-    {
-     "w": "this",
-     "t": 25.339
+     "w": "subscribe",
+     "t": 25.046
     },
     {
      "w": "for",
-     "t": 25.663
+     "t": 25.673
     },
     {
-     "w": "later,",
-     "t": 25.934
+     "w": "your",
+     "t": 25.958
+    },
+    {
+     "w": "reading",
+     "t": 26.299
+    },
+    {
+     "w": "every",
+     "t": 26.812
+    },
+    {
+     "w": "month,",
+     "t": 27.21
     },
     {
      "w": "and",
-     "t": 26.474
+     "t": 27.78
     },
     {
      "w": "send",
-     "t": 26.745
+     "t": 28.065
     },
     {
-     "w": "it",
-     "t": 27.069
+     "w": "this",
+     "t": 28.406
     },
     {
      "w": "to",
-     "t": 27.285
+     "t": 28.748
     },
     {
      "w": "another",
-     "t": 27.501
+     "t": 28.976
     },
     {
      "w": "Taurus.",
-     "t": 27.988
+     "t": 29.489
     }
    ]
   }

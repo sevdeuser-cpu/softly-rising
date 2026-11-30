@@ -1,5 +1,5 @@
 {
- "duration": 30.339,
+ "duration": 33.065,
  "segments": [
   {
    "id": "hook",
@@ -303,53 +303,77 @@
   {
    "id": "cta",
    "sign": "libra",
-   "text": "Libra, save this, and comment a heart if you felt it.",
+   "text": "Libra, subscribe so you never miss your sign's forecast. And comment a heart if you felt it.",
    "start": 22.99,
-   "end": 26.719,
+   "end": 29.445,
    "words": [
     {
      "w": "Libra,",
      "t": 22.99
     },
     {
-     "w": "save",
-     "t": 23.516
+     "w": "subscribe",
+     "t": 23.547
     },
     {
-     "w": "this,",
-     "t": 23.831
-    },
-    {
-     "w": "and",
-     "t": 24.303
-    },
-    {
-     "w": "comment",
-     "t": 24.566
-    },
-    {
-     "w": "a",
-     "t": 25.039
-    },
-    {
-     "w": "heart",
-     "t": 25.196
-    },
-    {
-     "w": "if",
-     "t": 25.564
+     "w": "so",
+     "t": 24.159
     },
     {
      "w": "you",
-     "t": 25.774
+     "t": 24.381
+    },
+    {
+     "w": "never",
+     "t": 24.66
+    },
+    {
+     "w": "miss",
+     "t": 25.049
+    },
+    {
+     "w": "your",
+     "t": 25.383
+    },
+    {
+     "w": "sign's",
+     "t": 25.717
+    },
+    {
+     "w": "forecast.",
+     "t": 26.162
+    },
+    {
+     "w": "And",
+     "t": 26.885
+    },
+    {
+     "w": "comment",
+     "t": 27.163
+    },
+    {
+     "w": "a",
+     "t": 27.664
+    },
+    {
+     "w": "heart",
+     "t": 27.831
+    },
+    {
+     "w": "if",
+     "t": 28.22
+    },
+    {
+     "w": "you",
+     "t": 28.443
     },
     {
      "w": "felt",
-     "t": 26.037
+     "t": 28.721
     },
     {
      "w": "it.",
-     "t": 26.352
+     "t": 29.055
     }
    ]
   }

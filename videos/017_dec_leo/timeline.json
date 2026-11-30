@@ -1,5 +1,5 @@
 {
- "duration": 31.647,
+ "duration": 33.149,
  "segments": [
   {
    "id": "hook",
@@ -319,53 +319,61 @@
   {
    "id": "cta",
    "sign": "leo",
-   "text": "Leo, save this for later, and send it to another Leo.",
+   "text": "Leo, subscribe for your reading every month, and send this to another Leo.",
    "start": 24.145,
-   "end": 28.027,
+   "end": 29.529,
    "words": [
     {
      "w": "Leo,",
      "t": 24.145
     },
     {
-     "w": "save",
-     "t": 24.582
-    },
-    {
-     "w": "this",
-     "t": 24.91
+     "w": "subscribe",
+     "t": 24.603
     },
     {
      "w": "for",
-     "t": 25.239
+     "t": 25.233
     },
     {
-     "w": "later,",
-     "t": 25.512
+     "w": "your",
+     "t": 25.519
+    },
+    {
+     "w": "reading",
+     "t": 25.863
+    },
+    {
+     "w": "every",
+     "t": 26.379
+    },
+    {
+     "w": "month,",
+     "t": 26.779
     },
     {
      "w": "and",
-     "t": 26.059
+     "t": 27.352
     },
     {
      "w": "send",
-     "t": 26.332
+     "t": 27.639
     },
     {
-     "w": "it",
-     "t": 26.66
+     "w": "this",
+     "t": 27.982
     },
     {
      "w": "to",
-     "t": 26.879
+     "t": 28.326
     },
     {
      "w": "another",
-     "t": 27.098
+     "t": 28.555
     },
     {
      "w": "Leo.",
-     "t": 27.59
+     "t": 29.07
     }
    ]
   }

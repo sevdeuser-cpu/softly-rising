@@ -1,5 +1,5 @@
 {
- "duration": 32.828,
+ "duration": 34.367,
  "segments": [
   {
    "id": "hook",
@@ -307,53 +307,61 @@
   {
    "id": "cta",
    "sign": "scorpio",
-   "text": "Scorpio, save this for later, and send it to another Scorpio.",
+   "text": "Scorpio, subscribe for your reading every month, and send this to another Scorpio.",
    "start": 24.728,
-   "end": 29.208,
+   "end": 30.747,
    "words": [
     {
      "w": "Scorpio,",
      "t": 24.728
     },
     {
-     "w": "save",
-     "t": 25.409
-    },
-    {
-     "w": "this",
-     "t": 25.749
+     "w": "subscribe",
+     "t": 25.436
     },
     {
      "w": "for",
-     "t": 26.089
+     "t": 26.086
     },
     {
-     "w": "later,",
-     "t": 26.373
+     "w": "your",
+     "t": 26.381
+    },
+    {
+     "w": "reading",
+     "t": 26.735
+    },
+    {
+     "w": "every",
+     "t": 27.266
+    },
+    {
+     "w": "month,",
+     "t": 27.679
     },
     {
      "w": "and",
-     "t": 26.94
+     "t": 28.269
     },
     {
      "w": "send",
-     "t": 27.223
+     "t": 28.564
     },
     {
-     "w": "it",
-     "t": 27.564
+     "w": "this",
+     "t": 28.918
     },
     {
      "w": "to",
-     "t": 27.79
+     "t": 29.272
     },
     {
      "w": "another",
-     "t": 28.017
+     "t": 29.508
     },
     {
      "w": "Scorpio.",
-     "t": 28.528
+     "t": 30.039
     }
    ]
   }

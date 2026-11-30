@@ -1,5 +1,5 @@
 {
- "duration": 30.839,
+ "duration": 34.337,
  "segments": [
   {
    "id": "hook",
@@ -307,49 +307,69 @@
   {
    "id": "cta",
    "sign": "pisces",
-   "text": "Pisces, which date are you waiting for? Tell me below.",
+   "text": "Pisces, subscribe so next month's forecast finds you first. Which date are you waiting for?",
    "start": 23.637,
-   "end": 27.219,
+   "end": 30.717,
    "words": [
     {
      "w": "Pisces,",
      "t": 23.637
     },
     {
-     "w": "which",
-     "t": 24.192
+     "w": "subscribe",
+     "t": 24.326
     },
     {
-     "w": "date",
-     "t": 24.545
+     "w": "so",
+     "t": 25.015
     },
     {
-     "w": "are",
-     "t": 24.848
+     "w": "next",
+     "t": 25.266
+    },
+    {
+     "w": "month's",
+     "t": 25.642
+    },
+    {
+     "w": "forecast",
+     "t": 26.206
+    },
+    {
+     "w": "finds",
+     "t": 26.832
     },
     {
      "w": "you",
-     "t": 25.1
+     "t": 27.271
+    },
+    {
+     "w": "first.",
+     "t": 27.584
+    },
+    {
+     "w": "Which",
+     "t": 28.211
+    },
+    {
+     "w": "date",
+     "t": 28.649
+    },
+    {
+     "w": "are",
+     "t": 29.025
+    },
+    {
+     "w": "you",
+     "t": 29.338
     },
     {
      "w": "waiting",
-     "t": 25.352
+     "t": 29.652
     },
     {
      "w": "for?",
-     "t": 25.807
-    },
-    {
-     "w": "Tell",
-     "t": 26.21
-    },
-    {
-     "w": "me",
-     "t": 26.513
-    },
-    {
-     "w": "below.",
-     "t": 26.715
+     "t": 30.215
     }
    ]
   }

@@ -1,5 +1,5 @@
 {
- "duration": 33.475,
+ "duration": 35.002,
  "segments": [
   {
    "id": "hook",
@@ -323,53 +323,61 @@
   {
    "id": "cta",
    "sign": "aquarius",
-   "text": "Aquarius, save this for later, and send it to another Aquarius.",
+   "text": "Aquarius, subscribe for your reading every month, and send this to another Aquarius.",
    "start": 25.135,
-   "end": 29.855,
+   "end": 31.382,
    "words": [
     {
      "w": "Aquarius,",
      "t": 25.135
     },
     {
-     "w": "save",
-     "t": 25.893
-    },
-    {
-     "w": "this",
-     "t": 26.242
+     "w": "subscribe",
+     "t": 25.916
     },
     {
      "w": "for",
-     "t": 26.592
+     "t": 26.577
     },
     {
-     "w": "later,",
-     "t": 26.883
+     "w": "your",
+     "t": 26.877
+    },
+    {
+     "w": "reading",
+     "t": 27.238
+    },
+    {
+     "w": "every",
+     "t": 27.778
+    },
+    {
+     "w": "month,",
+     "t": 28.199
     },
     {
      "w": "and",
-     "t": 27.466
+     "t": 28.8
     },
     {
      "w": "send",
-     "t": 27.757
+     "t": 29.1
     },
     {
-     "w": "it",
-     "t": 28.107
+     "w": "this",
+     "t": 29.46
     },
     {
      "w": "to",
-     "t": 28.34
+     "t": 29.821
     },
     {
      "w": "another",
-     "t": 28.573
+     "t": 30.061
     },
     {
      "w": "Aquarius.",
-     "t": 29.097
+     "t": 30.602
     }
    ]
   }

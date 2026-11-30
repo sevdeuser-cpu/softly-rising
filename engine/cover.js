@@ -12,7 +12,7 @@ const MIME = { '.html':'text/html','.js':'text/javascript','.json':'application/
   await p.evaluate(() => window.init()); await p.evaluate(() => document.fonts.ready);
   await p.evaluate(([t, lines, top]) => {
     window.setFrame(+t);
-    for (const id of ['cap', 'pbar', 'label']) document.getElementById(id).style.display = 'none';
+    for (const id of ['cap', 'pbar', 'label', 'sub']) document.getElementById(id).style.display = 'none';
     const H = document.getElementById('hooktxt');
     H.innerHTML = JSON.parse(lines).map((x, j) => `<div class="${x.startsWith('~') ? 'h2' : 'h1'}">${x.replace(/^~/, '')}</div>`).join('');
     H.style.cssText = 'opacity:1;transform:none;top:' + top + 'px';

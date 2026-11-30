@@ -23,7 +23,9 @@ H = {  # house: (short name, venus, new moon, sun, full moon, word)
  12: ("rest", "Venus whispers that rest is a kind of love.", "a new moon asks you to rest and dream.", "the Sun moves into your quiet place. Slow down.", "the full moon closes a chapter, softly.", "rest"),
 }
 HOOKS = ["{S}, December has a message for you.", "{S}, here's what December is bringing you.", "{S}, this is your December."]
-CTAS = ["{S}, save this, and comment a heart if you felt it.", "{S}, save this for later, and send it to another {S}.", "{S}, which date are you waiting for? Tell me below."]
+CTAS = ["{S}, subscribe so you never miss your sign's forecast. And comment a heart if you felt it.",
+        "{S}, subscribe for your reading every month, and send this to another {S}.",
+        "{S}, subscribe so next month's forecast finds you first. Which date are you waiting for?"]
 
 def house(sign_i, ev):
     return (EV[ev] - sign_i) % 12 + 1
@@ -66,7 +68,7 @@ Exact times (UTC): New Moon Dec 9 00:51 · Solstice Dec 21 20:49 · Full Moon De
 Whole-sign houses from your Sun sign — check your rising sign's video too!
 
 💬 {S}, which date are you waiting for? Comment below.
-✨ Follow The Softly Rising for all 12 signs and your daily sky.
+🔔 Subscribe so you never miss your sign's forecast — all 12 signs, every month.
 
 Heal. Glow. Rise.
 

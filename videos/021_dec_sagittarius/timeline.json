@@ -1,5 +1,5 @@
 {
- "duration": 30.29,
+ "duration": 33.776,
  "segments": [
   {
    "id": "hook",
@@ -307,49 +307,69 @@
   {
    "id": "cta",
    "sign": "sagittarius",
-   "text": "Sagittarius, which date are you waiting for? Tell me below.",
+   "text": "Sagittarius, subscribe so next month's forecast finds you first. Which date are you waiting for?",
    "start": 22.591,
-   "end": 26.67,
+   "end": 30.156,
    "words": [
     {
      "w": "Sagittarius,",
      "t": 22.591
     },
     {
-     "w": "which",
-     "t": 23.449
+     "w": "subscribe",
+     "t": 23.616
     },
     {
-     "w": "date",
-     "t": 23.825
+     "w": "so",
+     "t": 24.322
     },
     {
-     "w": "are",
-     "t": 24.147
+     "w": "next",
+     "t": 24.578
+    },
+    {
+     "w": "month's",
+     "t": 24.963
+    },
+    {
+     "w": "forecast",
+     "t": 25.54
+    },
+    {
+     "w": "finds",
+     "t": 26.181
     },
     {
      "w": "you",
-     "t": 24.416
+     "t": 26.63
+    },
+    {
+     "w": "first.",
+     "t": 26.951
+    },
+    {
+     "w": "Which",
+     "t": 27.592
+    },
+    {
+     "w": "date",
+     "t": 28.041
+    },
+    {
+     "w": "are",
+     "t": 28.425
+    },
+    {
+     "w": "you",
+     "t": 28.746
     },
     {
      "w": "waiting",
-     "t": 24.684
+     "t": 29.066
     },
     {
      "w": "for?",
-     "t": 25.167
-    },
-    {
-     "w": "Tell",
-     "t": 25.597
-    },
-    {
-     "w": "me",
-     "t": 25.919
-    },
-    {
-     "w": "below.",
-     "t": 26.133
+     "t": 29.643
     }
    ]
   }
