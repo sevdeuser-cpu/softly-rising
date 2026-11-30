@@ -1,0 +1,76 @@
+{
+ "title": "Cancer in December 2026",
+ "voice": "af_nicole:0.7,af_heart:0.3",
+ "speed": 1.08,
+ "hook": [
+  "CANCER",
+  "in",
+  "DECEMBER"
+ ],
+ "keys": [
+  "venus",
+  "moon",
+  "sun",
+  "christmas",
+  "december",
+  "cancer",
+  "rhythm",
+  "fourth",
+  "ninth",
+  "twenty-first"
+ ],
+ "segments": [
+  {
+   "id": "hook",
+   "sign": "cancer",
+   "text": "Cancer, December has a message for you."
+  },
+  {
+   "id": "venus",
+   "sign": "cancer",
+   "house": 5,
+   "title": "DEC 4",
+   "glyph": "\u2640",
+   "sub": "venus \u00b7 joy and romance",
+   "text": "From December fourth, Venus brings romance and play. Flirt a little."
+  },
+  {
+   "id": "newmoon",
+   "sign": "cancer",
+   "house": 6,
+   "title": "DEC 9",
+   "glyph": "\u25cf",
+   "sub": "new moon \u00b7 your daily rhythm",
+   "text": "On the ninth, a new moon resets your daily rhythm."
+  },
+  {
+   "id": "sun",
+   "sign": "cancer",
+   "house": 7,
+   "title": "DEC 21",
+   "glyph": "\u2609",
+   "sub": "solstice \u00b7 your relationships",
+   "text": "On the twenty-first, the Sun shines on your partnerships. Meet them halfway."
+  },
+  {
+   "id": "fullmoon",
+   "sign": "cancer",
+   "house": 1,
+   "title": "DEC 24",
+   "glyph": "\u25cb",
+   "sub": "cold moon \u00b7 you",
+   "text": "And around Christmas, the full moon closes an old version of you. Let it go."
+  },
+  {
+   "id": "word",
+   "sign": "cancer",
+   "word": "rhythm",
+   "text": "Your word for December: rhythm."
+  },
+  {
+   "id": "cta",
+   "sign": "cancer",
+   "text": "Cancer, save this, and comment a heart if you felt it."
+  }
+ ]
+}

@@ -1,0 +1,390 @@
+{
+ "duration": 31.647,
+ "segments": [
+  {
+   "id": "hook",
+   "sign": "leo",
+   "text": "Leo, here's what December is bringing you.",
+   "start": 0.12,
+   "end": 2.435,
+   "words": [
+    {
+     "w": "Leo,",
+     "t": 0.12
+    },
+    {
+     "w": "here's",
+     "t": 0.463
+    },
+    {
+     "w": "what",
+     "t": 0.806
+    },
+    {
+     "w": "December",
+     "t": 1.063
+    },
+    {
+     "w": "is",
+     "t": 1.492
+    },
+    {
+     "w": "bringing",
+     "t": 1.663
+    },
+    {
+     "w": "you.",
+     "t": 2.092
+    }
+   ]
+  },
+  {
+   "id": "venus",
+   "sign": "leo",
+   "house": 4,
+   "title": "DEC 4",
+   "glyph": "\u2640",
+   "sub": "venus \u00b7 home",
+   "text": "From December fourth, Venus makes home feel like a hug again.",
+   "start": 2.655,
+   "end": 6.811,
+   "words": [
+    {
+     "w": "From",
+     "t": 2.655
+    },
+    {
+     "w": "December",
+     "t": 2.979
+    },
+    {
+     "w": "fourth,",
+     "t": 3.518
+    },
+    {
+     "w": "Venus",
+     "t": 4.112
+    },
+    {
+     "w": "makes",
+     "t": 4.49
+    },
+    {
+     "w": "home",
+     "t": 4.868
+    },
+    {
+     "w": "feel",
+     "t": 5.191
+    },
+    {
+     "w": "like",
+     "t": 5.515
+    },
+    {
+     "w": "a",
+     "t": 5.839
+    },
+    {
+     "w": "hug",
+     "t": 6.001
+    },
+    {
+     "w": "again.",
+     "t": 6.271
+    }
+   ]
+  },
+  {
+   "id": "newmoon",
+   "sign": "leo",
+   "house": 5,
+   "title": "DEC 9",
+   "glyph": "\u25cf",
+   "sub": "new moon \u00b7 joy and romance",
+   "text": "On the ninth, a new moon sparks fresh joy. Make something just for fun.",
+   "start": 7.03,
+   "end": 12.122,
+   "words": [
+    {
+     "w": "On",
+     "t": 7.03
+    },
+    {
+     "w": "the",
+     "t": 7.252
+    },
+    {
+     "w": "ninth,",
+     "t": 7.529
+    },
+    {
+     "w": "a",
+     "t": 8.082
+    },
+    {
+     "w": "new",
+     "t": 8.248
+    },
+    {
+     "w": "moon",
+     "t": 8.525
+    },
+    {
+     "w": "sparks",
+     "t": 8.857
+    },
+    {
+     "w": "fresh",
+     "t": 9.299
+    },
+    {
+     "w": "joy.",
+     "t": 9.687
+    },
+    {
+     "w": "Make",
+     "t": 10.13
+    },
+    {
+     "w": "something",
+     "t": 10.462
+    },
+    {
+     "w": "just",
+     "t": 11.07
+    },
+    {
+     "w": "for",
+     "t": 11.402
+    },
+    {
+     "w": "fun.",
+     "t": 11.679
+    }
+   ]
+  },
+  {
+   "id": "sun",
+   "sign": "leo",
+   "house": 6,
+   "title": "DEC 21",
+   "glyph": "\u2609",
+   "sub": "solstice \u00b7 your daily rhythm",
+   "text": "On the twenty-first, the Sun turns your focus to routines that hold you up.",
+   "start": 12.342,
+   "end": 17.236,
+   "words": [
+    {
+     "w": "On",
+     "t": 12.342
+    },
+    {
+     "w": "the",
+     "t": 12.552
+    },
+    {
+     "w": "twenty-first,",
+     "t": 12.815
+    },
+    {
+     "w": "the",
+     "t": 13.657
+    },
+    {
+     "w": "Sun",
+     "t": 13.921
+    },
+    {
+     "w": "turns",
+     "t": 14.184
+    },
+    {
+     "w": "your",
+     "t": 14.552
+    },
+    {
+     "w": "focus",
+     "t": 14.868
+    },
+    {
+     "w": "to",
+     "t": 15.236
+    },
+    {
+     "w": "routines",
+     "t": 15.447
+    },
+    {
+     "w": "that",
+     "t": 15.973
+    },
+    {
+     "w": "hold",
+     "t": 16.289
+    },
+    {
+     "w": "you",
+     "t": 16.605
+    },
+    {
+     "w": "up.",
+     "t": 16.868
+    }
+   ]
+  },
+  {
+   "id": "fullmoon",
+   "sign": "leo",
+   "house": 12,
+   "title": "DEC 24",
+   "glyph": "\u25cb",
+   "sub": "cold moon \u00b7 rest",
+   "text": "And around Christmas, the full moon closes a chapter, softly.",
+   "start": 17.456,
+   "end": 21.604,
+   "words": [
+    {
+     "w": "And",
+     "t": 17.456
+    },
+    {
+     "w": "around",
+     "t": 17.722
+    },
+    {
+     "w": "Christmas,",
+     "t": 18.147
+    },
+    {
+     "w": "the",
+     "t": 18.892
+    },
+    {
+     "w": "full",
+     "t": 19.158
+    },
+    {
+     "w": "moon",
+     "t": 19.477
+    },
+    {
+     "w": "closes",
+     "t": 19.796
+    },
+    {
+     "w": "a",
+     "t": 20.221
+    },
+    {
+     "w": "chapter,",
+     "t": 20.381
+    },
+    {
+     "w": "softly.",
+     "t": 21.019
+    }
+   ]
+  },
+  {
+   "id": "word",
+   "sign": "leo",
+   "word": "joy",
+   "text": "Your word for December: joy.",
+   "start": 21.824,
+   "end": 23.925,
+   "words": [
+    {
+     "w": "Your",
+     "t": 21.824
+    },
+    {
+     "w": "word",
+     "t": 22.184
+    },
+    {
+     "w": "for",
+     "t": 22.544
+    },
+    {
+     "w": "December:",
+     "t": 22.844
+    },
+    {
+     "w": "joy.",
+     "t": 23.445
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "sign": "leo",
+   "text": "Leo, save this for later, and send it to another Leo.",
+   "start": 24.145,
+   "end": 28.027,
+   "words": [
+    {
+     "w": "Leo,",
+     "t": 24.145
+    },
+    {
+     "w": "save",
+     "t": 24.582
+    },
+    {
+     "w": "this",
+     "t": 24.91
+    },
+    {
+     "w": "for",
+     "t": 25.239
+    },
+    {
+     "w": "later,",
+     "t": 25.512
+    },
+    {
+     "w": "and",
+     "t": 26.059
+    },
+    {
+     "w": "send",
+     "t": 26.332
+    },
+    {
+     "w": "it",
+     "t": 26.66
+    },
+    {
+     "w": "to",
+     "t": 26.879
+    },
+    {
+     "w": "another",
+     "t": 27.098
+    },
+    {
+     "w": "Leo.",
+     "t": 27.59
+    }
+   ]
+  }
+ ],
+ "hook": [
+  "LEO",
+  "in",
+  "DECEMBER"
+ ],
+ "keys": [
+  "venus",
+  "moon",
+  "sun",
+  "christmas",
+  "december",
+  "leo",
+  "joy",
+  "fourth",
+  "ninth",
+  "twenty-first"
+ ]
+}

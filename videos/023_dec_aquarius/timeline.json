@@ -1,0 +1,394 @@
+{
+ "duration": 33.475,
+ "segments": [
+  {
+   "id": "hook",
+   "sign": "aquarius",
+   "text": "Aquarius, here's what December is bringing you.",
+   "start": 0.12,
+   "end": 2.807,
+   "words": [
+    {
+     "w": "Aquarius,",
+     "t": 0.12
+    },
+    {
+     "w": "here's",
+     "t": 0.712
+    },
+    {
+     "w": "what",
+     "t": 1.076
+    },
+    {
+     "w": "December",
+     "t": 1.35
+    },
+    {
+     "w": "is",
+     "t": 1.805
+    },
+    {
+     "w": "bringing",
+     "t": 1.987
+    },
+    {
+     "w": "you.",
+     "t": 2.442
+    }
+   ]
+  },
+  {
+   "id": "venus",
+   "sign": "aquarius",
+   "house": 10,
+   "title": "DEC 4",
+   "glyph": "\u2640",
+   "sub": "venus \u00b7 your goals",
+   "text": "From December fourth, Venus brings charm to your work. People notice you.",
+   "start": 3.027,
+   "end": 8.262,
+   "words": [
+    {
+     "w": "From",
+     "t": 3.027
+    },
+    {
+     "w": "December",
+     "t": 3.368
+    },
+    {
+     "w": "fourth,",
+     "t": 3.937
+    },
+    {
+     "w": "Venus",
+     "t": 4.563
+    },
+    {
+     "w": "brings",
+     "t": 4.962
+    },
+    {
+     "w": "charm",
+     "t": 5.417
+    },
+    {
+     "w": "to",
+     "t": 5.815
+    },
+    {
+     "w": "your",
+     "t": 6.043
+    },
+    {
+     "w": "work.",
+     "t": 6.384
+    },
+    {
+     "w": "People",
+     "t": 6.897
+    },
+    {
+     "w": "notice",
+     "t": 7.352
+    },
+    {
+     "w": "you.",
+     "t": 7.807
+    }
+   ]
+  },
+  {
+   "id": "newmoon",
+   "sign": "aquarius",
+   "house": 11,
+   "title": "DEC 9",
+   "glyph": "\u25cf",
+   "sub": "new moon \u00b7 your people",
+   "text": "On the ninth, a new moon brings new people into your circle.",
+   "start": 8.482,
+   "end": 11.918,
+   "words": [
+    {
+     "w": "On",
+     "t": 8.482
+    },
+    {
+     "w": "the",
+     "t": 8.661
+    },
+    {
+     "w": "ninth,",
+     "t": 8.884
+    },
+    {
+     "w": "a",
+     "t": 9.33
+    },
+    {
+     "w": "new",
+     "t": 9.464
+    },
+    {
+     "w": "moon",
+     "t": 9.687
+    },
+    {
+     "w": "brings",
+     "t": 9.955
+    },
+    {
+     "w": "new",
+     "t": 10.312
+    },
+    {
+     "w": "people",
+     "t": 10.535
+    },
+    {
+     "w": "into",
+     "t": 10.892
+    },
+    {
+     "w": "your",
+     "t": 11.159
+    },
+    {
+     "w": "circle.",
+     "t": 11.427
+    }
+   ]
+  },
+  {
+   "id": "sun",
+   "sign": "aquarius",
+   "house": 12,
+   "title": "DEC 21",
+   "glyph": "\u2609",
+   "sub": "solstice \u00b7 rest",
+   "text": "On the twenty-first, the Sun moves into your quiet place. Slow down.",
+   "start": 12.138,
+   "end": 17.266,
+   "words": [
+    {
+     "w": "On",
+     "t": 12.138
+    },
+    {
+     "w": "the",
+     "t": 12.376
+    },
+    {
+     "w": "twenty-first,",
+     "t": 12.675
+    },
+    {
+     "w": "the",
+     "t": 13.629
+    },
+    {
+     "w": "Sun",
+     "t": 13.927
+    },
+    {
+     "w": "moves",
+     "t": 14.225
+    },
+    {
+     "w": "into",
+     "t": 14.642
+    },
+    {
+     "w": "your",
+     "t": 15.0
+    },
+    {
+     "w": "quiet",
+     "t": 15.358
+    },
+    {
+     "w": "place.",
+     "t": 15.775
+    },
+    {
+     "w": "Slow",
+     "t": 16.371
+    },
+    {
+     "w": "down.",
+     "t": 16.729
+    }
+   ]
+  },
+  {
+   "id": "fullmoon",
+   "sign": "aquarius",
+   "house": 6,
+   "title": "DEC 24",
+   "glyph": "\u25cb",
+   "sub": "cold moon \u00b7 your daily rhythm",
+   "text": "And around Christmas, the full moon lets you drop a routine that drains you.",
+   "start": 17.486,
+   "end": 22.465,
+   "words": [
+    {
+     "w": "And",
+     "t": 17.486
+    },
+    {
+     "w": "around",
+     "t": 17.748
+    },
+    {
+     "w": "Christmas,",
+     "t": 18.167
+    },
+    {
+     "w": "the",
+     "t": 18.901
+    },
+    {
+     "w": "full",
+     "t": 19.163
+    },
+    {
+     "w": "moon",
+     "t": 19.477
+    },
+    {
+     "w": "lets",
+     "t": 19.792
+    },
+    {
+     "w": "you",
+     "t": 20.106
+    },
+    {
+     "w": "drop",
+     "t": 20.368
+    },
+    {
+     "w": "a",
+     "t": 20.683
+    },
+    {
+     "w": "routine",
+     "t": 20.84
+    },
+    {
+     "w": "that",
+     "t": 21.312
+    },
+    {
+     "w": "drains",
+     "t": 21.626
+    },
+    {
+     "w": "you.",
+     "t": 22.046
+    }
+   ]
+  },
+  {
+   "id": "word",
+   "sign": "aquarius",
+   "word": "circle",
+   "text": "Your word for December: circle.",
+   "start": 22.685,
+   "end": 24.915,
+   "words": [
+    {
+     "w": "Your",
+     "t": 22.685
+    },
+    {
+     "w": "word",
+     "t": 23.037
+    },
+    {
+     "w": "for",
+     "t": 23.389
+    },
+    {
+     "w": "December:",
+     "t": 23.683
+    },
+    {
+     "w": "circle.",
+     "t": 24.27
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "sign": "aquarius",
+   "text": "Aquarius, save this for later, and send it to another Aquarius.",
+   "start": 25.135,
+   "end": 29.855,
+   "words": [
+    {
+     "w": "Aquarius,",
+     "t": 25.135
+    },
+    {
+     "w": "save",
+     "t": 25.893
+    },
+    {
+     "w": "this",
+     "t": 26.242
+    },
+    {
+     "w": "for",
+     "t": 26.592
+    },
+    {
+     "w": "later,",
+     "t": 26.883
+    },
+    {
+     "w": "and",
+     "t": 27.466
+    },
+    {
+     "w": "send",
+     "t": 27.757
+    },
+    {
+     "w": "it",
+     "t": 28.107
+    },
+    {
+     "w": "to",
+     "t": 28.34
+    },
+    {
+     "w": "another",
+     "t": 28.573
+    },
+    {
+     "w": "Aquarius.",
+     "t": 29.097
+    }
+   ]
+  }
+ ],
+ "hook": [
+  "AQUARIUS",
+  "in",
+  "DECEMBER"
+ ],
+ "keys": [
+  "venus",
+  "moon",
+  "sun",
+  "christmas",
+  "december",
+  "aquarius",
+  "circle",
+  "fourth",
+  "ninth",
+  "twenty-first"
+ ]
+}

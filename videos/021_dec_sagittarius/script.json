@@ -1,0 +1,76 @@
+{
+ "title": "Sagittarius in December 2026",
+ "voice": "af_nicole:0.7,af_heart:0.3",
+ "speed": 1.08,
+ "hook": [
+  "SAGITTARIUS",
+  "in",
+  "DECEMBER"
+ ],
+ "keys": [
+  "venus",
+  "moon",
+  "sun",
+  "christmas",
+  "december",
+  "sagittarius",
+  "renewal",
+  "fourth",
+  "ninth",
+  "twenty-first"
+ ],
+ "segments": [
+  {
+   "id": "hook",
+   "sign": "sagittarius",
+   "text": "Sagittarius, this is your December."
+  },
+  {
+   "id": "venus",
+   "sign": "sagittarius",
+   "house": 12,
+   "title": "DEC 4",
+   "glyph": "\u2640",
+   "sub": "venus \u00b7 rest",
+   "text": "From December fourth, Venus whispers that rest is a kind of love."
+  },
+  {
+   "id": "newmoon",
+   "sign": "sagittarius",
+   "house": 1,
+   "title": "DEC 9",
+   "glyph": "\u25cf",
+   "sub": "new moon \u00b7 you",
+   "text": "On the ninth, a new moon starts a new chapter of you."
+  },
+  {
+   "id": "sun",
+   "sign": "sagittarius",
+   "house": 2,
+   "title": "DEC 21",
+   "glyph": "\u2609",
+   "sub": "solstice \u00b7 what you value",
+   "text": "On the twenty-first, the Sun asks what you're worth to yourself."
+  },
+  {
+   "id": "fullmoon",
+   "sign": "sagittarius",
+   "house": 8,
+   "title": "DEC 24",
+   "glyph": "\u25cb",
+   "sub": "cold moon \u00b7 deep bonds",
+   "text": "And around Christmas, the full moon helps you release what you've been carrying."
+  },
+  {
+   "id": "word",
+   "sign": "sagittarius",
+   "word": "renewal",
+   "text": "Your word for December: renewal."
+  },
+  {
+   "id": "cta",
+   "sign": "sagittarius",
+   "text": "Sagittarius, which date are you waiting for? Tell me below."
+  }
+ ]
+}

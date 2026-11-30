@@ -1,0 +1,76 @@
+{
+ "title": "Gemini in December 2026",
+ "voice": "af_nicole:0.7,af_heart:0.3",
+ "speed": 1.08,
+ "hook": [
+  "GEMINI",
+  "in",
+  "DECEMBER"
+ ],
+ "keys": [
+  "venus",
+  "moon",
+  "sun",
+  "christmas",
+  "december",
+  "gemini",
+  "together",
+  "fourth",
+  "ninth",
+  "twenty-first"
+ ],
+ "segments": [
+  {
+   "id": "hook",
+   "sign": "gemini",
+   "text": "Gemini, this is your December."
+  },
+  {
+   "id": "venus",
+   "sign": "gemini",
+   "house": 6,
+   "title": "DEC 4",
+   "glyph": "\u2640",
+   "sub": "venus \u00b7 your daily rhythm",
+   "text": "From December fourth, Venus makes your days gentler. Small rituals, big comfort."
+  },
+  {
+   "id": "newmoon",
+   "sign": "gemini",
+   "house": 7,
+   "title": "DEC 9",
+   "glyph": "\u25cf",
+   "sub": "new moon \u00b7 your relationships",
+   "text": "On the ninth, a new moon brings a new connection, or a fresh start with someone."
+  },
+  {
+   "id": "sun",
+   "sign": "gemini",
+   "house": 8,
+   "title": "DEC 21",
+   "glyph": "\u2609",
+   "sub": "solstice \u00b7 deep bonds",
+   "text": "On the twenty-first, something hidden comes gently to light."
+  },
+  {
+   "id": "fullmoon",
+   "sign": "gemini",
+   "house": 2,
+   "title": "DEC 24",
+   "glyph": "\u25cb",
+   "sub": "cold moon \u00b7 what you value",
+   "text": "And around Christmas, the full moon releases a habit that costs you peace."
+  },
+  {
+   "id": "word",
+   "sign": "gemini",
+   "word": "together",
+   "text": "Your word for December: together."
+  },
+  {
+   "id": "cta",
+   "sign": "gemini",
+   "text": "Gemini, which date are you waiting for? Tell me below."
+  }
+ ]
+}

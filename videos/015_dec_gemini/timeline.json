@@ -1,0 +1,382 @@
+{
+ "duration": 33.095,
+ "segments": [
+  {
+   "id": "hook",
+   "sign": "gemini",
+   "text": "Gemini, this is your December.",
+   "start": 0.12,
+   "end": 2.165,
+   "words": [
+    {
+     "w": "Gemini,",
+     "t": 0.12
+    },
+    {
+     "w": "this",
+     "t": 0.682
+    },
+    {
+     "w": "is",
+     "t": 0.989
+    },
+    {
+     "w": "your",
+     "t": 1.193
+    },
+    {
+     "w": "December.",
+     "t": 1.5
+    }
+   ]
+  },
+  {
+   "id": "venus",
+   "sign": "gemini",
+   "house": 6,
+   "title": "DEC 4",
+   "glyph": "\u2640",
+   "sub": "venus \u00b7 your daily rhythm",
+   "text": "From December fourth, Venus makes your days gentler. Small rituals, big comfort.",
+   "start": 2.385,
+   "end": 8.496,
+   "words": [
+    {
+     "w": "From",
+     "t": 2.385
+    },
+    {
+     "w": "December",
+     "t": 2.748
+    },
+    {
+     "w": "fourth,",
+     "t": 3.353
+    },
+    {
+     "w": "Venus",
+     "t": 4.018
+    },
+    {
+     "w": "makes",
+     "t": 4.442
+    },
+    {
+     "w": "your",
+     "t": 4.866
+    },
+    {
+     "w": "days",
+     "t": 5.229
+    },
+    {
+     "w": "gentler.",
+     "t": 5.592
+    },
+    {
+     "w": "Small",
+     "t": 6.318
+    },
+    {
+     "w": "rituals,",
+     "t": 6.741
+    },
+    {
+     "w": "big",
+     "t": 7.468
+    },
+    {
+     "w": "comfort.",
+     "t": 7.77
+    }
+   ]
+  },
+  {
+   "id": "newmoon",
+   "sign": "gemini",
+   "house": 7,
+   "title": "DEC 9",
+   "glyph": "\u25cf",
+   "sub": "new moon \u00b7 your relationships",
+   "text": "On the ninth, a new moon brings a new connection, or a fresh start with someone.",
+   "start": 8.716,
+   "end": 14.0,
+   "words": [
+    {
+     "w": "On",
+     "t": 8.716
+    },
+    {
+     "w": "the",
+     "t": 8.921
+    },
+    {
+     "w": "ninth,",
+     "t": 9.178
+    },
+    {
+     "w": "a",
+     "t": 9.691
+    },
+    {
+     "w": "new",
+     "t": 9.845
+    },
+    {
+     "w": "moon",
+     "t": 10.101
+    },
+    {
+     "w": "brings",
+     "t": 10.409
+    },
+    {
+     "w": "a",
+     "t": 10.82
+    },
+    {
+     "w": "new",
+     "t": 10.973
+    },
+    {
+     "w": "connection,",
+     "t": 11.23
+    },
+    {
+     "w": "or",
+     "t": 11.999
+    },
+    {
+     "w": "a",
+     "t": 12.205
+    },
+    {
+     "w": "fresh",
+     "t": 12.359
+    },
+    {
+     "w": "start",
+     "t": 12.718
+    },
+    {
+     "w": "with",
+     "t": 13.077
+    },
+    {
+     "w": "someone.",
+     "t": 13.385
+    }
+   ]
+  },
+  {
+   "id": "sun",
+   "sign": "gemini",
+   "house": 8,
+   "title": "DEC 21",
+   "glyph": "\u2609",
+   "sub": "solstice \u00b7 deep bonds",
+   "text": "On the twenty-first, something hidden comes gently to light.",
+   "start": 14.22,
+   "end": 17.979,
+   "words": [
+    {
+     "w": "On",
+     "t": 14.22
+    },
+    {
+     "w": "the",
+     "t": 14.426
+    },
+    {
+     "w": "twenty-first,",
+     "t": 14.684
+    },
+    {
+     "w": "something",
+     "t": 15.507
+    },
+    {
+     "w": "hidden",
+     "t": 16.074
+    },
+    {
+     "w": "comes",
+     "t": 16.486
+    },
+    {
+     "w": "gently",
+     "t": 16.846
+    },
+    {
+     "w": "to",
+     "t": 17.258
+    },
+    {
+     "w": "light.",
+     "t": 17.464
+    }
+   ]
+  },
+  {
+   "id": "fullmoon",
+   "sign": "gemini",
+   "house": 2,
+   "title": "DEC 24",
+   "glyph": "\u25cb",
+   "sub": "cold moon \u00b7 what you value",
+   "text": "And around Christmas, the full moon releases a habit that costs you peace.",
+   "start": 18.199,
+   "end": 23.153,
+   "words": [
+    {
+     "w": "And",
+     "t": 18.199
+    },
+    {
+     "w": "around",
+     "t": 18.468
+    },
+    {
+     "w": "Christmas,",
+     "t": 18.899
+    },
+    {
+     "w": "the",
+     "t": 19.653
+    },
+    {
+     "w": "full",
+     "t": 19.922
+    },
+    {
+     "w": "moon",
+     "t": 20.245
+    },
+    {
+     "w": "releases",
+     "t": 20.568
+    },
+    {
+     "w": "a",
+     "t": 21.107
+    },
+    {
+     "w": "habit",
+     "t": 21.268
+    },
+    {
+     "w": "that",
+     "t": 21.645
+    },
+    {
+     "w": "costs",
+     "t": 21.968
+    },
+    {
+     "w": "you",
+     "t": 22.345
+    },
+    {
+     "w": "peace.",
+     "t": 22.614
+    }
+   ]
+  },
+  {
+   "id": "word",
+   "sign": "gemini",
+   "word": "together",
+   "text": "Your word for December: together.",
+   "start": 23.373,
+   "end": 25.578,
+   "words": [
+    {
+     "w": "Your",
+     "t": 23.373
+    },
+    {
+     "w": "word",
+     "t": 23.704
+    },
+    {
+     "w": "for",
+     "t": 24.034
+    },
+    {
+     "w": "December:",
+     "t": 24.31
+    },
+    {
+     "w": "together.",
+     "t": 24.861
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "sign": "gemini",
+   "text": "Gemini, which date are you waiting for? Tell me below.",
+   "start": 25.798,
+   "end": 29.475,
+   "words": [
+    {
+     "w": "Gemini,",
+     "t": 25.798
+    },
+    {
+     "w": "which",
+     "t": 26.368
+    },
+    {
+     "w": "date",
+     "t": 26.73
+    },
+    {
+     "w": "are",
+     "t": 27.041
+    },
+    {
+     "w": "you",
+     "t": 27.3
+    },
+    {
+     "w": "waiting",
+     "t": 27.559
+    },
+    {
+     "w": "for?",
+     "t": 28.025
+    },
+    {
+     "w": "Tell",
+     "t": 28.439
+    },
+    {
+     "w": "me",
+     "t": 28.75
+    },
+    {
+     "w": "below.",
+     "t": 28.957
+    }
+   ]
+  }
+ ],
+ "hook": [
+  "GEMINI",
+  "in",
+  "DECEMBER"
+ ],
+ "keys": [
+  "venus",
+  "moon",
+  "sun",
+  "christmas",
+  "december",
+  "gemini",
+  "together",
+  "fourth",
+  "ninth",
+  "twenty-first"
+ ]
+}

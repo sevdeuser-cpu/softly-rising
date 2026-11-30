@@ -1,0 +1,76 @@
+{
+ "title": "Libra in December 2026",
+ "voice": "af_nicole:0.7,af_heart:0.3",
+ "speed": 1.08,
+ "hook": [
+  "LIBRA",
+  "in",
+  "DECEMBER"
+ ],
+ "keys": [
+  "venus",
+  "moon",
+  "sun",
+  "christmas",
+  "december",
+  "libra",
+  "voice",
+  "fourth",
+  "ninth",
+  "twenty-first"
+ ],
+ "segments": [
+  {
+   "id": "hook",
+   "sign": "libra",
+   "text": "Libra, December has a message for you."
+  },
+  {
+   "id": "venus",
+   "sign": "libra",
+   "house": 2,
+   "title": "DEC 4",
+   "glyph": "\u2640",
+   "sub": "venus \u00b7 what you value",
+   "text": "From December fourth, Venus brings sweetness to your comforts. Be gentle with yourself."
+  },
+  {
+   "id": "newmoon",
+   "sign": "libra",
+   "house": 3,
+   "title": "DEC 9",
+   "glyph": "\u25cf",
+   "sub": "new moon \u00b7 your words",
+   "text": "On the ninth, a new moon opens a new conversation."
+  },
+  {
+   "id": "sun",
+   "sign": "libra",
+   "house": 4,
+   "title": "DEC 21",
+   "glyph": "\u2609",
+   "sub": "solstice \u00b7 home",
+   "text": "On the twenty-first, the Sun pulls you back to your roots."
+  },
+  {
+   "id": "fullmoon",
+   "sign": "libra",
+   "house": 10,
+   "title": "DEC 24",
+   "glyph": "\u25cb",
+   "sub": "cold moon \u00b7 your goals",
+   "text": "And around Christmas, the full moon crowns something you've worked for."
+  },
+  {
+   "id": "word",
+   "sign": "libra",
+   "word": "voice",
+   "text": "Your word for December: voice."
+  },
+  {
+   "id": "cta",
+   "sign": "libra",
+   "text": "Libra, save this, and comment a heart if you felt it."
+  }
+ ]
+}

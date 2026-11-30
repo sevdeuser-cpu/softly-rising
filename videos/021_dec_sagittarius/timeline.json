@@ -1,0 +1,374 @@
+{
+ "duration": 30.29,
+ "segments": [
+  {
+   "id": "hook",
+   "sign": "sagittarius",
+   "text": "Sagittarius, this is your December.",
+   "start": 0.12,
+   "end": 2.665,
+   "words": [
+    {
+     "w": "Sagittarius,",
+     "t": 0.12
+    },
+    {
+     "w": "this",
+     "t": 1.025
+    },
+    {
+     "w": "is",
+     "t": 1.364
+    },
+    {
+     "w": "your",
+     "t": 1.59
+    },
+    {
+     "w": "December.",
+     "t": 1.929
+    }
+   ]
+  },
+  {
+   "id": "venus",
+   "sign": "sagittarius",
+   "house": 12,
+   "title": "DEC 4",
+   "glyph": "\u2640",
+   "sub": "venus \u00b7 rest",
+   "text": "From December fourth, Venus whispers that rest is a kind of love.",
+   "start": 2.885,
+   "end": 7.329,
+   "words": [
+    {
+     "w": "From",
+     "t": 2.885
+    },
+    {
+     "w": "December",
+     "t": 3.21
+    },
+    {
+     "w": "fourth,",
+     "t": 3.752
+    },
+    {
+     "w": "Venus",
+     "t": 4.348
+    },
+    {
+     "w": "whispers",
+     "t": 4.728
+    },
+    {
+     "w": "that",
+     "t": 5.27
+    },
+    {
+     "w": "rest",
+     "t": 5.595
+    },
+    {
+     "w": "is",
+     "t": 5.92
+    },
+    {
+     "w": "a",
+     "t": 6.137
+    },
+    {
+     "w": "kind",
+     "t": 6.299
+    },
+    {
+     "w": "of",
+     "t": 6.625
+    },
+    {
+     "w": "love.",
+     "t": 6.842
+    }
+   ]
+  },
+  {
+   "id": "newmoon",
+   "sign": "sagittarius",
+   "house": 1,
+   "title": "DEC 9",
+   "glyph": "\u25cf",
+   "sub": "new moon \u00b7 you",
+   "text": "On the ninth, a new moon starts a new chapter of you.",
+   "start": 7.549,
+   "end": 10.69,
+   "words": [
+    {
+     "w": "On",
+     "t": 7.549
+    },
+    {
+     "w": "the",
+     "t": 7.729
+    },
+    {
+     "w": "ninth,",
+     "t": 7.953
+    },
+    {
+     "w": "a",
+     "t": 8.402
+    },
+    {
+     "w": "new",
+     "t": 8.537
+    },
+    {
+     "w": "moon",
+     "t": 8.761
+    },
+    {
+     "w": "starts",
+     "t": 9.03
+    },
+    {
+     "w": "a",
+     "t": 9.389
+    },
+    {
+     "w": "new",
+     "t": 9.524
+    },
+    {
+     "w": "chapter",
+     "t": 9.748
+    },
+    {
+     "w": "of",
+     "t": 10.152
+    },
+    {
+     "w": "you.",
+     "t": 10.331
+    }
+   ]
+  },
+  {
+   "id": "sun",
+   "sign": "sagittarius",
+   "house": 2,
+   "title": "DEC 21",
+   "glyph": "\u2609",
+   "sub": "solstice \u00b7 what you value",
+   "text": "On the twenty-first, the Sun asks what you're worth to yourself.",
+   "start": 10.91,
+   "end": 14.855,
+   "words": [
+    {
+     "w": "On",
+     "t": 10.91
+    },
+    {
+     "w": "the",
+     "t": 11.11
+    },
+    {
+     "w": "twenty-first,",
+     "t": 11.36
+    },
+    {
+     "w": "the",
+     "t": 12.159
+    },
+    {
+     "w": "Sun",
+     "t": 12.408
+    },
+    {
+     "w": "asks",
+     "t": 12.658
+    },
+    {
+     "w": "what",
+     "t": 12.957
+    },
+    {
+     "w": "you're",
+     "t": 13.257
+    },
+    {
+     "w": "worth",
+     "t": 13.656
+    },
+    {
+     "w": "to",
+     "t": 14.006
+    },
+    {
+     "w": "yourself.",
+     "t": 14.206
+    }
+   ]
+  },
+  {
+   "id": "fullmoon",
+   "sign": "sagittarius",
+   "house": 8,
+   "title": "DEC 24",
+   "glyph": "\u25cb",
+   "sub": "cold moon \u00b7 deep bonds",
+   "text": "And around Christmas, the full moon helps you release what you've been carrying.",
+   "start": 15.075,
+   "end": 19.943,
+   "words": [
+    {
+     "w": "And",
+     "t": 15.075
+    },
+    {
+     "w": "around",
+     "t": 15.323
+    },
+    {
+     "w": "Christmas,",
+     "t": 15.72
+    },
+    {
+     "w": "the",
+     "t": 16.416
+    },
+    {
+     "w": "full",
+     "t": 16.664
+    },
+    {
+     "w": "moon",
+     "t": 16.962
+    },
+    {
+     "w": "helps",
+     "t": 17.26
+    },
+    {
+     "w": "you",
+     "t": 17.608
+    },
+    {
+     "w": "release",
+     "t": 17.857
+    },
+    {
+     "w": "what",
+     "t": 18.304
+    },
+    {
+     "w": "you've",
+     "t": 18.602
+    },
+    {
+     "w": "been",
+     "t": 18.999
+    },
+    {
+     "w": "carrying.",
+     "t": 19.297
+    }
+   ]
+  },
+  {
+   "id": "word",
+   "sign": "sagittarius",
+   "word": "renewal",
+   "text": "Your word for December: renewal.",
+   "start": 20.163,
+   "end": 22.371,
+   "words": [
+    {
+     "w": "Your",
+     "t": 20.163
+    },
+    {
+     "w": "word",
+     "t": 20.503
+    },
+    {
+     "w": "for",
+     "t": 20.842
+    },
+    {
+     "w": "December:",
+     "t": 21.125
+    },
+    {
+     "w": "renewal.",
+     "t": 21.691
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "sign": "sagittarius",
+   "text": "Sagittarius, which date are you waiting for? Tell me below.",
+   "start": 22.591,
+   "end": 26.67,
+   "words": [
+    {
+     "w": "Sagittarius,",
+     "t": 22.591
+    },
+    {
+     "w": "which",
+     "t": 23.449
+    },
+    {
+     "w": "date",
+     "t": 23.825
+    },
+    {
+     "w": "are",
+     "t": 24.147
+    },
+    {
+     "w": "you",
+     "t": 24.416
+    },
+    {
+     "w": "waiting",
+     "t": 24.684
+    },
+    {
+     "w": "for?",
+     "t": 25.167
+    },
+    {
+     "w": "Tell",
+     "t": 25.597
+    },
+    {
+     "w": "me",
+     "t": 25.919
+    },
+    {
+     "w": "below.",
+     "t": 26.133
+    }
+   ]
+  }
+ ],
+ "hook": [
+  "SAGITTARIUS",
+  "in",
+  "DECEMBER"
+ ],
+ "keys": [
+  "venus",
+  "moon",
+  "sun",
+  "christmas",
+  "december",
+  "sagittarius",
+  "renewal",
+  "fourth",
+  "ninth",
+  "twenty-first"
+ ]
+}

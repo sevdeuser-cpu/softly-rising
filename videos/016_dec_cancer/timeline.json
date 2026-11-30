@@ -1,0 +1,386 @@
+{
+ "duration": 32.174,
+ "segments": [
+  {
+   "id": "hook",
+   "sign": "cancer",
+   "text": "Cancer, December has a message for you.",
+   "start": 0.12,
+   "end": 2.63,
+   "words": [
+    {
+     "w": "Cancer,",
+     "t": 0.12
+    },
+    {
+     "w": "December",
+     "t": 0.661
+    },
+    {
+     "w": "has",
+     "t": 1.154
+    },
+    {
+     "w": "a",
+     "t": 1.4
+    },
+    {
+     "w": "message",
+     "t": 1.548
+    },
+    {
+     "w": "for",
+     "t": 1.991
+    },
+    {
+     "w": "you.",
+     "t": 2.237
+    }
+   ]
+  },
+  {
+   "id": "venus",
+   "sign": "cancer",
+   "house": 5,
+   "title": "DEC 4",
+   "glyph": "\u2640",
+   "sub": "venus \u00b7 joy and romance",
+   "text": "From December fourth, Venus brings romance and play. Flirt a little.",
+   "start": 2.85,
+   "end": 7.749,
+   "words": [
+    {
+     "w": "From",
+     "t": 2.85
+    },
+    {
+     "w": "December",
+     "t": 3.192
+    },
+    {
+     "w": "fourth,",
+     "t": 3.762
+    },
+    {
+     "w": "Venus",
+     "t": 4.388
+    },
+    {
+     "w": "brings",
+     "t": 4.787
+    },
+    {
+     "w": "romance",
+     "t": 5.243
+    },
+    {
+     "w": "and",
+     "t": 5.755
+    },
+    {
+     "w": "play.",
+     "t": 6.04
+    },
+    {
+     "w": "Flirt",
+     "t": 6.553
+    },
+    {
+     "w": "a",
+     "t": 6.951
+    },
+    {
+     "w": "little.",
+     "t": 7.122
+    }
+   ]
+  },
+  {
+   "id": "newmoon",
+   "sign": "cancer",
+   "house": 6,
+   "title": "DEC 9",
+   "glyph": "\u25cf",
+   "sub": "new moon \u00b7 your daily rhythm",
+   "text": "On the ninth, a new moon resets your daily rhythm.",
+   "start": 7.969,
+   "end": 10.839,
+   "words": [
+    {
+     "w": "On",
+     "t": 7.969
+    },
+    {
+     "w": "the",
+     "t": 8.145
+    },
+    {
+     "w": "ninth,",
+     "t": 8.366
+    },
+    {
+     "w": "a",
+     "t": 8.808
+    },
+    {
+     "w": "new",
+     "t": 8.94
+    },
+    {
+     "w": "moon",
+     "t": 9.161
+    },
+    {
+     "w": "resets",
+     "t": 9.426
+    },
+    {
+     "w": "your",
+     "t": 9.779
+    },
+    {
+     "w": "daily",
+     "t": 10.044
+    },
+    {
+     "w": "rhythm.",
+     "t": 10.353
+    }
+   ]
+  },
+  {
+   "id": "sun",
+   "sign": "cancer",
+   "house": 7,
+   "title": "DEC 21",
+   "glyph": "\u2609",
+   "sub": "solstice \u00b7 your relationships",
+   "text": "On the twenty-first, the Sun shines on your partnerships. Meet them halfway.",
+   "start": 11.059,
+   "end": 16.406,
+   "words": [
+    {
+     "w": "On",
+     "t": 11.059
+    },
+    {
+     "w": "the",
+     "t": 11.286
+    },
+    {
+     "w": "twenty-first,",
+     "t": 11.57
+    },
+    {
+     "w": "the",
+     "t": 12.481
+    },
+    {
+     "w": "Sun",
+     "t": 12.765
+    },
+    {
+     "w": "shines",
+     "t": 13.05
+    },
+    {
+     "w": "on",
+     "t": 13.505
+    },
+    {
+     "w": "your",
+     "t": 13.732
+    },
+    {
+     "w": "partnerships.",
+     "t": 14.073
+    },
+    {
+     "w": "Meet",
+     "t": 15.041
+    },
+    {
+     "w": "them",
+     "t": 15.382
+    },
+    {
+     "w": "halfway.",
+     "t": 15.723
+    }
+   ]
+  },
+  {
+   "id": "fullmoon",
+   "sign": "cancer",
+   "house": 1,
+   "title": "DEC 24",
+   "glyph": "\u25cb",
+   "sub": "cold moon \u00b7 you",
+   "text": "And around Christmas, the full moon closes an old version of you. Let it go.",
+   "start": 16.626,
+   "end": 22.242,
+   "words": [
+    {
+     "w": "And",
+     "t": 16.626
+    },
+    {
+     "w": "around",
+     "t": 16.912
+    },
+    {
+     "w": "Christmas,",
+     "t": 17.371
+    },
+    {
+     "w": "the",
+     "t": 18.173
+    },
+    {
+     "w": "full",
+     "t": 18.459
+    },
+    {
+     "w": "moon",
+     "t": 18.803
+    },
+    {
+     "w": "closes",
+     "t": 19.147
+    },
+    {
+     "w": "an",
+     "t": 19.606
+    },
+    {
+     "w": "old",
+     "t": 19.835
+    },
+    {
+     "w": "version",
+     "t": 20.121
+    },
+    {
+     "w": "of",
+     "t": 20.637
+    },
+    {
+     "w": "you.",
+     "t": 20.866
+    },
+    {
+     "w": "Let",
+     "t": 21.325
+    },
+    {
+     "w": "it",
+     "t": 21.611
+    },
+    {
+     "w": "go.",
+     "t": 21.84
+    }
+   ]
+  },
+  {
+   "id": "word",
+   "sign": "cancer",
+   "word": "rhythm",
+   "text": "Your word for December: rhythm.",
+   "start": 22.462,
+   "end": 24.654,
+   "words": [
+    {
+     "w": "Your",
+     "t": 22.462
+    },
+    {
+     "w": "word",
+     "t": 22.808
+    },
+    {
+     "w": "for",
+     "t": 23.154
+    },
+    {
+     "w": "December:",
+     "t": 23.442
+    },
+    {
+     "w": "rhythm.",
+     "t": 24.019
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "sign": "cancer",
+   "text": "Cancer, save this, and comment a heart if you felt it.",
+   "start": 24.874,
+   "end": 28.554,
+   "words": [
+    {
+     "w": "Cancer,",
+     "t": 24.874
+    },
+    {
+     "w": "save",
+     "t": 25.436
+    },
+    {
+     "w": "this,",
+     "t": 25.743
+    },
+    {
+     "w": "and",
+     "t": 26.203
+    },
+    {
+     "w": "comment",
+     "t": 26.458
+    },
+    {
+     "w": "a",
+     "t": 26.918
+    },
+    {
+     "w": "heart",
+     "t": 27.072
+    },
+    {
+     "w": "if",
+     "t": 27.43
+    },
+    {
+     "w": "you",
+     "t": 27.634
+    },
+    {
+     "w": "felt",
+     "t": 27.89
+    },
+    {
+     "w": "it.",
+     "t": 28.196
+    }
+   ]
+  }
+ ],
+ "hook": [
+  "CANCER",
+  "in",
+  "DECEMBER"
+ ],
+ "keys": [
+  "venus",
+  "moon",
+  "sun",
+  "christmas",
+  "december",
+  "cancer",
+  "rhythm",
+  "fourth",
+  "ninth",
+  "twenty-first"
+ ]
+}

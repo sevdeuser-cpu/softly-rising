@@ -1,0 +1,76 @@
+{
+ "title": "Aquarius in December 2026",
+ "voice": "af_nicole:0.7,af_heart:0.3",
+ "speed": 1.08,
+ "hook": [
+  "AQUARIUS",
+  "in",
+  "DECEMBER"
+ ],
+ "keys": [
+  "venus",
+  "moon",
+  "sun",
+  "christmas",
+  "december",
+  "aquarius",
+  "circle",
+  "fourth",
+  "ninth",
+  "twenty-first"
+ ],
+ "segments": [
+  {
+   "id": "hook",
+   "sign": "aquarius",
+   "text": "Aquarius, here's what December is bringing you."
+  },
+  {
+   "id": "venus",
+   "sign": "aquarius",
+   "house": 10,
+   "title": "DEC 4",
+   "glyph": "\u2640",
+   "sub": "venus \u00b7 your goals",
+   "text": "From December fourth, Venus brings charm to your work. People notice you."
+  },
+  {
+   "id": "newmoon",
+   "sign": "aquarius",
+   "house": 11,
+   "title": "DEC 9",
+   "glyph": "\u25cf",
+   "sub": "new moon \u00b7 your people",
+   "text": "On the ninth, a new moon brings new people into your circle."
+  },
+  {
+   "id": "sun",
+   "sign": "aquarius",
+   "house": 12,
+   "title": "DEC 21",
+   "glyph": "\u2609",
+   "sub": "solstice \u00b7 rest",
+   "text": "On the twenty-first, the Sun moves into your quiet place. Slow down."
+  },
+  {
+   "id": "fullmoon",
+   "sign": "aquarius",
+   "house": 6,
+   "title": "DEC 24",
+   "glyph": "\u25cb",
+   "sub": "cold moon \u00b7 your daily rhythm",
+   "text": "And around Christmas, the full moon lets you drop a routine that drains you."
+  },
+  {
+   "id": "word",
+   "sign": "aquarius",
+   "word": "circle",
+   "text": "Your word for December: circle."
+  },
+  {
+   "id": "cta",
+   "sign": "aquarius",
+   "text": "Aquarius, save this for later, and send it to another Aquarius."
+  }
+ ]
+}
