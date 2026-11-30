@@ -194,5 +194,21 @@
   "format": "tarot",
   "title": "Your Zodiac Sign's Tarot Card",
   "date": "2026-11-30"
+ },
+ {
+  "id": "027_3signs_love",
+  "pillar": 1,
+  "format": "countdown",
+  "plan": "december-3signs-1",
+  "title": "3 Signs Who Find Love in December",
+  "date": "2026-11-30"
+ },
+ {
+  "id": "028_3signs_abundance",
+  "pillar": 3,
+  "format": "goldink",
+  "plan": "december-3signs-2",
+  "title": "3 Signs December Fills With Abundance",
+  "date": "2026-11-30"
  }
 ]

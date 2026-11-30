@@ -1,0 +1,89 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:"Cinzel";font-weight:600;src:url("../node_modules/@fontsource/cinzel/files/cinzel-latin-600-normal.woff2")}
+@font-face{font-family:"Cormorant";font-weight:500;font-style:italic;src:url("../node_modules/@fontsource/cormorant-garamond/files/cormorant-garamond-latin-500-italic.woff2")}
+@font-face{font-family:"Jost";font-weight:400;src:url("../node_modules/@fontsource/jost/files/jost-latin-400-normal.woff2")}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#1c0c1f}
+svg{position:absolute;inset:0}
+#sub{position:absolute;left:50%;top:1640px;transform:translateX(-50%);padding:18px 44px 18px 32px;border-radius:60px;background:linear-gradient(180deg,#ff8f7a,#e9617a);color:#fff6ea;font:600 42px Cinzel;letter-spacing:.08em;box-shadow:0 0 40px rgba(255,143,122,.6),0 6px 0 #b8445e;opacity:0;white-space:nowrap}
+#end{position:absolute;inset:0;opacity:0;background:radial-gradient(90% 60% at 50% 42%,rgba(58,29,62,.75),rgba(28,12,31,.97))}
+#pp{position:absolute;left:290px;top:520px;width:500px;height:500px;border-radius:50%;overflow:hidden;box-shadow:0 0 80px rgba(246,212,154,.45),0 0 0 3px rgba(246,212,154,.6)}
+#pp img{width:100%;height:100%;object-fit:cover}
+.etxt{position:absolute;left:0;right:0;text-align:center}
+</style></head><body>
+<svg id="paper" width="1080" height="1920"><defs><radialGradient id="pbg" cx=".5" cy=".42" r=".8"><stop offset="0" stop-color="#3a1d3e"/><stop offset="1" stop-color="#170a1a"/></radialGradient>
+ <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="3" seed="9"/><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncA type="table" tableValues="0 .12"/></feComponentTransfer></filter></defs>
+ <rect width="1080" height="1920" fill="url(#pbg)"/><rect width="1080" height="1920" filter="url(#grain)"/></svg>
+<svg id="ink" width="1080" height="1920"></svg>
+<div id="sub">🔔 SUBSCRIBE</div>
+<div id="end"><div id="pp"><img src="../assets/pp.png"></div>
+ <div class="etxt" id="e1" style="top:1090px;font:600 88px Cinzel;color:#f6d690">The Softly Rising</div>
+ <div class="etxt" id="e2" style="top:1210px;font:400 30px Jost;letter-spacing:.45em;color:#ffd9cf">HEAL · GLOW · RISE</div>
+ <div class="etxt" id="e3" style="top:1290px;font:500 italic 52px Cormorant;color:#fff4e6">subscribe for your daily sky 🔔</div></div>
+<script>
+const ZG={aries:"♈",taurus:"♉",gemini:"♊",cancer:"♋",leo:"♌",virgo:"♍",libra:"♎",scorpio:"♏",sagittarius:"♐",capricorn:"♑",aquarius:"♒",pisces:"♓"};
+// stylised constellation outlines (normalised -1..1)
+const CON={libra:[[-.7,.3],[-.2,-.5],[.4,-.4],[.7,.3],[.1,.6]],scorpio:[[-.8,-.5],[-.5,-.3],[-.2,-.2],[.1,.1],[.3,.5],[.6,.6],[.8,.4]],sagittarius:[[-.6,.5],[-.3,.1],[0,-.4],[.4,-.2],[.6,.3],[.1,.4]],
+ aries:[[-.7,-.2],[-.1,-.4],[.4,-.2],[.7,.3]],taurus:[[-.7,-.6],[-.2,-.1],[.1,0],[.6,.5],[.2,-.4]],gemini:[[-.5,-.7],[-.4,.7],[.3,-.6],[.4,.7]],cancer:[[0,-.6],[0,0],[-.5,.6],[.5,.6]],
+ leo:[[-.7,.4],[-.3,.3],[.1,.4],[.5,0],[.6,-.5],[.2,-.6]],virgo:[[-.7,-.5],[-.3,-.1],[0,.3],[.4,.1],[.7,.6]],capricorn:[[-.7,-.3],[0,.6],[.7,-.4],[.1,-.2]],aquarius:[[-.7,-.4],[-.3,0],[0,-.3],[.3,.1],[.7,-.2]],pisces:[[-.7,.5],[-.3,.1],[0,-.2],[.4,-.6],[.6,.2]]};
+const cl=x=>Math.min(1,Math.max(0,x)), eo=x=>1-Math.pow(1-cl(x),3), eio=x=>{x=cl(x);return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2};
+const eb=x=>{x=cl(x);const c1=1.70158,c3=c1+1;return 1+c3*Math.pow(x-1,3)+c1*Math.pow(x-1,2)};
+const GOLD="#f6d49a";
+let TL,SND;
+window.init=async()=>{const q=new URLSearchParams(location.search),v='../'+q.get('v')+'/';TL=await (await fetch(v+'timeline.json')).json();SND=await (await fetch(v+'sound_info.json')).json();};
+const glow=`<filter id="gl" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>`;
+function chart(cx,cy,R,p,t){ // star-chart rings + ticks, drawn progressively
+  let s='';
+  [1,.78,.56].forEach((k,i)=>{const L=2*Math.PI*R*k; s+=`<circle cx="${cx}" cy="${cy}" r="${R*k}" fill="none" stroke="${GOLD}" stroke-width="${i?1.5:3}" opacity="${i?.45:.9}" stroke-dasharray="${L*cl(p*1.4-i*.2)} ${L}" transform="rotate(-90 ${cx} ${cy})"/>`;});
+  for(let i=0;i<72;i++){const a=i/72*6.283-1.571; if(i/72>p*1.3)break; s+=`<line x1="${cx+Math.cos(a)*R}" y1="${cy+Math.sin(a)*R}" x2="${cx+Math.cos(a)*(R+(i%6?10:22))}" y2="${cy+Math.sin(a)*(R+(i%6?10:22))}" stroke="${GOLD}" stroke-width="2" opacity=".7"/>`;}
+  return s;
+}
+function constellation(sign,cx,cy,sz,p){const pts=CON[sign];let s='',L=0;
+  const P=pts.map(([x,y])=>[cx+x*sz,cy+y*sz]);
+  for(let i=1;i<P.length;i++){const q=cl(p*P.length-i); if(q>0)s+=`<line x1="${P[i-1][0]}" y1="${P[i-1][1]}" x2="${P[i-1][0]+(P[i][0]-P[i-1][0])*q}" y2="${P[i-1][1]+(P[i][1]-P[i-1][1])*q}" stroke="${GOLD}" stroke-width="2.5" opacity=".9"/>`;}
+  P.forEach(([x,y],i)=>{const q=cl(p*P.length-i+.5); if(q>0)s+=`<circle cx="${x}" cy="${y}" r="${7*q}" fill="#fff6ea" filter="url(#gl)"/>`;});
+  return s;}
+const inkText=(x,y,txt,size,p,font='Cinzel',weight=600,style='normal')=>`<text x="${x}" y="${y}" text-anchor="middle" font-family="${font}" font-weight="${weight}" font-style="${style}" font-size="${size}" fill="${GOLD}" fill-opacity="${cl((p-.55)/.45)}" stroke="${GOLD}" stroke-width="2" stroke-dasharray="${1400*cl(p/.7)} 1400" filter="url(#gl)">${txt}</text>`;
+const hand=(x,y,txt,size,p)=>{const n=Math.floor(cl(p)*txt.length);return `<text x="${x}" y="${y}" text-anchor="middle" font-family="Cormorant" font-style="italic" font-weight="500" font-size="${size}" fill="#fff6ea">${txt.slice(0,n)}<tspan fill="${GOLD}">${n<txt.length&&p>0?'✒':''}</tspan></text>`;};
+function page(seg,t){const u=t-seg.start; let s='';
+  if(seg.id==='hook'){
+    s+=chart(540,820,330,eio(u/2.2),t);
+    for(let i=0;i<9;i++){const a=i*1.9,x=540+Math.cos(a)*(150+i*20),y=820+Math.sin(a)*(110+i*16);s+=`<circle cx="${x}" cy="${y}" r="${4*cl((u-.3-i*.1)/.2)}" fill="#fff6ea" filter="url(#gl)"/>`;}
+    const H=TL.hook||['3 SIGNS','',''];
+    s+=inkText(540,300,H[0],120,cl(u/1.4))+hand(540,400,H[1],70,cl((u-.8)/1.2))+inkText(540,1300,H[2],110,cl((u-1.4)/1.4));
+  } else if(seg.title){
+    const p=eio(u/2);
+    s+=`<g transform="translate(0,0)">${chart(540,780,300,p,t)}</g>`;
+    s+=`<text x="540" y="830" text-anchor="middle" font-family="DejaVu Sans" font-size="190" fill="none" stroke="${GOLD}" stroke-width="3" stroke-dasharray="${900*cl((u-.3)/1.2)} 900" filter="url(#gl)">${ZG[seg.sign]}</text>`;
+    s+=`<text x="540" y="830" text-anchor="middle" font-family="DejaVu Sans" font-size="190" fill="${GOLD}" opacity="${cl((u-1.2)/.6)*.85}">${ZG[seg.sign]}</text>`;
+    s+=constellation(seg.sign,540,780,250,cl((u-.6)/1.8));
+    // stamped date tag
+    const st=eb((u-.15)/.35); s+=`<g transform="translate(880,300) rotate(-8) scale(${st})" opacity="${cl((u-.15)/.1)}"><rect x="-110" y="-46" width="220" height="92" rx="12" fill="none" stroke="#ff8f7a" stroke-width="5"/><text y="18" text-anchor="middle" font-family="Cinzel" font-weight="600" font-size="48" fill="#ff8f7a">${seg.date||''}</text></g>`;
+    const idx=TL.segments.filter(x=>x.title).indexOf(seg)+1;
+    s+=`<text x="200" y="310" text-anchor="middle" font-family="Jost" font-size="34" letter-spacing="8" fill="#ffd9cf" opacity="${eo(u/.4)}">${idx} / 3</text>`;
+    s+=inkText(540,1230,seg.title,seg.title.length>9?100:120,cl((u-.2)/1.3));
+    s+=hand(540,1340,seg.line,58,cl((u-1.1)/1.6));
+  } else {
+    const items=TL.segments.filter(x=>x.title);
+    items.forEach((it,i)=>{const x=220+i*320,p=eio((u-i*.25)/1.2);s+=chart(x,820,120,p,t)+`<text x="${x}" y="860" text-anchor="middle" font-family="DejaVu Sans" font-size="100" fill="${GOLD}" opacity="${cl((u-.6-i*.25)/.4)}">${ZG[it.sign]}</text>`+inkText(x,1010,it.title,it.title.length>9?40:48,cl((u-.4-i*.25)/1));});
+    s+=inkText(540,470,'IS YOUR SIGN HERE?',72,cl(u/1.2));
+  }
+  return s;}
+window.setFrame=(t)=>{
+  const segs=TL.segments; let k=0; for(let i=0;i<segs.length;i++) if(t>=segs[i].start-.3) k=i;
+  const s=segs[k], prev=segs[k-1], dt=t-(s.start-.3);
+  let h=`<defs>${glow}<clipPath id="bleed"><circle cx="540" cy="900" r="${1300*eio(dt/.7)}"/></clipPath></defs>`;
+  if(prev&&dt<.7){ // ink-bleed page transition: new page spreads out from the centre over the old one
+    h+=`<g opacity="${1-cl(dt/.7)*.6}">${page(prev,t)}</g><circle cx="540" cy="900" r="${1300*eio(dt/.7)}" fill="#1c0c1f"/><g clip-path="url(#bleed)">${page(s,t)}</g><circle cx="540" cy="900" r="${1300*eio(dt/.7)}" fill="none" stroke="${GOLD}" stroke-width="${6*(1-dt/.7)}" opacity="${1-dt/.7}"/>`;
+  } else h+=page(s,t);
+  // drifting gold dust
+  for(let i=0;i<40;i++){const x=(Math.sin(i*12.9)*43758%1+1)%1*1080,y=1920-(((Math.sin(i*7.7)*1234%1+1)%1*1920+t*(12+i%5*4))%1920);h+=`<circle cx="${x}" cy="${y}" r="${1+i%3}" fill="${GOLD}" opacity="${.15+.25*Math.abs(Math.sin(t+i))}"/>`;}
+  document.getElementById('ink').innerHTML=h;
+  const SB=document.getElementById('sub');
+  if(s.id==='cta'){const q=eb((t-s.start-.8)/.45);SB.style.opacity=cl((t-s.start-.8)/.15);SB.style.transform=`translateX(-50%) scale(${(.5+.5*q)*(1+.04*Math.sin(t*6))})`;} else SB.style.opacity=0;
+  const e=eo((t-SND.sig_start-.2)/.9);document.getElementById('end').style.opacity=e; if(e>0)SB.style.opacity=0;
+  document.getElementById('pp').style.transform=`scale(${.8+.2*eb((t-SND.sig_start-.2)/.8)})`;
+  ['e1','e2','e3'].forEach((id,j)=>{const q=eb((t-SND.sig_hit-.1-j*.3)/.5),el=document.getElementById(id);el.style.opacity=cl((t-SND.sig_hit-.1-j*.3)/.2);el.style.transform=`translateY(${(1-q)*24}px)`});
+};
+</script></body></html>

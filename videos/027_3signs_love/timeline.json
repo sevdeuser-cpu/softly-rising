@@ -1,0 +1,337 @@
+{
+ "duration": 34.721,
+ "segments": [
+  {
+   "id": "hook",
+   "text": "Three zodiac signs who find love in December. Is yours here?",
+   "start": 0.12,
+   "end": 5.061,
+   "words": [
+    {
+     "w": "Three",
+     "t": 0.12
+    },
+    {
+     "w": "zodiac",
+     "t": 0.575
+    },
+    {
+     "w": "signs",
+     "t": 1.095
+    },
+    {
+     "w": "who",
+     "t": 1.55
+    },
+    {
+     "w": "find",
+     "t": 1.875
+    },
+    {
+     "w": "love",
+     "t": 2.265
+    },
+    {
+     "w": "in",
+     "t": 2.655
+    },
+    {
+     "w": "December.",
+     "t": 2.915
+    },
+    {
+     "w": "Is",
+     "t": 3.76
+    },
+    {
+     "w": "yours",
+     "t": 4.02
+    },
+    {
+     "w": "here?",
+     "t": 4.475
+    }
+   ]
+  },
+  {
+   "id": "r3",
+   "title": "TAURUS",
+   "sign": "taurus",
+   "rank": 3,
+   "line": "Venus enters your partnership zone",
+   "text": "Number three. Taurus. On the fourth, Venus moves into your partnership zone. Someone steps closer.",
+   "start": 5.281,
+   "end": 12.808,
+   "words": [
+    {
+     "w": "Number",
+     "t": 5.281
+    },
+    {
+     "w": "three.",
+     "t": 5.766
+    },
+    {
+     "w": "Taurus.",
+     "t": 6.373
+    },
+    {
+     "w": "On",
+     "t": 7.041
+    },
+    {
+     "w": "the",
+     "t": 7.284
+    },
+    {
+     "w": "fourth,",
+     "t": 7.587
+    },
+    {
+     "w": "Venus",
+     "t": 8.255
+    },
+    {
+     "w": "moves",
+     "t": 8.68
+    },
+    {
+     "w": "into",
+     "t": 9.105
+    },
+    {
+     "w": "your",
+     "t": 9.469
+    },
+    {
+     "w": "partnership",
+     "t": 9.833
+    },
+    {
+     "w": "zone.",
+     "t": 10.623
+    },
+    {
+     "w": "Someone",
+     "t": 11.169
+    },
+    {
+     "w": "steps",
+     "t": 11.715
+    },
+    {
+     "w": "closer.",
+     "t": 12.14
+    }
+   ]
+  },
+  {
+   "id": "r2",
+   "title": "PISCES",
+   "sign": "pisces",
+   "rank": 2,
+   "line": "Venus lights up your romance zone",
+   "text": "Number two. Pisces. Venus lights up your house of romance. Say yes to the invitation.",
+   "start": 13.028,
+   "end": 19.942,
+   "words": [
+    {
+     "w": "Number",
+     "t": 13.028
+    },
+    {
+     "w": "two.",
+     "t": 13.535
+    },
+    {
+     "w": "Pisces.",
+     "t": 14.043
+    },
+    {
+     "w": "Venus",
+     "t": 14.741
+    },
+    {
+     "w": "lights",
+     "t": 15.185
+    },
+    {
+     "w": "up",
+     "t": 15.692
+    },
+    {
+     "w": "your",
+     "t": 15.946
+    },
+    {
+     "w": "house",
+     "t": 16.327
+    },
+    {
+     "w": "of",
+     "t": 16.771
+    },
+    {
+     "w": "romance.",
+     "t": 17.024
+    },
+    {
+     "w": "Say",
+     "t": 17.786
+    },
+    {
+     "w": "yes",
+     "t": 18.103
+    },
+    {
+     "w": "to",
+     "t": 18.42
+    },
+    {
+     "w": "the",
+     "t": 18.674
+    },
+    {
+     "w": "invitation.",
+     "t": 18.991
+    }
+   ]
+  },
+  {
+   "id": "r1",
+   "title": "SCORPIO",
+   "sign": "scorpio",
+   "rank": 1,
+   "line": "Venus enters your sign",
+   "text": "And number one. Scorpio. Venus enters your sign. You are magnetic all month.",
+   "start": 20.162,
+   "end": 26.168,
+   "words": [
+    {
+     "w": "And",
+     "t": 20.162
+    },
+    {
+     "w": "number",
+     "t": 20.469
+    },
+    {
+     "w": "one.",
+     "t": 20.959
+    },
+    {
+     "w": "Scorpio.",
+     "t": 21.449
+    },
+    {
+     "w": "Venus",
+     "t": 22.185
+    },
+    {
+     "w": "enters",
+     "t": 22.614
+    },
+    {
+     "w": "your",
+     "t": 23.104
+    },
+    {
+     "w": "sign.",
+     "t": 23.472
+    },
+    {
+     "w": "You",
+     "t": 24.023
+    },
+    {
+     "w": "are",
+     "t": 24.33
+    },
+    {
+     "w": "magnetic",
+     "t": 24.636
+    },
+    {
+     "w": "all",
+     "t": 25.249
+    },
+    {
+     "w": "month.",
+     "t": 25.555
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "text": "Is your sign here? Subscribe, and send this to the one you're thinking of.",
+   "start": 26.388,
+   "end": 31.101,
+   "words": [
+    {
+     "w": "Is",
+     "t": 26.388
+    },
+    {
+     "w": "your",
+     "t": 26.587
+    },
+    {
+     "w": "sign",
+     "t": 26.884
+    },
+    {
+     "w": "here?",
+     "t": 27.182
+    },
+    {
+     "w": "Subscribe,",
+     "t": 27.628
+    },
+    {
+     "w": "and",
+     "t": 28.323
+    },
+    {
+     "w": "send",
+     "t": 28.571
+    },
+    {
+     "w": "this",
+     "t": 28.868
+    },
+    {
+     "w": "to",
+     "t": 29.166
+    },
+    {
+     "w": "the",
+     "t": 29.364
+    },
+    {
+     "w": "one",
+     "t": 29.612
+    },
+    {
+     "w": "you're",
+     "t": 29.861
+    },
+    {
+     "w": "thinking",
+     "t": 30.257
+    },
+    {
+     "w": "of.",
+     "t": 30.753
+    }
+   ]
+  }
+ ],
+ "hook": [
+  "3 SIGNS",
+  "who find",
+  "LOVE"
+ ],
+ "keys": [],
+ "style": "pulse",
+ "format": "countdown"
+}

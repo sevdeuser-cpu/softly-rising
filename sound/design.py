@@ -218,6 +218,39 @@ def beat_bed(total, bpm=92):
     return out
 
 
+
+def crash(amp=1.0):
+    n = int(1.6 * SR); t = np.arange(n) / SR
+    b, a = signal.butter(2, 4000 / (SR / 2), "high")
+    return stereo(signal.lfilter(b, a, rng.standard_normal(n)) * np.exp(-t * 2.8) * amp * .35)
+
+def drum_roll(dur=.8, amp=1.0):
+    out = np.zeros((int(dur * SR) + int(.3 * SR), 2)); k = 0; t0 = 0.0
+    while t0 < dur:
+        g = (t0 / dur) ** 1.5
+        out = place(out, clap(.12 + .5 * g), t0); k += 1; t0 += max(.035, .11 - .08 * t0 / dur)
+    return out * amp
+
+def pen_scratch(dur=1.4, amp=1.0):
+    n = int(dur * SR); t = np.arange(n) / SR
+    b, a = signal.butter(2, [2500 / (SR / 2), 8000 / (SR / 2)], "band")
+    x = signal.lfilter(b, a, rng.standard_normal(n)) * (.5 + .5 * np.abs(np.sin(2 * np.pi * 5.5 * t))) * np.sin(np.pi * t / dur)
+    return stereo(x * amp * .12, rng.uniform(-.4, .4))
+
+def ink_drop(amp=1.0):
+    n = int(.6 * SR); t = np.arange(n) / SR
+    f = 600 * np.exp(-t * 9) + 180
+    return stereo(np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-t * 7) * amp * .4)
+
+def music_box(total, seed=5):
+    r = np.random.default_rng(seed); n = int(total * SR); out = np.zeros((n, 2))
+    scale = ["D5", "E5", "F#5", "A5", "B5", "D6", "E6", "F#6"]; t0 = .4
+    while t0 < total - 1:
+        out = place(out, fm_bell(note(scale[r.integers(0, len(scale))]), 2.2, ratio=3.0, index=.6, decay=1.6, pan=r.uniform(-.6, .6)) * .12, t0)
+        t0 += r.choice([.43, .43, .86])
+    return out
+
+
 def build_styled(d, tl, voice, style):
     total = tl["duration"]; n = int(total * SR); segs = tl["segments"]
     music = np.zeros((n, 2)); fx = np.zeros((n, 2))
@@ -229,6 +262,25 @@ def build_styled(d, tl, voice, style):
             if s.get("msg"):
                 for j in range(6): fx = place(fx, tick(.9), s["start"] + .02 + j * .06)
                 fx = place(fx, pop(.5), s["start"] + .45)
+    elif style == "pulse":   # countdown: ticking clock, drum roll into a big hit on every reveal
+        bt = .5; t0 = .0
+        while t0 < total - .5:
+            music = place(music, tick(.5), t0); music = place(music, kick(.18), t0) if int(t0 / bt) % 2 == 0 else music; t0 += bt
+        music += chord_bed(tl, total)[:n] * .08
+        fx = place(fx, riser(1.2) * .9, 0); fx = place(fx, impact() * .7, 1.2)
+        for s_ in segs[1:]:
+            if s_.get("title"):
+                fx = place(fx, drum_roll(.75, .9), max(0, s_["start"] - .8))
+                for f_, at in ((kick(1.0), 0), (clap(.7), 0), (crash(1.0), 0), (sub_bloom(note("D1"), 1.2, amp=.5), 0)): fx = place(fx, f_, s_["start"] - .02 + at)
+            else:
+                fx = place(fx, whoosh(.5) * .7, max(0, s_["start"] - .4))
+    elif style == "ink":       # gold ink: music box, pen scratching while lines draw, ink drops
+        music += music_box(total)[:n] * .9 + chord_bed(tl, total)[:n] * .07
+        fx = place(fx, pen_scratch(2.0, .9), .2)
+        for s_ in segs[1:]:
+            fx = place(fx, whoosh(.45) * .5, max(0, s_["start"] - .35))
+            fx = place(fx, ink_drop(.8), s_["start"])
+            fx = place(fx, pen_scratch(1.6, 1.0), s_["start"] + .15)
     else:  # mystic
         music += drone(total)[:n] * .5
         music += sparkle_cloud(total, start=.5, density=1.5, fmin=1500, fmax=3500, seed=31)[:n] * .4

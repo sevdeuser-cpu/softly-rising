@@ -1,0 +1,14 @@
+{
+ "title": "3 Signs Who Find Love in December",
+ "format": "countdown", "style": "pulse",
+ "voice": "af_nicole:0.7,af_heart:0.3", "speed": 1.1,
+ "hook": ["3 SIGNS", "who find", "LOVE"],
+ "keys": [],
+ "segments": [
+  {"id":"hook","text":"Three zodiac signs who find love in December. Is yours here?"},
+  {"id":"r3","title":"TAURUS","sign":"taurus","rank":3,"line":"Venus enters your partnership zone","text":"Number three. Taurus. On the fourth, Venus moves into your partnership zone. Someone steps closer."},
+  {"id":"r2","title":"PISCES","sign":"pisces","rank":2,"line":"Venus lights up your romance zone","text":"Number two. Pisces. Venus lights up your house of romance. Say yes to the invitation."},
+  {"id":"r1","title":"SCORPIO","sign":"scorpio","rank":1,"line":"Venus enters your sign","text":"And number one. Scorpio. Venus enters your sign. You are magnetic all month."},
+  {"id":"cta","text":"Is your sign here? Subscribe, and send this to the one you're thinking of."}
+ ]
+}
