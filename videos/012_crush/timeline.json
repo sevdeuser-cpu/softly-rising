@@ -1,0 +1,614 @@
+{
+ "duration": 46.244,
+ "segments": [
+  {
+   "id": "hook",
+   "text": "Every sign acts differently when they have a crush. Be honest.",
+   "start": 0.12,
+   "end": 4.112,
+   "words": [
+    {
+     "w": "Every",
+     "t": 0.12
+    },
+    {
+     "w": "sign",
+     "t": 0.478
+    },
+    {
+     "w": "acts",
+     "t": 0.785
+    },
+    {
+     "w": "differently",
+     "t": 1.092
+    },
+    {
+     "w": "when",
+     "t": 1.758
+    },
+    {
+     "w": "they",
+     "t": 2.065
+    },
+    {
+     "w": "have",
+     "t": 2.372
+    },
+    {
+     "w": "a",
+     "t": 2.679
+    },
+    {
+     "w": "crush.",
+     "t": 2.832
+    },
+    {
+     "w": "Be",
+     "t": 3.344
+    },
+    {
+     "w": "honest.",
+     "t": 3.549
+    }
+   ]
+  },
+  {
+   "id": "aries",
+   "title": "ARIES",
+   "glyph": "\u2648",
+   "sub": "fire \u00b7 mars",
+   "text": "Aries just walks up and asks you out.",
+   "start": 4.332,
+   "end": 6.742,
+   "words": [
+    {
+     "w": "Aries",
+     "t": 4.332
+    },
+    {
+     "w": "just",
+     "t": 4.683
+    },
+    {
+     "w": "walks",
+     "t": 4.984
+    },
+    {
+     "w": "up",
+     "t": 5.336
+    },
+    {
+     "w": "and",
+     "t": 5.537
+    },
+    {
+     "w": "asks",
+     "t": 5.788
+    },
+    {
+     "w": "you",
+     "t": 6.089
+    },
+    {
+     "w": "out.",
+     "t": 6.34
+    }
+   ]
+  },
+  {
+   "id": "taurus",
+   "title": "TAURUS",
+   "glyph": "\u2649",
+   "sub": "earth \u00b7 venus",
+   "text": "Taurus stares for months, and says nothing.",
+   "start": 6.962,
+   "end": 9.52,
+   "words": [
+    {
+     "w": "Taurus",
+     "t": 6.962
+    },
+    {
+     "w": "stares",
+     "t": 7.334
+    },
+    {
+     "w": "for",
+     "t": 7.706
+    },
+    {
+     "w": "months,",
+     "t": 7.938
+    },
+    {
+     "w": "and",
+     "t": 8.45
+    },
+    {
+     "w": "says",
+     "t": 8.683
+    },
+    {
+     "w": "nothing.",
+     "t": 8.962
+    }
+   ]
+  },
+  {
+   "id": "gemini",
+   "title": "GEMINI",
+   "glyph": "\u264a",
+   "sub": "air \u00b7 mercury",
+   "text": "Gemini talks to everyone, except you.",
+   "start": 9.74,
+   "end": 12.411,
+   "words": [
+    {
+     "w": "Gemini",
+     "t": 9.74
+    },
+    {
+     "w": "talks",
+     "t": 10.185
+    },
+    {
+     "w": "to",
+     "t": 10.575
+    },
+    {
+     "w": "everyone,",
+     "t": 10.797
+    },
+    {
+     "w": "except",
+     "t": 11.521
+    },
+    {
+     "w": "you.",
+     "t": 11.966
+    }
+   ]
+  },
+  {
+   "id": "cancer",
+   "title": "CANCER",
+   "glyph": "\u264b",
+   "sub": "water \u00b7 moon",
+   "text": "Cancer has already named your future kids.",
+   "start": 12.631,
+   "end": 15.345,
+   "words": [
+    {
+     "w": "Cancer",
+     "t": 12.631
+    },
+    {
+     "w": "has",
+     "t": 13.049
+    },
+    {
+     "w": "already",
+     "t": 13.31
+    },
+    {
+     "w": "named",
+     "t": 13.78
+    },
+    {
+     "w": "your",
+     "t": 14.145
+    },
+    {
+     "w": "future",
+     "t": 14.458
+    },
+    {
+     "w": "kids.",
+     "t": 14.875
+    }
+   ]
+  },
+  {
+   "id": "leo",
+   "title": "LEO",
+   "glyph": "\u264c",
+   "sub": "fire \u00b7 sun",
+   "text": "Leo shows off every time you walk by.",
+   "start": 15.565,
+   "end": 18.04,
+   "words": [
+    {
+     "w": "Leo",
+     "t": 15.565
+    },
+    {
+     "w": "shows",
+     "t": 15.823
+    },
+    {
+     "w": "off",
+     "t": 16.184
+    },
+    {
+     "w": "every",
+     "t": 16.442
+    },
+    {
+     "w": "time",
+     "t": 16.803
+    },
+    {
+     "w": "you",
+     "t": 17.112
+    },
+    {
+     "w": "walk",
+     "t": 17.37
+    },
+    {
+     "w": "by.",
+     "t": 17.679
+    }
+   ]
+  },
+  {
+   "id": "virgo",
+   "title": "VIRGO",
+   "glyph": "\u264d",
+   "sub": "earth \u00b7 mercury",
+   "text": "Virgo has done some quiet research.",
+   "start": 18.26,
+   "end": 20.548,
+   "words": [
+    {
+     "w": "Virgo",
+     "t": 18.26
+    },
+    {
+     "w": "has",
+     "t": 18.624
+    },
+    {
+     "w": "done",
+     "t": 18.884
+    },
+    {
+     "w": "some",
+     "t": 19.196
+    },
+    {
+     "w": "quiet",
+     "t": 19.508
+    },
+    {
+     "w": "research.",
+     "t": 19.872
+    }
+   ]
+  },
+  {
+   "id": "libra",
+   "title": "LIBRA",
+   "glyph": "\u264e",
+   "sub": "air \u00b7 venus",
+   "text": "Libra flirts with everyone, but means it with you.",
+   "start": 20.768,
+   "end": 23.833,
+   "words": [
+    {
+     "w": "Libra",
+     "t": 20.768
+    },
+    {
+     "w": "flirts",
+     "t": 21.103
+    },
+    {
+     "w": "with",
+     "t": 21.486
+    },
+    {
+     "w": "everyone,",
+     "t": 21.774
+    },
+    {
+     "w": "but",
+     "t": 22.396
+    },
+    {
+     "w": "means",
+     "t": 22.636
+    },
+    {
+     "w": "it",
+     "t": 22.971
+    },
+    {
+     "w": "with",
+     "t": 23.162
+    },
+    {
+     "w": "you.",
+     "t": 23.45
+    }
+   ]
+  },
+  {
+   "id": "scorpio",
+   "title": "SCORPIO",
+   "glyph": "\u264f",
+   "sub": "water \u00b7 pluto",
+   "text": "Scorpio acts cold, but knows your schedule.",
+   "start": 24.053,
+   "end": 27.134,
+   "words": [
+    {
+     "w": "Scorpio",
+     "t": 24.053
+    },
+    {
+     "w": "acts",
+     "t": 24.557
+    },
+    {
+     "w": "cold,",
+     "t": 24.893
+    },
+    {
+     "w": "but",
+     "t": 25.397
+    },
+    {
+     "w": "knows",
+     "t": 25.678
+    },
+    {
+     "w": "your",
+     "t": 26.07
+    },
+    {
+     "w": "schedule.",
+     "t": 26.406
+    }
+   ]
+  },
+  {
+   "id": "sagittarius",
+   "title": "SAGITTARIUS",
+   "glyph": "\u2650",
+   "sub": "fire \u00b7 jupiter",
+   "text": "Sagittarius makes you laugh until you notice.",
+   "start": 27.354,
+   "end": 30.457,
+   "words": [
+    {
+     "w": "Sagittarius",
+     "t": 27.354
+    },
+    {
+     "w": "makes",
+     "t": 28.088
+    },
+    {
+     "w": "you",
+     "t": 28.483
+    },
+    {
+     "w": "laugh",
+     "t": 28.765
+    },
+    {
+     "w": "until",
+     "t": 29.159
+    },
+    {
+     "w": "you",
+     "t": 29.554
+    },
+    {
+     "w": "notice.",
+     "t": 29.836
+    }
+   ]
+  },
+  {
+   "id": "capricorn",
+   "title": "CAPRICORN",
+   "glyph": "\u2651",
+   "sub": "earth \u00b7 saturn",
+   "text": "Capricorn makes a five year plan.",
+   "start": 30.677,
+   "end": 32.909,
+   "words": [
+    {
+     "w": "Capricorn",
+     "t": 30.677
+    },
+    {
+     "w": "makes",
+     "t": 31.262
+    },
+    {
+     "w": "a",
+     "t": 31.634
+    },
+    {
+     "w": "five",
+     "t": 31.793
+    },
+    {
+     "w": "year",
+     "t": 32.112
+    },
+    {
+     "w": "plan.",
+     "t": 32.431
+    }
+   ]
+  },
+  {
+   "id": "aquarius",
+   "title": "AQUARIUS",
+   "glyph": "\u2652",
+   "sub": "air \u00b7 uranus",
+   "text": "Aquarius sends you strange facts at midnight.",
+   "start": 33.129,
+   "end": 36.123,
+   "words": [
+    {
+     "w": "Aquarius",
+     "t": 33.129
+    },
+    {
+     "w": "sends",
+     "t": 33.674
+    },
+    {
+     "w": "you",
+     "t": 34.055
+    },
+    {
+     "w": "strange",
+     "t": 34.327
+    },
+    {
+     "w": "facts",
+     "t": 34.817
+    },
+    {
+     "w": "at",
+     "t": 35.198
+    },
+    {
+     "w": "midnight.",
+     "t": 35.415
+    }
+   ]
+  },
+  {
+   "id": "pisces",
+   "title": "PISCES",
+   "glyph": "\u2653",
+   "sub": "water \u00b7 neptune",
+   "text": "Pisces writes poems about you.",
+   "start": 36.343,
+   "end": 38.302,
+   "words": [
+    {
+     "w": "Pisces",
+     "t": 36.343
+    },
+    {
+     "w": "writes",
+     "t": 36.755
+    },
+    {
+     "w": "poems",
+     "t": 37.168
+    },
+    {
+     "w": "about",
+     "t": 37.529
+    },
+    {
+     "w": "you.",
+     "t": 37.89
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "text": "Which one are you? Comment your sign, and send this to your crush.",
+   "start": 38.522,
+   "end": 42.624,
+   "words": [
+    {
+     "w": "Which",
+     "t": 38.522
+    },
+    {
+     "w": "one",
+     "t": 38.856
+    },
+    {
+     "w": "are",
+     "t": 39.094
+    },
+    {
+     "w": "you?",
+     "t": 39.333
+    },
+    {
+     "w": "Comment",
+     "t": 39.714
+    },
+    {
+     "w": "your",
+     "t": 40.144
+    },
+    {
+     "w": "sign,",
+     "t": 40.43
+    },
+    {
+     "w": "and",
+     "t": 40.859
+    },
+    {
+     "w": "send",
+     "t": 41.098
+    },
+    {
+     "w": "this",
+     "t": 41.384
+    },
+    {
+     "w": "to",
+     "t": 41.67
+    },
+    {
+     "w": "your",
+     "t": 41.861
+    },
+    {
+     "w": "crush.",
+     "t": 42.147
+    }
+   ]
+  }
+ ],
+ "hook": [
+  "EVERY SIGN",
+  "has a crush",
+  "DIFFERENTLY"
+ ],
+ "keys": [
+  "asks",
+  "stares",
+  "everyone",
+  "kids",
+  "shows",
+  "research",
+  "flirts",
+  "schedule",
+  "laugh",
+  "plan",
+  "facts",
+  "poems",
+  "crush",
+  "sign",
+  "aries",
+  "taurus",
+  "gemini",
+  "cancer",
+  "leo",
+  "virgo",
+  "libra",
+  "scorpio",
+  "sagittarius",
+  "capricorn",
+  "aquarius",
+  "pisces"
+ ]
+}

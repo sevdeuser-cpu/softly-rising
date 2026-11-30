@@ -1,0 +1,605 @@
+{
+ "duration": 52.364,
+ "segments": [
+  {
+   "id": "hook",
+   "text": "The month you were born has a stone. And each one carries a quiet power.",
+   "start": 0.12,
+   "end": 5.103,
+   "words": [
+    {
+     "w": "The",
+     "t": 0.12
+    },
+    {
+     "w": "month",
+     "t": 0.391
+    },
+    {
+     "w": "you",
+     "t": 0.77
+    },
+    {
+     "w": "were",
+     "t": 1.041
+    },
+    {
+     "w": "born",
+     "t": 1.366
+    },
+    {
+     "w": "has",
+     "t": 1.691
+    },
+    {
+     "w": "a",
+     "t": 1.961
+    },
+    {
+     "w": "stone.",
+     "t": 2.124
+    },
+    {
+     "w": "And",
+     "t": 2.666
+    },
+    {
+     "w": "each",
+     "t": 2.936
+    },
+    {
+     "w": "one",
+     "t": 3.261
+    },
+    {
+     "w": "carries",
+     "t": 3.532
+    },
+    {
+     "w": "a",
+     "t": 4.02
+    },
+    {
+     "w": "quiet",
+     "t": 4.182
+    },
+    {
+     "w": "power.",
+     "t": 4.561
+    }
+   ]
+  },
+  {
+   "id": "jan",
+   "title": "JANUARY",
+   "glyph": "\u2726",
+   "sub": "garnet",
+   "text": "January, garnet. A stone of protection and loyalty.",
+   "start": 5.323,
+   "end": 9.271,
+   "words": [
+    {
+     "w": "January,",
+     "t": 5.323
+    },
+    {
+     "w": "garnet.",
+     "t": 6.041
+    },
+    {
+     "w": "A",
+     "t": 6.699
+    },
+    {
+     "w": "stone",
+     "t": 6.878
+    },
+    {
+     "w": "of",
+     "t": 7.297
+    },
+    {
+     "w": "protection",
+     "t": 7.536
+    },
+    {
+     "w": "and",
+     "t": 8.254
+    },
+    {
+     "w": "loyalty.",
+     "t": 8.553
+    }
+   ]
+  },
+  {
+   "id": "feb",
+   "title": "FEBRUARY",
+   "glyph": "\u2726",
+   "sub": "amethyst",
+   "text": "February, amethyst, for a calm, clear mind.",
+   "start": 9.491,
+   "end": 12.457,
+   "words": [
+    {
+     "w": "February,",
+     "t": 9.491
+    },
+    {
+     "w": "amethyst,",
+     "t": 10.144
+    },
+    {
+     "w": "for",
+     "t": 10.798
+    },
+    {
+     "w": "a",
+     "t": 11.05
+    },
+    {
+     "w": "calm,",
+     "t": 11.2
+    },
+    {
+     "w": "clear",
+     "t": 11.653
+    },
+    {
+     "w": "mind.",
+     "t": 12.005
+    }
+   ]
+  },
+  {
+   "id": "mar",
+   "title": "MARCH",
+   "glyph": "\u2726",
+   "sub": "aquamarine",
+   "text": "March, aquamarine, once carried by sailors for courage.",
+   "start": 12.677,
+   "end": 16.512,
+   "words": [
+    {
+     "w": "March,",
+     "t": 12.677
+    },
+    {
+     "w": "aquamarine,",
+     "t": 13.225
+    },
+    {
+     "w": "once",
+     "t": 14.047
+    },
+    {
+     "w": "carried",
+     "t": 14.376
+    },
+    {
+     "w": "by",
+     "t": 14.869
+    },
+    {
+     "w": "sailors",
+     "t": 15.088
+    },
+    {
+     "w": "for",
+     "t": 15.581
+    },
+    {
+     "w": "courage.",
+     "t": 15.855
+    }
+   ]
+  },
+  {
+   "id": "apr",
+   "title": "APRIL",
+   "glyph": "\u2726",
+   "sub": "diamond",
+   "text": "April, diamond. Strong, and almost unbreakable.",
+   "start": 16.732,
+   "end": 20.219,
+   "words": [
+    {
+     "w": "April,",
+     "t": 16.732
+    },
+    {
+     "w": "diamond.",
+     "t": 17.295
+    },
+    {
+     "w": "Strong,",
+     "t": 17.969
+    },
+    {
+     "w": "and",
+     "t": 18.588
+    },
+    {
+     "w": "almost",
+     "t": 18.869
+    },
+    {
+     "w": "unbreakable.",
+     "t": 19.319
+    }
+   ]
+  },
+  {
+   "id": "may",
+   "title": "MAY",
+   "glyph": "\u2726",
+   "sub": "emerald",
+   "text": "May, emerald, a stone of love and new beginnings.",
+   "start": 20.439,
+   "end": 23.753,
+   "words": [
+    {
+     "w": "May,",
+     "t": 20.439
+    },
+    {
+     "w": "emerald,",
+     "t": 20.847
+    },
+    {
+     "w": "a",
+     "t": 21.458
+    },
+    {
+     "w": "stone",
+     "t": 21.611
+    },
+    {
+     "w": "of",
+     "t": 21.968
+    },
+    {
+     "w": "love",
+     "t": 22.172
+    },
+    {
+     "w": "and",
+     "t": 22.478
+    },
+    {
+     "w": "new",
+     "t": 22.733
+    },
+    {
+     "w": "beginnings.",
+     "t": 22.988
+    }
+   ]
+  },
+  {
+   "id": "jun",
+   "title": "JUNE",
+   "glyph": "\u2726",
+   "sub": "pearl",
+   "text": "June, pearl, wisdom born from the sea.",
+   "start": 23.973,
+   "end": 26.615,
+   "words": [
+    {
+     "w": "June,",
+     "t": 23.973
+    },
+    {
+     "w": "pearl,",
+     "t": 24.43
+    },
+    {
+     "w": "wisdom",
+     "t": 24.938
+    },
+    {
+     "w": "born",
+     "t": 25.345
+    },
+    {
+     "w": "from",
+     "t": 25.65
+    },
+    {
+     "w": "the",
+     "t": 25.955
+    },
+    {
+     "w": "sea.",
+     "t": 26.209
+    }
+   ]
+  },
+  {
+   "id": "jul",
+   "title": "JULY",
+   "glyph": "\u2726",
+   "sub": "ruby",
+   "text": "July, ruby, the stone of passion.",
+   "start": 26.835,
+   "end": 29.252,
+   "words": [
+    {
+     "w": "July,",
+     "t": 26.835
+    },
+    {
+     "w": "ruby,",
+     "t": 27.308
+    },
+    {
+     "w": "the",
+     "t": 27.781
+    },
+    {
+     "w": "stone",
+     "t": 28.044
+    },
+    {
+     "w": "of",
+     "t": 28.412
+    },
+    {
+     "w": "passion.",
+     "t": 28.622
+    }
+   ]
+  },
+  {
+   "id": "aug",
+   "title": "AUGUST",
+   "glyph": "\u2726",
+   "sub": "peridot",
+   "text": "August, peridot, said to chase away the dark.",
+   "start": 29.472,
+   "end": 32.529,
+   "words": [
+    {
+     "w": "August,",
+     "t": 29.472
+    },
+    {
+     "w": "peridot,",
+     "t": 30.033
+    },
+    {
+     "w": "said",
+     "t": 30.644
+    },
+    {
+     "w": "to",
+     "t": 30.95
+    },
+    {
+     "w": "chase",
+     "t": 31.153
+    },
+    {
+     "w": "away",
+     "t": 31.51
+    },
+    {
+     "w": "the",
+     "t": 31.815
+    },
+    {
+     "w": "dark.",
+     "t": 32.07
+    }
+   ]
+  },
+  {
+   "id": "sep",
+   "title": "SEPTEMBER",
+   "glyph": "\u2726",
+   "sub": "sapphire",
+   "text": "September, sapphire, for wisdom and truth.",
+   "start": 32.749,
+   "end": 35.592,
+   "words": [
+    {
+     "w": "September,",
+     "t": 32.749
+    },
+    {
+     "w": "sapphire,",
+     "t": 33.472
+    },
+    {
+     "w": "for",
+     "t": 34.145
+    },
+    {
+     "w": "wisdom",
+     "t": 34.403
+    },
+    {
+     "w": "and",
+     "t": 34.817
+    },
+    {
+     "w": "truth.",
+     "t": 35.075
+    }
+   ]
+  },
+  {
+   "id": "oct",
+   "title": "OCTOBER",
+   "glyph": "\u2726",
+   "sub": "opal",
+   "text": "October, opal, full of hope and imagination.",
+   "start": 35.812,
+   "end": 39.293,
+   "words": [
+    {
+     "w": "October,",
+     "t": 35.812
+    },
+    {
+     "w": "opal,",
+     "t": 36.532
+    },
+    {
+     "w": "full",
+     "t": 37.072
+    },
+    {
+     "w": "of",
+     "t": 37.433
+    },
+    {
+     "w": "hope",
+     "t": 37.673
+    },
+    {
+     "w": "and",
+     "t": 38.033
+    },
+    {
+     "w": "imagination.",
+     "t": 38.333
+    }
+   ]
+  },
+  {
+   "id": "nov",
+   "title": "NOVEMBER",
+   "glyph": "\u2726",
+   "sub": "topaz",
+   "text": "November, topaz, for warmth and strength.",
+   "start": 39.513,
+   "end": 42.43,
+   "words": [
+    {
+     "w": "November,",
+     "t": 39.513
+    },
+    {
+     "w": "topaz,",
+     "t": 40.215
+    },
+    {
+     "w": "for",
+     "t": 40.755
+    },
+    {
+     "w": "warmth",
+     "t": 41.025
+    },
+    {
+     "w": "and",
+     "t": 41.458
+    },
+    {
+     "w": "strength.",
+     "t": 41.728
+    }
+   ]
+  },
+  {
+   "id": "dec",
+   "title": "DECEMBER",
+   "glyph": "\u2726",
+   "sub": "turquoise",
+   "text": "December, turquoise, a traveler's stone of protection.",
+   "start": 42.65,
+   "end": 46.197,
+   "words": [
+    {
+     "w": "December,",
+     "t": 42.65
+    },
+    {
+     "w": "turquoise,",
+     "t": 43.328
+    },
+    {
+     "w": "a",
+     "t": 44.058
+    },
+    {
+     "w": "traveler's",
+     "t": 44.215
+    },
+    {
+     "w": "stone",
+     "t": 44.841
+    },
+    {
+     "w": "of",
+     "t": 45.206
+    },
+    {
+     "w": "protection.",
+     "t": 45.415
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "text": "What's your birthstone? Comment your month.",
+   "start": 46.417,
+   "end": 48.744,
+   "words": [
+    {
+     "w": "What's",
+     "t": 46.417
+    },
+    {
+     "w": "your",
+     "t": 46.762
+    },
+    {
+     "w": "birthstone?",
+     "t": 47.021
+    },
+    {
+     "w": "Comment",
+     "t": 47.667
+    },
+    {
+     "w": "your",
+     "t": 48.055
+    },
+    {
+     "w": "month.",
+     "t": 48.313
+    }
+   ]
+  }
+ ],
+ "hook": [
+  "YOUR BIRTH MONTH",
+  "has a",
+  "STONE"
+ ],
+ "keys": [
+  "garnet",
+  "amethyst",
+  "aquamarine",
+  "diamond",
+  "emerald",
+  "pearl",
+  "ruby",
+  "peridot",
+  "sapphire",
+  "opal",
+  "topaz",
+  "turquoise",
+  "protection",
+  "calm",
+  "courage",
+  "love",
+  "passion",
+  "wisdom",
+  "hope",
+  "stone",
+  "birthstone"
+ ]
+}

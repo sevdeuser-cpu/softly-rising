@@ -8,7 +8,7 @@
 - ~~Each sign's hidden superpower~~ (done: 009)
 - What each sign's silence really means
 - The one thing each sign can't resist
-- How each sign acts when they have a crush
+- ~~How each sign acts when they have a crush~~ (done: 012)
 - What each sign needs to hear today
 - How each sign protects the people they love
 - The moment each sign falls in love
@@ -18,7 +18,7 @@
 - ~~Your birth number 1–9 and the gift it carries~~ (done: 003)
 - Your life path number in 60 seconds (how to calculate + meaning)
 - ~~Angel numbers 111–999: what each one is telling you~~ (done: 006)
-- The month you were born and its birthstone's quiet meaning
+- ~~The month you were born and its birthstone's quiet meaning~~ (done: 011)
 - Born at night vs. born in the morning: your rising energy
 - The last digit of your birth year and your element (Chinese 5 elements, factual)
 

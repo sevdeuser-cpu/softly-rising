@@ -1,0 +1,22 @@
+{
+ "title": "How Each Zodiac Sign Acts When They Have a Crush",
+ "voice": "af_nicole:0.7,af_heart:0.3", "speed": 1.12,
+ "hook": ["EVERY SIGN", "has a crush", "DIFFERENTLY"],
+ "keys": ["asks","stares","everyone","kids","shows","research","flirts","schedule","laugh","plan","facts","poems","crush","sign","aries","taurus","gemini","cancer","leo","virgo","libra","scorpio","sagittarius","capricorn","aquarius","pisces"],
+ "segments": [
+  {"id":"hook","text":"Every sign acts differently when they have a crush. Be honest."},
+  {"id":"aries","title":"ARIES","glyph":"♈","sub":"fire · mars","text":"Aries just walks up and asks you out."},
+  {"id":"taurus","title":"TAURUS","glyph":"♉","sub":"earth · venus","text":"Taurus stares for months, and says nothing."},
+  {"id":"gemini","title":"GEMINI","glyph":"♊","sub":"air · mercury","text":"Gemini talks to everyone, except you."},
+  {"id":"cancer","title":"CANCER","glyph":"♋","sub":"water · moon","text":"Cancer has already named your future kids."},
+  {"id":"leo","title":"LEO","glyph":"♌","sub":"fire · sun","text":"Leo shows off every time you walk by."},
+  {"id":"virgo","title":"VIRGO","glyph":"♍","sub":"earth · mercury","text":"Virgo has done some quiet research."},
+  {"id":"libra","title":"LIBRA","glyph":"♎","sub":"air · venus","text":"Libra flirts with everyone, but means it with you."},
+  {"id":"scorpio","title":"SCORPIO","glyph":"♏","sub":"water · pluto","text":"Scorpio acts cold, but knows your schedule."},
+  {"id":"sagittarius","title":"SAGITTARIUS","glyph":"♐","sub":"fire · jupiter","text":"Sagittarius makes you laugh until you notice."},
+  {"id":"capricorn","title":"CAPRICORN","glyph":"♑","sub":"earth · saturn","text":"Capricorn makes a five year plan."},
+  {"id":"aquarius","title":"AQUARIUS","glyph":"♒","sub":"air · uranus","text":"Aquarius sends you strange facts at midnight."},
+  {"id":"pisces","title":"PISCES","glyph":"♓","sub":"water · neptune","text":"Pisces writes poems about you."},
+  {"id":"cta","text":"Which one are you? Comment your sign, and send this to your crush."}
+ ]
+}

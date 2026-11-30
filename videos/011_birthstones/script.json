@@ -1,0 +1,22 @@
+{
+ "title": "What Your Birthstone Says About You",
+ "voice": "af_nicole:0.7,af_heart:0.3", "speed": 1.15,
+ "hook": ["YOUR BIRTH MONTH", "has a", "STONE"],
+ "keys": ["garnet","amethyst","aquamarine","diamond","emerald","pearl","ruby","peridot","sapphire","opal","topaz","turquoise","protection","calm","courage","love","passion","wisdom","hope","stone","birthstone"],
+ "segments": [
+  {"id":"hook","text":"The month you were born has a stone. And each one carries a quiet power."},
+  {"id":"jan","title":"JANUARY","glyph":"✦","sub":"garnet","text":"January, garnet. A stone of protection and loyalty."},
+  {"id":"feb","title":"FEBRUARY","glyph":"✦","sub":"amethyst","text":"February, amethyst, for a calm, clear mind."},
+  {"id":"mar","title":"MARCH","glyph":"✦","sub":"aquamarine","text":"March, aquamarine, once carried by sailors for courage."},
+  {"id":"apr","title":"APRIL","glyph":"✦","sub":"diamond","text":"April, diamond. Strong, and almost unbreakable."},
+  {"id":"may","title":"MAY","glyph":"✦","sub":"emerald","text":"May, emerald, a stone of love and new beginnings."},
+  {"id":"jun","title":"JUNE","glyph":"✦","sub":"pearl","text":"June, pearl, wisdom born from the sea."},
+  {"id":"jul","title":"JULY","glyph":"✦","sub":"ruby","text":"July, ruby, the stone of passion."},
+  {"id":"aug","title":"AUGUST","glyph":"✦","sub":"peridot","text":"August, peridot, said to chase away the dark."},
+  {"id":"sep","title":"SEPTEMBER","glyph":"✦","sub":"sapphire","text":"September, sapphire, for wisdom and truth."},
+  {"id":"oct","title":"OCTOBER","glyph":"✦","sub":"opal","text":"October, opal, full of hope and imagination."},
+  {"id":"nov","title":"NOVEMBER","glyph":"✦","sub":"topaz","text":"November, topaz, for warmth and strength."},
+  {"id":"dec","title":"DECEMBER","glyph":"✦","sub":"turquoise","text":"December, turquoise, a traveler's stone of protection."},
+  {"id":"cta","text":"What's your birthstone? Comment your month."}
+ ]
+}
