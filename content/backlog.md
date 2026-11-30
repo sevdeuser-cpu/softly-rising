@@ -40,3 +40,7 @@
 ## Format-specific ideas
 - CHAT: what each sign texts after a fight · each sign's last text before sleeping · how each sign replies to 'we need to talk'
 - TAROT: pick a card (3 cards) for December · each sign's planet as a card · the tarot card your birth number points to
+
+## Aura series (part two promised in 030)
+- Aura part 2: the colour of the aura that leaves (red/orange/silver) — what each hides
+- Which aura colour each zodiac sign carries

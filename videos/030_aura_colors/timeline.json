@@ -1,0 +1,546 @@
+{
+ "duration": 45.085,
+ "segments": [
+  {
+   "id": "hook",
+   "text": "Your aura walks into the room before you do. That's why some people love you before you speak.",
+   "start": 0.12,
+   "end": 6.063,
+   "words": [
+    {
+     "w": "Your",
+     "t": 0.12
+    },
+    {
+     "w": "aura",
+     "t": 0.425
+    },
+    {
+     "w": "walks",
+     "t": 0.73
+    },
+    {
+     "w": "into",
+     "t": 1.085
+    },
+    {
+     "w": "the",
+     "t": 1.39
+    },
+    {
+     "w": "room",
+     "t": 1.644
+    },
+    {
+     "w": "before",
+     "t": 1.949
+    },
+    {
+     "w": "you",
+     "t": 2.355
+    },
+    {
+     "w": "do.",
+     "t": 2.609
+    },
+    {
+     "w": "That's",
+     "t": 2.965
+    },
+    {
+     "w": "why",
+     "t": 3.371
+    },
+    {
+     "w": "some",
+     "t": 3.625
+    },
+    {
+     "w": "people",
+     "t": 3.93
+    },
+    {
+     "w": "love",
+     "t": 4.336
+    },
+    {
+     "w": "you",
+     "t": 4.641
+    },
+    {
+     "w": "before",
+     "t": 4.895
+    },
+    {
+     "w": "you",
+     "t": 5.301
+    },
+    {
+     "w": "speak.",
+     "t": 5.555
+    }
+   ]
+  },
+  {
+   "id": "why",
+   "text": "And why some keep their distance, for no reason at all.",
+   "start": 6.283,
+   "end": 9.652,
+   "words": [
+    {
+     "w": "And",
+     "t": 6.283
+    },
+    {
+     "w": "why",
+     "t": 6.52
+    },
+    {
+     "w": "some",
+     "t": 6.758
+    },
+    {
+     "w": "keep",
+     "t": 7.042
+    },
+    {
+     "w": "their",
+     "t": 7.327
+    },
+    {
+     "w": "distance,",
+     "t": 7.659
+    },
+    {
+     "w": "for",
+     "t": 8.276
+    },
+    {
+     "w": "no",
+     "t": 8.513
+    },
+    {
+     "w": "reason",
+     "t": 8.703
+    },
+    {
+     "w": "at",
+     "t": 9.083
+    },
+    {
+     "w": "all.",
+     "t": 9.272
+    }
+   ]
+  },
+  {
+   "id": "gold",
+   "title": "GOLD AURA",
+   "glyph": "\u2726",
+   "sub": "warms every room",
+   "color": "#f6c85a",
+   "text": "Gold auras warm every room they enter. But they never show how tired they are.",
+   "start": 9.872,
+   "end": 15.642,
+   "words": [
+    {
+     "w": "Gold",
+     "t": 9.872
+    },
+    {
+     "w": "auras",
+     "t": 10.225
+    },
+    {
+     "w": "warm",
+     "t": 10.637
+    },
+    {
+     "w": "every",
+     "t": 10.991
+    },
+    {
+     "w": "room",
+     "t": 11.403
+    },
+    {
+     "w": "they",
+     "t": 11.756
+    },
+    {
+     "w": "enter.",
+     "t": 12.109
+    },
+    {
+     "w": "But",
+     "t": 12.698
+    },
+    {
+     "w": "they",
+     "t": 12.992
+    },
+    {
+     "w": "never",
+     "t": 13.346
+    },
+    {
+     "w": "show",
+     "t": 13.758
+    },
+    {
+     "w": "how",
+     "t": 14.111
+    },
+    {
+     "w": "tired",
+     "t": 14.405
+    },
+    {
+     "w": "they",
+     "t": 14.818
+    },
+    {
+     "w": "are.",
+     "t": 15.171
+    }
+   ]
+  },
+  {
+   "id": "blue",
+   "title": "BLUE AURA",
+   "glyph": "\u2726",
+   "sub": "keeps every secret",
+   "color": "#7fb4ff",
+   "text": "Blue auras carry everyone's secrets, and have no one to tell their own.",
+   "start": 15.862,
+   "end": 20.587,
+   "words": [
+    {
+     "w": "Blue",
+     "t": 15.862
+    },
+    {
+     "w": "auras",
+     "t": 16.18
+    },
+    {
+     "w": "carry",
+     "t": 16.552
+    },
+    {
+     "w": "everyone's",
+     "t": 16.924
+    },
+    {
+     "w": "secrets,",
+     "t": 17.561
+    },
+    {
+     "w": "and",
+     "t": 18.198
+    },
+    {
+     "w": "have",
+     "t": 18.463
+    },
+    {
+     "w": "no",
+     "t": 18.782
+    },
+    {
+     "w": "one",
+     "t": 18.994
+    },
+    {
+     "w": "to",
+     "t": 19.26
+    },
+    {
+     "w": "tell",
+     "t": 19.472
+    },
+    {
+     "w": "their",
+     "t": 19.791
+    },
+    {
+     "w": "own.",
+     "t": 20.162
+    }
+   ]
+  },
+  {
+   "id": "green",
+   "title": "GREEN AURA",
+   "glyph": "\u2726",
+   "sub": "heals everyone",
+   "color": "#6fe0a8",
+   "text": "Green auras heal everyone around them, even while they're breaking.",
+   "start": 20.807,
+   "end": 24.976,
+   "words": [
+    {
+     "w": "Green",
+     "t": 20.807
+    },
+    {
+     "w": "auras",
+     "t": 21.163
+    },
+    {
+     "w": "heal",
+     "t": 21.519
+    },
+    {
+     "w": "everyone",
+     "t": 21.824
+    },
+    {
+     "w": "around",
+     "t": 22.332
+    },
+    {
+     "w": "them,",
+     "t": 22.739
+    },
+    {
+     "w": "even",
+     "t": 23.197
+    },
+    {
+     "w": "while",
+     "t": 23.502
+    },
+    {
+     "w": "they're",
+     "t": 23.858
+    },
+    {
+     "w": "breaking.",
+     "t": 24.315
+    }
+   ]
+  },
+  {
+   "id": "purple",
+   "title": "PURPLE AURA",
+   "glyph": "\u2726",
+   "sub": "knows first",
+   "color": "#c49aff",
+   "text": "Purple auras know things before they happen.",
+   "start": 25.196,
+   "end": 28.005,
+   "words": [
+    {
+     "w": "Purple",
+     "t": 25.196
+    },
+    {
+     "w": "auras",
+     "t": 25.612
+    },
+    {
+     "w": "know",
+     "t": 25.976
+    },
+    {
+     "w": "things",
+     "t": 26.289
+    },
+    {
+     "w": "before",
+     "t": 26.705
+    },
+    {
+     "w": "they",
+     "t": 27.121
+    },
+    {
+     "w": "happen.",
+     "t": 27.433
+    }
+   ]
+  },
+  {
+   "id": "indigo",
+   "title": "INDIGO AURA",
+   "glyph": "\u2726",
+   "sub": "the rarest",
+   "color": "#6a6aff",
+   "text": "And indigo, the rarest. Old souls who see straight through people.",
+   "start": 28.225,
+   "end": 32.677,
+   "words": [
+    {
+     "w": "And",
+     "t": 28.225
+    },
+    {
+     "w": "indigo,",
+     "t": 28.49
+    },
+    {
+     "w": "the",
+     "t": 29.073
+    },
+    {
+     "w": "rarest.",
+     "t": 29.338
+    },
+    {
+     "w": "Old",
+     "t": 29.921
+    },
+    {
+     "w": "souls",
+     "t": 30.186
+    },
+    {
+     "w": "who",
+     "t": 30.557
+    },
+    {
+     "w": "see",
+     "t": 30.822
+    },
+    {
+     "w": "straight",
+     "t": 31.087
+    },
+    {
+     "w": "through",
+     "t": 31.617
+    },
+    {
+     "w": "people.",
+     "t": 32.094
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "text": "Which one is yours? Comment AURA for part two, subscribe, and send this to the one who changes the air when they walk in.",
+   "start": 32.897,
+   "end": 41.465,
+   "words": [
+    {
+     "w": "Which",
+     "t": 32.897
+    },
+    {
+     "w": "one",
+     "t": 33.286
+    },
+    {
+     "w": "is",
+     "t": 33.564
+    },
+    {
+     "w": "yours?",
+     "t": 33.787
+    },
+    {
+     "w": "Comment",
+     "t": 34.343
+    },
+    {
+     "w": "AURA",
+     "t": 34.844
+    },
+    {
+     "w": "for",
+     "t": 35.178
+    },
+    {
+     "w": "part",
+     "t": 35.456
+    },
+    {
+     "w": "two,",
+     "t": 35.79
+    },
+    {
+     "w": "subscribe,",
+     "t": 36.235
+    },
+    {
+     "w": "and",
+     "t": 37.014
+    },
+    {
+     "w": "send",
+     "t": 37.292
+    },
+    {
+     "w": "this",
+     "t": 37.626
+    },
+    {
+     "w": "to",
+     "t": 37.96
+    },
+    {
+     "w": "the",
+     "t": 38.182
+    },
+    {
+     "w": "one",
+     "t": 38.46
+    },
+    {
+     "w": "who",
+     "t": 38.739
+    },
+    {
+     "w": "changes",
+     "t": 39.017
+    },
+    {
+     "w": "the",
+     "t": 39.518
+    },
+    {
+     "w": "air",
+     "t": 39.796
+    },
+    {
+     "w": "when",
+     "t": 40.074
+    },
+    {
+     "w": "they",
+     "t": 40.408
+    },
+    {
+     "w": "walk",
+     "t": 40.742
+    },
+    {
+     "w": "in.",
+     "t": 41.076
+    }
+   ]
+  }
+ ],
+ "hook": [
+  "YOUR AURA",
+  "walks in",
+  "BEFORE YOU"
+ ],
+ "keys": [
+  "aura",
+  "gold",
+  "blue",
+  "green",
+  "purple",
+  "indigo",
+  "tired",
+  "secrets",
+  "heal",
+  "know",
+  "rarest",
+  "love",
+  "distance"
+ ],
+ "format": "storybook"
+}
