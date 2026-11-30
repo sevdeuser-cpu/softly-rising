@@ -13,7 +13,9 @@
    "subscribe for your daily sky") plus the comment/share prompt; the engine shows the 🔔 SUBSCRIBE button automatically
    during the `cta` segment. Descriptions include a 🔔 subscribe line.
 5. For each video: create `videos/<NNN_slug>/script.json` (English, gender-neutral "you", hook lines, keys, items with
-   title/glyph/sub), whisper voice `af_nicole:0.7,af_heart:0.3`, speed ~1.1; total ≤ 58 s (check build_voice output; trim text if longer).
+   title/glyph/sub), whisper voice `af_nicole:0.7,af_heart:0.3`, speed ~1.1; target length ~60 s on average; it MAY run longer when the topic needs it (12 signs with real
+   explanations, a story that needs room) — hard cap 2:50 (Shorts limit is 3:00). Don't cut meaning just to hit 60 s, but
+   don't pad either: every line must earn its place.
    Write a NEW scene library `engine/scenes_<slug>.js` (reuse `woman`, `man`, `planet`, `emblem`-style helpers, heart/star;
    each item gets its own acted mini-scene — no copy-paste scenes from earlier videos).
 6. `./make_video.sh <id> scenes_<slug>.js <cover_t> '<cover lines>'`; then extract 6–8 stills and LOOK at them
