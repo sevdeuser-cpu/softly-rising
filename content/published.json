@@ -3,158 +3,196 @@
   "id": "001_weekday_planets",
   "pillar": 4,
   "title": "Your Birth Day Is Secretly Named After a Planet",
-  "date": "2026-11-25"
+  "date": "2026-11-25",
+  "format": "storybook"
  },
  {
   "id": "002_zodiac_love",
   "pillar": 1,
   "title": "How Each Zodiac Sign Says I Love You (Without Saying It)",
-  "date": "2026-11-25"
+  "date": "2026-11-25",
+  "format": "storybook"
  },
  {
   "id": "003_birth_number",
   "pillar": 2,
   "title": "Your Birth Number Reveals Your Hidden Gift",
-  "date": "2026-11-26"
+  "date": "2026-11-26",
+  "format": "storybook"
  },
  {
   "id": "004_cold_moon_cancer",
   "pillar": 3,
   "title": "The Cold Moon in Cancer: What It Asks of Your Element",
   "date": "2026-11-26",
-  "event": "2026-12-24T01:28Z full moon Cancer 2\u00b0"
+  "event": "2026-12-24T01:28Z full moon Cancer 2\u00b0",
+  "format": "storybook"
  },
  {
   "id": "005_secretly_hurt",
   "pillar": 1,
   "title": "What Each Zodiac Sign Does When They're Secretly Hurt",
-  "date": "2026-11-27"
+  "date": "2026-11-27",
+  "format": "storybook"
  },
  {
   "id": "006_angel_numbers",
   "pillar": 2,
   "title": "Angel Numbers 111\u2013999: What They're Trying to Tell You",
-  "date": "2026-11-27"
+  "date": "2026-11-27",
+  "format": "storybook"
  },
  {
   "id": "007_apologize",
   "pillar": 1,
   "title": "How Each Zodiac Sign Apologizes (Without Saying Sorry)",
-  "date": "2026-11-28"
+  "date": "2026-11-28",
+  "format": "storybook"
  },
  {
   "id": "008_winter_solstice",
   "pillar": 3,
   "title": "The Winter Solstice: The Longest Night, and the Light's Return",
   "date": "2026-11-28",
-  "event": "2026-12-21T20:49Z December solstice"
+  "event": "2026-12-21T20:49Z December solstice",
+  "format": "storybook"
  },
  {
   "id": "009_superpower",
   "pillar": 1,
   "title": "Each Zodiac Sign's Hidden Superpower",
-  "date": "2026-11-29"
+  "date": "2026-11-29",
+  "format": "storybook"
  },
  {
   "id": "010_moon_names",
   "pillar": 4,
   "title": "Why Every Full Moon Has a Name",
-  "date": "2026-11-29"
+  "date": "2026-11-29",
+  "format": "storybook"
  },
  {
   "id": "011_birthstones",
   "pillar": 2,
   "title": "What Your Birthstone Says About You",
-  "date": "2026-11-30"
+  "date": "2026-11-30",
+  "format": "storybook"
  },
  {
   "id": "012_crush",
   "pillar": 1,
   "title": "How Each Zodiac Sign Acts When They Have a Crush",
-  "date": "2026-11-30"
+  "date": "2026-11-30",
+  "format": "storybook"
  },
  {
   "id": "013_dec_aries",
   "pillar": 3,
   "series": "december-2026",
   "title": "Aries in December 2026",
-  "date": "2026-11-30"
+  "date": "2026-11-30",
+  "format": "storybook"
  },
  {
   "id": "014_dec_taurus",
   "pillar": 3,
   "series": "december-2026",
   "title": "Taurus in December 2026",
-  "date": "2026-11-30"
+  "date": "2026-11-30",
+  "format": "storybook"
  },
  {
   "id": "015_dec_gemini",
   "pillar": 3,
   "series": "december-2026",
   "title": "Gemini in December 2026",
-  "date": "2026-11-30"
+  "date": "2026-11-30",
+  "format": "storybook"
  },
  {
   "id": "016_dec_cancer",
   "pillar": 3,
   "series": "december-2026",
   "title": "Cancer in December 2026",
-  "date": "2026-11-30"
+  "date": "2026-11-30",
+  "format": "storybook"
  },
  {
   "id": "017_dec_leo",
   "pillar": 3,
   "series": "december-2026",
   "title": "Leo in December 2026",
-  "date": "2026-11-30"
+  "date": "2026-11-30",
+  "format": "storybook"
  },
  {
   "id": "018_dec_virgo",
   "pillar": 3,
   "series": "december-2026",
   "title": "Virgo in December 2026",
-  "date": "2026-11-30"
+  "date": "2026-11-30",
+  "format": "storybook"
  },
  {
   "id": "019_dec_libra",
   "pillar": 3,
   "series": "december-2026",
   "title": "Libra in December 2026",
-  "date": "2026-11-30"
+  "date": "2026-11-30",
+  "format": "storybook"
  },
  {
   "id": "020_dec_scorpio",
   "pillar": 3,
   "series": "december-2026",
   "title": "Scorpio in December 2026",
-  "date": "2026-11-30"
+  "date": "2026-11-30",
+  "format": "storybook"
  },
  {
   "id": "021_dec_sagittarius",
   "pillar": 3,
   "series": "december-2026",
   "title": "Sagittarius in December 2026",
-  "date": "2026-11-30"
+  "date": "2026-11-30",
+  "format": "storybook"
  },
  {
   "id": "022_dec_capricorn",
   "pillar": 3,
   "series": "december-2026",
   "title": "Capricorn in December 2026",
-  "date": "2026-11-30"
+  "date": "2026-11-30",
+  "format": "storybook"
  },
  {
   "id": "023_dec_aquarius",
   "pillar": 3,
   "series": "december-2026",
   "title": "Aquarius in December 2026",
-  "date": "2026-11-30"
+  "date": "2026-11-30",
+  "format": "storybook"
  },
  {
   "id": "024_dec_pisces",
   "pillar": 3,
   "series": "december-2026",
   "title": "Pisces in December 2026",
+  "date": "2026-11-30",
+  "format": "storybook"
+ },
+ {
+  "id": "025_text_2am",
+  "pillar": 1,
+  "format": "chat",
+  "title": "The Text Each Zodiac Sign Sends You at 2 AM",
+  "date": "2026-11-30"
+ },
+ {
+  "id": "026_tarot_cards",
+  "pillar": 4,
+  "format": "tarot",
+  "title": "Your Zodiac Sign's Tarot Card",
   "date": "2026-11-30"
  }
 ]

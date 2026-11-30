@@ -2,7 +2,7 @@
 
 ## Pillar 1 — Zodiac & relationships (40%) · 12-sign list, "01/12" counter, one acted mini-scene per sign
 - ~~What each sign does when they're secretly hurt~~ (done: 005)
-- The text each sign sends at 2 AM
+- ~~The text each sign sends at 2 AM~~ (done: 025, chat format)
 - ~~How each sign apologizes (without saying sorry)~~ (done: 007)
 - What each sign needs after a breakup
 - ~~Each sign's hidden superpower~~ (done: 009)
@@ -36,3 +36,7 @@
 - Gemini: the twins Castor & Pollux
 - Where the zodiac symbols come from
 - Why Mercury looks like it goes backward
+
+## Format-specific ideas
+- CHAT: what each sign texts after a fight · each sign's last text before sleeping · how each sign replies to 'we need to talk'
+- TAROT: pick a card (3 cards) for December · each sign's planet as a card · the tarot card your birth number points to

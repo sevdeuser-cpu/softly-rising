@@ -2,6 +2,8 @@
 
 1. `cd /home/user/softly-rising` (clone `sevdeuser-cpu/softly-rising` there if missing); `git pull`; run `./setup.sh` if `models/` or `node_modules/` is missing.
 2. Read `BRIEF.md` (all decisions are final unless the user changed them in chat) and `content/published.json`.
+2b. Read `FORMATS.md`. The two daily videos MUST use two DIFFERENT formats, and neither may repeat the format of
+   the last published video (see `format` in content/published.json). The narrator voice NEVER changes.
 3. Choose **2 topics** from `content/backlog.md`, following the pillar ratio (40/25/20/15) based on what was published
    recently; never repeat a published topic; the two videos must be from **different pillars**.
    Sky-calendar topics: verify dates/signs with `python3 tools/sky_events.py 75` and only cover events still ahead.

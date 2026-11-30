@@ -1,0 +1,106 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:"Cinzel";font-weight:600;src:url("../node_modules/@fontsource/cinzel/files/cinzel-latin-600-normal.woff2")}
+@font-face{font-family:"Cormorant";font-weight:500;font-style:italic;src:url("../node_modules/@fontsource/cormorant-garamond/files/cormorant-garamond-latin-500-italic.woff2")}
+@font-face{font-family:"Jost";font-weight:400;src:url("../node_modules/@fontsource/jost/files/jost-latin-400-normal.woff2")}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#1a0a1a}
+#table{position:absolute;inset:0;background:radial-gradient(80% 55% at 50% 45%,#5a2346 0%,#33122e 55%,#1a0818 100%)}
+#tex{position:absolute;inset:0;opacity:.35;mix-blend-mode:overlay}
+#stage{position:absolute;inset:0;perspective:2200px}
+.card{position:absolute;width:560px;height:900px;transform-style:preserve-3d}
+.face,.back{position:absolute;inset:0;border-radius:28px;backface-visibility:hidden;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.55)}
+.back{transform:rotateY(180deg);background:#2a1633;border:10px solid #f6d49a}
+.face{background:linear-gradient(180deg,#fbf3e4,#f1e2c8)}
+#sign{position:absolute;left:0;right:0;text-align:center;font:400 34px Jost;letter-spacing:.5em;color:#ffd9cf}
+#line{position:absolute;left:60px;right:60px;top:1530px;text-align:center;font:500 italic 64px Cormorant;color:#fff6ea;text-shadow:0 3px 14px rgba(0,0,0,.6);min-height:80px}
+#title{position:absolute;left:0;right:0;top:250px;text-align:center;font:600 76px Cinzel;color:#f6d49a;text-shadow:0 0 24px rgba(246,212,154,.5)}
+#light{position:absolute;inset:0;pointer-events:none;background:radial-gradient(60% 40% at 50% 40%,rgba(255,200,120,.18),rgba(0,0,0,0) 70%)}
+#vig{position:absolute;inset:0;background:radial-gradient(120% 80% at 50% 45%,rgba(0,0,0,0) 55%,rgba(10,0,10,.75) 100%)}
+#sub{position:absolute;left:50%;top:1700px;transform:translateX(-50%);padding:18px 44px 18px 32px;border-radius:60px;background:linear-gradient(180deg,#ff8f7a,#e9617a);color:#fff6ea;font:600 42px Cinzel;letter-spacing:.08em;box-shadow:0 0 40px rgba(255,143,122,.6),0 6px 0 #b8445e;opacity:0;white-space:nowrap}
+#end{position:absolute;inset:0;opacity:0;background:radial-gradient(90% 60% at 50% 42%,rgba(90,35,70,.7),rgba(26,8,24,.97))}
+#pp{position:absolute;left:290px;top:520px;width:500px;height:500px;border-radius:50%;overflow:hidden;box-shadow:0 0 80px rgba(246,212,154,.45),0 0 0 3px rgba(246,212,154,.6)}
+#pp img{width:100%;height:100%;object-fit:cover}
+.etxt{position:absolute;left:0;right:0;text-align:center}
+canvas{position:absolute;inset:0}
+</style></head><body>
+<div id="table"></div>
+<svg id="tex" width="1080" height="1920"><filter id="vel"><feTurbulence type="fractalNoise" baseFrequency=".55 .9" numOctaves="3" seed="4"/><feColorMatrix type="saturate" values="0"/></filter><rect width="100%" height="100%" filter="url(#vel)"/></svg>
+<canvas id="dust" width="1080" height="1920"></canvas>
+<div id="stage"></div>
+<div id="light"></div><div id="vig"></div>
+<div id="title"></div><div id="sign"></div><div id="line"></div>
+<div id="sub">🔔 SUBSCRIBE</div>
+<div id="end"><div id="pp"><img src="../assets/pp.png"></div>
+ <div class="etxt" id="e1" style="top:1090px;font:600 88px Cinzel;color:#f6d690">The Softly Rising</div>
+ <div class="etxt" id="e2" style="top:1210px;font:400 30px Jost;letter-spacing:.45em;color:#ffd9cf">HEAL · GLOW · RISE</div>
+ <div class="etxt" id="e3" style="top:1290px;font:500 italic 52px Cormorant;color:#fff4e6">subscribe for your daily sky 🔔</div></div>
+<script>
+const ZG={aries:"♈",taurus:"♉",gemini:"♊",cancer:"♋",leo:"♌",virgo:"♍",libra:"♎",scorpio:"♏",sagittarius:"♐",capricorn:"♑",aquarius:"♒",pisces:"♓"};
+const cl=x=>Math.min(1,Math.max(0,x)), eo=x=>1-Math.pow(1-cl(x),3), eio=x=>{x=cl(x);return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2};
+const eb=x=>{x=cl(x);const c1=1.70158,c3=c1+1;return 1+c3*Math.pow(x-1,3)+c1*Math.pow(x-1,2)};
+const G="#b5823a", P="#5a2346";
+// line-art icons drawn inside the card (center 280,400)
+const ICON={
+ aries:`<path d="M180,520 L380,520 L360,330 L330,370 L280,300 L230,370 L200,330Z" fill="none" stroke="${G}" stroke-width="8"/><path d="M200,330 C150,300 140,240 190,230 M360,330 C410,300 420,240 370,230" stroke="${P}" stroke-width="8" fill="none"/>`,
+ taurus:`<path d="M240,300 L320,380 M320,300 L240,380" stroke="${G}" stroke-width="12" stroke-linecap="round"/><circle cx="240" cy="300" r="26" fill="none" stroke="${G}" stroke-width="8"/><circle cx="320" cy="300" r="26" fill="none" stroke="${G}" stroke-width="8"/><path d="M200,470 Q280,420 360,470" stroke="${P}" stroke-width="8" fill="none"/>`,
+ gemini:`<circle cx="280" cy="250" r="50" fill="none" stroke="${G}" stroke-width="8"/><path d="M200,520 L200,380 Q200,340 230,340 L230,520 M360,520 L360,380 Q360,340 330,340 L330,520" stroke="${P}" stroke-width="8" fill="none"/><path d="M240,430 Q280,400 320,430" stroke="${G}" stroke-width="7" fill="none"/>`,
+ cancer:`<circle cx="280" cy="400" r="120" fill="none" stroke="${G}" stroke-width="8"/>${[0,1,2,3,4,5,6,7].map(i=>`<line x1="280" y1="400" x2="${280+Math.cos(i*Math.PI/4)*120}" y2="${400+Math.sin(i*Math.PI/4)*120}" stroke="${P}" stroke-width="6"/>`).join('')}<circle cx="280" cy="400" r="20" fill="${G}"/>`,
+ leo:`<circle cx="280" cy="410" r="80" fill="none" stroke="${G}" stroke-width="8"/>${[...Array(14)].map((_,i)=>`<path d="M${280+Math.cos(i/14*6.283)*90},${410+Math.sin(i/14*6.283)*90} L${280+Math.cos(i/14*6.283+.2)*130},${410+Math.sin(i/14*6.283+.2)*130}" stroke="${P}" stroke-width="7"/>`).join('')}<path d="M230,250 C230,210 270,210 280,240 C290,210 330,210 330,250 C330,290 290,290 280,260 C270,290 230,290 230,250Z" fill="none" stroke="${G}" stroke-width="6"/>`,
+ virgo:`<path d="M280,230 L280,300" stroke="${P}" stroke-width="8"/><path d="M220,300 L340,300 L320,460 L240,460Z" fill="none" stroke="${G}" stroke-width="8"/><circle cx="280" cy="380" r="30" fill="#ffd27a" opacity=".8"/><path d="M240,460 L230,500 L330,500 L320,460" stroke="${G}" stroke-width="8" fill="none"/>`,
+ libra:`<line x1="280" y1="220" x2="280" y2="540" stroke="${P}" stroke-width="9"/><line x1="160" y1="300" x2="400" y2="300" stroke="${G}" stroke-width="8"/><path d="M160,300 L120,400 L200,400Z M400,300 L360,400 L440,400Z" fill="none" stroke="${G}" stroke-width="7"/>`,
+ scorpio:`<path d="M140,470 L420,470" stroke="${P}" stroke-width="8"/><path d="M180,470 A100,100 0 0 1 380,470" fill="none" stroke="${G}" stroke-width="8"/>${[...Array(7)].map((_,i)=>`<line x1="${280+Math.cos(Math.PI+i/6*Math.PI)*120}" y1="${470+Math.sin(Math.PI+i/6*Math.PI)*120}" x2="${280+Math.cos(Math.PI+i/6*Math.PI)*170}" y2="${470+Math.sin(Math.PI+i/6*Math.PI)*170}" stroke="${G}" stroke-width="6"/>`).join('')}<circle cx="280" cy="520" r="18" fill="#c4577f"/>`,
+ sagittarius:`<path d="M190,330 L250,330 L240,420 L200,420Z M310,330 L370,330 L360,420 L320,420Z" fill="none" stroke="${G}" stroke-width="8"/><path d="M250,350 Q280,380 310,400" stroke="#4f9fc0" stroke-width="10" fill="none"/><path d="M280,470 L280,540 M240,540 L320,540" stroke="${P}" stroke-width="7"/>`,
+ capricorn:`<path d="M200,300 Q180,360 220,380 Q260,400 240,440 Q220,480 260,500" stroke="${P}" stroke-width="8" fill="none"/><path d="M360,300 Q380,360 340,380 Q300,400 320,440 Q340,480 300,500" stroke="${P}" stroke-width="8" fill="none" stroke-dasharray="14 12"/><circle cx="280" cy="250" r="36" fill="none" stroke="${G}" stroke-width="8"/><path d="M262,250 l12,12 l24,-24" stroke="${G}" stroke-width="6" fill="none"/>`,
+ aquarius:`<path d="M280,210 L305,350 L440,380 L305,410 L280,550 L255,410 L120,380 L255,350Z" fill="none" stroke="${G}" stroke-width="8"/><path d="M140,520 q35,-20 70,0 t70,0 t70,0 t70,0" stroke="#4f9fc0" stroke-width="7" fill="none"/>`,
+ pisces:`<path d="M330,250 A90,90 0 1 0 330,430 A70,70 0 1 1 330,250Z" fill="none" stroke="${G}" stroke-width="8"/><rect x="140" y="420" width="50" height="120" fill="none" stroke="${P}" stroke-width="7"/><rect x="370" y="420" width="50" height="120" fill="none" stroke="${P}" stroke-width="7"/><path d="M280,540 Q240,500 280,470 Q320,440 280,410" stroke="#4f9fc0" stroke-width="6" fill="none"/>`
+};
+function faceSVG(s){
+  return `<svg width="560" height="900" viewBox="0 0 560 900"><rect x="22" y="22" width="516" height="856" rx="18" fill="none" stroke="${G}" stroke-width="5"/><rect x="38" y="38" width="484" height="824" rx="12" fill="none" stroke="${G}" stroke-width="2"/>
+   <text x="280" y="120" text-anchor="middle" font-family="Cinzel" font-weight="600" font-size="54" fill="${P}">${s.num}</text>
+   <circle cx="280" cy="400" r="200" fill="#f6e3c6" stroke="${G}" stroke-width="3"/>${ICON[s.sign]}
+   <text x="80" y="820" text-anchor="middle" font-family="DejaVu Sans" font-size="40" fill="${G}">${ZG[s.sign]}</text><text x="480" y="820" text-anchor="middle" font-family="DejaVu Sans" font-size="40" fill="${G}">${ZG[s.sign]}</text>
+   <rect x="80" y="700" width="400" height="80" rx="8" fill="${P}"/><text x="280" y="753" text-anchor="middle" font-family="Cinzel" font-weight="600" font-size="${s.title.length>12?32:40}" fill="#f6d49a">${s.title}</text></svg>`;
+}
+const backSVG=`<svg width="540" height="880" viewBox="0 0 540 880"><rect width="540" height="880" fill="#2a1633"/>${[...Array(8)].map((_,i)=>`<circle cx="270" cy="440" r="${40+i*40}" fill="none" stroke="#f6d49a" stroke-opacity="${.5-i*.05}" stroke-width="2"/>`).join('')}<path d="M270,360 L290,420 L350,440 L290,460 L270,520 L250,460 L190,440 L250,420Z" fill="#f6d49a"/></svg>`;
+const card=(x,y,rx,ry,rz,sc,face,s,op=1)=>`<div class="card" style="left:${x-280}px;top:${y-450}px;opacity:${op};transform:rotateX(${rx}deg) rotateY(${ry}deg) rotateZ(${rz}deg) scale(${sc})">${face?`<div class="face">${faceSVG(s)}</div><div class="back">${backSVG}</div>`:`<div class="back" style="transform:none">${backSVG}</div>`}</div>`;
+let TL,SND;
+window.init=async()=>{const q=new URLSearchParams(location.search),v='../'+q.get('v')+'/';TL=await (await fetch(v+'timeline.json')).json();SND=await (await fetch(v+'sound_info.json')).json();};
+function dust(t){const c=document.getElementById('dust').getContext('2d');c.clearRect(0,0,1080,1920);
+  for(let i=0;i<70;i++){const r=(Math.sin(i*91.7)*43758.5)%1,r2=(Math.sin(i*12.3)*1234.5)%1,x=(Math.abs(r)*1080+Math.sin(t*.3+i)*30)%1080,y=1920-((Math.abs(r2)*1920+t*(10+Math.abs(r)*20))%1920);
+    const a=.15+.35*Math.abs(Math.sin(t+i));c.fillStyle=`rgba(255,220,170,${a})`;c.beginPath();c.arc(x,y,1+Math.abs(r2)*2.2,0,7);c.fill();}}
+window.setFrame=(t)=>{
+  const segs=TL.segments, items=segs.filter(x=>x.title); let k=0; for(let i=0;i<segs.length;i++) if(t>=segs[i].start-.15) k=i;
+  const s=segs[k], u=t-s.start; dust(t);
+  document.getElementById('light').style.opacity=.75+.25*Math.sin(t*9)*Math.sin(t*3.1);
+  let h='';
+  const deck=(n,y=1560)=>{let d='';for(let i=0;i<n;i++)d+=card(540+i*1.2,y-i*3,58,0,0,.42,false,null);return d};
+  if(s.id==='hook'){ // the deck fans out in an arc and gathers again
+    const f=Math.sin(cl(u/3.2)*Math.PI);
+    for(let i=0;i<12;i++){const a=(i-5.5)*9*f; h+=card(540+Math.sin(a*Math.PI/180)*520*f*.5, 1060-Math.cos(a*Math.PI/180)*80*f, 0, 0, a, .55, false, null);}
+    h+=deck(6);
+  } else if(s.title){
+    h+=deck(Math.max(1,6-items.indexOf(s)/2|0));
+    const prev=segs[k-1];
+    if(prev&&prev.title&&u<.35){const q=eio((u+.15)/.5); h+=card(540-900*q,780-200*q,0,0,-35*q,.95,true,prev,1-q*.3);}
+    // the new card rises from the deck and flips
+    const rise=eio((u+.15)/.5), flip=eio((u+.05)/.55), push=1+.04*cl((u-.6)/3);
+    const y=1560-(1560-780)*rise;
+    h+=card(540,y,(1-rise)*58,180*(1-flip),Math.sin(u*.8)*1.5,(.42+.53*rise)*push,true,s);
+  } else { // cta: all twelve cards laid out in a fan
+    items.forEach((it,i)=>{const p=eb((u-i*.06)/.4),a=(i-5.5)*7; if(p>0)h+=card(540+(i-5.5)*70,880+Math.abs(i-5.5)*14,0,0,a,.36*p,true,it);});
+  }
+  document.getElementById('stage').innerHTML=h;
+  // text layers
+  const T=document.getElementById('title'),S=document.getElementById('sign'),L=document.getElementById('line');
+  if(s.id==='hook'){T.innerHTML='YOUR SIGN’S<br>TAROT CARD';T.style.opacity=eo(u/.6);S.textContent='';L.textContent='';}
+  else if(s.title){T.textContent='';S.style.top='250px';S.textContent=`${ZG[s.sign]}  ${s.sign.toUpperCase()}  ·  ${String(items.indexOf(s)+1).padStart(2,'0')} / 12`;S.style.opacity=eo((u-.2)/.4);
+    const n=Math.floor(cl((u-.9)/1.3)*s.line.length);L.innerHTML=s.line.slice(0,n)+(n<s.line.length&&u>.9?'<span style="opacity:.6">|</span>':'');}
+  else {T.innerHTML='WHICH CARD<br>IS YOURS?';T.style.opacity=eo(u/.5);S.textContent='';L.textContent='';}
+  const SB=document.getElementById('sub');
+  if(s.id==='cta'){const q=eb((u-.6)/.45);SB.style.opacity=cl((u-.6)/.15);SB.style.transform=`translateX(-50%) scale(${(.5+.5*q)*(1+.04*Math.sin(u*6))})`;} else SB.style.opacity=0;
+  const e=eo((t-SND.sig_start-.2)/.9);document.getElementById('end').style.opacity=e; if(e>0)SB.style.opacity=0;
+  document.getElementById('pp').style.transform=`scale(${.8+.2*eb((t-SND.sig_start-.2)/.8)})`;
+  ['e1','e2','e3'].forEach((id,j)=>{const q=eb((t-SND.sig_hit-.1-j*.3)/.5),el=document.getElementById(id);el.style.opacity=cl((t-SND.sig_hit-.1-j*.3)/.2);el.style.transform=`translateY(${(1-q)*24}px)`});
+};
+</script></body></html>

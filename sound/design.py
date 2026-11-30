@@ -77,6 +77,8 @@ def build(d):
     tl = json.load(open(f"{d}/timeline.json"))
     voice, vsr = sf.read(f"{d}/voice.wav", dtype="float32")
     assert vsr == SR
+    if tl.get("style", "ambient") != "ambient":
+        return build_styled(d, tl, voice, tl["style"])
     total = tl["duration"]
     n = int(total * SR)
     music = np.zeros((n, 2))
@@ -144,6 +146,113 @@ def build(d):
     sf.write(f"{d}/music_only.wav", ((music * duck_m[:, None] + fx * duck_f[:, None]) * 0.89 / (np.abs(mix).max() + 1e-9)).astype(np.float32), SR)
     return {"total": total, "sig_start": sig_start, "sig_hit": sig_start + HIT}
 
+
+
+# ---------------- alternative sound styles ----------------
+def kick(amp=1.0):
+    n = int(.4 * SR); t = np.arange(n) / SR
+    f = 45 + 80 * np.exp(-t * 30)
+    return stereo(np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-t * 9) * amp)
+
+def clap(amp=1.0):
+    n = int(.25 * SR); t = np.arange(n) / SR
+    env = np.zeros(n)
+    for o in (0, .012, .024): env += np.exp(-np.clip(t - o, 0, None) * 40) * (t >= o)
+    x = rng.standard_normal(n) * env
+    b, a = signal.butter(2, [900 / (SR / 2), 3200 / (SR / 2)], "band")
+    return stereo(signal.lfilter(b, a, x) * amp * .8)
+
+def hat(amp=1.0, pan=.2):
+    n = int(.06 * SR); t = np.arange(n) / SR
+    b, a = signal.butter(2, 7000 / (SR / 2), "high")
+    return stereo(signal.lfilter(b, a, rng.standard_normal(n)) * np.exp(-t * 90) * amp * .35, pan)
+
+def pluck(freq, dur=.7, amp=.3, pan=0):
+    n = int(dur * SR); t = np.arange(n) / SR
+    x = sum(np.sin(2 * np.pi * freq * h * t) / h ** 1.4 for h in range(1, 6)) * np.exp(-t * 6)
+    return stereo(x * amp * (1 - np.exp(-t * 600)), pan)
+
+def pop(amp=1.0):
+    n = int(.12 * SR); t = np.arange(n) / SR
+    f = 900 * np.exp(-t * 18) + 500
+    return stereo(np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-t * 35) * amp)
+
+def tick(amp=1.0):
+    n = int(.03 * SR); t = np.arange(n) / SR
+    b, a = signal.butter(2, 2500 / (SR / 2), "high")
+    return stereo(signal.lfilter(b, a, rng.standard_normal(n)) * np.exp(-t * 200) * amp * .25, rng.uniform(-.3, .3))
+
+def ping(freq=1320, amp=1.0):
+    return fm_bell(freq, .8, ratio=2.0, index=.8, decay=.5) * amp
+
+def card_flip(amp=1.0):
+    n = int(.22 * SR); t = np.arange(n) / SR
+    b, a = signal.butter(2, [1500 / (SR / 2), 7000 / (SR / 2)], "band")
+    sw = signal.lfilter(b, a, rng.standard_normal(n)) * np.sin(np.pi * np.clip(t / .16, 0, 1)) * .5
+    th = np.sin(2 * np.pi * 70 * t) * np.exp(-t * 30) * (t > .14)
+    return stereo((sw + th) * amp)
+
+def drone(total):
+    n = int(total * SR); t = np.arange(n) / SR
+    x = np.zeros(n)
+    for f, g in ((note("D2"), .5), (note("A2"), .35), (note("D3"), .2), (note("F3"), .08)):
+        x += np.sin(2 * np.pi * f * t + np.sin(2 * np.pi * .07 * t) * 2) * g
+    x *= .6 + .4 * np.sin(2 * np.pi * .05 * t)
+    wind = rng.standard_normal((n, 2))
+    b, a = signal.butter(2, [120 / (SR / 2), 600 / (SR / 2)], "band")
+    return stereo(x) * .5 + signal.lfilter(b, a, wind, axis=0) * .02
+
+def beat_bed(total, bpm=92):
+    n = int(total * SR); out = np.zeros((n, 2)); bt = 60 / bpm
+    chords = [["D4", "F#4", "A4", "C#5"], ["B3", "D4", "F#4", "A4"], ["G3", "B3", "D4", "F#4"], ["A3", "C#4", "E4", "G4"]]
+    k = 0; t0 = .0
+    while t0 < total - .5:
+        bar = k // 4
+        if k % 4 in (0,): out = place(out, kick(.9), t0)
+        if k % 8 == 5: out = place(out, kick(.6), t0 + bt * .5)
+        if k % 4 in (1, 3): out = place(out, clap(.55), t0)
+        out = place(out, hat(.5, .3), t0); out = place(out, hat(.3, -.3), t0 + bt / 2)
+        if k % 4 == 0:
+            for j, nm in enumerate(chords[bar % 4]): out = place(out, pluck(note(nm), 1.4, .07, (j - 1.5) * .3), t0 + j * .012)
+        k += 1; t0 += bt
+    return out
+
+
+def build_styled(d, tl, voice, style):
+    total = tl["duration"]; n = int(total * SR); segs = tl["segments"]
+    music = np.zeros((n, 2)); fx = np.zeros((n, 2))
+    if style == "beat":
+        music += beat_bed(total)[:n] * .55
+        for k in range(12): fx = place(fx, ping(1320 if k % 2 else 1568, .18), .35 + k * .16)
+        for s in segs[1:]:
+            fx = place(fx, whoosh(.35) * .6, max(0, s["start"] - .32))
+            if s.get("msg"):
+                for j in range(6): fx = place(fx, tick(.9), s["start"] + .02 + j * .06)
+                fx = place(fx, pop(.5), s["start"] + .45)
+    else:  # mystic
+        music += drone(total)[:n] * .5
+        music += sparkle_cloud(total, start=.5, density=1.5, fmin=1500, fmax=3500, seed=31)[:n] * .4
+        fx = place(fx, fm_bell(note("D3"), 4, ratio=1.4, index=1.2, decay=3) * .35, .05)
+        for i, s in enumerate(segs[1:]):
+            fx = place(fx, card_flip(.8), max(0, s["start"] - .25))
+            if s.get("title"):
+                fx = place(fx, fm_bell(note(["D4", "F4", "A4", "C5"][i % 4]), 3, ratio=1.4, index=1.0, decay=2.4) * .2, s["start"] + .55)
+    sig_start = segs[-1]["end"] + .25
+    sig = signature(total=max(2.5, total - sig_start))
+    fade = np.ones(n); i0 = int(sig_start * SR)
+    if n > i0: fade[i0:] = np.linspace(1, .15, n - i0)
+    music *= fade[:, None]; fx = place(fx, sig * .55, sig_start)
+    music = reverb(music, wet=.18 if style == "beat" else .4, dur=2.2 if style == "beat" else 4)[:n]
+    fx = reverb(fx, wet=.2, dur=2.5)[:n]
+    env = voice_envelope(voice, total)
+    v = np.pad(voice, (0, max(0, n - len(voice))))[:n]; vst = np.stack([v, v], axis=1)
+    b, a = signal.butter(2, 90 / (SR / 2), "high"); vst = signal.lfilter(b, a, vst, axis=0)
+    vst = vst / (np.abs(vst).max() + 1e-9) * .9
+    vst = reverb(vst, wet=.06 if style == "beat" else .16, dur=1.4)[:n]
+    mix = vst + music * (1 - .55 * env)[:, None] + fx * (1 - .25 * env)[:, None]
+    mix = np.tanh(mix * 1.1) / np.tanh(1.1); mix *= .89 / (np.abs(mix).max() + 1e-9)
+    sf.write(f"{d}/mix.wav", mix.astype(np.float32), SR)
+    return {"total": total, "sig_start": sig_start, "sig_hit": sig_start + HIT}
 
 if __name__ == "__main__":
     info = build(sys.argv[1])

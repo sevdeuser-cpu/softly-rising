@@ -1,0 +1,114 @@
+{
+ "title": "Your Zodiac Sign's Tarot Card",
+ "format": "tarot",
+ "style": "mystic",
+ "voice": "af_nicole:0.7,af_heart:0.3",
+ "speed": 1.1,
+ "keys": [],
+ "segments": [
+  {
+   "id": "hook",
+   "text": "Every zodiac sign has its own tarot card. Here is yours."
+  },
+  {
+   "id": "aries",
+   "sign": "aries",
+   "title": "THE EMPEROR",
+   "num": "IV",
+   "line": "you build your own kingdom",
+   "text": "Aries. The Emperor. You build your own kingdom."
+  },
+  {
+   "id": "taurus",
+   "sign": "taurus",
+   "title": "THE HIEROPHANT",
+   "num": "V",
+   "line": "you keep what is sacred",
+   "text": "Taurus. The Hierophant. You keep what is sacred."
+  },
+  {
+   "id": "gemini",
+   "sign": "gemini",
+   "title": "THE LOVERS",
+   "num": "VI",
+   "line": "every choice is a love story",
+   "text": "Gemini. The Lovers. Every choice you make is a love story."
+  },
+  {
+   "id": "cancer",
+   "sign": "cancer",
+   "title": "THE CHARIOT",
+   "num": "VII",
+   "line": "your heart drives you forward",
+   "text": "Cancer. The Chariot. Your heart drives you forward."
+  },
+  {
+   "id": "leo",
+   "sign": "leo",
+   "title": "STRENGTH",
+   "num": "VIII",
+   "line": "gentle, and unstoppable",
+   "text": "Leo. Strength. Your power is gentle, and unstoppable."
+  },
+  {
+   "id": "virgo",
+   "sign": "virgo",
+   "title": "THE HERMIT",
+   "num": "IX",
+   "line": "you carry a light for others",
+   "text": "Virgo. The Hermit. You carry a light for others."
+  },
+  {
+   "id": "libra",
+   "sign": "libra",
+   "title": "JUSTICE",
+   "num": "XI",
+   "line": "you can't rest until it's fair",
+   "text": "Libra. Justice. You can't rest until it's fair."
+  },
+  {
+   "id": "scorpio",
+   "sign": "scorpio",
+   "title": "DEATH",
+   "num": "XIII",
+   "line": "not an ending \u2014 a rebirth",
+   "text": "Scorpio. Death. Not an ending. A rebirth."
+  },
+  {
+   "id": "sagittarius",
+   "sign": "sagittarius",
+   "title": "TEMPERANCE",
+   "num": "XIV",
+   "line": "you find the middle path",
+   "text": "Sagittarius. Temperance. You find the middle path."
+  },
+  {
+   "id": "capricorn",
+   "sign": "capricorn",
+   "title": "THE DEVIL",
+   "num": "XV",
+   "line": "you know temptation, and master it",
+   "text": "Capricorn. The Devil. You know temptation, and you master it."
+  },
+  {
+   "id": "aquarius",
+   "sign": "aquarius",
+   "title": "THE STAR",
+   "num": "XVII",
+   "line": "you are someone's hope",
+   "text": "Aquarius. The Star. You are someone's hope."
+  },
+  {
+   "id": "pisces",
+   "sign": "pisces",
+   "title": "THE MOON",
+   "num": "XVIII",
+   "line": "you see what hides in the dark",
+   "text": "Pisces. The Moon. You see what hides in the dark."
+  },
+  {
+   "id": "cta",
+   "text": "Which card is yours? Subscribe for your next reading."
+  }
+ ]
+}

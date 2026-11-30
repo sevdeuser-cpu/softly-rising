@@ -18,6 +18,7 @@
   mor dağ katmanları, şampanya altını yazılar (#f6d49a). Gece laciverti KULLANILMAZ (referansla/rakiplerle aynı).
 - **Kalıcı ana karakter:** banner'daki kız — sarı dalgalı saç, şeftali kurdele, şampanya elbise. Erkek karakter: mor gömlek.
 - Yazı: başlıklar Cinzel (altın), altyazı Cormorant Garamond, etiketler Jost.
+- **Anlatıcı sesi ASLA değişmez (kanal kimliği).** Formatlar arasında değişen: kurgu akışı, geçişler, efektler, müzik/SFX (bkz. FORMATS.md)
 - Seslendirme tonu: **fısıltılı, masalsı hikâye anlatıcısı** (geçici: Kokoro af_nicole 0.7 + af_heart 0.3)
 - Estetik kadınsı; **içerik cinsiyetsiz** ("you" hitabı, girls/queens yok)
 - İkamet ülkesi: Türkiye · video dili: English · kategori: Entertainment · çocuklara özel değil

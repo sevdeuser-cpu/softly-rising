@@ -1,0 +1,624 @@
+{
+ "duration": 52.327,
+ "segments": [
+  {
+   "id": "hook",
+   "text": "It's two A.M. Here's the text each zodiac sign sends you.",
+   "start": 0.12,
+   "end": 4.654,
+   "words": [
+    {
+     "w": "It's",
+     "t": 0.12
+    },
+    {
+     "w": "two",
+     "t": 0.498
+    },
+    {
+     "w": "A.M.",
+     "t": 0.813
+    },
+    {
+     "w": "Here's",
+     "t": 1.254
+    },
+    {
+     "w": "the",
+     "t": 1.757
+    },
+    {
+     "w": "text",
+     "t": 2.072
+    },
+    {
+     "w": "each",
+     "t": 2.45
+    },
+    {
+     "w": "zodiac",
+     "t": 2.828
+    },
+    {
+     "w": "sign",
+     "t": 3.332
+    },
+    {
+     "w": "sends",
+     "t": 3.71
+    },
+    {
+     "w": "you.",
+     "t": 4.15
+    }
+   ]
+  },
+  {
+   "id": "aries",
+   "sign": "aries",
+   "msg": "u up? let's go somewhere. right now \ud83d\ude97",
+   "text": "Aries. You up? Let's go somewhere. Right now.",
+   "start": 4.874,
+   "end": 7.515,
+   "words": [
+    {
+     "w": "Aries.",
+     "t": 4.874
+    },
+    {
+     "w": "You",
+     "t": 5.3
+    },
+    {
+     "w": "up?",
+     "t": 5.513
+    },
+    {
+     "w": "Let's",
+     "t": 5.811
+    },
+    {
+     "w": "go",
+     "t": 6.109
+    },
+    {
+     "w": "somewhere.",
+     "t": 6.28
+    },
+    {
+     "w": "Right",
+     "t": 6.876
+    },
+    {
+     "w": "now.",
+     "t": 7.174
+    }
+   ]
+  },
+  {
+   "id": "taurus",
+   "sign": "taurus",
+   "msg": "eating cereal and thinking about u \ud83e\udd63",
+   "text": "Taurus. Eating cereal and thinking about you.",
+   "start": 7.735,
+   "end": 10.534,
+   "words": [
+    {
+     "w": "Taurus.",
+     "t": 7.735
+    },
+    {
+     "w": "Eating",
+     "t": 8.275
+    },
+    {
+     "w": "cereal",
+     "t": 8.668
+    },
+    {
+     "w": "and",
+     "t": 9.061
+    },
+    {
+     "w": "thinking",
+     "t": 9.306
+    },
+    {
+     "w": "about",
+     "t": 9.797
+    },
+    {
+     "w": "you.",
+     "t": 10.141
+    }
+   ]
+  },
+  {
+   "id": "gemini",
+   "sign": "gemini",
+   "msg": "ok wait. i have 3 theories about the universe",
+   "text": "Gemini. Okay wait. I have three theories about the universe.",
+   "start": 10.754,
+   "end": 15.336,
+   "words": [
+    {
+     "w": "Gemini.",
+     "t": 10.754
+    },
+    {
+     "w": "Okay",
+     "t": 11.408
+    },
+    {
+     "w": "wait.",
+     "t": 11.765
+    },
+    {
+     "w": "I",
+     "t": 12.301
+    },
+    {
+     "w": "have",
+     "t": 12.48
+    },
+    {
+     "w": "three",
+     "t": 12.837
+    },
+    {
+     "w": "theories",
+     "t": 13.253
+    },
+    {
+     "w": "about",
+     "t": 13.848
+    },
+    {
+     "w": "the",
+     "t": 14.265
+    },
+    {
+     "w": "universe.",
+     "t": 14.562
+    }
+   ]
+  },
+  {
+   "id": "cancer",
+   "sign": "cancer",
+   "msg": "did u get home safe? \ud83e\udd7a",
+   "text": "Cancer. Did you get home safe?",
+   "start": 15.556,
+   "end": 17.344,
+   "words": [
+    {
+     "w": "Cancer.",
+     "t": 15.556
+    },
+    {
+     "w": "Did",
+     "t": 16.036
+    },
+    {
+     "w": "you",
+     "t": 16.254
+    },
+    {
+     "w": "get",
+     "t": 16.472
+    },
+    {
+     "w": "home",
+     "t": 16.69
+    },
+    {
+     "w": "safe?",
+     "t": 16.951
+    }
+   ]
+  },
+  {
+   "id": "leo",
+   "sign": "leo",
+   "msg": "did u see my story. be honest \ud83d\udc51",
+   "text": "Leo. Did you see my story? Be honest.",
+   "start": 17.564,
+   "end": 20.241,
+   "words": [
+    {
+     "w": "Leo.",
+     "t": 17.564
+    },
+    {
+     "w": "Did",
+     "t": 17.976
+    },
+    {
+     "w": "you",
+     "t": 18.233
+    },
+    {
+     "w": "see",
+     "t": 18.49
+    },
+    {
+     "w": "my",
+     "t": 18.748
+    },
+    {
+     "w": "story?",
+     "t": 18.954
+    },
+    {
+     "w": "Be",
+     "t": 19.469
+    },
+    {
+     "w": "honest.",
+     "t": 19.675
+    }
+   ]
+  },
+  {
+   "id": "virgo",
+   "sign": "virgo",
+   "msg": "u left your charger here. it's labeled.",
+   "text": "Virgo. You left your charger here. It's labeled.",
+   "start": 20.461,
+   "end": 23.559,
+   "words": [
+    {
+     "w": "Virgo.",
+     "t": 20.461
+    },
+    {
+     "w": "You",
+     "t": 20.953
+    },
+    {
+     "w": "left",
+     "t": 21.199
+    },
+    {
+     "w": "your",
+     "t": 21.494
+    },
+    {
+     "w": "charger",
+     "t": 21.789
+    },
+    {
+     "w": "here.",
+     "t": 22.231
+    },
+    {
+     "w": "It's",
+     "t": 22.674
+    },
+    {
+     "w": "labeled.",
+     "t": 22.969
+    }
+   ]
+  },
+  {
+   "id": "libra",
+   "sign": "libra",
+   "msg": "do u think we were meant to meet? \u2728",
+   "text": "Libra. Do you think we were meant to meet?",
+   "start": 23.779,
+   "end": 25.883,
+   "words": [
+    {
+     "w": "Libra.",
+     "t": 23.779
+    },
+    {
+     "w": "Do",
+     "t": 24.155
+    },
+    {
+     "w": "you",
+     "t": 24.305
+    },
+    {
+     "w": "think",
+     "t": 24.493
+    },
+    {
+     "w": "we",
+     "t": 24.756
+    },
+    {
+     "w": "were",
+     "t": 24.906
+    },
+    {
+     "w": "meant",
+     "t": 25.132
+    },
+    {
+     "w": "to",
+     "t": 25.395
+    },
+    {
+     "w": "meet?",
+     "t": 25.545
+    }
+   ]
+  },
+  {
+   "id": "scorpio",
+   "sign": "scorpio",
+   "msg": "i know you're awake. i see you online.",
+   "text": "Scorpio. I know you're awake. I see you online.",
+   "start": 26.103,
+   "end": 29.345,
+   "words": [
+    {
+     "w": "Scorpio.",
+     "t": 26.103
+    },
+    {
+     "w": "I",
+     "t": 26.721
+    },
+    {
+     "w": "know",
+     "t": 26.875
+    },
+    {
+     "w": "you're",
+     "t": 27.184
+    },
+    {
+     "w": "awake.",
+     "t": 27.595
+    },
+    {
+     "w": "I",
+     "t": 28.11
+    },
+    {
+     "w": "see",
+     "t": 28.264
+    },
+    {
+     "w": "you",
+     "t": 28.522
+    },
+    {
+     "w": "online.",
+     "t": 28.779
+    }
+   ]
+  },
+  {
+   "id": "sagittarius",
+   "sign": "sagittarius",
+   "msg": "booked us flights. don't ask \u2708\ufe0f",
+   "text": "Sagittarius. Booked us flights. Don't ask.",
+   "start": 29.565,
+   "end": 32.553,
+   "words": [
+    {
+     "w": "Sagittarius.",
+     "t": 29.565
+    },
+    {
+     "w": "Booked",
+     "t": 30.434
+    },
+    {
+     "w": "us",
+     "t": 30.869
+    },
+    {
+     "w": "flights.",
+     "t": 31.086
+    },
+    {
+     "w": "Don't",
+     "t": 31.738
+    },
+    {
+     "w": "ask.",
+     "t": 32.118
+    }
+   ]
+  },
+  {
+   "id": "capricorn",
+   "sign": "capricorn",
+   "msg": "still working. goodnight. proud of u.",
+   "text": "Capricorn. Still working. Goodnight. Proud of you.",
+   "start": 32.773,
+   "end": 36.551,
+   "words": [
+    {
+     "w": "Capricorn.",
+     "t": 32.773
+    },
+    {
+     "w": "Still",
+     "t": 33.574
+    },
+    {
+     "w": "working.",
+     "t": 33.975
+    },
+    {
+     "w": "Goodnight.",
+     "t": 34.662
+    },
+    {
+     "w": "Proud",
+     "t": 35.464
+    },
+    {
+     "w": "of",
+     "t": 35.864
+    },
+    {
+     "w": "you.",
+     "t": 36.093
+    }
+   ]
+  },
+  {
+   "id": "aquarius",
+   "sign": "aquarius",
+   "msg": "what if dreams are other timelines \ud83d\udc7d",
+   "text": "Aquarius. What if dreams are just other timelines?",
+   "start": 36.771,
+   "end": 40.404,
+   "words": [
+    {
+     "w": "Aquarius.",
+     "t": 36.771
+    },
+    {
+     "w": "What",
+     "t": 37.521
+    },
+    {
+     "w": "if",
+     "t": 37.867
+    },
+    {
+     "w": "dreams",
+     "t": 38.098
+    },
+    {
+     "w": "are",
+     "t": 38.559
+    },
+    {
+     "w": "just",
+     "t": 38.847
+    },
+    {
+     "w": "other",
+     "t": 39.193
+    },
+    {
+     "w": "timelines?",
+     "t": 39.597
+    }
+   ]
+  },
+  {
+   "id": "pisces",
+   "sign": "pisces",
+   "msg": "i wrote u a song. don't laugh \ud83c\udfa7",
+   "text": "Pisces. I wrote you a song. Don't laugh.",
+   "start": 40.624,
+   "end": 43.224,
+   "words": [
+    {
+     "w": "Pisces.",
+     "t": 40.624
+    },
+    {
+     "w": "I",
+     "t": 41.144
+    },
+    {
+     "w": "wrote",
+     "t": 41.286
+    },
+    {
+     "w": "you",
+     "t": 41.617
+    },
+    {
+     "w": "a",
+     "t": 41.853
+    },
+    {
+     "w": "song.",
+     "t": 41.995
+    },
+    {
+     "w": "Don't",
+     "t": 42.42
+    },
+    {
+     "w": "laugh.",
+     "t": 42.751
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "text": "Which text did you get? Subscribe, and send this to the sign who'd send it.",
+   "start": 43.444,
+   "end": 48.707,
+   "words": [
+    {
+     "w": "Which",
+     "t": 43.444
+    },
+    {
+     "w": "text",
+     "t": 43.824
+    },
+    {
+     "w": "did",
+     "t": 44.149
+    },
+    {
+     "w": "you",
+     "t": 44.42
+    },
+    {
+     "w": "get?",
+     "t": 44.692
+    },
+    {
+     "w": "Subscribe,",
+     "t": 45.126
+    },
+    {
+     "w": "and",
+     "t": 45.886
+    },
+    {
+     "w": "send",
+     "t": 46.157
+    },
+    {
+     "w": "this",
+     "t": 46.482
+    },
+    {
+     "w": "to",
+     "t": 46.808
+    },
+    {
+     "w": "the",
+     "t": 47.025
+    },
+    {
+     "w": "sign",
+     "t": 47.296
+    },
+    {
+     "w": "who'd",
+     "t": 47.622
+    },
+    {
+     "w": "send",
+     "t": 48.002
+    },
+    {
+     "w": "it.",
+     "t": 48.327
+    }
+   ]
+  }
+ ],
+ "keys": [],
+ "style": "beat",
+ "format": "chat"
+}
