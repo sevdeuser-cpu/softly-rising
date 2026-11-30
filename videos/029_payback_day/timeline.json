@@ -1,11 +1,11 @@
 {
- "duration": 54.014,
+ "duration": 99.194,
  "segments": [
   {
    "id": "hook",
-   "text": "December is about to pay you back. Here's your day.",
+   "text": "December is about to pay you back. Here is the exact day for your sign.",
    "start": 0.12,
-   "end": 3.346,
+   "end": 5.309,
    "words": [
     {
      "w": "December",
@@ -13,39 +13,59 @@
     },
     {
      "w": "is",
-     "t": 0.609
+     "t": 0.69
     },
     {
      "w": "about",
-     "t": 0.804
+     "t": 0.918
     },
     {
      "w": "to",
-     "t": 1.146
+     "t": 1.317
     },
     {
      "w": "pay",
-     "t": 1.342
+     "t": 1.545
     },
     {
      "w": "you",
-     "t": 1.586
-    },
-    {
-     "w": "back.",
      "t": 1.831
     },
     {
-     "w": "Here's",
-     "t": 2.271
+     "w": "back.",
+     "t": 2.116
+    },
+    {
+     "w": "Here",
+     "t": 2.629
+    },
+    {
+     "w": "is",
+     "t": 2.971
+    },
+    {
+     "w": "the",
+     "t": 3.199
+    },
+    {
+     "w": "exact",
+     "t": 3.484
+    },
+    {
+     "w": "day",
+     "t": 3.883
+    },
+    {
+     "w": "for",
+     "t": 4.168
     },
     {
      "w": "your",
-     "t": 2.662
+     "t": 4.453
     },
     {
-     "w": "day.",
-     "t": 2.955
+     "w": "sign.",
+     "t": 4.796
     }
    ]
   },
@@ -55,37 +75,65 @@
    "day": 11,
    "title": "ARIES",
    "line": "Saturn turns direct in your sign",
-   "text": "Aries, the eleventh. Saturn finally moves forward.",
-   "start": 3.566,
-   "end": 7.404,
+   "text": "Aries. December eleventh. Saturn turns direct in your sign. What was stuck, finally moves.",
+   "start": 5.529,
+   "end": 12.828,
    "words": [
     {
-     "w": "Aries,",
-     "t": 3.566
+     "w": "Aries.",
+     "t": 5.529
     },
     {
-     "w": "the",
-     "t": 4.166
+     "w": "December",
+     "t": 6.163
     },
     {
      "w": "eleventh.",
-     "t": 4.465
+     "t": 6.798
     },
     {
      "w": "Saturn",
-     "t": 5.245
+     "t": 7.623
+    },
+    {
+     "w": "turns",
+     "t": 8.131
+    },
+    {
+     "w": "direct",
+     "t": 8.576
+    },
+    {
+     "w": "in",
+     "t": 9.083
+    },
+    {
+     "w": "your",
+     "t": 9.337
+    },
+    {
+     "w": "sign.",
+     "t": 9.718
+    },
+    {
+     "w": "What",
+     "t": 10.289
+    },
+    {
+     "w": "was",
+     "t": 10.67
+    },
+    {
+     "w": "stuck,",
+     "t": 10.988
     },
     {
      "w": "finally",
-     "t": 5.725
+     "t": 11.622
     },
     {
-     "w": "moves",
-     "t": 6.265
-    },
-    {
-     "w": "forward.",
-     "t": 6.685
+     "w": "moves.",
+     "t": 12.194
     }
    ]
   },
@@ -95,37 +143,69 @@
    "day": 4,
    "title": "TAURUS",
    "line": "Venus brings someone closer",
-   "text": "Taurus, the fourth. Venus brings someone closer.",
-   "start": 7.624,
-   "end": 11.092,
+   "text": "Taurus. The fourth. Your ruler Venus moves into your partnership zone, and brings someone closer.",
+   "start": 13.048,
+   "end": 19.957,
    "words": [
     {
-     "w": "Taurus,",
-     "t": 7.624
+     "w": "Taurus.",
+     "t": 13.048
     },
     {
-     "w": "the",
-     "t": 8.24
+     "w": "The",
+     "t": 13.676
     },
     {
      "w": "fourth.",
-     "t": 8.519
+     "t": 13.962
+    },
+    {
+     "w": "Your",
+     "t": 14.59
+    },
+    {
+     "w": "ruler",
+     "t": 14.933
     },
     {
      "w": "Venus",
-     "t": 9.135
+     "t": 15.332
+    },
+    {
+     "w": "moves",
+     "t": 15.732
+    },
+    {
+     "w": "into",
+     "t": 16.132
+    },
+    {
+     "w": "your",
+     "t": 16.474
+    },
+    {
+     "w": "partnership",
+     "t": 16.817
+    },
+    {
+     "w": "zone,",
+     "t": 17.559
+    },
+    {
+     "w": "and",
+     "t": 18.073
     },
     {
      "w": "brings",
-     "t": 9.526
+     "t": 18.358
     },
     {
      "w": "someone",
-     "t": 9.974
+     "t": 18.815
     },
     {
      "w": "closer.",
-     "t": 10.477
+     "t": 19.329
     }
    ]
   },
@@ -135,41 +215,73 @@
    "day": 9,
    "title": "GEMINI",
    "line": "a new chapter with someone",
-   "text": "Gemini, the ninth. A new chapter with someone.",
-   "start": 11.312,
-   "end": 14.421,
+   "text": "Gemini. The ninth. A new moon in your partnership zone opens a new chapter with someone.",
+   "start": 20.177,
+   "end": 26.577,
    "words": [
     {
-     "w": "Gemini,",
-     "t": 11.312
+     "w": "Gemini.",
+     "t": 20.177
     },
     {
-     "w": "the",
-     "t": 11.873
+     "w": "The",
+     "t": 20.811
     },
     {
      "w": "ninth.",
-     "t": 12.128
+     "t": 21.099
     },
     {
      "w": "A",
-     "t": 12.637
+     "t": 21.676
     },
     {
      "w": "new",
-     "t": 12.79
+     "t": 21.849
+    },
+    {
+     "w": "moon",
+     "t": 22.137
+    },
+    {
+     "w": "in",
+     "t": 22.483
+    },
+    {
+     "w": "your",
+     "t": 22.714
+    },
+    {
+     "w": "partnership",
+     "t": 23.06
+    },
+    {
+     "w": "zone",
+     "t": 23.809
+    },
+    {
+     "w": "opens",
+     "t": 24.155
+    },
+    {
+     "w": "a",
+     "t": 24.559
+    },
+    {
+     "w": "new",
+     "t": 24.732
     },
     {
      "w": "chapter",
-     "t": 13.045
+     "t": 25.02
     },
     {
      "w": "with",
-     "t": 13.503
+     "t": 25.539
     },
     {
      "w": "someone.",
-     "t": 13.809
+     "t": 25.885
     }
    ]
   },
@@ -179,49 +291,81 @@
    "day": 24,
    "title": "CANCER",
    "line": "the full moon in your sign",
-   "text": "Cancer, the twenty-fourth. You put down a year of weight.",
-   "start": 14.641,
-   "end": 18.431,
+   "text": "Cancer. The twenty-fourth. The full moon in your own sign lets you put down a year of weight.",
+   "start": 26.797,
+   "end": 33.038,
    "words": [
     {
-     "w": "Cancer,",
-     "t": 14.641
+     "w": "Cancer.",
+     "t": 26.797
     },
     {
-     "w": "the",
-     "t": 15.212
+     "w": "The",
+     "t": 27.384
     },
     {
      "w": "twenty-fourth.",
-     "t": 15.471
+     "t": 27.65
     },
     {
-     "w": "You",
-     "t": 16.354
+     "w": "The",
+     "t": 28.557
+    },
+    {
+     "w": "full",
+     "t": 28.824
+    },
+    {
+     "w": "moon",
+     "t": 29.144
+    },
+    {
+     "w": "in",
+     "t": 29.464
+    },
+    {
+     "w": "your",
+     "t": 29.677
+    },
+    {
+     "w": "own",
+     "t": 29.997
+    },
+    {
+     "w": "sign",
+     "t": 30.264
+    },
+    {
+     "w": "lets",
+     "t": 30.584
+    },
+    {
+     "w": "you",
+     "t": 30.904
     },
     {
      "w": "put",
-     "t": 16.614
+     "t": 31.171
     },
     {
      "w": "down",
-     "t": 16.873
+     "t": 31.437
     },
     {
      "w": "a",
-     "t": 17.185
+     "t": 31.757
     },
     {
      "w": "year",
-     "t": 17.34
+     "t": 31.917
     },
     {
      "w": "of",
-     "t": 17.652
+     "t": 32.238
     },
     {
      "w": "weight.",
-     "t": 17.86
+     "t": 32.451
     }
    ]
   },
@@ -231,33 +375,65 @@
    "day": 13,
    "title": "LEO",
    "line": "Jupiter hands you a second chance",
-   "text": "Leo, the thirteenth. A second chance.",
-   "start": 18.651,
-   "end": 21.39,
+   "text": "Leo. The thirteenth. Jupiter pauses in your sign, and hands you a second chance.",
+   "start": 33.258,
+   "end": 38.986,
    "words": [
     {
-     "w": "Leo,",
-     "t": 18.651
+     "w": "Leo.",
+     "t": 33.258
     },
     {
-     "w": "the",
-     "t": 19.089
+     "w": "The",
+     "t": 33.703
     },
     {
      "w": "thirteenth.",
-     "t": 19.363
+     "t": 33.981
     },
     {
-     "w": "A",
-     "t": 20.185
+     "w": "Jupiter",
+     "t": 34.815
+    },
+    {
+     "w": "pauses",
+     "t": 35.315
+    },
+    {
+     "w": "in",
+     "t": 35.76
+    },
+    {
+     "w": "your",
+     "t": 35.983
+    },
+    {
+     "w": "sign,",
+     "t": 36.316
+    },
+    {
+     "w": "and",
+     "t": 36.817
+    },
+    {
+     "w": "hands",
+     "t": 37.095
+    },
+    {
+     "w": "you",
+     "t": 37.484
+    },
+    {
+     "w": "a",
+     "t": 37.762
     },
     {
      "w": "second",
-     "t": 20.349
+     "t": 37.929
     },
     {
      "w": "chance.",
-     "t": 20.787
+     "t": 38.374
     }
    ]
   },
@@ -267,33 +443,77 @@
    "day": 21,
    "title": "VIRGO",
    "line": "after a month of Mars, joy returns",
-   "text": "Virgo, the twenty-first. Joy comes back.",
-   "start": 21.61,
-   "end": 24.56,
+   "text": "Virgo. The twenty-first. After a whole month of Mars in your sign, the Sun brings joy back.",
+   "start": 39.206,
+   "end": 45.597,
    "words": [
     {
-     "w": "Virgo,",
-     "t": 21.61
+     "w": "Virgo.",
+     "t": 39.206
     },
     {
-     "w": "the",
-     "t": 22.177
+     "w": "The",
+     "t": 39.757
     },
     {
      "w": "twenty-first.",
-     "t": 22.461
+     "t": 40.032
     },
     {
-     "w": "Joy",
-     "t": 23.369
+     "w": "After",
+     "t": 40.914
     },
     {
-     "w": "comes",
-     "t": 23.653
+     "w": "a",
+     "t": 41.3
+    },
+    {
+     "w": "whole",
+     "t": 41.465
+    },
+    {
+     "w": "month",
+     "t": 41.851
+    },
+    {
+     "w": "of",
+     "t": 42.236
+    },
+    {
+     "w": "Mars",
+     "t": 42.457
+    },
+    {
+     "w": "in",
+     "t": 42.787
+    },
+    {
+     "w": "your",
+     "t": 43.008
+    },
+    {
+     "w": "sign,",
+     "t": 43.338
+    },
+    {
+     "w": "the",
+     "t": 43.834
+    },
+    {
+     "w": "Sun",
+     "t": 44.11
+    },
+    {
+     "w": "brings",
+     "t": 44.385
+    },
+    {
+     "w": "joy",
+     "t": 44.826
     },
     {
      "w": "back.",
-     "t": 24.05
+     "t": 45.101
     }
    ]
   },
@@ -303,37 +523,73 @@
    "day": 4,
    "title": "LIBRA",
    "line": "Venus shows you your worth",
-   "text": "Libra, the fourth. Your worth is seen.",
-   "start": 24.78,
-   "end": 27.381,
+   "text": "Libra. The fourth. Your ruler Venus enters your house of value. Your worth is finally seen.",
+   "start": 45.817,
+   "end": 52.688,
    "words": [
     {
-     "w": "Libra,",
-     "t": 24.78
+     "w": "Libra.",
+     "t": 45.817
     },
     {
-     "w": "the",
-     "t": 25.28
+     "w": "The",
+     "t": 46.41
     },
     {
      "w": "fourth.",
-     "t": 25.531
+     "t": 46.706
     },
     {
      "w": "Your",
-     "t": 26.081
+     "t": 47.357
+    },
+    {
+     "w": "ruler",
+     "t": 47.713
+    },
+    {
+     "w": "Venus",
+     "t": 48.127
+    },
+    {
+     "w": "enters",
+     "t": 48.542
+    },
+    {
+     "w": "your",
+     "t": 49.016
+    },
+    {
+     "w": "house",
+     "t": 49.371
+    },
+    {
+     "w": "of",
+     "t": 49.786
+    },
+    {
+     "w": "value.",
+     "t": 50.023
+    },
+    {
+     "w": "Your",
+     "t": 50.615
     },
     {
      "w": "worth",
-     "t": 26.381
+     "t": 50.97
     },
     {
      "w": "is",
-     "t": 26.731
+     "t": 51.385
+    },
+    {
+     "w": "finally",
+     "t": 51.622
     },
     {
      "w": "seen.",
-     "t": 26.931
+     "t": 52.155
     }
    ]
   },
@@ -343,37 +599,61 @@
    "day": 4,
    "title": "SCORPIO",
    "line": "Venus enters your sign",
-   "text": "Scorpio, the fourth. Everything comes to you.",
-   "start": 27.601,
-   "end": 30.654,
+   "text": "Scorpio. The fourth. Venus enters your sign. Everything comes to you this month.",
+   "start": 52.908,
+   "end": 58.726,
    "words": [
     {
-     "w": "Scorpio,",
-     "t": 27.601
+     "w": "Scorpio.",
+     "t": 52.908
     },
     {
-     "w": "the",
-     "t": 28.222
+     "w": "The",
+     "t": 53.593
     },
     {
      "w": "fourth.",
-     "t": 28.481
+     "t": 53.878
+    },
+    {
+     "w": "Venus",
+     "t": 54.505
+    },
+    {
+     "w": "enters",
+     "t": 54.905
+    },
+    {
+     "w": "your",
+     "t": 55.361
+    },
+    {
+     "w": "sign.",
+     "t": 55.703
     },
     {
      "w": "Everything",
-     "t": 29.05
+     "t": 56.217
     },
     {
      "w": "comes",
-     "t": 29.671
+     "t": 56.901
     },
     {
      "w": "to",
-     "t": 30.033
+     "t": 57.3
     },
     {
-     "w": "you.",
-     "t": 30.24
+     "w": "you",
+     "t": 57.528
+    },
+    {
+     "w": "this",
+     "t": 57.814
+    },
+    {
+     "w": "month.",
+     "t": 58.156
     }
    ]
   },
@@ -383,41 +663,69 @@
    "day": 9,
    "title": "SAGITTARIUS",
    "line": "the new moon in your sign",
-   "text": "Sagittarius, the ninth. Your new year starts early.",
-   "start": 30.874,
-   "end": 34.478,
+   "text": "Sagittarius. The ninth. The new moon in your own sign. Your new year starts early.",
+   "start": 58.946,
+   "end": 64.841,
    "words": [
     {
-     "w": "Sagittarius,",
-     "t": 30.874
+     "w": "Sagittarius.",
+     "t": 58.946
     },
     {
-     "w": "the",
-     "t": 31.748
+     "w": "The",
+     "t": 59.836
     },
     {
      "w": "ninth.",
-     "t": 32.021
+     "t": 60.114
     },
     {
-     "w": "Your",
-     "t": 32.567
+     "w": "The",
+     "t": 60.67
     },
     {
      "w": "new",
-     "t": 32.895
+     "t": 60.948
+    },
+    {
+     "w": "moon",
+     "t": 61.226
+    },
+    {
+     "w": "in",
+     "t": 61.56
+    },
+    {
+     "w": "your",
+     "t": 61.782
+    },
+    {
+     "w": "own",
+     "t": 62.116
+    },
+    {
+     "w": "sign.",
+     "t": 62.394
+    },
+    {
+     "w": "Your",
+     "t": 62.895
+    },
+    {
+     "w": "new",
+     "t": 63.228
     },
     {
      "w": "year",
-     "t": 33.168
+     "t": 63.506
     },
     {
      "w": "starts",
-     "t": 33.496
+     "t": 63.84
     },
     {
      "w": "early.",
-     "t": 33.932
+     "t": 64.285
     }
    ]
   },
@@ -427,33 +735,65 @@
    "day": 21,
    "title": "CAPRICORN",
    "line": "the Sun returns to your sign",
-   "text": "Capricorn, the twenty-first. Your light returns.",
-   "start": 34.698,
-   "end": 38.203,
+   "text": "Capricorn. The twenty-first. The Sun returns to your sign, and so does your light.",
+   "start": 65.061,
+   "end": 70.829,
    "words": [
     {
-     "w": "Capricorn,",
-     "t": 34.698
+     "w": "Capricorn.",
+     "t": 65.061
     },
     {
-     "w": "the",
-     "t": 35.516
+     "w": "The",
+     "t": 65.837
     },
     {
      "w": "twenty-first.",
-     "t": 35.808
+     "t": 66.115
     },
     {
-     "w": "Your",
-     "t": 36.743
+     "w": "The",
+     "t": 67.002
     },
     {
-     "w": "light",
-     "t": 37.093
+     "w": "Sun",
+     "t": 67.279
     },
     {
-     "w": "returns.",
-     "t": 37.502
+     "w": "returns",
+     "t": 67.557
+    },
+    {
+     "w": "to",
+     "t": 68.056
+    },
+    {
+     "w": "your",
+     "t": 68.278
+    },
+    {
+     "w": "sign,",
+     "t": 68.61
+    },
+    {
+     "w": "and",
+     "t": 69.109
+    },
+    {
+     "w": "so",
+     "t": 69.387
+    },
+    {
+     "w": "does",
+     "t": 69.609
+    },
+    {
+     "w": "your",
+     "t": 69.941
+    },
+    {
+     "w": "light.",
+     "t": 70.274
     }
    ]
   },
@@ -463,33 +803,77 @@
    "day": 9,
    "title": "AQUARIUS",
    "line": "the people who truly see you",
-   "text": "Aquarius, the ninth. Your people arrive.",
-   "start": 38.423,
-   "end": 41.111,
+   "text": "Aquarius. The ninth. The new moon lights your circle, and brings the people who truly see you.",
+   "start": 71.049,
+   "end": 77.577,
    "words": [
     {
-     "w": "Aquarius,",
-     "t": 38.423
+     "w": "Aquarius.",
+     "t": 71.049
     },
     {
-     "w": "the",
-     "t": 39.082
+     "w": "The",
+     "t": 71.756
     },
     {
      "w": "ninth.",
-     "t": 39.336
+     "t": 72.028
     },
     {
-     "w": "Your",
-     "t": 39.843
+     "w": "The",
+     "t": 72.572
+    },
+    {
+     "w": "new",
+     "t": 72.844
+    },
+    {
+     "w": "moon",
+     "t": 73.116
+    },
+    {
+     "w": "lights",
+     "t": 73.442
+    },
+    {
+     "w": "your",
+     "t": 73.878
+    },
+    {
+     "w": "circle,",
+     "t": 74.204
+    },
+    {
+     "w": "and",
+     "t": 74.802
+    },
+    {
+     "w": "brings",
+     "t": 75.074
+    },
+    {
+     "w": "the",
+     "t": 75.51
     },
     {
      "w": "people",
-     "t": 40.147
+     "t": 75.782
     },
     {
-     "w": "arrive.",
-     "t": 40.553
+     "w": "who",
+     "t": 76.217
+    },
+    {
+     "w": "truly",
+     "t": 76.489
+    },
+    {
+     "w": "see",
+     "t": 76.87
+    },
+    {
+     "w": "you.",
+     "t": 77.142
     }
    ]
   },
@@ -499,105 +883,177 @@
    "day": 13,
    "title": "PISCES",
    "line": "Neptune, your ruler, moves forward",
-   "text": "Pisces, the thirteenth. The fog lifts.",
-   "start": 41.331,
-   "end": 44.086,
+   "text": "Pisces. The thirteenth. Neptune, your ruler, finally turns direct. The fog lifts.",
+   "start": 77.797,
+   "end": 84.337,
    "words": [
     {
-     "w": "Pisces,",
-     "t": 41.331
-    },
-    {
-     "w": "the",
-     "t": 41.925
-    },
-    {
-     "w": "thirteenth.",
-     "t": 42.195
+     "w": "Pisces.",
+     "t": 77.797
     },
     {
      "w": "The",
-     "t": 43.006
+     "t": 78.476
+    },
+    {
+     "w": "thirteenth.",
+     "t": 78.784
+    },
+    {
+     "w": "Neptune,",
+     "t": 79.71
+    },
+    {
+     "w": "your",
+     "t": 80.45
+    },
+    {
+     "w": "ruler,",
+     "t": 80.82
+    },
+    {
+     "w": "finally",
+     "t": 81.437
+    },
+    {
+     "w": "turns",
+     "t": 81.992
+    },
+    {
+     "w": "direct.",
+     "t": 82.424
+    },
+    {
+     "w": "The",
+     "t": 83.103
     },
     {
      "w": "fog",
-     "t": 43.276
+     "t": 83.411
     },
     {
      "w": "lifts.",
-     "t": 43.546
+     "t": 83.72
     }
    ]
   },
   {
    "id": "cta",
-   "text": "Save this so it reminds you. Send it to your sign twin, and subscribe for January.",
-   "start": 44.306,
-   "end": 50.394,
+   "text": "Check both your sun and your rising sign. Save this so it reminds you when your day comes, send it to your sign twin, and subscribe for January.",
+   "start": 84.557,
+   "end": 95.574,
    "words": [
     {
-     "w": "Save",
-     "t": 44.306
+     "w": "Check",
+     "t": 84.557
     },
     {
-     "w": "this",
-     "t": 44.654
-    },
-    {
-     "w": "so",
-     "t": 45.002
-    },
-    {
-     "w": "it",
-     "t": 45.234
-    },
-    {
-     "w": "reminds",
-     "t": 45.466
-    },
-    {
-     "w": "you.",
-     "t": 45.987
-    },
-    {
-     "w": "Send",
-     "t": 46.451
-    },
-    {
-     "w": "it",
-     "t": 46.799
-    },
-    {
-     "w": "to",
-     "t": 47.031
+     "w": "both",
+     "t": 84.983
     },
     {
      "w": "your",
-     "t": 47.263
+     "t": 85.348
     },
     {
-     "w": "sign",
-     "t": 47.611
-    },
-    {
-     "w": "twin,",
-     "t": 47.959
+     "w": "sun",
+     "t": 85.713
     },
     {
      "w": "and",
-     "t": 48.48
+     "t": 86.018
+    },
+    {
+     "w": "your",
+     "t": 86.322
+    },
+    {
+     "w": "rising",
+     "t": 86.687
+    },
+    {
+     "w": "sign.",
+     "t": 87.174
+    },
+    {
+     "w": "Save",
+     "t": 87.722
+    },
+    {
+     "w": "this",
+     "t": 88.087
+    },
+    {
+     "w": "so",
+     "t": 88.452
+    },
+    {
+     "w": "it",
+     "t": 88.696
+    },
+    {
+     "w": "reminds",
+     "t": 88.939
+    },
+    {
+     "w": "you",
+     "t": 89.487
+    },
+    {
+     "w": "when",
+     "t": 89.791
+    },
+    {
+     "w": "your",
+     "t": 90.157
+    },
+    {
+     "w": "day",
+     "t": 90.522
+    },
+    {
+     "w": "comes,",
+     "t": 90.826
+    },
+    {
+     "w": "send",
+     "t": 91.435
+    },
+    {
+     "w": "it",
+     "t": 91.8
+    },
+    {
+     "w": "to",
+     "t": 92.043
+    },
+    {
+     "w": "your",
+     "t": 92.287
+    },
+    {
+     "w": "sign",
+     "t": 92.652
+    },
+    {
+     "w": "twin,",
+     "t": 93.017
+    },
+    {
+     "w": "and",
+     "t": 93.565
     },
     {
      "w": "subscribe",
-     "t": 48.77
+     "t": 93.869
     },
     {
      "w": "for",
-     "t": 49.408
+     "t": 94.539
     },
     {
      "w": "January.",
-     "t": 49.698
+     "t": 94.843
     }
    ]
   }
@@ -609,5 +1065,6 @@
  ],
  "keys": [],
  "style": "ink",
- "format": "calendar"
+ "format": "calendar",
+ "layout": "split"
 }

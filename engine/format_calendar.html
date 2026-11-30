@@ -63,6 +63,12 @@ window.setFrame=(t)=>{
   const cam=document.getElementById('cam');
   let sc=1,tx=0,ty=0;
   if(s.id==='hook'){ const drop=eb(u/.7); cam.style.transform=`translate(0,${(1-drop)*-900}px) rotate(${(1-drop)*-6}deg)`; cam.innerHTML=page(t,-1,0,false); }
+  else if(s.sign && TL.layout==='split'){
+    const [x,y]=cellXY(s.day), prev=items[idx-1], [px,py]=prev?cellXY(prev.day):[x,y], m=eio((u+.1)/.6);
+    const fx=px+(x-px)*m+63, fy=py+(y-py)*m+68, S=.62;
+    cam.style.transform=`translate(${540-540*S}px,${200-440*S}px) perspective(2400px) rotateY(${(fx-540)/45}deg) rotateX(${-(fy-1000)/70}deg) scale(${S})`;
+    cam.innerHTML=page(t,idx,u,false);
+  }
   else if(s.sign){
     const focus=d=>{const [x,y]=cellXY(d);return [x+63,y+68]};
     const [fx,fy]=focus(s.day), prev=items[idx-1], [px,py]=prev?focus(prev.day):[540,1000];
@@ -75,11 +81,22 @@ window.setFrame=(t)=>{
   }
   const T=document.getElementById('top'),L=document.getElementById('line'),X=document.getElementById('extra');
   if(s.id==='hook'){T.innerHTML=`<div class="n" style="font-size:110px;transform:scale(${eb(u/.5)})">DECEMBER</div><div class="d" style="font:500 italic 70px Cormorant;letter-spacing:0;color:#fff6ea;opacity:${eo((u-.4)/.4)}">pays you</div><div class="n" style="font-size:130px;color:#ffc79a;opacity:${eo((u-.8)/.4)}">BACK</div>`;T.style.top='60px';L.textContent='';X.innerHTML='';}
+  else if(s.sign && TL.layout==='split'){
+    T.style.top='70px'; T.innerHTML=`<div class="d" style="font-size:30px;opacity:.95">PAYBACK DAYS · ${String(idx+1).padStart(2,'0')} / 12</div>`; L.textContent='';
+    const card=(sg,uu,dx,op)=>{const last=sg.words.filter(w=>t>=w.t-.05).length-1;
+      const words=sg.words.map((w,i)=>`<span style="color:${i<last?'#5a2346':i===last?'#e9617a':'#cdb9c9'};${i===last?'text-shadow:0 0 18px rgba(233,97,122,.35)':''}">${w.w}</span>`).join(' ');
+      return `<div style="position:absolute;left:60px;top:930px;width:960px;min-height:600px;border-radius:34px;background:linear-gradient(180deg,#fbf3e6,#f1e2ca);box-shadow:0 30px 80px rgba(0,0,0,.5);padding:46px 56px;transform:translateX(${dx}px) rotate(${dx/120}deg);opacity:${op}">
+        <div style="display:flex;align-items:center;gap:26px;margin-bottom:30px"><div style="width:110px;height:110px;border-radius:50%;background:radial-gradient(circle at 35% 30%,${EC[sg.sign]}ee,${EC[sg.sign]} 60%,#00000055);display:flex;align-items:center;justify-content:center;font:64px 'DejaVu Sans';color:#fff6ea;box-shadow:0 6px 14px rgba(0,0,0,.3)">${ZG[sg.sign]}</div>
+        <div><div style="font:600 64px Cinzel;color:#5a2346">${sg.title}</div><div style="font:500 32px Jost;letter-spacing:.3em;color:#c4577f">DECEMBER ${sg.day}</div></div></div>
+        <div style="font:600 58px/1.32 Cormorant;color:#5a2346">${words}</div>
+        <div style="margin-top:26px;font:500 28px Jost;letter-spacing:.12em;color:#9a8aa0">✦ ${sg.line}</div></div>`;};
+    const prev=items[idx-1], q=eo((u+.1)/.45);
+    X.innerHTML=(prev&&q<1?card(prev,u,-1150*q,1-q*.5):'')+card(s,u,1150*(1-q),1);}
   else if(s.sign){T.style.top='130px';T.innerHTML=`<div class="n" style="opacity:${eo(u/.3)};transform:translateY(${(1-eo(u/.3))*-30}px)">${ZG[s.sign]} ${s.title}</div><div class="d" style="opacity:${eo((u-.2)/.3)}">PAYBACK DAY · DEC ${s.day}</div>`;
     const n=Math.floor(cl((u-.6)/1.2)*s.line.length); L.textContent=s.line.slice(0,n); X.innerHTML=`<div class="pill" style="top:300px;font:500 28px Jost;letter-spacing:.2em;padding:10px 26px;opacity:${eo(u/.3)*.9}">${String(idx+1).padStart(2,'0')} / 12</div>`;}
   else {T.style.top='120px';T.innerHTML=`<div class="n" style="font-size:72px;opacity:${eo(u/.4)}">SUN + RISING</div><div class="d" style="opacity:${eo((u-.2)/.4)}">CHECK BOTH SIGNS</div>`;L.textContent='';
     X.innerHTML=`<div class="pill" style="top:1560px;opacity:${eo((u-.6)/.4)}">🔖 save · it'll remind you</div><div class="pill" style="top:1650px;opacity:${eo((u-1.2)/.4)}">➤ send to your sign twin</div>`;}
-  const sh=s.sign?eo(u/.3):0; document.getElementById('shT').style.opacity=sh; document.getElementById('shB').style.opacity=sh;
+  const sh=(s.sign&&TL.layout!=='split')?eo(u/.3):0; document.getElementById('shT').style.opacity=sh; document.getElementById('shB').style.opacity=sh;
   const SB=document.getElementById('sub');
   if(s.id==='cta'){const q=eb((u-1.8)/.45);SB.style.opacity=cl((u-1.8)/.15);SB.style.transform=`translateX(-50%) scale(${(.5+.5*q)*(1+.04*Math.sin(u*6))})`;SB.style.top='1760px';} else SB.style.opacity=0;
   const e=eo((t-SND.sig_start-.2)/.9);document.getElementById('end').style.opacity=e; if(e>0){SB.style.opacity=0;}

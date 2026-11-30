@@ -23,6 +23,8 @@ Script fields per format:
 
 | 6 | Calendar | `engine/format_calendar.html` | `ink` + wax-seal stamp hits | a December/monthly calendar page drops in; camera pans & zooms day to day; gold circle + wax seal with the sign glyph stamps the date; seals accumulate; finale = full sealed calendar + save/send/subscribe | "your sign's day", payback/lucky days, monthly dates |
 
-Calendar items: `sign`, `day` (date number), `title` (SIGN), `line` (the sky reason, shown on screen); spoken text stays short.
+Calendar items: `sign`, `day` (date number), `title` (SIGN), `line` (the sky reason).
+Calendar `layout:"split"` (use when narration is long): small full calendar on top tilting toward the day + a paper note card
+below with the spoken sentence highlighted word by word (karaoke); cards slide between signs.
 Script fields: Gold Ink items: `title` (SIGN), `sign`, `date`, `line`. Countdown items: `title`, `sign`, `rank` (3,2,1 in that order), `line`.
 Covers for format engines = a strong frame of the video (make_video.sh does this when the engine is a .html).

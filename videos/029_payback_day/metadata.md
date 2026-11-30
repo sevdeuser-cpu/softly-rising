@@ -1,5 +1,5 @@
 # 029 — December Pays You Back: Your Sign's Payback Day
-Format: CALENDAR · ~54 s · adapted concept (not copied) — upload by Dec 3 (first date is Dec 4)
+Format: CALENDAR (split layout, karaoke card) · ~99 s · adapted concept (not copied) — upload by Dec 3 (first date is Dec 4)
 
 ## Title
 December Pays You Back 🗓 Your Sign's Payback Day
