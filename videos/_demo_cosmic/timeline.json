@@ -1,0 +1,192 @@
+{
+ "duration": 18.045,
+ "segments": [
+  {
+   "id": "hook",
+   "text": "Before you walk into a room, your light walks in first.",
+   "start": 0.12,
+   "end": 3.913,
+   "words": [
+    {
+     "w": "Before",
+     "t": 0.12
+    },
+    {
+     "w": "you",
+     "t": 0.547
+    },
+    {
+     "w": "walk",
+     "t": 0.815
+    },
+    {
+     "w": "into",
+     "t": 1.135
+    },
+    {
+     "w": "a",
+     "t": 1.456
+    },
+    {
+     "w": "room,",
+     "t": 1.616
+    },
+    {
+     "w": "your",
+     "t": 2.097
+    },
+    {
+     "w": "light",
+     "t": 2.417
+    },
+    {
+     "w": "walks",
+     "t": 2.791
+    },
+    {
+     "w": "in",
+     "t": 3.165
+    },
+    {
+     "w": "first.",
+     "t": 3.379
+    }
+   ]
+  },
+  {
+   "id": "a",
+   "title": "GOLD",
+   "sub": "the warm ones",
+   "text": "Gold souls warm every room they enter. But they never show anyone how tired they are.",
+   "start": 4.213,
+   "end": 11.101,
+   "words": [
+    {
+     "w": "Gold",
+     "t": 4.213
+    },
+    {
+     "w": "souls",
+     "t": 4.603
+    },
+    {
+     "w": "warm",
+     "t": 5.058
+    },
+    {
+     "w": "every",
+     "t": 5.448
+    },
+    {
+     "w": "room",
+     "t": 5.903
+    },
+    {
+     "w": "they",
+     "t": 6.292
+    },
+    {
+     "w": "enter.",
+     "t": 6.682
+    },
+    {
+     "w": "But",
+     "t": 7.332
+    },
+    {
+     "w": "they",
+     "t": 7.657
+    },
+    {
+     "w": "never",
+     "t": 8.047
+    },
+    {
+     "w": "show",
+     "t": 8.502
+    },
+    {
+     "w": "anyone",
+     "t": 8.891
+    },
+    {
+     "w": "how",
+     "t": 9.411
+    },
+    {
+     "w": "tired",
+     "t": 9.736
+    },
+    {
+     "w": "they",
+     "t": 10.191
+    },
+    {
+     "w": "are.",
+     "t": 10.581
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "title": "?",
+   "sub": "the fifth",
+   "text": "Or maybe you're none of these. Comment your color.",
+   "start": 11.401,
+   "end": 14.545,
+   "words": [
+    {
+     "w": "Or",
+     "t": 11.401
+    },
+    {
+     "w": "maybe",
+     "t": 11.597
+    },
+    {
+     "w": "you're",
+     "t": 11.941
+    },
+    {
+     "w": "none",
+     "t": 12.334
+    },
+    {
+     "w": "of",
+     "t": 12.629
+    },
+    {
+     "w": "these.",
+     "t": 12.826
+    },
+    {
+     "w": "Comment",
+     "t": 13.317
+    },
+    {
+     "w": "your",
+     "t": 13.759
+    },
+    {
+     "w": "color.",
+     "t": 14.054
+    }
+   ]
+  }
+ ],
+ "hook": [
+  "YOUR LIGHT",
+  "walks in",
+  "BEFORE YOU"
+ ],
+ "keys": [
+  "light",
+  "first",
+  "warm",
+  "tired",
+  "color"
+ ],
+ "look": {
+  "style": "cosmic"
+ }
+}

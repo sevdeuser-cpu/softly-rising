@@ -32,6 +32,15 @@ Referans: @astrohanetr (format ilhamı; içerik kopyalanmaz). İçerik ayakları
 6. **Spiritüel** (%20) — ay ritüelleri, niyet/manifest, sezgi, enerji, tarot/kristal anlamları (gelenek olarak anlatılır)
 Spiritüel/gelişim sınırı: sağlık/tedavi iddiası yok ("kristal iyileştirir" denmez), para vaadi yok; ritüel = yansıma ve niyet.
 
+## EN SON KARARLAR (2026-12-01): her Shorts farklı görünür ve farklı ses verir
+- Kullanıcı: "Bütün Shorts'lar fabrikadan çıkmış gibi; aynı efektler, aynı renk. Her videoda farklı ses efektleri, duygulara yönelen cümle kalıpları ve farklı tasarım istiyorum."
+- **7 stil** (`"look": {"style": ...}`): rising (Gün Batımı), moonlight (Ay Işığı), cosmic (Kozmik Masal), ember (Ateş ve Tutku), healing (Şifa Bahçesi), dawn (Altın Şafak), frost (Kış Ayazı).
+  - Her stilin kendine ait parçaları var: renk, arayüz vurgu rengi, mekân, yazı, yumuşak geçiş (veil / sparkle / glowfade / defocus / dissolve / frostfade), parçacık (yıldız tozu / kutup ışığı / kıvılcım / yaprak / altın toz / kar) ve **ses profili**.
+  - Ses profili de tamamen değişir: akor, enstrüman (müzik kutusu, arp, kalp atışı, kalimba + tibet çanağı, gitar, glockenspiel), ortam (dalga, cırcır, ateş, yağmur, kuş, kış rüzgarı) ve geçiş efekti (kağıt, glissando, gümleme, rüzgar çanı, parıltı, zil).
+- **9 anlatım tarzı:** content/anlatim_tarzlari.md. **Duygu cümlesi kalıpları:** content/duygu_kaliplari.md. Kaynak: astrohanetr referansları, Aura ve Aralık/Nefesyon.
+- Aynı tarz ya da stil arka arkaya iki kez kullanılmaz. Geçişler hâlâ yumuşak; whip/zoom/iris yok.
+- Bu bölüm, aşağıdaki "rising + classic sabit" kuralının yerine geçer.
+
 ## EN SON KARARLAR (2026-11-27)
 - **Geçişler yumuşak:** varsayılan `classic` = yumuşak çapraz geçiş (`soft`, ~0,7 sn). Savrulma/zoom/daire (`legacy`) ve
   "pro" efektler kullanılmaz.

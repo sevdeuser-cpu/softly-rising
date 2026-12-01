@@ -1,0 +1,40 @@
+{
+ "title": "style demo healing",
+ "voice": "af_nicole:0.7,af_heart:0.3",
+ "speed": 1.05,
+ "gap": 0.3,
+ "tail": 3.2,
+ "look": {
+  "style": "healing"
+ },
+ "hook": [
+  "ONE BREATH",
+  "with me",
+  "RIGHT NOW"
+ ],
+ "keys": [
+  "breath",
+  "fall",
+  "carry",
+  "rest",
+  "allowed"
+ ],
+ "segments": [
+  {
+   "id": "hook",
+   "text": "Stop for a moment. Take one slow breath with me."
+  },
+  {
+   "id": "a",
+   "title": "BREATHE",
+   "sub": "in for four",
+   "text": "In for four. Let your shoulders fall. You don't have to carry it all today."
+  },
+  {
+   "id": "b",
+   "title": "REST",
+   "sub": "you're allowed",
+   "text": "You're allowed to rest now."
+  }
+ ]
+}

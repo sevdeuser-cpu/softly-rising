@@ -1,0 +1,168 @@
+{
+ "duration": 14.185,
+ "segments": [
+  {
+   "id": "hook",
+   "text": "Stop for a moment. Take one slow breath with me.",
+   "start": 0.12,
+   "end": 3.631,
+   "words": [
+    {
+     "w": "Stop",
+     "t": 0.12
+    },
+    {
+     "w": "for",
+     "t": 0.454
+    },
+    {
+     "w": "a",
+     "t": 0.733
+    },
+    {
+     "w": "moment.",
+     "t": 0.9
+    },
+    {
+     "w": "Take",
+     "t": 1.513
+    },
+    {
+     "w": "one",
+     "t": 1.848
+    },
+    {
+     "w": "slow",
+     "t": 2.126
+    },
+    {
+     "w": "breath",
+     "t": 2.461
+    },
+    {
+     "w": "with",
+     "t": 2.907
+    },
+    {
+     "w": "me.",
+     "t": 3.241
+    }
+   ]
+  },
+  {
+   "id": "a",
+   "title": "BREATHE",
+   "sub": "in for four",
+   "text": "In for four. Let your shoulders fall. You don't have to carry it all today.",
+   "start": 3.931,
+   "end": 8.98,
+   "words": [
+    {
+     "w": "In",
+     "t": 3.931
+    },
+    {
+     "w": "for",
+     "t": 4.139
+    },
+    {
+     "w": "four.",
+     "t": 4.4
+    },
+    {
+     "w": "Let",
+     "t": 4.868
+    },
+    {
+     "w": "your",
+     "t": 5.128
+    },
+    {
+     "w": "shoulders",
+     "t": 5.44
+    },
+    {
+     "w": "fall.",
+     "t": 6.013
+    },
+    {
+     "w": "You",
+     "t": 6.481
+    },
+    {
+     "w": "don't",
+     "t": 6.742
+    },
+    {
+     "w": "have",
+     "t": 7.106
+    },
+    {
+     "w": "to",
+     "t": 7.418
+    },
+    {
+     "w": "carry",
+     "t": 7.626
+    },
+    {
+     "w": "it",
+     "t": 7.991
+    },
+    {
+     "w": "all",
+     "t": 8.199
+    },
+    {
+     "w": "today.",
+     "t": 8.459
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "title": "REST",
+   "sub": "you're allowed",
+   "text": "You're allowed to rest now.",
+   "start": 9.28,
+   "end": 10.685,
+   "words": [
+    {
+     "w": "You're",
+     "t": 9.28
+    },
+    {
+     "w": "allowed",
+     "t": 9.601
+    },
+    {
+     "w": "to",
+     "t": 9.962
+    },
+    {
+     "w": "rest",
+     "t": 10.123
+    },
+    {
+     "w": "now.",
+     "t": 10.364
+    }
+   ]
+  }
+ ],
+ "hook": [
+  "ONE BREATH",
+  "with me",
+  "RIGHT NOW"
+ ],
+ "keys": [
+  "breath",
+  "fall",
+  "carry",
+  "rest",
+  "allowed"
+ ],
+ "look": {
+  "style": "healing"
+ }
+}

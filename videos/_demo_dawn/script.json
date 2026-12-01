@@ -1,0 +1,40 @@
+{
+ "title": "style demo dawn",
+ "voice": "af_nicole:0.7,af_heart:0.3",
+ "speed": 1.05,
+ "gap": 0.3,
+ "tail": 3.2,
+ "look": {
+  "style": "dawn"
+ },
+ "hook": [
+  "THE DAY",
+  "you were born",
+  "EXPLAINS YOU"
+ ],
+ "keys": [
+  "born",
+  "see",
+  "fade",
+  "intention",
+  "tomorrow"
+ ],
+ "segments": [
+  {
+   "id": "hook",
+   "text": "Do you know which day you were born on? It explains more than you think."
+  },
+  {
+   "id": "a",
+   "title": "THURSDAY",
+   "sub": "jupiter's day",
+   "text": "Thursday souls were born to see what others can't. But when you play small, you start to fade."
+  },
+  {
+   "id": "b",
+   "title": "TOMORROW",
+   "sub": "one small step",
+   "text": "Tomorrow, before you reach for your phone, say your one intention out loud."
+  }
+ ]
+}

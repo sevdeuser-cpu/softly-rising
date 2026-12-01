@@ -1,0 +1,40 @@
+{
+ "title": "style demo frost",
+ "voice": "af_nicole:0.7,af_heart:0.3",
+ "speed": 1.05,
+ "gap": 0.3,
+ "tail": 3.2,
+ "look": {
+  "style": "frost"
+ },
+ "hook": [
+  "DECEMBER",
+  "is paying you",
+  "BACK FOR THE YEAR"
+ ],
+ "keys": [
+  "back",
+  "light",
+  "you",
+  "save",
+  "day"
+ ],
+ "segments": [
+  {
+   "id": "hook",
+   "text": "December is about to pay you back for the whole year."
+  },
+  {
+   "id": "a",
+   "title": "CAPRICORN",
+   "sub": "your day: dec 21",
+   "text": "On the longest night, the light starts coming back. And so do you."
+  },
+  {
+   "id": "b",
+   "title": "SAVE THIS",
+   "sub": "for your day",
+   "text": "Save this. It'll remind you when your day comes."
+  }
+ ]
+}

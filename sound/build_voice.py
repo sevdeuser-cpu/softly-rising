@@ -8,6 +8,7 @@ d = sys.argv[1]
 S = json.load(open(f"{d}/script.json"))
 LEAD, GAP, TAIL = 0.12, 0.22, 5.2          # tight pacing; TAIL 5.2 s leaves room for the end card + subscribe button
 GAP = S.get("gap", GAP)   # stories breathe: longer pause between sentences
+TAIL = S.get("tail", TAIL)   # short demos can end sooner
 pieces, t, tl = [np.zeros(int(LEAD * SR))], LEAD, []
 for seg in S["segments"]:
     a, sr = tts(seg["text"], S["voice"], S["speed"])

@@ -11,6 +11,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from synth import (SR, note, pad_voice, fm_bell, sparkle_cloud, air_swell, sub_bloom, lowpass_sweep,
                    env_adsr, reverb, place, stereo, rng)
 from signature import signature, HIT
+import instruments as I
 
 CHORDS = [  # D major, soft & suspended voicings
     ["D3", "A3", "E4", "F#4", "C#5"],   # Dmaj9
@@ -73,14 +74,8 @@ def voice_envelope(voice, total):
     return env
 
 
-def build(d):
-    tl = json.load(open(f"{d}/timeline.json"))
-    voice, vsr = sf.read(f"{d}/voice.wav", dtype="float32")
-    assert vsr == SR
-    total = tl["duration"]
-    n = int(total * SR)
-    music = np.zeros((n, 2))
-    fx = np.zeros((n, 2))
+def legacy_layers(tl, total, n, music, fx):
+    """The original 001–016 sound world (style 'rising')."""
 
     # bed + air + stardust
     music += chord_bed(tl, total)[:n] * 0.16
@@ -105,6 +100,127 @@ def build(d):
             fx = place(fx, fm_bell(note(BELLS[k]), 3.0, index=2.0, decay=2.4, pan=(-0.3 if k % 2 else 0.3)) * 0.30, s["start"] - 0.02)
             fx = place(fx, sparkle_cloud(1.2, density=20, fmin=3000, fmax=7000, seed=20 + k) * 0.55, s["start"])
             k += 1
+
+    return music, fx
+
+
+# ---------- style profiles (2026-12-01): each style has its own key, instruments, ambience, cut sound ----------
+def _ch(*names): return [note(x) for x in names]
+PROFILES = {
+    "moonlight": dict(chords=[_ch("A2", "E3", "C4", "G4", "B4"), _ch("F2", "C3", "A3", "E4", "G4"), _ch("C3", "G3", "B3", "E4", "G4"), _ch("G2", "D3", "B3", "E4", "A4")],
+                      pad=(0.25, 500, 1100, 0.13), arp=("musicbox", 0.46, 2, 0.08), amb="waves", cut="moon", hook="moon", accent=("musicbox", 2, 0.22)),
+    "cosmic": dict(chords=[_ch("E2", "B2", "G#3", "D#4", "F#4"), _ch("C#3", "G#3", "B3", "E4", "F#4"), _ch("A2", "E3", "G#3", "C#4", "D#4"), _ch("B2", "F#3", "E4", "G#4", "C#5")],
+                   pad=(0.35, 900, 2200, 0.12), arp=("pluck", 0.19, 1, 0.06), amb="crickets", cut="cosmic", hook="cosmic", accent=("celesta", 2, 0.22), sparkle=2.0),
+    "ember": dict(chords=[_ch("C2", "G2", "D#3", "A#3", "D4"), _ch("G#1", "D#2", "C3", "G3"), _ch("D#2", "A#2", "G3", "D4"), _ch("A#1", "F2", "D3", "G3")],
+                  pad=(0.2, 350, 800, 0.17), arp=None, pulse=(1.0, 0.55), amb="crackle", cut="ember", hook="ember", accent=("lowpiano", 1, 0.3)),
+    "healing": dict(chords=[_ch("F2", "C3", "A3", "E4"), _ch("D2", "A2", "F3", "C4", "E4"), _ch("A#1", "F2", "D3", "A3", "C4"), _ch("C2", "G2", "D3", "G3")],
+                    pad=(0.3, 700, 1500, 0.13), arp=("kalimba", 0.62, 2, 0.09), amb="rain", cut="healing", hook="healing", accent=("kalimba", 2, 0.2)),
+    "dawn": dict(chords=[_ch("G2", "D3", "A3", "B3"), _ch("E2", "B2", "D3", "G3"), _ch("C3", "G3", "B3", "D4"), _ch("D2", "A2", "D3", "G3")],
+                 pad=(0.4, 1000, 2600, 0.09), arp=("pluck", 0.25, 1, 0.12), amb="birds", cut="dawn", hook="dawn", accent=("pluck", 1, 0.25)),
+    "frost": dict(chords=[_ch("B1", "F#2", "D3", "A3", "C#4"), _ch("G1", "D2", "B2", "F#3"), _ch("D2", "A2", "C#3", "F#3"), _ch("A1", "E2", "C#3", "F#3")],
+                  pad=(0.3, 900, 2400, 0.12), arp=("glock", 0.5, 2, 0.07), amb="winter", cut="frost", hook="frost", accent=("glock", 2, 0.22), sparkle=2.5),
+}
+ARP_PATTERN = [0, 2, 4, 1, 3, 2, 4, 3]
+
+
+def _strum(inst, freqs, gap=0.035, amp=1.0):
+    L = max(len(inst(f)) for f in freqs) + int(gap * len(freqs) * SR)
+    out = np.zeros((L, 2))
+    for k, f in enumerate(freqs):
+        x = inst(f, pan=-.5 + k / max(1, len(freqs) - 1)) * amp
+        i = int(k * gap * SR); out[i:i + len(x)] += x
+    return out
+
+
+def cut_sound(kind, fx, cut):
+    if kind == "moon":
+        fx = place(fx, I.swell(.8) * .9, max(0, cut - .75)); fx = place(fx, I.rustle(.7) * .35, max(0, cut - .25))
+    elif kind == "cosmic":
+        fx = place(fx, I.gliss(note("E5"), up=True) * .3, max(0, cut - .3))
+    elif kind == "ember":
+        fx = place(fx, I.swell(.6) * .5, max(0, cut - .55)); fx = place(fx, I.boom() * .5, cut)
+    elif kind == "healing":
+        fx = place(fx, I.chimes(5, note("F5"), seed=int(cut * 10)) * .32, max(0, cut - .1))
+    elif kind == "dawn":
+        fx = place(fx, I.shimmer_up(.8) * .9, max(0, cut - .7))
+    elif kind == "frost":
+        fx = place(fx, I.jingle(1.0, seed=int(cut * 10)) * 1.0, max(0, cut - .35))
+    return fx
+
+
+def hook_sound(kind, fx):
+    if kind == "moon":
+        fx = place(fx, sub_bloom(note("A1"), 3.0, amp=.3), 0); fx = place(fx, _strum(I.musicbox, _ch("A5", "C6", "E6"), .12) * .35, .05)
+    elif kind == "cosmic":
+        fx = place(fx, sub_bloom(note("E2"), 3.0, amp=.3), 0); fx = place(fx, I.gliss(note("E4"), steps=12, dt=.04) * .4, 0)
+    elif kind == "ember":
+        fx = place(fx, I.heartbeat(.9), 0); fx = place(fx, I.heartbeat(.9), .9); fx = place(fx, I.boom() * .6, .05)
+    elif kind == "healing":
+        fx = place(fx, I.bowl(note("F4")) * .55, 0)
+    elif kind == "dawn":
+        fx = place(fx, _strum(I.pluck, _ch("G3", "D4", "G4", "B4", "D5"), .04) * .45, .05); fx = place(fx, I.shimmer_up(1.2) * .8, 0)
+    elif kind == "frost":
+        fx = place(fx, sub_bloom(note("B1"), 3.0, amp=.3), 0); fx = place(fx, I.jingle(1.4) * 1.1, 0); fx = place(fx, I.glock(note("B5")) * .3, .3)
+    return fx
+
+
+def styled_layers(tl, total, n, P):
+    music = np.zeros((n, 2)); fx = np.zeros((n, 2))
+    segs = tl["segments"]
+    bounds = [0.0] + [s["start"] for s in segs[1:]] + [total]
+    bright, f0, f1, pg = P["pad"]
+    bed = np.zeros((n, 2)); arp = np.zeros((n, 2))
+    for i in range(len(bounds) - 1):
+        a, b = bounds[i], bounds[i + 1]
+        ch = P["chords"][i % len(P["chords"])]
+        dur = (b - a) + 1.2
+        x = sum(pad_voice(f, dur, bright=bright) * g for f, g in zip(ch, [0.9, 0.7, 0.5, 0.4, 0.3]))
+        x = lowpass_sweep(x, f0, f1) * env_adsr(int(dur * SR), 0.9, 0.3, 0.85, 1.2, curve=2)[:, None]
+        bed = place(bed, x, max(0, a - 0.3))
+        if P.get("arp"):
+            inst, dt, octv, ag = P["arp"]
+            notes = sorted(ch)[1:] if len(ch) > 3 else sorted(ch)
+            k, t0 = 0, a
+            while t0 < b - 0.1:
+                f = notes[ARP_PATTERN[k % len(ARP_PATTERN)] % len(notes)] * (2 ** octv)
+                v = (0.75 + 0.25 * np.sin(k * 1.7)) * (1.15 if k % 4 == 0 else 1)
+                arp = place(arp, I.INSTR[inst](f, pan=0.5 * np.sin(k * .9)) * v * ag, t0)
+                k += 1; t0 += dt
+    music += bed[:n] * pg + arp[:n]
+    music += I.AMB[P["amb"]](total)[:n]
+    if P.get("sparkle"):
+        music += sparkle_cloud(total, start=0.5, density=P["sparkle"], seed=11)[:n] * 0.5
+    if P.get("pulse"):
+        per, g = P["pulse"]; t0 = 0.0
+        while t0 < total - 6:
+            fx = place(fx, I.heartbeat(g * 0.45), t0); t0 += per
+    fx = hook_sound(P["hook"], fx)
+    inst, octv, accg = P["accent"]; k = 0
+    for s in segs[1:]:
+        cut = s["start"] - 0.12
+        fx = cut_sound(P["cut"], fx, cut)
+        if s.get("day") or s.get("title"):
+            ch = P["chords"][k % len(P["chords"])]
+            f = sorted(ch)[-1 - (k % 2)] * (2 ** octv)
+            fx = place(fx, I.INSTR[inst](f, pan=(-0.3 if k % 2 else 0.3)) * accg, s["start"] - 0.02)
+            k += 1
+    return music[:n] * 0.6, fx[:n] * 0.42   # sits ~8 dB under the voice, like 001–016
+
+
+def build(d):
+    tl = json.load(open(f"{d}/timeline.json"))
+    voice, vsr = sf.read(f"{d}/voice.wav", dtype="float32")
+    assert vsr == SR
+    total = tl["duration"]
+    n = int(total * SR)
+    music = np.zeros((n, 2))
+    fx = np.zeros((n, 2))
+    segs = tl["segments"]
+    style = (tl.get("look") or {}).get("style") or "rising"
+    if style in PROFILES:
+        music, fx = styled_layers(tl, total, n, PROFILES[style])
+    else:
+        music, fx = legacy_layers(tl, total, n, music, fx)
 
     # end card signature: bell lands HIT seconds after start
     cta_end = segs[-1]["end"]

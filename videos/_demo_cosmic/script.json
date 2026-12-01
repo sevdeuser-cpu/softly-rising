@@ -1,0 +1,40 @@
+{
+ "title": "style demo cosmic",
+ "voice": "af_nicole:0.7,af_heart:0.3",
+ "speed": 1.05,
+ "gap": 0.3,
+ "tail": 3.2,
+ "look": {
+  "style": "cosmic"
+ },
+ "hook": [
+  "YOUR LIGHT",
+  "walks in",
+  "BEFORE YOU"
+ ],
+ "keys": [
+  "light",
+  "first",
+  "warm",
+  "tired",
+  "color"
+ ],
+ "segments": [
+  {
+   "id": "hook",
+   "text": "Before you walk into a room, your light walks in first."
+  },
+  {
+   "id": "a",
+   "title": "GOLD",
+   "sub": "the warm ones",
+   "text": "Gold souls warm every room they enter. But they never show anyone how tired they are."
+  },
+  {
+   "id": "b",
+   "title": "?",
+   "sub": "the fifth",
+   "text": "Or maybe you're none of these. Comment your color."
+  }
+ ]
+}

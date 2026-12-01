@@ -1,0 +1,180 @@
+{
+ "duration": 15.273,
+ "segments": [
+  {
+   "id": "hook",
+   "text": "December is about to pay you back for the whole year.",
+   "start": 0.12,
+   "end": 3.28,
+   "words": [
+    {
+     "w": "December",
+     "t": 0.12
+    },
+    {
+     "w": "is",
+     "t": 0.592
+    },
+    {
+     "w": "about",
+     "t": 0.78
+    },
+    {
+     "w": "to",
+     "t": 1.11
+    },
+    {
+     "w": "pay",
+     "t": 1.299
+    },
+    {
+     "w": "you",
+     "t": 1.535
+    },
+    {
+     "w": "back",
+     "t": 1.771
+    },
+    {
+     "w": "for",
+     "t": 2.054
+    },
+    {
+     "w": "the",
+     "t": 2.289
+    },
+    {
+     "w": "whole",
+     "t": 2.525
+    },
+    {
+     "w": "year.",
+     "t": 2.855
+    }
+   ]
+  },
+  {
+   "id": "a",
+   "title": "CAPRICORN",
+   "sub": "your day: dec 21",
+   "text": "On the longest night, the light starts coming back. And so do you.",
+   "start": 3.58,
+   "end": 8.194,
+   "words": [
+    {
+     "w": "On",
+     "t": 3.58
+    },
+    {
+     "w": "the",
+     "t": 3.794
+    },
+    {
+     "w": "longest",
+     "t": 4.063
+    },
+    {
+     "w": "night,",
+     "t": 4.546
+    },
+    {
+     "w": "the",
+     "t": 5.082
+    },
+    {
+     "w": "light",
+     "t": 5.351
+    },
+    {
+     "w": "starts",
+     "t": 5.726
+    },
+    {
+     "w": "coming",
+     "t": 6.155
+    },
+    {
+     "w": "back.",
+     "t": 6.585
+    },
+    {
+     "w": "And",
+     "t": 7.068
+    },
+    {
+     "w": "so",
+     "t": 7.336
+    },
+    {
+     "w": "do",
+     "t": 7.55
+    },
+    {
+     "w": "you.",
+     "t": 7.765
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "title": "SAVE THIS",
+   "sub": "for your day",
+   "text": "Save this. It'll remind you when your day comes.",
+   "start": 8.494,
+   "end": 11.773,
+   "words": [
+    {
+     "w": "Save",
+     "t": 8.494
+    },
+    {
+     "w": "this.",
+     "t": 8.812
+    },
+    {
+     "w": "It'll",
+     "t": 9.288
+    },
+    {
+     "w": "remind",
+     "t": 9.658
+    },
+    {
+     "w": "you",
+     "t": 10.081
+    },
+    {
+     "w": "when",
+     "t": 10.345
+    },
+    {
+     "w": "your",
+     "t": 10.662
+    },
+    {
+     "w": "day",
+     "t": 10.98
+    },
+    {
+     "w": "comes.",
+     "t": 11.244
+    }
+   ]
+  }
+ ],
+ "hook": [
+  "DECEMBER",
+  "is paying you",
+  "BACK FOR THE YEAR"
+ ],
+ "keys": [
+  "back",
+  "light",
+  "you",
+  "save",
+  "day"
+ ],
+ "look": {
+  "style": "frost"
+ }
+}

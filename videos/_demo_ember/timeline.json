@@ -1,0 +1,172 @@
+{
+ "duration": 16.238,
+ "segments": [
+  {
+   "id": "hook",
+   "text": "If someone quietly left your life, this might be why.",
+   "start": 0.12,
+   "end": 3.682,
+   "words": [
+    {
+     "w": "If",
+     "t": 0.12
+    },
+    {
+     "w": "someone",
+     "t": 0.33
+    },
+    {
+     "w": "quietly",
+     "t": 0.801
+    },
+    {
+     "w": "left",
+     "t": 1.272
+    },
+    {
+     "w": "your",
+     "t": 1.587
+    },
+    {
+     "w": "life,",
+     "t": 1.901
+    },
+    {
+     "w": "this",
+     "t": 2.372
+    },
+    {
+     "w": "might",
+     "t": 2.687
+    },
+    {
+     "w": "be",
+     "t": 3.053
+    },
+    {
+     "w": "why.",
+     "t": 3.263
+    }
+   ]
+  },
+  {
+   "id": "a",
+   "title": "SCORPIO",
+   "sub": "the red line",
+   "text": "Scorpio forgives almost everything. Except a lie told while looking into their eyes.",
+   "start": 3.982,
+   "end": 10.371,
+   "words": [
+    {
+     "w": "Scorpio",
+     "t": 3.982
+    },
+    {
+     "w": "forgives",
+     "t": 4.546
+    },
+    {
+     "w": "almost",
+     "t": 5.172
+    },
+    {
+     "w": "everything.",
+     "t": 5.673
+    },
+    {
+     "w": "Except",
+     "t": 6.613
+    },
+    {
+     "w": "a",
+     "t": 7.114
+    },
+    {
+     "w": "lie",
+     "t": 7.302
+    },
+    {
+     "w": "told",
+     "t": 7.615
+    },
+    {
+     "w": "while",
+     "t": 7.991
+    },
+    {
+     "w": "looking",
+     "t": 8.43
+    },
+    {
+     "w": "into",
+     "t": 8.993
+    },
+    {
+     "w": "their",
+     "t": 9.369
+    },
+    {
+     "w": "eyes.",
+     "t": 9.808
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "title": "THE LINE",
+   "sub": "already crossed",
+   "text": "So what if you've already crossed that line?",
+   "start": 10.671,
+   "end": 12.738,
+   "words": [
+    {
+     "w": "So",
+     "t": 10.671
+    },
+    {
+     "w": "what",
+     "t": 10.822
+    },
+    {
+     "w": "if",
+     "t": 11.047
+    },
+    {
+     "w": "you've",
+     "t": 11.198
+    },
+    {
+     "w": "already",
+     "t": 11.498
+    },
+    {
+     "w": "crossed",
+     "t": 11.836
+    },
+    {
+     "w": "that",
+     "t": 12.175
+    },
+    {
+     "w": "line?",
+     "t": 12.4
+    }
+   ]
+  }
+ ],
+ "hook": [
+  "IF SOMEONE",
+  "quietly",
+  "LEFT YOUR LIFE"
+ ],
+ "keys": [
+  "quietly",
+  "why",
+  "lie",
+  "eyes",
+  "line"
+ ],
+ "look": {
+  "style": "ember"
+ }
+}

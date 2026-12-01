@@ -1,0 +1,224 @@
+{
+ "duration": 19.075,
+ "segments": [
+  {
+   "id": "hook",
+   "text": "If you're still thinking about the one who hurt you, tonight's sky has something to say.",
+   "start": 0.12,
+   "end": 5.265,
+   "words": [
+    {
+     "w": "If",
+     "t": 0.12
+    },
+    {
+     "w": "you're",
+     "t": 0.309
+    },
+    {
+     "w": "still",
+     "t": 0.686
+    },
+    {
+     "w": "thinking",
+     "t": 1.017
+    },
+    {
+     "w": "about",
+     "t": 1.489
+    },
+    {
+     "w": "the",
+     "t": 1.819
+    },
+    {
+     "w": "one",
+     "t": 2.055
+    },
+    {
+     "w": "who",
+     "t": 2.291
+    },
+    {
+     "w": "hurt",
+     "t": 2.527
+    },
+    {
+     "w": "you,",
+     "t": 2.81
+    },
+    {
+     "w": "tonight's",
+     "t": 3.188
+    },
+    {
+     "w": "sky",
+     "t": 3.707
+    },
+    {
+     "w": "has",
+     "t": 3.943
+    },
+    {
+     "w": "something",
+     "t": 4.179
+    },
+    {
+     "w": "to",
+     "t": 4.698
+    },
+    {
+     "w": "say.",
+     "t": 4.887
+    }
+   ]
+  },
+  {
+   "id": "a",
+   "title": "FULL MOON",
+   "sub": "in gemini",
+   "text": "The full moon lights up what was hidden. What they said will find its way back to them.",
+   "start": 5.565,
+   "end": 11.711,
+   "words": [
+    {
+     "w": "The",
+     "t": 5.565
+    },
+    {
+     "w": "full",
+     "t": 5.844
+    },
+    {
+     "w": "moon",
+     "t": 6.179
+    },
+    {
+     "w": "lights",
+     "t": 6.514
+    },
+    {
+     "w": "up",
+     "t": 6.961
+    },
+    {
+     "w": "what",
+     "t": 7.185
+    },
+    {
+     "w": "was",
+     "t": 7.52
+    },
+    {
+     "w": "hidden.",
+     "t": 7.8
+    },
+    {
+     "w": "What",
+     "t": 8.414
+    },
+    {
+     "w": "they",
+     "t": 8.749
+    },
+    {
+     "w": "said",
+     "t": 9.085
+    },
+    {
+     "w": "will",
+     "t": 9.42
+    },
+    {
+     "w": "find",
+     "t": 9.755
+    },
+    {
+     "w": "its",
+     "t": 10.09
+    },
+    {
+     "w": "way",
+     "t": 10.37
+    },
+    {
+     "w": "back",
+     "t": 10.649
+    },
+    {
+     "w": "to",
+     "t": 10.984
+    },
+    {
+     "w": "them.",
+     "t": 11.208
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "title": "LET GO",
+   "sub": "tonight",
+   "text": "Tonight, you don't have to do anything. Just let go.",
+   "start": 12.011,
+   "end": 15.575,
+   "words": [
+    {
+     "w": "Tonight,",
+     "t": 12.011
+    },
+    {
+     "w": "you",
+     "t": 12.631
+    },
+    {
+     "w": "don't",
+     "t": 12.889
+    },
+    {
+     "w": "have",
+     "t": 13.25
+    },
+    {
+     "w": "to",
+     "t": 13.56
+    },
+    {
+     "w": "do",
+     "t": 13.767
+    },
+    {
+     "w": "anything.",
+     "t": 13.973
+    },
+    {
+     "w": "Just",
+     "t": 14.645
+    },
+    {
+     "w": "let",
+     "t": 14.955
+    },
+    {
+     "w": "go.",
+     "t": 15.213
+    }
+   ]
+  }
+ ],
+ "hook": [
+  "TONIGHT'S SKY",
+  "has something",
+  "TO SAY"
+ ],
+ "keys": [
+  "sky",
+  "hidden",
+  "back",
+  "let",
+  "go"
+ ],
+ "look": {
+  "style": "moonlight"
+ }
+}

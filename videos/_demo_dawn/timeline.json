@@ -1,0 +1,232 @@
+{
+ "duration": 20.7,
+ "segments": [
+  {
+   "id": "hook",
+   "text": "Do you know which day you were born on? It explains more than you think.",
+   "start": 0.12,
+   "end": 4.921,
+   "words": [
+    {
+     "w": "Do",
+     "t": 0.12
+    },
+    {
+     "w": "you",
+     "t": 0.329
+    },
+    {
+     "w": "know",
+     "t": 0.59
+    },
+    {
+     "w": "which",
+     "t": 0.903
+    },
+    {
+     "w": "day",
+     "t": 1.268
+    },
+    {
+     "w": "you",
+     "t": 1.529
+    },
+    {
+     "w": "were",
+     "t": 1.79
+    },
+    {
+     "w": "born",
+     "t": 2.103
+    },
+    {
+     "w": "on?",
+     "t": 2.416
+    },
+    {
+     "w": "It",
+     "t": 2.781
+    },
+    {
+     "w": "explains",
+     "t": 2.99
+    },
+    {
+     "w": "more",
+     "t": 3.512
+    },
+    {
+     "w": "than",
+     "t": 3.825
+    },
+    {
+     "w": "you",
+     "t": 4.138
+    },
+    {
+     "w": "think.",
+     "t": 4.399
+    }
+   ]
+  },
+  {
+   "id": "a",
+   "title": "THURSDAY",
+   "sub": "jupiter's day",
+   "text": "Thursday souls were born to see what others can't. But when you play small, you start to fade.",
+   "start": 5.221,
+   "end": 11.88,
+   "words": [
+    {
+     "w": "Thursday",
+     "t": 5.221
+    },
+    {
+     "w": "souls",
+     "t": 5.781
+    },
+    {
+     "w": "were",
+     "t": 6.172
+    },
+    {
+     "w": "born",
+     "t": 6.508
+    },
+    {
+     "w": "to",
+     "t": 6.844
+    },
+    {
+     "w": "see",
+     "t": 7.068
+    },
+    {
+     "w": "what",
+     "t": 7.347
+    },
+    {
+     "w": "others",
+     "t": 7.683
+    },
+    {
+     "w": "can't.",
+     "t": 8.131
+    },
+    {
+     "w": "But",
+     "t": 8.69
+    },
+    {
+     "w": "when",
+     "t": 8.97
+    },
+    {
+     "w": "you",
+     "t": 9.306
+    },
+    {
+     "w": "play",
+     "t": 9.586
+    },
+    {
+     "w": "small,",
+     "t": 9.921
+    },
+    {
+     "w": "you",
+     "t": 10.481
+    },
+    {
+     "w": "start",
+     "t": 10.761
+    },
+    {
+     "w": "to",
+     "t": 11.152
+    },
+    {
+     "w": "fade.",
+     "t": 11.376
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "title": "TOMORROW",
+   "sub": "one small step",
+   "text": "Tomorrow, before you reach for your phone, say your one intention out loud.",
+   "start": 12.18,
+   "end": 17.2,
+   "words": [
+    {
+     "w": "Tomorrow,",
+     "t": 12.18
+    },
+    {
+     "w": "before",
+     "t": 12.867
+    },
+    {
+     "w": "you",
+     "t": 13.29
+    },
+    {
+     "w": "reach",
+     "t": 13.554
+    },
+    {
+     "w": "for",
+     "t": 13.924
+    },
+    {
+     "w": "your",
+     "t": 14.188
+    },
+    {
+     "w": "phone,",
+     "t": 14.505
+    },
+    {
+     "w": "say",
+     "t": 15.033
+    },
+    {
+     "w": "your",
+     "t": 15.298
+    },
+    {
+     "w": "one",
+     "t": 15.615
+    },
+    {
+     "w": "intention",
+     "t": 15.879
+    },
+    {
+     "w": "out",
+     "t": 16.46
+    },
+    {
+     "w": "loud.",
+     "t": 16.725
+    }
+   ]
+  }
+ ],
+ "hook": [
+  "THE DAY",
+  "you were born",
+  "EXPLAINS YOU"
+ ],
+ "keys": [
+  "born",
+  "see",
+  "fade",
+  "intention",
+  "tomorrow"
+ ],
+ "look": {
+  "style": "dawn"
+ }
+}

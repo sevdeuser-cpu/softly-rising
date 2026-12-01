@@ -1,0 +1,40 @@
+{
+ "title": "style demo moonlight",
+ "voice": "af_nicole:0.7,af_heart:0.3",
+ "speed": 1.05,
+ "gap": 0.3,
+ "tail": 3.2,
+ "look": {
+  "style": "moonlight"
+ },
+ "hook": [
+  "TONIGHT'S SKY",
+  "has something",
+  "TO SAY"
+ ],
+ "keys": [
+  "sky",
+  "hidden",
+  "back",
+  "let",
+  "go"
+ ],
+ "segments": [
+  {
+   "id": "hook",
+   "text": "If you're still thinking about the one who hurt you, tonight's sky has something to say."
+  },
+  {
+   "id": "a",
+   "title": "FULL MOON",
+   "sub": "in gemini",
+   "text": "The full moon lights up what was hidden. What they said will find its way back to them."
+  },
+  {
+   "id": "b",
+   "title": "LET GO",
+   "sub": "tonight",
+   "text": "Tonight, you don't have to do anything. Just let go."
+  }
+ ]
+}

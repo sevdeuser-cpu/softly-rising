@@ -27,6 +27,8 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#2a1633}
 #cap.cap-fraunces{font:600 italic 70px/1.15 Fraunces}
 #cap.cap-karaoke{font:600 54px/1.3 Cormorant;top:1420px;left:70px;right:70px}
 #cap.cap-karaoke span{margin:0 .1em}
+#cap.cap-jost{font:400 60px/1.25 Jost;letter-spacing:.01em;text-shadow:0 0 18px rgba(20,40,30,.85),0 3px 6px rgba(20,30,25,.8)}
+#cap.cap-cinzel{font:600 58px/1.25 Cinzel;letter-spacing:.03em;text-shadow:0 0 20px rgba(10,20,45,.95),0 3px 6px rgba(10,20,45,.9)}
 #pbar{position:absolute;left:150px;right:150px;top:170px;display:flex;gap:10px}
 #pbar i{flex:1;height:7px;border-radius:4px;background:rgba(255,243,220,.18);overflow:hidden;display:block}
 #pbar i b{display:block;height:100%;background:linear-gradient(90deg,#f6d49a,#ffc79a);box-shadow:0 0 10px #f6d49a}
@@ -78,6 +80,7 @@ function sky(t){
   if(C.fog) s+=`<ellipse cx="300" cy="1180" rx="700" ry="120" fill="${C.fog}" opacity=".35" filter="url(#blur20)"/><ellipse cx="820" cy="1290" rx="620" ry="100" fill="${C.fog}" opacity=".3" filter="url(#blur20)"/>`;
   for(let i=0;i<170*(C.stars??1);i++){const x=rnd(i)*1080,y=rnd(i+500)*1250,r=.6+rnd(i+900)*1.8,a=(.3+.7*Math.abs(Math.sin(t*(.5+rnd(i+77))+i)))*Math.max(0,1-y/1050);
     s+=`<circle cx="${x}" cy="${y}" r="${r}" fill="${rnd(i+33)<.15?C.gold2:'#fff'}" opacity="${a.toFixed(2)}"/>`}
+  if(typeof LOOK!=='undefined'&&LOOK.fx==='aurora') s+=auroraSky(t);
   return s;
 }
 // ---------- look system: palette mood × setting × caption style (script.json "look", or ?look=palette,set,caption) ----------
@@ -86,10 +89,38 @@ const PALETTES={
   moonlit:{sky0:"#2e2340",sky1:"#4b3b66",sky2:"#7d6b9e",hz:"#b9a6d6",hz2:"#ece2f7",m1:"#6e5a8a",m2:"#54446e",m3:"#3f3354",gnd:"#30273f"},
   ember:{sky0:"#2a0f1c",sky1:"#4e1a2c",sky2:"#8a2c3c",hz:"#d9603e",hz2:"#ffb36b",m1:"#7a2f3f",m2:"#5e2233",m3:"#471a29",gnd:"#34121f"},
   dawn:{sky0:"#b77593",sky1:"#d99aa6",sky2:"#efb9a2",hz:"#ffd3a0",hz2:"#fff1d2",m1:"#c28aa0",m2:"#a87089",m3:"#8b5a75",gnd:"#6b4560",stars:0,label:"#5e2f4c"},
-  mist:{sky0:"#4a3346",sky1:"#7a5670",sky2:"#b98aa0",hz:"#e6b7c0",hz2:"#f7dfe2",m1:"#9c7489",m2:"#83607a",m3:"#6a4c64",gnd:"#523a4f",fog:"#f7e6ea",stars:.4}};
-const LOOK={palette:'rising',set:'mountains',caption:'pop',motion:'classic'};
-function applyLook(l){if(!l)return; if(typeof l==='string'){const [p,s,c,m]=l.split(',');l={palette:p,set:s,caption:c,motion:m}}
-  Object.keys(LOOK).forEach(k=>{if(l[k])LOOK[k]=l[k]}); Object.assign(C,PALETTES[LOOK.palette]||{});
+  mist:{sky0:"#4a3346",sky1:"#7a5670",sky2:"#b98aa0",hz:"#e6b7c0",hz2:"#f7dfe2",m1:"#9c7489",m2:"#83607a",m3:"#6a4c64",gnd:"#523a4f",fog:"#f7e6ea",stars:.4},
+  // 2026-12-01 style system: each style owns its colours, accent (UI) colours and key-word colour
+  night:{sky0:"#0b1530",sky1:"#172a52",sky2:"#34557f",hz:"#86a9cf",hz2:"#dce9f8",m1:"#28426b",m2:"#1e355a",m3:"#162946",gnd:"#101f38",
+    gold:"#e3ecf8",gold2:"#ffffff",rose:"#9fc3ea",cream:"#eef4fb",shirt:"#3e5a8a",pants:"#1a2a48",key:"#cfe3ff",acc:["#ffffff","#d6e4f7","#8fa9cf","#b9d0ee"],endBg:["#2a4470","#0b1530"]},
+  aurora:{sky0:"#06161f",sky1:"#0d2e3a",sky2:"#1d5559",hz:"#4fb592",hz2:"#c4f0d6",m1:"#1c4650",m2:"#143842",m3:"#0f2c35",gnd:"#0a2129",
+    gold:"#b8f3d6",gold2:"#effff6",rose:"#c59af0",cream:"#effaf4",shirt:"#4a3c78",pants:"#16263a",key:"#a6f2cd",acc:["#f2fff8","#a6f2cd","#46a983","#cdb4f6"],endBg:["#1d5559","#06161f"]},
+  flame:{sky0:"#18050a",sky1:"#3a0b14",sky2:"#74191e",hz:"#d94b28",hz2:"#ffae5c",m1:"#561318",m2:"#420f14",m3:"#310b10",gnd:"#22070a",
+    gold:"#ffbf73",gold2:"#fff0dc",rose:"#ff6a52",cream:"#fff0e4",shirt:"#7a1f2a",pants:"#26090e",key:"#ffa463",acc:["#fff0dc","#ffb35e","#d2452a","#ff9070"],endBg:["#74191e","#18050a"]},
+  sage:{sky0:"#55705f",sky1:"#86a48e",sky2:"#bcd1b8",hz:"#ead9b0",hz2:"#fbf3dc",m1:"#74937a",m2:"#5f7d66",m3:"#4b6652",gnd:"#3c5444",stars:0,fog:"#f4f1e1",
+    gold:"#f6e2b0",gold2:"#fffaf0",rose:"#e8a9a0",cream:"#fffaf0",shirt:"#5d6f8a",pants:"#2f3d48",key:"#ffe6a6",label:"#2f4a3a",acc:["#fffaf0","#f6e2b0","#a98b4c","#fbf0d4"],endBg:["#5f7d66","#24372c"]},
+  golden:{sky0:"#d9784e",sky1:"#ee9c62",sky2:"#f8c584",hz:"#ffe0a0",hz2:"#fff6dc",m1:"#c27a64",m2:"#a35f56",m3:"#854a4c",gnd:"#62383d",stars:0,
+    gold:"#fff0c2",gold2:"#fffbea",rose:"#ff9a78",cream:"#fffbf0",shirt:"#7a4a6e",pants:"#3a2232",key:"#fff1a0",label:"#6a2c2a",acc:["#fffbe8","#ffe39a","#d98f3c","#fff0d0"],endBg:["#c0644a","#4a2430"]},
+  frost:{sky0:"#14223c",sky1:"#2c4670",sky2:"#6688b2",hz:"#b2cbe8",hz2:"#f0f7ff",m1:"#d7e3f2",m2:"#a9bfdc",m3:"#6f8db8",gnd:"#46638f",
+    gold:"#e6f1ff",gold2:"#ffffff",rose:"#a9c8f0",cream:"#f4f9ff",shirt:"#3a5c8e",pants:"#1f2f4a",key:"#bfe2ff",acc:["#ffffff","#d8ecff","#7fa6d6","#cfe6ff"],endBg:["#2c4670","#0d1830"]}};
+// styles: one word picks the whole look (palette × set × caption × transition × particles); the sound profile with the same name lives in sound/design.py
+const STYLES={
+  rising:    {palette:'rising', set:'mountains',caption:'pop',     motion:'classic',fx:'none'},
+  moonlight: {palette:'night',  set:'sea',      caption:'italic',  motion:'moon',   fx:'stardrift'},
+  cosmic:    {palette:'aurora', set:'forest',   caption:'fraunces',motion:'cosmic', fx:'aurora'},
+  ember:     {palette:'flame',  set:'rooftop',  caption:'bodoni',  motion:'flame',  fx:'embers'},
+  healing:   {palette:'sage',   set:'garden',   caption:'jost',    motion:'heal',   fx:'petals'},
+  dawn:      {palette:'golden', set:'mountains',caption:'karaoke', motion:'dawn',   fx:'motes'},
+  frost:     {palette:'frost',  set:'mountains',caption:'cinzel',  motion:'frost',  fx:'snow'}};
+const LOOK={palette:'rising',set:'mountains',caption:'pop',motion:'classic',fx:'none'};
+function applyLook(l){if(!l)return; if(typeof l==='string'){const [p,s,c,m]=l.split(',');l=STYLES[p]?{style:p}:{palette:p,set:s,caption:c,motion:m}}
+  if(l.style&&STYLES[l.style]) l={...STYLES[l.style],...l};
+  Object.keys(LOOK).forEach(k=>{if(l[k])LOOK[k]=l[k]}); LOOK.style=l.style||null; Object.assign(C,PALETTES[LOOK.palette]||{});
+  if(C.acc){const [a1,a2,a3,sb]=C.acc,[e1,e2]=C.endBg||[C.sky2,C.sky0],st=document.createElement('style');   /* UI accents follow the style */
+    st.textContent=`#label .n span,#hooktxt .h1{background:linear-gradient(180deg,${a1},${a2} 55%,${a3});-webkit-background-clip:text;background-clip:text}
+      #label .c,#hooktxt .h2{color:${sb}}#pbar i b{background:linear-gradient(90deg,${a2},${sb});box-shadow:0 0 10px ${a2}}
+      #e1{color:${a2}!important}#e2{color:${sb}!important}#end{background:radial-gradient(90% 60% at 50% 42%,${e1}99,${e2}f7)}
+      #subb{background:linear-gradient(180deg,${a2},${a3})!important}#pp{box-shadow:0 0 80px ${a2}77,0 0 0 3px ${a2}99!important}`;document.head.appendChild(st)}
   if(LOOK.caption!=='pop') document.getElementById('cap').className='cap-'+LOOK.caption;
   if(C.label){const lc=document.querySelector('#label .c');lc.style.color=C.label;lc.style.fontWeight='600';lc.style.textShadow='0 0 12px rgba(255,241,210,.8)'}}   /* light skies need a dark sub-label */
 const lighter=(op=.18)=>`<rect x="-40" y="0" width="1160" height="2400" fill="#fff" opacity="${op}"/>`;
@@ -155,6 +186,7 @@ function mountains(t){return (SETS[CUR_SET||LOOK.set]||SETS.mountains)(t)}
 const MOTIONS={classic:['soft'],   // user 2026-11-27: transitions must be soft → gentle crossfade by default
   legacy:['whip','zoom','iris','whipR','zoom','iris','whip','zoom','iris'],   // the original 001–006 transitions = default (user's choice 2026-11-26)
   dreamy:['dissolve','dissolve','iris','dissolve'],snappy:['slideUp','flip','slideL','flip','slideUp'],storybook:['page','page','page'],
+  moon:['veil'],cosmic:['sparkle'],flame:['glowfade'],heal:['defocus'],dawn:['dissolve'],frost:['frostfade'],   // one soft transition per style (2026-12-01)
   pro:['shapes','push','bloom','stardust','rings','ink'],demo:['shapes','push','bloom','stardust','rings','ink','pushV']};   // experimental, opt-in only
 const TW=.35;   // half-length of a transition window (s)
 function setMountains(t){
@@ -252,6 +284,20 @@ function sceneSVG(k,t,blurX){ // one full scene layer (mountains + body), camera
   if(sg.cam){const A=sg.cam.from||[1,540,960],B=sg.cam.to||A,q=eio(u/Math.max(D,.5)),S=lerp(A[0],B[0],q),X=lerp(A[1],B[1],q),Y=lerp(A[2],B[2],q);shot=`translate(540 960) scale(${S}) translate(${-X} ${-Y})`;}
   return `<g ${f}><g transform="${shot}"><g transform="translate(${fx} ${fy}) translate(540 ${cy}) scale(${cam}) translate(-540 ${-cy}) translate(0,${LIFT})">`+mountains(t)+body+`</g></g></g>`;
 }
+// ---------- style particles + aurora (2026-12-01) ----------
+function auroraSky(t){let s=`<defs><linearGradient id="aur" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${PAL.hz2}" stop-opacity="0"/><stop offset=".5" stop-color="${PAL.hz}" stop-opacity=".55"/><stop offset="1" stop-color="${PAL.rose}" stop-opacity="0"/></linearGradient></defs>`;
+  for(let k=0;k<3;k++){let d=`M-60,${300+k*110}`;for(let x=-60;x<=1140;x+=60)d+=` L${x},${300+k*110+Math.sin(x*.006+t*.35+k*2)*70+Math.sin(x*.017-t*.2+k)*25}`;
+    s+=`<path d="${d}" stroke="url(#aur)" stroke-width="${150-k*30}" fill="none" opacity="${.35+.15*Math.sin(t*.5+k)}" filter="url(#blur20)"/>`}
+  return s;}
+function fxLayer(t){const F=LOOK.fx; let s='';
+  if(F==='snow') for(let i=0;i<90;i++){const sp=40+rnd(i)*70,x=(rnd(i+3)*1180+Math.sin(t*.8+i)*30)%1180-50,y=(rnd(i+9)*1920+t*sp)%1980-30,r=2+rnd(i+5)*4.5;s+=`<circle cx="${x}" cy="${y}" r="${r}" fill="#fff" opacity="${.45+.45*rnd(i+7)}"/>`}
+  else if(F==='embers') for(let i=0;i<55;i++){const sp=50+rnd(i)*90,x=(rnd(i+3)*1080+Math.sin(t*1.3+i)*40),y=1980-(rnd(i+9)*1980+t*sp)%1980,r=1.5+rnd(i+5)*3.5,a=(.5+.5*Math.sin(t*6+i*3))*Math.min(1,y/900);s+=`<circle cx="${x}" cy="${y}" r="${r}" fill="${i%3?PAL.hz2:PAL.hz}" opacity="${a.toFixed(2)}" filter="url(#glow)"/>`}
+  else if(F==='petals') for(let i=0;i<24;i++){const sp=35+rnd(i)*45,x=(rnd(i+3)*1180+Math.sin(t*.9+i)*70)%1180-50,y=(rnd(i+9)*1920+t*sp)%1980-30,rot=(t*40*(rnd(i)-.5)+i*30)%360;s+=`<ellipse cx="${x}" cy="${y}" rx="9" ry="5" fill="${i%2?PAL.rose:PAL.cream}" opacity=".8" transform="rotate(${rot} ${x} ${y})"/>`}
+  else if(F==='motes') for(let i=0;i<45;i++){const x=(rnd(i+3)*1080+Math.sin(t*.4+i)*50),y=(rnd(i+9)*1700+Math.cos(t*.3+i)*40),a=.25+.55*Math.abs(Math.sin(t*.9+i));s+=`<circle cx="${x}" cy="${y}" r="${2+rnd(i)*3}" fill="${PAL.gold2}" opacity="${a.toFixed(2)}" filter="url(#glow)"/>`}
+  else if(F==='stardrift'){for(let i=0;i<40;i++){const sp=12+rnd(i)*18,x=(rnd(i+3)*1180+t*sp*.6)%1180-50,y=(rnd(i+9)*1300+t*sp)%1300,a=.3+.6*Math.abs(Math.sin(t*1.7+i));s+=star(x,y,3+rnd(i)*4,PAL.gold2,a)}
+    const ph=t%7; if(ph<1.1){const q=ph/1.1,x0=900-q*700,y0=180+q*300;s+=`<line x1="${x0}" y1="${y0}" x2="${x0+140}" y2="${y0-60}" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity="${Math.sin(q*Math.PI)}"/>`}}
+  else if(F==='aurora') for(let i=0;i<22;i++){const x=(rnd(i)*1100+Math.sin(t*.5+i)*40)%1100,y=900+rnd(i+5)*700+Math.cos(t*.7+i)*25,a=.3+.6*Math.abs(Math.sin(t*1.4+i*2));s+=`<circle cx="${x}" cy="${y}" r="3.5" fill="${PAL.key}" opacity="${a.toFixed(2)}" filter="url(#glow)"/>`}
+  return s;}
 window.setFrame=(t)=>{
   const segs=TL.segments, C=cuts();
   let k=0; for(let i=0;i<segs.length;i++) if(t>=C[i]) k=i;
@@ -265,7 +311,29 @@ window.setFrame=(t)=>{
   else if(nextCut!=null && dtN>-TW){a=k;b=k+1;p=(dtN+TW)/(2*TW);type=TR[k%TR.length]}
   if(type){
     const q=eio(p);
-    if(type==='soft'){ // gentle crossfade: the old scene fades out, the new one fades in, with a barely-there settle
+    if(type==='veil'){ // moonlight curtain: the next scene is revealed top→down behind a feathered silver edge
+      const e=lerp(-500,2420,eio(p));
+      html+=sceneSVG(a,t)+`<defs><linearGradient id="vg" gradientUnits="userSpaceOnUse" x1="0" y1="${e-420}" x2="0" y2="${e}"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#000"/></linearGradient><mask id="vm"><rect width="1080" height="1920" fill="url(#vg)"/></mask></defs>`+
+        `<g mask="url(#vm)">${sky(t)}${sceneSVG(b,t)}</g><rect x="0" y="${e-260}" width="1080" height="260" fill="${PAL.hz2}" opacity="${.22*Math.sin(p*Math.PI)}" filter="url(#blur20)"/>`;}
+    else if(type==='sparkle'){ // stardust dissolve: a cloud of tiny stars blooms over the cut
+      const f=p*p*(3-2*p), k2=Math.sin(p*Math.PI);
+      html+=sceneSVG(a,t)+`<g opacity="${f}">${sky(t)}${sceneSVG(b,t)}</g>`;
+      for(let i=0;i<70;i++){const x=rnd(i*3+a)*1080,y=200+rnd(i*7+b)*1500,r=(2+rnd(i)*5)*k2*(.6+.4*Math.sin(t*9+i));html+=star(x,y-p*80*rnd(i+1),r*2.2,i%3?PAL.gold2:PAL.key||PAL.gold,k2*.9)}
+      html+=`<rect width="1080" height="1920" fill="${PAL.hz2}" opacity="${.12*k2}"/>`;}
+    else if(type==='glowfade'){ // warm glow: a soft ember light swells from below and the next scene appears inside it
+      const f=p*p*(3-2*p), k2=Math.sin(p*Math.PI);
+      html+=sceneSVG(a,t)+`<g opacity="${f}">${sky(t)}${sceneSVG(b,t)}</g>`+
+        `<defs><radialGradient id="gwf" cx=".5" cy="${1-.4*p}" r=".9"><stop offset="0" stop-color="${PAL.hz2}" stop-opacity=".9"/><stop offset=".45" stop-color="${PAL.hz}" stop-opacity=".45"/><stop offset="1" stop-color="${PAL.sky0}" stop-opacity="0"/></radialGradient></defs><rect width="1080" height="1920" fill="url(#gwf)" opacity="${.85*k2}"/>`;}
+    else if(type==='defocus'){ // healing: the old scene softly blurs out, the next one comes into focus
+      const f=p*p*(3-2*p), ba=14*f, bb=14*(1-f);
+      html+=`<defs><filter id="dfa" x="-5%" y="-5%" width="110%" height="110%"><feGaussianBlur stdDeviation="${ba.toFixed(1)}"/></filter><filter id="dfb" x="-5%" y="-5%" width="110%" height="110%"><feGaussianBlur stdDeviation="${bb.toFixed(1)}"/></filter></defs>`+
+        `<g filter="url(#dfa)">${sky(t)}${sceneSVG(a,t)}</g><g opacity="${f}" filter="url(#dfb)">${sky(t)}${sceneSVG(b,t)}</g>`;}
+    else if(type==='frostfade'){ // frost: an icy vignette creeps in from the edges, the next scene appears in the clear centre
+      const f=p*p*(3-2*p), k2=Math.sin(p*Math.PI);
+      html+=sceneSVG(a,t)+`<g opacity="${f}">${sky(t)}${sceneSVG(b,t)}</g>`+
+        `<defs><radialGradient id="frg" cx=".5" cy=".5" r=".75"><stop offset=".35" stop-color="#fff" stop-opacity="0"/><stop offset=".8" stop-color="#eaf4ff" stop-opacity=".75"/><stop offset="1" stop-color="#fff" stop-opacity=".95"/></radialGradient></defs><rect width="1080" height="1920" fill="url(#frg)" opacity="${k2}"/>`;
+      for(let i=0;i<24;i++){const an=i/24*Math.PI*2,R=lerp(1300,780,k2);html+=`<path d="M${540+Math.cos(an)*R},${960+Math.sin(an)*R*1.4} l${-Math.cos(an)*60*k2},${-Math.sin(an)*60*k2}" stroke="#fff" stroke-width="3" opacity="${.6*k2}"/>`}}
+    else if(type==='soft'){ // gentle crossfade: the old scene fades out, the new one fades in, with a barely-there settle
       const f=p*p*(3-2*p);
       html+=sceneSVG(a,t)+`<g opacity="${f}" transform="translate(540 960) scale(${1.02-.02*f}) translate(-540 -960)">${sky(t)}${sceneSVG(b,t)}</g>`;}   // old scene stays opaque underneath: no washed-out middle frame
     else if(window.TRX&&TRX[type]) html+=TRX[type](a,b,p,t);
@@ -296,6 +364,7 @@ window.setFrame=(t)=>{
       html+=sceneSVG(a,t)+`<defs><clipPath id="ir"><circle cx="540" cy="560" r="${r}"/></clipPath></defs><g clip-path="url(#ir)">${sceneSVG(b,t)}</g>`+
         `<circle cx="540" cy="560" r="${r}" fill="none" stroke="#f6d49a" stroke-width="${8*(1-p)+1}" opacity="${1-p}" filter="url(#glow)"/>`;}
   } else html+=sceneSVG(k,t);
+  html+=fxLayer(t);
   document.getElementById('stage').innerHTML=html;
   // hook title (first segment): pop + shake, captions hidden underneath
   const H=document.getElementById('hooktxt'), hk=segs[0];
@@ -317,14 +386,14 @@ window.setFrame=(t)=>{
     const idx=days.indexOf(s)+1; Lc.textContent=`${s.glyph||GLYPH[s.id]||''}  ${(s.sub||'').toUpperCase()}  ·  ${String(idx).padStart(days.length>9?2:1,'0')} / ${days.length}`;Lc.style.opacity=eo((u-.4)/.4);}
   else{L.innerHTML='';Lc.textContent='';}
   // captions: word pop, key words bigger + gold
-  const g=groups.find(g=>t>=g.t0-.08&&t<g.t1), cap=document.getElementById('cap');
+  const g=groups.find(g=>t>=g.t0-.08&&t<g.t1), cap=document.getElementById('cap'), KC=PAL.key||'#f6cf7e';
   if(LOOK.caption==='karaoke'){   // whole sentence on screen; words light up as they're spoken, key words turn gold
     cap.innerHTML=k>0&&s.words.length?s.words.map(w=>{const on=cl((t-w.t+.08)/.18),key=KEY.test(w.w.replace(/[^\w']/g,''));
-      return `<span style="opacity:${.38+.62*on};color:${key&&on>.5?'#f6cf7e':'#fff4e6'};${key&&on>.5?'text-shadow:0 0 18px rgba(246,207,126,.7),0 3px 6px rgba(30,12,36,.9)':''}">${w.w}</span>`}).join(' '):'';
+      return `<span style="opacity:${.38+.62*on};color:${key&&on>.5?KC:'#fff4e6'};${key&&on>.5?('text-shadow:0 0 18px '+KC+'aa,0 3px 6px rgba(30,12,36,.9)'):''}">${w.w}</span>`}).join(' '):'';
   } else
   cap.innerHTML=(g&&k>0)?g.words.map(w=>{const on=t>=w.t-.05,act=on&&!g.words.some(v=>v.t>w.t&&t>=v.t-.05),q=eb((t-w.t+.1)/.28),key=KEY.test(w.w.replace(/[^\w']/g,''));
     const sc=.85+.15*q;
-    return `<span style="font-size:${key?1.2:1}em;opacity:${on?1:0};transform:translateY(${(1-q)*14}px) scale(${sc});color:${key?'#f6cf7e':(act?'#ffe7c4':'#fff4e6')};${key?'text-shadow:0 0 22px rgba(246,207,126,.8),0 3px 6px rgba(30,12,36,.9)':''}">${w.w}</span>`}).join(''):'';
+    return `<span style="font-size:${key?1.2:1}em;opacity:${on?1:0};transform:translateY(${(1-q)*14}px) scale(${sc});color:${key?KC:(act?'#ffe7c4':'#fff4e6')};${key?('text-shadow:0 0 22px '+KC+'cc,0 3px 6px rgba(30,12,36,.9)'):''}">${w.w}</span>`}).join(''):'';
   // end card synced to the signature sting
   const e=eo((t-SND.sig_start-.2)/.9);document.getElementById('end').style.opacity=e;
   document.getElementById('pp').style.transform=`scale(${.8+.2*eb((t-SND.sig_start-.2)/.8)})`;

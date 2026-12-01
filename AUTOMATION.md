@@ -11,10 +11,16 @@
    title/glyph/sub), whisper voice `af_nicole:0.7,af_heart:0.3`, speed ~1.1; total ≤ 58 s (check build_voice output; trim text if longer).
    Write a NEW scene library `engine/scenes_<slug>.js` (reuse `woman`, `man`, `person` (cast), `cat`, `PROP.*`, `emblem`-style
    helpers, heart/star; each item gets its own acted mini-scene — no copy-paste scenes from earlier videos).
-   FIRST read BRIEF "EN SON KARARLAR": original 001–006 look, SOFT crossfade transitions (classic = soft), girl + man only,
+   FIRST read BRIEF "EN SON KARARLAR" (2026-12-01 + 2026-11-27): soft transitions only, girl + man as main cast,
    one story per topic (not sign-by-sign lists), script approved by the user first; talk to the user in Turkish only.
-   Keep `"look": {"palette":"rising","set":"mountains","caption":"pop","motion":"classic"}` unless the user asks otherwise;
-   no pro/dreamy/snappy/storybook transitions, no extra cast besides the girl and the man. Each video gets its own
+   STYLE + FORMAT (2026-12-01, overrides the old "keep rising" rule): every Short picks ONE narrative format from
+   `content/anlatim_tarzlari.md` (A–I) and its matching style: `"look": {"style": "<rising|moonlight|cosmic|ember|healing|dawn|frost>"}`.
+   The style sets palette, set, caption font, soft transition, particles AND the sound profile (sound/design.py PROFILES):
+   no two consecutive Shorts share a format or a style (check content/published.json "style"/"format").
+   Sentences follow `content/duygu_kaliplari.md`: hook touches a wound or an identity (never a fact), each item = gift + shadow
+   (or a concrete behaviour), sky facts only as half a sentence, end with one small action or a permission line, then a useful
+   CTA (save / comment-a-keyword / send to a specific person / subscribe). Extra cast (kid, grandpa) only when needed; no second
+   young woman. Each video gets its own
    topic-specific illustrated scenes (see 010/013), and a few sample frames go to the user before the full render.
 5. `./make_video.sh <id> scenes_<slug>.js <cover_t> '<cover lines>'` (on the Windows PC a 50 s video renders in ~25 min:
    run `sound/build_voice.py` + `sound/design.py` first, then `render_batch.ps1` as a detached process, and don't render
