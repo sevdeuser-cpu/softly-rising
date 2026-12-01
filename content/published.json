@@ -241,5 +241,13 @@
   "format": "tarot",
   "title": "Your Life Path Number's Tarot Card",
   "date": "2026-12-01"
+ },
+ {
+  "id": "033_pick_card_december",
+  "pillar": 4,
+  "format": "pick",
+  "version": "v2",
+  "title": "Pick a Card: Your December Message",
+  "date": "2026-12-01"
  }
 ]

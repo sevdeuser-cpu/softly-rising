@@ -3,7 +3,7 @@
 ## Kullanıcının ilk komutları (değişmez gereksinimler)
 - Viral potansiyelli YouTube Shorts'u **sürekli ve otomatik** üreten sistem
 - Merak uyandıran, gerektiğinde bilgi veren içerik
-- **Animasyonlu**, **İngilizce**, **ortalama ~60 sn** (konu gerektirirse daha uzun olabilir, üst sınır 2:50), **altyazılı**
+- **v2 (1 Aralık 2026'dan itibaren, bkz. VIRAL.md): 20–35 sn, loop sonu, end card yok, etkileşimli** · eski kural: **Animasyonlu**, **İngilizce**, **ortalama ~60 sn** (konu gerektirirse daha uzun olabilir, üst sınır 2:50), **altyazılı**
 - Seslendirme: **Google TTS** (Cloud Text-to-Speech) — anahtar gelene kadar geçici yerel TTS (Kokoro)
 - **Ses tasarımı kodla sentezlenecek**: geçişler, tınılar, vurgular, arka plan atmosferi (sample yok)
 - **Profesyonel motion graphics** kalitesi

@@ -1,0 +1,401 @@
+{
+ "duration": 34.096,
+ "segments": [
+  {
+   "id": "hook",
+   "text": "Pick a card. One of these is your December message.",
+   "start": 0.12,
+   "end": 3.685,
+   "words": [
+    {
+     "w": "Pick",
+     "t": 0.12
+    },
+    {
+     "w": "a",
+     "t": 0.444
+    },
+    {
+     "w": "card.",
+     "t": 0.606
+    },
+    {
+     "w": "One",
+     "t": 1.092
+    },
+    {
+     "w": "of",
+     "t": 1.362
+    },
+    {
+     "w": "these",
+     "t": 1.578
+    },
+    {
+     "w": "is",
+     "t": 1.956
+    },
+    {
+     "w": "your",
+     "t": 2.173
+    },
+    {
+     "w": "December",
+     "t": 2.497
+    },
+    {
+     "w": "message.",
+     "t": 3.037
+    }
+   ]
+  },
+  {
+   "id": "wait",
+   "text": "Got it? Don't switch.",
+   "start": 3.905,
+   "end": 5.185,
+   "words": [
+    {
+     "w": "Got",
+     "t": 3.905
+    },
+    {
+     "w": "it?",
+     "t": 4.118
+    },
+    {
+     "w": "Don't",
+     "t": 4.417
+    },
+    {
+     "w": "switch.",
+     "t": 4.715
+    }
+   ]
+  },
+  {
+   "id": "c1",
+   "title": "THE STAR",
+   "num": "XVII",
+   "icon": "star",
+   "text": "Card one. The Star. A wish you stopped saying out loud is still listening. Say it again before the new moon.",
+   "start": 5.405,
+   "end": 13.776,
+   "words": [
+    {
+     "w": "Card",
+     "t": 5.405
+    },
+    {
+     "w": "one.",
+     "t": 5.769
+    },
+    {
+     "w": "The",
+     "t": 6.254
+    },
+    {
+     "w": "Star.",
+     "t": 6.557
+    },
+    {
+     "w": "A",
+     "t": 7.103
+    },
+    {
+     "w": "wish",
+     "t": 7.285
+    },
+    {
+     "w": "you",
+     "t": 7.649
+    },
+    {
+     "w": "stopped",
+     "t": 7.952
+    },
+    {
+     "w": "saying",
+     "t": 8.498
+    },
+    {
+     "w": "out",
+     "t": 8.984
+    },
+    {
+     "w": "loud",
+     "t": 9.287
+    },
+    {
+     "w": "is",
+     "t": 9.651
+    },
+    {
+     "w": "still",
+     "t": 9.893
+    },
+    {
+     "w": "listening.",
+     "t": 10.318
+    },
+    {
+     "w": "Say",
+     "t": 11.167
+    },
+    {
+     "w": "it",
+     "t": 11.471
+    },
+    {
+     "w": "again",
+     "t": 11.713
+    },
+    {
+     "w": "before",
+     "t": 12.138
+    },
+    {
+     "w": "the",
+     "t": 12.623
+    },
+    {
+     "w": "new",
+     "t": 12.926
+    },
+    {
+     "w": "moon.",
+     "t": 13.23
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "title": "THE SUN",
+   "num": "XIX",
+   "icon": "sun",
+   "text": "Card two. The Sun. Someone is talking about you in a room you're not in. And it's all good.",
+   "start": 13.996,
+   "end": 20.397,
+   "words": [
+    {
+     "w": "Card",
+     "t": 13.996
+    },
+    {
+     "w": "two.",
+     "t": 14.319
+    },
+    {
+     "w": "The",
+     "t": 14.749
+    },
+    {
+     "w": "Sun.",
+     "t": 15.018
+    },
+    {
+     "w": "Someone",
+     "t": 15.448
+    },
+    {
+     "w": "is",
+     "t": 15.932
+    },
+    {
+     "w": "talking",
+     "t": 16.148
+    },
+    {
+     "w": "about",
+     "t": 16.632
+    },
+    {
+     "w": "you",
+     "t": 17.008
+    },
+    {
+     "w": "in",
+     "t": 17.277
+    },
+    {
+     "w": "a",
+     "t": 17.492
+    },
+    {
+     "w": "room",
+     "t": 17.654
+    },
+    {
+     "w": "you're",
+     "t": 17.977
+    },
+    {
+     "w": "not",
+     "t": 18.407
+    },
+    {
+     "w": "in.",
+     "t": 18.676
+    },
+    {
+     "w": "And",
+     "t": 19.052
+    },
+    {
+     "w": "it's",
+     "t": 19.321
+    },
+    {
+     "w": "all",
+     "t": 19.644
+    },
+    {
+     "w": "good.",
+     "t": 19.913
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "title": "THE WHEEL",
+   "num": "X",
+   "icon": "wheel",
+   "text": "Card three. The Wheel. Something that felt stuck starts moving before the solstice. Don't push. Just be ready.",
+   "start": 20.617,
+   "end": 29.052,
+   "words": [
+    {
+     "w": "Card",
+     "t": 20.617
+    },
+    {
+     "w": "three.",
+     "t": 20.981
+    },
+    {
+     "w": "The",
+     "t": 21.588
+    },
+    {
+     "w": "Wheel.",
+     "t": 21.892
+    },
+    {
+     "w": "Something",
+     "t": 22.498
+    },
+    {
+     "w": "that",
+     "t": 23.166
+    },
+    {
+     "w": "felt",
+     "t": 23.53
+    },
+    {
+     "w": "stuck",
+     "t": 23.894
+    },
+    {
+     "w": "starts",
+     "t": 24.319
+    },
+    {
+     "w": "moving",
+     "t": 24.804
+    },
+    {
+     "w": "before",
+     "t": 25.29
+    },
+    {
+     "w": "the",
+     "t": 25.775
+    },
+    {
+     "w": "solstice.",
+     "t": 26.079
+    },
+    {
+     "w": "Don't",
+     "t": 26.867
+    },
+    {
+     "w": "push.",
+     "t": 27.292
+    },
+    {
+     "w": "Just",
+     "t": 27.838
+    },
+    {
+     "w": "be",
+     "t": 28.202
+    },
+    {
+     "w": "ready.",
+     "t": 28.445
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "text": "Comment your number, follow for tomorrow's cards, or go back and",
+   "start": 29.272,
+   "end": 33.526,
+   "words": [
+    {
+     "w": "Comment",
+     "t": 29.272
+    },
+    {
+     "w": "your",
+     "t": 29.751
+    },
+    {
+     "w": "number,",
+     "t": 30.07
+    },
+    {
+     "w": "follow",
+     "t": 30.655
+    },
+    {
+     "w": "for",
+     "t": 31.08
+    },
+    {
+     "w": "tomorrow's",
+     "t": 31.346
+    },
+    {
+     "w": "cards,",
+     "t": 31.984
+    },
+    {
+     "w": "or",
+     "t": 32.516
+    },
+    {
+     "w": "go",
+     "t": 32.729
+    },
+    {
+     "w": "back",
+     "t": 32.941
+    },
+    {
+     "w": "and",
+     "t": 33.261
+    }
+   ]
+  }
+ ],
+ "hook": "PICK A CARD",
+ "keys": [],
+ "style": "pick",
+ "format": "pick",
+ "ctatitle": "COMMENT<br>YOUR NUMBER",
+ "kicker": "one of them is your December message",
+ "ending": "loop"
+}

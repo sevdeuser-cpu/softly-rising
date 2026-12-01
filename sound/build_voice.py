@@ -21,9 +21,10 @@ for seg in S["segments"]:
     tl.append({**seg, "start": round(t, 3), "end": round(t + dur, 3),
                "words": [{"w": x, "t": round(float(s), 3)} for x, s in zip(words, starts)]})
     pieces += [a, np.zeros(int(GAP * SR))]; t += dur + GAP
+if S.get("ending") == "loop": TAIL = 0.35   # v2: no end card, the video loops straight back to the hook
 pieces.append(np.zeros(int(TAIL * SR)))
 voice = np.concatenate(pieces)
 sf.write(f"{d}/voice.wav", voice, SR)
-json.dump({"duration": round(len(voice) / SR, 3), "segments": tl, **{k: S[k] for k in ("hook", "keys", "style", "format", "layout", "hookline", "ctatitle", "clock", "datestr", "kicker") if k in S}}, open(f"{d}/timeline.json", "w"), indent=1)
+json.dump({"duration": round(len(voice) / SR, 3), "segments": tl, **{k: S[k] for k in ("hook", "keys", "style", "format", "layout", "hookline", "ctatitle", "clock", "datestr", "kicker", "ending", "kickers") if k in S}}, open(f"{d}/timeline.json", "w"), indent=1)
 print("duration", round(len(voice) / SR, 2))
 for s in tl: print(f'{s["id"]:8s} {s["start"]:6.2f} -> {s["end"]:6.2f}')

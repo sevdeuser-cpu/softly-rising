@@ -1,0 +1,99 @@
+<!doctype html><html><head><meta charset="utf-8">
+<!-- v2 "Pick a Card": interactive, 20–30 s, no end card — the last frame matches the first so the Short loops. -->
+<style>
+@font-face{font-family:"Cinzel";font-weight:600;src:url("../node_modules/@fontsource/cinzel/files/cinzel-latin-600-normal.woff2")}
+@font-face{font-family:"Cormorant";font-weight:500;font-style:italic;src:url("../node_modules/@fontsource/cormorant-garamond/files/cormorant-garamond-latin-500-italic.woff2")}
+@font-face{font-family:"Jost";font-weight:500;src:url("../node_modules/@fontsource/jost/files/jost-latin-500-normal.woff2")}
+@font-face{font-family:"Jost";font-weight:400;src:url("../node_modules/@fontsource/jost/files/jost-latin-400-normal.woff2")}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#2a1633}
+#bg{position:absolute;inset:0;background:linear-gradient(180deg,#1f0f2a 0%,#4a2445 38%,#8c3f5e 70%,#e9786a 100%)}
+canvas{position:absolute;inset:0}
+#stage{position:absolute;inset:0;perspective:2400px}
+.card{position:absolute;width:300px;height:500px;transform-style:preserve-3d}
+.f,.b{position:absolute;inset:0;border-radius:22px;backface-visibility:hidden;overflow:hidden}
+.b{background:#2a1633;border:7px solid #f6d49a;box-shadow:0 24px 60px rgba(10,0,20,.55)}
+.f{transform:rotateY(180deg);background:linear-gradient(180deg,#fbf3e4,#f1e2c8);box-shadow:0 24px 60px rgba(10,0,20,.55)}
+.num{position:absolute;width:110px;height:110px;border-radius:50%;border:4px solid #f6d49a;background:rgba(42,22,51,.75);color:#f6d49a;font:600 64px Cinzel;display:flex;align-items:center;justify-content:center}
+#title{position:absolute;left:0;right:0;top:150px;text-align:center;font:600 118px/1.05 Cinzel;color:#f6d49a;text-shadow:0 0 30px rgba(246,212,154,.45),0 6px 20px rgba(20,8,30,.7)}
+#kick{position:absolute;left:0;right:0;top:300px;text-align:center;font:500 italic 62px Cormorant;color:#fff6ea;text-shadow:0 3px 14px rgba(20,8,30,.7)}
+#count{position:absolute;left:0;right:0;top:700px;text-align:center;font:600 420px Cinzel;color:#fff6ea;text-shadow:0 0 60px rgba(255,199,154,.9)}
+#cap{position:absolute;left:60px;right:60px;top:1390px;text-align:center;font:500 86px/1.2 Jost;color:#fff6ea;text-shadow:0 4px 16px rgba(20,8,30,.85)}
+#cap b{color:#ffc79a;font-weight:500;display:inline-block}
+#sub{position:absolute;left:50%;top:1745px;transform:translateX(-50%);padding:18px 44px 18px 32px;border-radius:60px;background:linear-gradient(180deg,#ff8f7a,#e9617a);color:#fff6ea;font:600 42px Cinzel;letter-spacing:.08em;box-shadow:0 0 40px rgba(255,143,122,.6),0 6px 0 #b8445e;opacity:0;white-space:nowrap}
+#flash{position:absolute;inset:0;background:#fff3dc;opacity:0;pointer-events:none}
+</style></head><body>
+<div id="bg"></div><canvas id="fx" width="1080" height="1920"></canvas>
+<div id="stage"></div>
+<div id="title"></div><div id="kick"></div><div id="count"></div><div id="cap"></div>
+<div id="sub">🔔 FOLLOW</div><div id="flash"></div>
+<script>
+const cl=x=>Math.min(1,Math.max(0,x)), eo=x=>1-Math.pow(1-cl(x),3), eio=x=>{x=cl(x);return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2};
+const eb=x=>{x=cl(x);const c1=1.70158,c3=c1+1;return 1+c3*Math.pow(x-1,3)+c1*Math.pow(x-1,2)};
+const G="#b5823a",P="#5a2346";
+// card art keyed by `icon` (line art inside a 300x500 face, centre 150,215)
+const ART={
+ star:`<path d="M150,95 L166,185 L250,200 L166,215 L150,305 L134,215 L50,200 L134,185Z" fill="${G}"/>${[[70,110],[235,105],[85,280],[225,285]].map(([x,y])=>`<path d="M${x},${y-14} l4,10 l10,4 l-10,4 l-4,10 l-4,-10 l-10,-4 l10,-4Z" fill="${P}"/>`).join('')}<path d="M60,330 q22,-14 45,0 t45,0 t45,0 t45,0" stroke="#4f9fc0" stroke-width="5" fill="none"/>`,
+ sun:`<circle cx="150" cy="205" r="62" fill="#ffd27a" stroke="${G}" stroke-width="5"/>${[...Array(16)].map((_,i)=>`<line x1="${150+Math.cos(i/16*6.283)*75}" y1="${205+Math.sin(i/16*6.283)*75}" x2="${150+Math.cos(i/16*6.283)*(i%2?100:118)}" y2="${205+Math.sin(i/16*6.283)*(i%2?100:118)}" stroke="${G}" stroke-width="5"/>`).join('')}<circle cx="130" cy="195" r="6" fill="${P}"/><circle cx="170" cy="195" r="6" fill="${P}"/><path d="M128,225 Q150,242 172,225" stroke="${P}" stroke-width="5" fill="none"/>`,
+ wheel:`<circle cx="150" cy="205" r="105" fill="none" stroke="${G}" stroke-width="7"/><circle cx="150" cy="205" r="70" fill="none" stroke="${P}" stroke-width="4"/>${[...Array(8)].map((_,i)=>`<line x1="150" y1="205" x2="${150+Math.cos(i*Math.PI/4)*105}" y2="${205+Math.sin(i*Math.PI/4)*105}" stroke="${G}" stroke-width="4"/>`).join('')}${['T','A','R','O'].map((c,i)=>`<text x="${150+Math.cos(i*Math.PI/2-Math.PI/2)*88}" y="${205+Math.sin(i*Math.PI/2-Math.PI/2)*88+10}" text-anchor="middle" font-family="Cinzel" font-size="26" fill="${P}">${c}</text>`).join('')}<circle cx="150" cy="205" r="16" fill="${G}"/>`,
+ moon:`<path d="M175,110 A100,100 0 1 0 175,300 A80,80 0 1 1 175,110Z" fill="#f6d49a" stroke="${G}" stroke-width="5"/><path d="M60,330 L100,280 L140,330 M160,330 L200,280 L240,330" stroke="${P}" stroke-width="5" fill="none"/>`,
+ lovers:`<path d="M150,300 C80,250 70,180 110,165 C130,158 145,170 150,185 C155,170 170,158 190,165 C230,180 220,250 150,300Z" fill="#e9786a" stroke="${G}" stroke-width="5"/>${[...Array(9)].map((_,i)=>`<line x1="${150+Math.cos(Math.PI+i/8*Math.PI)*60}" y1="${125+Math.sin(Math.PI+i/8*Math.PI)*60}" x2="${150+Math.cos(Math.PI+i/8*Math.PI)*84}" y2="${125+Math.sin(Math.PI+i/8*Math.PI)*84}" stroke="${G}" stroke-width="4"/>`).join('')}`,
+ tower:`<rect x="115" y="140" width="70" height="170" fill="none" stroke="${P}" stroke-width="6"/><path d="M105,140 L150,95 L195,140Z" fill="${G}"/><path d="M215,85 L180,160 L205,160 L170,235" stroke="#ffb35a" stroke-width="7" fill="none"/><rect x="138" y="190" width="24" height="34" rx="12" fill="#ffd27a"/>`
+};
+const face=c=>`<svg width="300" height="500" viewBox="0 0 300 500"><rect x="12" y="12" width="276" height="476" rx="14" fill="none" stroke="${G}" stroke-width="4"/>
+  <text x="150" y="62" text-anchor="middle" font-family="Cinzel" font-weight="600" font-size="34" fill="${P}">${c.num}</text>${ART[c.icon]||''}
+  <rect x="30" y="380" width="240" height="64" rx="8" fill="${P}"/><text x="150" y="422" text-anchor="middle" font-family="Cinzel" font-weight="600" font-size="${c.title.length>10?24:30}" fill="#f6d49a">${c.title}</text></svg>`;
+const back=`<svg width="286" height="486" viewBox="0 0 286 486"><rect width="286" height="486" fill="#2a1633"/>${[...Array(6)].map((_,i)=>`<circle cx="143" cy="243" r="${30+i*30}" fill="none" stroke="#f6d49a" stroke-opacity="${.5-i*.06}" stroke-width="2"/>`).join('')}<path d="M143,195 L156,232 L193,243 L156,254 L143,291 L130,254 L93,243 L130,232Z" fill="#f6d49a"/><path d="M143,40 l6,14 l14,6 l-14,6 l-6,14 l-6,-14 l-14,-6 l14,-6Z M143,406 l6,14 l14,6 l-14,6 l-6,14 l-6,-14 l-14,-6 l14,-6Z" fill="#f6d49a" opacity=".7"/></svg>`;
+const card=(x,y,sc,ry,rz,c,glow=0,op=1)=>`<div class="card" style="left:${x-150}px;top:${y-250}px;opacity:${op};transform:rotateY(${ry}deg) rotateZ(${rz}deg) scale(${sc})"><div class="b" style="${glow?`box-shadow:0 0 ${70*glow}px ${12*glow}px rgba(255,210,140,${.8*glow})`:''}">${back}</div><div class="f" style="${glow?`box-shadow:0 0 ${70*glow}px ${12*glow}px rgba(255,210,140,${.8*glow})`:''}">${c?face(c):''}</div></div>`;
+let TL,SND;
+window.init=async()=>{const q=new URLSearchParams(location.search),v='../'+q.get('v')+'/';TL=await (await fetch(v+'timeline.json')).json();SND=await (await fetch(v+'sound_info.json')).json();};
+const ROW=[[205,900],[540,900],[875,900]];
+function fx(t,burst){const c=document.getElementById('fx').getContext('2d');c.clearRect(0,0,1080,1920);
+  c.save();c.translate(540,880);c.rotate(t*.08);for(let i=0;i<18;i++){c.rotate(Math.PI/9);c.fillStyle=`rgba(255,215,160,${.035+.03*burst})`;c.beginPath();c.moveTo(0,0);c.lineTo(-70,-1500);c.lineTo(70,-1500);c.fill();}c.restore();
+  for(let i=0;i<90;i++){const r=Math.abs((Math.sin(i*91.7)*43758.5)%1),r2=Math.abs((Math.sin(i*12.3)*1234.5)%1),x=(r*1080+Math.sin(t*.4+i)*25)%1080,y=1920-((r2*1920+t*(14+r*26))%1920);
+    c.fillStyle=`rgba(255,225,180,${.2+.4*Math.abs(Math.sin(t*1.3+i))})`;c.beginPath();c.arc(x,y,1.2+r2*2.4,0,7);c.fill();}}
+function caption(s,t){ // karaoke chunks of up to 4 words, current word pops in gold
+  if(!s||!s.words)return '';const W=s.words;let k=0;for(let i=0;i<W.length;i++)if(t>=W[i].t-.05)k=i;
+  const c0=Math.floor(k/4)*4, ch=W.slice(c0,c0+4);
+  return ch.map((w,i)=>{const j=c0+i;if(j>k)return `<span style="opacity:0">${w.w} </span>`;const p=eb((t-W[j].t)/.18);
+    return j===k?`<b style="transform:scale(${.7+.3*p})">${w.w}</b> `:`<span>${w.w} </span>`;}).join('');
+}
+window.setFrame=(t)=>{
+  const segs=TL.segments, cards=segs.filter(x=>x.title); let k=0; for(let i=0;i<segs.length;i++) if(t>=segs[i].start-.15) k=i;
+  const s=segs[k], u=t-s.start, D=s.end-s.start, total=TL.duration;
+  let h='', burst=0;
+  const bob=(i)=>Math.sin(t*2.2+i*1.7)*10, tilt=(i)=>(i-1)*4+Math.sin(t*1.7+i)*2;
+  const T=document.getElementById('title'),K=document.getElementById('kick'),N=document.getElementById('count'),C=document.getElementById('cap'),SB=document.getElementById('sub'),F=document.getElementById('flash');
+  N.textContent='';F.style.opacity=0;
+  if(s.id==='hook'||s.id==='wait'){
+    ROW.forEach(([x,y],i)=>{let g=0,sc=1;
+      if(s.id==='hook'){const pick=Math.floor(u*2.2)%3; g=pick===i?.6+.4*Math.sin(u*9):0; sc=1+.04*g;}   // a "finger" hovers over the cards
+      else {g=.35+.35*Math.sin(u*12+i);}
+      h+=card(x,y+bob(i),sc,0,tilt(i),cards[i],g);
+      h+=`<div class="num" style="left:${x-55}px;top:${y+300}px;transform:scale(${1+.08*g})">${i+1}</div>`;});
+    T.innerHTML=TL.hook||'PICK A CARD';T.style.opacity=1;T.style.transform=`scale(${1+.03*Math.sin(t*3)})`;
+    K.innerHTML=s.id==='hook'?(TL.kicker||''):'';K.style.opacity=1;
+    if(s.id==='wait'){const n=3-Math.min(2,Math.floor(u/D*3)), q=(u/D*3)%1; N.textContent=n; N.style.opacity=1-q*.6; N.style.transform=`scale(${1.4-.4*eo(q*3)})`;}
+  } else if(s.title){
+    const i=cards.indexOf(s), [x0,y0]=ROW[i];
+    const mv=eio((u+.15)/.55), fl=eio((u-.15)/.5); burst=cl(1-(u-.4)/1.2)*(u>.35?1:0);
+    // the other two cards drift down and dim
+    ROW.forEach(([x,y],j)=>{if(j===i)return; h+=card(x,y+260+bob(j),.62,0,tilt(j),cards[j],0,.45); h+=`<div class="num" style="left:${x-55}px;top:${y+430}px;transform:scale(.7);opacity:.6">${j+1}</div>`;});
+    h+=card(x0+(540-x0)*mv, y0+(760-y0)*mv, 1+.55*mv+.02*Math.sin(u*2), 180*fl, tilt(i)*(1-mv), s, burst>0?burst:.25);
+    if(u>.3&&u<.55)F.style.opacity=.55*(1-(u-.3)/.25);
+    T.innerHTML=`CARD ${i+1}`;T.style.opacity=eo(u/.3);T.style.transform='scale(.62)';T.style.transformOrigin='50% 0';
+    K.innerHTML='';
+  } else { // cta: cards return to the row, face-down — the final frame equals the first (seamless loop)
+    const back=eio(u/.7);
+    ROW.forEach(([x,y],i)=>{h+=card(x,y+bob(i)+(1-back)*200,.62+.38*back,0,tilt(i),cards[i],0);h+=`<div class="num" style="left:${x-55}px;top:${y+300+(1-back)*120}px">${i+1}</div>`;});
+    const toLoop=cl((t-(total-.9))/.5);   // last moment: title switches back to the hook text
+    T.innerHTML=toLoop>.5?(TL.hook||'PICK A CARD'):(TL.ctatitle||'COMMENT<br>YOUR NUMBER');T.style.opacity=1;T.style.transform=`scale(${1+.03*Math.sin(t*3)})`;T.style.transformOrigin='50% 50%';
+    K.innerHTML=toLoop>.5?(TL.kicker||''):'';
+  }
+  if(s.id!=='hook'&&s.id!=='wait'&&s.id!=='cta'){} else if(s.id==='hook'||s.id==='wait'){T.style.transformOrigin='50% 50%';}
+  fx(t,burst);
+  document.getElementById('stage').innerHTML=h;
+  C.innerHTML=(s.id==='hook'&&u<0)?'':caption(s,t); C.style.top=s.title?'1450px':'1500px';
+  if(s.id==='cta'){const q=eb((u-.4)/.4);SB.style.opacity=cl((u-.4)/.15)*(1-cl((t-(total-.6))/.3));SB.style.transform=`translateX(-50%) scale(${(.5+.5*q)*(1+.05*Math.sin(u*7))})`;} else SB.style.opacity=0;
+};
+</script></body></html>

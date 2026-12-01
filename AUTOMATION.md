@@ -1,6 +1,8 @@
 # Daily run — 2 Shorts per day (instructions for the scheduled task)
 
 1. `cd /home/user/softly-rising` (clone `sevdeuser-cpu/softly-rising` there if missing); `git pull`; run `./setup.sh` if `models/` or `node_modules/` is missing.
+1b. **Read `VIRAL.md` FIRST — the v2 rules override older length/ending rules below** (20–35 s, loop ending, no end card,
+   interactivity, ≤3 s CTA). At least one of the two daily videos is a v2 interactive format (e.g. Pick a Card).
 2. Read `BRIEF.md` (all decisions are final unless the user changed them in chat) and `content/published.json`.
 2b. Read `FORMATS.md` and follow the FIXED ROTATION: the two daily videos take the next two formats after the last
    `format` in content/published.json. The narrator voice NEVER changes.

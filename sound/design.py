@@ -296,6 +296,17 @@ def build_styled(d, tl, voice, style):
             else:
                 fx = place(fx, ink_drop(.8), s_["start"])
                 fx = place(fx, pen_scratch(1.6, 1.0), s_["start"] + .15)
+    elif style == "pick":    # pick-a-card: drone + heartbeat ticks on the countdown, flip + hit on reveals
+        music += drone(total)[:n] * .45 + chord_bed(tl, total)[:n] * .06
+        fx = place(fx, impact() * .55, 0.02)
+        for s in segs[1:]:
+            if s["id"] == "wait":
+                for j in range(3): fx = place(fx, kick(.9), s["start"] + j * (s["end"] - s["start"]) / 3); fx = place(fx, tick(.9), s["start"] + j * (s["end"] - s["start"]) / 3)
+            elif s.get("title"):
+                fx = place(fx, whoosh(.5) * .6, max(0, s["start"] - .35)); fx = place(fx, card_flip(.9), s["start"] + .05)
+                fx = place(fx, sub_bloom(note("D1"), 1.0, amp=.4), s["start"] + .3)
+                fx = place(fx, sparkle_cloud(.9, density=16, fmin=2500, fmax=6000, seed=int(s["start"] * 10)) * .5, s["start"] + .3)
+            else: fx = place(fx, whoosh(.5) * .6, max(0, s["start"] - .35))
     else:  # mystic
         music += drone(total)[:n] * .5
         music += sparkle_cloud(total, start=.5, density=1.5, fmin=1500, fmax=3500, seed=31)[:n] * .4
@@ -305,10 +316,13 @@ def build_styled(d, tl, voice, style):
             if s.get("title"):
                 fx = place(fx, fm_bell(note(["D4", "F4", "A4", "C5"][i % 4]), 3, ratio=1.4, index=1.0, decay=2.4) * .2, s["start"] + .55)
     sig_start = segs[-1]["end"] + .25
-    sig = signature(total=max(2.5, total - sig_start))
-    fade = np.ones(n); i0 = int(sig_start * SR)
-    if n > i0: fade[i0:] = np.linspace(1, .15, n - i0)
-    music *= fade[:, None]; fx = place(fx, sig * .55, sig_start)
+    if tl.get("ending") == "loop":   # v2 loop: no sting, no end card; bed keeps running so the loop is seamless
+        sig_start = total + 99
+    else:
+        sig = signature(total=max(2.5, total - sig_start))
+        fade = np.ones(n); i0 = int(sig_start * SR)
+        if n > i0: fade[i0:] = np.linspace(1, .15, n - i0)
+        music *= fade[:, None]; fx = place(fx, sig * .55, sig_start)
     music = reverb(music, wet=.18 if style == "beat" else .4, dur=2.2 if style == "beat" else 4)[:n]
     fx = reverb(fx, wet=.2, dur=2.5)[:n]
     env = voice_envelope(voice, total)
