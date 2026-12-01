@@ -1,0 +1,713 @@
+{
+ "duration": 67.954,
+ "segments": [
+  {
+   "id": "hook",
+   "text": "Three zodiac signs are getting a real fresh start this December. And the sky already sent them a message.",
+   "start": 0.12,
+   "end": 8.299,
+   "words": [
+    {
+     "w": "Three",
+     "t": 0.12
+    },
+    {
+     "w": "zodiac",
+     "t": 0.564
+    },
+    {
+     "w": "signs",
+     "t": 1.071
+    },
+    {
+     "w": "are",
+     "t": 1.515
+    },
+    {
+     "w": "getting",
+     "t": 1.832
+    },
+    {
+     "w": "a",
+     "t": 2.403
+    },
+    {
+     "w": "real",
+     "t": 2.593
+    },
+    {
+     "w": "fresh",
+     "t": 2.973
+    },
+    {
+     "w": "start",
+     "t": 3.417
+    },
+    {
+     "w": "this",
+     "t": 3.861
+    },
+    {
+     "w": "December.",
+     "t": 4.241
+    },
+    {
+     "w": "And",
+     "t": 5.066
+    },
+    {
+     "w": "the",
+     "t": 5.383
+    },
+    {
+     "w": "sky",
+     "t": 5.7
+    },
+    {
+     "w": "already",
+     "t": 6.017
+    },
+    {
+     "w": "sent",
+     "t": 6.587
+    },
+    {
+     "w": "them",
+     "t": 6.968
+    },
+    {
+     "w": "a",
+     "t": 7.348
+    },
+    {
+     "w": "message.",
+     "t": 7.538
+    }
+   ]
+  },
+  {
+   "id": "scorpio",
+   "sign": "scorpio",
+   "from": "Venus",
+   "av": "\u2640",
+   "col": "#c4577f",
+   "time": "Dec 4",
+   "msgs": [
+    "moving into your sign tomorrow \ud83d\udc97",
+    "> wait. you? with me?",
+    "all month. let them love you softly \u2728"
+   ],
+   "react": "\ud83e\udd7a",
+   "text": "Scorpio. On December fourth, Venus, the planet of love, moves into your sign and stays for the rest of the month. You've protected your heart for so long. This is your fresh start at being soft, and letting people in.",
+   "event": [
+    "DEC 4",
+    "Venus enters Scorpio \u00b7 all month"
+   ],
+   "start": 8.519,
+   "end": 24.771,
+   "words": [
+    {
+     "w": "Scorpio.",
+     "t": 8.519
+    },
+    {
+     "w": "On",
+     "t": 9.231
+    },
+    {
+     "w": "December",
+     "t": 9.468
+    },
+    {
+     "w": "fourth,",
+     "t": 10.061
+    },
+    {
+     "w": "Venus,",
+     "t": 10.714
+    },
+    {
+     "w": "the",
+     "t": 11.307
+    },
+    {
+     "w": "planet",
+     "t": 11.604
+    },
+    {
+     "w": "of",
+     "t": 12.078
+    },
+    {
+     "w": "love,",
+     "t": 12.315
+    },
+    {
+     "w": "moves",
+     "t": 12.849
+    },
+    {
+     "w": "into",
+     "t": 13.264
+    },
+    {
+     "w": "your",
+     "t": 13.62
+    },
+    {
+     "w": "sign",
+     "t": 13.976
+    },
+    {
+     "w": "and",
+     "t": 14.332
+    },
+    {
+     "w": "stays",
+     "t": 14.628
+    },
+    {
+     "w": "for",
+     "t": 15.044
+    },
+    {
+     "w": "the",
+     "t": 15.34
+    },
+    {
+     "w": "rest",
+     "t": 15.637
+    },
+    {
+     "w": "of",
+     "t": 15.993
+    },
+    {
+     "w": "the",
+     "t": 16.23
+    },
+    {
+     "w": "month.",
+     "t": 16.526
+    },
+    {
+     "w": "You've",
+     "t": 17.119
+    },
+    {
+     "w": "protected",
+     "t": 17.594
+    },
+    {
+     "w": "your",
+     "t": 18.246
+    },
+    {
+     "w": "heart",
+     "t": 18.602
+    },
+    {
+     "w": "for",
+     "t": 19.017
+    },
+    {
+     "w": "so",
+     "t": 19.314
+    },
+    {
+     "w": "long.",
+     "t": 19.551
+    },
+    {
+     "w": "This",
+     "t": 20.085
+    },
+    {
+     "w": "is",
+     "t": 20.441
+    },
+    {
+     "w": "your",
+     "t": 20.678
+    },
+    {
+     "w": "fresh",
+     "t": 21.034
+    },
+    {
+     "w": "start",
+     "t": 21.449
+    },
+    {
+     "w": "at",
+     "t": 21.864
+    },
+    {
+     "w": "being",
+     "t": 22.102
+    },
+    {
+     "w": "soft,",
+     "t": 22.517
+    },
+    {
+     "w": "and",
+     "t": 23.051
+    },
+    {
+     "w": "letting",
+     "t": 23.347
+    },
+    {
+     "w": "people",
+     "t": 23.881
+    },
+    {
+     "w": "in.",
+     "t": 24.355
+    }
+   ]
+  },
+  {
+   "id": "sagittarius",
+   "sign": "sagittarius",
+   "from": "New Moon",
+   "av": "\ud83c\udf11",
+   "col": "#4a2445",
+   "time": "Dec 9",
+   "msgs": [
+    "i'm rising in your sign tonight \ud83c\udf11",
+    "> is that... good?",
+    "it's your clean slate. write the plan \ud83c\udf31"
+   ],
+   "react": "\u203c\ufe0f",
+   "text": "Sagittarius. On December ninth, the New Moon rises in your own sign. It's the one new moon each year that belongs to you. Write down what you want to begin, and take the first small step that same week.",
+   "event": [
+    "DEC 9",
+    "New Moon in Sagittarius"
+   ],
+   "start": 24.991,
+   "end": 40.278,
+   "words": [
+    {
+     "w": "Sagittarius.",
+     "t": 24.991
+    },
+    {
+     "w": "On",
+     "t": 25.954
+    },
+    {
+     "w": "December",
+     "t": 26.194
+    },
+    {
+     "w": "ninth,",
+     "t": 26.796
+    },
+    {
+     "w": "the",
+     "t": 27.398
+    },
+    {
+     "w": "New",
+     "t": 27.699
+    },
+    {
+     "w": "Moon",
+     "t": 28.0
+    },
+    {
+     "w": "rises",
+     "t": 28.361
+    },
+    {
+     "w": "in",
+     "t": 28.782
+    },
+    {
+     "w": "your",
+     "t": 29.023
+    },
+    {
+     "w": "own",
+     "t": 29.384
+    },
+    {
+     "w": "sign.",
+     "t": 29.685
+    },
+    {
+     "w": "It's",
+     "t": 30.227
+    },
+    {
+     "w": "the",
+     "t": 30.588
+    },
+    {
+     "w": "one",
+     "t": 30.889
+    },
+    {
+     "w": "new",
+     "t": 31.19
+    },
+    {
+     "w": "moon",
+     "t": 31.491
+    },
+    {
+     "w": "each",
+     "t": 31.852
+    },
+    {
+     "w": "year",
+     "t": 32.213
+    },
+    {
+     "w": "that",
+     "t": 32.574
+    },
+    {
+     "w": "belongs",
+     "t": 32.935
+    },
+    {
+     "w": "to",
+     "t": 33.477
+    },
+    {
+     "w": "you.",
+     "t": 33.718
+    },
+    {
+     "w": "Write",
+     "t": 34.199
+    },
+    {
+     "w": "down",
+     "t": 34.62
+    },
+    {
+     "w": "what",
+     "t": 34.981
+    },
+    {
+     "w": "you",
+     "t": 35.343
+    },
+    {
+     "w": "want",
+     "t": 35.643
+    },
+    {
+     "w": "to",
+     "t": 36.005
+    },
+    {
+     "w": "begin,",
+     "t": 36.245
+    },
+    {
+     "w": "and",
+     "t": 36.847
+    },
+    {
+     "w": "take",
+     "t": 37.148
+    },
+    {
+     "w": "the",
+     "t": 37.509
+    },
+    {
+     "w": "first",
+     "t": 37.81
+    },
+    {
+     "w": "small",
+     "t": 38.232
+    },
+    {
+     "w": "step",
+     "t": 38.653
+    },
+    {
+     "w": "that",
+     "t": 39.014
+    },
+    {
+     "w": "same",
+     "t": 39.375
+    },
+    {
+     "w": "week.",
+     "t": 39.736
+    }
+   ]
+  },
+  {
+   "id": "capricorn",
+   "sign": "capricorn",
+   "from": "The Sun",
+   "av": "\u2600\ufe0f",
+   "col": "#e9a04a",
+   "time": "Dec 21",
+   "msgs": [
+    "it's your season now \u2600\ufe0f",
+    "> already?",
+    "longest night is over. the light grows for you"
+   ],
+   "react": "\u2764\ufe0f",
+   "text": "Capricorn. On December twenty-first, the solstice, the Sun enters your sign. Your season begins on the longest night of the year, and from then on, the light grows every day. Your new year starts early.",
+   "event": [
+    "DEC 21",
+    "Solstice \u00b7 Sun enters Capricorn"
+   ],
+   "start": 40.498,
+   "end": 56.237,
+   "words": [
+    {
+     "w": "Capricorn.",
+     "t": 40.498
+    },
+    {
+     "w": "On",
+     "t": 41.369
+    },
+    {
+     "w": "December",
+     "t": 41.618
+    },
+    {
+     "w": "twenty-first,",
+     "t": 42.24
+    },
+    {
+     "w": "the",
+     "t": 43.235
+    },
+    {
+     "w": "solstice,",
+     "t": 43.546
+    },
+    {
+     "w": "the",
+     "t": 44.355
+    },
+    {
+     "w": "Sun",
+     "t": 44.666
+    },
+    {
+     "w": "enters",
+     "t": 44.977
+    },
+    {
+     "w": "your",
+     "t": 45.475
+    },
+    {
+     "w": "sign.",
+     "t": 45.848
+    },
+    {
+     "w": "Your",
+     "t": 46.408
+    },
+    {
+     "w": "season",
+     "t": 46.781
+    },
+    {
+     "w": "begins",
+     "t": 47.279
+    },
+    {
+     "w": "on",
+     "t": 47.776
+    },
+    {
+     "w": "the",
+     "t": 48.025
+    },
+    {
+     "w": "longest",
+     "t": 48.336
+    },
+    {
+     "w": "night",
+     "t": 48.896
+    },
+    {
+     "w": "of",
+     "t": 49.332
+    },
+    {
+     "w": "the",
+     "t": 49.581
+    },
+    {
+     "w": "year,",
+     "t": 49.892
+    },
+    {
+     "w": "and",
+     "t": 50.452
+    },
+    {
+     "w": "from",
+     "t": 50.763
+    },
+    {
+     "w": "then",
+     "t": 51.136
+    },
+    {
+     "w": "on,",
+     "t": 51.509
+    },
+    {
+     "w": "the",
+     "t": 51.945
+    },
+    {
+     "w": "light",
+     "t": 52.256
+    },
+    {
+     "w": "grows",
+     "t": 52.691
+    },
+    {
+     "w": "every",
+     "t": 53.127
+    },
+    {
+     "w": "day.",
+     "t": 53.562
+    },
+    {
+     "w": "Your",
+     "t": 54.06
+    },
+    {
+     "w": "new",
+     "t": 54.433
+    },
+    {
+     "w": "year",
+     "t": 54.744
+    },
+    {
+     "w": "starts",
+     "t": 55.117
+    },
+    {
+     "w": "early.",
+     "t": 55.615
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "text": "Which sign are you? Comment your fresh start, send this to someone who needs one, and subscribe for your daily sky.",
+   "start": 56.457,
+   "end": 64.334,
+   "words": [
+    {
+     "w": "Which",
+     "t": 56.457
+    },
+    {
+     "w": "sign",
+     "t": 56.837
+    },
+    {
+     "w": "are",
+     "t": 57.163
+    },
+    {
+     "w": "you?",
+     "t": 57.435
+    },
+    {
+     "w": "Comment",
+     "t": 57.87
+    },
+    {
+     "w": "your",
+     "t": 58.359
+    },
+    {
+     "w": "fresh",
+     "t": 58.684
+    },
+    {
+     "w": "start,",
+     "t": 59.065
+    },
+    {
+     "w": "send",
+     "t": 59.608
+    },
+    {
+     "w": "this",
+     "t": 59.934
+    },
+    {
+     "w": "to",
+     "t": 60.26
+    },
+    {
+     "w": "someone",
+     "t": 60.477
+    },
+    {
+     "w": "who",
+     "t": 60.966
+    },
+    {
+     "w": "needs",
+     "t": 61.238
+    },
+    {
+     "w": "one,",
+     "t": 61.618
+    },
+    {
+     "w": "and",
+     "t": 62.053
+    },
+    {
+     "w": "subscribe",
+     "t": 62.324
+    },
+    {
+     "w": "for",
+     "t": 62.922
+    },
+    {
+     "w": "your",
+     "t": 63.193
+    },
+    {
+     "w": "daily",
+     "t": 63.519
+    },
+    {
+     "w": "sky.",
+     "t": 63.9
+    }
+   ]
+  }
+ ],
+ "hook": "3 SIGNS GETTING<br>A FRESH START \ud83c\udf31",
+ "keys": [],
+ "style": "beat",
+ "format": "chat",
+ "clock": "12:00",
+ "datestr": "Tuesday, December 1",
+ "kicker": "which sign are you? \ud83c\udf31"
+}

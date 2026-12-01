@@ -256,12 +256,21 @@ def build_styled(d, tl, voice, style):
     music = np.zeros((n, 2)); fx = np.zeros((n, 2))
     if style == "beat":
         music += beat_bed(total)[:n] * .55
-        for k in range(12): fx = place(fx, ping(1320 if k % 2 else 1568, .18), .35 + k * .16)
+        nits = max(1, sum(1 for s in segs if s.get("sign")))
+        for k in range(nits): fx = place(fx, ping(1320 if k % 2 else 1568, .18), .35 + k * .16)
         for s in segs[1:]:
             fx = place(fx, whoosh(.35) * .6, max(0, s["start"] - .32))
             if s.get("msg"):
                 for j in range(6): fx = place(fx, tick(.9), s["start"] + .02 + j * .06)
                 fx = place(fx, pop(.5), s["start"] + .45)
+            if s.get("msgs"):   # multi-message chat: same timing as format_chat.html chatMulti()
+                D = s["end"] - s["start"]; m = len(s["msgs"])
+                for i, msg in enumerate(s["msgs"]):
+                    t0 = s["start"] + .2 + i * (D - 1.4) / m
+                    if msg.startswith("> "): fx = place(fx, pop(.45) * .8, t0); fx = place(fx, whoosh(.2) * .3, t0)
+                    else:
+                        for j in range(6): fx = place(fx, tick(.9), t0 + .02 + j * .07)
+                        fx = place(fx, pop(.5), t0 + .5)
     elif style == "pulse":   # countdown: ticking clock, drum roll into a big hit on every reveal
         bt = .5; t0 = .0
         while t0 < total - .5:

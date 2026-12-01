@@ -16,7 +16,8 @@
 
 ## Pillar 2 — Birth day / weekday / numerology (25%)
 - ~~Your birth number 1–9 and the gift it carries~~ (done: 003)
-- Your life path number in 60 seconds (how to calculate + meaning)
+- ~~Your life path number in 60 seconds (how to calculate + meaning)~~ (done: 032, as life path → tarot card)
+- Master numbers 11, 22, 33 (part two promised in 032)
 - ~~Angel numbers 111–999: what each one is telling you~~ (done: 006)
 - ~~The month you were born and its birthstone's quiet meaning~~ (done: 011)
 - Born at night vs. born in the morning: your rising energy

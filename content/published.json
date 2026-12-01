@@ -25,7 +25,7 @@
   "pillar": 3,
   "title": "The Cold Moon in Cancer: What It Asks of Your Element",
   "date": "2026-11-26",
-  "event": "2026-12-24T01:28Z full moon Cancer 2\u00b0",
+  "event": "2026-12-24T01:28Z full moon Cancer 2°",
   "format": "storybook"
  },
  {
@@ -38,7 +38,7 @@
  {
   "id": "006_angel_numbers",
   "pillar": 2,
-  "title": "Angel Numbers 111\u2013999: What They're Trying to Tell You",
+  "title": "Angel Numbers 111–999: What They're Trying to Tell You",
   "date": "2026-11-27",
   "format": "storybook"
  },
@@ -226,5 +226,20 @@
   "title": "What Your Aura Color Says (and What It Hides)",
   "date": "2026-11-30",
   "adapted_from": "user-supplied reel (concept only)"
+ },
+ {
+  "id": "031_3signs_fresh_start",
+  "pillar": 1,
+  "format": "chat",
+  "plan": "december-3signs-3",
+  "title": "3 Signs Getting a Fresh Start This December",
+  "date": "2026-12-01"
+ },
+ {
+  "id": "032_life_path_tarot",
+  "pillar": 2,
+  "format": "tarot",
+  "title": "Your Life Path Number's Tarot Card",
+  "date": "2026-12-01"
  }
 ]

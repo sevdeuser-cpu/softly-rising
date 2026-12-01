@@ -28,3 +28,9 @@ Calendar `layout:"split"` (use when narration is long): small full calendar on t
 below with the spoken sentence highlighted word by word (karaoke); cards slide between signs.
 Script fields: Gold Ink items: `title` (SIGN), `sign`, `date`, `line`. Countdown items: `title`, `sign`, `rank` (3,2,1 in that order), `line`.
 Covers for format engines = a strong frame of the video (make_video.sh does this when the engine is a .html).
+
+Optional fields (added for 031/032):
+- Chat: `hook` (title HTML), `clock`, `datestr`, `kicker` (CTA question). Items may use `from`, `av` (avatar glyph), `col`,
+  `time`, `msgs` (list; "> " prefix = outgoing reply), `react`, `event` ([big date, line] → "SKY INVITE" card).
+- Tarot: `hook`, `hookline` (lines typed under the fan, e.g. a calculation), `ctatitle`. Items may use `icon` (key in ICON,
+  e.g. n1–n9 life-path cards), `glyph` (corner text instead of zodiac glyph), `label` (top label instead of sign name).

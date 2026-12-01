@@ -53,13 +53,23 @@ const ICON={
  sagittarius:`<path d="M190,330 L250,330 L240,420 L200,420Z M310,330 L370,330 L360,420 L320,420Z" fill="none" stroke="${G}" stroke-width="8"/><path d="M250,350 Q280,380 310,400" stroke="#4f9fc0" stroke-width="10" fill="none"/><path d="M280,470 L280,540 M240,540 L320,540" stroke="${P}" stroke-width="7"/>`,
  capricorn:`<path d="M200,300 Q180,360 220,380 Q260,400 240,440 Q220,480 260,500" stroke="${P}" stroke-width="8" fill="none"/><path d="M360,300 Q380,360 340,380 Q300,400 320,440 Q340,480 300,500" stroke="${P}" stroke-width="8" fill="none" stroke-dasharray="14 12"/><circle cx="280" cy="250" r="36" fill="none" stroke="${G}" stroke-width="8"/><path d="M262,250 l12,12 l24,-24" stroke="${G}" stroke-width="6" fill="none"/>`,
  aquarius:`<path d="M280,210 L305,350 L440,380 L305,410 L280,550 L255,410 L120,380 L255,350Z" fill="none" stroke="${G}" stroke-width="8"/><path d="M140,520 q35,-20 70,0 t70,0 t70,0 t70,0" stroke="#4f9fc0" stroke-width="7" fill="none"/>`,
- pisces:`<path d="M330,250 A90,90 0 1 0 330,430 A70,70 0 1 1 330,250Z" fill="none" stroke="${G}" stroke-width="8"/><rect x="140" y="420" width="50" height="120" fill="none" stroke="${P}" stroke-width="7"/><rect x="370" y="420" width="50" height="120" fill="none" stroke="${P}" stroke-width="7"/><path d="M280,540 Q240,500 280,470 Q320,440 280,410" stroke="#4f9fc0" stroke-width="6" fill="none"/>`
+ pisces:`<path d="M330,250 A90,90 0 1 0 330,430 A70,70 0 1 1 330,250Z" fill="none" stroke="${G}" stroke-width="8"/><rect x="140" y="420" width="50" height="120" fill="none" stroke="${P}" stroke-width="7"/><rect x="370" y="420" width="50" height="120" fill="none" stroke="${P}" stroke-width="7"/><path d="M280,540 Q240,500 280,470 Q320,440 280,410" stroke="#4f9fc0" stroke-width="6" fill="none"/>`,
+ // life-path number cards (fresh line art)
+ n1:`<path d="M230,260 C200,230 200,200 230,200 C260,200 300,260 330,260 C360,260 360,230 330,200 C300,200 260,260 230,260Z" fill="none" stroke="${G}" stroke-width="7" transform="translate(0,-10)"/><line x1="280" y1="290" x2="280" y2="520" stroke="${P}" stroke-width="10" stroke-linecap="round"/><path d="M280,300 l10,-28 l10,28 l-20,-18 h20Z" fill="${G}" transform="translate(-10,-12)"/><line x1="150" y1="540" x2="410" y2="540" stroke="${G}" stroke-width="8"/>${[0,1,2,3].map(i=>`<circle cx="${180+i*66}" cy="${515}" r="12" fill="none" stroke="${G}" stroke-width="5"/>`).join('')}`,
+ n2:`<rect x="150" y="250" width="44" height="300" fill="${P}"/><rect x="366" y="250" width="44" height="300" fill="none" stroke="${P}" stroke-width="7"/><text x="172" y="300" text-anchor="middle" font-family="Cinzel" font-size="30" fill="#f6e3c6">B</text><text x="388" y="300" text-anchor="middle" font-family="Cinzel" font-size="30" fill="${P}">J</text><path d="M300,300 A60,60 0 1 0 300,410 A46,46 0 1 1 300,300Z" fill="${G}"/><rect x="235" y="450" width="90" height="60" rx="10" fill="none" stroke="${G}" stroke-width="6"/><line x1="250" y1="470" x2="310" y2="470" stroke="${G}" stroke-width="4"/><line x1="250" y1="488" x2="300" y2="488" stroke="${G}" stroke-width="4"/>`,
+ n3:`<circle cx="280" cy="300" r="56" fill="none" stroke="${G}" stroke-width="8"/><path d="M280,356 V440 M245,405 H315" stroke="${G}" stroke-width="8"/>${[-1,1].map(d=>`<path d="M${280+d*130},560 Q${280+d*120},430 ${280+d*100},320" stroke="${P}" stroke-width="6" fill="none"/>${[0,1,2,3].map(i=>`<ellipse cx="${280+d*(118-i*5)}" cy="${470-i*42}" rx="9" ry="20" transform="rotate(${d*-20} ${280+d*(118-i*5)} ${470-i*42})" fill="${G}"/>`).join('')}`).join('')}<path d="M200,540 Q280,500 360,540" stroke="${G}" stroke-width="6" fill="none"/>`,
+ n4:`<path d="M200,300 L230,250 L255,290 L280,235 L305,290 L330,250 L360,300Z" fill="${G}"/><rect x="200" y="320" width="160" height="200" fill="none" stroke="${P}" stroke-width="8"/>${[0,1,2,3].map(i=>`<line x1="200" y1="${370+i*50}" x2="360" y2="${370+i*50}" stroke="${P}" stroke-width="4"/>`).join('')}${[0,1,2,3].map(i=>`<line x1="${i%2?240:280+(i?40:-40)}" y1="${320+i*50}" x2="${i%2?240:280+(i?40:-40)}" y2="${370+i*50}" stroke="${P}" stroke-width="4"/>`).join('')}`,
+ n5:`<g transform="rotate(-35 280 400)"><circle cx="280" cy="270" r="38" fill="none" stroke="${G}" stroke-width="8"/><line x1="280" y1="308" x2="280" y2="540" stroke="${G}" stroke-width="9"/><path d="M280,500 h34 M280,525 h24" stroke="${G}" stroke-width="8"/></g><g transform="rotate(35 280 400)"><circle cx="280" cy="270" r="38" fill="none" stroke="${P}" stroke-width="8"/><line x1="280" y1="308" x2="280" y2="540" stroke="${P}" stroke-width="9"/><path d="M280,500 h-34 M280,525 h-24" stroke="${P}" stroke-width="8"/></g>`,
+ n6:`${[...Array(10)].map((_,i)=>`<line x1="${280+Math.cos(Math.PI+i/9*Math.PI)*70}" y1="${290+Math.sin(Math.PI+i/9*Math.PI)*70}" x2="${280+Math.cos(Math.PI+i/9*Math.PI)*100}" y2="${290+Math.sin(Math.PI+i/9*Math.PI)*100}" stroke="${G}" stroke-width="5"/>`).join('')}<path d="M220,290 A60,60 0 0 1 340,290" fill="${G}" opacity=".5"/><path d="M240,420 C200,380 200,340 235,340 C255,340 265,360 265,370 C265,360 275,340 295,340 C330,340 330,380 290,420 L265,450Z" fill="none" stroke="${P}" stroke-width="7" transform="translate(-30,40)"/><path d="M240,420 C200,380 200,340 235,340 C255,340 265,360 265,370 C265,360 275,340 295,340 C330,340 330,380 290,420 L265,450Z" fill="none" stroke="#c4577f" stroke-width="7" transform="translate(30,40)"/>`,
+ n7:`<path d="M280,230 L280,420" stroke="${G}" stroke-width="10"/><path d="M250,265 L280,225 L310,265" fill="none" stroke="${G}" stroke-width="10" stroke-linejoin="round"/><circle cx="215" cy="480" r="48" fill="${P}"/><circle cx="345" cy="480" r="48" fill="none" stroke="${P}" stroke-width="8"/><path d="M160,420 H400" stroke="${G}" stroke-width="6"/>${[0,1,2,3,4].map(i=>`<path d="M${200+i*40},330 l6,-16 l6,16 l-12,-10 h12Z" fill="${G}" transform="translate(-6,0)" opacity="${i==2?0:1}"/>`).join('')}`,
+ n8:`<path d="M230,250 C205,225 205,205 230,205 C255,205 305,250 330,250 C355,250 355,225 330,205 C305,205 255,250 230,250Z" fill="none" stroke="${G}" stroke-width="7" transform="translate(0,-10)"/>${[...Array(12)].map((_,i)=>`<circle cx="${280+Math.cos(i/12*6.283)*90}" cy="${420+Math.sin(i/12*6.283)*90}" r="34" fill="${G}" opacity=".55"/>`).join('')}<circle cx="280" cy="420" r="78" fill="#f6e3c6" stroke="${P}" stroke-width="6"/><circle cx="252" cy="405" r="7" fill="${P}"/><circle cx="308" cy="405" r="7" fill="${P}"/><path d="M268,440 L280,452 L292,440 M280,452 Q270,470 258,465 M280,452 Q290,470 302,465" stroke="${P}" stroke-width="5" fill="none"/>`,
+ n9:`<line x1="380" y1="230" x2="380" y2="560" stroke="${P}" stroke-width="9" stroke-linecap="round"/><path d="M230,300 h100" stroke="${G}" stroke-width="6"/><path d="M280,260 V300" stroke="${G}" stroke-width="6"/><path d="M240,300 L320,300 L310,440 L250,440Z" fill="#ffd27a" opacity=".55" stroke="${G}" stroke-width="7"/><path d="M280,330 L292,355 L318,358 L298,375 L304,402 L280,388 L256,402 L262,375 L242,358 L268,355Z" fill="${G}"/><path d="M245,440 L240,470 L320,470 L315,440" stroke="${G}" stroke-width="7" fill="none"/>${[0,1,2,3,4,5,6,7].map(i=>`<line x1="${280+Math.cos(i*Math.PI/4)*110}" y1="${370+Math.sin(i*Math.PI/4)*110}" x2="${280+Math.cos(i*Math.PI/4)*140}" y2="${370+Math.sin(i*Math.PI/4)*140}" stroke="#ffd27a" stroke-width="5" opacity=".8"/>`).join('')}`
 };
 function faceSVG(s){
   return `<svg width="560" height="900" viewBox="0 0 560 900"><rect x="22" y="22" width="516" height="856" rx="18" fill="none" stroke="${G}" stroke-width="5"/><rect x="38" y="38" width="484" height="824" rx="12" fill="none" stroke="${G}" stroke-width="2"/>
    <text x="280" y="120" text-anchor="middle" font-family="Cinzel" font-weight="600" font-size="54" fill="${P}">${s.num}</text>
-   <circle cx="280" cy="400" r="200" fill="#f6e3c6" stroke="${G}" stroke-width="3"/>${ICON[s.sign]}
-   <text x="80" y="820" text-anchor="middle" font-family="DejaVu Sans" font-size="40" fill="${G}">${ZG[s.sign]}</text><text x="480" y="820" text-anchor="middle" font-family="DejaVu Sans" font-size="40" fill="${G}">${ZG[s.sign]}</text>
+   <circle cx="280" cy="400" r="200" fill="#f6e3c6" stroke="${G}" stroke-width="3"/>${ICON[s.icon||s.sign]}
+   <text x="80" y="820" text-anchor="middle" font-family="${s.glyph?'Cinzel':'DejaVu Sans'}" font-size="40" fill="${G}">${s.glyph||ZG[s.sign]}</text><text x="480" y="820" text-anchor="middle" font-family="${s.glyph?'Cinzel':'DejaVu Sans'}" font-size="40" fill="${G}">${s.glyph||ZG[s.sign]}</text>
    <rect x="80" y="700" width="400" height="80" rx="8" fill="${P}"/><text x="280" y="753" text-anchor="middle" font-family="Cinzel" font-weight="600" font-size="${s.title.length>12?32:40}" fill="#f6d49a">${s.title}</text></svg>`;
 }
 const backSVG=`<svg width="540" height="880" viewBox="0 0 540 880"><rect width="540" height="880" fill="#2a1633"/>${[...Array(8)].map((_,i)=>`<circle cx="270" cy="440" r="${40+i*40}" fill="none" stroke="#f6d49a" stroke-opacity="${.5-i*.05}" stroke-width="2"/>`).join('')}<path d="M270,360 L290,420 L350,440 L290,460 L270,520 L250,460 L190,440 L250,420Z" fill="#f6d49a"/></svg>`;
@@ -69,15 +79,17 @@ window.init=async()=>{const q=new URLSearchParams(location.search),v='../'+q.get
 function dust(t){const c=document.getElementById('dust').getContext('2d');c.clearRect(0,0,1080,1920);
   for(let i=0;i<70;i++){const r=(Math.sin(i*91.7)*43758.5)%1,r2=(Math.sin(i*12.3)*1234.5)%1,x=(Math.abs(r)*1080+Math.sin(t*.3+i)*30)%1080,y=1920-((Math.abs(r2)*1920+t*(10+Math.abs(r)*20))%1920);
     const a=.15+.35*Math.abs(Math.sin(t+i));c.fillStyle=`rgba(255,220,170,${a})`;c.beginPath();c.arc(x,y,1+Math.abs(r2)*2.2,0,7);c.fill();}}
+function hookLine(u){ if(!TL.hookline) return ''; const L=TL.hookline, per=Math.max(1.2,(TL.segments[0].end-TL.segments[0].start-1)/L.length);
+  return L.map((ln,i)=>{const q=cl((u-.8-i*per)/.7); const n=Math.floor(q*ln.length); return q>0?`<div style="font:600 ${i==L.length-1?64:50}px Cinzel;color:${i==L.length-1?'#f6d49a':'#fff6ea'};margin-top:10px;font-style:normal">${ln.slice(0,n)}</div>`:'';}).join('');}
 window.setFrame=(t)=>{
   const segs=TL.segments, items=segs.filter(x=>x.title); let k=0; for(let i=0;i<segs.length;i++) if(t>=segs[i].start-.15) k=i;
   const s=segs[k], u=t-s.start; dust(t);
   document.getElementById('light').style.opacity=.75+.25*Math.sin(t*9)*Math.sin(t*3.1);
   let h='';
-  const deck=(n,y=1560)=>{let d='';for(let i=0;i<n;i++)d+=card(540+i*1.2,y-i*3,58,0,0,.42,false,null);return d};
+  const deck=(n,y=1640)=>{let d='';for(let i=0;i<n;i++)d+=card(540+i*1.2,y-i*3,58,0,0,.42,false,null);return d};
   if(s.id==='hook'){ // the deck fans out in an arc and gathers again
     const f=Math.sin(cl(u/3.2)*Math.PI);
-    for(let i=0;i<12;i++){const a=(i-5.5)*9*f; h+=card(540+Math.sin(a*Math.PI/180)*520*f*.5, 1060-Math.cos(a*Math.PI/180)*80*f, 0, 0, a, .55, false, null);}
+    for(let i=0;i<12;i++){const a=(i-5.5)*9*f; h+=card(540+Math.sin(a*Math.PI/180)*520*f*.5, (TL.hookline?820:1060)-Math.cos(a*Math.PI/180)*80*f, 0, 0, a, .55, false, null);}
     h+=deck(6);
   } else if(s.title){
     h+=deck(Math.max(1,6-items.indexOf(s)/2|0));
@@ -85,18 +97,18 @@ window.setFrame=(t)=>{
     if(prev&&prev.title&&u<.35){const q=eio((u+.15)/.5); h+=card(540-900*q,780-200*q,0,0,-35*q,.95,true,prev,1-q*.3);}
     // the new card rises from the deck and flips
     const rise=eio((u+.15)/.5), flip=eio((u+.05)/.55), push=1+.04*cl((u-.6)/3);
-    const y=1560-(1560-780)*rise;
+    const y=1640-(1640-780)*rise;
     h+=card(540,y,(1-rise)*58,180*(1-flip),Math.sin(u*.8)*1.5,(.42+.53*rise)*push,true,s);
   } else { // cta: all twelve cards laid out in a fan
-    items.forEach((it,i)=>{const p=eb((u-i*.06)/.4),a=(i-5.5)*7; if(p>0)h+=card(540+(i-5.5)*70,880+Math.abs(i-5.5)*14,0,0,a,.36*p,true,it);});
+    const m=(items.length-1)/2, sp=items.length>9?70:Math.min(110,840/items.length), sc=items.length>9?.36:.42; items.forEach((it,i)=>{const p=eb((u-i*.06)/.4),a=(i-m)*7*(70/sp)*.9; if(p>0)h+=card(540+(i-m)*sp,880+Math.abs(i-m)*14*(sp/70),0,0,a,sc*p,true,it);});
   }
   document.getElementById('stage').innerHTML=h;
   // text layers
   const T=document.getElementById('title'),S=document.getElementById('sign'),L=document.getElementById('line');
-  if(s.id==='hook'){T.innerHTML='YOUR SIGN’S<br>TAROT CARD';T.style.opacity=eo(u/.6);S.textContent='';L.textContent='';}
-  else if(s.title){T.textContent='';S.style.top='250px';S.textContent=`${ZG[s.sign]}  ${s.sign.toUpperCase()}  ·  ${String(items.indexOf(s)+1).padStart(2,'0')} / 12`;S.style.opacity=eo((u-.2)/.4);
+  if(s.id==='hook'){T.innerHTML=TL.hook||'YOUR SIGN’S<br>TAROT CARD';T.style.opacity=eo(u/.6);S.textContent='';L.style.top=TL.hookline?'1120px':'1530px';L.innerHTML=hookLine(u);}
+  else if(s.title){T.textContent='';L.style.top='1290px';S.style.top='250px';S.textContent=`${s.label||ZG[s.sign]+'  '+s.sign.toUpperCase()}  ·  ${String(items.indexOf(s)+1).padStart(2,'0')} / ${String(items.length).padStart(2,'0')}`;S.style.opacity=eo((u-.2)/.4);
     const n=Math.floor(cl((u-.9)/1.3)*s.line.length);L.innerHTML=s.line.slice(0,n)+(n<s.line.length&&u>.9?'<span style="opacity:.6">|</span>':'');}
-  else {T.innerHTML='WHICH CARD<br>IS YOURS?';T.style.opacity=eo(u/.5);S.textContent='';L.textContent='';}
+  else {T.innerHTML=TL.ctatitle||'WHICH CARD<br>IS YOURS?';T.style.opacity=eo(u/.5);S.textContent='';L.textContent='';}
   const SB=document.getElementById('sub');
   if(s.id==='cta'){const q=eb((u-.6)/.45);SB.style.opacity=cl((u-.6)/.15);SB.style.transform=`translateX(-50%) scale(${(.5+.5*q)*(1+.04*Math.sin(u*6))})`;} else SB.style.opacity=0;
   const e=eo((t-SND.sig_start-.2)/.9);document.getElementById('end').style.opacity=e; if(e>0)SB.style.opacity=0;
