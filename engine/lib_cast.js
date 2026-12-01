@@ -5,6 +5,8 @@ var CAST = {
   nana: { hair: 'bun', hairCol: '#ece6ee', skin: '#f0cdb8', skin2: '#dcb39d', top: '#6c3c5e', bottom: 'skirt', botCol: '#4a2c45', acc: 'shawl', accCol: '#c98a95' },
   kai:  { hair: 'short', hairCol: '#6b3e2e', skin: '#c98f6a', skin2: '#b07a58', top: '#e0a86e', bottom: 'pants', botCol: '#3a2140' },
   ren:  { hair: 'bob', hairCol: '#1f1420', skin: '#e8b896', skin2: '#d6a37f', top: '#b99ad6', bottom: 'skirt', botCol: '#6c4a8e', acc: 'glasses' },
+  kid:  { hair: 'short', hairCol: '#5a3424', skin: '#f0c4a4', skin2: '#dca98a', top: '#f2c14e', bottom: 'pants', botCol: '#4f8fb0' },   // draw at ~0.72 scale
+  grandpa: { hair: 'short', hairCol: '#e6e2ea', skin: '#ecc8b0', skin2: '#d8b098', top: '#7f9a74', bottom: 'pants', botCol: '#3a2a40', acc: 'glasses' },
   noor: { hair: 'wrap', hairCol: '#c4462e', skin: '#a8714f', skin2: '#8f5e41', top: '#f6e3c6', bottom: 'dress', botCol: '#e9786a' },
 };
 function person(x, y, sc, pose, t, o = {}) {

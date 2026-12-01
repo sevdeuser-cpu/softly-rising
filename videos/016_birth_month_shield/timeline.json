@@ -1,0 +1,1424 @@
+{
+ "duration": 129.756,
+ "segments": [
+  {
+   "id": "hook",
+   "text": "Your birth month has been protecting you from one feeling. And no one ever told you which one.",
+   "start": 0.12,
+   "end": 6.559,
+   "words": [
+    {
+     "w": "Your",
+     "t": 0.12
+    },
+    {
+     "w": "birth",
+     "t": 0.45
+    },
+    {
+     "w": "month",
+     "t": 0.835
+    },
+    {
+     "w": "has",
+     "t": 1.221
+    },
+    {
+     "w": "been",
+     "t": 1.496
+    },
+    {
+     "w": "protecting",
+     "t": 1.826
+    },
+    {
+     "w": "you",
+     "t": 2.486
+    },
+    {
+     "w": "from",
+     "t": 2.761
+    },
+    {
+     "w": "one",
+     "t": 3.092
+    },
+    {
+     "w": "feeling.",
+     "t": 3.367
+    },
+    {
+     "w": "And",
+     "t": 4.027
+    },
+    {
+     "w": "no",
+     "t": 4.302
+    },
+    {
+     "w": "one",
+     "t": 4.522
+    },
+    {
+     "w": "ever",
+     "t": 4.798
+    },
+    {
+     "w": "told",
+     "t": 5.128
+    },
+    {
+     "w": "you",
+     "t": 5.458
+    },
+    {
+     "w": "which",
+     "t": 5.733
+    },
+    {
+     "w": "one.",
+     "t": 6.118
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "text": "The Sun spends most of every month in one sign. And every sign holds a shield in front of its heart.",
+   "start": 6.879,
+   "end": 14.328,
+   "words": [
+    {
+     "w": "The",
+     "t": 6.879
+    },
+    {
+     "w": "Sun",
+     "t": 7.174
+    },
+    {
+     "w": "spends",
+     "t": 7.47
+    },
+    {
+     "w": "most",
+     "t": 7.943
+    },
+    {
+     "w": "of",
+     "t": 8.298
+    },
+    {
+     "w": "every",
+     "t": 8.534
+    },
+    {
+     "w": "month",
+     "t": 8.948
+    },
+    {
+     "w": "in",
+     "t": 9.362
+    },
+    {
+     "w": "one",
+     "t": 9.598
+    },
+    {
+     "w": "sign.",
+     "t": 9.894
+    },
+    {
+     "w": "And",
+     "t": 10.426
+    },
+    {
+     "w": "every",
+     "t": 10.721
+    },
+    {
+     "w": "sign",
+     "t": 11.135
+    },
+    {
+     "w": "holds",
+     "t": 11.49
+    },
+    {
+     "w": "a",
+     "t": 11.904
+    },
+    {
+     "w": "shield",
+     "t": 12.081
+    },
+    {
+     "w": "in",
+     "t": 12.554
+    },
+    {
+     "w": "front",
+     "t": 12.791
+    },
+    {
+     "w": "of",
+     "t": 13.205
+    },
+    {
+     "w": "its",
+     "t": 13.441
+    },
+    {
+     "w": "heart.",
+     "t": 13.737
+    }
+   ]
+  },
+  {
+   "id": "m01",
+   "title": "JANUARY",
+   "glyph": "♑",
+   "sub": "capricorn's shield",
+   "feel": "giving up",
+   "who": "grandpa",
+   "text": "January: a shield against giving up. When everyone else stops, something in you keeps climbing.",
+   "start": 14.648,
+   "end": 21.447,
+   "words": [
+    {
+     "w": "January:",
+     "t": 14.648
+    },
+    {
+     "w": "a",
+     "t": 15.175
+    },
+    {
+     "w": "shield",
+     "t": 15.351
+    },
+    {
+     "w": "against",
+     "t": 15.82
+    },
+    {
+     "w": "giving",
+     "t": 16.348
+    },
+    {
+     "w": "up.",
+     "t": 16.816
+    },
+    {
+     "w": "When",
+     "t": 17.227
+    },
+    {
+     "w": "everyone",
+     "t": 17.578
+    },
+    {
+     "w": "else",
+     "t": 18.164
+    },
+    {
+     "w": "stops,",
+     "t": 18.516
+    },
+    {
+     "w": "something",
+     "t": 19.102
+    },
+    {
+     "w": "in",
+     "t": 19.747
+    },
+    {
+     "w": "you",
+     "t": 19.981
+    },
+    {
+     "w": "keeps",
+     "t": 20.274
+    },
+    {
+     "w": "climbing.",
+     "t": 20.685
+    }
+   ]
+  },
+  {
+   "id": "m02",
+   "title": "FEBRUARY",
+   "glyph": "♒",
+   "sub": "aquarius's shield",
+   "feel": "not belonging",
+   "who": "man",
+   "text": "February: a shield against not belonging. Being different was never your flaw. It's your freedom.",
+   "start": 21.767,
+   "end": 28.988,
+   "words": [
+    {
+     "w": "February:",
+     "t": 21.767
+    },
+    {
+     "w": "a",
+     "t": 22.379
+    },
+    {
+     "w": "shield",
+     "t": 22.562
+    },
+    {
+     "w": "against",
+     "t": 23.052
+    },
+    {
+     "w": "not",
+     "t": 23.602
+    },
+    {
+     "w": "belonging.",
+     "t": 23.908
+    },
+    {
+     "w": "Being",
+     "t": 24.765
+    },
+    {
+     "w": "different",
+     "t": 25.193
+    },
+    {
+     "w": "was",
+     "t": 25.867
+    },
+    {
+     "w": "never",
+     "t": 26.173
+    },
+    {
+     "w": "your",
+     "t": 26.601
+    },
+    {
+     "w": "flaw.",
+     "t": 26.968
+    },
+    {
+     "w": "It's",
+     "t": 27.519
+    },
+    {
+     "w": "your",
+     "t": 27.886
+    },
+    {
+     "w": "freedom.",
+     "t": 28.253
+    }
+   ]
+  },
+  {
+   "id": "m03",
+   "title": "MARCH",
+   "glyph": "♓",
+   "sub": "pisces's shield",
+   "feel": "bitterness",
+   "who": "girl",
+   "text": "March: a shield against bitterness. Your heart can break, but it never turns to stone.",
+   "start": 29.308,
+   "end": 35.516,
+   "words": [
+    {
+     "w": "March:",
+     "t": 29.308
+    },
+    {
+     "w": "a",
+     "t": 29.714
+    },
+    {
+     "w": "shield",
+     "t": 29.888
+    },
+    {
+     "w": "against",
+     "t": 30.352
+    },
+    {
+     "w": "bitterness.",
+     "t": 30.874
+    },
+    {
+     "w": "Your",
+     "t": 31.745
+    },
+    {
+     "w": "heart",
+     "t": 32.093
+    },
+    {
+     "w": "can",
+     "t": 32.499
+    },
+    {
+     "w": "break,",
+     "t": 32.789
+    },
+    {
+     "w": "but",
+     "t": 33.369
+    },
+    {
+     "w": "it",
+     "t": 33.66
+    },
+    {
+     "w": "never",
+     "t": 33.892
+    },
+    {
+     "w": "turns",
+     "t": 34.298
+    },
+    {
+     "w": "to",
+     "t": 34.704
+    },
+    {
+     "w": "stone.",
+     "t": 34.936
+    }
+   ]
+  },
+  {
+   "id": "m04",
+   "title": "APRIL",
+   "glyph": "♈",
+   "sub": "aries's shield",
+   "feel": "fear",
+   "who": "kid",
+   "text": "April: a shield against fear. You still feel it. You just go first anyway.",
+   "start": 35.836,
+   "end": 41.35,
+   "words": [
+    {
+     "w": "April:",
+     "t": 35.836
+    },
+    {
+     "w": "a",
+     "t": 36.247
+    },
+    {
+     "w": "shield",
+     "t": 36.423
+    },
+    {
+     "w": "against",
+     "t": 36.892
+    },
+    {
+     "w": "fear.",
+     "t": 37.42
+    },
+    {
+     "w": "You",
+     "t": 37.948
+    },
+    {
+     "w": "still",
+     "t": 38.241
+    },
+    {
+     "w": "feel",
+     "t": 38.652
+    },
+    {
+     "w": "it.",
+     "t": 39.004
+    },
+    {
+     "w": "You",
+     "t": 39.414
+    },
+    {
+     "w": "just",
+     "t": 39.707
+    },
+    {
+     "w": "go",
+     "t": 40.059
+    },
+    {
+     "w": "first",
+     "t": 40.294
+    },
+    {
+     "w": "anyway.",
+     "t": 40.704
+    }
+   ]
+  },
+  {
+   "id": "m05",
+   "title": "MAY",
+   "glyph": "♉",
+   "sub": "taurus's shield",
+   "feel": "panic",
+   "who": "man",
+   "text": "May: a shield against panic. Even in a storm, your feet find the ground.",
+   "start": 41.67,
+   "end": 47.058,
+   "words": [
+    {
+     "w": "May:",
+     "t": 41.67
+    },
+    {
+     "w": "a",
+     "t": 41.962
+    },
+    {
+     "w": "shield",
+     "t": 42.138
+    },
+    {
+     "w": "against",
+     "t": 42.607
+    },
+    {
+     "w": "panic.",
+     "t": 43.134
+    },
+    {
+     "w": "Even",
+     "t": 43.72
+    },
+    {
+     "w": "in",
+     "t": 44.071
+    },
+    {
+     "w": "a",
+     "t": 44.305
+    },
+    {
+     "w": "storm,",
+     "t": 44.481
+    },
+    {
+     "w": "your",
+     "t": 45.067
+    },
+    {
+     "w": "feet",
+     "t": 45.418
+    },
+    {
+     "w": "find",
+     "t": 45.769
+    },
+    {
+     "w": "the",
+     "t": 46.121
+    },
+    {
+     "w": "ground.",
+     "t": 46.414
+    }
+   ]
+  },
+  {
+   "id": "m06",
+   "title": "JUNE",
+   "glyph": "♊",
+   "sub": "gemini's shield",
+   "feel": "feeling stuck",
+   "who": "girl",
+   "text": "June: a shield against feeling stuck. Every locked door in your mind has a window.",
+   "start": 47.378,
+   "end": 53.26,
+   "words": [
+    {
+     "w": "June:",
+     "t": 47.378
+    },
+    {
+     "w": "a",
+     "t": 47.727
+    },
+    {
+     "w": "shield",
+     "t": 47.902
+    },
+    {
+     "w": "against",
+     "t": 48.368
+    },
+    {
+     "w": "feeling",
+     "t": 48.892
+    },
+    {
+     "w": "stuck.",
+     "t": 49.416
+    },
+    {
+     "w": "Every",
+     "t": 49.999
+    },
+    {
+     "w": "locked",
+     "t": 50.407
+    },
+    {
+     "w": "door",
+     "t": 50.872
+    },
+    {
+     "w": "in",
+     "t": 51.222
+    },
+    {
+     "w": "your",
+     "t": 51.455
+    },
+    {
+     "w": "mind",
+     "t": 51.804
+    },
+    {
+     "w": "has",
+     "t": 52.154
+    },
+    {
+     "w": "a",
+     "t": 52.445
+    },
+    {
+     "w": "window.",
+     "t": 52.62
+    }
+   ]
+  },
+  {
+   "id": "m07",
+   "title": "JULY",
+   "glyph": "♋",
+   "sub": "cancer's shield",
+   "feel": "unloved",
+   "who": "girl",
+   "text": "July: a shield against feeling unloved. Because you're always the one who loves first.",
+   "start": 53.58,
+   "end": 60.029,
+   "words": [
+    {
+     "w": "July:",
+     "t": 53.58
+    },
+    {
+     "w": "a",
+     "t": 53.952
+    },
+    {
+     "w": "shield",
+     "t": 54.138
+    },
+    {
+     "w": "against",
+     "t": 54.634
+    },
+    {
+     "w": "feeling",
+     "t": 55.192
+    },
+    {
+     "w": "unloved.",
+     "t": 55.75
+    },
+    {
+     "w": "Because",
+     "t": 56.495
+    },
+    {
+     "w": "you're",
+     "t": 57.053
+    },
+    {
+     "w": "always",
+     "t": 57.549
+    },
+    {
+     "w": "the",
+     "t": 58.045
+    },
+    {
+     "w": "one",
+     "t": 58.355
+    },
+    {
+     "w": "who",
+     "t": 58.665
+    },
+    {
+     "w": "loves",
+     "t": 58.975
+    },
+    {
+     "w": "first.",
+     "t": 59.409
+    }
+   ]
+  },
+  {
+   "id": "m08",
+   "title": "AUGUST",
+   "glyph": "♌",
+   "sub": "leo's shield",
+   "feel": "invisible",
+   "who": "kid",
+   "text": "August: a shield against feeling invisible. Even in the darkest room, your light finds a way.",
+   "start": 60.349,
+   "end": 67.146,
+   "words": [
+    {
+     "w": "August:",
+     "t": 60.349
+    },
+    {
+     "w": "a",
+     "t": 60.822
+    },
+    {
+     "w": "shield",
+     "t": 60.999
+    },
+    {
+     "w": "against",
+     "t": 61.472
+    },
+    {
+     "w": "feeling",
+     "t": 62.004
+    },
+    {
+     "w": "invisible.",
+     "t": 62.536
+    },
+    {
+     "w": "Even",
+     "t": 63.363
+    },
+    {
+     "w": "in",
+     "t": 63.718
+    },
+    {
+     "w": "the",
+     "t": 63.954
+    },
+    {
+     "w": "darkest",
+     "t": 64.25
+    },
+    {
+     "w": "room,",
+     "t": 64.782
+    },
+    {
+     "w": "your",
+     "t": 65.314
+    },
+    {
+     "w": "light",
+     "t": 65.668
+    },
+    {
+     "w": "finds",
+     "t": 66.082
+    },
+    {
+     "w": "a",
+     "t": 66.496
+    },
+    {
+     "w": "way.",
+     "t": 66.673
+    }
+   ]
+  },
+  {
+   "id": "m09",
+   "title": "SEPTEMBER",
+   "glyph": "♍",
+   "sub": "virgo's shield",
+   "feel": "chaos",
+   "who": "grandpa",
+   "text": "September: a shield against chaos. When everything falls apart, you're the one who puts it back.",
+   "start": 67.466,
+   "end": 74.3,
+   "words": [
+    {
+     "w": "September:",
+     "t": 67.466
+    },
+    {
+     "w": "a",
+     "t": 68.103
+    },
+    {
+     "w": "shield",
+     "t": 68.277
+    },
+    {
+     "w": "against",
+     "t": 68.74
+    },
+    {
+     "w": "chaos.",
+     "t": 69.262
+    },
+    {
+     "w": "When",
+     "t": 69.841
+    },
+    {
+     "w": "everything",
+     "t": 70.188
+    },
+    {
+     "w": "falls",
+     "t": 70.883
+    },
+    {
+     "w": "apart,",
+     "t": 71.289
+    },
+    {
+     "w": "you're",
+     "t": 71.868
+    },
+    {
+     "w": "the",
+     "t": 72.331
+    },
+    {
+     "w": "one",
+     "t": 72.621
+    },
+    {
+     "w": "who",
+     "t": 72.91
+    },
+    {
+     "w": "puts",
+     "t": 73.2
+    },
+    {
+     "w": "it",
+     "t": 73.547
+    },
+    {
+     "w": "back.",
+     "t": 73.779
+    }
+   ]
+  },
+  {
+   "id": "m10",
+   "title": "OCTOBER",
+   "glyph": "♎",
+   "sub": "libra's shield",
+   "feel": "loneliness",
+   "who": "girl",
+   "text": "October: a shield against loneliness. You always find someone to share the night with.",
+   "start": 74.62,
+   "end": 80.665,
+   "words": [
+    {
+     "w": "October:",
+     "t": 74.62
+    },
+    {
+     "w": "a",
+     "t": 75.143
+    },
+    {
+     "w": "shield",
+     "t": 75.318
+    },
+    {
+     "w": "against",
+     "t": 75.783
+    },
+    {
+     "w": "loneliness.",
+     "t": 76.306
+    },
+    {
+     "w": "You",
+     "t": 77.178
+    },
+    {
+     "w": "always",
+     "t": 77.468
+    },
+    {
+     "w": "find",
+     "t": 77.933
+    },
+    {
+     "w": "someone",
+     "t": 78.282
+    },
+    {
+     "w": "to",
+     "t": 78.805
+    },
+    {
+     "w": "share",
+     "t": 79.037
+    },
+    {
+     "w": "the",
+     "t": 79.444
+    },
+    {
+     "w": "night",
+     "t": 79.735
+    },
+    {
+     "w": "with.",
+     "t": 80.142
+    }
+   ]
+  },
+  {
+   "id": "m11",
+   "title": "NOVEMBER",
+   "glyph": "♏",
+   "sub": "scorpio's shield",
+   "feel": "lies",
+   "who": "man",
+   "text": "November: a shield against lies. You feel the truth before anyone says a word.",
+   "start": 80.985,
+   "end": 86.953,
+   "words": [
+    {
+     "w": "November:",
+     "t": 80.985
+    },
+    {
+     "w": "a",
+     "t": 81.607
+    },
+    {
+     "w": "shield",
+     "t": 81.793
+    },
+    {
+     "w": "against",
+     "t": 82.29
+    },
+    {
+     "w": "lies.",
+     "t": 82.85
+    },
+    {
+     "w": "You",
+     "t": 83.409
+    },
+    {
+     "w": "feel",
+     "t": 83.72
+    },
+    {
+     "w": "the",
+     "t": 84.093
+    },
+    {
+     "w": "truth",
+     "t": 84.404
+    },
+    {
+     "w": "before",
+     "t": 84.839
+    },
+    {
+     "w": "anyone",
+     "t": 85.336
+    },
+    {
+     "w": "says",
+     "t": 85.834
+    },
+    {
+     "w": "a",
+     "t": 86.207
+    },
+    {
+     "w": "word.",
+     "t": 86.393
+    }
+   ]
+  },
+  {
+   "id": "m12",
+   "title": "DECEMBER",
+   "glyph": "♐",
+   "sub": "sagittarius's shield",
+   "feel": "hopelessness",
+   "who": "girl",
+   "text": "December: a shield against hopelessness. Even on the longest night of the year, you're already planning the sunrise.",
+   "start": 87.273,
+   "end": 95.375,
+   "words": [
+    {
+     "w": "December:",
+     "t": 87.273
+    },
+    {
+     "w": "a",
+     "t": 87.851
+    },
+    {
+     "w": "shield",
+     "t": 88.025
+    },
+    {
+     "w": "against",
+     "t": 88.488
+    },
+    {
+     "w": "hopelessness.",
+     "t": 89.009
+    },
+    {
+     "w": "Even",
+     "t": 89.993
+    },
+    {
+     "w": "on",
+     "t": 90.34
+    },
+    {
+     "w": "the",
+     "t": 90.571
+    },
+    {
+     "w": "longest",
+     "t": 90.861
+    },
+    {
+     "w": "night",
+     "t": 91.382
+    },
+    {
+     "w": "of",
+     "t": 91.787
+    },
+    {
+     "w": "the",
+     "t": 92.018
+    },
+    {
+     "w": "year,",
+     "t": 92.308
+    },
+    {
+     "w": "you're",
+     "t": 92.828
+    },
+    {
+     "w": "already",
+     "t": 93.291
+    },
+    {
+     "w": "planning",
+     "t": 93.812
+    },
+    {
+     "w": "the",
+     "t": 94.391
+    },
+    {
+     "w": "sunrise.",
+     "t": 94.68
+    }
+   ]
+  },
+  {
+   "id": "twist",
+   "text": "But here's what no one tells you: the feeling your shield protects you from is the one you know best.",
+   "start": 95.695,
+   "end": 102.099,
+   "words": [
+    {
+     "w": "But",
+     "t": 95.695
+    },
+    {
+     "w": "here's",
+     "t": 95.955
+    },
+    {
+     "w": "what",
+     "t": 96.372
+    },
+    {
+     "w": "no",
+     "t": 96.684
+    },
+    {
+     "w": "one",
+     "t": 96.892
+    },
+    {
+     "w": "tells",
+     "t": 97.153
+    },
+    {
+     "w": "you:",
+     "t": 97.517
+    },
+    {
+     "w": "the",
+     "t": 97.777
+    },
+    {
+     "w": "feeling",
+     "t": 98.038
+    },
+    {
+     "w": "your",
+     "t": 98.506
+    },
+    {
+     "w": "shield",
+     "t": 98.819
+    },
+    {
+     "w": "protects",
+     "t": 99.235
+    },
+    {
+     "w": "you",
+     "t": 99.756
+    },
+    {
+     "w": "from",
+     "t": 100.016
+    },
+    {
+     "w": "is",
+     "t": 100.329
+    },
+    {
+     "w": "the",
+     "t": 100.537
+    },
+    {
+     "w": "one",
+     "t": 100.797
+    },
+    {
+     "w": "you",
+     "t": 101.057
+    },
+    {
+     "w": "know",
+     "t": 101.318
+    },
+    {
+     "w": "best.",
+     "t": 101.63
+    }
+   ]
+  },
+  {
+   "id": "show",
+   "text": "An April heart still gets scared. A July heart still wants to be loved. They just never show it.",
+   "start": 102.419,
+   "end": 109.759,
+   "words": [
+    {
+     "w": "An",
+     "t": 102.419
+    },
+    {
+     "w": "April",
+     "t": 102.659
+    },
+    {
+     "w": "heart",
+     "t": 103.081
+    },
+    {
+     "w": "still",
+     "t": 103.502
+    },
+    {
+     "w": "gets",
+     "t": 103.923
+    },
+    {
+     "w": "scared.",
+     "t": 104.284
+    },
+    {
+     "w": "A",
+     "t": 104.946
+    },
+    {
+     "w": "July",
+     "t": 105.126
+    },
+    {
+     "w": "heart",
+     "t": 105.487
+    },
+    {
+     "w": "still",
+     "t": 105.908
+    },
+    {
+     "w": "wants",
+     "t": 106.329
+    },
+    {
+     "w": "to",
+     "t": 106.75
+    },
+    {
+     "w": "be",
+     "t": 106.991
+    },
+    {
+     "w": "loved.",
+     "t": 107.232
+    },
+    {
+     "w": "They",
+     "t": 107.833
+    },
+    {
+     "w": "just",
+     "t": 108.194
+    },
+    {
+     "w": "never",
+     "t": 108.555
+    },
+    {
+     "w": "show",
+     "t": 108.976
+    },
+    {
+     "w": "it.",
+     "t": 109.337
+    }
+   ]
+  },
+  {
+   "id": "lower",
+   "text": "Your shield keeps you safe. But only you can lower it.",
+   "start": 110.079,
+   "end": 113.924,
+   "words": [
+    {
+     "w": "Your",
+     "t": 110.079
+    },
+    {
+     "w": "shield",
+     "t": 110.408
+    },
+    {
+     "w": "keeps",
+     "t": 110.848
+    },
+    {
+     "w": "you",
+     "t": 111.232
+    },
+    {
+     "w": "safe.",
+     "t": 111.507
+    },
+    {
+     "w": "But",
+     "t": 112.001
+    },
+    {
+     "w": "only",
+     "t": 112.276
+    },
+    {
+     "w": "you",
+     "t": 112.606
+    },
+    {
+     "w": "can",
+     "t": 112.88
+    },
+    {
+     "w": "lower",
+     "t": 113.155
+    },
+    {
+     "w": "it.",
+     "t": 113.539
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "text": "Comment your birth month, and send this to someone whose birthday you know by heart. Subscribe, and meet yourself, one month at a time.",
+   "start": 114.244,
+   "end": 124.236,
+   "words": [
+    {
+     "w": "Comment",
+     "t": 114.244
+    },
+    {
+     "w": "your",
+     "t": 114.773
+    },
+    {
+     "w": "birth",
+     "t": 115.126
+    },
+    {
+     "w": "month,",
+     "t": 115.537
+    },
+    {
+     "w": "and",
+     "t": 116.125
+    },
+    {
+     "w": "send",
+     "t": 116.419
+    },
+    {
+     "w": "this",
+     "t": 116.771
+    },
+    {
+     "w": "to",
+     "t": 117.124
+    },
+    {
+     "w": "someone",
+     "t": 117.359
+    },
+    {
+     "w": "whose",
+     "t": 117.888
+    },
+    {
+     "w": "birthday",
+     "t": 118.3
+    },
+    {
+     "w": "you",
+     "t": 118.888
+    },
+    {
+     "w": "know",
+     "t": 119.181
+    },
+    {
+     "w": "by",
+     "t": 119.534
+    },
+    {
+     "w": "heart.",
+     "t": 119.769
+    },
+    {
+     "w": "Subscribe,",
+     "t": 120.357
+    },
+    {
+     "w": "and",
+     "t": 121.18
+    },
+    {
+     "w": "meet",
+     "t": 121.474
+    },
+    {
+     "w": "yourself,",
+     "t": 121.826
+    },
+    {
+     "w": "one",
+     "t": 122.591
+    },
+    {
+     "w": "month",
+     "t": 122.885
+    },
+    {
+     "w": "at",
+     "t": 123.296
+    },
+    {
+     "w": "a",
+     "t": 123.531
+    },
+    {
+     "w": "time.",
+     "t": 123.707
+    }
+   ]
+  }
+ ],
+ "hook": [
+  "YOUR BIRTH MONTH",
+  "is protecting you",
+  "FROM ONE FEELING"
+ ],
+ "keys": [
+  "protecting",
+  "told",
+  "climbing",
+  "freedom",
+  "stone",
+  "first",
+  "ground",
+  "window",
+  "loves",
+  "light",
+  "back",
+  "night",
+  "truth",
+  "sunrise",
+  "know",
+  "lower",
+  "giving",
+  "belonging",
+  "bitterness",
+  "fear",
+  "panic",
+  "stuck",
+  "unloved",
+  "invisible",
+  "chaos",
+  "loneliness",
+  "lies",
+  "hopelessness",
+  "scared",
+  "loved"
+ ],
+ "look": {
+  "palette": "rising",
+  "set": "mountains",
+  "caption": "karaoke",
+  "motion": "classic"
+ }
+}

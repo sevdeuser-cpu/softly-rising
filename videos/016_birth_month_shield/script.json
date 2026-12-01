@@ -1,0 +1,183 @@
+{
+ "title": "Your Birth Month Has Been Protecting You From One Feeling",
+ "voice": "af_nicole:0.7,af_heart:0.3",
+ "speed": 1.08,
+ "gap": 0.32,
+ "look": {
+  "palette": "rising",
+  "set": "mountains",
+  "caption": "karaoke",
+  "motion": "classic"
+ },
+ "hook": [
+  "YOUR BIRTH MONTH",
+  "is protecting you",
+  "FROM ONE FEELING"
+ ],
+ "keys": [
+  "protecting",
+  "told",
+  "climbing",
+  "freedom",
+  "stone",
+  "first",
+  "ground",
+  "window",
+  "loves",
+  "light",
+  "back",
+  "night",
+  "truth",
+  "sunrise",
+  "know",
+  "lower",
+  "giving",
+  "belonging",
+  "bitterness",
+  "fear",
+  "panic",
+  "stuck",
+  "unloved",
+  "invisible",
+  "chaos",
+  "loneliness",
+  "lies",
+  "hopelessness",
+  "scared",
+  "loved"
+ ],
+ "segments": [
+  {
+   "id": "hook",
+   "text": "Your birth month has been protecting you from one feeling. And no one ever told you which one."
+  },
+  {
+   "id": "intro",
+   "text": "The Sun spends most of every month in one sign. And every sign holds a shield in front of its heart."
+  },
+  {
+   "id": "m01",
+   "title": "JANUARY",
+   "glyph": "♑",
+   "sub": "capricorn's shield",
+   "feel": "giving up",
+   "who": "grandpa",
+   "text": "January: a shield against giving up. When everyone else stops, something in you keeps climbing."
+  },
+  {
+   "id": "m02",
+   "title": "FEBRUARY",
+   "glyph": "♒",
+   "sub": "aquarius's shield",
+   "feel": "not belonging",
+   "who": "man",
+   "text": "February: a shield against not belonging. Being different was never your flaw. It's your freedom."
+  },
+  {
+   "id": "m03",
+   "title": "MARCH",
+   "glyph": "♓",
+   "sub": "pisces's shield",
+   "feel": "bitterness",
+   "who": "girl",
+   "text": "March: a shield against bitterness. Your heart can break, but it never turns to stone."
+  },
+  {
+   "id": "m04",
+   "title": "APRIL",
+   "glyph": "♈",
+   "sub": "aries's shield",
+   "feel": "fear",
+   "who": "kid",
+   "text": "April: a shield against fear. You still feel it. You just go first anyway."
+  },
+  {
+   "id": "m05",
+   "title": "MAY",
+   "glyph": "♉",
+   "sub": "taurus's shield",
+   "feel": "panic",
+   "who": "man",
+   "text": "May: a shield against panic. Even in a storm, your feet find the ground."
+  },
+  {
+   "id": "m06",
+   "title": "JUNE",
+   "glyph": "♊",
+   "sub": "gemini's shield",
+   "feel": "feeling stuck",
+   "who": "girl",
+   "text": "June: a shield against feeling stuck. Every locked door in your mind has a window."
+  },
+  {
+   "id": "m07",
+   "title": "JULY",
+   "glyph": "♋",
+   "sub": "cancer's shield",
+   "feel": "unloved",
+   "who": "girl",
+   "text": "July: a shield against feeling unloved. Because you're always the one who loves first."
+  },
+  {
+   "id": "m08",
+   "title": "AUGUST",
+   "glyph": "♌",
+   "sub": "leo's shield",
+   "feel": "invisible",
+   "who": "kid",
+   "text": "August: a shield against feeling invisible. Even in the darkest room, your light finds a way."
+  },
+  {
+   "id": "m09",
+   "title": "SEPTEMBER",
+   "glyph": "♍",
+   "sub": "virgo's shield",
+   "feel": "chaos",
+   "who": "grandpa",
+   "text": "September: a shield against chaos. When everything falls apart, you're the one who puts it back."
+  },
+  {
+   "id": "m10",
+   "title": "OCTOBER",
+   "glyph": "♎",
+   "sub": "libra's shield",
+   "feel": "loneliness",
+   "who": "girl",
+   "text": "October: a shield against loneliness. You always find someone to share the night with."
+  },
+  {
+   "id": "m11",
+   "title": "NOVEMBER",
+   "glyph": "♏",
+   "sub": "scorpio's shield",
+   "feel": "lies",
+   "who": "man",
+   "text": "November: a shield against lies. You feel the truth before anyone says a word."
+  },
+  {
+   "id": "m12",
+   "title": "DECEMBER",
+   "glyph": "♐",
+   "sub": "sagittarius's shield",
+   "feel": "hopelessness",
+   "who": "girl",
+   "text": "December: a shield against hopelessness. Even on the longest night of the year, you're already planning the sunrise."
+  },
+  {
+   "id": "twist",
+   "text": "But here's what no one tells you: the feeling your shield protects you from is the one you know best."
+  },
+  {
+   "id": "show",
+   "text": "An April heart still gets scared. A July heart still wants to be loved. They just never show it."
+  },
+  {
+   "id": "lower",
+   "text": "Your shield keeps you safe. But only you can lower it."
+  },
+  {
+   "id": "cta",
+   "text": "Comment your birth month, and send this to someone whose birthday you know by heart. Subscribe, and meet yourself, one month at a time."
+  }
+ ]
+}

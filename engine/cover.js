@@ -18,7 +18,7 @@ const MIME = { '.html':'text/html','.js':'text/javascript','.json':'application/
     const H = document.getElementById('hooktxt');
     H.innerHTML = JSON.parse(lines).map((x, j) => `<div class="${x.startsWith('~') ? 'h2' : 'h1'}">${x.replace(/^~/, '')}</div>`).join('');
     H.style.cssText = 'opacity:1;transform:none;top:' + top + 'px';
-    [...H.children].forEach(el => { el.style.opacity = 1; el.style.transform = 'none'; if (el.className === 'h1') el.style.fontSize = '104px'; });
+    [...H.children].forEach(el => { el.style.opacity = 1; el.style.transform = 'none'; if (el.className === 'h1') el.style.fontSize = (el.textContent.length > 12 ? Math.floor(104 * 12 / el.textContent.length) : 104) + 'px'; });
   }, [t, lines, process.env.COVER_TOP || 1270]);
   await p.waitForTimeout(200); await p.screenshot({ path: out }); await b.close(); srv.close();
 })();
