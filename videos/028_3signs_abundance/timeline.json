@@ -1,0 +1,329 @@
+{
+ "duration": 31.621,
+ "segments": [
+  {
+   "id": "hook",
+   "text": "Three signs December fills with abundance. Let's see if you're one of them.",
+   "start": 0.12,
+   "end": 5.197,
+   "words": [
+    {
+     "w": "Three",
+     "t": 0.12
+    },
+    {
+     "w": "signs",
+     "t": 0.502
+    },
+    {
+     "w": "December",
+     "t": 0.884
+    },
+    {
+     "w": "fills",
+     "t": 1.43
+    },
+    {
+     "w": "with",
+     "t": 1.812
+    },
+    {
+     "w": "abundance.",
+     "t": 2.14
+    },
+    {
+     "w": "Let's",
+     "t": 2.904
+    },
+    {
+     "w": "see",
+     "t": 3.286
+    },
+    {
+     "w": "if",
+     "t": 3.559
+    },
+    {
+     "w": "you're",
+     "t": 3.778
+    },
+    {
+     "w": "one",
+     "t": 4.214
+    },
+    {
+     "w": "of",
+     "t": 4.487
+    },
+    {
+     "w": "them.",
+     "t": 4.706
+    }
+   ]
+  },
+  {
+   "id": "libra",
+   "title": "LIBRA",
+   "sign": "libra",
+   "date": "DEC 4",
+   "line": "Venus warms your house of value",
+   "text": "Libra. From the fourth, Venus warms your house of value. Your worth is finally seen.",
+   "start": 5.417,
+   "end": 11.842,
+   "words": [
+    {
+     "w": "Libra.",
+     "t": 5.417
+    },
+    {
+     "w": "From",
+     "t": 6.012
+    },
+    {
+     "w": "the",
+     "t": 6.369
+    },
+    {
+     "w": "fourth,",
+     "t": 6.666
+    },
+    {
+     "w": "Venus",
+     "t": 7.321
+    },
+    {
+     "w": "warms",
+     "t": 7.737
+    },
+    {
+     "w": "your",
+     "t": 8.154
+    },
+    {
+     "w": "house",
+     "t": 8.511
+    },
+    {
+     "w": "of",
+     "t": 8.927
+    },
+    {
+     "w": "value.",
+     "t": 9.165
+    },
+    {
+     "w": "Your",
+     "t": 9.76
+    },
+    {
+     "w": "worth",
+     "t": 10.117
+    },
+    {
+     "w": "is",
+     "t": 10.534
+    },
+    {
+     "w": "finally",
+     "t": 10.772
+    },
+    {
+     "w": "seen.",
+     "t": 11.307
+    }
+   ]
+  },
+  {
+   "id": "scorpio",
+   "title": "SCORPIO",
+   "sign": "scorpio",
+   "date": "DEC 9",
+   "line": "a new moon in your house of resources",
+   "text": "Scorpio. On the ninth, a new moon plants a seed in your house of resources.",
+   "start": 12.062,
+   "end": 17.498,
+   "words": [
+    {
+     "w": "Scorpio.",
+     "t": 12.062
+    },
+    {
+     "w": "On",
+     "t": 12.735
+    },
+    {
+     "w": "the",
+     "t": 12.959
+    },
+    {
+     "w": "ninth,",
+     "t": 13.239
+    },
+    {
+     "w": "a",
+     "t": 13.799
+    },
+    {
+     "w": "new",
+     "t": 13.968
+    },
+    {
+     "w": "moon",
+     "t": 14.248
+    },
+    {
+     "w": "plants",
+     "t": 14.584
+    },
+    {
+     "w": "a",
+     "t": 15.032
+    },
+    {
+     "w": "seed",
+     "t": 15.2
+    },
+    {
+     "w": "in",
+     "t": 15.537
+    },
+    {
+     "w": "your",
+     "t": 15.761
+    },
+    {
+     "w": "house",
+     "t": 16.097
+    },
+    {
+     "w": "of",
+     "t": 16.489
+    },
+    {
+     "w": "resources.",
+     "t": 16.713
+    }
+   ]
+  },
+  {
+   "id": "sagittarius",
+   "title": "SAGITTARIUS",
+   "sign": "sagittarius",
+   "date": "DEC 21",
+   "line": "the Sun shines on what you build",
+   "text": "Sagittarius. From the twenty-first, the Sun shines on everything you build.",
+   "start": 17.718,
+   "end": 22.977,
+   "words": [
+    {
+     "w": "Sagittarius.",
+     "t": 17.718
+    },
+    {
+     "w": "From",
+     "t": 18.632
+    },
+    {
+     "w": "the",
+     "t": 18.975
+    },
+    {
+     "w": "twenty-first,",
+     "t": 19.261
+    },
+    {
+     "w": "the",
+     "t": 20.176
+    },
+    {
+     "w": "Sun",
+     "t": 20.462
+    },
+    {
+     "w": "shines",
+     "t": 20.748
+    },
+    {
+     "w": "on",
+     "t": 21.205
+    },
+    {
+     "w": "everything",
+     "t": 21.434
+    },
+    {
+     "w": "you",
+     "t": 22.12
+    },
+    {
+     "w": "build.",
+     "t": 22.405
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "text": "Is your sign here? Subscribe, so next month's three find you first.",
+   "start": 23.197,
+   "end": 28.001,
+   "words": [
+    {
+     "w": "Is",
+     "t": 23.197
+    },
+    {
+     "w": "your",
+     "t": 23.42
+    },
+    {
+     "w": "sign",
+     "t": 23.756
+    },
+    {
+     "w": "here?",
+     "t": 24.091
+    },
+    {
+     "w": "Subscribe,",
+     "t": 24.594
+    },
+    {
+     "w": "so",
+     "t": 25.376
+    },
+    {
+     "w": "next",
+     "t": 25.599
+    },
+    {
+     "w": "month's",
+     "t": 25.934
+    },
+    {
+     "w": "three",
+     "t": 26.437
+    },
+    {
+     "w": "find",
+     "t": 26.828
+    },
+    {
+     "w": "you",
+     "t": 27.163
+    },
+    {
+     "w": "first.",
+     "t": 27.442
+    }
+   ]
+  }
+ ],
+ "hook": [
+  "3 SIGNS",
+  "December fills with",
+  "ABUNDANCE"
+ ],
+ "keys": [],
+ "style": "ink",
+ "format": "goldink"
+}

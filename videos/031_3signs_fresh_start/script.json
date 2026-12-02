@@ -1,0 +1,79 @@
+{
+ "title": "3 Signs Getting a Fresh Start This December",
+ "format": "chat",
+ "style": "beat",
+ "voice": "af_nicole:0.7,af_heart:0.3",
+ "speed": 1.1,
+ "hook": "3 SIGNS GETTING<br>A FRESH START 🌱",
+ "clock": "12:00",
+ "datestr": "Tuesday, December 1",
+ "kicker": "which sign are you? 🌱",
+ "keys": [],
+ "segments": [
+  {
+   "id": "hook",
+   "text": "Three zodiac signs are getting a real fresh start this December. And the sky already sent them a message."
+  },
+  {
+   "id": "scorpio",
+   "sign": "scorpio",
+   "from": "Venus",
+   "av": "♀",
+   "col": "#c4577f",
+   "time": "Dec 4",
+   "msgs": [
+    "moving into your sign tomorrow 💗",
+    "> wait. you? with me?",
+    "all month. let them love you softly ✨"
+   ],
+   "react": "🥺",
+   "text": "Scorpio. On December fourth, Venus, the planet of love, moves into your sign and stays for the rest of the month. You've protected your heart for so long. This is your fresh start at being soft, and letting people in.",
+   "event": [
+    "DEC 4",
+    "Venus enters Scorpio · all month"
+   ]
+  },
+  {
+   "id": "sagittarius",
+   "sign": "sagittarius",
+   "from": "New Moon",
+   "av": "🌑",
+   "col": "#4a2445",
+   "time": "Dec 9",
+   "msgs": [
+    "i'm rising in your sign tonight 🌑",
+    "> is that... good?",
+    "it's your clean slate. write the plan 🌱"
+   ],
+   "react": "‼️",
+   "text": "Sagittarius. On December ninth, the New Moon rises in your own sign. It's the one new moon each year that belongs to you. Write down what you want to begin, and take the first small step that same week.",
+   "event": [
+    "DEC 9",
+    "New Moon in Sagittarius"
+   ]
+  },
+  {
+   "id": "capricorn",
+   "sign": "capricorn",
+   "from": "The Sun",
+   "av": "☀️",
+   "col": "#e9a04a",
+   "time": "Dec 21",
+   "msgs": [
+    "it's your season now ☀️",
+    "> already?",
+    "longest night is over. the light grows for you"
+   ],
+   "react": "❤️",
+   "text": "Capricorn. On December twenty-first, the solstice, the Sun enters your sign. Your season begins on the longest night of the year, and from then on, the light grows every day. Your new year starts early.",
+   "event": [
+    "DEC 21",
+    "Solstice · Sun enters Capricorn"
+   ]
+  },
+  {
+   "id": "cta",
+   "text": "Which sign are you? Comment your fresh start, send this to someone who needs one, and subscribe for your daily sky."
+  }
+ ]
+}

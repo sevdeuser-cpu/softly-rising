@@ -6,8 +6,9 @@ const MIME = { '.html': 'text/html', '.js': 'text/javascript', '.json': 'applica
   '.woff2': 'font/woff2', '.ttf': 'font/ttf', '.png': 'image/png', '.jpg': 'image/jpeg', '.svg': 'image/svg+xml' };
 (async () => {
   const [scene, vdir, out, flag, list] = process.argv.slice(2);
+  const PAL = require('./palette'), PALNAME = PAL.paletteOf(vdir);
   const srv = http.createServer((q, r) => { const f = path.join(ROOT, decodeURIComponent(q.url.split('?')[0]));
-    fs.readFile(f, (e, d) => { if (e) { r.writeHead(404); return r.end(); } r.writeHead(200, { 'Content-Type': MIME[path.extname(f)] || 'application/octet-stream' }); r.end(d); }); });
+    fs.readFile(f, (e, d) => { if (e) { r.writeHead(404); return r.end(); } r.writeHead(200, { 'Content-Type': MIME[path.extname(f)] || 'application/octet-stream' }); r.end(PAL.theme(d, f, PALNAME)); }); });
   await new Promise(r => srv.listen(0, r)); const port = srv.address().port;
   const b = await chromium.launch();
   const p = await b.newPage({ viewport: { width: 1080, height: 1920 }, deviceScaleFactor: 1 });

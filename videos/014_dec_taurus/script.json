@@ -1,0 +1,76 @@
+{
+ "title": "Taurus in December 2026",
+ "voice": "af_nicole:0.7,af_heart:0.3",
+ "speed": 1.08,
+ "hook": [
+  "TAURUS",
+  "in",
+  "DECEMBER"
+ ],
+ "keys": [
+  "venus",
+  "moon",
+  "sun",
+  "christmas",
+  "december",
+  "taurus",
+  "trust",
+  "fourth",
+  "ninth",
+  "twenty-first"
+ ],
+ "segments": [
+  {
+   "id": "hook",
+   "sign": "taurus",
+   "text": "Taurus, here's what December is bringing you."
+  },
+  {
+   "id": "venus",
+   "sign": "taurus",
+   "house": 7,
+   "title": "DEC 4",
+   "glyph": "\u2640",
+   "sub": "venus \u00b7 your relationships",
+   "text": "From December fourth, Venus blesses your closest relationships."
+  },
+  {
+   "id": "newmoon",
+   "sign": "taurus",
+   "house": 8,
+   "title": "DEC 9",
+   "glyph": "\u25cf",
+   "sub": "new moon \u00b7 deep bonds",
+   "text": "On the ninth, a new moon invites a deeper kind of trust."
+  },
+  {
+   "id": "sun",
+   "sign": "taurus",
+   "house": 9,
+   "title": "DEC 21",
+   "glyph": "\u2609",
+   "sub": "solstice \u00b7 adventure",
+   "text": "On the twenty-first, the Sun widens your world. Learn something bold."
+  },
+  {
+   "id": "fullmoon",
+   "sign": "taurus",
+   "house": 3,
+   "title": "DEC 24",
+   "glyph": "\u25cb",
+   "sub": "cold moon \u00b7 your words",
+   "text": "And around Christmas, the full moon turns a feeling into words. Say it softly."
+  },
+  {
+   "id": "word",
+   "sign": "taurus",
+   "word": "trust",
+   "text": "Your word for December: trust."
+  },
+  {
+   "id": "cta",
+   "sign": "taurus",
+   "text": "Taurus, subscribe for your reading every month, and send this to another Taurus."
+  }
+ ]
+}

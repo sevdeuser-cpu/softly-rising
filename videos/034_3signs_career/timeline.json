@@ -1,0 +1,420 @@
+{
+ "duration": 36.499,
+ "segments": [
+  {
+   "id": "hook",
+   "text": "Three signs whose career rises this December. Is yours here?",
+   "start": 0.12,
+   "end": 4.602,
+   "words": [
+    {
+     "w": "Three",
+     "t": 0.12
+    },
+    {
+     "w": "signs",
+     "t": 0.538
+    },
+    {
+     "w": "whose",
+     "t": 0.957
+    },
+    {
+     "w": "career",
+     "t": 1.375
+    },
+    {
+     "w": "rises",
+     "t": 1.853
+    },
+    {
+     "w": "this",
+     "t": 2.271
+    },
+    {
+     "w": "December.",
+     "t": 2.63
+    },
+    {
+     "w": "Is",
+     "t": 3.407
+    },
+    {
+     "w": "yours",
+     "t": 3.646
+    },
+    {
+     "w": "here?",
+     "t": 4.064
+    }
+   ]
+  },
+  {
+   "id": "r3",
+   "title": "ARIES",
+   "sign": "aries",
+   "rank": 3,
+   "line": "the Sun enters your career zone",
+   "text": "Number three. Aries. From the twenty-first, the Sun lights your career zone. You get seen for the work you did all year.",
+   "start": 4.822,
+   "end": 13.329,
+   "words": [
+    {
+     "w": "Number",
+     "t": 4.822
+    },
+    {
+     "w": "three.",
+     "t": 5.27
+    },
+    {
+     "w": "Aries.",
+     "t": 5.829
+    },
+    {
+     "w": "From",
+     "t": 6.389
+    },
+    {
+     "w": "the",
+     "t": 6.725
+    },
+    {
+     "w": "twenty-first,",
+     "t": 7.005
+    },
+    {
+     "w": "the",
+     "t": 7.9
+    },
+    {
+     "w": "Sun",
+     "t": 8.18
+    },
+    {
+     "w": "lights",
+     "t": 8.46
+    },
+    {
+     "w": "your",
+     "t": 8.907
+    },
+    {
+     "w": "career",
+     "t": 9.243
+    },
+    {
+     "w": "zone.",
+     "t": 9.691
+    },
+    {
+     "w": "You",
+     "t": 10.195
+    },
+    {
+     "w": "get",
+     "t": 10.474
+    },
+    {
+     "w": "seen",
+     "t": 10.754
+    },
+    {
+     "w": "for",
+     "t": 11.09
+    },
+    {
+     "w": "the",
+     "t": 11.37
+    },
+    {
+     "w": "work",
+     "t": 11.65
+    },
+    {
+     "w": "you",
+     "t": 11.985
+    },
+    {
+     "w": "did",
+     "t": 12.265
+    },
+    {
+     "w": "all",
+     "t": 12.545
+    },
+    {
+     "w": "year.",
+     "t": 12.825
+    }
+   ]
+  },
+  {
+   "id": "r2",
+   "title": "AQUARIUS",
+   "sign": "aquarius",
+   "rank": 2,
+   "line": "Venus warms your career zone",
+   "text": "Number two. Aquarius. From the fourth, Venus sits in your career zone. The right people start to like your ideas.",
+   "start": 13.549,
+   "end": 22.068,
+   "words": [
+    {
+     "w": "Number",
+     "t": 13.549
+    },
+    {
+     "w": "two.",
+     "t": 14.022
+    },
+    {
+     "w": "Aquarius.",
+     "t": 14.495
+    },
+    {
+     "w": "From",
+     "t": 15.264
+    },
+    {
+     "w": "the",
+     "t": 15.619
+    },
+    {
+     "w": "fourth,",
+     "t": 15.915
+    },
+    {
+     "w": "Venus",
+     "t": 16.566
+    },
+    {
+     "w": "sits",
+     "t": 16.98
+    },
+    {
+     "w": "in",
+     "t": 17.335
+    },
+    {
+     "w": "your",
+     "t": 17.572
+    },
+    {
+     "w": "career",
+     "t": 17.927
+    },
+    {
+     "w": "zone.",
+     "t": 18.4
+    },
+    {
+     "w": "The",
+     "t": 18.933
+    },
+    {
+     "w": "right",
+     "t": 19.228
+    },
+    {
+     "w": "people",
+     "t": 19.643
+    },
+    {
+     "w": "start",
+     "t": 20.116
+    },
+    {
+     "w": "to",
+     "t": 20.53
+    },
+    {
+     "w": "like",
+     "t": 20.767
+    },
+    {
+     "w": "your",
+     "t": 21.122
+    },
+    {
+     "w": "ideas.",
+     "t": 21.477
+    }
+   ]
+  },
+  {
+   "id": "r1",
+   "title": "PISCES",
+   "sign": "pisces",
+   "rank": 1,
+   "line": "New Moon in your career zone",
+   "text": "And number one. Pisces. On the ninth, the New Moon lands in your career zone. Start the thing. This is your new chapter.",
+   "start": 22.288,
+   "end": 30.949,
+   "words": [
+    {
+     "w": "And",
+     "t": 22.288
+    },
+    {
+     "w": "number",
+     "t": 22.566
+    },
+    {
+     "w": "one.",
+     "t": 23.01
+    },
+    {
+     "w": "Pisces.",
+     "t": 23.454
+    },
+    {
+     "w": "On",
+     "t": 24.065
+    },
+    {
+     "w": "the",
+     "t": 24.287
+    },
+    {
+     "w": "ninth,",
+     "t": 24.564
+    },
+    {
+     "w": "the",
+     "t": 25.12
+    },
+    {
+     "w": "New",
+     "t": 25.397
+    },
+    {
+     "w": "Moon",
+     "t": 25.675
+    },
+    {
+     "w": "lands",
+     "t": 26.008
+    },
+    {
+     "w": "in",
+     "t": 26.396
+    },
+    {
+     "w": "your",
+     "t": 26.618
+    },
+    {
+     "w": "career",
+     "t": 26.952
+    },
+    {
+     "w": "zone.",
+     "t": 27.396
+    },
+    {
+     "w": "Start",
+     "t": 27.895
+    },
+    {
+     "w": "the",
+     "t": 28.284
+    },
+    {
+     "w": "thing.",
+     "t": 28.561
+    },
+    {
+     "w": "This",
+     "t": 29.117
+    },
+    {
+     "w": "is",
+     "t": 29.45
+    },
+    {
+     "w": "your",
+     "t": 29.672
+    },
+    {
+     "w": "new",
+     "t": 30.005
+    },
+    {
+     "w": "chapter.",
+     "t": 30.282
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "text": "Comment your sign, follow for your daily sky, and watch it once more.",
+   "start": 31.169,
+   "end": 35.929,
+   "words": [
+    {
+     "w": "Comment",
+     "t": 31.169
+    },
+    {
+     "w": "your",
+     "t": 31.65
+    },
+    {
+     "w": "sign,",
+     "t": 31.971
+    },
+    {
+     "w": "follow",
+     "t": 32.452
+    },
+    {
+     "w": "for",
+     "t": 32.88
+    },
+    {
+     "w": "your",
+     "t": 33.148
+    },
+    {
+     "w": "daily",
+     "t": 33.468
+    },
+    {
+     "w": "sky,",
+     "t": 33.843
+    },
+    {
+     "w": "and",
+     "t": 34.271
+    },
+    {
+     "w": "watch",
+     "t": 34.538
+    },
+    {
+     "w": "it",
+     "t": 34.913
+    },
+    {
+     "w": "once",
+     "t": 35.127
+    },
+    {
+     "w": "more.",
+     "t": 35.447
+    }
+   ]
+  }
+ ],
+ "hook": [
+  "3 SIGNS",
+  "whose career",
+  "RISES"
+ ],
+ "keys": [],
+ "style": "pulse",
+ "format": "countdown",
+ "ending": "loop",
+ "emoji": "\ud83d\ude80",
+ "emoji2": "\u2728"
+}

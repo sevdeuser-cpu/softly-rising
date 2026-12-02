@@ -12,14 +12,14 @@
 @font-face{font-family:"Instrument";font-style:italic;src:url("../node_modules/@fontsource/instrument-serif/files/instrument-serif-latin-400-italic.woff2")}
 @font-face{font-family:"Syne";font-weight:600;src:url("../node_modules/@fontsource/syne/files/syne-latin-600-normal.woff2")}
 *{box-sizing:border-box;margin:0;padding:0}
-html,body{width:1080px;height:1920px;overflow:hidden;background:#2a1633}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#1a0a2e}
 #stage{position:absolute;inset:0}
 #hud{position:absolute;inset:0;pointer-events:none}
 #label{position:absolute;left:0;right:0;top:230px;text-align:center}
-#label .n{font:600 96px Cinzel;letter-spacing:.08em;filter:drop-shadow(0 0 16px rgba(246,212,154,.5)) drop-shadow(0 3px 3px rgba(42,22,51,.8))}
+#label .n{font:600 96px Cinzel;letter-spacing:.08em;filter:drop-shadow(0 0 16px rgba(246,212,154,.5)) drop-shadow(0 3px 3px rgba(26,10,46,.8))}
 #label .n span{display:inline-block;background:linear-gradient(180deg,#fff6e2,#f6d49a 55%,#d49a5a);-webkit-background-clip:text;background-clip:text;color:transparent}
 #label .c{font:400 26px Jost,"DejaVu Sans";letter-spacing:.4em;color:#ffc79a;margin-top:10px}
-#cap{position:absolute;left:80px;right:80px;top:1440px;text-align:center;font:600 72px/1.15 Cormorant;color:#fff4e6;text-shadow:0 0 22px rgba(42,22,51,.95),0 3px 6px rgba(30,12,36,.9)}
+#cap{position:absolute;left:80px;right:80px;top:1440px;text-align:center;font:600 72px/1.15 Cormorant;color:#fff4e6;text-shadow:0 0 22px rgba(26,10,46,.95),0 3px 6px rgba(30,12,36,.9)}
 #cap span{display:inline-block;margin:0 .12em}
 #cap.cap-italic{font:400 italic 84px/1.1 Instrument}
 #cap.cap-bodoni{font:700 64px/1.18 Bodoni}
@@ -33,9 +33,10 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#2a1633}
 #pbar i{flex:1;height:7px;border-radius:4px;background:rgba(255,243,220,.18);overflow:hidden;display:block}
 #pbar i b{display:block;height:100%;background:linear-gradient(90deg,#f6d49a,#ffc79a);box-shadow:0 0 10px #f6d49a}
 #hooktxt{position:absolute;left:0;right:0;top:300px;text-align:center;opacity:0}
-#hooktxt .h1{font:600 118px Cinzel;letter-spacing:.05em;background:linear-gradient(180deg,#fff6e2,#f6d49a 55%,#d49a5a);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 22px rgba(246,212,154,.6)) drop-shadow(0 4px 4px rgba(42,22,51,.9))}
-#hooktxt .h2{font:500 italic 70px Cormorant;color:#ffc79a;margin:6px 0;text-shadow:0 3px 8px rgba(42,22,51,.9)}
-#end{position:absolute;inset:0;opacity:0;background:radial-gradient(90% 60% at 50% 42%,rgba(140,63,94,.6),rgba(42,22,51,.97))}
+#hooktxt .h1{font:600 118px Cinzel;letter-spacing:.05em;background:linear-gradient(180deg,#fff6e2,#f6d49a 55%,#d49a5a);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 22px rgba(246,212,154,.6)) drop-shadow(0 4px 4px rgba(26,10,46,.9))}
+#hooktxt .h2{font:500 italic 70px Cormorant;color:#ffc79a;margin:6px 0;text-shadow:0 3px 8px rgba(26,10,46,.9)}
+  color:#fff6ea;font:600 46px Cinzel;letter-spacing:.08em;box-shadow:0 0 40px rgba(255,143,122,.6),0 6px 0 #b8445e;opacity:0;white-space:nowrap}
+#end{position:absolute;inset:0;opacity:0;background:radial-gradient(90% 60% at 50% 42%,rgba(90,42,138,.6),rgba(26,10,46,.97))}
 #pp{position:absolute;left:290px;top:520px;width:500px;height:500px;border-radius:50%;overflow:hidden;box-shadow:0 0 80px rgba(243,200,115,.45),0 0 0 3px rgba(243,200,115,.6)}
 #pp img{width:100%;height:100%;object-fit:cover}
 .etxt{position:absolute;left:0;right:0;text-align:center}
@@ -50,7 +51,7 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#2a1633}
 <script>
 // ---------- palette (channel colours: plum night, rose horizon, gold) ----------
 const C={ // SOFTLY RISING signature palette: "the rising hour" — aubergine sky melting into coral dawn
-  sky0:"#2a1633",sky1:"#4a2445",sky2:"#8c3f5e",hz:"#e9786a",hz2:"#ffc79a",m1:"#8e5272",m2:"#6c3c5e",m3:"#52304d",gnd:"#3b2139",
+  sky0:"#1a0a2e",sky1:"#2d1150",sky2:"#5a2a8a",hz:"#e9786a",hz2:"#ffc79a",m1:"#5e3a8e",m2:"#44266e",m3:"#321a55",gnd:"#22113c",
   gold:"#f6d49a",gold2:"#fff3dc",rose:"#ff8f7a",skin:"#f6d2bd",skin2:"#e6b8a0",
   hair:"#e9c27f",hairS:"#c99a5c",bow:"#f49f86",dress:"#f6e3c6",dress2:"#e4c59e",
   hair2:"#3a2230",shirt:"#5e3560",pants:"#3a2140",cream:"#fff6ea"};
@@ -71,7 +72,7 @@ function sky(t){
    <linearGradient id="sk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${C.sky0}"/><stop offset=".45" stop-color="${C.sky1}"/><stop offset=".62" stop-color="${C.sky2}"/><stop offset=".7" stop-color="${C.hz}"/><stop offset=".73" stop-color="${C.hz2}"/></linearGradient>
    <radialGradient id="hglow" cx=".5" cy=".7" r=".5"><stop offset="0" stop-color="${C.hz2}" stop-opacity=".45"/><stop offset="1" stop-color="${C.hz2}" stop-opacity="0"/></radialGradient>
    <filter id="blur8" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="8"/></filter><filter id="blur20" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="20"/></filter>
-   <filter id="ppr" x="-15%" y="-15%" width="130%" height="140%"><feDropShadow dx="0" dy="10" stdDeviation="9" flood-color="#1a0818" flood-opacity=".5" result="d"/>
+   <filter id="ppr" x="-15%" y="-15%" width="130%" height="140%"><feDropShadow dx="0" dy="10" stdDeviation="9" flood-color="#0d0418" flood-opacity=".5" result="d"/>
      <feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="3" seed="7" result="n"/><feColorMatrix in="n" type="saturate" values="0" result="g"/>
      <feComposite in="g" in2="SourceGraphic" operator="in" result="gt"/><feBlend in="gt" in2="SourceGraphic" mode="soft-light" result="tex"/>
      <feMerge><feMergeNode in="d"/><feMergeNode in="tex"/></feMerge></filter>
@@ -91,8 +92,8 @@ const PALETTES={
   dawn:{sky0:"#b77593",sky1:"#d99aa6",sky2:"#efb9a2",hz:"#ffd3a0",hz2:"#fff1d2",m1:"#c28aa0",m2:"#a87089",m3:"#8b5a75",gnd:"#6b4560",stars:0,label:"#5e2f4c"},
   mist:{sky0:"#4a3346",sky1:"#7a5670",sky2:"#b98aa0",hz:"#e6b7c0",hz2:"#f7dfe2",m1:"#9c7489",m2:"#83607a",m3:"#6a4c64",gnd:"#523a4f",fog:"#f7e6ea",stars:.4},
   // 2026-12-01 style system: each style owns its colours, accent (UI) colours and key-word colour
-  night:{sky0:"#0b1530",sky1:"#172a52",sky2:"#34557f",hz:"#86a9cf",hz2:"#dce9f8",m1:"#28426b",m2:"#1e355a",m3:"#162946",gnd:"#101f38",
-    gold:"#e3ecf8",gold2:"#ffffff",rose:"#9fc3ea",cream:"#eef4fb",shirt:"#3e5a8a",pants:"#1a2a48",key:"#cfe3ff",acc:["#ffffff","#d6e4f7","#8fa9cf","#b9d0ee"],endBg:["#2a4470","#0b1530"]},
+  night:{sky0:"#160a2e",sky1:"#2a1452",sky2:"#4d2f86",hz:"#a99ad8",hz2:"#ece6fb",m1:"#3a2468",m2:"#2e1c56",m3:"#241545",gnd:"#1a0f36",
+    gold:"#ece6fb",gold2:"#ffffff",rose:"#c9b6f0",cream:"#f4f0fc",shirt:"#5e3a8e",pants:"#22143e",key:"#e2d6ff",acc:["#ffffff","#e2d6ff","#9a86d0","#d2c4f4"],endBg:["#4d2f86","#160a2e"]},   /* moonlight: royal violet + silver (no navy, CLAUDE.md §1) */
   aurora:{sky0:"#06161f",sky1:"#0d2e3a",sky2:"#1d5559",hz:"#4fb592",hz2:"#c4f0d6",m1:"#1c4650",m2:"#143842",m3:"#0f2c35",gnd:"#0a2129",
     gold:"#b8f3d6",gold2:"#effff6",rose:"#c59af0",cream:"#effaf4",shirt:"#4a3c78",pants:"#16263a",key:"#a6f2cd",acc:["#f2fff8","#a6f2cd","#46a983","#cdb4f6"],endBg:["#1d5559","#06161f"]},
   flame:{sky0:"#18050a",sky1:"#3a0b14",sky2:"#74191e",hz:"#d94b28",hz2:"#ffae5c",m1:"#561318",m2:"#420f14",m3:"#310b10",gnd:"#22070a",
@@ -101,8 +102,8 @@ const PALETTES={
     gold:"#f6e2b0",gold2:"#fffaf0",rose:"#e8a9a0",cream:"#fffaf0",shirt:"#5d6f8a",pants:"#2f3d48",key:"#ffe6a6",label:"#2f4a3a",acc:["#fffaf0","#f6e2b0","#a98b4c","#fbf0d4"],endBg:["#5f7d66","#24372c"]},
   golden:{sky0:"#d9784e",sky1:"#ee9c62",sky2:"#f8c584",hz:"#ffe0a0",hz2:"#fff6dc",m1:"#c27a64",m2:"#a35f56",m3:"#854a4c",gnd:"#62383d",stars:0,
     gold:"#fff0c2",gold2:"#fffbea",rose:"#ff9a78",cream:"#fffbf0",shirt:"#7a4a6e",pants:"#3a2232",key:"#fff1a0",label:"#6a2c2a",acc:["#fffbe8","#ffe39a","#d98f3c","#fff0d0"],endBg:["#c0644a","#4a2430"]},
-  frost:{sky0:"#14223c",sky1:"#2c4670",sky2:"#6688b2",hz:"#b2cbe8",hz2:"#f0f7ff",m1:"#d7e3f2",m2:"#a9bfdc",m3:"#6f8db8",gnd:"#46638f",
-    gold:"#e6f1ff",gold2:"#ffffff",rose:"#a9c8f0",cream:"#f4f9ff",shirt:"#3a5c8e",pants:"#1f2f4a",key:"#bfe2ff",acc:["#ffffff","#d8ecff","#7fa6d6","#cfe6ff"],endBg:["#2c4670","#0d1830"]}};
+  frost:{sky0:"#1d0f3a",sky1:"#3a2468",sky2:"#7a64b0",hz:"#c9bce8",hz2:"#f6f2ff",m1:"#e6e0f4",m2:"#bfb2e0",m3:"#8c7cc0",gnd:"#4a3880",
+    gold:"#f0ebff",gold2:"#ffffff",rose:"#d2c4f4",cream:"#f8f6ff",shirt:"#5e3a8e",pants:"#241545",key:"#d9ccff",acc:["#ffffff","#e6dcff","#9a86d0","#d9ccff"],endBg:["#3a2468","#140a2c"]}};   /* frost: amethyst ice */
 // styles: one word picks the whole look (palette × set × caption × transition × particles); the sound profile with the same name lives in sound/design.py
 const STYLES={
   rising:    {palette:'rising', set:'mountains',caption:'pop',     motion:'classic',fx:'none'},
@@ -402,7 +403,7 @@ window.setFrame=(t)=>{
    bt.style.transform=`translateY(${(1-q)*30+press*8}px) scale(${.85+.15*q-.05*press})`;bt.style.boxShadow=`0 0 ${40+30*press}px rgba(246,212,154,.6),0 ${8-8*press}px 0 #8c5a34`;
    bl.style.transform=`rotate(${Math.sin(d*18)*18*Math.max(0,1-Math.abs(d-2.0)/.5)}deg)`;}
   ['e1','e2','e3'].forEach((id,j)=>{const q=eb((t-SND.sig_hit-.1-j*.3)/.5),el=document.getElementById(id);el.style.opacity=cl((t-SND.sig_hit-.1-j*.3)/.2);el.style.transform=`translateY(${(1-q)*24}px)`});
-  if(e>0)cap.innerHTML='';
+  if(e>0){cap.innerHTML='';SB.style.opacity=0;}
 };
 </script>
 <script src="lib_cast.js"></script><script src="lib_props.js"></script><script src="lib_transitions.js"></script>

@@ -1,0 +1,652 @@
+{
+ "duration": 56.181,
+ "segments": [
+  {
+   "id": "hook",
+   "text": "Every zodiac sign has its own tarot card. Here is yours.",
+   "start": 0.12,
+   "end": 4.727,
+   "words": [
+    {
+     "w": "Every",
+     "t": 0.12
+    },
+    {
+     "w": "zodiac",
+     "t": 0.568
+    },
+    {
+     "w": "sign",
+     "t": 1.08
+    },
+    {
+     "w": "has",
+     "t": 1.464
+    },
+    {
+     "w": "its",
+     "t": 1.784
+    },
+    {
+     "w": "own",
+     "t": 2.104
+    },
+    {
+     "w": "tarot",
+     "t": 2.423
+    },
+    {
+     "w": "card.",
+     "t": 2.871
+    },
+    {
+     "w": "Here",
+     "t": 3.447
+    },
+    {
+     "w": "is",
+     "t": 3.831
+    },
+    {
+     "w": "yours.",
+     "t": 4.087
+    }
+   ]
+  },
+  {
+   "id": "aries",
+   "sign": "aries",
+   "title": "THE EMPEROR",
+   "num": "IV",
+   "line": "you build your own kingdom",
+   "text": "Aries. The Emperor. You build your own kingdom.",
+   "start": 4.947,
+   "end": 7.855,
+   "words": [
+    {
+     "w": "Aries.",
+     "t": 4.947
+    },
+    {
+     "w": "The",
+     "t": 5.416
+    },
+    {
+     "w": "Emperor.",
+     "t": 5.65
+    },
+    {
+     "w": "You",
+     "t": 6.213
+    },
+    {
+     "w": "build",
+     "t": 6.448
+    },
+    {
+     "w": "your",
+     "t": 6.776
+    },
+    {
+     "w": "own",
+     "t": 7.058
+    },
+    {
+     "w": "kingdom.",
+     "t": 7.292
+    }
+   ]
+  },
+  {
+   "id": "taurus",
+   "sign": "taurus",
+   "title": "THE HIEROPHANT",
+   "num": "V",
+   "line": "you keep what is sacred",
+   "text": "Taurus. The Hierophant. You keep what is sacred.",
+   "start": 8.075,
+   "end": 11.345,
+   "words": [
+    {
+     "w": "Taurus.",
+     "t": 8.075
+    },
+    {
+     "w": "The",
+     "t": 8.646
+    },
+    {
+     "w": "Hierophant.",
+     "t": 8.906
+    },
+    {
+     "w": "You",
+     "t": 9.684
+    },
+    {
+     "w": "keep",
+     "t": 9.944
+    },
+    {
+     "w": "what",
+     "t": 10.255
+    },
+    {
+     "w": "is",
+     "t": 10.567
+    },
+    {
+     "w": "sacred.",
+     "t": 10.774
+    }
+   ]
+  },
+  {
+   "id": "gemini",
+   "sign": "gemini",
+   "title": "THE LOVERS",
+   "num": "VI",
+   "line": "every choice is a love story",
+   "text": "Gemini. The Lovers. Every choice you make is a love story.",
+   "start": 11.565,
+   "end": 16.009,
+   "words": [
+    {
+     "w": "Gemini.",
+     "t": 11.565
+    },
+    {
+     "w": "The",
+     "t": 12.208
+    },
+    {
+     "w": "Lovers.",
+     "t": 12.501
+    },
+    {
+     "w": "Every",
+     "t": 13.144
+    },
+    {
+     "w": "choice",
+     "t": 13.553
+    },
+    {
+     "w": "you",
+     "t": 14.021
+    },
+    {
+     "w": "make",
+     "t": 14.313
+    },
+    {
+     "w": "is",
+     "t": 14.664
+    },
+    {
+     "w": "a",
+     "t": 14.898
+    },
+    {
+     "w": "love",
+     "t": 15.073
+    },
+    {
+     "w": "story.",
+     "t": 15.424
+    }
+   ]
+  },
+  {
+   "id": "cancer",
+   "sign": "cancer",
+   "title": "THE CHARIOT",
+   "num": "VII",
+   "line": "your heart drives you forward",
+   "text": "Cancer. The Chariot. Your heart drives you forward.",
+   "start": 16.229,
+   "end": 19.609,
+   "words": [
+    {
+     "w": "Cancer.",
+     "t": 16.229
+    },
+    {
+     "w": "The",
+     "t": 16.792
+    },
+    {
+     "w": "Chariot.",
+     "t": 17.048
+    },
+    {
+     "w": "Your",
+     "t": 17.663
+    },
+    {
+     "w": "heart",
+     "t": 17.97
+    },
+    {
+     "w": "drives",
+     "t": 18.328
+    },
+    {
+     "w": "you",
+     "t": 18.738
+    },
+    {
+     "w": "forward.",
+     "t": 18.994
+    }
+   ]
+  },
+  {
+   "id": "leo",
+   "sign": "leo",
+   "title": "STRENGTH",
+   "num": "VIII",
+   "line": "gentle, and unstoppable",
+   "text": "Leo. Strength. Your power is gentle, and unstoppable.",
+   "start": 19.829,
+   "end": 23.901,
+   "words": [
+    {
+     "w": "Leo.",
+     "t": 19.829
+    },
+    {
+     "w": "Strength.",
+     "t": 20.294
+    },
+    {
+     "w": "Your",
+     "t": 21.05
+    },
+    {
+     "w": "power",
+     "t": 21.4
+    },
+    {
+     "w": "is",
+     "t": 21.807
+    },
+    {
+     "w": "gentle,",
+     "t": 22.04
+    },
+    {
+     "w": "and",
+     "t": 22.68
+    },
+    {
+     "w": "unstoppable.",
+     "t": 22.971
+    }
+   ]
+  },
+  {
+   "id": "virgo",
+   "sign": "virgo",
+   "title": "THE HERMIT",
+   "num": "IX",
+   "line": "you carry a light for others",
+   "text": "Virgo. The Hermit. You carry a light for others.",
+   "start": 24.121,
+   "end": 27.115,
+   "words": [
+    {
+     "w": "Virgo.",
+     "t": 24.121
+    },
+    {
+     "w": "The",
+     "t": 24.589
+    },
+    {
+     "w": "Hermit.",
+     "t": 24.823
+    },
+    {
+     "w": "You",
+     "t": 25.338
+    },
+    {
+     "w": "carry",
+     "t": 25.572
+    },
+    {
+     "w": "a",
+     "t": 25.899
+    },
+    {
+     "w": "light",
+     "t": 26.039
+    },
+    {
+     "w": "for",
+     "t": 26.367
+    },
+    {
+     "w": "others.",
+     "t": 26.601
+    }
+   ]
+  },
+  {
+   "id": "libra",
+   "sign": "libra",
+   "title": "JUSTICE",
+   "num": "XI",
+   "line": "you can't rest until it's fair",
+   "text": "Libra. Justice. You can't rest until it's fair.",
+   "start": 27.335,
+   "end": 30.694,
+   "words": [
+    {
+     "w": "Libra.",
+     "t": 27.335
+    },
+    {
+     "w": "Justice.",
+     "t": 27.877
+    },
+    {
+     "w": "You",
+     "t": 28.527
+    },
+    {
+     "w": "can't",
+     "t": 28.798
+    },
+    {
+     "w": "rest",
+     "t": 29.177
+    },
+    {
+     "w": "until",
+     "t": 29.502
+    },
+    {
+     "w": "it's",
+     "t": 29.881
+    },
+    {
+     "w": "fair.",
+     "t": 30.206
+    }
+   ]
+  },
+  {
+   "id": "scorpio",
+   "sign": "scorpio",
+   "title": "DEATH",
+   "num": "XIII",
+   "line": "not an ending \u2014 a rebirth",
+   "text": "Scorpio. Death. Not an ending. A rebirth.",
+   "start": 30.914,
+   "end": 33.674,
+   "words": [
+    {
+     "w": "Scorpio.",
+     "t": 30.914
+    },
+    {
+     "w": "Death.",
+     "t": 31.495
+    },
+    {
+     "w": "Not",
+     "t": 31.979
+    },
+    {
+     "w": "an",
+     "t": 32.221
+    },
+    {
+     "w": "ending.",
+     "t": 32.415
+    },
+    {
+     "w": "A",
+     "t": 32.948
+    },
+    {
+     "w": "rebirth.",
+     "t": 33.093
+    }
+   ]
+  },
+  {
+   "id": "sagittarius",
+   "sign": "sagittarius",
+   "title": "TEMPERANCE",
+   "num": "XIV",
+   "line": "you find the middle path",
+   "text": "Sagittarius. Temperance. You find the middle path.",
+   "start": 33.894,
+   "end": 37.435,
+   "words": [
+    {
+     "w": "Sagittarius.",
+     "t": 33.894
+    },
+    {
+     "w": "Temperance.",
+     "t": 34.779
+    },
+    {
+     "w": "You",
+     "t": 35.609
+    },
+    {
+     "w": "find",
+     "t": 35.886
+    },
+    {
+     "w": "the",
+     "t": 36.218
+    },
+    {
+     "w": "middle",
+     "t": 36.494
+    },
+    {
+     "w": "path.",
+     "t": 36.937
+    }
+   ]
+  },
+  {
+   "id": "capricorn",
+   "sign": "capricorn",
+   "title": "THE DEVIL",
+   "num": "XV",
+   "line": "you know temptation, and master it",
+   "text": "Capricorn. The Devil. You know temptation, and you master it.",
+   "start": 37.655,
+   "end": 42.015,
+   "words": [
+    {
+     "w": "Capricorn.",
+     "t": 37.655
+    },
+    {
+     "w": "The",
+     "t": 38.418
+    },
+    {
+     "w": "Devil.",
+     "t": 38.69
+    },
+    {
+     "w": "You",
+     "t": 39.235
+    },
+    {
+     "w": "know",
+     "t": 39.508
+    },
+    {
+     "w": "temptation,",
+     "t": 39.835
+    },
+    {
+     "w": "and",
+     "t": 40.652
+    },
+    {
+     "w": "you",
+     "t": 40.925
+    },
+    {
+     "w": "master",
+     "t": 41.198
+    },
+    {
+     "w": "it.",
+     "t": 41.634
+    }
+   ]
+  },
+  {
+   "id": "aquarius",
+   "sign": "aquarius",
+   "title": "THE STAR",
+   "num": "XVII",
+   "line": "you are someone's hope",
+   "text": "Aquarius. The Star. You are someone's hope.",
+   "start": 42.235,
+   "end": 45.137,
+   "words": [
+    {
+     "w": "Aquarius.",
+     "t": 42.235
+    },
+    {
+     "w": "The",
+     "t": 42.897
+    },
+    {
+     "w": "Star.",
+     "t": 43.152
+    },
+    {
+     "w": "You",
+     "t": 43.61
+    },
+    {
+     "w": "are",
+     "t": 43.865
+    },
+    {
+     "w": "someone's",
+     "t": 44.119
+    },
+    {
+     "w": "hope.",
+     "t": 44.679
+    }
+   ]
+  },
+  {
+   "id": "pisces",
+   "sign": "pisces",
+   "title": "THE MOON",
+   "num": "XVIII",
+   "line": "you see what hides in the dark",
+   "text": "Pisces. The Moon. You see what hides in the dark.",
+   "start": 45.357,
+   "end": 48.674,
+   "words": [
+    {
+     "w": "Pisces.",
+     "t": 45.357
+    },
+    {
+     "w": "The",
+     "t": 45.91
+    },
+    {
+     "w": "Moon.",
+     "t": 46.161
+    },
+    {
+     "w": "You",
+     "t": 46.614
+    },
+    {
+     "w": "see",
+     "t": 46.865
+    },
+    {
+     "w": "what",
+     "t": 47.116
+    },
+    {
+     "w": "hides",
+     "t": 47.418
+    },
+    {
+     "w": "in",
+     "t": 47.769
+    },
+    {
+     "w": "the",
+     "t": 47.97
+    },
+    {
+     "w": "dark.",
+     "t": 48.221
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "text": "Which card is yours? Subscribe for your next reading.",
+   "start": 48.894,
+   "end": 52.561,
+   "words": [
+    {
+     "w": "Which",
+     "t": 48.894
+    },
+    {
+     "w": "card",
+     "t": 49.277
+    },
+    {
+     "w": "is",
+     "t": 49.605
+    },
+    {
+     "w": "yours?",
+     "t": 49.824
+    },
+    {
+     "w": "Subscribe",
+     "t": 50.371
+    },
+    {
+     "w": "for",
+     "t": 50.973
+    },
+    {
+     "w": "your",
+     "t": 51.247
+    },
+    {
+     "w": "next",
+     "t": 51.576
+    },
+    {
+     "w": "reading.",
+     "t": 51.904
+    }
+   ]
+  }
+ ],
+ "keys": [],
+ "style": "mystic",
+ "format": "tarot"
+}

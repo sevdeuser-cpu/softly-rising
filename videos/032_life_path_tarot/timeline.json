@@ -1,0 +1,934 @@
+{
+ "duration": 85.536,
+ "segments": [
+  {
+   "id": "hook",
+   "text": "Add up every digit of your birthday. Keep adding until only one number is left. That's your life path number, and it points to a tarot card.",
+   "start": 0.12,
+   "end": 10.284,
+   "words": [
+    {
+     "w": "Add",
+     "t": 0.12
+    },
+    {
+     "w": "up",
+     "t": 0.409
+    },
+    {
+     "w": "every",
+     "t": 0.64
+    },
+    {
+     "w": "digit",
+     "t": 1.044
+    },
+    {
+     "w": "of",
+     "t": 1.448
+    },
+    {
+     "w": "your",
+     "t": 1.679
+    },
+    {
+     "w": "birthday.",
+     "t": 2.026
+    },
+    {
+     "w": "Keep",
+     "t": 2.777
+    },
+    {
+     "w": "adding",
+     "t": 3.123
+    },
+    {
+     "w": "until",
+     "t": 3.585
+    },
+    {
+     "w": "only",
+     "t": 3.989
+    },
+    {
+     "w": "one",
+     "t": 4.336
+    },
+    {
+     "w": "number",
+     "t": 4.625
+    },
+    {
+     "w": "is",
+     "t": 5.087
+    },
+    {
+     "w": "left.",
+     "t": 5.318
+    },
+    {
+     "w": "That's",
+     "t": 5.838
+    },
+    {
+     "w": "your",
+     "t": 6.3
+    },
+    {
+     "w": "life",
+     "t": 6.646
+    },
+    {
+     "w": "path",
+     "t": 6.993
+    },
+    {
+     "w": "number,",
+     "t": 7.339
+    },
+    {
+     "w": "and",
+     "t": 7.974
+    },
+    {
+     "w": "it",
+     "t": 8.263
+    },
+    {
+     "w": "points",
+     "t": 8.494
+    },
+    {
+     "w": "to",
+     "t": 8.956
+    },
+    {
+     "w": "a",
+     "t": 9.187
+    },
+    {
+     "w": "tarot",
+     "t": 9.36
+    },
+    {
+     "w": "card.",
+     "t": 9.765
+    }
+   ]
+  },
+  {
+   "id": "n1",
+   "sign": "aries",
+   "icon": "n1",
+   "glyph": "1",
+   "label": "LIFE PATH 1",
+   "title": "THE MAGICIAN",
+   "num": "I",
+   "line": "you make ideas real",
+   "text": "Life path one. The Magician. You already have every tool you need, and you turn ideas into real things.",
+   "start": 10.504,
+   "end": 18.248,
+   "words": [
+    {
+     "w": "Life",
+     "t": 10.504
+    },
+    {
+     "w": "path",
+     "t": 10.859
+    },
+    {
+     "w": "one.",
+     "t": 11.214
+    },
+    {
+     "w": "The",
+     "t": 11.687
+    },
+    {
+     "w": "Magician.",
+     "t": 11.982
+    },
+    {
+     "w": "You",
+     "t": 12.751
+    },
+    {
+     "w": "already",
+     "t": 13.046
+    },
+    {
+     "w": "have",
+     "t": 13.578
+    },
+    {
+     "w": "every",
+     "t": 13.933
+    },
+    {
+     "w": "tool",
+     "t": 14.347
+    },
+    {
+     "w": "you",
+     "t": 14.701
+    },
+    {
+     "w": "need,",
+     "t": 14.997
+    },
+    {
+     "w": "and",
+     "t": 15.529
+    },
+    {
+     "w": "you",
+     "t": 15.824
+    },
+    {
+     "w": "turn",
+     "t": 16.12
+    },
+    {
+     "w": "ideas",
+     "t": 16.475
+    },
+    {
+     "w": "into",
+     "t": 16.888
+    },
+    {
+     "w": "real",
+     "t": 17.243
+    },
+    {
+     "w": "things.",
+     "t": 17.598
+    }
+   ]
+  },
+  {
+   "id": "n2",
+   "sign": "aries",
+   "icon": "n2",
+   "glyph": "2",
+   "label": "LIFE PATH 2",
+   "title": "HIGH PRIESTESS",
+   "num": "II",
+   "line": "you already know",
+   "text": "Life path two. The High Priestess. You feel the truth long before anyone says it out loud.",
+   "start": 18.468,
+   "end": 25.25,
+   "words": [
+    {
+     "w": "Life",
+     "t": 18.468
+    },
+    {
+     "w": "path",
+     "t": 18.825
+    },
+    {
+     "w": "two.",
+     "t": 19.182
+    },
+    {
+     "w": "The",
+     "t": 19.658
+    },
+    {
+     "w": "High",
+     "t": 19.955
+    },
+    {
+     "w": "Priestess.",
+     "t": 20.312
+    },
+    {
+     "w": "You",
+     "t": 21.145
+    },
+    {
+     "w": "feel",
+     "t": 21.443
+    },
+    {
+     "w": "the",
+     "t": 21.8
+    },
+    {
+     "w": "truth",
+     "t": 22.097
+    },
+    {
+     "w": "long",
+     "t": 22.514
+    },
+    {
+     "w": "before",
+     "t": 22.871
+    },
+    {
+     "w": "anyone",
+     "t": 23.347
+    },
+    {
+     "w": "says",
+     "t": 23.822
+    },
+    {
+     "w": "it",
+     "t": 24.179
+    },
+    {
+     "w": "out",
+     "t": 24.417
+    },
+    {
+     "w": "loud.",
+     "t": 24.715
+    }
+   ]
+  },
+  {
+   "id": "n3",
+   "sign": "aries",
+   "icon": "n3",
+   "glyph": "3",
+   "label": "LIFE PATH 3",
+   "title": "THE EMPRESS",
+   "num": "III",
+   "line": "everything grows around you",
+   "text": "Life path three. The Empress. Your joy is creative, and everything around you grows.",
+   "start": 25.47,
+   "end": 31.783,
+   "words": [
+    {
+     "w": "Life",
+     "t": 25.47
+    },
+    {
+     "w": "path",
+     "t": 25.824
+    },
+    {
+     "w": "three.",
+     "t": 26.178
+    },
+    {
+     "w": "The",
+     "t": 26.768
+    },
+    {
+     "w": "Empress.",
+     "t": 27.063
+    },
+    {
+     "w": "Your",
+     "t": 27.771
+    },
+    {
+     "w": "joy",
+     "t": 28.125
+    },
+    {
+     "w": "is",
+     "t": 28.42
+    },
+    {
+     "w": "creative,",
+     "t": 28.656
+    },
+    {
+     "w": "and",
+     "t": 29.423
+    },
+    {
+     "w": "everything",
+     "t": 29.718
+    },
+    {
+     "w": "around",
+     "t": 30.426
+    },
+    {
+     "w": "you",
+     "t": 30.898
+    },
+    {
+     "w": "grows.",
+     "t": 31.193
+    }
+   ]
+  },
+  {
+   "id": "n4",
+   "sign": "aries",
+   "icon": "n4",
+   "glyph": "4",
+   "label": "LIFE PATH 4",
+   "title": "THE EMPEROR",
+   "num": "IV",
+   "line": "you build what lasts",
+   "text": "Life path four. The Emperor. You build what lasts, one steady stone at a time.",
+   "start": 32.003,
+   "end": 37.818,
+   "words": [
+    {
+     "w": "Life",
+     "t": 32.003
+    },
+    {
+     "w": "path",
+     "t": 32.345
+    },
+    {
+     "w": "four.",
+     "t": 32.687
+    },
+    {
+     "w": "The",
+     "t": 33.2
+    },
+    {
+     "w": "Emperor.",
+     "t": 33.485
+    },
+    {
+     "w": "You",
+     "t": 34.169
+    },
+    {
+     "w": "build",
+     "t": 34.454
+    },
+    {
+     "w": "what",
+     "t": 34.853
+    },
+    {
+     "w": "lasts,",
+     "t": 35.195
+    },
+    {
+     "w": "one",
+     "t": 35.766
+    },
+    {
+     "w": "steady",
+     "t": 36.051
+    },
+    {
+     "w": "stone",
+     "t": 36.507
+    },
+    {
+     "w": "at",
+     "t": 36.906
+    },
+    {
+     "w": "a",
+     "t": 37.134
+    },
+    {
+     "w": "time.",
+     "t": 37.305
+    }
+   ]
+  },
+  {
+   "id": "n5",
+   "sign": "aries",
+   "icon": "n5",
+   "glyph": "5",
+   "label": "LIFE PATH 5",
+   "title": "THE HIEROPHANT",
+   "num": "V",
+   "line": "you find your own truth",
+   "text": "Life path five. The Hierophant. You question every rule until you find the truth that's yours.",
+   "start": 38.038,
+   "end": 45.075,
+   "words": [
+    {
+     "w": "Life",
+     "t": 38.038
+    },
+    {
+     "w": "path",
+     "t": 38.399
+    },
+    {
+     "w": "five.",
+     "t": 38.76
+    },
+    {
+     "w": "The",
+     "t": 39.301
+    },
+    {
+     "w": "Hierophant.",
+     "t": 39.602
+    },
+    {
+     "w": "You",
+     "t": 40.504
+    },
+    {
+     "w": "question",
+     "t": 40.805
+    },
+    {
+     "w": "every",
+     "t": 41.406
+    },
+    {
+     "w": "rule",
+     "t": 41.827
+    },
+    {
+     "w": "until",
+     "t": 42.188
+    },
+    {
+     "w": "you",
+     "t": 42.609
+    },
+    {
+     "w": "find",
+     "t": 42.91
+    },
+    {
+     "w": "the",
+     "t": 43.271
+    },
+    {
+     "w": "truth",
+     "t": 43.571
+    },
+    {
+     "w": "that's",
+     "t": 43.992
+    },
+    {
+     "w": "yours.",
+     "t": 44.473
+    }
+   ]
+  },
+  {
+   "id": "n6",
+   "sign": "aries",
+   "icon": "n6",
+   "glyph": "6",
+   "label": "LIFE PATH 6",
+   "title": "THE LOVERS",
+   "num": "VI",
+   "line": "love is your compass",
+   "text": "Life path six. The Lovers. Love is your compass, and every big choice comes from the heart.",
+   "start": 45.295,
+   "end": 52.154,
+   "words": [
+    {
+     "w": "Life",
+     "t": 45.295
+    },
+    {
+     "w": "path",
+     "t": 45.647
+    },
+    {
+     "w": "six.",
+     "t": 45.998
+    },
+    {
+     "w": "The",
+     "t": 46.467
+    },
+    {
+     "w": "Lovers.",
+     "t": 46.76
+    },
+    {
+     "w": "Love",
+     "t": 47.405
+    },
+    {
+     "w": "is",
+     "t": 47.757
+    },
+    {
+     "w": "your",
+     "t": 47.991
+    },
+    {
+     "w": "compass,",
+     "t": 48.343
+    },
+    {
+     "w": "and",
+     "t": 49.047
+    },
+    {
+     "w": "every",
+     "t": 49.34
+    },
+    {
+     "w": "big",
+     "t": 49.75
+    },
+    {
+     "w": "choice",
+     "t": 50.043
+    },
+    {
+     "w": "comes",
+     "t": 50.512
+    },
+    {
+     "w": "from",
+     "t": 50.923
+    },
+    {
+     "w": "the",
+     "t": 51.274
+    },
+    {
+     "w": "heart.",
+     "t": 51.567
+    }
+   ]
+  },
+  {
+   "id": "n7",
+   "sign": "aries",
+   "icon": "n7",
+   "glyph": "7",
+   "label": "LIFE PATH 7",
+   "title": "THE CHARIOT",
+   "num": "VII",
+   "line": "quiet, and unstoppable",
+   "text": "Life path seven. The Chariot. Quiet, focused, and impossible to stop once you decide.",
+   "start": 52.374,
+   "end": 59.431,
+   "words": [
+    {
+     "w": "Life",
+     "t": 52.374
+    },
+    {
+     "w": "path",
+     "t": 52.759
+    },
+    {
+     "w": "seven.",
+     "t": 53.143
+    },
+    {
+     "w": "The",
+     "t": 53.785
+    },
+    {
+     "w": "Chariot.",
+     "t": 54.106
+    },
+    {
+     "w": "Quiet,",
+     "t": 54.876
+    },
+    {
+     "w": "focused,",
+     "t": 55.517
+    },
+    {
+     "w": "and",
+     "t": 56.287
+    },
+    {
+     "w": "impossible",
+     "t": 56.608
+    },
+    {
+     "w": "to",
+     "t": 57.378
+    },
+    {
+     "w": "stop",
+     "t": 57.634
+    },
+    {
+     "w": "once",
+     "t": 58.019
+    },
+    {
+     "w": "you",
+     "t": 58.404
+    },
+    {
+     "w": "decide.",
+     "t": 58.725
+    }
+   ]
+  },
+  {
+   "id": "n8",
+   "sign": "aries",
+   "icon": "n8",
+   "glyph": "8",
+   "label": "LIFE PATH 8",
+   "title": "STRENGTH",
+   "num": "VIII",
+   "line": "your power is soft",
+   "text": "Life path eight. Strength. Your power is soft, steady, and very real.",
+   "start": 59.651,
+   "end": 64.776,
+   "words": [
+    {
+     "w": "Life",
+     "t": 59.651
+    },
+    {
+     "w": "path",
+     "t": 59.985
+    },
+    {
+     "w": "eight.",
+     "t": 60.319
+    },
+    {
+     "w": "Strength.",
+     "t": 60.877
+    },
+    {
+     "w": "Your",
+     "t": 61.601
+    },
+    {
+     "w": "power",
+     "t": 61.935
+    },
+    {
+     "w": "is",
+     "t": 62.325
+    },
+    {
+     "w": "soft,",
+     "t": 62.548
+    },
+    {
+     "w": "steady,",
+     "t": 63.049
+    },
+    {
+     "w": "and",
+     "t": 63.662
+    },
+    {
+     "w": "very",
+     "t": 63.941
+    },
+    {
+     "w": "real.",
+     "t": 64.275
+    }
+   ]
+  },
+  {
+   "id": "n9",
+   "sign": "aries",
+   "icon": "n9",
+   "glyph": "9",
+   "label": "LIFE PATH 9",
+   "title": "THE HERMIT",
+   "num": "IX",
+   "line": "others find their way by your light",
+   "text": "Life path nine. The Hermit. You carry the lantern, and others find their way by your light.",
+   "start": 64.996,
+   "end": 71.266,
+   "words": [
+    {
+     "w": "Life",
+     "t": 64.996
+    },
+    {
+     "w": "path",
+     "t": 65.318
+    },
+    {
+     "w": "nine.",
+     "t": 65.64
+    },
+    {
+     "w": "The",
+     "t": 66.122
+    },
+    {
+     "w": "Hermit.",
+     "t": 66.39
+    },
+    {
+     "w": "You",
+     "t": 66.979
+    },
+    {
+     "w": "carry",
+     "t": 67.247
+    },
+    {
+     "w": "the",
+     "t": 67.622
+    },
+    {
+     "w": "lantern,",
+     "t": 67.89
+    },
+    {
+     "w": "and",
+     "t": 68.533
+    },
+    {
+     "w": "others",
+     "t": 68.801
+    },
+    {
+     "w": "find",
+     "t": 69.23
+    },
+    {
+     "w": "their",
+     "t": 69.551
+    },
+    {
+     "w": "way",
+     "t": 69.927
+    },
+    {
+     "w": "by",
+     "t": 70.194
+    },
+    {
+     "w": "your",
+     "t": 70.409
+    },
+    {
+     "w": "light.",
+     "t": 70.73
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "text": "Got eleven or twenty-two? Those are master numbers. Comment yours for part two, send this to a friend, and subscribe for your daily sky.",
+   "start": 71.486,
+   "end": 81.916,
+   "words": [
+    {
+     "w": "Got",
+     "t": 71.486
+    },
+    {
+     "w": "eleven",
+     "t": 71.793
+    },
+    {
+     "w": "or",
+     "t": 72.284
+    },
+    {
+     "w": "twenty-two?",
+     "t": 72.529
+    },
+    {
+     "w": "Those",
+     "t": 73.388
+    },
+    {
+     "w": "are",
+     "t": 73.817
+    },
+    {
+     "w": "master",
+     "t": 74.124
+    },
+    {
+     "w": "numbers.",
+     "t": 74.615
+    },
+    {
+     "w": "Comment",
+     "t": 75.351
+    },
+    {
+     "w": "yours",
+     "t": 75.903
+    },
+    {
+     "w": "for",
+     "t": 76.333
+    },
+    {
+     "w": "part",
+     "t": 76.64
+    },
+    {
+     "w": "two,",
+     "t": 77.008
+    },
+    {
+     "w": "send",
+     "t": 77.498
+    },
+    {
+     "w": "this",
+     "t": 77.866
+    },
+    {
+     "w": "to",
+     "t": 78.235
+    },
+    {
+     "w": "a",
+     "t": 78.48
+    },
+    {
+     "w": "friend,",
+     "t": 78.664
+    },
+    {
+     "w": "and",
+     "t": 79.339
+    },
+    {
+     "w": "subscribe",
+     "t": 79.646
+    },
+    {
+     "w": "for",
+     "t": 80.32
+    },
+    {
+     "w": "your",
+     "t": 80.627
+    },
+    {
+     "w": "daily",
+     "t": 80.995
+    },
+    {
+     "w": "sky.",
+     "t": 81.425
+    }
+   ]
+  }
+ ],
+ "hook": "YOUR LIFE PATH<br>TAROT CARD",
+ "keys": [],
+ "style": "mystic",
+ "format": "tarot",
+ "hookline": [
+  "15 \u00b7 03 \u00b7 1994",
+  "1+5+0+3+1+9+9+4 = 32",
+  "3+2 = 5"
+ ],
+ "ctatitle": "WHICH NUMBER<br>ARE YOU?"
+}

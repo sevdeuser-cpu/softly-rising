@@ -1,0 +1,406 @@
+{
+ "duration": 34.819,
+ "segments": [
+  {
+   "id": "hook",
+   "sign": "capricorn",
+   "text": "Capricorn, December has a message for you.",
+   "start": 0.12,
+   "end": 3.005,
+   "words": [
+    {
+     "w": "Capricorn,",
+     "t": 0.12
+    },
+    {
+     "w": "December",
+     "t": 0.868
+    },
+    {
+     "w": "has",
+     "t": 1.402
+    },
+    {
+     "w": "a",
+     "t": 1.669
+    },
+    {
+     "w": "message",
+     "t": 1.83
+    },
+    {
+     "w": "for",
+     "t": 2.31
+    },
+    {
+     "w": "you.",
+     "t": 2.578
+    }
+   ]
+  },
+  {
+   "id": "venus",
+   "sign": "capricorn",
+   "house": 11,
+   "title": "DEC 4",
+   "glyph": "\u2640",
+   "sub": "venus \u00b7 your people",
+   "text": "From December fourth, Venus warms your friendships. Someone's been thinking of you.",
+   "start": 3.225,
+   "end": 8.937,
+   "words": [
+    {
+     "w": "From",
+     "t": 3.225
+    },
+    {
+     "w": "December",
+     "t": 3.561
+    },
+    {
+     "w": "fourth,",
+     "t": 4.121
+    },
+    {
+     "w": "Venus",
+     "t": 4.737
+    },
+    {
+     "w": "warms",
+     "t": 5.129
+    },
+    {
+     "w": "your",
+     "t": 5.521
+    },
+    {
+     "w": "friendships.",
+     "t": 5.857
+    },
+    {
+     "w": "Someone's",
+     "t": 6.753
+    },
+    {
+     "w": "been",
+     "t": 7.369
+    },
+    {
+     "w": "thinking",
+     "t": 7.705
+    },
+    {
+     "w": "of",
+     "t": 8.265
+    },
+    {
+     "w": "you.",
+     "t": 8.489
+    }
+   ]
+  },
+  {
+   "id": "newmoon",
+   "sign": "capricorn",
+   "house": 12,
+   "title": "DEC 9",
+   "glyph": "\u25cf",
+   "sub": "new moon \u00b7 rest",
+   "text": "On the ninth, a new moon asks you to rest and dream.",
+   "start": 9.157,
+   "end": 12.329,
+   "words": [
+    {
+     "w": "On",
+     "t": 9.157
+    },
+    {
+     "w": "the",
+     "t": 9.341
+    },
+    {
+     "w": "ninth,",
+     "t": 9.571
+    },
+    {
+     "w": "a",
+     "t": 10.03
+    },
+    {
+     "w": "new",
+     "t": 10.168
+    },
+    {
+     "w": "moon",
+     "t": 10.398
+    },
+    {
+     "w": "asks",
+     "t": 10.674
+    },
+    {
+     "w": "you",
+     "t": 10.95
+    },
+    {
+     "w": "to",
+     "t": 11.18
+    },
+    {
+     "w": "rest",
+     "t": 11.364
+    },
+    {
+     "w": "and",
+     "t": 11.64
+    },
+    {
+     "w": "dream.",
+     "t": 11.87
+    }
+   ]
+  },
+  {
+   "id": "sun",
+   "sign": "capricorn",
+   "house": 1,
+   "title": "DEC 21",
+   "glyph": "\u2609",
+   "sub": "solstice \u00b7 you",
+   "text": "On the twenty-first, the spotlight turns to you. Step into it.",
+   "start": 12.549,
+   "end": 16.885,
+   "words": [
+    {
+     "w": "On",
+     "t": 12.549
+    },
+    {
+     "w": "the",
+     "t": 12.769
+    },
+    {
+     "w": "twenty-first,",
+     "t": 13.043
+    },
+    {
+     "w": "the",
+     "t": 13.921
+    },
+    {
+     "w": "spotlight",
+     "t": 14.196
+    },
+    {
+     "w": "turns",
+     "t": 14.799
+    },
+    {
+     "w": "to",
+     "t": 15.183
+    },
+    {
+     "w": "you.",
+     "t": 15.403
+    },
+    {
+     "w": "Step",
+     "t": 15.842
+    },
+    {
+     "w": "into",
+     "t": 16.171
+    },
+    {
+     "w": "it.",
+     "t": 16.5
+    }
+   ]
+  },
+  {
+   "id": "fullmoon",
+   "sign": "capricorn",
+   "house": 7,
+   "title": "DEC 24",
+   "glyph": "\u25cb",
+   "sub": "cold moon \u00b7 your relationships",
+   "text": "And around Christmas, the full moon shows where a bond needs balance.",
+   "start": 17.105,
+   "end": 21.576,
+   "words": [
+    {
+     "w": "And",
+     "t": 17.105
+    },
+    {
+     "w": "around",
+     "t": 17.365
+    },
+    {
+     "w": "Christmas,",
+     "t": 17.781
+    },
+    {
+     "w": "the",
+     "t": 18.509
+    },
+    {
+     "w": "full",
+     "t": 18.768
+    },
+    {
+     "w": "moon",
+     "t": 19.08
+    },
+    {
+     "w": "shows",
+     "t": 19.392
+    },
+    {
+     "w": "where",
+     "t": 19.756
+    },
+    {
+     "w": "a",
+     "t": 20.12
+    },
+    {
+     "w": "bond",
+     "t": 20.276
+    },
+    {
+     "w": "needs",
+     "t": 20.588
+    },
+    {
+     "w": "balance.",
+     "t": 20.952
+    }
+   ]
+  },
+  {
+   "id": "word",
+   "sign": "capricorn",
+   "word": "rest",
+   "text": "Your word for December: rest.",
+   "start": 21.796,
+   "end": 23.9,
+   "words": [
+    {
+     "w": "Your",
+     "t": 21.796
+    },
+    {
+     "w": "word",
+     "t": 22.147
+    },
+    {
+     "w": "for",
+     "t": 22.497
+    },
+    {
+     "w": "December:",
+     "t": 22.789
+    },
+    {
+     "w": "rest.",
+     "t": 23.374
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "sign": "capricorn",
+   "text": "Capricorn, subscribe so you never miss your sign's forecast. And comment a heart if you felt it.",
+   "start": 24.12,
+   "end": 31.199,
+   "words": [
+    {
+     "w": "Capricorn,",
+     "t": 24.12
+    },
+    {
+     "w": "subscribe",
+     "t": 24.945
+    },
+    {
+     "w": "so",
+     "t": 25.594
+    },
+    {
+     "w": "you",
+     "t": 25.83
+    },
+    {
+     "w": "never",
+     "t": 26.125
+    },
+    {
+     "w": "miss",
+     "t": 26.538
+    },
+    {
+     "w": "your",
+     "t": 26.892
+    },
+    {
+     "w": "sign's",
+     "t": 27.246
+    },
+    {
+     "w": "forecast.",
+     "t": 27.718
+    },
+    {
+     "w": "And",
+     "t": 28.485
+    },
+    {
+     "w": "comment",
+     "t": 28.78
+    },
+    {
+     "w": "a",
+     "t": 29.311
+    },
+    {
+     "w": "heart",
+     "t": 29.488
+    },
+    {
+     "w": "if",
+     "t": 29.901
+    },
+    {
+     "w": "you",
+     "t": 30.137
+    },
+    {
+     "w": "felt",
+     "t": 30.432
+    },
+    {
+     "w": "it.",
+     "t": 30.786
+    }
+   ]
+  }
+ ],
+ "hook": [
+  "CAPRICORN",
+  "in",
+  "DECEMBER"
+ ],
+ "keys": [
+  "venus",
+  "moon",
+  "sun",
+  "christmas",
+  "december",
+  "capricorn",
+  "rest",
+  "fourth",
+  "ninth",
+  "twenty-first"
+ ]
+}

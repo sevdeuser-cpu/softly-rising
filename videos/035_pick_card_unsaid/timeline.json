@@ -1,0 +1,365 @@
+{
+ "duration": 30.988,
+ "segments": [
+  {
+   "id": "hook",
+   "text": "Pick a card. It shows what they're not telling you.",
+   "start": 0.12,
+   "end": 3.206,
+   "words": [
+    {
+     "w": "Pick",
+     "t": 0.12
+    },
+    {
+     "w": "a",
+     "t": 0.401
+    },
+    {
+     "w": "card.",
+     "t": 0.541
+    },
+    {
+     "w": "It",
+     "t": 0.962
+    },
+    {
+     "w": "shows",
+     "t": 1.149
+    },
+    {
+     "w": "what",
+     "t": 1.476
+    },
+    {
+     "w": "they're",
+     "t": 1.756
+    },
+    {
+     "w": "not",
+     "t": 2.177
+    },
+    {
+     "w": "telling",
+     "t": 2.411
+    },
+    {
+     "w": "you.",
+     "t": 2.832
+    }
+   ]
+  },
+  {
+   "id": "wait",
+   "text": "Locked in? No switching.",
+   "start": 3.426,
+   "end": 4.824,
+   "words": [
+    {
+     "w": "Locked",
+     "t": 3.426
+    },
+    {
+     "w": "in?",
+     "t": 3.765
+    },
+    {
+     "w": "No",
+     "t": 4.061
+    },
+    {
+     "w": "switching.",
+     "t": 4.231
+    }
+   ]
+  },
+  {
+   "id": "c1",
+   "title": "THE MOON",
+   "num": "XVIII",
+   "icon": "moon",
+   "text": "Card one. The Moon. They're scared of how much they feel. The silence isn't distance. It's nerves.",
+   "start": 5.044,
+   "end": 12.49,
+   "words": [
+    {
+     "w": "Card",
+     "t": 5.044
+    },
+    {
+     "w": "one.",
+     "t": 5.399
+    },
+    {
+     "w": "The",
+     "t": 5.872
+    },
+    {
+     "w": "Moon.",
+     "t": 6.167
+    },
+    {
+     "w": "They're",
+     "t": 6.699
+    },
+    {
+     "w": "scared",
+     "t": 7.231
+    },
+    {
+     "w": "of",
+     "t": 7.703
+    },
+    {
+     "w": "how",
+     "t": 7.94
+    },
+    {
+     "w": "much",
+     "t": 8.235
+    },
+    {
+     "w": "they",
+     "t": 8.59
+    },
+    {
+     "w": "feel.",
+     "t": 8.944
+    },
+    {
+     "w": "The",
+     "t": 9.476
+    },
+    {
+     "w": "silence",
+     "t": 9.772
+    },
+    {
+     "w": "isn't",
+     "t": 10.303
+    },
+    {
+     "w": "distance.",
+     "t": 10.717
+    },
+    {
+     "w": "It's",
+     "t": 11.485
+    },
+    {
+     "w": "nerves.",
+     "t": 11.84
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "title": "THE LOVERS",
+   "num": "VI",
+   "icon": "lovers",
+   "text": "Card two. The Lovers. They've already chosen. They're just waiting for a sign from you.",
+   "start": 12.71,
+   "end": 18.694,
+   "words": [
+    {
+     "w": "Card",
+     "t": 12.71
+    },
+    {
+     "w": "two.",
+     "t": 13.033
+    },
+    {
+     "w": "The",
+     "t": 13.464
+    },
+    {
+     "w": "Lovers.",
+     "t": 13.734
+    },
+    {
+     "w": "They've",
+     "t": 14.327
+    },
+    {
+     "w": "already",
+     "t": 14.812
+    },
+    {
+     "w": "chosen.",
+     "t": 15.298
+    },
+    {
+     "w": "They're",
+     "t": 15.891
+    },
+    {
+     "w": "just",
+     "t": 16.376
+    },
+    {
+     "w": "waiting",
+     "t": 16.699
+    },
+    {
+     "w": "for",
+     "t": 17.185
+    },
+    {
+     "w": "a",
+     "t": 17.454
+    },
+    {
+     "w": "sign",
+     "t": 17.616
+    },
+    {
+     "w": "from",
+     "t": 17.939
+    },
+    {
+     "w": "you.",
+     "t": 18.263
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "title": "THE TOWER",
+   "num": "XVI",
+   "icon": "tower",
+   "text": "Card three. The Tower. Something honest is coming. Let them say it, and listen all the way.",
+   "start": 18.914,
+   "end": 25.943,
+   "words": [
+    {
+     "w": "Card",
+     "t": 18.914
+    },
+    {
+     "w": "three.",
+     "t": 19.269
+    },
+    {
+     "w": "The",
+     "t": 19.859
+    },
+    {
+     "w": "Tower.",
+     "t": 20.155
+    },
+    {
+     "w": "Something",
+     "t": 20.745
+    },
+    {
+     "w": "honest",
+     "t": 21.395
+    },
+    {
+     "w": "is",
+     "t": 21.868
+    },
+    {
+     "w": "coming.",
+     "t": 22.104
+    },
+    {
+     "w": "Let",
+     "t": 22.753
+    },
+    {
+     "w": "them",
+     "t": 23.049
+    },
+    {
+     "w": "say",
+     "t": 23.403
+    },
+    {
+     "w": "it,",
+     "t": 23.699
+    },
+    {
+     "w": "and",
+     "t": 24.112
+    },
+    {
+     "w": "listen",
+     "t": 24.407
+    },
+    {
+     "w": "all",
+     "t": 24.88
+    },
+    {
+     "w": "the",
+     "t": 25.175
+    },
+    {
+     "w": "way.",
+     "t": 25.471
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "text": "Comment your number, follow for tomorrow's cards, or go back and",
+   "start": 26.163,
+   "end": 30.418,
+   "words": [
+    {
+     "w": "Comment",
+     "t": 26.163
+    },
+    {
+     "w": "your",
+     "t": 26.642
+    },
+    {
+     "w": "number,",
+     "t": 26.961
+    },
+    {
+     "w": "follow",
+     "t": 27.546
+    },
+    {
+     "w": "for",
+     "t": 27.971
+    },
+    {
+     "w": "tomorrow's",
+     "t": 28.237
+    },
+    {
+     "w": "cards,",
+     "t": 28.875
+    },
+    {
+     "w": "or",
+     "t": 29.407
+    },
+    {
+     "w": "go",
+     "t": 29.62
+    },
+    {
+     "w": "back",
+     "t": 29.833
+    },
+    {
+     "w": "and",
+     "t": 30.152
+    }
+   ]
+  }
+ ],
+ "hook": "PICK A CARD",
+ "keys": [],
+ "style": "pick",
+ "format": "pick",
+ "ctatitle": "COMMENT<br>YOUR NUMBER",
+ "kicker": "what they're not telling you",
+ "ending": "loop"
+}

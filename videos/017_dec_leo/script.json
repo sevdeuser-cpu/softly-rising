@@ -1,0 +1,76 @@
+{
+ "title": "Leo in December 2026",
+ "voice": "af_nicole:0.7,af_heart:0.3",
+ "speed": 1.08,
+ "hook": [
+  "LEO",
+  "in",
+  "DECEMBER"
+ ],
+ "keys": [
+  "venus",
+  "moon",
+  "sun",
+  "christmas",
+  "december",
+  "leo",
+  "joy",
+  "fourth",
+  "ninth",
+  "twenty-first"
+ ],
+ "segments": [
+  {
+   "id": "hook",
+   "sign": "leo",
+   "text": "Leo, here's what December is bringing you."
+  },
+  {
+   "id": "venus",
+   "sign": "leo",
+   "house": 4,
+   "title": "DEC 4",
+   "glyph": "\u2640",
+   "sub": "venus \u00b7 home",
+   "text": "From December fourth, Venus makes home feel like a hug again."
+  },
+  {
+   "id": "newmoon",
+   "sign": "leo",
+   "house": 5,
+   "title": "DEC 9",
+   "glyph": "\u25cf",
+   "sub": "new moon \u00b7 joy and romance",
+   "text": "On the ninth, a new moon sparks fresh joy. Make something just for fun."
+  },
+  {
+   "id": "sun",
+   "sign": "leo",
+   "house": 6,
+   "title": "DEC 21",
+   "glyph": "\u2609",
+   "sub": "solstice \u00b7 your daily rhythm",
+   "text": "On the twenty-first, the Sun turns your focus to routines that hold you up."
+  },
+  {
+   "id": "fullmoon",
+   "sign": "leo",
+   "house": 12,
+   "title": "DEC 24",
+   "glyph": "\u25cb",
+   "sub": "cold moon \u00b7 rest",
+   "text": "And around Christmas, the full moon closes a chapter, softly."
+  },
+  {
+   "id": "word",
+   "sign": "leo",
+   "word": "joy",
+   "text": "Your word for December: joy."
+  },
+  {
+   "id": "cta",
+   "sign": "leo",
+   "text": "Leo, subscribe for your reading every month, and send this to another Leo."
+  }
+ ]
+}

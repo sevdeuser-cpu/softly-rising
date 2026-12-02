@@ -5,22 +5,22 @@
 @font-face{font-family:"Cormorant";font-weight:500;font-style:italic;src:url("../node_modules/@fontsource/cormorant-garamond/files/cormorant-garamond-latin-500-italic.woff2")}
 @font-face{font-family:"Jost";font-weight:400;src:url("../node_modules/@fontsource/jost/files/jost-latin-400-normal.woff2")}
 *{box-sizing:border-box;margin:0;padding:0}
-html,body{width:1080px;height:1920px;overflow:hidden;background:#2a1633}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#1a0a2e}
 #stage{position:absolute;inset:0}
 #hud{position:absolute;inset:0;pointer-events:none}
 #label{position:absolute;left:0;right:0;top:230px;text-align:center}
-#label .n{font:600 96px Cinzel;letter-spacing:.08em;filter:drop-shadow(0 0 16px rgba(246,212,154,.5)) drop-shadow(0 3px 3px rgba(42,22,51,.8))}
+#label .n{font:600 96px Cinzel;letter-spacing:.08em;filter:drop-shadow(0 0 16px rgba(246,212,154,.5)) drop-shadow(0 3px 3px rgba(26,10,46,.8))}
 #label .n span{display:inline-block;background:linear-gradient(180deg,#fff6e2,#f6d49a 55%,#d49a5a);-webkit-background-clip:text;background-clip:text;color:transparent}
 #label .c{font:400 26px Jost;letter-spacing:.4em;color:#ffc79a;margin-top:10px}
-#cap{position:absolute;left:80px;right:80px;top:1440px;text-align:center;font:600 72px/1.15 Cormorant;color:#fff4e6;text-shadow:0 0 22px rgba(42,22,51,.95),0 3px 6px rgba(30,12,36,.9)}
+#cap{position:absolute;left:80px;right:80px;top:1440px;text-align:center;font:600 72px/1.15 Cormorant;color:#fff4e6;text-shadow:0 0 22px rgba(26,10,46,.95),0 3px 6px rgba(30,12,36,.9)}
 #cap span{display:inline-block;margin:0 .12em}
 #pbar{position:absolute;left:150px;right:150px;top:170px;display:flex;gap:10px}
 #pbar i{flex:1;height:7px;border-radius:4px;background:rgba(255,243,220,.18);overflow:hidden;display:block}
 #pbar i b{display:block;height:100%;background:linear-gradient(90deg,#f6d49a,#ffc79a);box-shadow:0 0 10px #f6d49a}
 #hooktxt{position:absolute;left:0;right:0;top:300px;text-align:center;opacity:0}
-#hooktxt .h1{font:600 118px Cinzel;letter-spacing:.05em;background:linear-gradient(180deg,#fff6e2,#f6d49a 55%,#d49a5a);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 22px rgba(246,212,154,.6)) drop-shadow(0 4px 4px rgba(42,22,51,.9))}
-#hooktxt .h2{font:500 italic 70px Cormorant;color:#ffc79a;margin:6px 0;text-shadow:0 3px 8px rgba(42,22,51,.9)}
-#end{position:absolute;inset:0;opacity:0;background:radial-gradient(90% 60% at 50% 42%,rgba(140,63,94,.6),rgba(42,22,51,.97))}
+#hooktxt .h1{font:600 118px Cinzel;letter-spacing:.05em;background:linear-gradient(180deg,#fff6e2,#f6d49a 55%,#d49a5a);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 22px rgba(246,212,154,.6)) drop-shadow(0 4px 4px rgba(26,10,46,.9))}
+#hooktxt .h2{font:500 italic 70px Cormorant;color:#ffc79a;margin:6px 0;text-shadow:0 3px 8px rgba(26,10,46,.9)}
+#end{position:absolute;inset:0;opacity:0;background:radial-gradient(90% 60% at 50% 42%,rgba(90,42,138,.6),rgba(26,10,46,.97))}
 #pp{position:absolute;left:290px;top:520px;width:500px;height:500px;border-radius:50%;overflow:hidden;box-shadow:0 0 80px rgba(243,200,115,.45),0 0 0 3px rgba(243,200,115,.6)}
 #pp img{width:100%;height:100%;object-fit:cover}
 .etxt{position:absolute;left:0;right:0;text-align:center}
@@ -34,7 +34,7 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#2a1633}
 <script>
 // ---------- palette (channel colours: plum night, rose horizon, gold) ----------
 const C={ // SOFTLY RISING signature palette: "the rising hour" — aubergine sky melting into coral dawn
-  sky0:"#2a1633",sky1:"#4a2445",sky2:"#8c3f5e",hz:"#e9786a",hz2:"#ffc79a",m1:"#8e5272",m2:"#6c3c5e",m3:"#52304d",gnd:"#3b2139",
+  sky0:"#1a0a2e",sky1:"#2d1150",sky2:"#5a2a8a",hz:"#e9786a",hz2:"#ffc79a",m1:"#5e3a8e",m2:"#44266e",m3:"#321a55",gnd:"#22113c",
   gold:"#f6d49a",gold2:"#fff3dc",rose:"#ff8f7a",skin:"#f6d2bd",skin2:"#e6b8a0",
   hair:"#e9c27f",hairS:"#c99a5c",bow:"#f49f86",dress:"#f6e3c6",dress2:"#e4c59e",
   hair2:"#3a2230",shirt:"#5e3560",pants:"#3a2140",cream:"#fff6ea"};
@@ -194,7 +194,7 @@ const SCENES={
    let s='';ORDER.forEach((id,i)=>{const a=-Math.PI/2+i/7*Math.PI*2,x=540+Math.cos(a)*250,y=700+Math.sin(a)*250,p=eo((u-i*.12)/.5);
      s+=planet(id,x,y,32,p,t)});
    s+=`<circle cx="540" cy="700" r="${250}" fill="none" stroke="${C.gold}" stroke-width="2" opacity=".5" stroke-dasharray="3 10"/>`;
-   s+=`<g transform="translate(540,700)" opacity="${eo((u-.8)/.6)}"><rect x="-120" y="-60" width="240" height="120" rx="26" fill="#fff4e6"/><path d="M-30,58 L-58,96 L4,58Z" fill="#fff4e6"/><text x="0" y="16" text-anchor="middle" font-family="DejaVu Sans" font-size="54" fill="#8c3f5e">☉ ☽ ♄</text></g>`;
+   s+=`<g transform="translate(540,700)" opacity="${eo((u-.8)/.6)}"><rect x="-120" y="-60" width="240" height="120" rx="26" fill="#fff4e6"/><path d="M-30,58 L-58,96 L4,58Z" fill="#fff4e6"/><text x="0" y="16" text-anchor="middle" font-family="DejaVu Sans" font-size="54" fill="#5a2a8a">☉ ☽ ♄</text></g>`;
    return s+woman(GX-160,GY,SC,{la:12,ra:12,look:10},t)+man(GX+170,GY,SC,{la:8,ra:30,look:8},t,{flip:true});
  },
 };

@@ -1,0 +1,76 @@
+{
+ "title": "Capricorn in December 2026",
+ "voice": "af_nicole:0.7,af_heart:0.3",
+ "speed": 1.08,
+ "hook": [
+  "CAPRICORN",
+  "in",
+  "DECEMBER"
+ ],
+ "keys": [
+  "venus",
+  "moon",
+  "sun",
+  "christmas",
+  "december",
+  "capricorn",
+  "rest",
+  "fourth",
+  "ninth",
+  "twenty-first"
+ ],
+ "segments": [
+  {
+   "id": "hook",
+   "sign": "capricorn",
+   "text": "Capricorn, December has a message for you."
+  },
+  {
+   "id": "venus",
+   "sign": "capricorn",
+   "house": 11,
+   "title": "DEC 4",
+   "glyph": "\u2640",
+   "sub": "venus \u00b7 your people",
+   "text": "From December fourth, Venus warms your friendships. Someone's been thinking of you."
+  },
+  {
+   "id": "newmoon",
+   "sign": "capricorn",
+   "house": 12,
+   "title": "DEC 9",
+   "glyph": "\u25cf",
+   "sub": "new moon \u00b7 rest",
+   "text": "On the ninth, a new moon asks you to rest and dream."
+  },
+  {
+   "id": "sun",
+   "sign": "capricorn",
+   "house": 1,
+   "title": "DEC 21",
+   "glyph": "\u2609",
+   "sub": "solstice \u00b7 you",
+   "text": "On the twenty-first, the spotlight turns to you. Step into it."
+  },
+  {
+   "id": "fullmoon",
+   "sign": "capricorn",
+   "house": 7,
+   "title": "DEC 24",
+   "glyph": "\u25cb",
+   "sub": "cold moon \u00b7 your relationships",
+   "text": "And around Christmas, the full moon shows where a bond needs balance."
+  },
+  {
+   "id": "word",
+   "sign": "capricorn",
+   "word": "rest",
+   "text": "Your word for December: rest."
+  },
+  {
+   "id": "cta",
+   "sign": "capricorn",
+   "text": "Capricorn, subscribe so you never miss your sign's forecast. And comment a heart if you felt it."
+  }
+ ]
+}

@@ -16,7 +16,7 @@ svg.p{width:540px;height:960px;border-radius:16px;display:block}
 <script src="lib_draw.js"></script><script>
 const t=3.2;
 const paperTex=(id,op)=>`<filter id="${id}"><feTurbulence type="fractalNoise" baseFrequency=".75" numOctaves="3" seed="4"/><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncA type="table" tableValues="0 ${op}"/></feComponentTransfer><feComposite in2="SourceGraphic" operator="in"/><feBlend in2="SourceGraphic" mode="multiply"/></filter>`;
-const shadow=`<filter id="sh" x="-10%" y="-10%" width="130%" height="130%"><feDropShadow dx="0" dy="14" stdDeviation="12" flood-color="#1a0818" flood-opacity=".55"/></filter>`;
+const shadow=`<filter id="sh" x="-10%" y="-10%" width="130%" height="130%"><feDropShadow dx="0" dy="14" stdDeviation="12" flood-color="#0d0418" flood-opacity=".55"/></filter>`;
 // ---------- A: PAPER CUT ----------
 (function(){
   const wav=(y,amp,seed,col,id)=>{let d=`M-20,1920 L-20,${y}`;for(let x=-20;x<=1100;x+=36){d+=` L${x},${y-amp*(.5+.5*Math.sin(x*.012+seed))+Math.sin(x*.21+seed)*4}`}return `<path d="${d} L1100,1920Z" fill="${col}" filter="url(#sh)"/>`};
@@ -33,7 +33,7 @@ const shadow=`<filter id="sh" x="-10%" y="-10%" width="130%" height="130%"><feDr
 })();
 // ---------- B: LIVING TAROT ----------
 (function(){
-  let s=`<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a1633"/><stop offset="1" stop-color="#4a2445"/></linearGradient>
+  let s=`<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a0a2e"/><stop offset="1" stop-color="#2d1150"/></linearGradient>
    <linearGradient id="cardsky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3d1d44"/><stop offset=".55" stop-color="#a04a66"/><stop offset=".78" stop-color="#f08f72"/><stop offset="1" stop-color="#ffd0a0"/></linearGradient>
    <filter id="glow2"><feGaussianBlur stdDeviation="14" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
    <clipPath id="cw"><rect x="190" y="360" width="700" height="1060" rx="18"/></clipPath>${shadow}</defs>
@@ -50,7 +50,7 @@ const shadow=`<filter id="sh" x="-10%" y="-10%" width="130%" height="130%"><feDr
    <rect x="190" y="360" width="700" height="1060" rx="18" fill="none" stroke="#c99a5c" stroke-width="5"/>
    <text x="540" y="345" text-anchor="middle" font-family="Cinzel" font-weight="600" font-size="34" fill="#8c5a2c">I</text>
    <rect x="300" y="1380" width="480" height="80" rx="8" fill="#f6e3c6" stroke="#c99a5c" stroke-width="3"/>
-   <text x="540" y="1434" text-anchor="middle" font-family="Cinzel" font-weight="600" font-size="44" fill="#6c3c5e">SUNDAY · THE SUN</text>`;
+   <text x="540" y="1434" text-anchor="middle" font-family="Cinzel" font-weight="600" font-size="44" fill="#44266e">SUNDAY · THE SUN</text>`;
   [[176,326],[904,326],[176,1474],[904,1474]].forEach(([x,y])=>s+=`<path d="${'M0,-18 C3,-3 3,-3 18,0 C3,3 3,3 0,18 C-3,3 -3,3 -18,0 C-3,-3 -3,-3 0,-18Z'}" transform="translate(${x},${y})" fill="#c99a5c"/>`);
   s+=`</g><text x="540" y="1650" text-anchor="middle" font-family="Cormorant" font-weight="600" font-size="68" fill="#fff4e6">You were born to be seen.</text>
    <text x="540" y="210" text-anchor="middle" font-family="Jost" font-size="30" letter-spacing="10" fill="#ffc79a">YOUR BIRTH DAY CARD · 1 / 7</text>`;

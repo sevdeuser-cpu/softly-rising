@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# usage: ./make_video.sh <video_id> <scenes_file.js> <cover_time_seconds> '<cover lines json>'
+# usage: ./make_video.sh <video_id> <scenes_file.js | format_xxx.html> <cover_time_seconds> '<cover lines json>'
 # expects videos/<id>/script.json and engine/<scenes_file.js>
 set -e
 cd "$(dirname "$0")"
@@ -11,8 +11,13 @@ export PYTHONUTF8=1
 $PY sound/build_voice.py videos/$ID
 $PY sound/design.py videos/$ID
 mkdir -p out/covers
-node engine/render_video.js "engine/scene_vector.html?scenes=$SCN" videos/$ID out/$ID.mp4
-COVER_TOP=${COVER_TOP:-1490} node engine/cover.js "engine/scene_vector.html?scenes=$SCN" videos/$ID $CT out/covers/${ID}_cover.png "$CL"
+case "$SCN" in *.html) ENG="engine/$SCN";; *) ENG="engine/scene_vector.html?scenes=$SCN";; esac
+node engine/render_video.js "$ENG" videos/$ID out/$ID.mp4
+if [[ "$SCN" == *.html ]]; then  # format engines: cover = the strongest frame of the video itself
+  node engine/render_video.js "$ENG" videos/$ID out/covers/_tmp_$ID --stills $CT && ffmpeg -y -v error -i out/covers/_tmp_${ID}_$CT.jpg out/covers/${ID}_cover.png && rm -f out/covers/_tmp_${ID}_$CT.jpg
+else
+  COVER_TOP=${COVER_TOP:-1490} node engine/cover.js "$ENG" videos/$ID $CT out/covers/${ID}_cover.png "$CL"
+fi
 # title/description/tags travel with the video (Windows line endings so Notepad shows them right)
-[ -s videos/$ID/metadata.md ] && sed 's/$/\r/' videos/$ID/metadata.md > out/${ID}_metadata.txt
+[ -s videos/$ID/metadata.md ] && sed 's/$//' videos/$ID/metadata.md > out/${ID}_metadata.txt
 echo "OK out/$ID.mp4 out/covers/${ID}_cover.png out/${ID}_metadata.txt"

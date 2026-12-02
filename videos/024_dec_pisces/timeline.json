@@ -1,0 +1,394 @@
+{
+ "duration": 34.337,
+ "segments": [
+  {
+   "id": "hook",
+   "sign": "pisces",
+   "text": "Pisces, this is your December.",
+   "start": 0.12,
+   "end": 2.205,
+   "words": [
+    {
+     "w": "Pisces,",
+     "t": 0.12
+    },
+    {
+     "w": "this",
+     "t": 0.693
+    },
+    {
+     "w": "is",
+     "t": 1.006
+    },
+    {
+     "w": "your",
+     "t": 1.214
+    },
+    {
+     "w": "December.",
+     "t": 1.527
+    }
+   ]
+  },
+  {
+   "id": "venus",
+   "sign": "pisces",
+   "house": 9,
+   "title": "DEC 4",
+   "glyph": "\u2640",
+   "sub": "venus \u00b7 adventure",
+   "text": "From December fourth, Venus makes you curious. Plan an adventure.",
+   "start": 2.425,
+   "end": 7.341,
+   "words": [
+    {
+     "w": "From",
+     "t": 2.425
+    },
+    {
+     "w": "December",
+     "t": 2.784
+    },
+    {
+     "w": "fourth,",
+     "t": 3.384
+    },
+    {
+     "w": "Venus",
+     "t": 4.043
+    },
+    {
+     "w": "makes",
+     "t": 4.463
+    },
+    {
+     "w": "you",
+     "t": 4.883
+    },
+    {
+     "w": "curious.",
+     "t": 5.182
+    },
+    {
+     "w": "Plan",
+     "t": 5.902
+    },
+    {
+     "w": "an",
+     "t": 6.261
+    },
+    {
+     "w": "adventure.",
+     "t": 6.501
+    }
+   ]
+  },
+  {
+   "id": "newmoon",
+   "sign": "pisces",
+   "house": 10,
+   "title": "DEC 9",
+   "glyph": "\u25cf",
+   "sub": "new moon \u00b7 your goals",
+   "text": "On the ninth, a new moon plants a seed for your goals.",
+   "start": 7.561,
+   "end": 10.69,
+   "words": [
+    {
+     "w": "On",
+     "t": 7.561
+    },
+    {
+     "w": "the",
+     "t": 7.737
+    },
+    {
+     "w": "ninth,",
+     "t": 7.957
+    },
+    {
+     "w": "a",
+     "t": 8.398
+    },
+    {
+     "w": "new",
+     "t": 8.53
+    },
+    {
+     "w": "moon",
+     "t": 8.75
+    },
+    {
+     "w": "plants",
+     "t": 9.015
+    },
+    {
+     "w": "a",
+     "t": 9.367
+    },
+    {
+     "w": "seed",
+     "t": 9.5
+    },
+    {
+     "w": "for",
+     "t": 9.764
+    },
+    {
+     "w": "your",
+     "t": 9.984
+    },
+    {
+     "w": "goals.",
+     "t": 10.249
+    }
+   ]
+  },
+  {
+   "id": "sun",
+   "sign": "pisces",
+   "house": 11,
+   "title": "DEC 21",
+   "glyph": "\u2609",
+   "sub": "solstice \u00b7 your people",
+   "text": "On the twenty-first, the Sun shines on your hopes and your people.",
+   "start": 10.91,
+   "end": 15.125,
+   "words": [
+    {
+     "w": "On",
+     "t": 10.91
+    },
+    {
+     "w": "the",
+     "t": 11.115
+    },
+    {
+     "w": "twenty-first,",
+     "t": 11.372
+    },
+    {
+     "w": "the",
+     "t": 12.195
+    },
+    {
+     "w": "Sun",
+     "t": 12.452
+    },
+    {
+     "w": "shines",
+     "t": 12.709
+    },
+    {
+     "w": "on",
+     "t": 13.12
+    },
+    {
+     "w": "your",
+     "t": 13.326
+    },
+    {
+     "w": "hopes",
+     "t": 13.634
+    },
+    {
+     "w": "and",
+     "t": 13.994
+    },
+    {
+     "w": "your",
+     "t": 14.251
+    },
+    {
+     "w": "people.",
+     "t": 14.56
+    }
+   ]
+  },
+  {
+   "id": "fullmoon",
+   "sign": "pisces",
+   "house": 5,
+   "title": "DEC 24",
+   "glyph": "\u25cb",
+   "sub": "cold moon \u00b7 joy and romance",
+   "text": "And around Christmas, the full moon asks what truly makes you happy. Choose it.",
+   "start": 15.345,
+   "end": 20.943,
+   "words": [
+    {
+     "w": "And",
+     "t": 15.345
+    },
+    {
+     "w": "around",
+     "t": 15.625
+    },
+    {
+     "w": "Christmas,",
+     "t": 16.073
+    },
+    {
+     "w": "the",
+     "t": 16.857
+    },
+    {
+     "w": "full",
+     "t": 17.136
+    },
+    {
+     "w": "moon",
+     "t": 17.472
+    },
+    {
+     "w": "asks",
+     "t": 17.808
+    },
+    {
+     "w": "what",
+     "t": 18.144
+    },
+    {
+     "w": "truly",
+     "t": 18.48
+    },
+    {
+     "w": "makes",
+     "t": 18.872
+    },
+    {
+     "w": "you",
+     "t": 19.263
+    },
+    {
+     "w": "happy.",
+     "t": 19.543
+    },
+    {
+     "w": "Choose",
+     "t": 20.103
+    },
+    {
+     "w": "it.",
+     "t": 20.551
+    }
+   ]
+  },
+  {
+   "id": "word",
+   "sign": "pisces",
+   "word": "rise",
+   "text": "Your word for December: rise.",
+   "start": 21.163,
+   "end": 23.417,
+   "words": [
+    {
+     "w": "Your",
+     "t": 21.163
+    },
+    {
+     "w": "word",
+     "t": 21.538
+    },
+    {
+     "w": "for",
+     "t": 21.914
+    },
+    {
+     "w": "December:",
+     "t": 22.227
+    },
+    {
+     "w": "rise.",
+     "t": 22.853
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "sign": "pisces",
+   "text": "Pisces, subscribe so next month's forecast finds you first. Which date are you waiting for?",
+   "start": 23.637,
+   "end": 30.717,
+   "words": [
+    {
+     "w": "Pisces,",
+     "t": 23.637
+    },
+    {
+     "w": "subscribe",
+     "t": 24.326
+    },
+    {
+     "w": "so",
+     "t": 25.015
+    },
+    {
+     "w": "next",
+     "t": 25.266
+    },
+    {
+     "w": "month's",
+     "t": 25.642
+    },
+    {
+     "w": "forecast",
+     "t": 26.206
+    },
+    {
+     "w": "finds",
+     "t": 26.832
+    },
+    {
+     "w": "you",
+     "t": 27.271
+    },
+    {
+     "w": "first.",
+     "t": 27.584
+    },
+    {
+     "w": "Which",
+     "t": 28.211
+    },
+    {
+     "w": "date",
+     "t": 28.649
+    },
+    {
+     "w": "are",
+     "t": 29.025
+    },
+    {
+     "w": "you",
+     "t": 29.338
+    },
+    {
+     "w": "waiting",
+     "t": 29.652
+    },
+    {
+     "w": "for?",
+     "t": 30.215
+    }
+   ]
+  }
+ ],
+ "hook": [
+  "PISCES",
+  "in",
+  "DECEMBER"
+ ],
+ "keys": [
+  "venus",
+  "moon",
+  "sun",
+  "christmas",
+  "december",
+  "pisces",
+  "rise",
+  "fourth",
+  "ninth",
+  "twenty-first"
+ ]
+}

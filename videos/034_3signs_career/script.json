@@ -1,0 +1,51 @@
+{
+ "title": "3 Signs Whose Career Rises in December",
+ "format": "countdown",
+ "style": "pulse",
+ "ending": "loop",
+ "voice": "af_nicole:0.7,af_heart:0.3",
+ "speed": 1.1,
+ "hook": [
+  "3 SIGNS",
+  "whose career",
+  "RISES"
+ ],
+ "keys": [],
+ "segments": [
+  {
+   "id": "hook",
+   "text": "Three signs whose career rises this December. Is yours here?"
+  },
+  {
+   "id": "r3",
+   "title": "ARIES",
+   "sign": "aries",
+   "rank": 3,
+   "line": "the Sun enters your career zone",
+   "text": "Number three. Aries. From the twenty-first, the Sun lights your career zone. You get seen for the work you did all year."
+  },
+  {
+   "id": "r2",
+   "title": "AQUARIUS",
+   "sign": "aquarius",
+   "rank": 2,
+   "line": "Venus warms your career zone",
+   "text": "Number two. Aquarius. From the fourth, Venus sits in your career zone. The right people start to like your ideas."
+  },
+  {
+   "id": "r1",
+   "title": "PISCES",
+   "sign": "pisces",
+   "rank": 1,
+   "line": "New Moon in your career zone",
+   "text": "And number one. Pisces. On the ninth, the New Moon lands in your career zone. Start the thing. This is your new chapter."
+  },
+  {
+   "id": "cta",
+   "text": "Comment your sign, follow for your daily sky, and watch it once more."
+  }
+ ],
+ "emoji": "🚀",
+ "emoji2": "✨",
+ "palette": "royal"
+}

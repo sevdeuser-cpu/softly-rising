@@ -1,0 +1,76 @@
+{
+ "title": "Pisces in December 2026",
+ "voice": "af_nicole:0.7,af_heart:0.3",
+ "speed": 1.08,
+ "hook": [
+  "PISCES",
+  "in",
+  "DECEMBER"
+ ],
+ "keys": [
+  "venus",
+  "moon",
+  "sun",
+  "christmas",
+  "december",
+  "pisces",
+  "rise",
+  "fourth",
+  "ninth",
+  "twenty-first"
+ ],
+ "segments": [
+  {
+   "id": "hook",
+   "sign": "pisces",
+   "text": "Pisces, this is your December."
+  },
+  {
+   "id": "venus",
+   "sign": "pisces",
+   "house": 9,
+   "title": "DEC 4",
+   "glyph": "\u2640",
+   "sub": "venus \u00b7 adventure",
+   "text": "From December fourth, Venus makes you curious. Plan an adventure."
+  },
+  {
+   "id": "newmoon",
+   "sign": "pisces",
+   "house": 10,
+   "title": "DEC 9",
+   "glyph": "\u25cf",
+   "sub": "new moon \u00b7 your goals",
+   "text": "On the ninth, a new moon plants a seed for your goals."
+  },
+  {
+   "id": "sun",
+   "sign": "pisces",
+   "house": 11,
+   "title": "DEC 21",
+   "glyph": "\u2609",
+   "sub": "solstice \u00b7 your people",
+   "text": "On the twenty-first, the Sun shines on your hopes and your people."
+  },
+  {
+   "id": "fullmoon",
+   "sign": "pisces",
+   "house": 5,
+   "title": "DEC 24",
+   "glyph": "\u25cb",
+   "sub": "cold moon \u00b7 joy and romance",
+   "text": "And around Christmas, the full moon asks what truly makes you happy. Choose it."
+  },
+  {
+   "id": "word",
+   "sign": "pisces",
+   "word": "rise",
+   "text": "Your word for December: rise."
+  },
+  {
+   "id": "cta",
+   "sign": "pisces",
+   "text": "Pisces, subscribe so next month's forecast finds you first. Which date are you waiting for?"
+  }
+ ]
+}

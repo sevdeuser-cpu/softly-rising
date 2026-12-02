@@ -1,6 +1,6 @@
 // ---------- palette (channel colours: plum night, rose horizon, gold) ----------
 var C={ // SOFTLY RISING signature palette: "the rising hour" — aubergine sky melting into coral dawn
-  sky0:"#2a1633",sky1:"#4a2445",sky2:"#8c3f5e",hz:"#e9786a",hz2:"#ffc79a",m1:"#8e5272",m2:"#6c3c5e",m3:"#52304d",gnd:"#3b2139",
+  sky0:"#1a0a2e",sky1:"#2d1150",sky2:"#5a2a8a",hz:"#e9786a",hz2:"#ffc79a",m1:"#5e3a8e",m2:"#44266e",m3:"#321a55",gnd:"#22113c",
   gold:"#f6d49a",gold2:"#fff3dc",rose:"#ff8f7a",skin:"#f6d2bd",skin2:"#e6b8a0",
   hair:"#e9c27f",hairS:"#c99a5c",bow:"#f49f86",dress:"#f6e3c6",dress2:"#e4c59e",
   hair2:"#3a2230",shirt:"#5e3560",pants:"#3a2140",cream:"#fff6ea"};

@@ -1,0 +1,235 @@
+# The Softly Rising — TEK BELLEK (tüm kararlar, kurulum, günlük görev, geçmiş)
+
+> Bu dosya projenin tek hafızasıdır. Eski BRIEF / AUTOMATION / FORMATS / VIRAL / CONVERSATION_LOG / README /
+> backlog / plan dosyaları 2 Aralık 2026'da buraya birleştirildi (eski hâlleri git geçmişinde).
+> Veri kaydı olarak yalnızca `content/published.json` ayrı durur (her yayın + format + yapı).
+> Kullanıcı bir şeyi değiştirirse BURAYI güncelle; başka not dosyası açma.
+> 2 Aralık 2026: bulut oturumu (viral Shorts) ile kullanıcının Windows PC'sindeki oturumun bilgileri de buraya birleştirildi
+> (kullanıcı: "setup ile konuşmaları birleştir, tüm bilgiler tek bellekte toplansın"). İki ortam da yalnızca bu dosyayı okur.
+> **EN ÖNEMLİ KURAL: videolar ASLA otomasyon / şablon / fabrika işi gibi görünmez.** (§2, §2b, §4b)
+
+---
+
+## 1. Kanal ve kimlik (kesin)
+- Kanal: **The Softly Rising** (eski kadın kanalı, ~22 abone, isim korunuyor) · slogan **Heal. Glow. Rise.**
+- Dil: **English** · kategori Entertainment · çocuklara özel değil · ikamet ülkesi **Türkiye**.
+- Konu: **astroloji Shorts**. Format ilhamı @astrohanetr (içerik ASLA kopyalanmaz). Kullanıcı reel/link gönderip
+  "bana uyarla" derse: yalnız fikri al, kendi tasarımımız + gerçek gökyüzü (ephem) ile yap.
+- İçerik ayakları: **1 Burç & ilişki %40 · 2 Doğum günü/numeroloji %25 · 3 Gökyüzü takvimi %20 · 4 Gerçek bilgi & mit %15**.
+- Görsel kimlik: düz vektör animasyon; **"rising hour" paleti — kraliyet moru sürümü (2 Ara 2026, kullanıcı: "mor arada bir renk,
+  daha koyu ve ihtişamlı olsun")**: gece-kraliyet moru #1a0a2e → #2d1150 → ametist #5a2a8a (eski soluk mürdüm #2a1633/#8c3f5e
+  KULLANILMAZ), koyu mürekkep moru #3b1462, dağ katmanları #5e3a8e/#44266e/#321a55, mercan/şeftali ufuk #e9786a #ffc79a,
+  şampanya altını yazı #f6d49a. Gece laciverti YOK. Masalsı/painterly stil YOK.
+- **İKİ PALET SIRAYLA (kullanıcı kararı, 2 Ara):** `royal` (yukarıdaki koyu kraliyet moru) ve `dusk` (eski yumuşak
+  mürdüm: #2a1633 → #4a2445 → #8c3f5e) her videoda dönüşümlü kullanılır — farklılık katar. `script.json`'da
+  `"palette": "royal"|"dusk"`; son yayının paletinin TERSİNİ seç, `published.json`'a `palette` yaz.
+- **Stil paletleri (1 Ara, PC oturumu; kullanıcı: "başka renk yok, izlemesi keyifli değil"):** storybook motorunda `look.style`
+  ile 6 ek renk dünyası var (§4b). Kanal kimliği için her 2 videodan en az biri royal/dusk; gece laciverti hiçbirinde yok.
+  Motorlar royal yazılır; dusk'ta render sunucusu renkleri `engine/palette.js` ile değiştirir.
+- Ana karakter: banner'daki kız (sarı dalgalı saç, şeftali kurdele, şampanya elbise); erkek karakter mor gömlek.
+- Yazı tipleri: Cinzel (başlık, altın) · Cormorant Garamond (altyazı/italik) · Jost (etiket).
+- Estetik kadınsı, **içerik cinsiyetsiz** ("you"; girls/queens yok).
+- **ANLATICI SESİ ASLA DEĞİŞMEZ** (kanal kimliği): Kokoro `af_nicole:0.7,af_heart:0.3`, speed ~1.1, fısıltılı hikâye
+  anlatıcısı. Google TTS anahtarı gelirse bile ses kullanıcı onayı olmadan değişmez.
+- Ses tasarımı kodla sentezlenir (sample yok). Değişen şeyler: kurgu, geçiş, efekt, müzik/SFX — ses değil.
+- Kaçın: para/sağlık vaadi ("abundance, luck, being seen" kullan), felaket/siyaset tahmini, sahte vaat (olmayan
+  "free guide" vb.), rakip içeriğini kopyalamak. Açıklamalarda gerekirse "For entertainment & reflection."
+- Güvenlik: kullanıcıdan sohbete anahtar/şifre yapıştırmasını isteme; sırları commit etme.
+
+## 2. TEKRAR GİBİ GÖRÜNMEME KURALI (2 Aralık 2026, kullanıcı: "her shorts farklı planda, farklı senaryoda olsun")
+Teşhis: 35 videonun 24'ü aynı iskelet ("N burç sırayla"), 12 "Sign in December" birebir aynı, "3 signs" planı hep
+aynı #3-#2-#1. YouTube bunu şablon/tekrarlanan içerik gibi görür, izleyici de "bunu gördüm" diye kaydırır.
+
+**Her video 5 eksende seçilir ve `published.json`'a yazılır:** `structure` (senaryo planı), `opening` (açılış tipi),
+`format` (görsel motor), `style` (ses), `palette` (royal/dusk sırayla).
+1. `structure` son **6 videoda** kullanılmamış olmalı. `opening` son **3 videoda** kullanılmamış olmalı.
+2. `format` son **2 videoda** kullanılmamış olmalı; aynı `format+structure` ikilisi son **12 videoda** tekrar etmez.
+3. Aynı gün yayınlanan iki video tüm eksenlerde farklıdır.
+4. "N burç sırayla liste" (S1) en fazla 10 videoda 1 kez.
+5. Aynı konu dizisi (ör. Aralık "3 signs") her seferinde FARKLI senaryo planıyla anlatılır.
+6. Yeni yapı gerekiyorsa yeni motor/sahne yazmak serbest ve teşvik edilir (her yeni motor = yeni görünüm).
+
+**Senaryo planları (structure):**
+| Kod | Plan | Akış |
+|---|---|---|
+| S1 list | N burç/madde sırayla | sayaç 01/12, madde başına mini sahne (seyrek kullan) |
+| S2 countdown | sıralama 3→1 | gerilim, #1 patlama |
+| S3 pick | seç (kart/renk/kristal/kapı) | 3 seçenek → 3-2-1 → tek tek açılım → "numaranı yaz" |
+| S4 pov | POV skeç | tek sahne, çatışma + punchline, 15–25 sn |
+| S5 story | tek hikâye / mit | baştan sona tek anlatı (Orion & akrep, bir karakter yolculuğu) |
+| S6 quiz | test/illüzyon | "ilk gördüğün…", "durdur ve say", cevap sonda |
+| S7 stop | durdur-oku | 12 kısa yazı hızlı akar, izleyici kendi burcunda durdurur |
+| S8 howto | hesapla/bul | adım adım kendi sayını/yükselenini bul |
+| S9 letter | gökyüzünden mektup/sesli not | tek burca kişisel mesaj ("if you're a Scorpio, this is for you") |
+| S10 mythfact | mit vs gerçek | "sana X dendi, aslında Y" düellosu |
+| S11 duel | this or that | iki burç/iki seçenek kapışır, "kazananı yorumla" |
+| S12 timeline | takvim yolculuğu | tarih tarih ilerleyen tek yol |
+| S13 chatstory | mesajlaşma hikâyesi | iki kişi/gökyüzü arasında tek konuşma, sürpriz son |
+| S14 secret | gizli mesaj/bulmaca | parça parça açılan kelime/sembol, son karede tamamlanır |
+
+**Açılış tipleri (opening):** soru · cüretli iddia · POV · meydan okuma ("bitmeden kaydırma") · görsel gizem
+(ne olduğu belli olmayan obje) · sayı/şok bilgi · doğrudan hitap ("Scorpio, stop scrolling").
+
+## 2b. Duygu cümlesi kalıpları (1 Ara 2026, kullanıcı: "duygulara yönelen cümlelerin olduğu kalıplar lazım")
+Kaynak: kullanıcının astroloji referansları (astrohanetr: 7 gün, doğduğun gün, affetmek, dolunay, doğduğun ay; Aura; "Aralık borcunu
+öder"). Prenses/"Cazibe Kuralı" videoları bu kanalın konusu DEĞİL. Her cümle bir duyguya dokunur ya da küçük bir eylem verir.
+- **Kanca** bilgi cümlesi olamaz; bir yaraya ya da merakla bir kimliğe dokunur: "If someone quietly left your life, this might be why." ·
+  "If you're still thinking about the one who hurt you, tonight's sky has something to say." · "Before you walk into a room, your
+  energy walks in first." · "December is about to pay you back for the whole year." · "Your birth month has been protecting you from one feeling."
+- **Her madde iki vuruşlu = armağan + gölge** (ya da somut davranış): "You're the one who holds space so others can heal… but no one
+  asks about yours." · "You were made for brave steps. When you play small, you start to fade." · "If someone laughs at your dream…
+  that door doesn't open easily again." Konuşma balonu kullanılabilir ("Look at you.").
+- **Gökyüzü bilgisi en fazla yarım cümle**, hemen ardından duygu: "Saturn turns forward in your sign, and everything you postponed starts moving."
+- **Son: tek küçük adım ya da izin cümlesi:** "Say the sentence you've been holding back." · "That night, write one wish." ·
+  "Tonight, you don't have to do anything. Just let go." · "You're allowed to rest now."
+- **Ters köşe / açık döngü:** "But here's what no one tells you: …" · "Or maybe you're none of these four." · "So what if you've already crossed that line?"
+- **Faydalı CTA:** "Save this, it'll remind you when your day comes." · "Comment your color/month/number." ·
+  "Send this to someone whose heart you're afraid to break." · ekranda baştan "stay to the end" pill'i.
+- Olumsuz kelime soluk mercan, olumlu kelime altın vurgulu. Aynı kalıp arka arkaya iki videoda kullanılmaz.
+
+## 3. Viral v2 kuralları (1 Aralık 2026; ~250 izlenmede takılma teşhisi)
+- 250 izlenme = ilk test kitlesinden çıkamamak (kaydırma oranı + ortalama izlenme %).
+- **Süre 20–35 sn** (en fazla 45). Uzun konu → "part 1/2" seri.
+- **İlk kare = kanca**: büyük yazı + vaat ekranda ve hareketli; sözlü kanca ≤2 sn.
+- **End card ve sting yok**: script'te `"ending": "loop"`; son cümle başa bağlanır ("…or go back and" → "Pick a card").
+- CTA ≤3 sn, değer odaklı ("follow for tomorrow's cards"); ekranda 🔔 FOLLOW/SUBSCRIBE butonu.
+- Her videoda etkileşim: seç / durdur / numara-burç yorumla / birini etiketle.
+- En geç 2 sn'de bir görsel değişim; büyük karaoke altyazı.
+- Seriler abone getirir: "Daily pick-a-card", "part 2" sözleri (verilen sözler §8'de takip edilir).
+- Her CTA'da abone/follow çağrısı + yorum/paylaşım çağrısı; açıklamada 🔔 satırı.
+
+## 4. Görsel motorlar (format) ve ses stilleri
+| format | motor | ses `style` | not |
+|---|---|---|---|
+| storybook | `engine/scene_vector.html?scenes=<lib>.js` | ambient | kahraman kız sahneleri; her video YENİ sahne kütüphanesi `engine/scenes_<slug>.js` |
+| chat | `engine/format_chat.html` | beat | kilit ekranı bildirimleri; tek `msg` ya da çoklu `msgs` ("> " = giden), `from/av/col/time/react/event` (SKY INVITE kartı); `hook/clock/datestr/kicker` |
+| tarot | `engine/format_tarot.html` | mystic | 3D kart açılışı; `icon` (n1–n9 dahil), `glyph`, `label`, `hookline` (hesap satırları), `ctatitle` |
+| goldink | `engine/format_goldink.html` | ink | yıldız haritası mürekkeple çizilir; item: `title, sign, date, line` |
+| countdown | `engine/format_countdown.html` | pulse | `hook:[3 SIGNS, alt satır, BÜYÜK]`, `emoji/emoji2`; item: `title, sign, rank(3,2,1), line`; loop destekli |
+| calendar | `engine/format_calendar.html` | ink + mühür | item: `sign, day, title, line`; uzun anlatımda `layout:"split"` (karaoke not kartı) |
+| pick | `engine/format_pick.html` | pick | v2 kart seç; segment `hook, wait, c1..c3 (title,num,icon: star/sun/wheel/moon/lovers/tower), cta`; `kicker, ctatitle` |
+Yapılacak motorlar (S6/S7/S11 için): quiz/illüzyon, durdur-oku spinner, düello.
+
+## 4b. Storybook stil sistemi (`look.style`, 1 Ara 2026 — her stil kendi renk + parçacık + yumuşak geçiş + ses dünyası)
+`script.json`: `"look": {"style": "<ad>"}` (ses de buna göre: `sound/design.py` PROFILES + `sound/instruments.py`).
+| style | renk / mekân / parçacık | altyazı | geçiş (hepsi yumuşak) | müzik + SFX |
+|---|---|---|---|---|
+| rising | mürdüm-mercan, dağ, yıldız | Cormorant pop | soft çapraz geçiş | D majör pad, çan, vınn (001–016 sesi) |
+| moonlight | kraliyet moru-gümüş, deniz, yıldız tozu + kayan yıldız | Instrument italik | veil (ay ışığı perdesi) | müzik kutusu La minör, dalga, kağıt hışırtısı |
+| cosmic | turkuaz-mor kutup ışığı, orman, ateş böceği | Fraunces | sparkle (yıldız tozu) | arp + çelesta E lidyen, cırcır, arp glissando |
+| ember | kızıl-turuncu, gece şehir, kıvılcım | Bodoni | glowfade (sıcak parlama) | koyu drone Do minör, kalp atışı, ateş çıtırtısı, gümleme |
+| healing | adaçayı-krem, gül bahçesi, yaprak | Jost | defocus (odak kayması) | kalimba, yağmur, rüzgar çanı, tibet çanağı |
+| dawn | şeftali-altın gün doğumu, altın toz | karaoke | dissolve (ışık sızması) | gitar arpeji Sol majör, kuş sesi |
+| frost | ametist buz, karlı dağ, kar | Cinzel | frostfade (buzlu kenar) | glockenspiel Si minör, kış rüzgarı, zil |
+
+Geçişler her zaman yumuşak (kullanıcı: pro bant/ink geçişleri "çok yapay"; whip/zoom/iris "daha soft olmalı"). Müzik sesin ~8 dB altında.
+Karakterler: kız + mor gömlekli erkek; gerekirse çocuk/dede (`person(..,{who:'kid'|'grandpa'})`); ikinci genç kadın YOK.
+Demo: `videos/_demo_<style>` + `engine/scenes_styledemo.js`.
+
+## 5. Kurulum (setup) ve üretim hattı
+- Repo: **github.com/sevdeuser-cpu/softly-rising**, çalışma yeri `/home/user/softly-rising`.
+- Yeni makinede: `./setup.sh` (npm install; pip: scipy soundfile kokoro-onnx numpy ephem; Kokoro modelini `models/`a indirir).
+- Tek komut: `./make_video.sh <id> <scenes_x.js | format_x.html> <kapak_sn> '<kapak satırları json>'`
+  → `sound/build_voice.py` (TTS + timeline.json; LEAD .12, GAP .22, TAIL 3.4 / loop'ta .35)
+  → `sound/design.py` (sentez müzik/SFX, mix.wav) → `engine/render_video.js` (Chromium kare kare → ffmpeg, loudnorm −14)
+  → kapak (motorlarda videodan kare; storybook'ta `engine/cover.js`, `COVER_TOP` env).
+- Kare kontrolü: `node engine/render_video.js <motor> videos/<id> <prefix> --stills 1,5,9` → kareleri MUTLAKA incele.
+- Gökyüzü: `python3 tools/sky_events.py 75` (ephem; tarih/burç doğrulaması — gökyüzü konusu yazmadan önce şart).
+  Doğrulanmış Aralık 2026: Venüs→Akrep 4 Ara · Yeni Ay Yay 9 Ara 00:51 UTC · Satürn direkt (Koç) 11 Ara ·
+  Jüpiter retro (Aslan) 13 Ara · Neptün direkt 13 Ara · Gündönümü/Güneş→Oğlak 21 Ara 20:49 UTC ·
+  Soğuk Ay Yengeç 2° 24 Ara 01:28 UTC · Mars tüm ay Başak · 2027 tutulmaları 6 Şub halkalı, 2 Ağu tam. Evler: Güneş burcundan tam-burç ev.
+- Commit: yazar "The Softly Rising" <noreply@anthropic.com>; mp4/wav commit edilmez (gitignore); kapaklar `out/covers/` commit edilir.
+  Push: `git -c push.negotiate=true push origin main`.
+
+## 5b. Kullanıcının Windows PC'si (yerel üretim)
+- Repo: `C:\Users\sevus\OneDrive\Masaüstü\softly-rising`; `.sh` betikleri Git Bash ile; `python` (python3 değil), `PYTHONUTF8=1`.
+- Render yavaş: ~50 sn video ≈ 40 dk. Arka planda çalıştır (Bash run_in_background) + keep-awake iste; render sürerken still alma (zaman aşımı).
+- PowerShell 5.1: native exe argümanlarında tırnak bozulur → kapak satırları `'SATIR;~küçük satır;SATIR'` biçiminde.
+- **ARŞİV KURALI (kullanıcı 2 Ara: "yaptıklarının hepsini mutlaka kaydetmelisin"):** üretilen HER video
+  `C:\Users\sevus\OneDrive\Masaüstü\The Softly Rising Arşiv\<Shorts|Bulut Shorts|Uzun Videolar>\<id>\` içine
+  `video.mp4 + kapak.png + baslik_aciklama.txt` ile kopyalanır. Bulutta üretilen mp4'ler PC'ye gelmez: bulut her videonun
+  sıkıştırılmış mp4'ünü sohbette teslim eder, PC oturumu eksikleri kaynak dosyalardan render edip arşive koyar.
+  Kullanıcının kendi sildiği dosyalara (Çöp Kutusu) dokunma, geri yükleme.
+- Uzun videolar (PC): L01 "2027 every sign", L02 "2027 love shift" (`videos/L0x_*`, `sound/build_voice_long.py`, `design_long.py`).
+
+## 6. GÜNLÜK GÖREV (her gün 2 Shorts — zamanlanmış görev bu bölümü uygular)
+1. `cd /home/user/softly-rising && git pull`; `models/` veya `node_modules/` yoksa `./setup.sh`.
+2. Bu dosyanın tamamını ve `content/published.json`'u oku (son 12 videonun structure/opening/format/style'ı).
+3. 2 konu seç: ayak oranı 40/25/20/15'e göre, iki video **farklı ayaktan**, yayınlanmış konu tekrar etmez (§9 listesi).
+   Aralık 2026'da videolardan biri §8 planının sıradaki satırı.
+4. Her video için §2 kurallarına göre **structure + opening + format + style** seç (son videolarla çakışmasın).
+   Gerekirse yeni motor/sahne kütüphanesi yaz.
+5. `videos/<NNN_slug>/script.json`: English, "you" hitabı, §3 v2 kuralları (20–35 sn, `ending:"loop"`, etkileşim,
+   ≤3 sn CTA + follow çağrısı), ses `af_nicole:0.7,af_heart:0.3` speed 1.1.
+6. `./make_video.sh …`; 6–8 kare çıkar ve BAK (çakışma, boş kare, okunmayan yazı, ilk kare = kanca mı, son kare = ilk kare mi). Hata varsa düzelt, yeniden render.
+7. `videos/<id>/metadata.md`: başlık (≤70 karakter, sonda emoji), açıklama (içerik + CTA + 🔔 + "Heal. Glow. Rise." + 5 hashtag), etiketler, sabit yorum.
+8. `content/published.json`'a ekle (`id, pillar, format, structure, opening, style, version:"v2", date`, varsa `plan/series`);
+   §8/§9'u güncelle (yapılanı işaretle, verilen "part 2" sözünü ekle); commit + push.
+9. Teslim: her mp4'ü küçült
+   `ffmpeg -i out/<id>.mp4 -c:v libx264 -preset medium -crf 21 -maxrate 6M -bufsize 12M -pix_fmt yuv420p -c:a aac -b:a 192k -movflags +faststart <scratchpad>/<id>.mp4`
+   + `metadata.md` → `<id>_baslik_aciklama.txt` + kapak png. **Zip ASLA.** SendUserFile ile gönder.
+   Türkçe kısa özet: başlıklar, ayak, süre, hangi senaryo planı, karar gerektiren şey.
+10. Arşiv: §5b kuralıyla videoyu, kapağı ve başlık/açıklamayı arşive kaydet (PC'de doğrudan; bulutta PC oturumu tamamlar).
+11. Cümleler §2b kalıplarıyla; storybook ise §4b'den son videoda kullanılmamış bir `look.style` seç.
+
+## 7. Konu havuzu (backlog) — kullanılanlar §9'da
+- Ayak 1: what each sign needs after a breakup · what each sign's silence means · the one thing each sign can't resist ·
+  what each sign needs to hear today · how each sign protects the people they love · the moment each sign falls in love ·
+  what each sign is secretly afraid of losing · what each sign texts after a fight · how each sign replies to "we need to talk"
+  (S1 liste yerine POV/düello/mektup/durdur-oku planlarıyla anlat).
+- Ayak 2: master numbers 11/22/33 (032'de söz verildi) · born at night vs morning · birth-year last digit & Chinese element ·
+  the tarot card your birth number points to.
+- Ayak 3 (ephem ile doğrula): Cold Moon 24 Ara (element başına ne kapatır) · new moon intentions ·
+  2027 tutulmaları (6 Şub halkalı, 2 Ağu tam) · Mercury retro (yalnız yaklaşırsa).
+- Ayak 4: Ophiuchus & precession · Orion & the scorpion · Castor & Pollux · zodiac symbols' origins · why Mercury looks backward.
+- Seriler: Daily pick-a-card (033, 035 yapıldı) · aura part 2 (030'da söz: red/orange/silver aura) · which aura colour each sign carries.
+
+## 8. Aralık 2026 "3 signs" planı (her satır FARKLI senaryo planıyla anlatılacak)
+| # | Tarih | Başlık | Burçlar (neden) | Durum |
+|---|---|---|---|---|
+| 1 | 2 Ara | 3 Signs Who Find Love 💘 | Akrep (Venüs 1.), Boğa (Venüs 7.), Balık (Venüs aslında **9.** ev) | YAPILDI 027 countdown — ⚠ Balık satırı "house of romance" diyor, doğrusu 9. ev (uzak yerler/inanç); kullanıcıya bildirildi |
+| 2 | 4 Ara | 3 Signs December Fills With Abundance ✨ | Terazi (Venüs 2.), Akrep (Yeni Ay 2.), Yay (Güneş 2., 21 Ara) | YAPILDI 028 goldink |
+| 3 | 7 Ara | 3 Signs Getting a Fresh Start 🌱 | Yay (Yeni Ay kendi burcu), Oğlak (Güneş girer), Akrep (Venüs) | YAPILDI 031 chat |
+| 4 | 9 Ara | 3 Signs Whose Career Rises 🚀 | Kova (Venüs 10.), Balık (Yeni Ay 10.), Koç (Güneş 10.) | YAPILDI 034 countdown v2 |
+| 5 | 11 Ara | 3 Signs Finally Getting Closure 🕊 | Koç (Satürn direkt kendi burcu), Aslan (Soğuk Ay 12.), Kova (Soğuk Ay 6.) | sırada — öneri S9 mektup |
+| 6 | 13 Ara | 3 Signs Getting the Message They Waited For 💌 (3. ev = mesajlar, yakın çevre; eski "friendships/11. ev" yanlıştı) | Başak (Venüs 3.), Terazi (Yeni Ay 3.), Akrep (Güneş 3., 21 Ara sonrası) | öneri S13 chatstory / S11 düello |
+| 7 | 15 Ara | 3 Signs Coming Home 🏡 | Aslan (Venüs 4.), Başak (Yeni Ay 4.), Koç (Soğuk Ay 4.) | öneri S4 POV |
+| 8 | 17 Ara | 3 Signs Getting Their Spark Back ✨ (5. ev = keyif, yaratıcılık, flört; eski "adventure/9. ev" yanlıştı) | Yengeç (Venüs 5.), Aslan (Yeni Ay 5.), Başak (Güneş 5., 21 Ara sonrası) | öneri S12 timeline |
+| 9 | 19 Ara | 3 Signs Who Need Rest Before the Solstice 🌙 | Yay (Venüs 12.), Oğlak (Yeni Ay 12.), Kova (Güneş 12.) | öneri S6 quiz |
+| 10 | 22 Ara | 3 Signs the Cold Moon Changes Most 🌕 | Yengeç (dolunay kendi burcu), Oğlak (7.), Terazi (10.) | öneri S5 story |
+> NOT (2 Ara): Tüm ev numaraları tam-burç hesabıyla yeniden doğrulandı (ev = (gezegen burcu − Güneş burcu) mod 12 + 1).
+> Eski planda satır 1 (Balık), 5 (Kova: 8. değil 6.), 6 ve 8 yanlıştı; düzeltildi. Her satır üretimden önce yine kontrol edilir.
+> Bu satırların başlıkları "3 Signs…" kalıbında olmak zorunda değil; senaryo planına uygun yeni başlık yaz.
+
+## 9. Geçmiş (kronolojik özet)
+- **Başlangıç:** otomatik viral Shorts sistemi isteği; vidIQ kredisiz, youtube.com/Instagram bu ortamda erişilemiyor →
+  web araştırması. Shorts RPM düşük; gelir için uzun video hunisi / kişisel rapor / affiliate düşünülüyor.
+- **Konu:** astroloji (kullanıcı önerdi), referans videolar analiz edildi; kanal adı korunarak "The Softly Rising" kuruldu;
+  Studio ayarları verildi (ikamet Türkiye).
+- **Tasarım:** palet/logo denemeleri ve masalsı stil reddedildi → kullanıcının PP/banner'ı + rising-hour paleti + kahraman kız.
+  "Geçişler yetersiz" → whip/zoom/iris, kamera, riser/impact. "Hep aynı teknik" → 5 yeni format (chat, tarot, goldink,
+  countdown, calendar). Ses bir ara değişti, kullanıcı itiraz etti → kanal sesine geri dönüldü (kural §1).
+- **Teslim:** büyük zip'ler açılmadı → küçük mp4 + .txt + kapak gönderiliyor. GitHub App kurulunca push çalıştı.
+- **Videolar:** 001–012 storybook listeler · 013–024 "Sign in December 2026" (12 burç, ~34 sn) · 025 2AM texts (chat) ·
+  026 sign tarot cards · 027 3 signs love (countdown) · 028 abundance (goldink) · 029 payback day (calendar, uzun split
+  sürüm 99 sn, kullanıcı reelinden uyarlama) · 030 aura colours (storybook, reel uyarlaması; part 2 sözü) ·
+  031 fresh start (chat, çoklu mesaj + SKY INVITE) · 032 life path tarot (85 sn; master numbers part 2 sözü) ·
+  033 Pick a Card December (ilk v2, 34 sn loop) · 034 career countdown (v2 loop) · 035 Pick a Card unsaid (v2).
+- **1 Ara:** kullanıcı: "hiçbiri 1000 izlenmeyi görmedi, 250'de kalıyor, hepsi birbirinin aynısı" → v2 kuralları (§3).
+  013–024'ün sonundaki end card'ı kesme denemesi kullanıcı tarafından durduruldu — o videolara dokunma, kullanıcı karar verecek.
+- **2 Ara:** kullanıcı: "her shorts farklı planda/senaryoda olsun, tekrarlanan içerik gibi görünmesin" → §2 kuralı;
+  "setup ile konuşmaları birleştir, tek bellek" → bu dosya.
+- Kullanıcı yükleme düzeni: günde 1 burç + 1 başka kategori; günlük görev 2 video/gün (TR saatiyle sabah).
+
+- **PC oturumu (26 Kas–2 Ara, ayrı numaralandırma — `published.json` `source:"local"`):** 003 cold moon · 004 birth number ·
+  005 miss you · 006 birth moon phase · 007 new moon ritual (6–7 Ara yayın) · 008 habit to leave · 009 tale "borrowed moon" ·
+  010 hidden superpower · 011/012 beklemede · 013 Nov 28 sky (hikâye) · 014 letter from the Moon · 015 Sagittarius season ·
+  016 birth month shield (referans uyarlaması, 2:10, karaoke altyazı) · L01/L02 uzun videolar. Yeni videolar ortak sırayla 036'dan devam eder.
+  Kullanıcı geri bildirimleri: "iki kadın olmasın", "geçişler soft", "hepsi aynı, hikâye anlat", "fabrikadan çıkmış gibi" → §2b + §4b.
+- **2 Ara:** bulut ve PC belleği bu dosyada birleşti; BRIEF/AUTOMATION/backlog (PC kopyaları) kaldırıldı.
+
+## 10. Bekleyenler
+- Google Cloud API anahtarı (TTS / YouTube Data API / Gemini) — gelmedi.
+- Kullanıcıdan YouTube Studio verisi: Shorts "Görüntülendi / Kaydırıldı" yüzdesi (v2'nin etkisini ölçmek için).
+- Verilen sözler: master numbers part 2 (032) · aura part 2 (030).
+- Banner alt sloganı, banner ≥2048×1152.

@@ -1,0 +1,90 @@
+{
+ "title": "The Text Each Zodiac Sign Sends You at 2 AM",
+ "format": "chat",
+ "style": "beat",
+ "voice": "af_nicole:0.7,af_heart:0.3",
+ "speed": 1.1,
+ "keys": [],
+ "segments": [
+  {
+   "id": "hook",
+   "text": "It's two A.M. Here's the text each zodiac sign sends you."
+  },
+  {
+   "id": "aries",
+   "sign": "aries",
+   "msg": "u up? let's go somewhere. right now \ud83d\ude97",
+   "text": "Aries. You up? Let's go somewhere. Right now."
+  },
+  {
+   "id": "taurus",
+   "sign": "taurus",
+   "msg": "eating cereal and thinking about u \ud83e\udd63",
+   "text": "Taurus. Eating cereal and thinking about you."
+  },
+  {
+   "id": "gemini",
+   "sign": "gemini",
+   "msg": "ok wait. i have 3 theories about the universe",
+   "text": "Gemini. Okay wait. I have three theories about the universe."
+  },
+  {
+   "id": "cancer",
+   "sign": "cancer",
+   "msg": "did u get home safe? \ud83e\udd7a",
+   "text": "Cancer. Did you get home safe?"
+  },
+  {
+   "id": "leo",
+   "sign": "leo",
+   "msg": "did u see my story. be honest \ud83d\udc51",
+   "text": "Leo. Did you see my story? Be honest."
+  },
+  {
+   "id": "virgo",
+   "sign": "virgo",
+   "msg": "u left your charger here. it's labeled.",
+   "text": "Virgo. You left your charger here. It's labeled."
+  },
+  {
+   "id": "libra",
+   "sign": "libra",
+   "msg": "do u think we were meant to meet? \u2728",
+   "text": "Libra. Do you think we were meant to meet?"
+  },
+  {
+   "id": "scorpio",
+   "sign": "scorpio",
+   "msg": "i know you're awake. i see you online.",
+   "text": "Scorpio. I know you're awake. I see you online."
+  },
+  {
+   "id": "sagittarius",
+   "sign": "sagittarius",
+   "msg": "booked us flights. don't ask \u2708\ufe0f",
+   "text": "Sagittarius. Booked us flights. Don't ask."
+  },
+  {
+   "id": "capricorn",
+   "sign": "capricorn",
+   "msg": "still working. goodnight. proud of u.",
+   "text": "Capricorn. Still working. Goodnight. Proud of you."
+  },
+  {
+   "id": "aquarius",
+   "sign": "aquarius",
+   "msg": "what if dreams are other timelines \ud83d\udc7d",
+   "text": "Aquarius. What if dreams are just other timelines?"
+  },
+  {
+   "id": "pisces",
+   "sign": "pisces",
+   "msg": "i wrote u a song. don't laugh \ud83c\udfa7",
+   "text": "Pisces. I wrote you a song. Don't laugh."
+  },
+  {
+   "id": "cta",
+   "text": "Which text did you get? Subscribe, and send this to the sign who'd send it."
+  }
+ ]
+}

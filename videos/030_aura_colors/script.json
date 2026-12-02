@@ -1,0 +1,17 @@
+{
+ "title": "What Your Aura Color Says (and What It Hides)",
+ "format": "storybook",
+ "voice": "af_nicole:0.7,af_heart:0.3", "speed": 1.12,
+ "hook": ["YOUR AURA", "walks in", "BEFORE YOU"],
+ "keys": ["aura","gold","blue","green","purple","indigo","tired","secrets","heal","know","rarest","love","distance"],
+ "segments": [
+  {"id":"hook","text":"Your aura walks into the room before you do. That's why some people love you before you speak."},
+  {"id":"why","text":"And why some keep their distance, for no reason at all."},
+  {"id":"gold","title":"GOLD AURA","glyph":"✦","sub":"warms every room","color":"#f6c85a","text":"Gold auras warm every room they enter. But they never show how tired they are."},
+  {"id":"blue","title":"BLUE AURA","glyph":"✦","sub":"keeps every secret","color":"#7fb4ff","text":"Blue auras carry everyone's secrets, and have no one to tell their own."},
+  {"id":"green","title":"GREEN AURA","glyph":"✦","sub":"heals everyone","color":"#6fe0a8","text":"Green auras heal everyone around them, even while they're breaking."},
+  {"id":"purple","title":"PURPLE AURA","glyph":"✦","sub":"knows first","color":"#c49aff","text":"Purple auras know things before they happen."},
+  {"id":"indigo","title":"INDIGO AURA","glyph":"✦","sub":"the rarest","color":"#6a6aff","text":"And indigo, the rarest. Old souls who see straight through people."},
+  {"id":"cta","text":"Which one is yours? Comment AURA for part two, subscribe, and send this to the one who changes the air when they walk in."}
+ ]
+}

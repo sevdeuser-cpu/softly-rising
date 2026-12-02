@@ -1,0 +1,566 @@
+{
+ "duration": 43.777,
+ "segments": [
+  {
+   "id": "hook",
+   "text": "Every zodiac sign has a hidden superpower. Here's yours.",
+   "start": 0.12,
+   "end": 4.468,
+   "words": [
+    {
+     "w": "Every",
+     "t": 0.12
+    },
+    {
+     "w": "zodiac",
+     "t": 0.555
+    },
+    {
+     "w": "sign",
+     "t": 1.052
+    },
+    {
+     "w": "has",
+     "t": 1.424
+    },
+    {
+     "w": "a",
+     "t": 1.735
+    },
+    {
+     "w": "hidden",
+     "t": 1.921
+    },
+    {
+     "w": "superpower.",
+     "t": 2.418
+    },
+    {
+     "w": "Here's",
+     "t": 3.35
+    },
+    {
+     "w": "yours.",
+     "t": 3.847
+    }
+   ]
+  },
+  {
+   "id": "aries",
+   "title": "ARIES",
+   "glyph": "\u2648",
+   "sub": "fire \u00b7 mars",
+   "text": "Aries walks into the storm first.",
+   "start": 4.688,
+   "end": 6.827,
+   "words": [
+    {
+     "w": "Aries",
+     "t": 4.688
+    },
+    {
+     "w": "walks",
+     "t": 5.045
+    },
+    {
+     "w": "into",
+     "t": 5.401
+    },
+    {
+     "w": "the",
+     "t": 5.706
+    },
+    {
+     "w": "storm",
+     "t": 5.961
+    },
+    {
+     "w": "first.",
+     "t": 6.317
+    }
+   ]
+  },
+  {
+   "id": "taurus",
+   "title": "TAURUS",
+   "glyph": "\u2649",
+   "sub": "earth \u00b7 venus",
+   "text": "Taurus stays calm when everything shakes.",
+   "start": 7.047,
+   "end": 9.52,
+   "words": [
+    {
+     "w": "Taurus",
+     "t": 7.047
+    },
+    {
+     "w": "stays",
+     "t": 7.442
+    },
+    {
+     "w": "calm",
+     "t": 7.788
+    },
+    {
+     "w": "when",
+     "t": 8.085
+    },
+    {
+     "w": "everything",
+     "t": 8.382
+    },
+    {
+     "w": "shakes.",
+     "t": 8.975
+    }
+   ]
+  },
+  {
+   "id": "gemini",
+   "title": "GEMINI",
+   "glyph": "\u264a",
+   "sub": "air \u00b7 mercury",
+   "text": "Gemini can read any room in seconds.",
+   "start": 9.74,
+   "end": 12.169,
+   "words": [
+    {
+     "w": "Gemini",
+     "t": 9.74
+    },
+    {
+     "w": "can",
+     "t": 10.162
+    },
+    {
+     "w": "read",
+     "t": 10.426
+    },
+    {
+     "w": "any",
+     "t": 10.743
+    },
+    {
+     "w": "room",
+     "t": 11.007
+    },
+    {
+     "w": "in",
+     "t": 11.324
+    },
+    {
+     "w": "seconds.",
+     "t": 11.535
+    }
+   ]
+  },
+  {
+   "id": "cancer",
+   "title": "CANCER",
+   "glyph": "\u264b",
+   "sub": "water \u00b7 moon",
+   "text": "Cancer heals people with one hug.",
+   "start": 12.389,
+   "end": 14.343,
+   "words": [
+    {
+     "w": "Cancer",
+     "t": 12.389
+    },
+    {
+     "w": "heals",
+     "t": 12.761
+    },
+    {
+     "w": "people",
+     "t": 13.087
+    },
+    {
+     "w": "with",
+     "t": 13.459
+    },
+    {
+     "w": "one",
+     "t": 13.738
+    },
+    {
+     "w": "hug.",
+     "t": 13.971
+    }
+   ]
+  },
+  {
+   "id": "leo",
+   "title": "LEO",
+   "glyph": "\u264c",
+   "sub": "fire \u00b7 sun",
+   "text": "Leo lights up every room they walk into.",
+   "start": 14.563,
+   "end": 17.021,
+   "words": [
+    {
+     "w": "Leo",
+     "t": 14.563
+    },
+    {
+     "w": "lights",
+     "t": 14.804
+    },
+    {
+     "w": "up",
+     "t": 15.189
+    },
+    {
+     "w": "every",
+     "t": 15.382
+    },
+    {
+     "w": "room",
+     "t": 15.72
+    },
+    {
+     "w": "they",
+     "t": 16.009
+    },
+    {
+     "w": "walk",
+     "t": 16.298
+    },
+    {
+     "w": "into.",
+     "t": 16.587
+    }
+   ]
+  },
+  {
+   "id": "virgo",
+   "title": "VIRGO",
+   "glyph": "\u264d",
+   "sub": "earth \u00b7 mercury",
+   "text": "Virgo remembers every tiny detail.",
+   "start": 17.241,
+   "end": 19.862,
+   "words": [
+    {
+     "w": "Virgo",
+     "t": 17.241
+    },
+    {
+     "w": "remembers",
+     "t": 17.678
+    },
+    {
+     "w": "every",
+     "t": 18.364
+    },
+    {
+     "w": "tiny",
+     "t": 18.801
+    },
+    {
+     "w": "detail.",
+     "t": 19.175
+    }
+   ]
+  },
+  {
+   "id": "libra",
+   "title": "LIBRA",
+   "glyph": "\u264e",
+   "sub": "air \u00b7 venus",
+   "text": "Libra can end any fight.",
+   "start": 20.082,
+   "end": 21.649,
+   "words": [
+    {
+     "w": "Libra",
+     "t": 20.082
+    },
+    {
+     "w": "can",
+     "t": 20.425
+    },
+    {
+     "w": "end",
+     "t": 20.67
+    },
+    {
+     "w": "any",
+     "t": 20.915
+    },
+    {
+     "w": "fight.",
+     "t": 21.16
+    }
+   ]
+  },
+  {
+   "id": "scorpio",
+   "title": "SCORPIO",
+   "glyph": "\u264f",
+   "sub": "water \u00b7 pluto",
+   "text": "Scorpio sees right through a lie.",
+   "start": 21.869,
+   "end": 23.947,
+   "words": [
+    {
+     "w": "Scorpio",
+     "t": 21.869
+    },
+    {
+     "w": "sees",
+     "t": 22.315
+    },
+    {
+     "w": "right",
+     "t": 22.611
+    },
+    {
+     "w": "through",
+     "t": 22.958
+    },
+    {
+     "w": "a",
+     "t": 23.403
+    },
+    {
+     "w": "lie.",
+     "t": 23.551
+    }
+   ]
+  },
+  {
+   "id": "sagittarius",
+   "title": "SAGITTARIUS",
+   "glyph": "\u2650",
+   "sub": "fire \u00b7 jupiter",
+   "text": "Sagittarius finds hope on the worst day.",
+   "start": 24.167,
+   "end": 26.888,
+   "words": [
+    {
+     "w": "Sagittarius",
+     "t": 24.167
+    },
+    {
+     "w": "finds",
+     "t": 24.874
+    },
+    {
+     "w": "hope",
+     "t": 25.255
+    },
+    {
+     "w": "on",
+     "t": 25.582
+    },
+    {
+     "w": "the",
+     "t": 25.799
+    },
+    {
+     "w": "worst",
+     "t": 26.072
+    },
+    {
+     "w": "day.",
+     "t": 26.452
+    }
+   ]
+  },
+  {
+   "id": "capricorn",
+   "title": "CAPRICORN",
+   "glyph": "\u2651",
+   "sub": "earth \u00b7 saturn",
+   "text": "Capricorn never, ever gives up.",
+   "start": 27.108,
+   "end": 29.271,
+   "words": [
+    {
+     "w": "Capricorn",
+     "t": 27.108
+    },
+    {
+     "w": "never,",
+     "t": 27.688
+    },
+    {
+     "w": "ever",
+     "t": 28.216
+    },
+    {
+     "w": "gives",
+     "t": 28.532
+    },
+    {
+     "w": "up.",
+     "t": 28.901
+    }
+   ]
+  },
+  {
+   "id": "aquarius",
+   "title": "AQUARIUS",
+   "glyph": "\u2652",
+   "sub": "air \u00b7 uranus",
+   "text": "Aquarius sees the future before it happens.",
+   "start": 29.491,
+   "end": 32.293,
+   "words": [
+    {
+     "w": "Aquarius",
+     "t": 29.491
+    },
+    {
+     "w": "sees",
+     "t": 30.019
+    },
+    {
+     "w": "the",
+     "t": 30.337
+    },
+    {
+     "w": "future",
+     "t": 30.601
+    },
+    {
+     "w": "before",
+     "t": 31.024
+    },
+    {
+     "w": "it",
+     "t": 31.447
+    },
+    {
+     "w": "happens.",
+     "t": 31.658
+    }
+   ]
+  },
+  {
+   "id": "pisces",
+   "title": "PISCES",
+   "glyph": "\u2653",
+   "sub": "water \u00b7 neptune",
+   "text": "Pisces dreams things into reality.",
+   "start": 32.513,
+   "end": 34.813,
+   "words": [
+    {
+     "w": "Pisces",
+     "t": 32.513
+    },
+    {
+     "w": "dreams",
+     "t": 32.951
+    },
+    {
+     "w": "things",
+     "t": 33.389
+    },
+    {
+     "w": "into",
+     "t": 33.827
+    },
+    {
+     "w": "reality.",
+     "t": 34.156
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "text": "Which superpower is yours? Comment your sign, and tag someone who has it.",
+   "start": 35.033,
+   "end": 40.157,
+   "words": [
+    {
+     "w": "Which",
+     "t": 35.033
+    },
+    {
+     "w": "superpower",
+     "t": 35.419
+    },
+    {
+     "w": "is",
+     "t": 36.08
+    },
+    {
+     "w": "yours?",
+     "t": 36.3
+    },
+    {
+     "w": "Comment",
+     "t": 36.851
+    },
+    {
+     "w": "your",
+     "t": 37.347
+    },
+    {
+     "w": "sign,",
+     "t": 37.678
+    },
+    {
+     "w": "and",
+     "t": 38.174
+    },
+    {
+     "w": "tag",
+     "t": 38.449
+    },
+    {
+     "w": "someone",
+     "t": 38.725
+    },
+    {
+     "w": "who",
+     "t": 39.22
+    },
+    {
+     "w": "has",
+     "t": 39.496
+    },
+    {
+     "w": "it.",
+     "t": 39.771
+    }
+   ]
+  }
+ ],
+ "hook": [
+  "EVERY SIGN",
+  "has a hidden",
+  "SUPERPOWER"
+ ],
+ "keys": [
+  "storm",
+  "calm",
+  "room",
+  "hug",
+  "lights",
+  "detail",
+  "fight",
+  "lie",
+  "hope",
+  "never",
+  "future",
+  "dreams",
+  "superpower",
+  "sign",
+  "aries",
+  "taurus",
+  "gemini",
+  "cancer",
+  "leo",
+  "virgo",
+  "libra",
+  "scorpio",
+  "sagittarius",
+  "capricorn",
+  "aquarius",
+  "pisces"
+ ]
+}

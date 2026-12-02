@@ -1,0 +1,386 @@
+{
+ "duration": 34.367,
+ "segments": [
+  {
+   "id": "hook",
+   "sign": "scorpio",
+   "text": "Scorpio, here's what December is bringing you.",
+   "start": 0.12,
+   "end": 2.758,
+   "words": [
+    {
+     "w": "Scorpio,",
+     "t": 0.12
+    },
+    {
+     "w": "here's",
+     "t": 0.666
+    },
+    {
+     "w": "what",
+     "t": 1.03
+    },
+    {
+     "w": "December",
+     "t": 1.302
+    },
+    {
+     "w": "is",
+     "t": 1.757
+    },
+    {
+     "w": "bringing",
+     "t": 1.939
+    },
+    {
+     "w": "you.",
+     "t": 2.394
+    }
+   ]
+  },
+  {
+   "id": "venus",
+   "sign": "scorpio",
+   "house": 1,
+   "title": "DEC 4",
+   "glyph": "\u2640",
+   "sub": "venus \u00b7 you",
+   "text": "From December fourth, Venus softens how you see yourself. Let yourself be adored.",
+   "start": 2.978,
+   "end": 9.09,
+   "words": [
+    {
+     "w": "From",
+     "t": 2.978
+    },
+    {
+     "w": "December",
+     "t": 3.341
+    },
+    {
+     "w": "fourth,",
+     "t": 3.946
+    },
+    {
+     "w": "Venus",
+     "t": 4.611
+    },
+    {
+     "w": "softens",
+     "t": 5.035
+    },
+    {
+     "w": "how",
+     "t": 5.58
+    },
+    {
+     "w": "you",
+     "t": 5.882
+    },
+    {
+     "w": "see",
+     "t": 6.185
+    },
+    {
+     "w": "yourself.",
+     "t": 6.487
+    },
+    {
+     "w": "Let",
+     "t": 7.274
+    },
+    {
+     "w": "yourself",
+     "t": 7.577
+    },
+    {
+     "w": "be",
+     "t": 8.182
+    },
+    {
+     "w": "adored.",
+     "t": 8.424
+    }
+   ]
+  },
+  {
+   "id": "newmoon",
+   "sign": "scorpio",
+   "house": 2,
+   "title": "DEC 9",
+   "glyph": "\u25cf",
+   "sub": "new moon \u00b7 what you value",
+   "text": "On the ninth, a new moon resets what you truly value.",
+   "start": 9.31,
+   "end": 12.629,
+   "words": [
+    {
+     "w": "On",
+     "t": 9.31
+    },
+    {
+     "w": "the",
+     "t": 9.502
+    },
+    {
+     "w": "ninth,",
+     "t": 9.743
+    },
+    {
+     "w": "a",
+     "t": 10.224
+    },
+    {
+     "w": "new",
+     "t": 10.368
+    },
+    {
+     "w": "moon",
+     "t": 10.609
+    },
+    {
+     "w": "resets",
+     "t": 10.897
+    },
+    {
+     "w": "what",
+     "t": 11.282
+    },
+    {
+     "w": "you",
+     "t": 11.571
+    },
+    {
+     "w": "truly",
+     "t": 11.811
+    },
+    {
+     "w": "value.",
+     "t": 12.148
+    }
+   ]
+  },
+  {
+   "id": "sun",
+   "sign": "scorpio",
+   "house": 3,
+   "title": "DEC 21",
+   "glyph": "\u2609",
+   "sub": "solstice \u00b7 your words",
+   "text": "On the twenty-first, your mind fills with ideas. Write them down.",
+   "start": 12.849,
+   "end": 17.621,
+   "words": [
+    {
+     "w": "On",
+     "t": 12.849
+    },
+    {
+     "w": "the",
+     "t": 13.082
+    },
+    {
+     "w": "twenty-first,",
+     "t": 13.373
+    },
+    {
+     "w": "your",
+     "t": 14.304
+    },
+    {
+     "w": "mind",
+     "t": 14.653
+    },
+    {
+     "w": "fills",
+     "t": 15.002
+    },
+    {
+     "w": "with",
+     "t": 15.41
+    },
+    {
+     "w": "ideas.",
+     "t": 15.759
+    },
+    {
+     "w": "Write",
+     "t": 16.341
+    },
+    {
+     "w": "them",
+     "t": 16.748
+    },
+    {
+     "w": "down.",
+     "t": 17.097
+    }
+   ]
+  },
+  {
+   "id": "fullmoon",
+   "sign": "scorpio",
+   "house": 9,
+   "title": "DEC 24",
+   "glyph": "\u25cb",
+   "sub": "cold moon \u00b7 adventure",
+   "text": "And around Christmas, the full moon shifts a belief you've outgrown.",
+   "start": 17.841,
+   "end": 22.124,
+   "words": [
+    {
+     "w": "And",
+     "t": 17.841
+    },
+    {
+     "w": "around",
+     "t": 18.096
+    },
+    {
+     "w": "Christmas,",
+     "t": 18.504
+    },
+    {
+     "w": "the",
+     "t": 19.218
+    },
+    {
+     "w": "full",
+     "t": 19.473
+    },
+    {
+     "w": "moon",
+     "t": 19.779
+    },
+    {
+     "w": "shifts",
+     "t": 20.085
+    },
+    {
+     "w": "a",
+     "t": 20.492
+    },
+    {
+     "w": "belief",
+     "t": 20.645
+    },
+    {
+     "w": "you've",
+     "t": 21.053
+    },
+    {
+     "w": "outgrown.",
+     "t": 21.461
+    }
+   ]
+  },
+  {
+   "id": "word",
+   "sign": "scorpio",
+   "word": "worth",
+   "text": "Your word for December: worth.",
+   "start": 22.344,
+   "end": 24.508,
+   "words": [
+    {
+     "w": "Your",
+     "t": 22.344
+    },
+    {
+     "w": "word",
+     "t": 22.695
+    },
+    {
+     "w": "for",
+     "t": 23.046
+    },
+    {
+     "w": "December:",
+     "t": 23.339
+    },
+    {
+     "w": "worth.",
+     "t": 23.923
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "sign": "scorpio",
+   "text": "Scorpio, subscribe for your reading every month, and send this to another Scorpio.",
+   "start": 24.728,
+   "end": 30.747,
+   "words": [
+    {
+     "w": "Scorpio,",
+     "t": 24.728
+    },
+    {
+     "w": "subscribe",
+     "t": 25.436
+    },
+    {
+     "w": "for",
+     "t": 26.086
+    },
+    {
+     "w": "your",
+     "t": 26.381
+    },
+    {
+     "w": "reading",
+     "t": 26.735
+    },
+    {
+     "w": "every",
+     "t": 27.266
+    },
+    {
+     "w": "month,",
+     "t": 27.679
+    },
+    {
+     "w": "and",
+     "t": 28.269
+    },
+    {
+     "w": "send",
+     "t": 28.564
+    },
+    {
+     "w": "this",
+     "t": 28.918
+    },
+    {
+     "w": "to",
+     "t": 29.272
+    },
+    {
+     "w": "another",
+     "t": 29.508
+    },
+    {
+     "w": "Scorpio.",
+     "t": 30.039
+    }
+   ]
+  }
+ ],
+ "hook": [
+  "SCORPIO",
+  "in",
+  "DECEMBER"
+ ],
+ "keys": [
+  "venus",
+  "moon",
+  "sun",
+  "christmas",
+  "december",
+  "scorpio",
+  "worth",
+  "fourth",
+  "ninth",
+  "twenty-first"
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "title": "Aries in December 2026",
+ "voice": "af_nicole:0.7,af_heart:0.3",
+ "speed": 1.08,
+ "hook": [
+  "ARIES",
+  "in",
+  "DECEMBER"
+ ],
+ "keys": [
+  "venus",
+  "moon",
+  "sun",
+  "christmas",
+  "december",
+  "aries",
+  "horizon",
+  "fourth",
+  "ninth",
+  "twenty-first"
+ ],
+ "segments": [
+  {
+   "id": "hook",
+   "sign": "aries",
+   "text": "Aries, December has a message for you."
+  },
+  {
+   "id": "venus",
+   "sign": "aries",
+   "house": 8,
+   "title": "DEC 4",
+   "glyph": "\u2640",
+   "sub": "venus \u00b7 deep bonds",
+   "text": "From December fourth, Venus deepens your bonds. Trust someone with the real you."
+  },
+  {
+   "id": "newmoon",
+   "sign": "aries",
+   "house": 9,
+   "title": "DEC 9",
+   "glyph": "\u25cf",
+   "sub": "new moon \u00b7 adventure",
+   "text": "On the ninth, a new moon opens a door to somewhere new."
+  },
+  {
+   "id": "sun",
+   "sign": "aries",
+   "house": 10,
+   "title": "DEC 21",
+   "glyph": "\u2609",
+   "sub": "solstice \u00b7 your goals",
+   "text": "On the twenty-first, your effort finally shows."
+  },
+  {
+   "id": "fullmoon",
+   "sign": "aries",
+   "house": 4,
+   "title": "DEC 24",
+   "glyph": "\u25cb",
+   "sub": "cold moon \u00b7 home",
+   "text": "And around Christmas, the full moon shines on home. Heal an old family story."
+  },
+  {
+   "id": "word",
+   "sign": "aries",
+   "word": "horizon",
+   "text": "Your word for December: horizon."
+  },
+  {
+   "id": "cta",
+   "sign": "aries",
+   "text": "Aries, subscribe so you never miss your sign's forecast. And comment a heart if you felt it."
+  }
+ ]
+}

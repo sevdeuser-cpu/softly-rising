@@ -1,0 +1,76 @@
+{
+ "title": "Virgo in December 2026",
+ "voice": "af_nicole:0.7,af_heart:0.3",
+ "speed": 1.08,
+ "hook": [
+  "VIRGO",
+  "in",
+  "DECEMBER"
+ ],
+ "keys": [
+  "venus",
+  "moon",
+  "sun",
+  "christmas",
+  "december",
+  "virgo",
+  "roots",
+  "fourth",
+  "ninth",
+  "twenty-first"
+ ],
+ "segments": [
+  {
+   "id": "hook",
+   "sign": "virgo",
+   "text": "Virgo, this is your December."
+  },
+  {
+   "id": "venus",
+   "sign": "virgo",
+   "house": 3,
+   "title": "DEC 4",
+   "glyph": "\u2640",
+   "sub": "venus \u00b7 your words",
+   "text": "From December fourth, Venus sweetens your words. One message could change everything."
+  },
+  {
+   "id": "newmoon",
+   "sign": "virgo",
+   "house": 4,
+   "title": "DEC 9",
+   "glyph": "\u25cf",
+   "sub": "new moon \u00b7 home",
+   "text": "On the ninth, a new moon plants a seed at home."
+  },
+  {
+   "id": "sun",
+   "sign": "virgo",
+   "house": 5,
+   "title": "DEC 21",
+   "glyph": "\u2609",
+   "sub": "solstice \u00b7 joy and romance",
+   "text": "On the twenty-first, the Sun lights up your heart and your creativity."
+  },
+  {
+   "id": "fullmoon",
+   "sign": "virgo",
+   "house": 11,
+   "title": "DEC 24",
+   "glyph": "\u25cb",
+   "sub": "cold moon \u00b7 your people",
+   "text": "And around Christmas, the full moon shows who's truly in your corner."
+  },
+  {
+   "id": "word",
+   "sign": "virgo",
+   "word": "roots",
+   "text": "Your word for December: roots."
+  },
+  {
+   "id": "cta",
+   "sign": "virgo",
+   "text": "Virgo, subscribe so next month's forecast finds you first. Which date are you waiting for?"
+  }
+ ]
+}

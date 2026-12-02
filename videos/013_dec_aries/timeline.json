@@ -1,0 +1,402 @@
+{
+ "duration": 34.45,
+ "segments": [
+  {
+   "id": "hook",
+   "sign": "aries",
+   "text": "Aries, December has a message for you.",
+   "start": 0.12,
+   "end": 2.528,
+   "words": [
+    {
+     "w": "Aries,",
+     "t": 0.12
+    },
+    {
+     "w": "December",
+     "t": 0.602
+    },
+    {
+     "w": "has",
+     "t": 1.083
+    },
+    {
+     "w": "a",
+     "t": 1.324
+    },
+    {
+     "w": "message",
+     "t": 1.468
+    },
+    {
+     "w": "for",
+     "t": 1.902
+    },
+    {
+     "w": "you.",
+     "t": 2.142
+    }
+   ]
+  },
+  {
+   "id": "venus",
+   "sign": "aries",
+   "house": 8,
+   "title": "DEC 4",
+   "glyph": "\u2640",
+   "sub": "venus \u00b7 deep bonds",
+   "text": "From December fourth, Venus deepens your bonds. Trust someone with the real you.",
+   "start": 2.748,
+   "end": 8.41,
+   "words": [
+    {
+     "w": "From",
+     "t": 2.748
+    },
+    {
+     "w": "December",
+     "t": 3.087
+    },
+    {
+     "w": "fourth,",
+     "t": 3.653
+    },
+    {
+     "w": "Venus",
+     "t": 4.276
+    },
+    {
+     "w": "deepens",
+     "t": 4.673
+    },
+    {
+     "w": "your",
+     "t": 5.182
+    },
+    {
+     "w": "bonds.",
+     "t": 5.522
+    },
+    {
+     "w": "Trust",
+     "t": 6.088
+    },
+    {
+     "w": "someone",
+     "t": 6.485
+    },
+    {
+     "w": "with",
+     "t": 6.994
+    },
+    {
+     "w": "the",
+     "t": 7.334
+    },
+    {
+     "w": "real",
+     "t": 7.617
+    },
+    {
+     "w": "you.",
+     "t": 7.957
+    }
+   ]
+  },
+  {
+   "id": "newmoon",
+   "sign": "aries",
+   "house": 9,
+   "title": "DEC 9",
+   "glyph": "\u25cf",
+   "sub": "new moon \u00b7 adventure",
+   "text": "On the ninth, a new moon opens a door to somewhere new.",
+   "start": 8.63,
+   "end": 11.846,
+   "words": [
+    {
+     "w": "On",
+     "t": 8.63
+    },
+    {
+     "w": "the",
+     "t": 8.809
+    },
+    {
+     "w": "ninth,",
+     "t": 9.032
+    },
+    {
+     "w": "a",
+     "t": 9.479
+    },
+    {
+     "w": "new",
+     "t": 9.613
+    },
+    {
+     "w": "moon",
+     "t": 9.836
+    },
+    {
+     "w": "opens",
+     "t": 10.104
+    },
+    {
+     "w": "a",
+     "t": 10.417
+    },
+    {
+     "w": "door",
+     "t": 10.551
+    },
+    {
+     "w": "to",
+     "t": 10.819
+    },
+    {
+     "w": "somewhere",
+     "t": 10.997
+    },
+    {
+     "w": "new.",
+     "t": 11.489
+    }
+   ]
+  },
+  {
+   "id": "sun",
+   "sign": "aries",
+   "house": 10,
+   "title": "DEC 21",
+   "glyph": "\u2609",
+   "sub": "solstice \u00b7 your goals",
+   "text": "On the twenty-first, your effort finally shows.",
+   "start": 12.066,
+   "end": 15.22,
+   "words": [
+    {
+     "w": "On",
+     "t": 12.066
+    },
+    {
+     "w": "the",
+     "t": 12.284
+    },
+    {
+     "w": "twenty-first,",
+     "t": 12.556
+    },
+    {
+     "w": "your",
+     "t": 13.426
+    },
+    {
+     "w": "effort",
+     "t": 13.752
+    },
+    {
+     "w": "finally",
+     "t": 14.187
+    },
+    {
+     "w": "shows.",
+     "t": 14.676
+    }
+   ]
+  },
+  {
+   "id": "fullmoon",
+   "sign": "aries",
+   "house": 4,
+   "title": "DEC 24",
+   "glyph": "\u25cb",
+   "sub": "cold moon \u00b7 home",
+   "text": "And around Christmas, the full moon shines on home. Heal an old family story.",
+   "start": 15.44,
+   "end": 21.492,
+   "words": [
+    {
+     "w": "And",
+     "t": 15.44
+    },
+    {
+     "w": "around",
+     "t": 15.748
+    },
+    {
+     "w": "Christmas,",
+     "t": 16.243
+    },
+    {
+     "w": "the",
+     "t": 17.107
+    },
+    {
+     "w": "full",
+     "t": 17.416
+    },
+    {
+     "w": "moon",
+     "t": 17.787
+    },
+    {
+     "w": "shines",
+     "t": 18.157
+    },
+    {
+     "w": "on",
+     "t": 18.651
+    },
+    {
+     "w": "home.",
+     "t": 18.898
+    },
+    {
+     "w": "Heal",
+     "t": 19.454
+    },
+    {
+     "w": "an",
+     "t": 19.825
+    },
+    {
+     "w": "old",
+     "t": 20.072
+    },
+    {
+     "w": "family",
+     "t": 20.38
+    },
+    {
+     "w": "story.",
+     "t": 20.874
+    }
+   ]
+  },
+  {
+   "id": "word",
+   "sign": "aries",
+   "word": "horizon",
+   "text": "Your word for December: horizon.",
+   "start": 21.712,
+   "end": 24.141,
+   "words": [
+    {
+     "w": "Your",
+     "t": 21.712
+    },
+    {
+     "w": "word",
+     "t": 22.086
+    },
+    {
+     "w": "for",
+     "t": 22.459
+    },
+    {
+     "w": "December:",
+     "t": 22.771
+    },
+    {
+     "w": "horizon.",
+     "t": 23.394
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "sign": "aries",
+   "text": "Aries, subscribe so you never miss your sign's forecast. And comment a heart if you felt it.",
+   "start": 24.361,
+   "end": 30.83,
+   "words": [
+    {
+     "w": "Aries,",
+     "t": 24.361
+    },
+    {
+     "w": "subscribe",
+     "t": 24.919
+    },
+    {
+     "w": "so",
+     "t": 25.532
+    },
+    {
+     "w": "you",
+     "t": 25.755
+    },
+    {
+     "w": "never",
+     "t": 26.034
+    },
+    {
+     "w": "miss",
+     "t": 26.424
+    },
+    {
+     "w": "your",
+     "t": 26.759
+    },
+    {
+     "w": "sign's",
+     "t": 27.093
+    },
+    {
+     "w": "forecast.",
+     "t": 27.54
+    },
+    {
+     "w": "And",
+     "t": 28.265
+    },
+    {
+     "w": "comment",
+     "t": 28.543
+    },
+    {
+     "w": "a",
+     "t": 29.045
+    },
+    {
+     "w": "heart",
+     "t": 29.212
+    },
+    {
+     "w": "if",
+     "t": 29.603
+    },
+    {
+     "w": "you",
+     "t": 29.826
+    },
+    {
+     "w": "felt",
+     "t": 30.105
+    },
+    {
+     "w": "it.",
+     "t": 30.439
+    }
+   ]
+  }
+ ],
+ "hook": [
+  "ARIES",
+  "in",
+  "DECEMBER"
+ ],
+ "keys": [
+  "venus",
+  "moon",
+  "sun",
+  "christmas",
+  "december",
+  "aries",
+  "horizon",
+  "fourth",
+  "ninth",
+  "twenty-first"
+ ]
+}
