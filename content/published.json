@@ -4,21 +4,27 @@
   "pillar": 4,
   "title": "Your Birth Day Is Secretly Named After a Planet",
   "date": "2026-11-25",
-  "format": "storybook"
+  "format": "storybook",
+  "structure": "S1 list",
+  "opening": "question"
  },
  {
   "id": "002_zodiac_love",
   "pillar": 1,
   "title": "How Each Zodiac Sign Says I Love You (Without Saying It)",
   "date": "2026-11-25",
-  "format": "storybook"
+  "format": "storybook",
+  "structure": "S1 list",
+  "opening": "question"
  },
  {
   "id": "003_birth_number",
   "pillar": 2,
   "title": "Your Birth Number Reveals Your Hidden Gift",
   "date": "2026-11-26",
-  "format": "storybook"
+  "format": "storybook",
+  "structure": "S1 list",
+  "opening": "question"
  },
  {
   "id": "004_cold_moon_cancer",
@@ -26,28 +32,36 @@
   "title": "The Cold Moon in Cancer: What It Asks of Your Element",
   "date": "2026-11-26",
   "event": "2026-12-24T01:28Z full moon Cancer 2°",
-  "format": "storybook"
+  "format": "storybook",
+  "structure": "S1 list",
+  "opening": "question"
  },
  {
   "id": "005_secretly_hurt",
   "pillar": 1,
   "title": "What Each Zodiac Sign Does When They're Secretly Hurt",
   "date": "2026-11-27",
-  "format": "storybook"
+  "format": "storybook",
+  "structure": "S1 list",
+  "opening": "question"
  },
  {
   "id": "006_angel_numbers",
   "pillar": 2,
   "title": "Angel Numbers 111–999: What They're Trying to Tell You",
   "date": "2026-11-27",
-  "format": "storybook"
+  "format": "storybook",
+  "structure": "S1 list",
+  "opening": "question"
  },
  {
   "id": "007_apologize",
   "pillar": 1,
   "title": "How Each Zodiac Sign Apologizes (Without Saying Sorry)",
   "date": "2026-11-28",
-  "format": "storybook"
+  "format": "storybook",
+  "structure": "S1 list",
+  "opening": "question"
  },
  {
   "id": "008_winter_solstice",
@@ -55,35 +69,45 @@
   "title": "The Winter Solstice: The Longest Night, and the Light's Return",
   "date": "2026-11-28",
   "event": "2026-12-21T20:49Z December solstice",
-  "format": "storybook"
+  "format": "storybook",
+  "structure": "S1 list",
+  "opening": "question"
  },
  {
   "id": "009_superpower",
   "pillar": 1,
   "title": "Each Zodiac Sign's Hidden Superpower",
   "date": "2026-11-29",
-  "format": "storybook"
+  "format": "storybook",
+  "structure": "S1 list",
+  "opening": "question"
  },
  {
   "id": "010_moon_names",
   "pillar": 4,
   "title": "Why Every Full Moon Has a Name",
   "date": "2026-11-29",
-  "format": "storybook"
+  "format": "storybook",
+  "structure": "S1 list",
+  "opening": "question"
  },
  {
   "id": "011_birthstones",
   "pillar": 2,
   "title": "What Your Birthstone Says About You",
   "date": "2026-11-30",
-  "format": "storybook"
+  "format": "storybook",
+  "structure": "S1 list",
+  "opening": "question"
  },
  {
   "id": "012_crush",
   "pillar": 1,
   "title": "How Each Zodiac Sign Acts When They Have a Crush",
   "date": "2026-11-30",
-  "format": "storybook"
+  "format": "storybook",
+  "structure": "S1 list",
+  "opening": "question"
  },
  {
   "id": "013_dec_aries",
@@ -91,7 +115,9 @@
   "series": "december-2026",
   "title": "Aries in December 2026",
   "date": "2026-11-30",
-  "format": "storybook"
+  "format": "storybook",
+  "structure": "S1 list",
+  "opening": "question"
  },
  {
   "id": "014_dec_taurus",
@@ -99,7 +125,9 @@
   "series": "december-2026",
   "title": "Taurus in December 2026",
   "date": "2026-11-30",
-  "format": "storybook"
+  "format": "storybook",
+  "structure": "S1 list",
+  "opening": "question"
  },
  {
   "id": "015_dec_gemini",
@@ -107,7 +135,9 @@
   "series": "december-2026",
   "title": "Gemini in December 2026",
   "date": "2026-11-30",
-  "format": "storybook"
+  "format": "storybook",
+  "structure": "S1 list",
+  "opening": "question"
  },
  {
   "id": "016_dec_cancer",
@@ -115,7 +145,9 @@
   "series": "december-2026",
   "title": "Cancer in December 2026",
   "date": "2026-11-30",
-  "format": "storybook"
+  "format": "storybook",
+  "structure": "S1 list",
+  "opening": "question"
  },
  {
   "id": "017_dec_leo",
@@ -123,7 +155,9 @@
   "series": "december-2026",
   "title": "Leo in December 2026",
   "date": "2026-11-30",
-  "format": "storybook"
+  "format": "storybook",
+  "structure": "S1 list",
+  "opening": "question"
  },
  {
   "id": "018_dec_virgo",
@@ -131,7 +165,9 @@
   "series": "december-2026",
   "title": "Virgo in December 2026",
   "date": "2026-11-30",
-  "format": "storybook"
+  "format": "storybook",
+  "structure": "S1 list",
+  "opening": "question"
  },
  {
   "id": "019_dec_libra",
@@ -139,7 +175,9 @@
   "series": "december-2026",
   "title": "Libra in December 2026",
   "date": "2026-11-30",
-  "format": "storybook"
+  "format": "storybook",
+  "structure": "S1 list",
+  "opening": "question"
  },
  {
   "id": "020_dec_scorpio",
@@ -147,7 +185,9 @@
   "series": "december-2026",
   "title": "Scorpio in December 2026",
   "date": "2026-11-30",
-  "format": "storybook"
+  "format": "storybook",
+  "structure": "S1 list",
+  "opening": "question"
  },
  {
   "id": "021_dec_sagittarius",
@@ -155,7 +195,9 @@
   "series": "december-2026",
   "title": "Sagittarius in December 2026",
   "date": "2026-11-30",
-  "format": "storybook"
+  "format": "storybook",
+  "structure": "S1 list",
+  "opening": "question"
  },
  {
   "id": "022_dec_capricorn",
@@ -163,7 +205,9 @@
   "series": "december-2026",
   "title": "Capricorn in December 2026",
   "date": "2026-11-30",
-  "format": "storybook"
+  "format": "storybook",
+  "structure": "S1 list",
+  "opening": "question"
  },
  {
   "id": "023_dec_aquarius",
@@ -171,7 +215,9 @@
   "series": "december-2026",
   "title": "Aquarius in December 2026",
   "date": "2026-11-30",
-  "format": "storybook"
+  "format": "storybook",
+  "structure": "S1 list",
+  "opening": "question"
  },
  {
   "id": "024_dec_pisces",
@@ -179,21 +225,27 @@
   "series": "december-2026",
   "title": "Pisces in December 2026",
   "date": "2026-11-30",
-  "format": "storybook"
+  "format": "storybook",
+  "structure": "S1 list",
+  "opening": "question"
  },
  {
   "id": "025_text_2am",
   "pillar": 1,
   "format": "chat",
   "title": "The Text Each Zodiac Sign Sends You at 2 AM",
-  "date": "2026-11-30"
+  "date": "2026-11-30",
+  "structure": "S1 list",
+  "opening": "question"
  },
  {
   "id": "026_tarot_cards",
   "pillar": 4,
   "format": "tarot",
   "title": "Your Zodiac Sign's Tarot Card",
-  "date": "2026-11-30"
+  "date": "2026-11-30",
+  "structure": "S1 list",
+  "opening": "question"
  },
  {
   "id": "027_3signs_love",
@@ -201,7 +253,9 @@
   "format": "countdown",
   "plan": "december-3signs-1",
   "title": "3 Signs Who Find Love in December",
-  "date": "2026-11-30"
+  "date": "2026-11-30",
+  "structure": "S2 countdown",
+  "opening": "question"
  },
  {
   "id": "028_3signs_abundance",
@@ -209,7 +263,9 @@
   "format": "goldink",
   "plan": "december-3signs-2",
   "title": "3 Signs December Fills With Abundance",
-  "date": "2026-11-30"
+  "date": "2026-11-30",
+  "structure": "S1 list",
+  "opening": "question"
  },
  {
   "id": "029_payback_day",
@@ -217,7 +273,9 @@
   "format": "calendar",
   "title": "December Pays You Back: Your Sign's Payback Day",
   "date": "2026-11-30",
-  "adapted_from": "user-supplied reel (concept only)"
+  "adapted_from": "user-supplied reel (concept only)",
+  "structure": "S1 list",
+  "opening": "question"
  },
  {
   "id": "030_aura_colors",
@@ -225,7 +283,9 @@
   "format": "storybook",
   "title": "What Your Aura Color Says (and What It Hides)",
   "date": "2026-11-30",
-  "adapted_from": "user-supplied reel (concept only)"
+  "adapted_from": "user-supplied reel (concept only)",
+  "structure": "S1 list",
+  "opening": "question"
  },
  {
   "id": "031_3signs_fresh_start",
@@ -233,14 +293,18 @@
   "format": "chat",
   "plan": "december-3signs-3",
   "title": "3 Signs Getting a Fresh Start This December",
-  "date": "2026-12-01"
+  "date": "2026-12-01",
+  "structure": "S1 list",
+  "opening": "visual-mystery"
  },
  {
   "id": "032_life_path_tarot",
   "pillar": 2,
   "format": "tarot",
   "title": "Your Life Path Number's Tarot Card",
-  "date": "2026-12-01"
+  "date": "2026-12-01",
+  "structure": "S1 list",
+  "opening": "howto"
  },
  {
   "id": "033_pick_card_december",
@@ -248,7 +312,9 @@
   "format": "pick",
   "version": "v2",
   "title": "Pick a Card: Your December Message",
-  "date": "2026-12-01"
+  "date": "2026-12-01",
+  "structure": "S3 pick",
+  "opening": "challenge"
  },
  {
   "id": "034_3signs_career",
@@ -257,7 +323,9 @@
   "version": "v2",
   "plan": "december-3signs-4",
   "title": "3 Signs Whose Career Rises in December",
-  "date": "2026-12-02"
+  "date": "2026-12-02",
+  "structure": "S2 countdown",
+  "opening": "question"
  },
  {
   "id": "035_pick_card_unsaid",
@@ -266,6 +334,8 @@
   "version": "v2",
   "series": "daily-pick-a-card",
   "title": "Pick a Card: What They're Not Telling You",
-  "date": "2026-12-02"
+  "date": "2026-12-02",
+  "structure": "S3 pick",
+  "opening": "challenge"
  }
 ]
