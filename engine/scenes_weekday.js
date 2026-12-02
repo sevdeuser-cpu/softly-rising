@@ -69,7 +69,7 @@ var SCENES={
    let s='';ORDER.forEach((id,i)=>{const a=-Math.PI/2+i/7*Math.PI*2,x=540+Math.cos(a)*250,y=700+Math.sin(a)*250,p=eo((u-i*.12)/.5);
      s+=planet(id,x,y,32,p,t)});
    s+=`<circle cx="540" cy="700" r="${250}" fill="none" stroke="${C.gold}" stroke-width="2" opacity=".5" stroke-dasharray="3 10"/>`;
-   s+=`<g transform="translate(540,700)" opacity="${eo((u-.8)/.6)}"><rect x="-120" y="-60" width="240" height="120" rx="26" fill="#fff4e6"/><path d="M-30,58 L-58,96 L4,58Z" fill="#fff4e6"/><text x="0" y="16" text-anchor="middle" font-family="DejaVu Sans" font-size="54" fill="#8c3f5e">☉ ☽ ♄</text></g>`;
+   s+=`<g transform="translate(540,700)" opacity="${eo((u-.8)/.6)}"><rect x="-120" y="-60" width="240" height="120" rx="26" fill="#fff4e6"/><path d="M-30,58 L-58,96 L4,58Z" fill="#fff4e6"/><text x="0" y="16" text-anchor="middle" font-family="DejaVu Sans" font-size="54" fill="#5a2a8a">☉ ☽ ♄</text></g>`;
    return s+woman(GX-160,GY,SC,{la:12,ra:12,look:10},t)+man(GX+170,GY,SC,{la:8,ra:30,look:8},t,{flip:true});
  },
 };

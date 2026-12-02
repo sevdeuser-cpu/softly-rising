@@ -6,15 +6,15 @@
 @font-face{font-family:"Jost";font-weight:500;src:url("../node_modules/@fontsource/jost/files/jost-latin-500-normal.woff2")}
 @font-face{font-family:"Jost";font-weight:400;src:url("../node_modules/@fontsource/jost/files/jost-latin-400-normal.woff2")}
 *{box-sizing:border-box;margin:0;padding:0}
-html,body{width:1080px;height:1920px;overflow:hidden;background:#2a1633}
-#bg{position:absolute;inset:0;background:linear-gradient(180deg,#1f0f2a 0%,#4a2445 38%,#8c3f5e 70%,#e9786a 100%)}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#1a0a2e}
+#bg{position:absolute;inset:0;background:linear-gradient(180deg,#12061f 0%,#2d1150 38%,#5a2a8a 70%,#e9786a 100%)}
 canvas{position:absolute;inset:0}
 #stage{position:absolute;inset:0;perspective:2400px}
 .card{position:absolute;width:300px;height:500px;transform-style:preserve-3d}
 .f,.b{position:absolute;inset:0;border-radius:22px;backface-visibility:hidden;overflow:hidden}
-.b{background:#2a1633;border:7px solid #f6d49a;box-shadow:0 24px 60px rgba(10,0,20,.55)}
+.b{background:#1a0a2e;border:7px solid #f6d49a;box-shadow:0 24px 60px rgba(10,0,20,.55)}
 .f{transform:rotateY(180deg);background:linear-gradient(180deg,#fbf3e4,#f1e2c8);box-shadow:0 24px 60px rgba(10,0,20,.55)}
-.num{position:absolute;width:110px;height:110px;border-radius:50%;border:4px solid #f6d49a;background:rgba(42,22,51,.75);color:#f6d49a;font:600 64px Cinzel;display:flex;align-items:center;justify-content:center}
+.num{position:absolute;width:110px;height:110px;border-radius:50%;border:4px solid #f6d49a;background:rgba(26,10,46,.75);color:#f6d49a;font:600 64px Cinzel;display:flex;align-items:center;justify-content:center}
 #title{position:absolute;left:0;right:0;top:150px;text-align:center;font:600 118px/1.05 Cinzel;color:#f6d49a;text-shadow:0 0 30px rgba(246,212,154,.45),0 6px 20px rgba(20,8,30,.7)}
 #kick{position:absolute;left:0;right:0;top:300px;text-align:center;font:500 italic 62px Cormorant;color:#fff6ea;text-shadow:0 3px 14px rgba(20,8,30,.7)}
 #count{position:absolute;left:0;right:0;top:700px;text-align:center;font:600 420px Cinzel;color:#fff6ea;text-shadow:0 0 60px rgba(255,199,154,.9)}
@@ -30,7 +30,7 @@ canvas{position:absolute;inset:0}
 <script>
 const cl=x=>Math.min(1,Math.max(0,x)), eo=x=>1-Math.pow(1-cl(x),3), eio=x=>{x=cl(x);return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2};
 const eb=x=>{x=cl(x);const c1=1.70158,c3=c1+1;return 1+c3*Math.pow(x-1,3)+c1*Math.pow(x-1,2)};
-const G="#b5823a",P="#5a2346";
+const G="#b5823a",P="#3b1462";
 // card art keyed by `icon` (line art inside a 300x500 face, centre 150,215)
 const ART={
  star:`<path d="M150,95 L166,185 L250,200 L166,215 L150,305 L134,215 L50,200 L134,185Z" fill="${G}"/>${[[70,110],[235,105],[85,280],[225,285]].map(([x,y])=>`<path d="M${x},${y-14} l4,10 l10,4 l-10,4 l-4,10 l-4,-10 l-10,-4 l10,-4Z" fill="${P}"/>`).join('')}<path d="M60,330 q22,-14 45,0 t45,0 t45,0 t45,0" stroke="#4f9fc0" stroke-width="5" fill="none"/>`,
@@ -43,7 +43,7 @@ const ART={
 const face=c=>`<svg width="300" height="500" viewBox="0 0 300 500"><rect x="12" y="12" width="276" height="476" rx="14" fill="none" stroke="${G}" stroke-width="4"/>
   <text x="150" y="62" text-anchor="middle" font-family="Cinzel" font-weight="600" font-size="34" fill="${P}">${c.num}</text>${ART[c.icon]||''}
   <rect x="30" y="380" width="240" height="64" rx="8" fill="${P}"/><text x="150" y="422" text-anchor="middle" font-family="Cinzel" font-weight="600" font-size="${c.title.length>10?24:30}" fill="#f6d49a">${c.title}</text></svg>`;
-const back=`<svg width="286" height="486" viewBox="0 0 286 486"><rect width="286" height="486" fill="#2a1633"/>${[...Array(6)].map((_,i)=>`<circle cx="143" cy="243" r="${30+i*30}" fill="none" stroke="#f6d49a" stroke-opacity="${.5-i*.06}" stroke-width="2"/>`).join('')}<path d="M143,195 L156,232 L193,243 L156,254 L143,291 L130,254 L93,243 L130,232Z" fill="#f6d49a"/><path d="M143,40 l6,14 l14,6 l-14,6 l-6,14 l-6,-14 l-14,-6 l14,-6Z M143,406 l6,14 l14,6 l-14,6 l-6,14 l-6,-14 l-14,-6 l14,-6Z" fill="#f6d49a" opacity=".7"/></svg>`;
+const back=`<svg width="286" height="486" viewBox="0 0 286 486"><rect width="286" height="486" fill="#1a0a2e"/>${[...Array(6)].map((_,i)=>`<circle cx="143" cy="243" r="${30+i*30}" fill="none" stroke="#f6d49a" stroke-opacity="${.5-i*.06}" stroke-width="2"/>`).join('')}<path d="M143,195 L156,232 L193,243 L156,254 L143,291 L130,254 L93,243 L130,232Z" fill="#f6d49a"/><path d="M143,40 l6,14 l14,6 l-14,6 l-6,14 l-6,-14 l-14,-6 l14,-6Z M143,406 l6,14 l14,6 l-14,6 l-6,14 l-6,-14 l-14,-6 l14,-6Z" fill="#f6d49a" opacity=".7"/></svg>`;
 const card=(x,y,sc,ry,rz,c,glow=0,op=1)=>`<div class="card" style="left:${x-150}px;top:${y-250}px;opacity:${op};transform:rotateY(${ry}deg) rotateZ(${rz}deg) scale(${sc})"><div class="b" style="${glow?`box-shadow:0 0 ${70*glow}px ${12*glow}px rgba(255,210,140,${.8*glow})`:''}">${back}</div><div class="f" style="${glow?`box-shadow:0 0 ${70*glow}px ${12*glow}px rgba(255,210,140,${.8*glow})`:''}">${c?face(c):''}</div></div>`;
 let TL,SND;
 window.init=async()=>{const q=new URLSearchParams(location.search),v='../'+q.get('v')+'/';TL=await (await fetch(v+'timeline.json')).json();SND=await (await fetch(v+'sound_info.json')).json();};

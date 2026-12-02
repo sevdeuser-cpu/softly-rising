@@ -13,8 +13,10 @@
 - Konu: **astroloji Shorts**. Format ilhamı @astrohanetr (içerik ASLA kopyalanmaz). Kullanıcı reel/link gönderip
   "bana uyarla" derse: yalnız fikri al, kendi tasarımımız + gerçek gökyüzü (ephem) ile yap.
 - İçerik ayakları: **1 Burç & ilişki %40 · 2 Doğum günü/numeroloji %25 · 3 Gökyüzü takvimi %20 · 4 Gerçek bilgi & mit %15**.
-- Görsel kimlik: düz vektör animasyon; **"rising hour" paleti** (patlıcan moru #2a1633→#8c3f5e, mercan/şeftali ufuk
-  #e9786a #ffc79a, şampanya altını yazı #f6d49a). Gece laciverti YOK. Masalsı/painterly stil YOK.
+- Görsel kimlik: düz vektör animasyon; **"rising hour" paleti — kraliyet moru sürümü (2 Ara 2026, kullanıcı: "mor arada bir renk,
+  daha koyu ve ihtişamlı olsun")**: gece-kraliyet moru #1a0a2e → #2d1150 → ametist #5a2a8a (eski soluk mürdüm #2a1633/#8c3f5e
+  KULLANILMAZ), koyu mürekkep moru #3b1462, dağ katmanları #5e3a8e/#44266e/#321a55, mercan/şeftali ufuk #e9786a #ffc79a,
+  şampanya altını yazı #f6d49a. Gece laciverti YOK. Masalsı/painterly stil YOK.
 - Ana karakter: banner'daki kız (sarı dalgalı saç, şeftali kurdele, şampanya elbise); erkek karakter mor gömlek.
 - Yazı tipleri: Cinzel (başlık, altın) · Cormorant Garamond (altyazı/italik) · Jost (etiket).
 - Estetik kadınsı, **içerik cinsiyetsiz** ("you"; girls/queens yok).

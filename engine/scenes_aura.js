@@ -9,14 +9,14 @@ function aura(col, k, t, x = GX, y = GY + 110) { // concentric glowing rings pul
 function colorRow(active, t) { // the 5-colour selector under the title
   let s = ''; const y = 470 - LIFT;
   AK.forEach((c, i) => { const x = 300 + i * 120, on = c === active, unlocked = c !== 'indigo' || active === 'indigo' || active === 'all';
-    s += `<circle cx="${x}" cy="${y}" r="${on ? 30 : 20}" fill="${unlocked ? AC[c] : '#3a2a50'}" opacity="${on || active === 'all' ? 1 : .45}" ${on ? 'filter="url(#glow)"' : ''}/>`;
+    s += `<circle cx="${x}" cy="${y}" r="${on ? 30 : 20}" fill="${unlocked ? AC[c] : '#2a1a4a'}" opacity="${on || active === 'all' ? 1 : .45}" ${on ? 'filter="url(#glow)"' : ''}/>`;
     if (!unlocked) s += `<text x="${x}" y="${y + 10}" text-anchor="middle" font-family="Jost" font-size="28" fill="#fff6ea">?</text>`; });
   return s;
 }
 function retention(t) { // "stay for the rarest aura" progress pill
   const ind = TL.segments.find(x => x.id === 'indigo'); const p = cl(t / ind.start); if (t > ind.start + .3) return '';
   const y = 1620 - LIFT;
-  return `<rect x="290" y="${y - 26}" width="500" height="52" rx="26" fill="#1a0a1e" opacity=".8" stroke="${C.gold}" stroke-width="2"/><rect x="290" y="${y - 26}" width="${500 * p}" height="52" rx="26" fill="${C.gold}" opacity=".35"/>
+  return `<rect x="290" y="${y - 26}" width="500" height="52" rx="26" fill="#0d0418" opacity=".8" stroke="${C.gold}" stroke-width="2"/><rect x="290" y="${y - 26}" width="${500 * p}" height="52" rx="26" fill="${C.gold}" opacity=".35"/>
     <text x="540" y="${y + 9}" text-anchor="middle" font-family="Jost" font-size="24" letter-spacing="3" fill="#fff6ea">STAY FOR THE RAREST AURA ✦</text>`;
 }
 var SCENES = {
@@ -53,21 +53,21 @@ var SCENES = {
     for (let k = 0; k < 12; k++) { const ph = (u * .7 + k / 12) % 1, side = k % 2 ? 1 : -1, x = GX + side * ph * 280, y = GY + 80 - Math.sin(ph * Math.PI) * 90;
       s += `<ellipse cx="${x}" cy="${y}" rx="10" ry="5" transform="rotate(${ph * 300} ${x} ${y})" fill="${AC.green}" opacity="${1 - ph}"/>`; }
     const c = eo((u - 2.3) / .6);
-    s += `<g transform="translate(${GX},${GY + 60}) scale(1.4)">${heart(0, 0, 1, C.rose, .9)}<path d="M0,8 L-4,14 L3,18 L-2,26" stroke="#2a1633" stroke-width="${2.4 * c}" fill="none"/></g>`;
+    s += `<g transform="translate(${GX},${GY + 60}) scale(1.4)">${heart(0, 0, 1, C.rose, .9)}<path d="M0,8 L-4,14 L3,18 L-2,26" stroke="#1a0a2e" stroke-width="${2.4 * c}" fill="none"/></g>`;
     return s + colorRow('green', t) + retention(t) + woman(GX - 300, GY + 20, SC * .85, { la: 30 + 40 * cl(u), ra: 20 }, t + 1) + man(GX + 300, GY + 20, SC * .85, { la: 20, ra: 30 + 40 * cl(u) }, t + 2, { flip: true }) + woman(GX, GY, SC, { la: 90, ra: 90, look: 4 }, t);
   },
   purple(u, D, t) { // knows things before they happen: third eye + a vision bubble
     let s = aura(AC.purple, 1, t);
     s += star(GX, GY + 8, 12, AC.purple, cl(u / .4));
     const v = eb((u - .5) / .5);
-    if (v > 0) s += `<g transform="translate(${GX + 250},${GY - 180}) scale(${v})"><ellipse rx="150" ry="100" fill="#fff6ea" opacity=".95"/><circle cx="-40" cy="-10" r="34" fill="${AC.purple}" opacity=".6"/><path d="M-10,20 l30,-50 l30,50Z" fill="none" stroke="#5a2346" stroke-width="5"/><text x="20" y="10" text-anchor="middle" font-family="Cinzel" font-size="36" fill="#5a2346">!</text></g><circle cx="${GX + 110}" cy="${GY - 70}" r="14" fill="#fff6ea" opacity="${cl(v)}"/>`;
+    if (v > 0) s += `<g transform="translate(${GX + 250},${GY - 180}) scale(${v})"><ellipse rx="150" ry="100" fill="#fff6ea" opacity=".95"/><circle cx="-40" cy="-10" r="34" fill="${AC.purple}" opacity=".6"/><path d="M-10,20 l30,-50 l30,50Z" fill="none" stroke="#3b1462" stroke-width="5"/><text x="20" y="10" text-anchor="middle" font-family="Cinzel" font-size="36" fill="#3b1462">!</text></g><circle cx="${GX + 110}" cy="${GY - 70}" r="14" fill="#fff6ea" opacity="${cl(v)}"/>`;
     return s + colorRow('purple', t) + retention(t) + woman(GX - 40, GY, SC, { la: 20, ra: 20, look: 10 }, t);
   },
   indigo(u, D, t) { // the rarest: old souls who see straight through people (masks fall)
     let s = `<rect x="0" y="-400" width="1080" height="2800" fill="#1a1440" opacity="${.35 * eo(u / .6)}"/>` + aura(AC.indigo, 1.15, t);
     const g = eo((u - 1) / .8);
     s += `<path d="M${GX},${GY + 26} L${GX + 280},${GY + 30}" stroke="${AC.indigo}" stroke-width="5" opacity="${g}" filter="url(#glow)"/>`;
-    [GX + 300].forEach(x => { s += `<g transform="translate(${x},${GY + 28 + g * 140}) rotate(${g * 60})" opacity="${1 - g * .8}"><ellipse rx="26" ry="32" fill="#fff6ea"/><path d="M-12,8 Q0,18 12,8" stroke="#2a1633" stroke-width="4" fill="none"/></g>`; });
+    [GX + 300].forEach(x => { s += `<g transform="translate(${x},${GY + 28 + g * 140}) rotate(${g * 60})" opacity="${1 - g * .8}"><ellipse rx="26" ry="32" fill="#fff6ea"/><path d="M-12,8 Q0,18 12,8" stroke="#1a0a2e" stroke-width="4" fill="none"/></g>`; });
     return s + colorRow('indigo', t) + woman(GX - 60, GY, SC, { la: 15, ra: 15, look: 0 }, t) + man(GX + 300, GY, SC, { la: 10, ra: 10, look: 2 }, t, { flip: true });
   },
   cta(u, D, t) { // all five colours, a comment bubble "AURA"

@@ -6,20 +6,20 @@
 @font-face{font-family:"Jost";font-weight:500;src:url("../node_modules/@fontsource/jost/files/jost-latin-500-normal.woff2")}
 *{box-sizing:border-box;margin:0;padding:0}
 html,body{width:1080px;height:1920px;overflow:hidden;background:#24102a}
-#bg{position:absolute;inset:0;background:radial-gradient(90% 60% at 50% 45%,#5a2a5a 0%,#2e1434 60%,#1a0a1e 100%)}
+#bg{position:absolute;inset:0;background:radial-gradient(90% 60% at 50% 45%,#5a2a5a 0%,#2e1434 60%,#0d0418 100%)}
 #cam{position:absolute;left:0;top:0;width:1080px;height:1920px;transform-origin:0 0}
 .page{position:absolute;left:60px;top:440px;width:960px;height:1060px;border-radius:26px;background:linear-gradient(180deg,#fbf3e6,#f1e2ca);box-shadow:0 40px 100px rgba(0,0,0,.55)}
 .rings{position:absolute;left:0;right:0;top:-26px;display:flex;justify-content:space-around;padding:0 120px}
 .rings i{width:26px;height:60px;border-radius:13px;background:linear-gradient(180deg,#d9c3a0,#8a6a44);display:block}
-.mh{position:absolute;left:0;right:0;top:40px;text-align:center;font:600 72px Cinzel;color:#5a2346;letter-spacing:.06em}
+.mh{position:absolute;left:0;right:0;top:40px;text-align:center;font:600 72px Cinzel;color:#3b1462;letter-spacing:.06em}
 .wd{position:absolute;left:40px;right:40px;top:150px;display:grid;grid-template-columns:repeat(7,1fr);text-align:center;font:500 30px Jost;color:#c4577f;letter-spacing:.1em}
-.cell{position:absolute;width:126px;height:136px;border-top:2px solid #e2cfb4;font:500 40px Jost;color:#5a2346;padding:10px 0 0 14px}
+.cell{position:absolute;width:126px;height:136px;border-top:2px solid #e2cfb4;font:500 40px Jost;color:#3b1462;padding:10px 0 0 14px}
 #top{position:absolute;left:0;right:0;top:120px;text-align:center}
 #line{z-index:2}
 #top .n{font:600 92px Cinzel;color:#fff6ea;text-shadow:0 4px 20px rgba(0,0,0,.5)}
 #top .d{font:500 36px Jost;letter-spacing:.35em;color:#ffc79a;margin-top:8px}
 #line{position:absolute;left:60px;right:60px;top:1560px;text-align:center;font:500 italic 64px Cormorant;color:#fff6ea;text-shadow:0 3px 12px rgba(0,0,0,.6)}
-.pill{position:absolute;left:50%;transform:translateX(-50%);padding:16px 34px;border-radius:40px;background:rgba(255,246,234,.95);color:#5a2346;font:500 36px Jost;white-space:nowrap}
+.pill{position:absolute;left:50%;transform:translateX(-50%);padding:16px 34px;border-radius:40px;background:rgba(255,246,234,.95);color:#3b1462;font:500 36px Jost;white-space:nowrap}
 #sub{position:absolute;left:50%;top:1730px;transform:translateX(-50%);padding:18px 44px 18px 32px;border-radius:60px;background:linear-gradient(180deg,#ff8f7a,#e9617a);color:#fff6ea;font:600 42px Cinzel;letter-spacing:.08em;box-shadow:0 0 40px rgba(255,143,122,.6),0 6px 0 #b8445e;opacity:0;white-space:nowrap}
 #end{position:absolute;inset:0;opacity:0;background:radial-gradient(90% 60% at 50% 42%,rgba(90,42,90,.7),rgba(26,10,30,.97))}
 #pp{position:absolute;left:290px;top:520px;width:500px;height:500px;border-radius:50%;overflow:hidden;box-shadow:0 0 80px rgba(246,212,154,.45),0 0 0 3px rgba(246,212,154,.6)}
@@ -84,11 +84,11 @@ window.setFrame=(t)=>{
   else if(s.sign && TL.layout==='split'){
     T.style.top='70px'; T.innerHTML=`<div class="d" style="font-size:30px;opacity:.95">PAYBACK DAYS · ${String(idx+1).padStart(2,'0')} / 12</div>`; L.textContent='';
     const card=(sg,uu,dx,op)=>{const last=sg.words.filter(w=>t>=w.t-.05).length-1;
-      const words=sg.words.map((w,i)=>`<span style="color:${i<last?'#5a2346':i===last?'#e9617a':'#cdb9c9'};${i===last?'text-shadow:0 0 18px rgba(233,97,122,.35)':''}">${w.w}</span>`).join(' ');
+      const words=sg.words.map((w,i)=>`<span style="color:${i<last?'#3b1462':i===last?'#e9617a':'#cdb9c9'};${i===last?'text-shadow:0 0 18px rgba(233,97,122,.35)':''}">${w.w}</span>`).join(' ');
       return `<div style="position:absolute;left:60px;top:930px;width:960px;min-height:600px;border-radius:34px;background:linear-gradient(180deg,#fbf3e6,#f1e2ca);box-shadow:0 30px 80px rgba(0,0,0,.5);padding:46px 56px;transform:translateX(${dx}px) rotate(${dx/120}deg);opacity:${op}">
         <div style="display:flex;align-items:center;gap:26px;margin-bottom:30px"><div style="width:110px;height:110px;border-radius:50%;background:radial-gradient(circle at 35% 30%,${EC[sg.sign]}ee,${EC[sg.sign]} 60%,#00000055);display:flex;align-items:center;justify-content:center;font:64px 'DejaVu Sans';color:#fff6ea;box-shadow:0 6px 14px rgba(0,0,0,.3)">${ZG[sg.sign]}</div>
-        <div><div style="font:600 64px Cinzel;color:#5a2346">${sg.title}</div><div style="font:500 32px Jost;letter-spacing:.3em;color:#c4577f">DECEMBER ${sg.day}</div></div></div>
-        <div style="font:600 58px/1.32 Cormorant;color:#5a2346">${words}</div>
+        <div><div style="font:600 64px Cinzel;color:#3b1462">${sg.title}</div><div style="font:500 32px Jost;letter-spacing:.3em;color:#c4577f">DECEMBER ${sg.day}</div></div></div>
+        <div style="font:600 58px/1.32 Cormorant;color:#3b1462">${words}</div>
         <div style="margin-top:26px;font:500 28px Jost;letter-spacing:.12em;color:#9a8aa0">✦ ${sg.line}</div></div>`;};
     const prev=items[idx-1], q=eo((u+.1)/.45);
     X.innerHTML=(prev&&q<1?card(prev,u,-1150*q,1-q*.5):'')+card(s,u,1150*(1-q),1);}
