@@ -249,5 +249,23 @@
   "version": "v2",
   "title": "Pick a Card: Your December Message",
   "date": "2026-12-01"
+ },
+ {
+  "id": "034_3signs_career",
+  "pillar": 3,
+  "format": "countdown",
+  "version": "v2",
+  "plan": "december-3signs-4",
+  "title": "3 Signs Whose Career Rises in December",
+  "date": "2026-12-02"
+ },
+ {
+  "id": "035_pick_card_unsaid",
+  "pillar": 1,
+  "format": "pick",
+  "version": "v2",
+  "series": "daily-pick-a-card",
+  "title": "Pick a Card: What They're Not Telling You",
+  "date": "2026-12-02"
  }
 ]

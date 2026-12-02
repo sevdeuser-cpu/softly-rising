@@ -12,7 +12,7 @@ Formats follow the global rotation (FORMATS.md). Upload date = the day the user 
 | 1 | Dec 2 | 3 Signs Who Find Love in December 💘 | Scorpio (Venus in 1st), Taurus (Venus in 7th — partners), Pisces (Venus in 5th — romance) | Countdown | DONE (027) |
 | 2 | Dec 4 | 3 Signs December Fills With Abundance ✨ | Libra (Venus in 2nd), Scorpio (New Moon in 2nd), Sagittarius (Sun in 2nd from Dec 21) | Gold Ink | DONE (028) |
 | 3 | Dec 7 | 3 Signs Getting a Fresh Start This Month 🌱 | Sagittarius (New Moon in your sign), Capricorn (Sun enters your sign), Scorpio (Venus in your sign) | Storybook | DONE (031, chat) |
-| 4 | Dec 9 | 3 Signs Whose Career Rises in December 🚀 | Aquarius (Venus in 10th), Pisces (New Moon in 10th), Aries (Sun in 10th) | Chat |
+| 4 | Dec 9 | 3 Signs Whose Career Rises in December 🚀 | Aquarius (Venus in 10th), Pisces (New Moon in 10th), Aries (Sun in 10th) | Chat | DONE (034, countdown v2) |
 | 5 | Dec 11 | 3 Signs Finally Getting Closure 🕊 | Aries (Saturn turns direct in your sign), Leo (Cold Moon in 12th), Aquarius (Cold Moon in 8th) | Tarot |
 | 6 | Dec 13 | 3 Signs Whose Friendships Glow This Month 🫶 | Virgo (Venus in 11th), Libra (New Moon in 11th), Scorpio (Sun in 11th) | Gold Ink |
 | 7 | Dec 15 | 3 Signs Coming Home This December 🏡 | Leo (Venus in 4th), Virgo (New Moon in 4th), Aries (Cold Moon in 4th) | Countdown |

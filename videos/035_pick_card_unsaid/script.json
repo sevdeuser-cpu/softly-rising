@@ -1,0 +1,17 @@
+{
+ "title": "Pick a Card: What They're Not Telling You",
+ "format": "pick", "style": "pick", "ending": "loop",
+ "voice": "af_nicole:0.7,af_heart:0.3", "speed": 1.1,
+ "hook": "PICK A CARD",
+ "kicker": "what they're not telling you",
+ "ctatitle": "COMMENT<br>YOUR NUMBER",
+ "keys": [],
+ "segments": [
+  {"id": "hook", "text": "Pick a card. It shows what they're not telling you."},
+  {"id": "wait", "text": "Locked in? No switching."},
+  {"id": "c1", "title": "THE MOON", "num": "XVIII", "icon": "moon", "text": "Card one. The Moon. They're scared of how much they feel. The silence isn't distance. It's nerves."},
+  {"id": "c2", "title": "THE LOVERS", "num": "VI", "icon": "lovers", "text": "Card two. The Lovers. They've already chosen. They're just waiting for a sign from you."},
+  {"id": "c3", "title": "THE TOWER", "num": "XVI", "icon": "tower", "text": "Card three. The Tower. Something honest is coming. Let them say it, and listen all the way."},
+  {"id": "cta", "text": "Comment your number, follow for tomorrow's cards, or go back and"}
+ ]
+}
