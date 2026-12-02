@@ -6,7 +6,8 @@
   "date": "2026-11-25",
   "format": "storybook",
   "structure": "S1 list",
-  "opening": "question"
+  "opening": "question",
+  "palette": "dusk"
  },
  {
   "id": "002_zodiac_love",
@@ -15,7 +16,8 @@
   "date": "2026-11-25",
   "format": "storybook",
   "structure": "S1 list",
-  "opening": "question"
+  "opening": "question",
+  "palette": "dusk"
  },
  {
   "id": "003_birth_number",
@@ -24,7 +26,8 @@
   "date": "2026-11-26",
   "format": "storybook",
   "structure": "S1 list",
-  "opening": "question"
+  "opening": "question",
+  "palette": "dusk"
  },
  {
   "id": "004_cold_moon_cancer",
@@ -34,7 +37,8 @@
   "event": "2026-12-24T01:28Z full moon Cancer 2°",
   "format": "storybook",
   "structure": "S1 list",
-  "opening": "question"
+  "opening": "question",
+  "palette": "dusk"
  },
  {
   "id": "005_secretly_hurt",
@@ -43,7 +47,8 @@
   "date": "2026-11-27",
   "format": "storybook",
   "structure": "S1 list",
-  "opening": "question"
+  "opening": "question",
+  "palette": "dusk"
  },
  {
   "id": "006_angel_numbers",
@@ -52,7 +57,8 @@
   "date": "2026-11-27",
   "format": "storybook",
   "structure": "S1 list",
-  "opening": "question"
+  "opening": "question",
+  "palette": "dusk"
  },
  {
   "id": "007_apologize",
@@ -61,7 +67,8 @@
   "date": "2026-11-28",
   "format": "storybook",
   "structure": "S1 list",
-  "opening": "question"
+  "opening": "question",
+  "palette": "dusk"
  },
  {
   "id": "008_winter_solstice",
@@ -71,7 +78,8 @@
   "event": "2026-12-21T20:49Z December solstice",
   "format": "storybook",
   "structure": "S1 list",
-  "opening": "question"
+  "opening": "question",
+  "palette": "dusk"
  },
  {
   "id": "009_superpower",
@@ -80,7 +88,8 @@
   "date": "2026-11-29",
   "format": "storybook",
   "structure": "S1 list",
-  "opening": "question"
+  "opening": "question",
+  "palette": "dusk"
  },
  {
   "id": "010_moon_names",
@@ -89,7 +98,8 @@
   "date": "2026-11-29",
   "format": "storybook",
   "structure": "S1 list",
-  "opening": "question"
+  "opening": "question",
+  "palette": "dusk"
  },
  {
   "id": "011_birthstones",
@@ -98,7 +108,8 @@
   "date": "2026-11-30",
   "format": "storybook",
   "structure": "S1 list",
-  "opening": "question"
+  "opening": "question",
+  "palette": "dusk"
  },
  {
   "id": "012_crush",
@@ -107,7 +118,8 @@
   "date": "2026-11-30",
   "format": "storybook",
   "structure": "S1 list",
-  "opening": "question"
+  "opening": "question",
+  "palette": "dusk"
  },
  {
   "id": "013_dec_aries",
@@ -117,7 +129,8 @@
   "date": "2026-11-30",
   "format": "storybook",
   "structure": "S1 list",
-  "opening": "question"
+  "opening": "question",
+  "palette": "dusk"
  },
  {
   "id": "014_dec_taurus",
@@ -127,7 +140,8 @@
   "date": "2026-11-30",
   "format": "storybook",
   "structure": "S1 list",
-  "opening": "question"
+  "opening": "question",
+  "palette": "dusk"
  },
  {
   "id": "015_dec_gemini",
@@ -137,7 +151,8 @@
   "date": "2026-11-30",
   "format": "storybook",
   "structure": "S1 list",
-  "opening": "question"
+  "opening": "question",
+  "palette": "dusk"
  },
  {
   "id": "016_dec_cancer",
@@ -147,7 +162,8 @@
   "date": "2026-11-30",
   "format": "storybook",
   "structure": "S1 list",
-  "opening": "question"
+  "opening": "question",
+  "palette": "dusk"
  },
  {
   "id": "017_dec_leo",
@@ -157,7 +173,8 @@
   "date": "2026-11-30",
   "format": "storybook",
   "structure": "S1 list",
-  "opening": "question"
+  "opening": "question",
+  "palette": "dusk"
  },
  {
   "id": "018_dec_virgo",
@@ -167,7 +184,8 @@
   "date": "2026-11-30",
   "format": "storybook",
   "structure": "S1 list",
-  "opening": "question"
+  "opening": "question",
+  "palette": "dusk"
  },
  {
   "id": "019_dec_libra",
@@ -177,7 +195,8 @@
   "date": "2026-11-30",
   "format": "storybook",
   "structure": "S1 list",
-  "opening": "question"
+  "opening": "question",
+  "palette": "dusk"
  },
  {
   "id": "020_dec_scorpio",
@@ -187,7 +206,8 @@
   "date": "2026-11-30",
   "format": "storybook",
   "structure": "S1 list",
-  "opening": "question"
+  "opening": "question",
+  "palette": "dusk"
  },
  {
   "id": "021_dec_sagittarius",
@@ -197,7 +217,8 @@
   "date": "2026-11-30",
   "format": "storybook",
   "structure": "S1 list",
-  "opening": "question"
+  "opening": "question",
+  "palette": "dusk"
  },
  {
   "id": "022_dec_capricorn",
@@ -207,7 +228,8 @@
   "date": "2026-11-30",
   "format": "storybook",
   "structure": "S1 list",
-  "opening": "question"
+  "opening": "question",
+  "palette": "dusk"
  },
  {
   "id": "023_dec_aquarius",
@@ -217,7 +239,8 @@
   "date": "2026-11-30",
   "format": "storybook",
   "structure": "S1 list",
-  "opening": "question"
+  "opening": "question",
+  "palette": "dusk"
  },
  {
   "id": "024_dec_pisces",
@@ -227,7 +250,8 @@
   "date": "2026-11-30",
   "format": "storybook",
   "structure": "S1 list",
-  "opening": "question"
+  "opening": "question",
+  "palette": "dusk"
  },
  {
   "id": "025_text_2am",
@@ -236,7 +260,8 @@
   "title": "The Text Each Zodiac Sign Sends You at 2 AM",
   "date": "2026-11-30",
   "structure": "S1 list",
-  "opening": "question"
+  "opening": "question",
+  "palette": "dusk"
  },
  {
   "id": "026_tarot_cards",
@@ -245,7 +270,8 @@
   "title": "Your Zodiac Sign's Tarot Card",
   "date": "2026-11-30",
   "structure": "S1 list",
-  "opening": "question"
+  "opening": "question",
+  "palette": "dusk"
  },
  {
   "id": "027_3signs_love",
@@ -255,7 +281,8 @@
   "title": "3 Signs Who Find Love in December",
   "date": "2026-11-30",
   "structure": "S2 countdown",
-  "opening": "question"
+  "opening": "question",
+  "palette": "dusk"
  },
  {
   "id": "028_3signs_abundance",
@@ -265,7 +292,8 @@
   "title": "3 Signs December Fills With Abundance",
   "date": "2026-11-30",
   "structure": "S1 list",
-  "opening": "question"
+  "opening": "question",
+  "palette": "dusk"
  },
  {
   "id": "029_payback_day",
@@ -275,7 +303,8 @@
   "date": "2026-11-30",
   "adapted_from": "user-supplied reel (concept only)",
   "structure": "S1 list",
-  "opening": "question"
+  "opening": "question",
+  "palette": "dusk"
  },
  {
   "id": "030_aura_colors",
@@ -285,7 +314,8 @@
   "date": "2026-11-30",
   "adapted_from": "user-supplied reel (concept only)",
   "structure": "S1 list",
-  "opening": "question"
+  "opening": "question",
+  "palette": "dusk"
  },
  {
   "id": "031_3signs_fresh_start",
@@ -295,7 +325,8 @@
   "title": "3 Signs Getting a Fresh Start This December",
   "date": "2026-12-01",
   "structure": "S1 list",
-  "opening": "visual-mystery"
+  "opening": "visual-mystery",
+  "palette": "dusk"
  },
  {
   "id": "032_life_path_tarot",
@@ -304,7 +335,8 @@
   "title": "Your Life Path Number's Tarot Card",
   "date": "2026-12-01",
   "structure": "S1 list",
-  "opening": "howto"
+  "opening": "howto",
+  "palette": "dusk"
  },
  {
   "id": "033_pick_card_december",
@@ -314,7 +346,8 @@
   "title": "Pick a Card: Your December Message",
   "date": "2026-12-01",
   "structure": "S3 pick",
-  "opening": "challenge"
+  "opening": "challenge",
+  "palette": "dusk"
  },
  {
   "id": "034_3signs_career",
@@ -325,7 +358,8 @@
   "title": "3 Signs Whose Career Rises in December",
   "date": "2026-12-02",
   "structure": "S2 countdown",
-  "opening": "question"
+  "opening": "question",
+  "palette": "royal"
  },
  {
   "id": "035_pick_card_unsaid",
@@ -336,6 +370,7 @@
   "title": "Pick a Card: What They're Not Telling You",
   "date": "2026-12-02",
   "structure": "S3 pick",
-  "opening": "challenge"
+  "opening": "challenge",
+  "palette": "dusk"
  }
 ]

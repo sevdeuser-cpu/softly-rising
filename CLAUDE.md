@@ -17,6 +17,10 @@
   daha koyu ve ihtişamlı olsun")**: gece-kraliyet moru #1a0a2e → #2d1150 → ametist #5a2a8a (eski soluk mürdüm #2a1633/#8c3f5e
   KULLANILMAZ), koyu mürekkep moru #3b1462, dağ katmanları #5e3a8e/#44266e/#321a55, mercan/şeftali ufuk #e9786a #ffc79a,
   şampanya altını yazı #f6d49a. Gece laciverti YOK. Masalsı/painterly stil YOK.
+- **İKİ PALET SIRAYLA (kullanıcı kararı, 2 Ara):** `royal` (yukarıdaki koyu kraliyet moru) ve `dusk` (eski yumuşak
+  mürdüm: #2a1633 → #4a2445 → #8c3f5e) her videoda dönüşümlü kullanılır — farklılık katar. `script.json`'da
+  `"palette": "royal"|"dusk"`; son yayının paletinin TERSİNİ seç, `published.json`'a `palette` yaz.
+  Motorlar royal yazılır; dusk'ta render sunucusu renkleri `engine/palette.js` ile değiştirir.
 - Ana karakter: banner'daki kız (sarı dalgalı saç, şeftali kurdele, şampanya elbise); erkek karakter mor gömlek.
 - Yazı tipleri: Cinzel (başlık, altın) · Cormorant Garamond (altyazı/italik) · Jost (etiket).
 - Estetik kadınsı, **içerik cinsiyetsiz** ("you"; girls/queens yok).
@@ -31,8 +35,8 @@
 Teşhis: 35 videonun 24'ü aynı iskelet ("N burç sırayla"), 12 "Sign in December" birebir aynı, "3 signs" planı hep
 aynı #3-#2-#1. YouTube bunu şablon/tekrarlanan içerik gibi görür, izleyici de "bunu gördüm" diye kaydırır.
 
-**Her video 4 eksende seçilir ve `published.json`'a yazılır:** `structure` (senaryo planı), `opening` (açılış tipi),
-`format` (görsel motor), `style` (ses).
+**Her video 5 eksende seçilir ve `published.json`'a yazılır:** `structure` (senaryo planı), `opening` (açılış tipi),
+`format` (görsel motor), `style` (ses), `palette` (royal/dusk sırayla).
 1. `structure` son **6 videoda** kullanılmamış olmalı. `opening` son **3 videoda** kullanılmamış olmalı.
 2. `format` son **2 videoda** kullanılmamış olmalı; aynı `format+structure` ikilisi son **12 videoda** tekrar etmez.
 3. Aynı gün yayınlanan iki video tüm eksenlerde farklıdır.
