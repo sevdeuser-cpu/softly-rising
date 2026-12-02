@@ -1,0 +1,197 @@
+<!doctype html><html><head><meta charset="utf-8">
+<!-- One concept, many hands (2026-12-02): royal purple + champagne gold + coral stay fixed;
+     each artboard changes the drawing technique, the layout and the narration style. Open with #1 … #8. -->
+<style>
+@font-face{font-family:Cinzel;font-weight:600;src:url("../../node_modules/@fontsource/cinzel/files/cinzel-latin-600-normal.woff2")}
+@font-face{font-family:Cormorant;font-weight:600;src:url("../../node_modules/@fontsource/cormorant-garamond/files/cormorant-garamond-latin-600-normal.woff2")}
+@font-face{font-family:Cormorant;font-weight:500;font-style:italic;src:url("../../node_modules/@fontsource/cormorant-garamond/files/cormorant-garamond-latin-500-italic.woff2")}
+@font-face{font-family:Jost;src:url("../../node_modules/@fontsource/jost/files/jost-latin-400-normal.woff2")}
+@font-face{font-family:Abril;src:url("../../node_modules/@fontsource/abril-fatface/files/abril-fatface-latin-400-normal.woff2")}
+@font-face{font-family:Bebas;src:url("../../node_modules/@fontsource/bebas-neue/files/bebas-neue-latin-400-normal.woff2")}
+@font-face{font-family:Caveat;font-weight:600;src:url("../../node_modules/@fontsource/caveat/files/caveat-latin-600-normal.woff2")}
+@font-face{font-family:Monoton;src:url("../../node_modules/@fontsource/monoton/files/monoton-latin-400-normal.woff2")}
+@font-face{font-family:Grotesk;font-weight:500;src:url("../../node_modules/@fontsource/space-grotesk/files/space-grotesk-latin-500-normal.woff2")}
+@font-face{font-family:Playfair;font-style:italic;src:url("../../node_modules/@fontsource/playfair-display/files/playfair-display-latin-400-italic.woff2")}
+@font-face{font-family:Playfair;src:url("../../node_modules/@fontsource/playfair-display/files/playfair-display-latin-400-normal.woff2")}
+@font-face{font-family:ArchivoB;src:url("../../node_modules/@fontsource/archivo-black/files/archivo-black-latin-400-normal.woff2")}
+@font-face{font-family:DMSerif;src:url("../../node_modules/@fontsource/dm-serif-display/files/dm-serif-display-latin-400-normal.woff2")}
+@font-face{font-family:DMSerif;font-style:italic;src:url("../../node_modules/@fontsource/dm-serif-display/files/dm-serif-display-latin-400-italic.woff2")}
+@font-face{font-family:Mono;font-weight:700;src:url("../../node_modules/@fontsource/space-mono/files/space-mono-latin-700-normal.woff2")}
+@font-face{font-family:Mono;src:url("../../node_modules/@fontsource/space-mono/files/space-mono-latin-400-normal.woff2")}
+@font-face{font-family:Fell;src:url("../../node_modules/@fontsource/im-fell-english/files/im-fell-english-latin-400-normal.woff2")}
+@font-face{font-family:Fell;font-style:italic;src:url("../../node_modules/@fontsource/im-fell-english/files/im-fell-english-latin-400-italic.woff2")}
+@font-face{font-family:DejaVu;src:url("../../node_modules/dejavu-fonts-ttf/ttf/DejaVuSans.ttf")}
+/* royal palette (CLAUDE.md §1) */
+:root{--n0:#1a0a2e;--n1:#2d1150;--n2:#5a2a8a;--ink:#3b1462;--m1:#5e3a8e;--m2:#44266e;--m3:#321a55;--coral:#e9786a;--peach:#ffc79a;--gold:#f6d49a;--gold2:#fff3dc}
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1920px;overflow:hidden;background:#1a0a2e}
+.ab{position:absolute;inset:0;overflow:hidden;display:none;background:linear-gradient(180deg,#1a0a2e,#2d1150 55%,#5a2a8a)}
+.ab.on{display:block}
+svg{position:absolute;inset:0}
+.t{position:absolute}
+.tag{position:absolute;right:30px;top:22px;font:400 24px Mono;letter-spacing:.25em;color:rgba(246,212,154,.55)}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute"><defs>
+ <filter id="pap" x="-10%" y="-10%" width="120%" height="130%"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" result="n"/><feColorMatrix in="n" type="saturate" values="0" result="g"/><feComposite in="g" in2="SourceGraphic" operator="in" result="t"/><feBlend in="t" in2="SourceGraphic" mode="multiply" result="m"/><feDropShadow in="m" dx="0" dy="14" stdDeviation="12" flood-color="#0b0418" flood-opacity=".6"/></filter>
+ <filter id="rough"><feTurbulence type="fractalNoise" baseFrequency=".035" numOctaves="3" seed="4"/><feDisplacementMap in="SourceGraphic" scale="16"/></filter>
+ <filter id="ink"><feTurbulence type="fractalNoise" baseFrequency=".6" numOctaves="2" seed="2"/><feDisplacementMap in="SourceGraphic" scale="2.2"/></filter>
+ <filter id="neon" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="14" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <filter id="soft"><feGaussianBlur stdDeviation="30"/></filter>
+ <filter id="wc" x="-30%" y="-30%" width="160%" height="160%"><feTurbulence type="fractalNoise" baseFrequency=".012" numOctaves="4" seed="3" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="90" result="d"/><feGaussianBlur in="d" stdDeviation="8"/></filter>
+ <filter id="wc2" x="-30%" y="-30%" width="160%" height="160%"><feTurbulence type="fractalNoise" baseFrequency=".02" numOctaves="3" seed="8" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="60" result="d"/><feGaussianBlur in="d" stdDeviation="4"/></filter>
+ <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency="1.2" numOctaves="1"/><feColorMatrix type="matrix" values="0 0 0 0 1  0 0 0 0 .9  0 0 0 0 .8  0 0 0 .07 0"/></filter>
+ <pattern id="ht" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="8" cy="8" r="4.5" fill="#f6d49a"/></pattern>
+ <pattern id="ht2" width="13" height="13" patternUnits="userSpaceOnUse" patternTransform="rotate(30)"><circle cx="6.5" cy="6.5" r="3.6" fill="#e9786a"/></pattern>
+ <linearGradient id="goldg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff3dc"/><stop offset=".55" stop-color="#f6d49a"/><stop offset="1" stop-color="#c98f4f"/></linearGradient>
+</defs></svg>
+
+<!-- 1. PAPER CUT — layered violet paper, gold paper moon, handwritten label · narration: a whispered letter -->
+<section class="ab" id="a1">
+<svg width="1080" height="1920" viewBox="0 0 1080 1920">
+ <g filter="url(#pap)">
+  <circle cx="760" cy="700" r="210" fill="#f6d49a"/><circle cx="840" cy="650" r="190" fill="#2d1150"/>
+  <path filter="url(#rough)" d="M-40,1150 C200,1020 380,1100 560,1030 C760,950 900,1040 1120,980 L1120,1920 L-40,1920Z" fill="#5e3a8e"/>
+  <path filter="url(#rough)" d="M-40,1310 C220,1220 420,1300 640,1230 C840,1170 960,1240 1120,1200 L1120,1920 L-40,1920Z" fill="#44266e"/>
+  <path filter="url(#rough)" d="M-40,1480 C260,1420 500,1500 740,1440 C900,1400 1000,1430 1120,1420 L1120,1920 L-40,1920Z" fill="#321a55"/>
+  <g transform="translate(290,1230)"><path d="M0,0 C-10,-90 20,-170 60,-190 C100,-170 130,-90 120,0Z" fill="#f6e3c6"/><circle cx="60" cy="-225" r="42" fill="#f6d2bd"/><path d="M14,-232 C20,-290 104,-292 108,-226 C100,-200 104,-150 96,-130 L86,-200 C70,-250 40,-250 26,-200 L22,-130 C14,-160 16,-200 14,-232Z" fill="#e9c27f"/></g>
+  <g transform="translate(80,250) rotate(-5)"><path filter="url(#rough)" d="M0,0 L640,10 L630,190 L-6,180Z" fill="#fff3dc"/></g>
+ </g>
+ <g fill="#f6d49a"><path d="M180,760 l12,26 26,12 -26,12 -12,26 -12,-26 -26,-12 26,-12z"/><circle cx="930" cy="900" r="6"/><circle cx="900" cy="230" r="8"/><circle cx="220" cy="1000" r="5"/></g>
+</svg>
+<div class="t" style="left:120px;top:290px;transform:rotate(-5deg);font:600 72px/1 Caveat;color:#3b1462">dear December-born,</div>
+<div class="t" style="left:130px;top:370px;transform:rotate(-5deg);font:600 50px/1 Caveat;color:#c4473c">you never had to earn your rest.</div>
+<div class="t" style="left:90px;right:90px;top:1640px;font:500 italic 66px/1.15 Cormorant;color:#fff3dc">signed, the longest night<br>of the year.</div>
+<div class="tag">KESİK KAĞIT · MEKTUP</div>
+</section>
+
+<!-- 2. GOLD HALFTONE POSTER — gold + coral dot print on violet, huge type · narration: a dare -->
+<section class="ab" id="a2">
+<svg width="1080" height="1920" viewBox="0 0 1080 1920">
+ <circle cx="560" cy="1160" r="380" fill="url(#ht2)" opacity=".75"/>
+ <circle cx="520" cy="1120" r="380" fill="url(#ht)" opacity=".55"/>
+ <text x="540" y="1230" text-anchor="middle" font-family="DejaVu" font-size="300" fill="#1a0a2e">♏</text>
+ <rect width="1080" height="1920" filter="url(#grain)"/>
+</svg>
+<div class="t" style="left:50px;top:110px;font:400 250px/.86 ArchivoB;color:#e9786a;opacity:.9">SCOR<br>PIO,</div>
+<div class="t" style="left:62px;top:122px;font:400 250px/.86 ArchivoB;color:#f6d49a;mix-blend-mode:screen">SCOR<br>PIO,</div>
+<div class="t" style="left:56px;top:560px;font:400 92px/1 ArchivoB;color:#fff3dc">STOP SCROLLING.</div>
+<div class="t" style="left:60px;right:60px;top:1620px;font:500 50px/1.25 Grotesk;color:#fff3dc">You forgive almost everything.<br><span style="background:#e9786a;color:#1a0a2e;padding:0 10px">Except this.</span></div>
+<div class="tag">ALTIN NOKTA BASKI · MEYDAN OKUMA</div>
+</section>
+
+<!-- 3. GOLD-FOIL STAR ATLAS — etched gold lines on deep purple, wax seal · narration: sky news + date -->
+<section class="ab" id="a3">
+<svg width="1080" height="1920" viewBox="0 0 1080 1920">
+ <g filter="url(#ink)" stroke="#f6d49a" fill="none">
+  <circle cx="540" cy="900" r="420" stroke-width="3"/><circle cx="540" cy="900" r="400" stroke-width="1"/><circle cx="540" cy="900" r="300" stroke-width="1" stroke-dasharray="4 8"/>
+  <g stroke-width="1" opacity=".6"><line x1="120" y1="900" x2="960" y2="900"/><line x1="540" y1="480" x2="540" y2="1320"/><line x1="243" y1="603" x2="837" y2="1197"/><line x1="837" y1="603" x2="243" y2="1197"/></g>
+  <polyline points="380,760 450,700 540,720 600,640 690,690 720,800 640,860" stroke-width="2.5"/><polyline points="330,1040 420,1000 470,1080 560,1050" stroke-width="2.5"/>
+ </g>
+ <g fill="#fff3dc"><circle cx="380" cy="760" r="9"/><circle cx="450" cy="700" r="6"/><circle cx="540" cy="720" r="11"/><circle cx="600" cy="640" r="7"/><circle cx="690" cy="690" r="8"/><circle cx="720" cy="800" r="6"/><circle cx="640" cy="860" r="10"/><circle cx="330" cy="1040" r="6"/><circle cx="420" cy="1000" r="8"/><circle cx="470" cy="1080" r="5"/><circle cx="560" cy="1050" r="7"/></g>
+ <g transform="translate(760,1060)"><circle r="70" fill="#fff3dc"/><path d="M0,-70 A70,70 0 0 0 0,70 A44,70 0 0 1 0,-70Z" fill="#c98f4f"/></g>
+ <g transform="translate(860,1600)"><circle r="78" fill="#e9786a"/><circle r="60" fill="none" stroke="#ffc79a" stroke-width="5"/><text y="22" text-anchor="middle" font-family="Fell" font-size="64" fill="#7a2a3a">XXIV</text></g>
+ <path d="M150,1640 C300,1600 420,1680 600,1630" stroke="#f6d49a" stroke-width="2" fill="none" filter="url(#ink)"/>
+</svg>
+<div class="t" style="left:0;right:0;top:150px;text-align:center;font:400 38px Fell;letter-spacing:.35em;color:#f6d49a">TABULA · DECEMBRIS · MMXXVI</div>
+<div class="t" style="left:0;right:0;top:215px;text-align:center;font:400 112px/1 Fell;color:#fff3dc">The Cold Moon</div>
+<div class="t" style="left:120px;top:1400px;font:italic 400 58px/1.2 Fell;color:#fff3dc;transform:rotate(-2deg)">the twenty-fourth night —<br>what you carried all year<br>may finally be set down.</div>
+<div class="tag">ALTIN GRAVÜR · GÖKYÜZÜ HABERİ</div>
+</section>
+
+<!-- 4. VIOLET NEON — glowing tube lines on dark violet, a phone in neon · narration: POV / text message -->
+<section class="ab" id="a4" style="background:#12061f">
+<svg width="1080" height="1920" viewBox="0 0 1080 1920">
+ <rect y="1300" width="1080" height="620" fill="#0b0418"/>
+ <ellipse cx="540" cy="700" rx="520" ry="380" fill="#5a2a8a" opacity=".35" filter="url(#soft)"/>
+ <g filter="url(#neon)" fill="none" stroke-linecap="round">
+  <path d="M540,820 C470,740 380,760 380,840 C380,920 470,960 540,1020 C610,960 700,920 700,840 C700,760 610,740 540,820Z" stroke="#e9786a" stroke-width="10"/>
+  <rect x="330" y="1080" width="420" height="160" rx="30" stroke="#f6d49a" stroke-width="7"/>
+  <path d="M900,560 A60,60 0 1 0 960,640 A48,48 0 1 1 900,560Z" stroke="#ffc79a" stroke-width="6"/>
+ </g>
+ <g opacity=".3" transform="translate(0,2600) scale(1,-1)"><path filter="url(#neon)" d="M540,820 C470,740 380,760 380,840 C380,920 470,960 540,1020 C610,960 700,920 700,840 C700,760 610,740 540,820Z" fill="none" stroke="#e9786a" stroke-width="10"/></g>
+</svg>
+<div class="t" style="left:0;right:0;top:200px;text-align:center;font:400 120px/1.05 Monoton;color:#ffe2d8;text-shadow:0 0 12px #e9786a,0 0 34px #e9786a,0 0 70px #e9786a">POV</div>
+<div class="t" style="left:0;right:0;top:400px;text-align:center;font:500 54px Grotesk;letter-spacing:.05em;color:#fff3dc;text-shadow:0 0 10px #f6d49a,0 0 30px #f6d49a">YOU'RE A CANCER AT 1:47 AM</div>
+<div class="t" style="left:360px;top:1120px;width:360px;font:500 34px/1.3 Grotesk;color:#fff3dc;text-shadow:0 0 8px #f6d49a">“are you up?” 🌙<br><span style="opacity:.6;font-size:24px">typing… deleted… typing…</span></div>
+<div class="t" style="left:80px;right:80px;top:1600px;font:500 52px/1.25 Grotesk;color:#fff">You miss them.<br>You also miss <span style="color:#e9786a">who you were</span> before them.</div>
+<div class="tag">MOR NEON · POV</div>
+</section>
+
+<!-- 5. ART DECO — gold geometric fans and frames, high-contrast fat serif · narration: countdown / reveal -->
+<section class="ab" id="a5">
+<svg width="1080" height="1920" viewBox="0 0 1080 1920">
+ <g stroke="#f6d49a" fill="none">
+  <rect x="60" y="60" width="960" height="1800" stroke-width="4"/><rect x="80" y="80" width="920" height="1760" stroke-width="1.5"/>
+  <g transform="translate(540,1180)" stroke-width="3">
+   <path d="M-420,0 A420,420 0 0 1 420,0"/><path d="M-340,0 A340,340 0 0 1 340,0"/><path d="M-260,0 A260,260 0 0 1 260,0"/>
+   <g stroke-width="2">
+    <line x1="0" y1="0" x2="0" y2="-420"/><line x1="0" y1="0" x2="-297" y2="-297"/><line x1="0" y1="0" x2="297" y2="-297"/><line x1="0" y1="0" x2="-388" y2="-161"/><line x1="0" y1="0" x2="388" y2="-161"/><line x1="0" y1="0" x2="-161" y2="-388"/><line x1="0" y1="0" x2="161" y2="-388"/></g>
+  </g>
+  <path d="M100,1180 L980,1180" stroke-width="3"/>
+  <path d="M440,1180 L540,1080 L640,1180" stroke-width="3"/>
+ </g>
+ <g transform="translate(540,1180)"><circle r="150" fill="url(#goldg)"/><text y="62" text-anchor="middle" font-family="Abril" font-size="190" fill="#2d1150">1</text></g>
+ <g fill="#f6d49a"><path d="M540,300 l20,40 40,20 -40,20 -20,40 -20,-40 -40,-20 40,-20z"/></g>
+</svg>
+<div class="t" style="left:0;right:0;top:440px;text-align:center;font:400 128px/1 Abril;color:#fff3dc">number one</div>
+<div class="t" style="left:0;right:0;top:600px;text-align:center;font:400 40px Jost;letter-spacing:.5em;color:#f6d49a">THE SIGN THIS MONTH CROWNS</div>
+<div class="t" style="left:120px;right:120px;top:1420px;text-align:center;font:400 96px/1.05 Abril;color:#e9786a">AQUARIUS</div>
+<div class="t" style="left:120px;right:120px;top:1560px;text-align:center;font:500 italic 54px/1.25 Cormorant;color:#fff3dc">the room finally turns<br>toward you.</div>
+<div class="tag">ART DECO · GERİ SAYIM</div>
+</section>
+
+<!-- 6. SINGLE GOLD LINE — one continuous gold line on deep purple, lots of space · narration: one confession -->
+<section class="ab" id="a6" style="background:#1a0a2e">
+<svg width="1080" height="1920" viewBox="0 0 1080 1920">
+ <path d="M300,1350 C300,1180 360,1080 420,1020 C470,970 470,900 450,860 C430,820 440,760 490,740 C540,720 600,750 610,800 C620,850 600,880 610,910 C625,950 660,960 650,1000 C640,1030 610,1030 612,1060 C614,1090 640,1110 620,1140 C600,1170 560,1160 540,1180 C520,1200 560,1240 600,1260 C700,1310 760,1380 780,1520"
+  fill="none" stroke="#f6d49a" stroke-width="4" stroke-linecap="round"/>
+ <path d="M610,800 C640,790 670,800 680,830" fill="none" stroke="#f6d49a" stroke-width="4" stroke-linecap="round"/>
+ <circle cx="760" cy="560" r="70" fill="none" stroke="#f6d49a" stroke-width="4"/><circle cx="790" cy="545" r="64" fill="#1a0a2e"/>
+ <path d="M420,1020 C380,1060 330,1060 300,1030" fill="none" stroke="#e9786a" stroke-width="5" stroke-linecap="round"/><circle cx="300" cy="1030" r="10" fill="#e9786a"/>
+ <line x1="80" y1="1640" x2="200" y2="1640" stroke="#e9786a" stroke-width="5"/>
+</svg>
+<div class="t" style="left:80px;top:150px;width:860px;font:italic 400 92px/1.05 Playfair;color:#fff3dc">If someone quietly<br>left your life,</div>
+<div class="t" style="left:80px;top:390px;font:400 34px Grotesk;letter-spacing:.2em;color:#e9786a">THIS MIGHT BE WHY.</div>
+<div class="t" style="left:80px;right:80px;top:1620px;font:400 50px/1.3 Playfair;color:#fff3dc">They didn't stop caring.<br>You just crossed the one line<br>they never said out loud.</div>
+<div class="tag">TEK ALTIN ÇİZGİ · İTİRAF</div>
+</section>
+
+<!-- 7. VIOLET WATERCOLOUR — lilac, rose and gold washes bleeding on dark paper · narration: guided breath -->
+<section class="ab" id="a7" style="background:#241040">
+<svg width="1080" height="1920" viewBox="0 0 1080 1920">
+ <g filter="url(#wc)" opacity=".7">
+  <ellipse cx="380" cy="560" rx="360" ry="260" fill="#8a5ac8"/><ellipse cx="760" cy="800" rx="340" ry="280" fill="#e9786a"/><ellipse cx="420" cy="1120" rx="380" ry="230" fill="#5e3a8e"/>
+ </g>
+ <g filter="url(#wc2)" opacity=".9"><circle cx="540" cy="840" r="150" fill="#f6d49a"/></g>
+ <g filter="url(#wc2)" opacity=".55"><path d="M150,1380 C350,1300 700,1330 940,1270 L980,1520 C700,1560 380,1520 120,1560Z" fill="#c9a4f0"/></g>
+ <g fill="none" stroke="#fff3dc" stroke-width="3" stroke-linecap="round" opacity=".7"><path d="M470,1020 C500,980 580,980 610,1020"/><path d="M430,1080 C490,1030 590,1030 650,1080"/><path d="M390,1140 C480,1080 600,1080 690,1140"/></g>
+ <rect width="1080" height="1920" filter="url(#grain)"/>
+</svg>
+<div class="t" style="left:0;right:0;top:170px;text-align:center;font:italic 400 100px/1 DMSerif;color:#fff3dc">breathe with me</div>
+<div class="t" style="left:0;right:0;top:300px;text-align:center;font:500 34px Grotesk;letter-spacing:.4em;color:#ffc79a">IN · 4 · HOLD · 4 · OUT · 6</div>
+<div class="t" style="left:100px;right:100px;top:1620px;text-align:center;font:400 60px/1.25 DMSerif;color:#fff3dc">You don't have to carry<br>all of it today.</div>
+<div class="tag">MOR SULUBOYA · NEFES</div>
+</section>
+
+<!-- 8. EDITORIAL NUMERALS — champagne condensed numerals on violet grid, coral block · narration: how-to / calculation -->
+<section class="ab" id="a8" style="background:#1a0a2e">
+<svg width="1080" height="1920" viewBox="0 0 1080 1920">
+ <g stroke="#3b1462" stroke-width="2"><line x1="60" y1="0" x2="60" y2="1920"/><line x1="540" y1="0" x2="540" y2="1920"/><line x1="1020" y1="0" x2="1020" y2="1920"/><line x1="0" y1="300" x2="1080" y2="300"/><line x1="0" y1="1180" x2="1080" y2="1180"/><line x1="0" y1="1600" x2="1080" y2="1600"/></g>
+ <rect x="60" y="1180" width="480" height="420" fill="#e9786a"/>
+</svg>
+<div class="t" style="left:80px;top:90px;font:700 30px Mono;color:#f6d49a;letter-spacing:.1em">LIFE PATH / CALCULATOR</div>
+<div class="t" style="left:80px;top:150px;font:400 30px Mono;color:#9a86c0">15 . 03 . 1994</div>
+<div class="t" style="left:60px;top:300px;font:400 300px/1 Bebas;color:#fff3dc">1+5+0+3</div>
+<div class="t" style="left:60px;top:580px;font:400 300px/1 Bebas;color:#fff3dc">+1+9+9+4</div>
+<div class="t" style="left:60px;top:880px;font:400 230px/1 Bebas;color:#5e3a8e">= 32 → 3+2</div>
+<div class="t" style="left:90px;top:1150px;font:400 470px/1 Bebas;color:#1a0a2e">5</div>
+<div class="t" style="left:580px;top:1220px;width:420px;font:500 46px/1.2 Grotesk;color:#fff3dc">You were built<br>for <span style="color:#f6d49a">change.</span><br><span style="color:#9a86c0;font-size:34px">And you've been staying<br>put for someone else.</span></div>
+<div class="t" style="left:80px;top:1680px;font:700 34px Mono;color:#f6d49a">→ COMMENT YOUR NUMBER</div>
+<div class="tag">EDİTORYAL RAKAM · HESAPLA</div>
+</section>
+
+<script>
+const show=()=>{const n=(location.hash||'#1').slice(1);document.querySelectorAll('.ab').forEach(s=>s.classList.toggle('on',s.id==='a'+n))};
+window.addEventListener('hashchange',show);show();
+</script>
+</body></html>

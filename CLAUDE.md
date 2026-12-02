@@ -40,8 +40,8 @@
 Teşhis: 35 videonun 24'ü aynı iskelet ("N burç sırayla"), 12 "Sign in December" birebir aynı, "3 signs" planı hep
 aynı #3-#2-#1. YouTube bunu şablon/tekrarlanan içerik gibi görür, izleyici de "bunu gördüm" diye kaydırır.
 
-**Her video 5 eksende seçilir ve `published.json`'a yazılır:** `structure` (senaryo planı), `opening` (açılış tipi),
-`format` (görsel motor), `style` (ses), `palette` (royal/dusk sırayla).
+**Her video 6 eksende seçilir ve `published.json`'a yazılır:** `structure` (senaryo planı), `opening` (açılış tipi),
+`format` (görsel motor), `technique` (çizim tekniği, §4c), `style` (ses), `palette` (royal/dusk sırayla).
 1. `structure` son **6 videoda** kullanılmamış olmalı. `opening` son **3 videoda** kullanılmamış olmalı.
 2. `format` son **2 videoda** kullanılmamış olmalı; aynı `format+structure` ikilisi son **12 videoda** tekrar etmez.
 3. Aynı gün yayınlanan iki video tüm eksenlerde farklıdır.
@@ -125,6 +125,26 @@ Yapılacak motorlar (S6/S7/S11 için): quiz/illüzyon, durdur-oku spinner, düel
 Geçişler her zaman yumuşak (kullanıcı: pro bant/ink geçişleri "çok yapay"; whip/zoom/iris "daha soft olmalı"). Müzik sesin ~8 dB altında.
 Karakterler: kız + mor gömlekli erkek; gerekirse çocuk/dede (`person(..,{who:'kid'|'grandpa'})`); ikinci genç kadın YOK.
 Demo: `videos/_demo_<style>` + `engine/scenes_styledemo.js`.
+
+## 4c. HİBRİT MODEL (2 Ara 2026 — kullanıcı onayı; storybook'u tek başına kullanma)
+Kullanıcı: "sadece renkler değişmiş… hepsi aynı" → "belli konsept üzerinde farklılık: kraliyet moru üstünde farklı çizim ve
+anlatım tarzı" → "bu ikisiyle hibrit model oluştur" → palet: "ikisi sırayla" (royal / dusk, §1).
+**Her video = motor (düzen + akış, §4) × çizim tekniği × anlatım tarzı (§2 structure).** Renk konsepti sabit (royal/dusk sırayla,
+`engine/palette.js`); sabit olmayan: çizim tekniği, ekran yerleşimi, anlatım. Örnek eşleşmeler (`engine/style_tests/hybrid.html`, `hybrid_dusk.html`):
+| motor | çizim tekniği | anlatım örneği |
+|---|---|---|
+| storybook | kesik kağıt (katmanlı yırtık kağıt, gölgeli; el yazısı Caveat etiket) | masal / mektup |
+| chat | mor neon (telefon ve balonlar neon tüp) | POV / gece mesajı |
+| tarot | art deco (altın çerçeve, yelpaze ışın, Abril Fatface) | burcunun kartı |
+| calendar | editoryal (dev Bebas tarih, Space Mono takvim, mercan mühür) | ödeme günü / tarih rozeti |
+| countdown | altın nokta baskı (halftone daire, Archivo Black poster yazısı) | geri sayım |
+| goldink | altın gravür (antik atlas, IM Fell, mum mühür) | gökyüzü haberi |
+| aura/seçim | suluboya (akan lekeler, DM Serif) | seçim testi |
+| pick | tek altın çizgi (kartlar tek çizgi, Playfair italik) | kart seç / etkileşim |
+Kurallar: aynı çizim tekniği son 3 videoda tekrar etmez; `published.json`'a `technique` ekseni yazılır. Yeni teknik eklemek serbest
+(konsept içinde kalmak şartıyla). Fontlar `node_modules/@fontsource/*` (abril-fatface, bebas-neue, caveat, monoton, space-grotesk,
+playfair-display, archivo-black, dm-serif-display, space-mono, im-fell-english). §4b'deki farklı renk dünyaları (teal/kızıl/adaçayı/şeftali)
+yerine bu model geçerlidir; §4b'nin SES profilleri ve yumuşak geçişleri kullanılmaya devam eder.
 
 ## 5. Kurulum (setup) ve üretim hattı
 - Repo: **github.com/sevdeuser-cpu/softly-rising**, çalışma yeri `/home/user/softly-rising`.
