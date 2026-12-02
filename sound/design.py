@@ -224,14 +224,17 @@ def build(d):
     else:
         music, fx = legacy_layers(tl, total, n, music, fx)
 
-    # end card signature: bell lands HIT seconds after start
+    # end card signature: bell lands HIT seconds after start (v2 loop videos: no sting, the bed runs to the last frame)
     cta_end = segs[-1]["end"]
     sig_start = cta_end + 0.25
-    sig = signature(total=max(2.5, total - sig_start))
-    music_end = sig_start  # fade bed under the sting
-    fade = np.ones(n); i0 = int(music_end * SR); fade[i0:] = np.linspace(1, 0.15, n - i0) if n > i0 else 1
-    music *= fade[:, None]
-    fx = place(fx, sig * 0.55, sig_start)
+    if tl.get("ending") == "loop":
+        sig_start = total + 99
+    else:
+        sig = signature(total=max(2.5, total - sig_start))
+        music_end = sig_start  # fade bed under the sting
+        fade = np.ones(n); i0 = int(music_end * SR); fade[i0:] = np.linspace(1, 0.15, n - i0) if n > i0 else 1
+        music *= fade[:, None]
+        fx = place(fx, sig * 0.55, sig_start)
 
     # space
     music = reverb(music, wet=0.3, dur=3.0)[:n]

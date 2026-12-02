@@ -1,0 +1,23 @@
+{
+ "title": "3 Signs Finally Getting Closure",
+ "format": "paper",
+ "technique": "papercut",
+ "palette": "royal",
+ "ending": "loop",
+ "look": {"style": "moonlight"},
+ "voice": "af_nicole:0.7,af_heart:0.3",
+ "speed": 1.08,
+ "gap": 0.3,
+ "hook": ["a letter for", "Aries · Leo · Aquarius"],
+ "keys": ["Aries", "Leo", "Aquarius", "eleventh", "twenty-fourth", "knocking", "goodbye", "alone", "go", "sky"],
+ "segments": [
+  {"id": "hook", "text": "If you're an Aries, a Leo or an Aquarius… this letter is for you."},
+  {"id": "aries", "title": "Dear Aries,", "sign": "♈", "date": "DEC 11", "scene": "door",
+   "text": "Dear Aries, on December eleventh, Saturn stops pushing against you. The door you kept knocking on… you can stop knocking now."},
+  {"id": "leo", "title": "Dear Leo,", "sign": "♌", "date": "DEC 24", "scene": "room",
+   "text": "Dear Leo, on the twenty-fourth, the Cold Moon lights your quietest corner. The goodbye you never got? You're allowed to say it alone."},
+  {"id": "aquarius", "title": "Dear Aquarius,", "sign": "♒", "date": "DEC 24", "scene": "strings",
+   "text": "Dear Aquarius, the same moon clears your everyday life. One habit, one person, one yes you didn't mean. Let it go."},
+  {"id": "cta", "text": "Signed, the sky. Save this for your day… and read it again."}
+ ]
+}

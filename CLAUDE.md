@@ -133,7 +133,7 @@ anlatım tarzı" → "bu ikisiyle hibrit model oluştur" → palet: "ikisi sıra
 `engine/palette.js`); sabit olmayan: çizim tekniği, ekran yerleşimi, anlatım. Örnek eşleşmeler (`engine/style_tests/hybrid.html`, `hybrid_dusk.html`):
 | motor | çizim tekniği | anlatım örneği |
 |---|---|---|
-| storybook | kesik kağıt (katmanlı yırtık kağıt, gölgeli; el yazısı Caveat etiket) | masal / mektup |
+| storybook → `engine/format_paper.html` (`format:"paper"`, segment `scene: door|room|strings`) | kesik kağıt (katmanlı yırtık kağıt, gölgeli; el yazısı Caveat etiket) | masal / mektup (036) |
 | chat | mor neon (telefon ve balonlar neon tüp) | POV / gece mesajı |
 | tarot | art deco (altın çerçeve, yelpaze ışın, Abril Fatface) | burcunun kartı |
 | calendar | editoryal (dev Bebas tarih, Space Mono takvim, mercan mühür) | ödeme günü / tarih rozeti |
@@ -211,7 +211,7 @@ yerine bu model geçerlidir; §4b'nin SES profilleri ve yumuşak geçişleri kul
 | 2 | 4 Ara | 3 Signs December Fills With Abundance ✨ | Terazi (Venüs 2.), Akrep (Yeni Ay 2.), Yay (Güneş 2., 21 Ara) | YAPILDI 028 goldink |
 | 3 | 7 Ara | 3 Signs Getting a Fresh Start 🌱 | Yay (Yeni Ay kendi burcu), Oğlak (Güneş girer), Akrep (Venüs) | YAPILDI 031 chat |
 | 4 | 9 Ara | 3 Signs Whose Career Rises 🚀 | Kova (Venüs 10.), Balık (Yeni Ay 10.), Koç (Güneş 10.) | YAPILDI 034 countdown v2 |
-| 5 | 11 Ara | 3 Signs Finally Getting Closure 🕊 | Koç (Satürn direkt kendi burcu), Aslan (Soğuk Ay 12.), Kova (Soğuk Ay 6.) | sırada — öneri S9 mektup |
+| 5 | 11 Ara | 3 Signs Finally Getting Closure 🕊 | Koç (Satürn direkt kendi burcu), Aslan (Soğuk Ay 12.), Kova (Soğuk Ay 6.) | YAPILDI 036 paper × kesik kağıt × S9 mektup (PC, ilk hibrit) |
 | 6 | 13 Ara | 3 Signs Getting the Message They Waited For 💌 (3. ev = mesajlar, yakın çevre; eski "friendships/11. ev" yanlıştı) | Başak (Venüs 3.), Terazi (Yeni Ay 3.), Akrep (Güneş 3., 21 Ara sonrası) | öneri S13 chatstory / S11 düello |
 | 7 | 15 Ara | 3 Signs Coming Home 🏡 | Aslan (Venüs 4.), Başak (Yeni Ay 4.), Koç (Soğuk Ay 4.) | öneri S4 POV |
 | 8 | 17 Ara | 3 Signs Getting Their Spark Back ✨ (5. ev = keyif, yaratıcılık, flört; eski "adventure/9. ev" yanlıştı) | Yengeç (Venüs 5.), Aslan (Yeni Ay 5.), Başak (Güneş 5., 21 Ara sonrası) | öneri S12 timeline |

@@ -1,0 +1,442 @@
+{
+ "duration": 38.687,
+ "segments": [
+  {
+   "id": "hook",
+   "text": "If you're an Aries, a Leo or an Aquarius\u2026 this letter is for you.",
+   "start": 0.12,
+   "end": 4.875,
+   "words": [
+    {
+     "w": "If",
+     "t": 0.12
+    },
+    {
+     "w": "you're",
+     "t": 0.349
+    },
+    {
+     "w": "an",
+     "t": 0.807
+    },
+    {
+     "w": "Aries,",
+     "t": 1.037
+    },
+    {
+     "w": "a",
+     "t": 1.609
+    },
+    {
+     "w": "Leo",
+     "t": 1.781
+    },
+    {
+     "w": "or",
+     "t": 2.068
+    },
+    {
+     "w": "an",
+     "t": 2.297
+    },
+    {
+     "w": "Aquarius\u2026",
+     "t": 2.526
+    },
+    {
+     "w": "this",
+     "t": 3.099
+    },
+    {
+     "w": "letter",
+     "t": 3.442
+    },
+    {
+     "w": "is",
+     "t": 3.901
+    },
+    {
+     "w": "for",
+     "t": 4.13
+    },
+    {
+     "w": "you.",
+     "t": 4.416
+    }
+   ]
+  },
+  {
+   "id": "aries",
+   "title": "Dear Aries,",
+   "sign": "\u2648",
+   "date": "DEC 11",
+   "scene": "door",
+   "text": "Dear Aries, on December eleventh, Saturn stops pushing against you. The door you kept knocking on\u2026 you can stop knocking now.",
+   "start": 5.175,
+   "end": 14.665,
+   "words": [
+    {
+     "w": "Dear",
+     "t": 5.175
+    },
+    {
+     "w": "Aries,",
+     "t": 5.544
+    },
+    {
+     "w": "on",
+     "t": 6.16
+    },
+    {
+     "w": "December",
+     "t": 6.407
+    },
+    {
+     "w": "eleventh,",
+     "t": 7.023
+    },
+    {
+     "w": "Saturn",
+     "t": 7.824
+    },
+    {
+     "w": "stops",
+     "t": 8.317
+    },
+    {
+     "w": "pushing",
+     "t": 8.749
+    },
+    {
+     "w": "against",
+     "t": 9.303
+    },
+    {
+     "w": "you.",
+     "t": 9.858
+    },
+    {
+     "w": "The",
+     "t": 10.351
+    },
+    {
+     "w": "door",
+     "t": 10.659
+    },
+    {
+     "w": "you",
+     "t": 11.029
+    },
+    {
+     "w": "kept",
+     "t": 11.337
+    },
+    {
+     "w": "knocking",
+     "t": 11.707
+    },
+    {
+     "w": "on\u2026",
+     "t": 12.323
+    },
+    {
+     "w": "you",
+     "t": 12.569
+    },
+    {
+     "w": "can",
+     "t": 12.877
+    },
+    {
+     "w": "stop",
+     "t": 13.186
+    },
+    {
+     "w": "knocking",
+     "t": 13.555
+    },
+    {
+     "w": "now.",
+     "t": 14.172
+    }
+   ]
+  },
+  {
+   "id": "leo",
+   "title": "Dear Leo,",
+   "sign": "\u264c",
+   "date": "DEC 24",
+   "scene": "room",
+   "text": "Dear Leo, on the twenty-fourth, the Cold Moon lights your quietest corner. The goodbye you never got? You're allowed to say it alone.",
+   "start": 14.965,
+   "end": 24.404,
+   "words": [
+    {
+     "w": "Dear",
+     "t": 14.965
+    },
+    {
+     "w": "Leo,",
+     "t": 15.306
+    },
+    {
+     "w": "on",
+     "t": 15.761
+    },
+    {
+     "w": "the",
+     "t": 15.988
+    },
+    {
+     "w": "twenty-fourth,",
+     "t": 16.272
+    },
+    {
+     "w": "the",
+     "t": 17.239
+    },
+    {
+     "w": "Cold",
+     "t": 17.523
+    },
+    {
+     "w": "Moon",
+     "t": 17.865
+    },
+    {
+     "w": "lights",
+     "t": 18.206
+    },
+    {
+     "w": "your",
+     "t": 18.661
+    },
+    {
+     "w": "quietest",
+     "t": 19.002
+    },
+    {
+     "w": "corner.",
+     "t": 19.57
+    },
+    {
+     "w": "The",
+     "t": 20.196
+    },
+    {
+     "w": "goodbye",
+     "t": 20.48
+    },
+    {
+     "w": "you",
+     "t": 20.992
+    },
+    {
+     "w": "never",
+     "t": 21.276
+    },
+    {
+     "w": "got?",
+     "t": 21.674
+    },
+    {
+     "w": "You're",
+     "t": 22.129
+    },
+    {
+     "w": "allowed",
+     "t": 22.584
+    },
+    {
+     "w": "to",
+     "t": 23.096
+    },
+    {
+     "w": "say",
+     "t": 23.324
+    },
+    {
+     "w": "it",
+     "t": 23.608
+    },
+    {
+     "w": "alone.",
+     "t": 23.835
+    }
+   ]
+  },
+  {
+   "id": "aquarius",
+   "title": "Dear Aquarius,",
+   "sign": "\u2652",
+   "date": "DEC 24",
+   "scene": "strings",
+   "text": "Dear Aquarius, the same moon clears your everyday life. One habit, one person, one yes you didn't mean. Let it go.",
+   "start": 24.704,
+   "end": 33.684,
+   "words": [
+    {
+     "w": "Dear",
+     "t": 24.704
+    },
+    {
+     "w": "Aquarius,",
+     "t": 25.068
+    },
+    {
+     "w": "the",
+     "t": 25.857
+    },
+    {
+     "w": "same",
+     "t": 26.16
+    },
+    {
+     "w": "moon",
+     "t": 26.524
+    },
+    {
+     "w": "clears",
+     "t": 26.888
+    },
+    {
+     "w": "your",
+     "t": 27.374
+    },
+    {
+     "w": "everyday",
+     "t": 27.738
+    },
+    {
+     "w": "life.",
+     "t": 28.344
+    },
+    {
+     "w": "One",
+     "t": 28.89
+    },
+    {
+     "w": "habit,",
+     "t": 29.194
+    },
+    {
+     "w": "one",
+     "t": 29.801
+    },
+    {
+     "w": "person,",
+     "t": 30.104
+    },
+    {
+     "w": "one",
+     "t": 30.771
+    },
+    {
+     "w": "yes",
+     "t": 31.075
+    },
+    {
+     "w": "you",
+     "t": 31.378
+    },
+    {
+     "w": "didn't",
+     "t": 31.681
+    },
+    {
+     "w": "mean.",
+     "t": 32.167
+    },
+    {
+     "w": "Let",
+     "t": 32.713
+    },
+    {
+     "w": "it",
+     "t": 33.016
+    },
+    {
+     "w": "go.",
+     "t": 33.259
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "text": "Signed, the sky. Save this for your day\u2026 and read it again.",
+   "start": 33.984,
+   "end": 38.037,
+   "words": [
+    {
+     "w": "Signed,",
+     "t": 33.984
+    },
+    {
+     "w": "the",
+     "t": 34.563
+    },
+    {
+     "w": "sky.",
+     "t": 34.826
+    },
+    {
+     "w": "Save",
+     "t": 35.247
+    },
+    {
+     "w": "this",
+     "t": 35.563
+    },
+    {
+     "w": "for",
+     "t": 35.879
+    },
+    {
+     "w": "your",
+     "t": 36.142
+    },
+    {
+     "w": "day\u2026",
+     "t": 36.458
+    },
+    {
+     "w": "and",
+     "t": 36.721
+    },
+    {
+     "w": "read",
+     "t": 36.984
+    },
+    {
+     "w": "it",
+     "t": 37.3
+    },
+    {
+     "w": "again.",
+     "t": 37.511
+    }
+   ]
+  }
+ ],
+ "hook": [
+  "a letter for",
+  "Aries \u00b7 Leo \u00b7 Aquarius"
+ ],
+ "keys": [
+  "Aries",
+  "Leo",
+  "Aquarius",
+  "eleventh",
+  "twenty-fourth",
+  "knocking",
+  "goodbye",
+  "alone",
+  "go",
+  "sky"
+ ],
+ "look": {
+  "style": "moonlight"
+ },
+ "format": "paper",
+ "ending": "loop"
+}

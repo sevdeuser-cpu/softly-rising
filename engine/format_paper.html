@@ -1,0 +1,149 @@
+<!doctype html><html><head><meta charset="utf-8">
+<!-- Hybrid engine "paper" (2026-12-02, CLAUDE.md §4c): storybook flow × PAPER-CUT technique on the royal/dusk concept.
+     Layered torn paper with drop shadows, handwritten (Caveat) letter headings, a different paper diorama per segment
+     ("scene": door | room | strings), karaoke Cormorant captions, v2 loop (the last frame equals the first). -->
+<style>
+@font-face{font-family:Cinzel;font-weight:600;src:url("../node_modules/@fontsource/cinzel/files/cinzel-latin-600-normal.woff2")}
+@font-face{font-family:Cormorant;font-weight:500;font-style:italic;src:url("../node_modules/@fontsource/cormorant-garamond/files/cormorant-garamond-latin-500-italic.woff2")}
+@font-face{font-family:Caveat;font-weight:600;src:url("../node_modules/@fontsource/caveat/files/caveat-latin-600-normal.woff2")}
+@font-face{font-family:Mono;font-weight:700;src:url("../node_modules/@fontsource/space-mono/files/space-mono-latin-700-normal.woff2")}
+@font-face{font-family:DejaVu;src:url("../node_modules/dejavu-fonts-ttf/ttf/DejaVuSans.ttf")}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#1a0a2e}
+#bg{position:absolute;inset:0;background:linear-gradient(180deg,#1a0a2e 0%,#2d1150 50%,#5a2a8a 100%)}
+svg#st{position:absolute;inset:0}
+#cap{position:absolute;left:70px;right:70px;top:1500px;text-align:center;font:500 italic 66px/1.18 Cormorant;color:#fff3dc;text-shadow:0 3px 14px rgba(26,10,46,.9)}
+#cap span{display:inline-block;margin:0 .1em}
+#sub{position:absolute;left:50%;top:1790px;transform:translateX(-50%);padding:16px 42px 16px 30px;border-radius:60px;background:linear-gradient(180deg,#f6d49a,#d49a5a);color:#2d1150;font:600 38px Cinzel;letter-spacing:.08em;box-shadow:0 0 30px rgba(246,212,154,.5),0 6px 0 #8c5a34;opacity:0;white-space:nowrap}
+</style></head><body>
+<div id="bg"></div>
+<svg id="st" width="1080" height="1920" viewBox="0 0 1080 1920"></svg>
+<div id="cap"></div><div id="sub"><span style="font-family:DejaVu">🔔</span> FOLLOW</div>
+<script>
+const cl=x=>Math.min(1,Math.max(0,x)), eo=x=>1-Math.pow(1-cl(x),3), eio=x=>{x=cl(x);return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2};
+const eb=x=>{x=cl(x);const c1=1.70158,c3=c1+1;return 1+c3*Math.pow(x-1,3)+c1*Math.pow(x-1,2)};
+const lerp=(a,b,t)=>a+(b-a)*t, rnd=i=>{const x=Math.sin(i*127.1+311.7)*43758.5453;return x-Math.floor(x)};
+const CREAM='#fff3dc', GOLD='#f6d49a', CORAL='#e9786a', INK='#2d1150', M1='#5e3a8e', M2='#44266e', M3='#321a55';
+let TL,SND,KEY=/^$/;
+window.init=async()=>{const q=new URLSearchParams(location.search),v='../'+q.get('v')+'/';TL=await (await fetch(v+'timeline.json')).json();SND=await (await fetch(v+'sound_info.json')).json();
+  if(TL.keys&&TL.keys.length) KEY=new RegExp('^('+TL.keys.join('|')+')$','i');};
+
+const DEFS=`<defs>
+ <filter id="pap" x="-10%" y="-10%" width="120%" height="130%"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" result="n"/><feColorMatrix in="n" type="saturate" values="0" result="g"/><feComposite in="g" in2="SourceGraphic" operator="in" result="t"/><feBlend in="t" in2="SourceGraphic" mode="multiply" result="m"/><feDropShadow in="m" dx="0" dy="12" stdDeviation="10" flood-color="#0b0418" flood-opacity=".6"/></filter>
+ <filter id="rough"><feTurbulence type="fractalNoise" baseFrequency=".035" numOctaves="3" seed="4"/><feDisplacementMap in="SourceGraphic" scale="14"/></filter>
+ <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="22"/></filter>
+ <radialGradient id="lite"><stop offset="0" stop-color="#fff3dc" stop-opacity=".95"/><stop offset=".5" stop-color="#f6d49a" stop-opacity=".55"/><stop offset="1" stop-color="#f6d49a" stop-opacity="0"/></radialGradient>
+</defs>`;
+const star4=(x,y,r,col,op=1)=>`<path transform="translate(${x},${y})" d="M0,${-r} L${r*.28},${-r*.28} L${r},0 L${r*.28},${r*.28} L0,${r} L${-r*.28},${r*.28} L${-r},0 L${-r*.28},${-r*.28}Z" fill="${col}" opacity="${op}"/>`;
+function hills(t){const dx=Math.sin(t*.25)*8;
+  return `<g filter="url(#pap)"><path filter="url(#rough)" transform="translate(${dx},0)" d="M-60,1330 C200,1250 380,1310 560,1260 C760,1200 900,1270 1140,1220 L1140,1920 L-60,1920Z" fill="${M1}"/>
+   <path filter="url(#rough)" transform="translate(${-dx*.6},0)" d="M-60,1440 C220,1380 420,1440 640,1390 C840,1350 960,1400 1140,1370 L1140,1920 L-60,1920Z" fill="${M2}"/>
+   <path filter="url(#rough)" d="M-60,1560 C260,1520 500,1580 740,1540 C900,1510 1000,1530 1140,1520 L1140,1920 L-60,1920Z" fill="${M3}"/></g>`;}
+function dust(t){let s='';for(let i=0;i<26;i++){const x=(rnd(i)*1160+t*(6+rnd(i+3)*10))%1160-40,y=120+rnd(i+7)*1150+Math.sin(t*.6+i)*14,a=.35+.5*Math.abs(Math.sin(t*1.2+i*2));s+=star4(x,y,4+rnd(i+9)*7,GOLD,a)}return s;}
+// the heroine, cut from paper (same proportions as the channel girl): wave = right-arm lift 0..1
+function girl(x,y,s,wave=0,op=1){const a=-20-140*wave;
+  return `<g filter="url(#pap)" opacity="${op}" transform="translate(${x},${y}) scale(${s})"><path d="M-70,0 C-84,-120 -46,-220 0,-245 C46,-220 84,-120 70,0Z" fill="#f6e3c6"/>
+   <g transform="translate(28,-215) rotate(${a})"><rect x="-8" y="0" width="16" height="110" rx="8" fill="#f6d2bd"/></g>
+   <circle cx="0" cy="-290" r="52" fill="#f6d2bd"/><path d="M-56,-298 C-48,-370 52,-372 58,-290 C50,-260 54,-200 44,-170 L32,-260 C14,-322 -20,-322 -36,-260 L-42,-170 C-54,-208 -54,-260 -56,-298Z" fill="#e9c27f"/><path d="M-62,-300 l-26,-14 0,30z" fill="#ff8f7a"/></g>`;}
+// top paper strip with the handwritten heading + date stamp
+function strip(title,sub,date,op=1,rot=-3){
+  return `<g opacity="${op}"><g filter="url(#pap)" transform="translate(110,150) rotate(${rot})"><path filter="url(#rough)" d="M0,0 L700,12 L692,${sub?210:160} L-6,${sub?198:150}Z" fill="${CREAM}"/></g>
+   <text x="150" y="${sub?262:258}" transform="rotate(${rot} 150 250)" font-family="Caveat" font-weight="600" font-size="${sub?66:92}" fill="${INK}">${title}</text>
+   ${sub?`<text x="150" y="336" transform="rotate(${rot} 150 330)" font-family="Caveat" font-weight="600" font-size="62" fill="#c4473c">${sub}</text>`:''}
+   ${date?`<g transform="translate(900,250) rotate(12)" filter="url(#pap)"><circle r="92" fill="${CORAL}"/><circle r="74" fill="none" stroke="#ffc79a" stroke-width="4" stroke-dasharray="6 6"/><text y="16" text-anchor="middle" font-family="Mono" font-weight="700" font-size="40" fill="${CREAM}">${date}</text></g>`:''}</g>`;}
+// ---------- dioramas ----------
+function envelope(open,letterUp,t,seals=1){ // open 0 (closed) → 1; letterUp 0 → 1
+  const cx=540, cy=1010, w=640, h=420, fy=lerp(cy-h/2+240, cy-h/2-230, eio(open));
+  let s=`<g filter="url(#pap)">`;
+  s+=`<rect x="${cx-w/2}" y="${cy-h/2}" width="${w}" height="${h}" rx="10" fill="#e8d6b8"/>`;
+  // flap behind the letter when open
+  if(open>.5) s+=`<path d="M${cx-w/2},${cy-h/2} L${cx},${fy} L${cx+w/2},${cy-h/2}Z" fill="#f3e3c6"/>`;
+  // letter
+  const ly=lerp(cy-h/2+30, cy-h/2-330, eio(letterUp));
+  s+=`<clipPath id="lt"><rect x="0" y="0" width="1080" height="${cy+h/2-12}"/></clipPath><g clip-path="url(#lt)"><rect x="${cx-w/2+50}" y="${ly}" width="${w-100}" height="560" rx="6" fill="${CREAM}"/>`;
+  for(let i=0;i<6;i++) s+=`<path d="M${cx-w/2+100},${ly+90+i*70} q60,-10 120,0 t120,0 t120,0" stroke="#c9b3d9" stroke-width="5" fill="none" opacity="${.9*cl(letterUp*2-i*.15)}"/>`;
+  s+=`</g>`;
+  // envelope front pocket
+  s+=`<path d="M${cx-w/2},${cy-h/2+60} L${cx},${cy+40} L${cx+w/2},${cy-h/2+60} L${cx+w/2},${cy+h/2} L${cx-w/2},${cy+h/2}Z" fill="${CREAM}"/>`;
+  if(open<=.5) s+=`<path d="M${cx-w/2},${cy-h/2} L${cx},${fy} L${cx+w/2},${cy-h/2}Z" fill="#f3e3c6"/>`;
+  s+=`</g>`;
+  // three wax seals (the three signs)
+  ['♈','♌','♒'].forEach((g,i)=>{const x=cx-150+i*150, y=cy+120+Math.sin(t*2+i)*3, p=seals;
+    s+=`<g transform="translate(${x},${y}) scale(${p})" filter="url(#pap)"><circle r="54" fill="${CORAL}"/><circle r="42" fill="none" stroke="#ffc79a" stroke-width="4"/><text y="22" text-anchor="middle" font-family="DejaVu" font-size="58" fill="${CREAM}">${g}</text></g>`;});
+  return s;}
+function doorScene(u,D,t){ // Aries: a paper door; the knocking hand stops; the door swings open onto gold light
+  const p=u/D, knock=p<.62, o=eio((p-.66)/.22);
+  let s=`<g filter="url(#pap)"><rect x="520" y="560" width="400" height="780" fill="${M2}"/><path filter="url(#rough)" d="M500,540 L940,540 L940,1350 L500,1350Z" fill="none" stroke="${M1}" stroke-width="30"/></g>`;
+  s+=`<rect x="560" y="600" width="320" height="740" fill="url(#lite)" opacity="${o}"/>`;
+  s+=`<circle cx="720" cy="980" r="${180*o}" fill="${GOLD}" opacity="${.35*o}" filter="url(#glow)"/>`;
+  const dw=320*(1-.82*o);
+  s+=`<g filter="url(#pap)"><path d="M560,600 L${560+dw},${600+40*o} L${560+dw},${1340-40*o} L560,1340Z" fill="#7a4aa8"/><circle cx="${560+dw-34}" cy="980" r="12" fill="${GOLD}"/></g>`;
+  const kx=knock?Math.max(0,Math.sin(u*11))*14:0, ah=knock?0:eio((p-.62)/.12);
+  s+=girl(300,1330,1,knock?.55:lerp(.55,.05,ah));
+  s+=`<g filter="url(#pap)"><circle cx="${437+kx-60*ah}" cy="${1102+80*ah}" r="22" fill="#f6d2bd"/></g>`;
+  if(knock&&Math.sin(u*11)>.85) s+=`<g stroke="${GOLD}" stroke-width="5" stroke-linecap="round"><line x1="478" y1="1072" x2="500" y2="1052"/><line x1="482" y1="1102" x2="510" y2="1102"/><line x1="478" y1="1132" x2="500" y2="1152"/></g>`;
+  s+=`<path d="M800,480 A70,70 0 1 0 870,560 A56,56 0 1 1 800,480Z" fill="${GOLD}" filter="url(#pap)"/>`;
+  return s;}
+function roomScene(u,D,t){ // Leo: a little paper room; the Cold Moon rises in the window, light fills the corner, she waves goodbye
+  const p=u/D, mr=eio(p/.45), lit=eio((p-.2)/.4), wv=p>.62?Math.abs(Math.sin(u*5)):0;
+  let s=`<g filter="url(#pap)"><path d="M280,620 L540,470 L800,620 L800,1340 L280,1340Z" fill="${M2}"/></g>`;
+  s+=`<g><clipPath id="win"><path d="M600,700 L740,700 L740,880 A70,70 0 0 0 600,880Z"/></clipPath>`+
+     `<path d="M600,880 L600,760 A70,70 0 0 1 740,760 L740,880Z" fill="#1a0a2e"/>`+
+     `<circle cx="670" cy="${lerp(900,770,mr)}" r="46" fill="${CREAM}" clip-path="url(#win)"/></g>`;
+  s+=`<path d="M600,760 A70,70 0 0 1 740,760 L740,880 L600,880Z" fill="none" stroke="${GOLD}" stroke-width="10" filter="url(#pap)"/>`;
+  s+=`<path d="M610,880 L730,880 L520,1340 L300,1340Z" fill="${GOLD}" opacity="${.28*lit}"/>`;
+  s+=`<circle cx="430" cy="1240" r="${150*lit}" fill="${GOLD}" opacity="${.3*lit}" filter="url(#glow)"/>`;
+  s+=girl(430,1330,.86,wv*.9+.05);
+  s+=`<g filter="url(#pap)"><rect x="260" y="1330" width="560" height="26" fill="${M1}"/></g>`;
+  return s;}
+function stringsScene(u,D,t){ // Aquarius: she holds three strings (a heart, a phone, a cup); scissors snip, they float away
+  const p=u/D, cut=p>.58, fly=eio((p-.6)/.35), snip=cl((p-.5)/.08);
+  const items=[[320,'heart'],[540,'phone'],[760,'cup']];
+  let s='';
+  items.forEach(([x,k],i)=>{const y=lerp(640,120-i*40,fly)+Math.sin(t*1.6+i)*10, xx=x+Math.sin(t+i)*8+(fly*(i-1)*60);
+    if(!cut) s+=`<path d="M540,1080 Q${(540+xx)/2},${900} ${xx},${y+70}" stroke="${CREAM}" stroke-width="4" fill="none" opacity=".85"/>`;
+    else s+=`<path d="M${xx},${y+70} q${10},60 ${-6},120" stroke="${CREAM}" stroke-width="4" fill="none" opacity="${.85*(1-fly)}"/>`;
+    const op=1-fly*.85;
+    s+=`<g filter="url(#pap)" opacity="${op}" transform="translate(${xx},${y})">`+
+      (k==='heart'?`<path d="M0,40 C-70,-10 -60,-70 -20,-70 C0,-70 0,-50 0,-40 C0,-50 0,-70 20,-70 C60,-70 70,-10 0,40Z" fill="${CORAL}"/>`:
+       k==='phone'?`<rect x="-42" y="-80" width="84" height="150" rx="14" fill="${INK}"/><rect x="-32" y="-66" width="64" height="112" rx="6" fill="#8e7ab8"/>`:
+       `<path d="M-46,-50 L46,-50 L38,50 L-38,50Z" fill="${CREAM}"/><path d="M46,-30 C80,-30 80,20 42,20" stroke="${CREAM}" stroke-width="12" fill="none"/>`)+`</g>`;});
+  // scissors
+  if(p>.42&&p<.75){const sx=lerp(700,560,snip), a=18*Math.sin(cl((p-.5)/.08)*Math.PI*2);
+    s+=`<g filter="url(#pap)" transform="translate(${sx},1000) rotate(-30)" opacity="${1-cl((p-.68)/.07)}"><g transform="rotate(${a})"><path d="M0,0 L120,-10 L120,8Z" fill="#d9d2e6"/><circle cx="-30" cy="-14" r="22" fill="none" stroke="${CORAL}" stroke-width="10"/></g><g transform="rotate(${-a})"><path d="M0,0 L120,10 L120,-8Z" fill="#d9d2e6"/><circle cx="-30" cy="14" r="22" fill="none" stroke="${CORAL}" stroke-width="10"/></g></g>`;}
+  s+=girl(540,1340,1,cut?lerp(.55,.95,fly):.55);
+  return s;}
+function hookScene(u,D,t){ return envelope(eio((u-1.0)/.9), eio((u-1.6)/1.3), t, 1); }
+function ctaScene(u,D,t,total,T){ // letter is signed, slides back in, flap closes; last frame = first frame
+  const back=eio((u-1.2)/1.2), close=eio((u-2.2)/.9);
+  let s=envelope(1-close, 1-back, t, 1);
+  s+=`<text x="560" y="${lerp(780,1010,back)}" text-anchor="middle" font-family="Caveat" font-weight="600" font-size="64" fill="${INK}" opacity="${1-back}">— signed, the sky</text>`;
+  return s;}
+const SCN={door:doorScene,room:roomScene,strings:stringsScene};
+function sceneOf(k,t){const sg=TL.segments[k],u=t-sg.start,D=sg.end-sg.start+.3;
+  if(sg.id==='hook') return hookScene(u,D,t);
+  if(sg.id==='cta') return ctaScene(u,D,t,TL.duration,t);
+  return (SCN[sg.scene]||doorScene)(u,D,t);}
+function stripOf(k,t){const sg=TL.segments[k];
+  if(sg.id==='hook'||sg.id==='cta') return strip(TL.hook?TL.hook[0]:'a letter for',TL.hook?TL.hook[1]:'',null,1,-3);
+  return strip(sg.title,null,sg.date,1,-3+(k%2)*5);}
+function caption(s,t){if(!s||!s.words)return '';const W=s.words;let k=-1;for(let i=0;i<W.length;i++)if(t>=W[i].t-.05)k=i;if(k<0)return '';
+  const c0=Math.floor(k/6)*6, ch=W.slice(c0,c0+6);
+  return ch.map((w,i)=>{const j=c0+i;if(j>k)return `<span style="opacity:0">${w.w}</span>`;const p=eo((t-W[j].t)/.22),key=KEY.test(w.w.replace(/[^\w']/g,''));
+    return `<span style="opacity:${p};transform:translateY(${(1-p)*14}px);color:${key?GOLD:CREAM}">${w.w}</span>`;}).join(' ');}
+window.setFrame=(t)=>{
+  const segs=TL.segments, total=TL.duration; let k=0; for(let i=0;i<segs.length;i++) if(t>=segs[i].start-.2) k=i;
+  const s=segs[k], u=t-s.start;
+  let h=DEFS+dust(t);
+  // soft paper crossfade between segments (.45 s)
+  const f=k>0?eio((t-(s.start-.2))/.45):1;
+  if(f<1&&k>0){h+=`<g opacity="${1-f}">${stripOf(k-1,t)}${sceneOf(k-1,t)}</g>`;}
+  h+=`<g opacity="${f}">${stripOf(k,t)}${sceneOf(k,t)}</g>`;
+  h+=hills(t);
+  document.getElementById('st').innerHTML=h;
+  // loop: the very last .35 s shows no caption, exactly like frame 0
+  document.getElementById('cap').innerHTML=(t>total-.35)?'':caption(s,t);
+  const SB=document.getElementById('sub');
+  if(s.id==='cta'){const q=eb((u-.3)/.4);SB.style.opacity=cl((u-.3)/.2)*(1-cl((t-(total-.9))/.4));SB.style.transform=`translateX(-50%) scale(${.6+.4*q})`;} else SB.style.opacity=0;
+};
+</script></body></html>

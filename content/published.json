@@ -528,5 +528,20 @@
   "opening": "bold claim",
   "palette": "dusk",
   "style": "rising"
+ },
+ {
+  "id": "036_closure_letter",
+  "pillar": 3,
+  "title": "3 Signs Finally Getting Closure",
+  "date": "2026-12-02",
+  "format": "paper",
+  "technique": "papercut",
+  "structure": "S9 letter",
+  "opening": "direct address",
+  "style": "moonlight",
+  "palette": "royal",
+  "version": "v2",
+  "plan": "december-3signs row 5 (post Dec 11)",
+  "source": "local"
  }
 ]
