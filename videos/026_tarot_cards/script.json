@@ -71,7 +71,7 @@
    "sign": "scorpio",
    "title": "DEATH",
    "num": "XIII",
-   "line": "not an ending \u2014 a rebirth",
+   "line": "not an ending — a rebirth",
    "text": "Scorpio. Death. Not an ending. A rebirth."
   },
   {
@@ -110,5 +110,6 @@
    "id": "cta",
    "text": "Which card is yours? Subscribe for your next reading."
   }
- ]
+ ],
+ "palette": "dusk"
 }

@@ -10,11 +10,39 @@
  "ctatitle": "COMMENT<br>YOUR NUMBER",
  "keys": [],
  "segments": [
-  {"id": "hook", "text": "Pick a card. One of these is your December message."},
-  {"id": "wait", "text": "Got it? Don't switch."},
-  {"id": "c1", "title": "THE STAR", "num": "XVII", "icon": "star", "text": "Card one. The Star. A wish you stopped saying out loud is still listening. Say it again before the new moon."},
-  {"id": "c2", "title": "THE SUN", "num": "XIX", "icon": "sun", "text": "Card two. The Sun. Someone is talking about you in a room you're not in. And it's all good."},
-  {"id": "c3", "title": "THE WHEEL", "num": "X", "icon": "wheel", "text": "Card three. The Wheel. Something that felt stuck starts moving before the solstice. Don't push. Just be ready."},
-  {"id": "cta", "text": "Comment your number, follow for tomorrow's cards, or go back and"}
- ]
+  {
+   "id": "hook",
+   "text": "Pick a card. One of these is your December message."
+  },
+  {
+   "id": "wait",
+   "text": "Got it? Don't switch."
+  },
+  {
+   "id": "c1",
+   "title": "THE STAR",
+   "num": "XVII",
+   "icon": "star",
+   "text": "Card one. The Star. A wish you stopped saying out loud is still listening. Say it again before the new moon."
+  },
+  {
+   "id": "c2",
+   "title": "THE SUN",
+   "num": "XIX",
+   "icon": "sun",
+   "text": "Card two. The Sun. Someone is talking about you in a room you're not in. And it's all good."
+  },
+  {
+   "id": "c3",
+   "title": "THE WHEEL",
+   "num": "X",
+   "icon": "wheel",
+   "text": "Card three. The Wheel. Something that felt stuck starts moving before the solstice. Don't push. Just be ready."
+  },
+  {
+   "id": "cta",
+   "text": "Comment your number, follow for tomorrow's cards, or go back and"
+  }
+ ],
+ "palette": "dusk"
 }

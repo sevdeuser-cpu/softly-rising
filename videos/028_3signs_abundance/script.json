@@ -1,14 +1,48 @@
 {
  "title": "3 Signs December Fills With Abundance",
- "format": "goldink", "style": "ink",
- "voice": "af_nicole:0.7,af_heart:0.3", "speed": 1.1,
- "hook": ["3 SIGNS", "December fills with", "ABUNDANCE"],
+ "format": "goldink",
+ "style": "ink",
+ "voice": "af_nicole:0.7,af_heart:0.3",
+ "speed": 1.1,
+ "hook": [
+  "3 SIGNS",
+  "December fills with",
+  "ABUNDANCE"
+ ],
  "keys": [],
  "segments": [
-  {"id":"hook","text":"Three signs December fills with abundance. Let's see if you're one of them."},
-  {"id":"libra","title":"LIBRA","sign":"libra","date":"DEC 4","line":"Venus warms your house of value","text":"Libra. From the fourth, Venus warms your house of value. Your worth is finally seen."},
-  {"id":"scorpio","title":"SCORPIO","sign":"scorpio","date":"DEC 9","line":"a new moon in your house of resources","text":"Scorpio. On the ninth, a new moon plants a seed in your house of resources."},
-  {"id":"sagittarius","title":"SAGITTARIUS","sign":"sagittarius","date":"DEC 21","line":"the Sun shines on what you build","text":"Sagittarius. From the twenty-first, the Sun shines on everything you build."},
-  {"id":"cta","text":"Is your sign here? Subscribe, so next month's three find you first."}
- ]
+  {
+   "id": "hook",
+   "text": "Three signs December fills with abundance. Let's see if you're one of them."
+  },
+  {
+   "id": "libra",
+   "title": "LIBRA",
+   "sign": "libra",
+   "date": "DEC 4",
+   "line": "Venus warms your house of value",
+   "text": "Libra. From the fourth, Venus warms your house of value. Your worth is finally seen."
+  },
+  {
+   "id": "scorpio",
+   "title": "SCORPIO",
+   "sign": "scorpio",
+   "date": "DEC 9",
+   "line": "a new moon in your house of resources",
+   "text": "Scorpio. On the ninth, a new moon plants a seed in your house of resources."
+  },
+  {
+   "id": "sagittarius",
+   "title": "SAGITTARIUS",
+   "sign": "sagittarius",
+   "date": "DEC 21",
+   "line": "the Sun shines on what you build",
+   "text": "Sagittarius. From the twenty-first, the Sun shines on everything you build."
+  },
+  {
+   "id": "cta",
+   "text": "Is your sign here? Subscribe, so next month's three find you first."
+  }
+ ],
+ "palette": "dusk"
 }

@@ -5,20 +5,121 @@
  "voice": "af_nicole:0.7,af_heart:0.3",
  "speed": 1.1,
  "hook": "YOUR LIFE PATH<br>TAROT CARD",
- "hookline": ["15 · 03 · 1994", "1+5+0+3+1+9+9+4 = 32", "3+2 = 5"],
+ "hookline": [
+  "15 · 03 · 1994",
+  "1+5+0+3+1+9+9+4 = 32",
+  "3+2 = 5"
+ ],
  "ctatitle": "WHICH NUMBER<br>ARE YOU?",
  "keys": [],
  "segments": [
-  {"id": "hook", "text": "Add up every digit of your birthday. Keep adding until only one number is left. That's your life path number, and it points to a tarot card."},
-  {"id": "n1", "sign": "aries", "icon": "n1", "glyph": "1", "label": "LIFE PATH 1", "title": "THE MAGICIAN", "num": "I", "line": "you make ideas real", "text": "Life path one. The Magician. You already have every tool you need, and you turn ideas into real things."},
-  {"id": "n2", "sign": "aries", "icon": "n2", "glyph": "2", "label": "LIFE PATH 2", "title": "HIGH PRIESTESS", "num": "II", "line": "you already know", "text": "Life path two. The High Priestess. You feel the truth long before anyone says it out loud."},
-  {"id": "n3", "sign": "aries", "icon": "n3", "glyph": "3", "label": "LIFE PATH 3", "title": "THE EMPRESS", "num": "III", "line": "everything grows around you", "text": "Life path three. The Empress. Your joy is creative, and everything around you grows."},
-  {"id": "n4", "sign": "aries", "icon": "n4", "glyph": "4", "label": "LIFE PATH 4", "title": "THE EMPEROR", "num": "IV", "line": "you build what lasts", "text": "Life path four. The Emperor. You build what lasts, one steady stone at a time."},
-  {"id": "n5", "sign": "aries", "icon": "n5", "glyph": "5", "label": "LIFE PATH 5", "title": "THE HIEROPHANT", "num": "V", "line": "you find your own truth", "text": "Life path five. The Hierophant. You question every rule until you find the truth that's yours."},
-  {"id": "n6", "sign": "aries", "icon": "n6", "glyph": "6", "label": "LIFE PATH 6", "title": "THE LOVERS", "num": "VI", "line": "love is your compass", "text": "Life path six. The Lovers. Love is your compass, and every big choice comes from the heart."},
-  {"id": "n7", "sign": "aries", "icon": "n7", "glyph": "7", "label": "LIFE PATH 7", "title": "THE CHARIOT", "num": "VII", "line": "quiet, and unstoppable", "text": "Life path seven. The Chariot. Quiet, focused, and impossible to stop once you decide."},
-  {"id": "n8", "sign": "aries", "icon": "n8", "glyph": "8", "label": "LIFE PATH 8", "title": "STRENGTH", "num": "VIII", "line": "your power is soft", "text": "Life path eight. Strength. Your power is soft, steady, and very real."},
-  {"id": "n9", "sign": "aries", "icon": "n9", "glyph": "9", "label": "LIFE PATH 9", "title": "THE HERMIT", "num": "IX", "line": "others find their way by your light", "text": "Life path nine. The Hermit. You carry the lantern, and others find their way by your light."},
-  {"id": "cta", "text": "Got eleven or twenty-two? Those are master numbers. Comment yours for part two, send this to a friend, and subscribe for your daily sky."}
- ]
+  {
+   "id": "hook",
+   "text": "Add up every digit of your birthday. Keep adding until only one number is left. That's your life path number, and it points to a tarot card."
+  },
+  {
+   "id": "n1",
+   "sign": "aries",
+   "icon": "n1",
+   "glyph": "1",
+   "label": "LIFE PATH 1",
+   "title": "THE MAGICIAN",
+   "num": "I",
+   "line": "you make ideas real",
+   "text": "Life path one. The Magician. You already have every tool you need, and you turn ideas into real things."
+  },
+  {
+   "id": "n2",
+   "sign": "aries",
+   "icon": "n2",
+   "glyph": "2",
+   "label": "LIFE PATH 2",
+   "title": "HIGH PRIESTESS",
+   "num": "II",
+   "line": "you already know",
+   "text": "Life path two. The High Priestess. You feel the truth long before anyone says it out loud."
+  },
+  {
+   "id": "n3",
+   "sign": "aries",
+   "icon": "n3",
+   "glyph": "3",
+   "label": "LIFE PATH 3",
+   "title": "THE EMPRESS",
+   "num": "III",
+   "line": "everything grows around you",
+   "text": "Life path three. The Empress. Your joy is creative, and everything around you grows."
+  },
+  {
+   "id": "n4",
+   "sign": "aries",
+   "icon": "n4",
+   "glyph": "4",
+   "label": "LIFE PATH 4",
+   "title": "THE EMPEROR",
+   "num": "IV",
+   "line": "you build what lasts",
+   "text": "Life path four. The Emperor. You build what lasts, one steady stone at a time."
+  },
+  {
+   "id": "n5",
+   "sign": "aries",
+   "icon": "n5",
+   "glyph": "5",
+   "label": "LIFE PATH 5",
+   "title": "THE HIEROPHANT",
+   "num": "V",
+   "line": "you find your own truth",
+   "text": "Life path five. The Hierophant. You question every rule until you find the truth that's yours."
+  },
+  {
+   "id": "n6",
+   "sign": "aries",
+   "icon": "n6",
+   "glyph": "6",
+   "label": "LIFE PATH 6",
+   "title": "THE LOVERS",
+   "num": "VI",
+   "line": "love is your compass",
+   "text": "Life path six. The Lovers. Love is your compass, and every big choice comes from the heart."
+  },
+  {
+   "id": "n7",
+   "sign": "aries",
+   "icon": "n7",
+   "glyph": "7",
+   "label": "LIFE PATH 7",
+   "title": "THE CHARIOT",
+   "num": "VII",
+   "line": "quiet, and unstoppable",
+   "text": "Life path seven. The Chariot. Quiet, focused, and impossible to stop once you decide."
+  },
+  {
+   "id": "n8",
+   "sign": "aries",
+   "icon": "n8",
+   "glyph": "8",
+   "label": "LIFE PATH 8",
+   "title": "STRENGTH",
+   "num": "VIII",
+   "line": "your power is soft",
+   "text": "Life path eight. Strength. Your power is soft, steady, and very real."
+  },
+  {
+   "id": "n9",
+   "sign": "aries",
+   "icon": "n9",
+   "glyph": "9",
+   "label": "LIFE PATH 9",
+   "title": "THE HERMIT",
+   "num": "IX",
+   "line": "others find their way by your light",
+   "text": "Life path nine. The Hermit. You carry the lantern, and others find their way by your light."
+  },
+  {
+   "id": "cta",
+   "text": "Got eleven or twenty-two? Those are master numbers. Comment yours for part two, send this to a friend, and subscribe for your daily sky."
+  }
+ ],
+ "palette": "dusk"
 }

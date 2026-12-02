@@ -13,13 +13,13 @@
   {
    "id": "aries",
    "sign": "aries",
-   "msg": "u up? let's go somewhere. right now \ud83d\ude97",
+   "msg": "u up? let's go somewhere. right now 🚗",
    "text": "Aries. You up? Let's go somewhere. Right now."
   },
   {
    "id": "taurus",
    "sign": "taurus",
-   "msg": "eating cereal and thinking about u \ud83e\udd63",
+   "msg": "eating cereal and thinking about u 🥣",
    "text": "Taurus. Eating cereal and thinking about you."
   },
   {
@@ -31,13 +31,13 @@
   {
    "id": "cancer",
    "sign": "cancer",
-   "msg": "did u get home safe? \ud83e\udd7a",
+   "msg": "did u get home safe? 🥺",
    "text": "Cancer. Did you get home safe?"
   },
   {
    "id": "leo",
    "sign": "leo",
-   "msg": "did u see my story. be honest \ud83d\udc51",
+   "msg": "did u see my story. be honest 👑",
    "text": "Leo. Did you see my story? Be honest."
   },
   {
@@ -49,7 +49,7 @@
   {
    "id": "libra",
    "sign": "libra",
-   "msg": "do u think we were meant to meet? \u2728",
+   "msg": "do u think we were meant to meet? ✨",
    "text": "Libra. Do you think we were meant to meet?"
   },
   {
@@ -61,7 +61,7 @@
   {
    "id": "sagittarius",
    "sign": "sagittarius",
-   "msg": "booked us flights. don't ask \u2708\ufe0f",
+   "msg": "booked us flights. don't ask ✈️",
    "text": "Sagittarius. Booked us flights. Don't ask."
   },
   {
@@ -73,18 +73,19 @@
   {
    "id": "aquarius",
    "sign": "aquarius",
-   "msg": "what if dreams are other timelines \ud83d\udc7d",
+   "msg": "what if dreams are other timelines 👽",
    "text": "Aquarius. What if dreams are just other timelines?"
   },
   {
    "id": "pisces",
    "sign": "pisces",
-   "msg": "i wrote u a song. don't laugh \ud83c\udfa7",
+   "msg": "i wrote u a song. don't laugh 🎧",
    "text": "Pisces. I wrote you a song. Don't laugh."
   },
   {
    "id": "cta",
    "text": "Which text did you get? Subscribe, and send this to the sign who'd send it."
   }
- ]
+ ],
+ "palette": "dusk"
 }
