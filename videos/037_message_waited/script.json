@@ -1,0 +1,62 @@
+{
+ "title": "The Message You've Been Waiting For",
+ "format": "neonchat",
+ "style": "beat",
+ "ending": "loop",
+ "palette": "dusk",
+ "voice": "af_nicole:0.7,af_heart:0.3",
+ "speed": 1.1,
+ "hook": "POV: you've waited<br>all year for <span>one message</span>",
+ "group": "still waiting 💌",
+ "clock": "2:14 AM",
+ "keys": [],
+ "segments": [
+  {
+   "id": "hook",
+   "text": "POV: you've been waiting all year for one message."
+  },
+  {
+   "id": "virgo",
+   "sign": "virgo",
+   "msgs": [
+    "> is it weird that i still check my phone",
+    "Venus: dec 4. i'm moving into your house of words 💌",
+    "Venus: the talk you keep rehearsing? it happens. softer than you think"
+   ],
+   "text": "Virgo. From the fourth, Venus enters your house of words. The talk you keep rehearsing finally happens."
+  },
+  {
+   "id": "libra",
+   "sign": "libra",
+   "msgs": [
+    "> they haven't texted in weeks",
+    "New Moon: dec 9. i'm rising in your house of messages 🌑",
+    "New Moon: one honest sentence changes the whole story"
+   ],
+   "text": "Libra. On the ninth, the New Moon rises in your house of messages. One honest sentence changes the whole story."
+  },
+  {
+   "id": "scorpio",
+   "sign": "scorpio",
+   "msgs": [
+    "> i'm not texting first. ever.",
+    "The Sun: dec 21. i'm lighting up your house of words ☀️"
+   ],
+   "text": "Scorpio. From the twenty-first, the Sun lights up your house of words. But here's what no one tells you."
+  },
+  {
+   "id": "twist",
+   "sign": "scorpio",
+   "from": "The Sky",
+   "msgs": [
+    "The Sky: the message you're all waiting for…",
+    "The Sky: might be the one you haven't sent yet."
+   ],
+   "text": "The message you're waiting for might be the one you haven't sent yet."
+  },
+  {
+   "id": "cta",
+   "text": "Comment your sign, and follow for your daily sky."
+  }
+ ]
+}

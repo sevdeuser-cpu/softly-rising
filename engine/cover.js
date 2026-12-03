@@ -10,7 +10,7 @@ const MIME = { '.html':'text/html','.js':'text/javascript','.json':'application/
   const srv = http.createServer((q, r) => { const f = path.join(ROOT, decodeURIComponent(q.url.split('?')[0]));
     fs.readFile(f, (e, d) => { if (e) { r.writeHead(404); return r.end(); } r.writeHead(200, { 'Content-Type': MIME[path.extname(f)] || 'application/octet-stream' }); r.end(PAL.theme(d, f, PALNAME)); }); });
   await new Promise(r => srv.listen(0, r));
-  const b = await chromium.launch(); const p = await b.newPage({ viewport: { width: 1080, height: 1920 } });
+  const b = await chromium.launch(fs.existsSync('/opt/pw-browsers/chromium') ? { executablePath: '/opt/pw-browsers/chromium' } : {}); const p = await b.newPage({ viewport: { width: 1080, height: 1920 } });
   await p.goto(`http://localhost:${srv.address().port}/${scene}${scene.includes('?') ? '&' : '?'}v=${vdir}`);
   await p.evaluate(() => window.init()); await p.evaluate(() => document.fonts.ready);
   await p.evaluate(([t, lines, top]) => {

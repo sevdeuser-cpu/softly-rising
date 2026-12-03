@@ -1,0 +1,55 @@
+{
+ "title": "Why Orion and Scorpius Never Share the Sky",
+ "format": "atlas",
+ "style": "ink",
+ "ending": "loop",
+ "palette": "royal",
+ "voice": "af_nicole:0.7,af_heart:0.3",
+ "speed": 1.1,
+ "hook": "Orion & the Scorpion",
+ "keys": [],
+ "segments": [
+  {
+   "id": "hook",
+   "scene": "sky",
+   "title": "NEVER TOGETHER",
+   "text": "Orion and Scorpius are never in the sky at the same time. There's a reason."
+  },
+  {
+   "id": "boast",
+   "scene": "hunter",
+   "title": "THE HUNTER",
+   "text": "Orion was the greatest hunter alive. He boasted he could hunt every creature on Earth."
+  },
+  {
+   "id": "earth",
+   "scene": "scorpion",
+   "title": "THE SMALLEST ONE",
+   "text": "The Earth heard him. So she sent the smallest hunter of all. A scorpion."
+  },
+  {
+   "id": "sting",
+   "scene": "fight",
+   "title": "ONE STING",
+   "text": "And the giant fell to the one thing he never saw coming."
+  },
+  {
+   "id": "place",
+   "scene": "place",
+   "title": "AMONG THE STARS",
+   "text": "The gods placed them both among the stars, on opposite sides of the sky."
+  },
+  {
+   "id": "chase",
+   "scene": "horizon",
+   "title": "STILL RUNNING",
+   "text": "So even now, when Scorpius rises in the east, Orion slips away in the west. This December, Orion owns the night."
+  },
+  {
+   "id": "cta",
+   "scene": "sky",
+   "title": "NEVER TOGETHER",
+   "text": "Tag the quiet one who always wins, and follow for more sky stories."
+  }
+ ]
+}

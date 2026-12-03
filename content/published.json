@@ -543,5 +543,34 @@
   "version": "v2",
   "plan": "december-3signs row 5 (post Dec 11)",
   "source": "local"
+ },
+ {
+  "id": "037_message_waited",
+  "pillar": 3,
+  "format": "neonchat",
+  "structure": "S13 chatstory",
+  "opening": "POV",
+  "technique": "neon",
+  "style": "beat",
+  "palette": "dusk",
+  "version": "v2",
+  "plan": "december-3signs-6",
+  "title": "POV: You've Waited All Year for One Message",
+  "date": "2026-12-03",
+  "source": "cloud"
+ },
+ {
+  "id": "038_orion_scorpion",
+  "pillar": 4,
+  "format": "atlas",
+  "structure": "S5 story",
+  "opening": "shock fact",
+  "technique": "engraving",
+  "style": "ink",
+  "palette": "royal",
+  "version": "v2",
+  "title": "Why Orion and Scorpius Never Share the Sky",
+  "date": "2026-12-03",
+  "source": "cloud"
  }
 ]
