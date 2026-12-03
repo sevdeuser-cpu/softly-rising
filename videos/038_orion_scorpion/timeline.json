@@ -1,0 +1,497 @@
+{
+ "duration": 42.19,
+ "segments": [
+  {
+   "id": "hook",
+   "scene": "sky",
+   "title": "NEVER TOGETHER",
+   "text": "Orion and Scorpius are never in the sky at the same time. There's a reason.",
+   "start": 0.12,
+   "end": 5.566,
+   "words": [
+    {
+     "w": "Orion",
+     "t": 0.12
+    },
+    {
+     "w": "and",
+     "t": 0.521
+    },
+    {
+     "w": "Scorpius",
+     "t": 0.808
+    },
+    {
+     "w": "are",
+     "t": 1.381
+    },
+    {
+     "w": "never",
+     "t": 1.668
+    },
+    {
+     "w": "in",
+     "t": 2.069
+    },
+    {
+     "w": "the",
+     "t": 2.298
+    },
+    {
+     "w": "sky",
+     "t": 2.585
+    },
+    {
+     "w": "at",
+     "t": 2.872
+    },
+    {
+     "w": "the",
+     "t": 3.101
+    },
+    {
+     "w": "same",
+     "t": 3.388
+    },
+    {
+     "w": "time.",
+     "t": 3.732
+    },
+    {
+     "w": "There's",
+     "t": 4.248
+    },
+    {
+     "w": "a",
+     "t": 4.763
+    },
+    {
+     "w": "reason.",
+     "t": 4.935
+    }
+   ]
+  },
+  {
+   "id": "boast",
+   "scene": "hunter",
+   "title": "THE HUNTER",
+   "text": "Orion was the greatest hunter alive. He boasted he could hunt every creature on Earth.",
+   "start": 5.786,
+   "end": 12.129,
+   "words": [
+    {
+     "w": "Orion",
+     "t": 5.786
+    },
+    {
+     "w": "was",
+     "t": 6.205
+    },
+    {
+     "w": "the",
+     "t": 6.504
+    },
+    {
+     "w": "greatest",
+     "t": 6.803
+    },
+    {
+     "w": "hunter",
+     "t": 7.402
+    },
+    {
+     "w": "alive.",
+     "t": 7.88
+    },
+    {
+     "w": "He",
+     "t": 8.479
+    },
+    {
+     "w": "boasted",
+     "t": 8.718
+    },
+    {
+     "w": "he",
+     "t": 9.257
+    },
+    {
+     "w": "could",
+     "t": 9.496
+    },
+    {
+     "w": "hunt",
+     "t": 9.915
+    },
+    {
+     "w": "every",
+     "t": 10.274
+    },
+    {
+     "w": "creature",
+     "t": 10.693
+    },
+    {
+     "w": "on",
+     "t": 11.291
+    },
+    {
+     "w": "Earth.",
+     "t": 11.531
+    }
+   ]
+  },
+  {
+   "id": "earth",
+   "scene": "scorpion",
+   "title": "THE SMALLEST ONE",
+   "text": "The Earth heard him. So she sent the smallest hunter of all. A scorpion.",
+   "start": 12.349,
+   "end": 17.279,
+   "words": [
+    {
+     "w": "The",
+     "t": 12.349
+    },
+    {
+     "w": "Earth",
+     "t": 12.614
+    },
+    {
+     "w": "heard",
+     "t": 12.985
+    },
+    {
+     "w": "him.",
+     "t": 13.356
+    },
+    {
+     "w": "So",
+     "t": 13.78
+    },
+    {
+     "w": "she",
+     "t": 13.992
+    },
+    {
+     "w": "sent",
+     "t": 14.257
+    },
+    {
+     "w": "the",
+     "t": 14.575
+    },
+    {
+     "w": "smallest",
+     "t": 14.841
+    },
+    {
+     "w": "hunter",
+     "t": 15.371
+    },
+    {
+     "w": "of",
+     "t": 15.795
+    },
+    {
+     "w": "all.",
+     "t": 16.007
+    },
+    {
+     "w": "A",
+     "t": 16.431
+    },
+    {
+     "w": "scorpion.",
+     "t": 16.59
+    }
+   ]
+  },
+  {
+   "id": "sting",
+   "scene": "fight",
+   "title": "ONE STING",
+   "text": "And the giant fell to the one thing he never saw coming.",
+   "start": 17.499,
+   "end": 20.764,
+   "words": [
+    {
+     "w": "And",
+     "t": 17.499
+    },
+    {
+     "w": "the",
+     "t": 17.729
+    },
+    {
+     "w": "giant",
+     "t": 17.959
+    },
+    {
+     "w": "fell",
+     "t": 18.281
+    },
+    {
+     "w": "to",
+     "t": 18.557
+    },
+    {
+     "w": "the",
+     "t": 18.741
+    },
+    {
+     "w": "one",
+     "t": 18.971
+    },
+    {
+     "w": "thing",
+     "t": 19.201
+    },
+    {
+     "w": "he",
+     "t": 19.522
+    },
+    {
+     "w": "never",
+     "t": 19.706
+    },
+    {
+     "w": "saw",
+     "t": 20.028
+    },
+    {
+     "w": "coming.",
+     "t": 20.258
+    }
+   ]
+  },
+  {
+   "id": "place",
+   "scene": "place",
+   "title": "AMONG THE STARS",
+   "text": "The gods placed them both among the stars, on opposite sides of the sky.",
+   "start": 20.984,
+   "end": 26.273,
+   "words": [
+    {
+     "w": "The",
+     "t": 20.984
+    },
+    {
+     "w": "gods",
+     "t": 21.275
+    },
+    {
+     "w": "placed",
+     "t": 21.623
+    },
+    {
+     "w": "them",
+     "t": 22.088
+    },
+    {
+     "w": "both",
+     "t": 22.437
+    },
+    {
+     "w": "among",
+     "t": 22.786
+    },
+    {
+     "w": "the",
+     "t": 23.193
+    },
+    {
+     "w": "stars,",
+     "t": 23.483
+    },
+    {
+     "w": "on",
+     "t": 24.064
+    },
+    {
+     "w": "opposite",
+     "t": 24.297
+    },
+    {
+     "w": "sides",
+     "t": 24.878
+    },
+    {
+     "w": "of",
+     "t": 25.285
+    },
+    {
+     "w": "the",
+     "t": 25.517
+    },
+    {
+     "w": "sky.",
+     "t": 25.808
+    }
+   ]
+  },
+  {
+   "id": "chase",
+   "scene": "horizon",
+   "title": "STILL RUNNING",
+   "text": "So even now, when Scorpius rises in the east, Orion slips away in the west. This December, Orion owns the night.",
+   "start": 26.493,
+   "end": 36.228,
+   "words": [
+    {
+     "w": "So",
+     "t": 26.493
+    },
+    {
+     "w": "even",
+     "t": 26.763
+    },
+    {
+     "w": "now,",
+     "t": 27.169
+    },
+    {
+     "w": "when",
+     "t": 27.71
+    },
+    {
+     "w": "Scorpius",
+     "t": 28.115
+    },
+    {
+     "w": "rises",
+     "t": 28.791
+    },
+    {
+     "w": "in",
+     "t": 29.264
+    },
+    {
+     "w": "the",
+     "t": 29.535
+    },
+    {
+     "w": "east,",
+     "t": 29.873
+    },
+    {
+     "w": "Orion",
+     "t": 30.481
+    },
+    {
+     "w": "slips",
+     "t": 30.955
+    },
+    {
+     "w": "away",
+     "t": 31.428
+    },
+    {
+     "w": "in",
+     "t": 31.834
+    },
+    {
+     "w": "the",
+     "t": 32.104
+    },
+    {
+     "w": "west.",
+     "t": 32.442
+    },
+    {
+     "w": "This",
+     "t": 33.05
+    },
+    {
+     "w": "December,",
+     "t": 33.456
+    },
+    {
+     "w": "Orion",
+     "t": 34.335
+    },
+    {
+     "w": "owns",
+     "t": 34.808
+    },
+    {
+     "w": "the",
+     "t": 35.214
+    },
+    {
+     "w": "night.",
+     "t": 35.552
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "scene": "sky",
+   "title": "NEVER TOGETHER",
+   "text": "Tag the quiet one who always wins, and follow for more sky stories.",
+   "start": 36.448,
+   "end": 41.62,
+   "words": [
+    {
+     "w": "Tag",
+     "t": 36.448
+    },
+    {
+     "w": "the",
+     "t": 36.752
+    },
+    {
+     "w": "quiet",
+     "t": 37.056
+    },
+    {
+     "w": "one",
+     "t": 37.482
+    },
+    {
+     "w": "who",
+     "t": 37.787
+    },
+    {
+     "w": "always",
+     "t": 38.091
+    },
+    {
+     "w": "wins,",
+     "t": 38.578
+    },
+    {
+     "w": "and",
+     "t": 39.125
+    },
+    {
+     "w": "follow",
+     "t": 39.43
+    },
+    {
+     "w": "for",
+     "t": 39.916
+    },
+    {
+     "w": "more",
+     "t": 40.221
+    },
+    {
+     "w": "sky",
+     "t": 40.586
+    },
+    {
+     "w": "stories.",
+     "t": 40.89
+    }
+   ]
+  }
+ ],
+ "hook": "Orion & the Scorpion",
+ "keys": [],
+ "style": "ink",
+ "format": "atlas",
+ "ending": "loop",
+ "palette": "royal"
+}

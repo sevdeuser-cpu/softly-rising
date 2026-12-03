@@ -1,0 +1,432 @@
+{
+ "duration": 35.798,
+ "segments": [
+  {
+   "id": "hook",
+   "text": "POV: you've been waiting all year for one message.",
+   "start": 0.12,
+   "end": 3.078,
+   "words": [
+    {
+     "w": "POV:",
+     "t": 0.12
+    },
+    {
+     "w": "you've",
+     "t": 0.362
+    },
+    {
+     "w": "been",
+     "t": 0.75
+    },
+    {
+     "w": "waiting",
+     "t": 1.041
+    },
+    {
+     "w": "all",
+     "t": 1.478
+    },
+    {
+     "w": "year",
+     "t": 1.72
+    },
+    {
+     "w": "for",
+     "t": 2.011
+    },
+    {
+     "w": "one",
+     "t": 2.254
+    },
+    {
+     "w": "message.",
+     "t": 2.496
+    }
+   ]
+  },
+  {
+   "id": "virgo",
+   "sign": "virgo",
+   "msgs": [
+    "> is it weird that i still check my phone",
+    "Venus: dec 4. i'm moving into your house of words \ud83d\udc8c",
+    "Venus: the talk you keep rehearsing? it happens. softer than you think"
+   ],
+   "text": "Virgo. From the fourth, Venus enters your house of words. The talk you keep rehearsing finally happens.",
+   "start": 3.298,
+   "end": 11.159,
+   "words": [
+    {
+     "w": "Virgo.",
+     "t": 3.298
+    },
+    {
+     "w": "From",
+     "t": 3.907
+    },
+    {
+     "w": "the",
+     "t": 4.273
+    },
+    {
+     "w": "fourth,",
+     "t": 4.578
+    },
+    {
+     "w": "Venus",
+     "t": 5.248
+    },
+    {
+     "w": "enters",
+     "t": 5.675
+    },
+    {
+     "w": "your",
+     "t": 6.162
+    },
+    {
+     "w": "house",
+     "t": 6.528
+    },
+    {
+     "w": "of",
+     "t": 6.954
+    },
+    {
+     "w": "words.",
+     "t": 7.198
+    },
+    {
+     "w": "The",
+     "t": 7.808
+    },
+    {
+     "w": "talk",
+     "t": 8.112
+    },
+    {
+     "w": "you",
+     "t": 8.478
+    },
+    {
+     "w": "keep",
+     "t": 8.783
+    },
+    {
+     "w": "rehearsing",
+     "t": 9.148
+    },
+    {
+     "w": "finally",
+     "t": 9.88
+    },
+    {
+     "w": "happens.",
+     "t": 10.428
+    }
+   ]
+  },
+  {
+   "id": "libra",
+   "sign": "libra",
+   "msgs": [
+    "> they haven't texted in weeks",
+    "New Moon: dec 9. i'm rising in your house of messages \ud83c\udf11",
+    "New Moon: one honest sentence changes the whole story"
+   ],
+   "text": "Libra. On the ninth, the New Moon rises in your house of messages. One honest sentence changes the whole story.",
+   "start": 11.379,
+   "end": 20.227,
+   "words": [
+    {
+     "w": "Libra.",
+     "t": 11.379
+    },
+    {
+     "w": "On",
+     "t": 12.011
+    },
+    {
+     "w": "the",
+     "t": 12.264
+    },
+    {
+     "w": "ninth,",
+     "t": 12.58
+    },
+    {
+     "w": "the",
+     "t": 13.212
+    },
+    {
+     "w": "New",
+     "t": 13.528
+    },
+    {
+     "w": "Moon",
+     "t": 13.844
+    },
+    {
+     "w": "rises",
+     "t": 14.223
+    },
+    {
+     "w": "in",
+     "t": 14.666
+    },
+    {
+     "w": "your",
+     "t": 14.918
+    },
+    {
+     "w": "house",
+     "t": 15.298
+    },
+    {
+     "w": "of",
+     "t": 15.74
+    },
+    {
+     "w": "messages.",
+     "t": 15.993
+    },
+    {
+     "w": "One",
+     "t": 16.814
+    },
+    {
+     "w": "honest",
+     "t": 17.13
+    },
+    {
+     "w": "sentence",
+     "t": 17.636
+    },
+    {
+     "w": "changes",
+     "t": 18.268
+    },
+    {
+     "w": "the",
+     "t": 18.837
+    },
+    {
+     "w": "whole",
+     "t": 19.152
+    },
+    {
+     "w": "story.",
+     "t": 19.595
+    }
+   ]
+  },
+  {
+   "id": "scorpio",
+   "sign": "scorpio",
+   "msgs": [
+    "> i'm not texting first. ever.",
+    "The Sun: dec 21. i'm lighting up your house of words \u2600\ufe0f"
+   ],
+   "text": "Scorpio. From the twenty-first, the Sun lights up your house of words. But here's what no one tells you.",
+   "start": 20.447,
+   "end": 27.86,
+   "words": [
+    {
+     "w": "Scorpio.",
+     "t": 20.447
+    },
+    {
+     "w": "From",
+     "t": 21.126
+    },
+    {
+     "w": "the",
+     "t": 21.465
+    },
+    {
+     "w": "twenty-first,",
+     "t": 21.748
+    },
+    {
+     "w": "the",
+     "t": 22.654
+    },
+    {
+     "w": "Sun",
+     "t": 22.937
+    },
+    {
+     "w": "lights",
+     "t": 23.22
+    },
+    {
+     "w": "up",
+     "t": 23.672
+    },
+    {
+     "w": "your",
+     "t": 23.899
+    },
+    {
+     "w": "house",
+     "t": 24.238
+    },
+    {
+     "w": "of",
+     "t": 24.634
+    },
+    {
+     "w": "words.",
+     "t": 24.861
+    },
+    {
+     "w": "But",
+     "t": 25.427
+    },
+    {
+     "w": "here's",
+     "t": 25.71
+    },
+    {
+     "w": "what",
+     "t": 26.162
+    },
+    {
+     "w": "no",
+     "t": 26.502
+    },
+    {
+     "w": "one",
+     "t": 26.728
+    },
+    {
+     "w": "tells",
+     "t": 27.011
+    },
+    {
+     "w": "you.",
+     "t": 27.407
+    }
+   ]
+  },
+  {
+   "id": "twist",
+   "sign": "scorpio",
+   "from": "The Sky",
+   "msgs": [
+    "The Sky: the message you're all waiting for\u2026",
+    "The Sky: might be the one you haven't sent yet."
+   ],
+   "text": "The message you're waiting for might be the one you haven't sent yet.",
+   "start": 28.08,
+   "end": 31.825,
+   "words": [
+    {
+     "w": "The",
+     "t": 28.08
+    },
+    {
+     "w": "message",
+     "t": 28.3
+    },
+    {
+     "w": "you're",
+     "t": 28.697
+    },
+    {
+     "w": "waiting",
+     "t": 29.049
+    },
+    {
+     "w": "for",
+     "t": 29.446
+    },
+    {
+     "w": "might",
+     "t": 29.666
+    },
+    {
+     "w": "be",
+     "t": 29.974
+    },
+    {
+     "w": "the",
+     "t": 30.151
+    },
+    {
+     "w": "one",
+     "t": 30.371
+    },
+    {
+     "w": "you",
+     "t": 30.591
+    },
+    {
+     "w": "haven't",
+     "t": 30.812
+    },
+    {
+     "w": "sent",
+     "t": 31.208
+    },
+    {
+     "w": "yet.",
+     "t": 31.472
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "text": "Comment your sign, and follow for your daily sky.",
+   "start": 32.045,
+   "end": 35.228,
+   "words": [
+    {
+     "w": "Comment",
+     "t": 32.045
+    },
+    {
+     "w": "your",
+     "t": 32.5
+    },
+    {
+     "w": "sign,",
+     "t": 32.803
+    },
+    {
+     "w": "and",
+     "t": 33.257
+    },
+    {
+     "w": "follow",
+     "t": 33.51
+    },
+    {
+     "w": "for",
+     "t": 33.914
+    },
+    {
+     "w": "your",
+     "t": 34.167
+    },
+    {
+     "w": "daily",
+     "t": 34.47
+    },
+    {
+     "w": "sky.",
+     "t": 34.823
+    }
+   ]
+  }
+ ],
+ "hook": "POV: you've waited<br>all year for <span>one message</span>",
+ "keys": [],
+ "style": "beat",
+ "format": "neonchat",
+ "clock": "2:14 AM",
+ "ending": "loop",
+ "group": "still waiting \ud83d\udc8c",
+ "palette": "dusk"
+}
