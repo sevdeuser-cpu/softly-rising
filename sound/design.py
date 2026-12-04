@@ -373,7 +373,13 @@ def music_box(total, seed=5):
 def build_styled(d, tl, voice, style):
     total = tl["duration"]; n = int(total * SR); segs = tl["segments"]
     music = np.zeros((n, 2)); fx = np.zeros((n, 2))
-    if style == "beat":
+    if style in PROFILES:   # look-style worlds (kalimba/rain, music box/waves…) also drive the format engines
+        music, fx = styled_layers(tl, total, n, PROFILES[style])
+        if tl.get("format") == "editorial":   # rubber stamp lands 0.45 s into every date
+            for s_ in segs[1:]:
+                if s_.get("day"):
+                    fx = place(fx, kick(.7), s_["start"] + .45); fx = place(fx, ink_drop(.5), s_["start"] + .47)
+    elif style == "beat":
         music += beat_bed(total)[:n] * .55
         nits = max(1, sum(1 for s in segs if s.get("sign")))
         for k in range(nits): fx = place(fx, ping(1320 if k % 2 else 1568, .18), .35 + k * .16)
@@ -431,6 +437,15 @@ def build_styled(d, tl, voice, style):
         music += sparkle_cloud(total, start=.5, density=1.5, fmin=1500, fmax=3500, seed=31)[:n] * .4
         fx = place(fx, fm_bell(note("D3"), 4, ratio=1.4, index=1.2, decay=3) * .35, .05)
         for i, s in enumerate(segs[1:]):
+            if tl.get("format") == "howto":   # watercolour how-to: brush swish per step, ticks per row, bloom on the result
+                fx = place(fx, whoosh(.5) * .5, max(0, s["start"] - .3))
+                for j, _ in enumerate(s.get("rows") or []):
+                    fx = place(fx, tick(.8), s["start"] + .35 + j * .9); fx = place(fx, pop(.35), s["start"] + .85 + j * .9)
+                if s.get("result"):
+                    D = s["end"] - s["start"]
+                    fx = place(fx, sub_bloom(note("D1"), 1.4, amp=.45), s["start"] + D * .42)
+                    fx = place(fx, sparkle_cloud(1.0, density=18, fmin=2500, fmax=6000, seed=77) * .5, s["start"] + D * .42)
+                continue
             fx = place(fx, card_flip(.8), max(0, s["start"] - .25))
             if s.get("title"):
                 fx = place(fx, fm_bell(note(["D4", "F4", "A4", "C5"][i % 4]), 3, ratio=1.4, index=1.0, decay=2.4) * .2, s["start"] + .55)

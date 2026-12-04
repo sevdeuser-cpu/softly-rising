@@ -1,0 +1,440 @@
+{
+ "duration": 35.201,
+ "segments": [
+  {
+   "id": "hook",
+   "text": "Grab your birth date. Don't scroll. Some of you carry a number no one told you about.",
+   "start": 0.12,
+   "end": 5.986,
+   "words": [
+    {
+     "w": "Grab",
+     "t": 0.12
+    },
+    {
+     "w": "your",
+     "t": 0.443
+    },
+    {
+     "w": "birth",
+     "t": 0.766
+    },
+    {
+     "w": "date.",
+     "t": 1.143
+    },
+    {
+     "w": "Don't",
+     "t": 1.627
+    },
+    {
+     "w": "scroll.",
+     "t": 2.004
+    },
+    {
+     "w": "Some",
+     "t": 2.596
+    },
+    {
+     "w": "of",
+     "t": 2.918
+    },
+    {
+     "w": "you",
+     "t": 3.134
+    },
+    {
+     "w": "carry",
+     "t": 3.403
+    },
+    {
+     "w": "a",
+     "t": 3.78
+    },
+    {
+     "w": "number",
+     "t": 3.941
+    },
+    {
+     "w": "no",
+     "t": 4.372
+    },
+    {
+     "w": "one",
+     "t": 4.587
+    },
+    {
+     "w": "told",
+     "t": 4.856
+    },
+    {
+     "w": "you",
+     "t": 5.179
+    },
+    {
+     "w": "about.",
+     "t": 5.448
+    }
+   ]
+  },
+  {
+   "id": "step1",
+   "title": "STEP 1",
+   "rows": [
+    [
+     "MONTH",
+     "03",
+     "3"
+    ],
+    [
+     "DAY",
+     "06",
+     "6"
+    ],
+    [
+     "YEAR",
+     "1991",
+     "1+9+9+1 = 20 \u2192 2"
+    ]
+   ],
+   "text": "Step one. Reduce your month, day and year, each on its own.",
+   "start": 6.206,
+   "end": 10.595,
+   "words": [
+    {
+     "w": "Step",
+     "t": 6.206
+    },
+    {
+     "w": "one.",
+     "t": 6.535
+    },
+    {
+     "w": "Reduce",
+     "t": 6.974
+    },
+    {
+     "w": "your",
+     "t": 7.413
+    },
+    {
+     "w": "month,",
+     "t": 7.742
+    },
+    {
+     "w": "day",
+     "t": 8.291
+    },
+    {
+     "w": "and",
+     "t": 8.565
+    },
+    {
+     "w": "year,",
+     "t": 8.839
+    },
+    {
+     "w": "each",
+     "t": 9.333
+    },
+    {
+     "w": "on",
+     "t": 9.662
+    },
+    {
+     "w": "its",
+     "t": 9.882
+    },
+    {
+     "w": "own.",
+     "t": 10.156
+    }
+   ]
+  },
+  {
+   "id": "step2",
+   "title": "STEP 2",
+   "sum": "3 + 6 + 2",
+   "result": "11",
+   "text": "Step two. Add them. Land on eleven, twenty-two or thirty-three? Stop right there.",
+   "start": 10.815,
+   "end": 16.978,
+   "words": [
+    {
+     "w": "Step",
+     "t": 10.815
+    },
+    {
+     "w": "two.",
+     "t": 11.174
+    },
+    {
+     "w": "Add",
+     "t": 11.653
+    },
+    {
+     "w": "them.",
+     "t": 11.952
+    },
+    {
+     "w": "Land",
+     "t": 12.49
+    },
+    {
+     "w": "on",
+     "t": 12.849
+    },
+    {
+     "w": "eleven,",
+     "t": 13.089
+    },
+    {
+     "w": "twenty-two",
+     "t": 13.747
+    },
+    {
+     "w": "or",
+     "t": 14.405
+    },
+    {
+     "w": "thirty-three?",
+     "t": 14.644
+    },
+    {
+     "w": "Stop",
+     "t": 15.602
+    },
+    {
+     "w": "right",
+     "t": 15.961
+    },
+    {
+     "w": "there.",
+     "t": 16.38
+    }
+   ]
+  },
+  {
+   "id": "m11",
+   "num": "11",
+   "title": "the feeler",
+   "c": [
+    "#b9c6ff",
+    "#8a5ac8"
+   ],
+   "line": "You feel the room before anyone speaks\u2026<br><i>but forget to feel yourself.</i>",
+   "text": "Eleven. You feel the room before anyone speaks\u2026 but forget to feel yourself.",
+   "start": 17.198,
+   "end": 22.538,
+   "words": [
+    {
+     "w": "Eleven.",
+     "t": 17.198
+    },
+    {
+     "w": "You",
+     "t": 17.83
+    },
+    {
+     "w": "feel",
+     "t": 18.117
+    },
+    {
+     "w": "the",
+     "t": 18.461
+    },
+    {
+     "w": "room",
+     "t": 18.748
+    },
+    {
+     "w": "before",
+     "t": 19.093
+    },
+    {
+     "w": "anyone",
+     "t": 19.552
+    },
+    {
+     "w": "speaks\u2026",
+     "t": 20.012
+    },
+    {
+     "w": "but",
+     "t": 20.471
+    },
+    {
+     "w": "forget",
+     "t": 20.758
+    },
+    {
+     "w": "to",
+     "t": 21.218
+    },
+    {
+     "w": "feel",
+     "t": 21.447
+    },
+    {
+     "w": "yourself.",
+     "t": 21.792
+    }
+   ]
+  },
+  {
+   "id": "m22",
+   "num": "22",
+   "title": "the builder",
+   "c": [
+    "#f6d49a",
+    "#e9786a"
+   ],
+   "line": "You build other people's dreams\u2026<br><i>and postpone your own.</i>",
+   "text": "Twenty-two. You build other people's dreams\u2026 and postpone your own.",
+   "start": 22.758,
+   "end": 27.252,
+   "words": [
+    {
+     "w": "Twenty-two.",
+     "t": 22.758
+    },
+    {
+     "w": "You",
+     "t": 23.545
+    },
+    {
+     "w": "build",
+     "t": 23.826
+    },
+    {
+     "w": "other",
+     "t": 24.219
+    },
+    {
+     "w": "people's",
+     "t": 24.612
+    },
+    {
+     "w": "dreams\u2026",
+     "t": 25.174
+    },
+    {
+     "w": "and",
+     "t": 25.623
+    },
+    {
+     "w": "postpone",
+     "t": 25.904
+    },
+    {
+     "w": "your",
+     "t": 26.466
+    },
+    {
+     "w": "own.",
+     "t": 26.803
+    }
+   ]
+  },
+  {
+   "id": "m33",
+   "num": "33",
+   "title": "the healer",
+   "c": [
+    "#ffb3c1",
+    "#e9786a"
+   ],
+   "line": "People heal because you stay\u2026<br><i>but who stays for you?</i>",
+   "text": "Thirty-three. People heal because you stay\u2026 but who stays for you?",
+   "start": 27.472,
+   "end": 31.795,
+   "words": [
+    {
+     "w": "Thirty-three.",
+     "t": 27.472
+    },
+    {
+     "w": "People",
+     "t": 28.337
+    },
+    {
+     "w": "heal",
+     "t": 28.769
+    },
+    {
+     "w": "because",
+     "t": 29.093
+    },
+    {
+     "w": "you",
+     "t": 29.58
+    },
+    {
+     "w": "stay\u2026",
+     "t": 29.85
+    },
+    {
+     "w": "but",
+     "t": 30.174
+    },
+    {
+     "w": "who",
+     "t": 30.444
+    },
+    {
+     "w": "stays",
+     "t": 30.715
+    },
+    {
+     "w": "for",
+     "t": 31.093
+    },
+    {
+     "w": "you?",
+     "t": 31.363
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "num": "?",
+   "title": "your number",
+   "text": "Comment your number, and follow. Now\u2026",
+   "start": 32.015,
+   "end": 34.631,
+   "words": [
+    {
+     "w": "Comment",
+     "t": 32.015
+    },
+    {
+     "w": "your",
+     "t": 32.516
+    },
+    {
+     "w": "number,",
+     "t": 32.85
+    },
+    {
+     "w": "and",
+     "t": 33.462
+    },
+    {
+     "w": "follow.",
+     "t": 33.741
+    },
+    {
+     "w": "Now\u2026",
+     "t": 34.353
+    }
+   ]
+  }
+ ],
+ "hook": "11 \u00b7 22 \u00b7 33",
+ "keys": [],
+ "style": "mystic",
+ "format": "howto",
+ "kicker": "DON'T SCROLL \u2014 DO THE MATH",
+ "ending": "loop",
+ "palette": "royal"
+}

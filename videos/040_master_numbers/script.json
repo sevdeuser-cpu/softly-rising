@@ -1,0 +1,86 @@
+{
+ "title": "Do You Carry a Master Number? 11, 22, 33",
+ "format": "howto",
+ "style": "mystic",
+ "ending": "loop",
+ "palette": "royal",
+ "voice": "af_nicole:0.7,af_heart:0.3",
+ "speed": 1.1,
+ "hook": "11 · 22 · 33",
+ "kicker": "DON'T SCROLL — DO THE MATH",
+ "keys": [],
+ "segments": [
+  {
+   "id": "hook",
+   "text": "Grab your birth date. Don't scroll. Some of you carry a number no one told you about."
+  },
+  {
+   "id": "step1",
+   "title": "STEP 1",
+   "rows": [
+    [
+     "MONTH",
+     "03",
+     "3"
+    ],
+    [
+     "DAY",
+     "06",
+     "6"
+    ],
+    [
+     "YEAR",
+     "1991",
+     "1+9+9+1 = 20 → 2"
+    ]
+   ],
+   "text": "Step one. Reduce your month, day and year, each on its own."
+  },
+  {
+   "id": "step2",
+   "title": "STEP 2",
+   "sum": "3 + 6 + 2",
+   "result": "11",
+   "text": "Step two. Add them. Land on eleven, twenty-two or thirty-three? Stop right there."
+  },
+  {
+   "id": "m11",
+   "num": "11",
+   "title": "the feeler",
+   "c": [
+    "#b9c6ff",
+    "#8a5ac8"
+   ],
+   "line": "You feel the room before anyone speaks…<br><i>but forget to feel yourself.</i>",
+   "text": "Eleven. You feel the room before anyone speaks… but forget to feel yourself."
+  },
+  {
+   "id": "m22",
+   "num": "22",
+   "title": "the builder",
+   "c": [
+    "#f6d49a",
+    "#e9786a"
+   ],
+   "line": "You build other people's dreams…<br><i>and postpone your own.</i>",
+   "text": "Twenty-two. You build other people's dreams… and postpone your own."
+  },
+  {
+   "id": "m33",
+   "num": "33",
+   "title": "the healer",
+   "c": [
+    "#ffb3c1",
+    "#e9786a"
+   ],
+   "line": "People heal because you stay…<br><i>but who stays for you?</i>",
+   "text": "Thirty-three. People heal because you stay… but who stays for you?"
+  },
+  {
+   "id": "cta",
+   "num": "?",
+   "title": "your number",
+   "text": "Comment your number, and follow. Now…"
+  }
+ ]
+}

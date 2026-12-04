@@ -572,5 +572,35 @@
   "title": "Why Orion and Scorpius Never Share the Sky",
   "date": "2026-12-03",
   "source": "cloud"
+ },
+ {
+  "id": "039_coming_home",
+  "pillar": 3,
+  "format": "editorial",
+  "structure": "S12 timeline",
+  "opening": "question",
+  "technique": "editorial",
+  "style": "healing",
+  "palette": "dusk",
+  "version": "v2",
+  "title": "Felt Like a Guest in Your Own Life? 3 Dates Bring You Home",
+  "date": "2026-12-04",
+  "plan": "december-3signs-7",
+  "source": "cloud"
+ },
+ {
+  "id": "040_master_numbers",
+  "pillar": 2,
+  "format": "howto",
+  "structure": "S8 howto",
+  "opening": "challenge",
+  "technique": "watercolour",
+  "style": "mystic",
+  "palette": "royal",
+  "version": "v2",
+  "title": "Do You Carry a Master Number? Check Your Birth Date",
+  "date": "2026-12-04",
+  "series": "master numbers part 2 (032)",
+  "source": "cloud"
  }
 ]

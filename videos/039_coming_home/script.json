@@ -1,0 +1,59 @@
+{
+ "title": "Three Dates That Bring You Home",
+ "format": "editorial",
+ "style": "healing",
+ "ending": "loop",
+ "palette": "dusk",
+ "voice": "af_nicole:0.7,af_heart:0.3",
+ "speed": 1.1,
+ "hook": [
+  "COMING",
+  "HOME"
+ ],
+ "kicker": "Felt like a guest in your own life?",
+ "keys": [],
+ "segments": [
+  {
+   "id": "hook",
+   "text": "Felt like a guest in your own life lately? Three dates bring you home."
+  },
+  {
+   "id": "leo",
+   "sign": "leo",
+   "day": 4,
+   "title": "LEO",
+   "planet": "VENUS · 4TH HOUSE",
+   "line": "You hold everyone… <b>now someone holds you.</b>",
+   "text": "Leo. December fourth. Venus enters your home zone. You hold everyone… now someone holds you."
+  },
+  {
+   "id": "virgo",
+   "sign": "virgo",
+   "day": 9,
+   "title": "VIRGO",
+   "planet": "NEW MOON · 4TH HOUSE",
+   "line": "You fix every room… <b>let one fix you.</b>",
+   "text": "Virgo. The ninth. A new moon at your roots. You fix every room… let one fix you."
+  },
+  {
+   "id": "aries",
+   "sign": "aries",
+   "day": 24,
+   "title": "ARIES",
+   "planet": "COLD MOON · 4TH HOUSE",
+   "line": "The door you <i>closed in anger</i>… <b>opens softly.</b>",
+   "text": "Aries. Christmas Eve. The Cold Moon lights your home. The door you closed in anger… opens softly."
+  },
+  {
+   "id": "twist",
+   "big": "NOT A PLACE.",
+   "line": "It's who you <b>stop pretending</b> with.",
+   "text": "But no one tells you this. Home isn't a place. It's who you stop pretending with."
+  },
+  {
+   "id": "cta",
+   "big": "SEND IT HOME",
+   "text": "Send this to yours, and follow. Tell me…"
+  }
+ ]
+}

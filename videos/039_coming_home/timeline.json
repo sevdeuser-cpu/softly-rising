@@ -1,0 +1,429 @@
+{
+ "duration": 35.106,
+ "segments": [
+  {
+   "id": "hook",
+   "text": "Felt like a guest in your own life lately? Three dates bring you home.",
+   "start": 0.12,
+   "end": 4.44,
+   "words": [
+    {
+     "w": "Felt",
+     "t": 0.12
+    },
+    {
+     "w": "like",
+     "t": 0.411
+    },
+    {
+     "w": "a",
+     "t": 0.702
+    },
+    {
+     "w": "guest",
+     "t": 0.848
+    },
+    {
+     "w": "in",
+     "t": 1.188
+    },
+    {
+     "w": "your",
+     "t": 1.382
+    },
+    {
+     "w": "own",
+     "t": 1.673
+    },
+    {
+     "w": "life",
+     "t": 1.916
+    },
+    {
+     "w": "lately?",
+     "t": 2.207
+    },
+    {
+     "w": "Three",
+     "t": 2.741
+    },
+    {
+     "w": "dates",
+     "t": 3.081
+    },
+    {
+     "w": "bring",
+     "t": 3.421
+    },
+    {
+     "w": "you",
+     "t": 3.76
+    },
+    {
+     "w": "home.",
+     "t": 4.003
+    }
+   ]
+  },
+  {
+   "id": "leo",
+   "sign": "leo",
+   "day": 4,
+   "title": "LEO",
+   "planet": "VENUS \u00b7 4TH HOUSE",
+   "line": "You hold everyone\u2026 <b>now someone holds you.</b>",
+   "text": "Leo. December fourth. Venus enters your home zone. You hold everyone\u2026 now someone holds you.",
+   "start": 4.66,
+   "end": 11.638,
+   "words": [
+    {
+     "w": "Leo.",
+     "t": 4.66
+    },
+    {
+     "w": "December",
+     "t": 5.145
+    },
+    {
+     "w": "fourth.",
+     "t": 5.752
+    },
+    {
+     "w": "Venus",
+     "t": 6.42
+    },
+    {
+     "w": "enters",
+     "t": 6.844
+    },
+    {
+     "w": "your",
+     "t": 7.33
+    },
+    {
+     "w": "home",
+     "t": 7.694
+    },
+    {
+     "w": "zone.",
+     "t": 8.058
+    },
+    {
+     "w": "You",
+     "t": 8.604
+    },
+    {
+     "w": "hold",
+     "t": 8.907
+    },
+    {
+     "w": "everyone\u2026",
+     "t": 9.271
+    },
+    {
+     "w": "now",
+     "t": 9.878
+    },
+    {
+     "w": "someone",
+     "t": 10.182
+    },
+    {
+     "w": "holds",
+     "t": 10.728
+    },
+    {
+     "w": "you.",
+     "t": 11.152
+    }
+   ]
+  },
+  {
+   "id": "virgo",
+   "sign": "virgo",
+   "day": 9,
+   "title": "VIRGO",
+   "planet": "NEW MOON \u00b7 4TH HOUSE",
+   "line": "You fix every room\u2026 <b>let one fix you.</b>",
+   "text": "Virgo. The ninth. A new moon at your roots. You fix every room\u2026 let one fix you.",
+   "start": 11.858,
+   "end": 17.785,
+   "words": [
+    {
+     "w": "Virgo.",
+     "t": 11.858
+    },
+    {
+     "w": "The",
+     "t": 12.422
+    },
+    {
+     "w": "ninth.",
+     "t": 12.705
+    },
+    {
+     "w": "A",
+     "t": 13.269
+    },
+    {
+     "w": "new",
+     "t": 13.439
+    },
+    {
+     "w": "moon",
+     "t": 13.721
+    },
+    {
+     "w": "at",
+     "t": 14.06
+    },
+    {
+     "w": "your",
+     "t": 14.285
+    },
+    {
+     "w": "roots.",
+     "t": 14.624
+    },
+    {
+     "w": "You",
+     "t": 15.189
+    },
+    {
+     "w": "fix",
+     "t": 15.471
+    },
+    {
+     "w": "every",
+     "t": 15.753
+    },
+    {
+     "w": "room\u2026",
+     "t": 16.148
+    },
+    {
+     "w": "let",
+     "t": 16.487
+    },
+    {
+     "w": "one",
+     "t": 16.769
+    },
+    {
+     "w": "fix",
+     "t": 17.052
+    },
+    {
+     "w": "you.",
+     "t": 17.334
+    }
+   ]
+  },
+  {
+   "id": "aries",
+   "sign": "aries",
+   "day": 24,
+   "title": "ARIES",
+   "planet": "COLD MOON \u00b7 4TH HOUSE",
+   "line": "The door you <i>closed in anger</i>\u2026 <b>opens softly.</b>",
+   "text": "Aries. Christmas Eve. The Cold Moon lights your home. The door you closed in anger\u2026 opens softly.",
+   "start": 18.005,
+   "end": 25.635,
+   "words": [
+    {
+     "w": "Aries.",
+     "t": 18.005
+    },
+    {
+     "w": "Christmas",
+     "t": 18.631
+    },
+    {
+     "w": "Eve.",
+     "t": 19.319
+    },
+    {
+     "w": "The",
+     "t": 19.819
+    },
+    {
+     "w": "Cold",
+     "t": 20.132
+    },
+    {
+     "w": "Moon",
+     "t": 20.507
+    },
+    {
+     "w": "lights",
+     "t": 20.882
+    },
+    {
+     "w": "your",
+     "t": 21.382
+    },
+    {
+     "w": "home.",
+     "t": 21.758
+    },
+    {
+     "w": "The",
+     "t": 22.32
+    },
+    {
+     "w": "door",
+     "t": 22.633
+    },
+    {
+     "w": "you",
+     "t": 23.008
+    },
+    {
+     "w": "closed",
+     "t": 23.321
+    },
+    {
+     "w": "in",
+     "t": 23.821
+    },
+    {
+     "w": "anger\u2026",
+     "t": 24.071
+    },
+    {
+     "w": "opens",
+     "t": 24.509
+    },
+    {
+     "w": "softly.",
+     "t": 24.947
+    }
+   ]
+  },
+  {
+   "id": "twist",
+   "big": "NOT A PLACE.",
+   "line": "It's who you <b>stop pretending</b> with.",
+   "text": "But no one tells you this. Home isn't a place. It's who you stop pretending with.",
+   "start": 25.855,
+   "end": 31.587,
+   "words": [
+    {
+     "w": "But",
+     "t": 25.855
+    },
+    {
+     "w": "no",
+     "t": 26.13
+    },
+    {
+     "w": "one",
+     "t": 26.351
+    },
+    {
+     "w": "tells",
+     "t": 26.626
+    },
+    {
+     "w": "you",
+     "t": 27.012
+    },
+    {
+     "w": "this.",
+     "t": 27.288
+    },
+    {
+     "w": "Home",
+     "t": 27.784
+    },
+    {
+     "w": "isn't",
+     "t": 28.115
+    },
+    {
+     "w": "a",
+     "t": 28.5
+    },
+    {
+     "w": "place.",
+     "t": 28.666
+    },
+    {
+     "w": "It's",
+     "t": 29.217
+    },
+    {
+     "w": "who",
+     "t": 29.548
+    },
+    {
+     "w": "you",
+     "t": 29.823
+    },
+    {
+     "w": "stop",
+     "t": 30.099
+    },
+    {
+     "w": "pretending",
+     "t": 30.43
+    },
+    {
+     "w": "with.",
+     "t": 31.091
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "big": "SEND IT HOME",
+   "text": "Send this to yours, and follow. Tell me\u2026",
+   "start": 31.807,
+   "end": 34.536,
+   "words": [
+    {
+     "w": "Send",
+     "t": 31.807
+    },
+    {
+     "w": "this",
+     "t": 32.122
+    },
+    {
+     "w": "to",
+     "t": 32.437
+    },
+    {
+     "w": "yours,",
+     "t": 32.647
+    },
+    {
+     "w": "and",
+     "t": 33.172
+    },
+    {
+     "w": "follow.",
+     "t": 33.434
+    },
+    {
+     "w": "Tell",
+     "t": 34.011
+    },
+    {
+     "w": "me\u2026",
+     "t": 34.326
+    }
+   ]
+  }
+ ],
+ "hook": [
+  "COMING",
+  "HOME"
+ ],
+ "keys": [],
+ "style": "healing",
+ "format": "editorial",
+ "kicker": "Felt like a guest in your own life?",
+ "ending": "loop",
+ "palette": "dusk"
+}
