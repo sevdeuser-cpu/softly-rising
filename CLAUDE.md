@@ -177,6 +177,10 @@ yerine bu model geçerlidir; §4b'nin SES profilleri ve yumuşak geçişleri kul
   `video.mp4 + kapak.png + baslik_aciklama.txt` ile kopyalanır. Bulutta üretilen mp4'ler PC'ye gelmez: bulut her videonun
   sıkıştırılmış mp4'ünü sohbette teslim eder, PC oturumu eksikleri kaynak dosyalardan render edip arşive koyar.
   Kullanıcının kendi sildiği dosyalara (Çöp Kutusu) dokunma, geri yükleme.
+- **5 Ara kararı (kullanıcı: "direkt insin"):** bulut videoları PC arşivine DOĞRUDAN gitsin. Yol: kullanıcı Claude masaüstü
+  uygulamasında Settings → Claude Code → Remote Control'e arşiv klasörünü ekler. Bulut her günlük görevde `list_computer_folders`
+  çağırır; klasör görünür ve çevrimiçiyse `request_computer_folder` ile bağlanıp o günün (ve eksik kalan 037+) videolarını
+  `Bulut Shorts\<id>\` içine `video.mp4 + kapak.png + baslik_aciklama.txt` olarak kopyalar. Görünmüyorsa sohbette teslim eder ve hatırlatır.
 - Uzun videolar (PC): L01 "2027 every sign", L02 "2027 love shift" (`videos/L0x_*`, `sound/build_voice_long.py`, `design_long.py`).
 
 ## 6. GÜNLÜK GÖREV (her gün 2 Shorts — zamanlanmış görev bu bölümü uygular)
