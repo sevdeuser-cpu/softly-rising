@@ -184,6 +184,11 @@ yerine bu model geçerlidir; §4b'nin SES profilleri ve yumuşak geçişleri kul
   Sonuç (5 Ara): klasörler bulutta "not_available" çıktı (Windows uygulaması buluta klasör açmıyor). Kullanıcı: "setup klasöründen
   konuşacağım, oraya indiriyor" → kullanıcı artık PC oturumunu kullanıyor. PC oturumu: 037–042 bulut videolarını kaynak dosyalardan
   render edip arşive koymalı (bulutta üretildi, mp4'ler PC'de yok).
+- **PC günlük arşiv görevi (5 Ara, kullanıcı onayı):** masaüstü uygulamasında zamanlanmış görev `softly-rising-daily-archive`
+  her gün 13:00'te `./daily_archive.sh` çalıştırır: `git pull` → `published.json`'daki bulut videolarından `out/archived_ids.txt`'de
+  olmayanları format motoruyla render eder → arşive `Bulut Shorts\<id>\` koyar → id'yi deftere yazar (kullanıcının sildikleri
+  tekrar üretilmez). Bulut: kapak + metadata'yı videoyla aynı sabah commit et ki 13:00'te hazır olsun; storybook videolarında
+  `script.json`'a `"scenes": "scenes_<slug>.js"` yaz (PC hangi kütüphaneyle render edeceğini oradan bilir).
 - Uzun videolar (PC): L01 "2027 every sign", L02 "2027 love shift" (`videos/L0x_*`, `sound/build_voice_long.py`, `design_long.py`).
 
 ## 6. GÜNLÜK GÖREV (her gün 2 Shorts — zamanlanmış görev bu bölümü uygular)
