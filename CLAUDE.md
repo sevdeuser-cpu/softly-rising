@@ -181,6 +181,9 @@ yerine bu model geçerlidir; §4b'nin SES profilleri ve yumuşak geçişleri kul
   uygulamasında Settings → Claude Code → Remote Control'e arşiv klasörünü ekler. Bulut her günlük görevde `list_computer_folders`
   çağırır; klasör görünür ve çevrimiçiyse `request_computer_folder` ile bağlanıp o günün (ve eksik kalan 037+) videolarını
   `Bulut Shorts\<id>\` içine `video.mp4 + kapak.png + baslik_aciklama.txt` olarak kopyalar. Görünmüyorsa sohbette teslim eder ve hatırlatır.
+  Sonuç (5 Ara): klasörler bulutta "not_available" çıktı (Windows uygulaması buluta klasör açmıyor). Kullanıcı: "setup klasöründen
+  konuşacağım, oraya indiriyor" → kullanıcı artık PC oturumunu kullanıyor. PC oturumu: 037–042 bulut videolarını kaynak dosyalardan
+  render edip arşive koymalı (bulutta üretildi, mp4'ler PC'de yok).
 - Uzun videolar (PC): L01 "2027 every sign", L02 "2027 love shift" (`videos/L0x_*`, `sound/build_voice_long.py`, `design_long.py`).
 
 ## 6. GÜNLÜK GÖREV (her gün 2 Shorts — zamanlanmış görev bu bölümü uygular)
