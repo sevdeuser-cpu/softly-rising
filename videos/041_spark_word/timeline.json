@@ -1,0 +1,429 @@
+{
+ "duration": 35.117,
+ "segments": [
+  {
+   "id": "hook",
+   "text": "Three signs are about to get something back. Watch the word appear.",
+   "start": 0.12,
+   "end": 4.618,
+   "words": [
+    {
+     "w": "Three",
+     "t": 0.12
+    },
+    {
+     "w": "signs",
+     "t": 0.495
+    },
+    {
+     "w": "are",
+     "t": 0.87
+    },
+    {
+     "w": "about",
+     "t": 1.137
+    },
+    {
+     "w": "to",
+     "t": 1.512
+    },
+    {
+     "w": "get",
+     "t": 1.727
+    },
+    {
+     "w": "something",
+     "t": 1.994
+    },
+    {
+     "w": "back.",
+     "t": 2.583
+    },
+    {
+     "w": "Watch",
+     "t": 3.065
+    },
+    {
+     "w": "the",
+     "t": 3.44
+    },
+    {
+     "w": "word",
+     "t": 3.708
+    },
+    {
+     "w": "appear.",
+     "t": 4.029
+    }
+   ]
+  },
+  {
+   "id": "cancer",
+   "sign": "cancer",
+   "letter": 0,
+   "title": "CANCER",
+   "planet": "VENUS \u00b7 5TH HOUSE \u00b7 DEC 4",
+   "line": "You took care of everyone\u2026 <b>and forgot how to be silly.</b>",
+   "text": "Cancer. Venus lights your house of play. You took care of everyone\u2026 and forgot how to be silly.",
+   "start": 4.838,
+   "end": 11.594,
+   "words": [
+    {
+     "w": "Cancer.",
+     "t": 4.838
+    },
+    {
+     "w": "Venus",
+     "t": 5.463
+    },
+    {
+     "w": "lights",
+     "t": 5.86
+    },
+    {
+     "w": "your",
+     "t": 6.314
+    },
+    {
+     "w": "house",
+     "t": 6.655
+    },
+    {
+     "w": "of",
+     "t": 7.052
+    },
+    {
+     "w": "play.",
+     "t": 7.279
+    },
+    {
+     "w": "You",
+     "t": 7.79
+    },
+    {
+     "w": "took",
+     "t": 8.074
+    },
+    {
+     "w": "care",
+     "t": 8.415
+    },
+    {
+     "w": "of",
+     "t": 8.755
+    },
+    {
+     "w": "everyone\u2026",
+     "t": 8.982
+    },
+    {
+     "w": "and",
+     "t": 9.55
+    },
+    {
+     "w": "forgot",
+     "t": 9.834
+    },
+    {
+     "w": "how",
+     "t": 10.288
+    },
+    {
+     "w": "to",
+     "t": 10.572
+    },
+    {
+     "w": "be",
+     "t": 10.799
+    },
+    {
+     "w": "silly.",
+     "t": 11.026
+    }
+   ]
+  },
+  {
+   "id": "leo",
+   "sign": "leo",
+   "letter": 1,
+   "title": "LEO",
+   "planet": "NEW MOON \u00b7 5TH HOUSE \u00b7 DEC 9",
+   "line": "You kept shining for others\u2026 <b>now shine for no reason.</b>",
+   "text": "Leo. The new moon lands in your house of play. You kept shining for others\u2026 now shine for no reason.",
+   "start": 11.814,
+   "end": 19.128,
+   "words": [
+    {
+     "w": "Leo.",
+     "t": 11.814
+    },
+    {
+     "w": "The",
+     "t": 12.278
+    },
+    {
+     "w": "new",
+     "t": 12.568
+    },
+    {
+     "w": "moon",
+     "t": 12.859
+    },
+    {
+     "w": "lands",
+     "t": 13.207
+    },
+    {
+     "w": "in",
+     "t": 13.613
+    },
+    {
+     "w": "your",
+     "t": 13.845
+    },
+    {
+     "w": "house",
+     "t": 14.194
+    },
+    {
+     "w": "of",
+     "t": 14.6
+    },
+    {
+     "w": "play.",
+     "t": 14.832
+    },
+    {
+     "w": "You",
+     "t": 15.355
+    },
+    {
+     "w": "kept",
+     "t": 15.645
+    },
+    {
+     "w": "shining",
+     "t": 15.993
+    },
+    {
+     "w": "for",
+     "t": 16.516
+    },
+    {
+     "w": "others\u2026",
+     "t": 16.806
+    },
+    {
+     "w": "now",
+     "t": 17.271
+    },
+    {
+     "w": "shine",
+     "t": 17.561
+    },
+    {
+     "w": "for",
+     "t": 17.967
+    },
+    {
+     "w": "no",
+     "t": 18.257
+    },
+    {
+     "w": "reason.",
+     "t": 18.49
+    }
+   ]
+  },
+  {
+   "id": "virgo",
+   "sign": "virgo",
+   "letter": 2,
+   "title": "VIRGO",
+   "planet": "SUN \u00b7 5TH HOUSE \u00b7 DEC 21",
+   "line": "You earned rest a hundred times\u2026 <b>now enjoy it.</b>",
+   "text": "Virgo. The solstice Sun moves into your house of play. You earned rest a hundred times\u2026 now enjoy it.",
+   "start": 19.348,
+   "end": 26.93,
+   "words": [
+    {
+     "w": "Virgo.",
+     "t": 19.348
+    },
+    {
+     "w": "The",
+     "t": 19.95
+    },
+    {
+     "w": "solstice",
+     "t": 20.251
+    },
+    {
+     "w": "Sun",
+     "t": 20.853
+    },
+    {
+     "w": "moves",
+     "t": 21.153
+    },
+    {
+     "w": "into",
+     "t": 21.575
+    },
+    {
+     "w": "your",
+     "t": 21.936
+    },
+    {
+     "w": "house",
+     "t": 22.297
+    },
+    {
+     "w": "of",
+     "t": 22.718
+    },
+    {
+     "w": "play.",
+     "t": 22.959
+    },
+    {
+     "w": "You",
+     "t": 23.5
+    },
+    {
+     "w": "earned",
+     "t": 23.801
+    },
+    {
+     "w": "rest",
+     "t": 24.282
+    },
+    {
+     "w": "a",
+     "t": 24.644
+    },
+    {
+     "w": "hundred",
+     "t": 24.824
+    },
+    {
+     "w": "times\u2026",
+     "t": 25.366
+    },
+    {
+     "w": "now",
+     "t": 25.787
+    },
+    {
+     "w": "enjoy",
+     "t": 26.088
+    },
+    {
+     "w": "it.",
+     "t": 26.509
+    }
+   ]
+  },
+  {
+   "id": "reveal",
+   "title": "JOY",
+   "line": "The thing you <i>quietly stopped allowing</i> yourself.",
+   "text": "J. O. Y. The thing you quietly stopped allowing yourself.",
+   "start": 27.15,
+   "end": 31.457,
+   "words": [
+    {
+     "w": "J.",
+     "t": 27.15
+    },
+    {
+     "w": "O.",
+     "t": 27.49
+    },
+    {
+     "w": "Y.",
+     "t": 27.83
+    },
+    {
+     "w": "The",
+     "t": 28.17
+    },
+    {
+     "w": "thing",
+     "t": 28.454
+    },
+    {
+     "w": "you",
+     "t": 28.85
+    },
+    {
+     "w": "quietly",
+     "t": 29.134
+    },
+    {
+     "w": "stopped",
+     "t": 29.644
+    },
+    {
+     "w": "allowing",
+     "t": 30.154
+    },
+    {
+     "w": "yourself.",
+     "t": 30.721
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "text": "Comment your letter, follow, and watch it again.",
+   "start": 31.677,
+   "end": 34.547,
+   "words": [
+    {
+     "w": "Comment",
+     "t": 31.677
+    },
+    {
+     "w": "your",
+     "t": 32.087
+    },
+    {
+     "w": "letter,",
+     "t": 32.361
+    },
+    {
+     "w": "follow,",
+     "t": 32.862
+    },
+    {
+     "w": "and",
+     "t": 33.363
+    },
+    {
+     "w": "watch",
+     "t": 33.591
+    },
+    {
+     "w": "it",
+     "t": 33.91
+    },
+    {
+     "w": "again.",
+     "t": 34.092
+    }
+   ]
+  }
+ ],
+ "hook": [
+  "3 SIGNS",
+  "1 HIDDEN",
+  "WORD"
+ ],
+ "keys": [],
+ "style": "cosmic",
+ "format": "secret",
+ "ending": "loop",
+ "palette": "dusk",
+ "word": "JOY"
+}

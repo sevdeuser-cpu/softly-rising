@@ -111,9 +111,11 @@ Kaynak: kullanıcının astroloji referansları (astrohanetr: 7 gün, doğduğun
 | neonchat | `engine/format_neonchat.html` | beat | §4c mor neon tekniği; TEK kesintisiz grup sohbeti (S13); `group, clock, hook(HTML), kicker`; segment `msgs` ("> metin" = segmentin burcu, "Ad: metin" = gelen; "The Sky" altın) |
 | editorial | `engine/format_editorial.html` | healing (PROFILES) + mühür | §4c editoryal tekniği; S12 timeline: dev Bebas tarih, Mono ay ızgarası, mercan daire + HOME damgası, 3 tarihli yol çizgisi; `hook:[2 satır]`, `kicker`; segment `sign, day, title, planet, line` (<b> altın, <i> mercan) ya da `big` (twist/cta) |
 | howto | `engine/format_howto.html` | mystic (howto dalı) | §4c suluboya tekniği; S8 hesapla: akan boya lekeleri, DM Serif rakamlar; segment `rows [[etiket,değer,sonuç]]` / `sum,result` / `num,title,c[2 renk],line` (<i> mercan) |
+| secret | `engine/format_secret.html` | cosmic (PROFILES) | §4c altın nokta baskı; S14: noktalar arasında gizli kelime, her segment (`letter`: i) bir harfi altınla basar; `word`, `hook:[3 satır]`; segment `sign, letter, title, planet, line`, `reveal`, `cta` |
+| duel | `engine/format_duel.html` | ember (PROFILES) | §4c art deco; S11: iki burç kartı + VS madalyonu, konuşulan taraf parlar; `left, right, hook`; segment `round, title, l, r` (<i> mercan) |
 | atlas | `engine/format_atlas.html` | ink | §4c altın gravür tekniği; antik atlas levhası, tek hikâye (S5); segment `scene: sky|hunter|scorpion|fight|place|horizon`, `title`; yeni sahneler `SC` nesnesine eklenir |
 Not: `sound/design.py` artık format motorlarında da §4b PROFILES stillerini kabul eder (`"style":"healing"` vb.).
-Yapılacak motorlar (S6/S7/S11 için): quiz/illüzyon, durdur-oku spinner, düello.
+Yapılacak motorlar (S6/S7 için): quiz/illüzyon, durdur-oku spinner.
 
 ## 4b. Storybook stil sistemi (`look.style`, 1 Ara 2026 — her stil kendi renk + parçacık + yumuşak geçiş + ses dünyası)
 `script.json`: `"look": {"style": "<ad>"}` (ses de buna göre: `sound/design.py` PROFILES + `sound/instruments.py`).
@@ -200,7 +202,7 @@ yerine bu model geçerlidir; §4b'nin SES profilleri ve yumuşak geçişleri kul
 ## 7. Konu havuzu (backlog) — kullanılanlar §9'da
 - Ayak 1: what each sign needs after a breakup · what each sign's silence means · the one thing each sign can't resist ·
   what each sign needs to hear today · how each sign protects the people they love · the moment each sign falls in love ·
-  what each sign is secretly afraid of losing · what each sign texts after a fight · how each sign replies to "we need to talk"
+  what each sign is secretly afraid of losing · what each sign texts after a fight · ~~how each sign replies to "we need to talk"~~ (042, Akrep vs İkizler düello; başka ikililerle seri olabilir)
   (S1 liste yerine POV/düello/mektup/durdur-oku planlarıyla anlat).
 - Ayak 2: ~~master numbers 11/22/33~~ (040, 032'nin sözü tutuldu) · born at night vs morning · birth-year last digit & Chinese element ·
   the tarot card your birth number points to.
@@ -219,7 +221,7 @@ yerine bu model geçerlidir; §4b'nin SES profilleri ve yumuşak geçişleri kul
 | 5 | 11 Ara | 3 Signs Finally Getting Closure 🕊 | Koç (Satürn direkt kendi burcu), Aslan (Soğuk Ay 12.), Kova (Soğuk Ay 6.) | YAPILDI 036 paper × kesik kağıt × S9 mektup (PC, ilk hibrit) |
 | 6 | 13 Ara | 3 Signs Getting the Message They Waited For 💌 (3. ev = mesajlar, yakın çevre; eski "friendships/11. ev" yanlıştı) | Başak (Venüs 3.), Terazi (Yeni Ay 3.), Akrep (Güneş 3., 21 Ara sonrası) | YAPILDI 037 neonchat × neon × S13 (bulut) |
 | 7 | 15 Ara | 3 Signs Coming Home 🏡 | Aslan (Venüs 4.), Başak (Yeni Ay 4.), Koç (Soğuk Ay 4.) | YAPILDI 039 editorial × editoryal × S12 timeline (bulut) |
-| 8 | 17 Ara | 3 Signs Getting Their Spark Back ✨ (5. ev = keyif, yaratıcılık, flört; eski "adventure/9. ev" yanlıştı) | Yengeç (Venüs 5.), Aslan (Yeni Ay 5.), Başak (Güneş 5., 21 Ara sonrası) | öneri S12 timeline |
+| 8 | 17 Ara | 3 Signs Getting Their Spark Back ✨ (5. ev = keyif, yaratıcılık, flört; eski "adventure/9. ev" yanlıştı) | Yengeç (Venüs 5.), Aslan (Yeni Ay 5.), Başak (Güneş 5., 21 Ara sonrası) | YAPILDI 041 secret × halftone × S14 gizli kelime "JOY" (bulut) |
 | 9 | 19 Ara | 3 Signs Who Need Rest Before the Solstice 🌙 | Yay (Venüs 12.), Oğlak (Yeni Ay 12.), Kova (Güneş 12.) | öneri S6 quiz |
 | 10 | 22 Ara | 3 Signs the Cold Moon Changes Most 🌕 | Yengeç (dolunay kendi burcu), Oğlak (7.), Terazi (10.) | öneri S5 story |
 > NOT (2 Ara): Tüm ev numaraları tam-burç hesabıyla yeniden doğrulandı (ev = (gezegen burcu − Güneş burcu) mod 12 + 1).
@@ -255,6 +257,9 @@ yerine bu model geçerlidir; §4b'nin SES profilleri ve yumuşak geçişleri kul
 - **3 Ara (bulut):** 037 "POV: one message" (neonchat × neon × S13, dusk) · 038 Orion & the Scorpion (atlas × gravür × S5, royal).
 - **4 Ara (bulut):** 039 "Coming Home" (§8 satır 7; editorial × editoryal × S12 timeline × soru açılışı, dusk, healing sesi) ·
   040 master numbers 11/22/33 (howto × suluboya × S8 howto × meydan okuma açılışı, royal, mystic) — 032'nin part 2 sözü kapandı.
+- **5 Ara (bulut):** 041 gizli kelime "JOY" (§8 satır 8; secret × altın nokta baskı × S14 × görsel gizem, dusk, cosmic) ·
+  042 Scorpio vs Gemini "we need to talk" (duel × art deco × S11 × cüretli iddia, royal, ember). PC arşivi: bulut PC'ye yazamıyor;
+  kullanıcıya Remote Control klasör paylaşımı (A) ya da mp4'leri repoya koyma (B) önerildi, cevap bekleniyor.
   Not: bulutta `npm install` Playwright'ı güncelleyince render motorları `/opt/pw-browsers/chromium` varsa onu kullanır (PC'yi etkilemez).
 
 ## 10. Bekleyenler

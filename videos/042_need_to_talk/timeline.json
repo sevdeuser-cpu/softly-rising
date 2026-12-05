@@ -1,0 +1,347 @@
+{
+ "duration": 33.799,
+ "segments": [
+  {
+   "id": "hook",
+   "text": "One of these signs handles \u201cwe need to talk\u201d better. It's not who you think.",
+   "start": 0.12,
+   "end": 5.271,
+   "words": [
+    {
+     "w": "One",
+     "t": 0.12
+    },
+    {
+     "w": "of",
+     "t": 0.394
+    },
+    {
+     "w": "these",
+     "t": 0.613
+    },
+    {
+     "w": "signs",
+     "t": 0.997
+    },
+    {
+     "w": "handles",
+     "t": 1.38
+    },
+    {
+     "w": "\u201cwe",
+     "t": 1.874
+    },
+    {
+     "w": "need",
+     "t": 2.093
+    },
+    {
+     "w": "to",
+     "t": 2.422
+    },
+    {
+     "w": "talk\u201d",
+     "t": 2.641
+    },
+    {
+     "w": "better.",
+     "t": 2.97
+    },
+    {
+     "w": "It's",
+     "t": 3.572
+    },
+    {
+     "w": "not",
+     "t": 3.901
+    },
+    {
+     "w": "who",
+     "t": 4.175
+    },
+    {
+     "w": "you",
+     "t": 4.449
+    },
+    {
+     "w": "think.",
+     "t": 4.723
+    }
+   ]
+  },
+  {
+   "id": "r1",
+   "round": "ROUND I",
+   "title": "THE REPLY",
+   "l": "\u201cokay.\u201d",
+   "r": "\u201cabout what?? call me?? wait \ud83d\ude05\u201d",
+   "text": "Scorpio replies with one word. Okay. Gemini sends ten texts before you finish typing.",
+   "start": 5.491,
+   "end": 12.718,
+   "words": [
+    {
+     "w": "Scorpio",
+     "t": 5.491
+    },
+    {
+     "w": "replies",
+     "t": 6.105
+    },
+    {
+     "w": "with",
+     "t": 6.718
+    },
+    {
+     "w": "one",
+     "t": 7.127
+    },
+    {
+     "w": "word.",
+     "t": 7.468
+    },
+    {
+     "w": "Okay.",
+     "t": 8.082
+    },
+    {
+     "w": "Gemini",
+     "t": 8.695
+    },
+    {
+     "w": "sends",
+     "t": 9.241
+    },
+    {
+     "w": "ten",
+     "t": 9.718
+    },
+    {
+     "w": "texts",
+     "t": 10.059
+    },
+    {
+     "w": "before",
+     "t": 10.536
+    },
+    {
+     "w": "you",
+     "t": 11.082
+    },
+    {
+     "w": "finish",
+     "t": 11.422
+    },
+    {
+     "w": "typing.",
+     "t": 11.968
+    }
+   ]
+  },
+  {
+   "id": "r2",
+   "round": "ROUND II",
+   "title": "INSIDE",
+   "l": "already rehearsing goodbye\u2026 <i>just in case</i>",
+   "r": "joking\u2026 <i>because silence feels like falling</i>",
+   "text": "Scorpio is already rehearsing goodbye\u2026 just in case. Gemini is joking\u2026 because silence feels like falling.",
+   "start": 12.938,
+   "end": 21.741,
+   "words": [
+    {
+     "w": "Scorpio",
+     "t": 12.938
+    },
+    {
+     "w": "is",
+     "t": 13.572
+    },
+    {
+     "w": "already",
+     "t": 13.853
+    },
+    {
+     "w": "rehearsing",
+     "t": 14.487
+    },
+    {
+     "w": "goodbye\u2026",
+     "t": 15.332
+    },
+    {
+     "w": "just",
+     "t": 15.966
+    },
+    {
+     "w": "in",
+     "t": 16.389
+    },
+    {
+     "w": "case.",
+     "t": 16.67
+    },
+    {
+     "w": "Gemini",
+     "t": 17.304
+    },
+    {
+     "w": "is",
+     "t": 17.868
+    },
+    {
+     "w": "joking\u2026",
+     "t": 18.149
+    },
+    {
+     "w": "because",
+     "t": 18.713
+    },
+    {
+     "w": "silence",
+     "t": 19.347
+    },
+    {
+     "w": "feels",
+     "t": 19.981
+    },
+    {
+     "w": "like",
+     "t": 20.474
+    },
+    {
+     "w": "falling.",
+     "t": 20.896
+    }
+   ]
+  },
+  {
+   "id": "r3",
+   "round": "ROUND III",
+   "title": "AT 3 AM",
+   "l": "rereads every message",
+   "r": "types \u201cI'm sorry\u201d\u2026 deletes it\u2026 types it again",
+   "text": "But at three a.m., Scorpio rereads every message. And Gemini types I'm sorry, deletes it, and types it again.",
+   "start": 21.961,
+   "end": 30.494,
+   "words": [
+    {
+     "w": "But",
+     "t": 21.961
+    },
+    {
+     "w": "at",
+     "t": 22.273
+    },
+    {
+     "w": "three",
+     "t": 22.522
+    },
+    {
+     "w": "a.m.,",
+     "t": 22.958
+    },
+    {
+     "w": "Scorpio",
+     "t": 23.394
+    },
+    {
+     "w": "rereads",
+     "t": 23.954
+    },
+    {
+     "w": "every",
+     "t": 24.515
+    },
+    {
+     "w": "message.",
+     "t": 24.951
+    },
+    {
+     "w": "And",
+     "t": 25.698
+    },
+    {
+     "w": "Gemini",
+     "t": 26.01
+    },
+    {
+     "w": "types",
+     "t": 26.508
+    },
+    {
+     "w": "I'm",
+     "t": 26.944
+    },
+    {
+     "w": "sorry,",
+     "t": 27.256
+    },
+    {
+     "w": "deletes",
+     "t": 27.878
+    },
+    {
+     "w": "it,",
+     "t": 28.439
+    },
+    {
+     "w": "and",
+     "t": 28.875
+    },
+    {
+     "w": "types",
+     "t": 29.186
+    },
+    {
+     "w": "it",
+     "t": 29.622
+    },
+    {
+     "w": "again.",
+     "t": 29.872
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "round": "YOUR CALL",
+   "title": "WHO WINS?",
+   "text": "Comment your winner, and follow. Because\u2026",
+   "start": 30.714,
+   "end": 33.229,
+   "words": [
+    {
+     "w": "Comment",
+     "t": 30.714
+    },
+    {
+     "w": "your",
+     "t": 31.158
+    },
+    {
+     "w": "winner,",
+     "t": 31.454
+    },
+    {
+     "w": "and",
+     "t": 31.996
+    },
+    {
+     "w": "follow.",
+     "t": 32.243
+    },
+    {
+     "w": "Because\u2026",
+     "t": 32.785
+    }
+   ]
+  }
+ ],
+ "hook": "\u201cwe need to talk.\u201d",
+ "keys": [],
+ "style": "ember",
+ "format": "duel",
+ "ending": "loop",
+ "palette": "royal",
+ "left": "scorpio",
+ "right": "gemini"
+}

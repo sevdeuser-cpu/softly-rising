@@ -1,0 +1,59 @@
+{
+ "title": "Three Signs, One Hidden Word",
+ "format": "secret",
+ "style": "cosmic",
+ "ending": "loop",
+ "palette": "dusk",
+ "voice": "af_nicole:0.7,af_heart:0.3",
+ "speed": 1.1,
+ "word": "JOY",
+ "hook": [
+  "3 SIGNS",
+  "1 HIDDEN",
+  "WORD"
+ ],
+ "keys": [],
+ "segments": [
+  {
+   "id": "hook",
+   "text": "Three signs are about to get something back. Watch the word appear."
+  },
+  {
+   "id": "cancer",
+   "sign": "cancer",
+   "letter": 0,
+   "title": "CANCER",
+   "planet": "VENUS · 5TH HOUSE · DEC 4",
+   "line": "You took care of everyone… <b>and forgot how to be silly.</b>",
+   "text": "Cancer. Venus lights your house of play. You took care of everyone… and forgot how to be silly."
+  },
+  {
+   "id": "leo",
+   "sign": "leo",
+   "letter": 1,
+   "title": "LEO",
+   "planet": "NEW MOON · 5TH HOUSE · DEC 9",
+   "line": "You kept shining for others… <b>now shine for no reason.</b>",
+   "text": "Leo. The new moon lands in your house of play. You kept shining for others… now shine for no reason."
+  },
+  {
+   "id": "virgo",
+   "sign": "virgo",
+   "letter": 2,
+   "title": "VIRGO",
+   "planet": "SUN · 5TH HOUSE · DEC 21",
+   "line": "You earned rest a hundred times… <b>now enjoy it.</b>",
+   "text": "Virgo. The solstice Sun moves into your house of play. You earned rest a hundred times… now enjoy it."
+  },
+  {
+   "id": "reveal",
+   "title": "JOY",
+   "line": "The thing you <i>quietly stopped allowing</i> yourself.",
+   "text": "J. O. Y. The thing you quietly stopped allowing yourself."
+  },
+  {
+   "id": "cta",
+   "text": "Comment your letter, follow, and watch it again."
+  }
+ ]
+}

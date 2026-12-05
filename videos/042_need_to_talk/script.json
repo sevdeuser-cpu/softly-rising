@@ -1,0 +1,24 @@
+{
+ "title": "Scorpio vs Gemini: \"We Need to Talk\"",
+ "format": "duel",
+ "style": "ember",
+ "ending": "loop",
+ "palette": "royal",
+ "voice": "af_nicole:0.7,af_heart:0.3",
+ "speed": 1.1,
+ "left": "scorpio",
+ "right": "gemini",
+ "hook": "“we need to talk.”",
+ "keys": [],
+ "segments": [
+  {"id": "hook", "text": "One of these signs handles “we need to talk” better. It's not who you think."},
+  {"id": "r1", "round": "ROUND I", "title": "THE REPLY", "l": "“okay.”", "r": "“about what?? call me?? wait 😅”",
+   "text": "Scorpio replies with one word. Okay. Gemini sends ten texts before you finish typing."},
+  {"id": "r2", "round": "ROUND II", "title": "INSIDE", "l": "already rehearsing goodbye… <i>just in case</i>", "r": "joking… <i>because silence feels like falling</i>",
+   "text": "Scorpio is already rehearsing goodbye… just in case. Gemini is joking… because silence feels like falling."},
+  {"id": "r3", "round": "ROUND III", "title": "AT 3 AM", "l": "rereads every message", "r": "types “I'm sorry”… deletes it… types it again",
+   "text": "But at three a.m., Scorpio rereads every message. And Gemini types I'm sorry, deletes it, and types it again."},
+  {"id": "cta", "round": "YOUR CALL", "title": "WHO WINS?",
+   "text": "Comment your winner, and follow. Because…"}
+ ]
+}
