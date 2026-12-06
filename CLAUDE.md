@@ -299,6 +299,12 @@ yerine bu model geçerlidir; §4b'nin SES profilleri ve yumuşak geçişleri kul
   24 Ara süper ay — ephem ile doğrulandı). Kural §4d eklendi.
 
 ## 10. Bekleyenler
+- **GÖRSEL KİMLİK KARARI BEKLİYOR (6 Ara):** kullanıcı "3D animation tarzında istiyorum" (Pixar/Disney tarzı sinematik 3D masal;
+  deep plum, midnight purple, dusty rose, champagne gold; kız: uzun altın sarısı saç, pembe kurdele, krem elbise; erkek: kısa koyu saç,
+  koyu mor kıyafet; her sahnede aynı tasarım; yavaş kamera, altın parçacıklar, aura halkaları; Shorts 9:16, uzun video 16:9).
+  Kodla çizilen denemeler (`engine/style_tests/painterly_1212*.html`, `cinematic_1212.html`) REDDEDİLDİ ("bu istediğim gibi değil asla").
+  Bu kalite yalnız yapay zekâ görsel/video üretimiyle olur → kullanıcıdan araç kararı bekleniyor (görsel API anahtarı / vidIQ kredisi /
+  kendi ürettiği görseller). Önce 045 kapak sahnesinin örneği gösterilecek, onaydan sonra kalıcı kural olur.
 - Google Cloud API anahtarı (TTS / YouTube Data API / Gemini) — gelmedi.
 - Kullanıcıdan YouTube Studio verisi: Shorts "Görüntülendi / Kaydırıldı" yüzdesi (v2'nin etkisini ölçmek için).
 - Verilen sözler: aura part 2 (030). (master numbers 040'ta yapıldı)
