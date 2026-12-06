@@ -5,9 +5,10 @@
 **Description:**
 On December 12th, Neptune (the planet of dreams) turns forward, and only hours later Jupiter (the planet of growth) turns back. 12 months, 12 signs, 12 on the clock: on 12.12 the circle closes twice, and the whole date adds up to 7, the number of turning inward.
 After that come shooting stars (Geminids, 13–14 Dec), the longest night (solstice, 21 Dec) and a supermoon (24 Dec). This year ends shining.
-Your small step: set two alarms, 00:12 and 12:12. When they ring, whisper: "I close this year."
+Repetition makes the mind listen. Your small step: set two alarms, 00:12 and 12:12. When they ring, say inside: "I close this year, completely. I turn the page my way."
+Send this to someone who deserves a beautiful ending to 2026.
 
-Comment 12 if you're in ✨
+Comment 12 if you'll do it ✨
 🔔 Follow The Softly Rising for your daily sky.
 Heal. Glow. Rise.
 For entertainment & reflection.

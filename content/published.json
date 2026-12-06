@@ -669,10 +669,13 @@
   "opening": "challenge",
   "technique": "flat vector storybook",
   "style": "rising",
-  "palette": "dusk",
+  "palette": "royal",
   "version": "v2",
   "date": "2026-12-06",
   "scenes": "scenes_1212.js",
-  "source_ref": "user reel (12.12 takvim), adapted"
+  "source_ref": "user reel (12.12 takvim), adapted",
+  "scenes_count": 22,
+  "duration": 90,
+  "note": "user: more scenes like the reference (22 unique places/shots), longer is fine, royal purple"
  }
 ]

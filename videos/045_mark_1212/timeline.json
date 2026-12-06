@@ -1,12 +1,12 @@
 {
- "duration": 45.152,
+ "duration": 89.738,
  "segments": [
   {
-   "id": "hook",
-   "set": "snowfield",
-   "text": "Mark December twelfth. Two planets turn around that day. Stay till the end.",
+   "id": "h1",
+   "set": "hill",
+   "text": "Mark December twelfth on your calendar.",
    "start": 0.12,
-   "end": 5.203,
+   "end": 2.513,
    "words": [
     {
      "w": "Mark",
@@ -14,476 +14,1098 @@
     },
     {
      "w": "December",
-     "t": 0.441
+     "t": 0.419
     },
     {
-     "w": "twelfth.",
-     "t": 0.976
-    },
-    {
-     "w": "Two",
-     "t": 1.618
-    },
-    {
-     "w": "planets",
-     "t": 1.886
-    },
-    {
-     "w": "turn",
-     "t": 2.367
-    },
-    {
-     "w": "around",
-     "t": 2.688
-    },
-    {
-     "w": "that",
-     "t": 3.116
-    },
-    {
-     "w": "day.",
-     "t": 3.437
-    },
-    {
-     "w": "Stay",
-     "t": 3.865
-    },
-    {
-     "w": "till",
-     "t": 4.187
-    },
-    {
-     "w": "the",
-     "t": 4.508
-    },
-    {
-     "w": "end.",
-     "t": 4.775
-    }
-   ]
-  },
-  {
-   "id": "twelve",
-   "set": "snowfield",
-   "title": "12 \u00b7 12",
-   "glyph": "\u2726",
-   "sub": "a full circle",
-   "text": "Twelve months, twelve signs, twelve on the clock. On twelve twelve, the circle closes twice.",
-   "start": 5.423,
-   "end": 12.516,
-   "words": [
-    {
-     "w": "Twelve",
-     "t": 5.423
-    },
-    {
-     "w": "months,",
-     "t": 5.904
-    },
-    {
-     "w": "twelve",
-     "t": 6.565
-    },
-    {
-     "w": "signs,",
-     "t": 7.046
-    },
-    {
-     "w": "twelve",
-     "t": 7.647
+     "w": "twelfth",
+     "t": 0.918
     },
     {
      "w": "on",
-     "t": 8.128
+     "t": 1.366
     },
     {
-     "w": "the",
-     "t": 8.368
+     "w": "your",
+     "t": 1.566
     },
     {
-     "w": "clock.",
-     "t": 8.669
-    },
-    {
-     "w": "On",
-     "t": 9.27
-    },
-    {
-     "w": "twelve",
-     "t": 9.51
-    },
-    {
-     "w": "twelve,",
-     "t": 9.991
-    },
-    {
-     "w": "the",
-     "t": 10.652
-    },
-    {
-     "w": "circle",
-     "t": 10.953
-    },
-    {
-     "w": "closes",
-     "t": 11.434
-    },
-    {
-     "w": "twice.",
-     "t": 11.914
+     "w": "calendar.",
+     "t": 1.865
     }
    ]
   },
   {
-   "id": "seven",
-   "set": "snowfield",
-   "title": "SEVEN",
-   "glyph": "\u2726",
-   "sub": "turn inward",
-   "text": "Add up the date, and it falls to seven. The number of turning inward.",
-   "start": 12.736,
-   "end": 17.572,
+   "id": "h2",
+   "set": "hill",
+   "text": "That day, two planets change direction in the same sky.",
+   "start": 2.733,
+   "end": 6.282,
    "words": [
     {
-     "w": "Add",
-     "t": 12.736
+     "w": "That",
+     "t": 2.733
     },
     {
-     "w": "up",
-     "t": 13.004
-    },
-    {
-     "w": "the",
-     "t": 13.219
-    },
-    {
-     "w": "date,",
-     "t": 13.488
-    },
-    {
-     "w": "and",
-     "t": 13.971
-    },
-    {
-     "w": "it",
-     "t": 14.24
-    },
-    {
-     "w": "falls",
-     "t": 14.455
-    },
-    {
-     "w": "to",
-     "t": 14.831
-    },
-    {
-     "w": "seven.",
-     "t": 15.046
-    },
-    {
-     "w": "The",
-     "t": 15.584
-    },
-    {
-     "w": "number",
-     "t": 15.852
-    },
-    {
-     "w": "of",
-     "t": 16.282
-    },
-    {
-     "w": "turning",
-     "t": 16.497
-    },
-    {
-     "w": "inward.",
-     "t": 16.981
-    }
-   ]
-  },
-  {
-   "id": "neptune",
-   "set": "space",
-   "title": "NEPTUNE",
-   "glyph": "\u2646",
-   "sub": "turns forward",
-   "text": "Neptune, planet of dreams, turns forward. The fog finally lifts.",
-   "start": 17.792,
-   "end": 22.75,
-   "words": [
-    {
-     "w": "Neptune,",
-     "t": 17.792
-    },
-    {
-     "w": "planet",
-     "t": 18.509
-    },
-    {
-     "w": "of",
-     "t": 18.987
-    },
-    {
-     "w": "dreams,",
-     "t": 19.226
-    },
-    {
-     "w": "turns",
-     "t": 19.883
-    },
-    {
-     "w": "forward.",
-     "t": 20.301
-    },
-    {
-     "w": "The",
-     "t": 21.018
-    },
-    {
-     "w": "fog",
-     "t": 21.316
-    },
-    {
-     "w": "finally",
-     "t": 21.615
-    },
-    {
-     "w": "lifts.",
-     "t": 22.153
-    }
-   ]
-  },
-  {
-   "id": "jupiter",
-   "set": "space",
-   "title": "JUPITER",
-   "glyph": "\u2643",
-   "sub": "turns back",
-   "text": "Hours later, Jupiter turns back. Now you grow inside.",
-   "start": 22.97,
-   "end": 27.296,
-   "words": [
-    {
-     "w": "Hours",
-     "t": 22.97
-    },
-    {
-     "w": "later,",
-     "t": 23.409
-    },
-    {
-     "w": "Jupiter",
-     "t": 24.036
-    },
-    {
-     "w": "turns",
-     "t": 24.6
-    },
-    {
-     "w": "back.",
-     "t": 25.039
-    },
-    {
-     "w": "Now",
-     "t": 25.603
-    },
-    {
-     "w": "you",
-     "t": 25.917
-    },
-    {
-     "w": "grow",
-     "t": 26.23
-    },
-    {
-     "w": "inside.",
-     "t": 26.606
-    }
-   ]
-  },
-  {
-   "id": "sky",
-   "set": "snowfield",
-   "title": "13 \u00b7 21 \u00b7 24",
-   "glyph": "\u2726",
-   "sub": "stars \u00b7 solstice \u00b7 supermoon",
-   "text": "Then shooting stars, the longest night, a supermoon. The year ends shining.",
-   "start": 27.516,
-   "end": 32.941,
-   "words": [
-    {
-     "w": "Then",
-     "t": 27.516
-    },
-    {
-     "w": "shooting",
-     "t": 27.855
-    },
-    {
-     "w": "stars,",
-     "t": 28.42
-    },
-    {
-     "w": "the",
-     "t": 28.985
-    },
-    {
-     "w": "longest",
-     "t": 29.268
-    },
-    {
-     "w": "night,",
-     "t": 29.777
-    },
-    {
-     "w": "a",
-     "t": 30.342
-    },
-    {
-     "w": "supermoon.",
-     "t": 30.511
-    },
-    {
-     "w": "The",
-     "t": 31.302
-    },
-    {
-     "w": "year",
-     "t": 31.585
-    },
-    {
-     "w": "ends",
-     "t": 31.924
-    },
-    {
-     "w": "shining.",
-     "t": 32.263
-    }
-   ]
-  },
-  {
-   "id": "ritual",
-   "set": "room",
-   "title": "00:12 \u00b7 12:12",
-   "glyph": "\u2726",
-   "sub": "two alarms",
-   "text": "Set two alarms. Twelve past midnight, and twelve twelve. When they ring, whisper: I close this year.",
-   "start": 33.161,
-   "end": 40.926,
-   "words": [
-    {
-     "w": "Set",
-     "t": 33.161
+     "w": "day,",
+     "t": 3.037
     },
     {
      "w": "two",
-     "t": 33.467
+     "t": 3.443
     },
     {
-     "w": "alarms.",
-     "t": 33.773
+     "w": "planets",
+     "t": 3.696
     },
     {
-     "w": "Twelve",
-     "t": 34.445
+     "w": "change",
+     "t": 4.152
     },
     {
-     "w": "past",
-     "t": 34.934
+     "w": "direction",
+     "t": 4.558
     },
     {
-     "w": "midnight,",
-     "t": 35.301
+     "w": "in",
+     "t": 5.116
     },
     {
-     "w": "and",
-     "t": 36.096
+     "w": "the",
+     "t": 5.319
     },
     {
-     "w": "twelve",
-     "t": 36.402
+     "w": "same",
+     "t": 5.572
     },
     {
-     "w": "twelve.",
-     "t": 36.891
+     "w": "sky.",
+     "t": 5.876
+    }
+   ]
+  },
+  {
+   "id": "h3",
+   "set": "hill",
+   "text": "And the days after it show this year won't end quietly.",
+   "start": 6.502,
+   "end": 10.254,
+   "words": [
+    {
+     "w": "And",
+     "t": 6.502
     },
     {
-     "w": "When",
-     "t": 37.563
+     "w": "the",
+     "t": 6.774
     },
     {
-     "w": "they",
-     "t": 37.93
+     "w": "days",
+     "t": 7.046
     },
     {
-     "w": "ring,",
-     "t": 38.297
+     "w": "after",
+     "t": 7.372
     },
     {
-     "w": "whisper:",
-     "t": 38.847
+     "w": "it",
+     "t": 7.753
     },
     {
-     "w": "I",
-     "t": 39.398
-    },
-    {
-     "w": "close",
-     "t": 39.581
+     "w": "show",
+     "t": 7.97
     },
     {
      "w": "this",
-     "t": 40.009
+     "t": 8.296
+    },
+    {
+     "w": "year",
+     "t": 8.623
+    },
+    {
+     "w": "won't",
+     "t": 8.949
+    },
+    {
+     "w": "end",
+     "t": 9.329
+    },
+    {
+     "w": "quietly.",
+     "t": 9.601
+    }
+   ]
+  },
+  {
+   "id": "h4",
+   "set": "dome",
+   "text": "Stay till the end. I'll tell you exactly what to do that day.",
+   "start": 10.474,
+   "end": 14.376,
+   "words": [
+    {
+     "w": "Stay",
+     "t": 10.474
+    },
+    {
+     "w": "till",
+     "t": 10.77
+    },
+    {
+     "w": "the",
+     "t": 11.066
+    },
+    {
+     "w": "end.",
+     "t": 11.313
+    },
+    {
+     "w": "I'll",
+     "t": 11.709
+    },
+    {
+     "w": "tell",
+     "t": 12.005
+    },
+    {
+     "w": "you",
+     "t": 12.301
+    },
+    {
+     "w": "exactly",
+     "t": 12.548
+    },
+    {
+     "w": "what",
+     "t": 12.993
+    },
+    {
+     "w": "to",
+     "t": 13.289
+    },
+    {
+     "w": "do",
+     "t": 13.487
+    },
+    {
+     "w": "that",
+     "t": 13.684
+    },
+    {
+     "w": "day.",
+     "t": 13.981
+    }
+   ]
+  },
+  {
+   "id": "t1",
+   "set": "icelake",
+   "text": "Twelve months in a year.",
+   "title": "12 \u00b7 12",
+   "glyph": "\u2726",
+   "sub": "a full circle",
+   "start": 14.596,
+   "end": 16.009,
+   "words": [
+    {
+     "w": "Twelve",
+     "t": 14.596
+    },
+    {
+     "w": "months",
+     "t": 14.949
+    },
+    {
+     "w": "in",
+     "t": 15.302
+    },
+    {
+     "w": "a",
+     "t": 15.479
     },
     {
      "w": "year.",
-     "t": 40.376
+     "t": 15.611
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "set": "icelake",
+   "text": "Twelve signs in the sky.",
+   "start": 16.229,
+   "end": 17.701,
+   "words": [
+    {
+     "w": "Twelve",
+     "t": 16.229
+    },
+    {
+     "w": "signs",
+     "t": 16.597
+    },
+    {
+     "w": "in",
+     "t": 16.919
+    },
+    {
+     "w": "the",
+     "t": 17.103
+    },
+    {
+     "w": "sky.",
+     "t": 17.333
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "set": "icelake",
+   "text": "Twelve numbers on the clock.",
+   "start": 17.921,
+   "end": 19.674,
+   "words": [
+    {
+     "w": "Twelve",
+     "t": 17.921
+    },
+    {
+     "w": "numbers",
+     "t": 18.311
+    },
+    {
+     "w": "on",
+     "t": 18.749
+    },
+    {
+     "w": "the",
+     "t": 18.944
+    },
+    {
+     "w": "clock.",
+     "t": 19.187
+    }
+   ]
+  },
+  {
+   "id": "t4",
+   "set": "icelake",
+   "text": "Twelve is a circle closing\u2026 and on twelve twelve, it closes twice.",
+   "start": 19.894,
+   "end": 24.911,
+   "words": [
+    {
+     "w": "Twelve",
+     "t": 19.894
+    },
+    {
+     "w": "is",
+     "t": 20.384
+    },
+    {
+     "w": "a",
+     "t": 20.628
+    },
+    {
+     "w": "circle",
+     "t": 20.812
+    },
+    {
+     "w": "closing\u2026",
+     "t": 21.301
+    },
+    {
+     "w": "and",
+     "t": 21.852
+    },
+    {
+     "w": "on",
+     "t": 22.158
+    },
+    {
+     "w": "twelve",
+     "t": 22.403
+    },
+    {
+     "w": "twelve,",
+     "t": 22.892
+    },
+    {
+     "w": "it",
+     "t": 23.565
+    },
+    {
+     "w": "closes",
+     "t": 23.81
+    },
+    {
+     "w": "twice.",
+     "t": 24.299
+    }
+   ]
+  },
+  {
+   "id": "s1",
+   "set": "bridge",
+   "text": "Add up the whole date. One, two, one, two, two, zero, two, six. Sixteen.",
+   "title": "SEVEN",
+   "glyph": "\u2726",
+   "sub": "turn inward",
+   "start": 25.131,
+   "end": 31.001,
+   "words": [
+    {
+     "w": "Add",
+     "t": 25.131
+    },
+    {
+     "w": "up",
+     "t": 25.405
+    },
+    {
+     "w": "the",
+     "t": 25.625
+    },
+    {
+     "w": "whole",
+     "t": 25.899
+    },
+    {
+     "w": "date.",
+     "t": 26.283
+    },
+    {
+     "w": "One,",
+     "t": 26.777
+    },
+    {
+     "w": "two,",
+     "t": 27.216
+    },
+    {
+     "w": "one,",
+     "t": 27.655
+    },
+    {
+     "w": "two,",
+     "t": 28.094
+    },
+    {
+     "w": "two,",
+     "t": 28.533
+    },
+    {
+     "w": "zero,",
+     "t": 28.971
+    },
+    {
+     "w": "two,",
+     "t": 29.465
+    },
+    {
+     "w": "six.",
+     "t": 29.904
+    },
+    {
+     "w": "Sixteen.",
+     "t": 30.343
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "set": "bridge",
+   "text": "One plus six\u2026 seven. The number of turning inward, of quiet knowing.",
+   "start": 31.221,
+   "end": 36.45,
+   "words": [
+    {
+     "w": "One",
+     "t": 31.221
+    },
+    {
+     "w": "plus",
+     "t": 31.525
+    },
+    {
+     "w": "six\u2026",
+     "t": 31.89
+    },
+    {
+     "w": "seven.",
+     "t": 32.194
+    },
+    {
+     "w": "The",
+     "t": 32.802
+    },
+    {
+     "w": "number",
+     "t": 33.106
+    },
+    {
+     "w": "of",
+     "t": 33.593
+    },
+    {
+     "w": "turning",
+     "t": 33.836
+    },
+    {
+     "w": "inward,",
+     "t": 34.383
+    },
+    {
+     "w": "of",
+     "t": 35.052
+    },
+    {
+     "w": "quiet",
+     "t": 35.295
+    },
+    {
+     "w": "knowing.",
+     "t": 35.721
+    }
+   ]
+  },
+  {
+   "id": "n1",
+   "set": "space",
+   "text": "That day, Neptune, the planet of dreams, turns forward.",
+   "title": "NEPTUNE",
+   "glyph": "\u2646",
+   "sub": "turns forward",
+   "start": 36.67,
+   "end": 40.172,
+   "words": [
+    {
+     "w": "That",
+     "t": 36.67
+    },
+    {
+     "w": "day,",
+     "t": 36.958
+    },
+    {
+     "w": "Neptune,",
+     "t": 37.342
+    },
+    {
+     "w": "the",
+     "t": 37.917
+    },
+    {
+     "w": "planet",
+     "t": 38.157
+    },
+    {
+     "w": "of",
+     "t": 38.541
+    },
+    {
+     "w": "dreams,",
+     "t": 38.733
+    },
+    {
+     "w": "turns",
+     "t": 39.261
+    },
+    {
+     "w": "forward.",
+     "t": 39.596
+    }
+   ]
+  },
+  {
+   "id": "n2",
+   "set": "hill",
+   "text": "The fog you've been walking through begins to lift.",
+   "start": 40.392,
+   "end": 43.376,
+   "words": [
+    {
+     "w": "The",
+     "t": 40.392
+    },
+    {
+     "w": "fog",
+     "t": 40.629
+    },
+    {
+     "w": "you've",
+     "t": 40.866
+    },
+    {
+     "w": "been",
+     "t": 41.244
+    },
+    {
+     "w": "walking",
+     "t": 41.529
+    },
+    {
+     "w": "through",
+     "t": 41.955
+    },
+    {
+     "w": "begins",
+     "t": 42.381
+    },
+    {
+     "w": "to",
+     "t": 42.76
+    },
+    {
+     "w": "lift.",
+     "t": 42.949
+    }
+   ]
+  },
+  {
+   "id": "j1",
+   "set": "space",
+   "text": "Hours later, Jupiter, the planet of growth, turns back.",
+   "title": "JUPITER",
+   "glyph": "\u2643",
+   "sub": "turns back",
+   "start": 43.596,
+   "end": 47.183,
+   "words": [
+    {
+     "w": "Hours",
+     "t": 43.596
+    },
+    {
+     "w": "later,",
+     "t": 43.94
+    },
+    {
+     "w": "Jupiter,",
+     "t": 44.431
+    },
+    {
+     "w": "the",
+     "t": 45.021
+    },
+    {
+     "w": "planet",
+     "t": 45.267
+    },
+    {
+     "w": "of",
+     "t": 45.66
+    },
+    {
+     "w": "growth,",
+     "t": 45.856
+    },
+    {
+     "w": "turns",
+     "t": 46.397
+    },
+    {
+     "w": "back.",
+     "t": 46.741
+    }
+   ]
+  },
+  {
+   "id": "j2",
+   "set": "pines",
+   "text": "Your vision clears, and your growth turns inward. You grow where no one can see.",
+   "start": 47.403,
+   "end": 52.957,
+   "words": [
+    {
+     "w": "Your",
+     "t": 47.403
+    },
+    {
+     "w": "vision",
+     "t": 47.73
+    },
+    {
+     "w": "clears,",
+     "t": 48.165
+    },
+    {
+     "w": "and",
+     "t": 48.764
+    },
+    {
+     "w": "your",
+     "t": 49.037
+    },
+    {
+     "w": "growth",
+     "t": 49.363
+    },
+    {
+     "w": "turns",
+     "t": 49.799
+    },
+    {
+     "w": "inward.",
+     "t": 50.18
+    },
+    {
+     "w": "You",
+     "t": 50.779
+    },
+    {
+     "w": "grow",
+     "t": 51.051
+    },
+    {
+     "w": "where",
+     "t": 51.378
+    },
+    {
+     "w": "no",
+     "t": 51.759
+    },
+    {
+     "w": "one",
+     "t": 51.977
+    },
+    {
+     "w": "can",
+     "t": 52.249
+    },
+    {
+     "w": "see.",
+     "t": 52.522
+    }
+   ]
+  },
+  {
+   "id": "k1",
+   "set": "cabin",
+   "text": "Then the Geminids, up to a hundred and fifty shooting stars an hour.",
+   "title": "13 \u00b7 21 \u00b7 24",
+   "glyph": "\u2726",
+   "sub": "stars \u00b7 solstice \u00b7 supermoon",
+   "start": 53.177,
+   "end": 57.909,
+   "words": [
+    {
+     "w": "Then",
+     "t": 53.177
+    },
+    {
+     "w": "the",
+     "t": 53.507
+    },
+    {
+     "w": "Geminids,",
+     "t": 53.783
+    },
+    {
+     "w": "up",
+     "t": 54.498
+    },
+    {
+     "w": "to",
+     "t": 54.718
+    },
+    {
+     "w": "a",
+     "t": 54.938
+    },
+    {
+     "w": "hundred",
+     "t": 55.103
+    },
+    {
+     "w": "and",
+     "t": 55.598
+    },
+    {
+     "w": "fifty",
+     "t": 55.873
+    },
+    {
+     "w": "shooting",
+     "t": 56.259
+    },
+    {
+     "w": "stars",
+     "t": 56.809
+    },
+    {
+     "w": "an",
+     "t": 57.194
+    },
+    {
+     "w": "hour.",
+     "t": 57.414
+    }
+   ]
+  },
+  {
+   "id": "k2",
+   "set": "plain",
+   "text": "The solstice, the longest night of the year.",
+   "start": 58.129,
+   "end": 60.802,
+   "words": [
+    {
+     "w": "The",
+     "t": 58.129
+    },
+    {
+     "w": "solstice,",
+     "t": 58.364
+    },
+    {
+     "w": "the",
+     "t": 58.973
+    },
+    {
+     "w": "longest",
+     "t": 59.208
+    },
+    {
+     "w": "night",
+     "t": 59.63
+    },
+    {
+     "w": "of",
+     "t": 59.958
+    },
+    {
+     "w": "the",
+     "t": 60.146
+    },
+    {
+     "w": "year.",
+     "t": 60.38
+    }
+   ]
+  },
+  {
+   "id": "k3",
+   "set": "cliff",
+   "text": "And on the twenty-fourth, a supermoon. This year closes shining.",
+   "start": 61.022,
+   "end": 65.469,
+   "words": [
+    {
+     "w": "And",
+     "t": 61.022
+    },
+    {
+     "w": "on",
+     "t": 61.3
+    },
+    {
+     "w": "the",
+     "t": 61.522
+    },
+    {
+     "w": "twenty-fourth,",
+     "t": 61.8
+    },
+    {
+     "w": "a",
+     "t": 62.745
+    },
+    {
+     "w": "supermoon.",
+     "t": 62.912
+    },
+    {
+     "w": "This",
+     "t": 63.69
+    },
+    {
+     "w": "year",
+     "t": 64.024
+    },
+    {
+     "w": "closes",
+     "t": 64.357
+    },
+    {
+     "w": "shining.",
+     "t": 64.802
+    }
+   ]
+  },
+  {
+   "id": "r1",
+   "set": "bedroom",
+   "text": "Repetition makes the mind listen. So on the twelfth, set two alarms.",
+   "title": "00:12 \u00b7 12:12",
+   "glyph": "\u2726",
+   "sub": "two alarms",
+   "start": 65.689,
+   "end": 70.904,
+   "words": [
+    {
+     "w": "Repetition",
+     "t": 65.689
+    },
+    {
+     "w": "makes",
+     "t": 66.408
+    },
+    {
+     "w": "the",
+     "t": 66.828
+    },
+    {
+     "w": "mind",
+     "t": 67.127
+    },
+    {
+     "w": "listen.",
+     "t": 67.487
+    },
+    {
+     "w": "So",
+     "t": 68.146
+    },
+    {
+     "w": "on",
+     "t": 68.386
+    },
+    {
+     "w": "the",
+     "t": 68.626
+    },
+    {
+     "w": "twelfth,",
+     "t": 68.926
+    },
+    {
+     "w": "set",
+     "t": 69.645
+    },
+    {
+     "w": "two",
+     "t": 69.945
+    },
+    {
+     "w": "alarms.",
+     "t": 70.244
+    }
+   ]
+  },
+  {
+   "id": "r2",
+   "set": "bedroom",
+   "text": "One at twelve past midnight.",
+   "start": 71.124,
+   "end": 73.044,
+   "words": [
+    {
+     "w": "One",
+     "t": 71.124
+    },
+    {
+     "w": "at",
+     "t": 71.39
+    },
+    {
+     "w": "twelve",
+     "t": 71.604
+    },
+    {
+     "w": "past",
+     "t": 72.031
+    },
+    {
+     "w": "midnight.",
+     "t": 72.351
+    }
+   ]
+  },
+  {
+   "id": "r3",
+   "set": "bedroom",
+   "text": "One at twelve twelve.",
+   "start": 73.264,
+   "end": 74.602,
+   "words": [
+    {
+     "w": "One",
+     "t": 73.264
+    },
+    {
+     "w": "at",
+     "t": 73.503
+    },
+    {
+     "w": "twelve",
+     "t": 73.694
+    },
+    {
+     "w": "twelve.",
+     "t": 74.077
+    }
+   ]
+  },
+  {
+   "id": "r4",
+   "set": "space",
+   "text": "When they ring, say inside: I close this year, completely. I turn the page my way.",
+   "start": 74.822,
+   "end": 81.021,
+   "words": [
+    {
+     "w": "When",
+     "t": 74.822
+    },
+    {
+     "w": "they",
+     "t": 75.173
+    },
+    {
+     "w": "ring,",
+     "t": 75.524
+    },
+    {
+     "w": "say",
+     "t": 76.05
+    },
+    {
+     "w": "inside:",
+     "t": 76.343
+    },
+    {
+     "w": "I",
+     "t": 76.811
+    },
+    {
+     "w": "close",
+     "t": 76.986
+    },
+    {
+     "w": "this",
+     "t": 77.396
+    },
+    {
+     "w": "year,",
+     "t": 77.746
+    },
+    {
+     "w": "completely.",
+     "t": 78.273
+    },
+    {
+     "w": "I",
+     "t": 79.15
+    },
+    {
+     "w": "turn",
+     "t": 79.325
+    },
+    {
+     "w": "the",
+     "t": 79.676
+    },
+    {
+     "w": "page",
+     "t": 79.969
+    },
+    {
+     "w": "my",
+     "t": 80.32
+    },
+    {
+     "w": "way.",
+     "t": 80.554
     }
    ]
   },
   {
    "id": "cta",
-   "set": "snowfield",
-   "text": "Comment twelve if you're in. Follow, and go back.",
-   "start": 41.146,
-   "end": 44.582,
+   "set": "porch",
+   "text": "Comment twelve if you'll do it. Send this to someone who deserves a beautiful ending. Follow, and mark it now.",
+   "start": 81.241,
+   "end": 89.168,
    "words": [
     {
      "w": "Comment",
-     "t": 41.146
+     "t": 81.241
     },
     {
      "w": "twelve",
-     "t": 41.622
+     "t": 81.755
     },
     {
      "w": "if",
-     "t": 42.045
+     "t": 82.211
     },
     {
-     "w": "you're",
-     "t": 42.256
+     "w": "you'll",
+     "t": 82.439
     },
     {
-     "w": "in.",
-     "t": 42.679
+     "w": "do",
+     "t": 82.895
+    },
+    {
+     "w": "it.",
+     "t": 83.123
+    },
+    {
+     "w": "Send",
+     "t": 83.523
+    },
+    {
+     "w": "this",
+     "t": 83.865
+    },
+    {
+     "w": "to",
+     "t": 84.207
+    },
+    {
+     "w": "someone",
+     "t": 84.435
+    },
+    {
+     "w": "who",
+     "t": 84.948
+    },
+    {
+     "w": "deserves",
+     "t": 85.233
+    },
+    {
+     "w": "a",
+     "t": 85.804
+    },
+    {
+     "w": "beautiful",
+     "t": 85.975
+    },
+    {
+     "w": "ending.",
+     "t": 86.602
     },
     {
      "w": "Follow,",
-     "t": 43.049
+     "t": 87.229
     },
     {
      "w": "and",
-     "t": 43.631
+     "t": 87.856
     },
     {
-     "w": "go",
-     "t": 43.895
+     "w": "mark",
+     "t": 88.142
     },
     {
-     "w": "back.",
-     "t": 44.106
+     "w": "it",
+     "t": 88.484
+    },
+    {
+     "w": "now.",
+     "t": 88.712
     }
    ]
   }
@@ -500,9 +1122,12 @@
   "neptune",
   "jupiter",
   "supermoon",
+  "geminids",
+  "solstice",
   "alarms",
   "completely",
-  "circle"
+  "circle",
+  "sixteen"
  ],
  "look": {
   "style": "rising",
@@ -510,5 +1135,5 @@
  },
  "format": "storybook",
  "ending": "loop",
- "palette": "dusk"
+ "palette": "royal"
 }

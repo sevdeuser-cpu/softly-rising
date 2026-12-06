@@ -5,7 +5,7 @@
  "voice": "af_nicole:0.7,af_heart:0.3",
  "speed": 1.1,
  "ending": "loop",
- "palette": "dusk",
+ "palette": "royal",
  "look": {
   "style": "rising",
   "palette": "rising"
@@ -22,68 +22,141 @@
   "neptune",
   "jupiter",
   "supermoon",
+  "geminids",
+  "solstice",
   "alarms",
   "completely",
-  "circle"
+  "circle",
+  "sixteen"
  ],
  "segments": [
   {
-   "id": "hook",
-   "set": "snowfield",
-   "text": "Mark December twelfth. Two planets turn around that day. Stay till the end."
+   "id": "h1",
+   "set": "hill",
+   "text": "Mark December twelfth on your calendar."
   },
   {
-   "id": "twelve",
-   "set": "snowfield",
+   "id": "h2",
+   "set": "hill",
+   "text": "That day, two planets change direction in the same sky."
+  },
+  {
+   "id": "h3",
+   "set": "hill",
+   "text": "And the days after it show this year won't end quietly."
+  },
+  {
+   "id": "h4",
+   "set": "dome",
+   "text": "Stay till the end. I'll tell you exactly what to do that day."
+  },
+  {
+   "id": "t1",
+   "set": "icelake",
+   "text": "Twelve months in a year.",
    "title": "12 · 12",
    "glyph": "✦",
-   "sub": "a full circle",
-   "text": "Twelve months, twelve signs, twelve on the clock. On twelve twelve, the circle closes twice."
+   "sub": "a full circle"
   },
   {
-   "id": "seven",
-   "set": "snowfield",
+   "id": "t2",
+   "set": "icelake",
+   "text": "Twelve signs in the sky."
+  },
+  {
+   "id": "t3",
+   "set": "icelake",
+   "text": "Twelve numbers on the clock."
+  },
+  {
+   "id": "t4",
+   "set": "icelake",
+   "text": "Twelve is a circle closing… and on twelve twelve, it closes twice."
+  },
+  {
+   "id": "s1",
+   "set": "bridge",
+   "text": "Add up the whole date. One, two, one, two, two, zero, two, six. Sixteen.",
    "title": "SEVEN",
    "glyph": "✦",
-   "sub": "turn inward",
-   "text": "Add up the date, and it falls to seven. The number of turning inward."
+   "sub": "turn inward"
   },
   {
-   "id": "neptune",
+   "id": "s2",
+   "set": "bridge",
+   "text": "One plus six… seven. The number of turning inward, of quiet knowing."
+  },
+  {
+   "id": "n1",
    "set": "space",
+   "text": "That day, Neptune, the planet of dreams, turns forward.",
    "title": "NEPTUNE",
    "glyph": "♆",
-   "sub": "turns forward",
-   "text": "Neptune, planet of dreams, turns forward. The fog finally lifts."
+   "sub": "turns forward"
   },
   {
-   "id": "jupiter",
+   "id": "n2",
+   "set": "hill",
+   "text": "The fog you've been walking through begins to lift."
+  },
+  {
+   "id": "j1",
    "set": "space",
+   "text": "Hours later, Jupiter, the planet of growth, turns back.",
    "title": "JUPITER",
    "glyph": "♃",
-   "sub": "turns back",
-   "text": "Hours later, Jupiter turns back. Now you grow inside."
+   "sub": "turns back"
   },
   {
-   "id": "sky",
-   "set": "snowfield",
+   "id": "j2",
+   "set": "pines",
+   "text": "Your vision clears, and your growth turns inward. You grow where no one can see."
+  },
+  {
+   "id": "k1",
+   "set": "cabin",
+   "text": "Then the Geminids, up to a hundred and fifty shooting stars an hour.",
    "title": "13 · 21 · 24",
    "glyph": "✦",
-   "sub": "stars · solstice · supermoon",
-   "text": "Then shooting stars, the longest night, a supermoon. The year ends shining."
+   "sub": "stars · solstice · supermoon"
   },
   {
-   "id": "ritual",
-   "set": "room",
+   "id": "k2",
+   "set": "plain",
+   "text": "The solstice, the longest night of the year."
+  },
+  {
+   "id": "k3",
+   "set": "cliff",
+   "text": "And on the twenty-fourth, a supermoon. This year closes shining."
+  },
+  {
+   "id": "r1",
+   "set": "bedroom",
+   "text": "Repetition makes the mind listen. So on the twelfth, set two alarms.",
    "title": "00:12 · 12:12",
    "glyph": "✦",
-   "sub": "two alarms",
-   "text": "Set two alarms. Twelve past midnight, and twelve twelve. When they ring, whisper: I close this year."
+   "sub": "two alarms"
+  },
+  {
+   "id": "r2",
+   "set": "bedroom",
+   "text": "One at twelve past midnight."
+  },
+  {
+   "id": "r3",
+   "set": "bedroom",
+   "text": "One at twelve twelve."
+  },
+  {
+   "id": "r4",
+   "set": "space",
+   "text": "When they ring, say inside: I close this year, completely. I turn the page my way."
   },
   {
    "id": "cta",
-   "set": "snowfield",
-   "text": "Comment twelve if you're in. Follow, and go back."
+   "set": "porch",
+   "text": "Comment twelve if you'll do it. Send this to someone who deserves a beautiful ending. Follow, and mark it now."
   }
  ]
 }

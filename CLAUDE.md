@@ -141,6 +141,11 @@ gösteren ayrı bir sahne/obje (gözlemevi+teleskop, 12 fener halkası, gökte s
 Jüpiter'in geri dönen izi, kayan yıldız + süper ay, oda + çalar saat 00:12→12:12, kayada "12" balonu).
 - Her video kendi sahne kütüphanesini alır (`engine/scenes_<slug>.js`); hiçbir sahne başka videodan kopyalanmaz. Format motorları
   kullanılsa bile konuya özel bir çizim (obje/mekân) eklenir.
+- **Sahne SAYISI referans gibi çok (6 Ara, kullanıcı: "çok az sahne var"):** her cümle = ayrı segment = ayrı çizim; ~3–4 sn'de bir
+  yeni resim (045: 22 sahne). Bu tarz videolar uzun olabilir (kullanıcı: "video daha uzun olabilir"; 045 ≈ 90 sn) — §3'teki 20–35 sn sınırı
+  bu hikâye-çizim videolarında geçerli değil.
+- **Hiçbir mekân/sahne daha önceki videolarda kullanılmış olmamalı** (kullanıcı: "hep aynı sahneleri yapıyorsun"): motorun hazır
+  setleri (mountains, room, garden, sea, balcony, rooftop, forest) ve eski scenes_*.js sahneleri tekrar kullanılmaz; her video yeni SETS yazar.
 - Figürler küçük (sc ~.75–.95), dünya geniş; yakın çekimlerde zemin yok (`set:"space"`, opak gökyüzü).
 - Örnek ve yardımcılar: `engine/scenes_1212.js` (SETS.snowfield, pine, observatory, telescope, lantern, neptune, clockFace, zodiacRing,
   meteor, rock; `Y(v)` = ekran y → çizim y). Storybook motoru artık `ending:"loop"`u destekler (son kareler kancayı gösterir).
@@ -289,7 +294,8 @@ yerine bu model geçerlidir; §4b'nin SES profilleri ve yumuşak geçişleri kul
   Not: bulutta `npm install` Playwright'ı güncelleyince render motorları `/opt/pw-browsers/chromium` varsa onu kullanır (PC'yi etkilemez).
 
 - **6 Ara (bulut, kullanıcı isteği):** referans reel (12.12 takvim) analiz edildi → 045 "Mark 12.12" (storybook × düz vektör × S5 story ×
-  meydan okuma açılışı, dusk, rising sesi, 45 sn loop; Neptün direkt 12 Ara 21:00 UTC, Jüpiter retro 13 Ara 00:00 UTC, Geminidler, gündönümü,
+  meydan okuma açılışı, royal (kullanıcı: "koyu mor / kraliyet moru olsun"), rising sesi, ~90 sn loop, 22 yeni sahne: gözlemevi tepesi,
+  buzlu göl, taş köprü, sisli kar, teleskop merceği, çam korusu, kulübe içi, gündönümü ovası, bulut denizi uçurumu, yuvarlak pencereli oda, veranda; Neptün direkt 12 Ara 21:00 UTC, Jüpiter retro 13 Ara 00:00 UTC, Geminidler, gündönümü,
   24 Ara süper ay — ephem ile doğrulandı). Kural §4d eklendi.
 
 ## 10. Bekleyenler
