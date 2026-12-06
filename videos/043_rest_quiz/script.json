@@ -1,0 +1,49 @@
+{
+ "title": "What Do You See First? (Before the Solstice)",
+ "format": "quiz",
+ "style": "moonlight",
+ "ending": "loop",
+ "palette": "dusk",
+ "voice": "af_nicole:0.7,af_heart:0.3",
+ "speed": 1.1,
+ "hook": "What do you see first?",
+ "kicker": "look for 3 seconds",
+ "keys": [],
+ "segments": [
+  {
+   "id": "hook",
+   "text": "What do you see first? It shows what you need before the solstice."
+  },
+  {
+   "id": "eye",
+   "part": "eye",
+   "sign": "sagittarius",
+   "title": "a closed eye",
+   "planet": "VENUS · 12TH HOUSE",
+   "line": "You've been everyone's adventure… <b>now be still.</b>",
+   "text": "A closed eye? Sagittarius. Venus drifts into your twelfth house. You've been everyone's adventure… now be still."
+  },
+  {
+   "id": "moon",
+   "part": "moon",
+   "sign": "capricorn",
+   "title": "a moon",
+   "planet": "NEW MOON · 12TH HOUSE",
+   "line": "You carried the whole year… <b>put it down for one night.</b>",
+   "text": "A moon? Capricorn. The new moon falls in your twelfth house. You carried the whole year… put it down for one night."
+  },
+  {
+   "id": "door",
+   "part": "door",
+   "sign": "aquarius",
+   "title": "a door",
+   "planet": "SOLSTICE SUN · 12TH HOUSE",
+   "line": "You keep everyone's world turning… <b>close the door, softly.</b>",
+   "text": "A door? Aquarius. The solstice Sun enters your twelfth house. You keep everyone's world turning… close the door, softly."
+  },
+  {
+   "id": "cta",
+   "text": "Comment what you saw first, follow, and look again."
+  }
+ ]
+}

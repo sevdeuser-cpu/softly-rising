@@ -1,0 +1,379 @@
+{
+ "duration": 35.898,
+ "segments": [
+  {
+   "id": "hook",
+   "sun": 12,
+   "text": "The Sun crosses thirteen constellations. Right now, it's in the thirteenth.",
+   "start": 0.12,
+   "end": 5.661,
+   "words": [
+    {
+     "w": "The",
+     "t": 0.12
+    },
+    {
+     "w": "Sun",
+     "t": 0.418
+    },
+    {
+     "w": "crosses",
+     "t": 0.716
+    },
+    {
+     "w": "thirteen",
+     "t": 1.252
+    },
+    {
+     "w": "constellations.",
+     "t": 1.848
+    },
+    {
+     "w": "Right",
+     "t": 2.98
+    },
+    {
+     "w": "now,",
+     "t": 3.397
+    },
+    {
+     "w": "it's",
+     "t": 3.873
+    },
+    {
+     "w": "in",
+     "t": 4.231
+    },
+    {
+     "w": "the",
+     "t": 4.469
+    },
+    {
+     "w": "thirteenth.",
+     "t": 4.767
+    }
+   ]
+  },
+  {
+   "id": "m1",
+   "sun": 12,
+   "myth": "NASA added a sign.",
+   "fact": "NASA only explained the sky. Nothing was added.",
+   "text": "Myth. NASA added a sign. Fact. NASA only explained the sky. Nothing was added.",
+   "start": 5.881,
+   "end": 12.651,
+   "words": [
+    {
+     "w": "Myth.",
+     "t": 5.881
+    },
+    {
+     "w": "NASA",
+     "t": 6.472
+    },
+    {
+     "w": "added",
+     "t": 6.867
+    },
+    {
+     "w": "a",
+     "t": 7.327
+    },
+    {
+     "w": "sign.",
+     "t": 7.524
+    },
+    {
+     "w": "Fact.",
+     "t": 8.116
+    },
+    {
+     "w": "NASA",
+     "t": 8.707
+    },
+    {
+     "w": "only",
+     "t": 9.102
+    },
+    {
+     "w": "explained",
+     "t": 9.496
+    },
+    {
+     "w": "the",
+     "t": 10.219
+    },
+    {
+     "w": "sky.",
+     "t": 10.548
+    },
+    {
+     "w": "Nothing",
+     "t": 11.074
+    },
+    {
+     "w": "was",
+     "t": 11.665
+    },
+    {
+     "w": "added.",
+     "t": 11.994
+    }
+   ]
+  },
+  {
+   "id": "m2",
+   "sun": 12,
+   "myth": "Your sign changed.",
+   "fact": "Astrology follows the seasons. Your sign is still yours.",
+   "text": "Myth. Your sign changed. Fact. Astrology follows the seasons. Your sign is still yours.",
+   "start": 12.871,
+   "end": 20.053,
+   "words": [
+    {
+     "w": "Myth.",
+     "t": 12.871
+    },
+    {
+     "w": "Your",
+     "t": 13.448
+    },
+    {
+     "w": "sign",
+     "t": 13.833
+    },
+    {
+     "w": "changed.",
+     "t": 14.218
+    },
+    {
+     "w": "Fact.",
+     "t": 14.987
+    },
+    {
+     "w": "Astrology",
+     "t": 15.564
+    },
+    {
+     "w": "follows",
+     "t": 16.27
+    },
+    {
+     "w": "the",
+     "t": 16.847
+    },
+    {
+     "w": "seasons.",
+     "t": 17.168
+    },
+    {
+     "w": "Your",
+     "t": 17.937
+    },
+    {
+     "w": "sign",
+     "t": 18.322
+    },
+    {
+     "w": "is",
+     "t": 18.707
+    },
+    {
+     "w": "still",
+     "t": 18.963
+    },
+    {
+     "w": "yours.",
+     "t": 19.412
+    }
+   ]
+  },
+  {
+   "id": "real",
+   "sun": 12,
+   "fact": "Nov 30 \u2013 Dec 18: the Sun stands in front of Ophiuchus, the healer.",
+   "label": "OPHIUCHUS",
+   "text": "But this is real. Until December eighteenth, the Sun stands in front of Ophiuchus\u2026 the healer.",
+   "start": 20.273,
+   "end": 27.368,
+   "words": [
+    {
+     "w": "But",
+     "t": 20.273
+    },
+    {
+     "w": "this",
+     "t": 20.579
+    },
+    {
+     "w": "is",
+     "t": 20.946
+    },
+    {
+     "w": "real.",
+     "t": 21.191
+    },
+    {
+     "w": "Until",
+     "t": 21.741
+    },
+    {
+     "w": "December",
+     "t": 22.169
+    },
+    {
+     "w": "eighteenth,",
+     "t": 22.781
+    },
+    {
+     "w": "the",
+     "t": 23.698
+    },
+    {
+     "w": "Sun",
+     "t": 24.004
+    },
+    {
+     "w": "stands",
+     "t": 24.31
+    },
+    {
+     "w": "in",
+     "t": 24.799
+    },
+    {
+     "w": "front",
+     "t": 25.044
+    },
+    {
+     "w": "of",
+     "t": 25.472
+    },
+    {
+     "w": "Ophiuchus\u2026",
+     "t": 25.716
+    },
+    {
+     "w": "the",
+     "t": 26.389
+    },
+    {
+     "w": "healer.",
+     "t": 26.695
+    }
+   ]
+  },
+  {
+   "id": "twist",
+   "sun": 12,
+   "line": "December asks you to <b>heal</b> before it lets you <b>rise</b>.",
+   "text": "Maybe that's why December asks you to heal\u2026 before it lets you rise.",
+   "start": 27.588,
+   "end": 31.924,
+   "words": [
+    {
+     "w": "Maybe",
+     "t": 27.588
+    },
+    {
+     "w": "that's",
+     "t": 27.953
+    },
+    {
+     "w": "why",
+     "t": 28.371
+    },
+    {
+     "w": "December",
+     "t": 28.632
+    },
+    {
+     "w": "asks",
+     "t": 29.155
+    },
+    {
+     "w": "you",
+     "t": 29.468
+    },
+    {
+     "w": "to",
+     "t": 29.729
+    },
+    {
+     "w": "heal\u2026",
+     "t": 29.938
+    },
+    {
+     "w": "before",
+     "t": 30.252
+    },
+    {
+     "w": "it",
+     "t": 30.67
+    },
+    {
+     "w": "lets",
+     "t": 30.879
+    },
+    {
+     "w": "you",
+     "t": 31.192
+    },
+    {
+     "w": "rise.",
+     "t": 31.453
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "sun": 12,
+   "text": "Born in those weeks? Comment healer, and follow.",
+   "start": 32.144,
+   "end": 35.328,
+   "words": [
+    {
+     "w": "Born",
+     "t": 32.144
+    },
+    {
+     "w": "in",
+     "t": 32.447
+    },
+    {
+     "w": "those",
+     "t": 32.649
+    },
+    {
+     "w": "weeks?",
+     "t": 33.003
+    },
+    {
+     "w": "Comment",
+     "t": 33.508
+    },
+    {
+     "w": "healer,",
+     "t": 33.963
+    },
+    {
+     "w": "and",
+     "t": 34.519
+    },
+    {
+     "w": "follow.",
+     "t": 34.772
+    }
+   ]
+  }
+ ],
+ "hook": [
+  "13",
+  "NOT 12"
+ ],
+ "keys": [],
+ "style": "frost",
+ "format": "mythfact",
+ "ending": "loop",
+ "palette": "royal"
+}

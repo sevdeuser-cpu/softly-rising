@@ -1,0 +1,387 @@
+{
+ "duration": 34.591,
+ "segments": [
+  {
+   "id": "hook",
+   "text": "What do you see first? It shows what you need before the solstice.",
+   "start": 0.12,
+   "end": 4.257,
+   "words": [
+    {
+     "w": "What",
+     "t": 0.12
+    },
+    {
+     "w": "do",
+     "t": 0.415
+    },
+    {
+     "w": "you",
+     "t": 0.612
+    },
+    {
+     "w": "see",
+     "t": 0.859
+    },
+    {
+     "w": "first?",
+     "t": 1.105
+    },
+    {
+     "w": "It",
+     "t": 1.597
+    },
+    {
+     "w": "shows",
+     "t": 1.794
+    },
+    {
+     "w": "what",
+     "t": 2.139
+    },
+    {
+     "w": "you",
+     "t": 2.435
+    },
+    {
+     "w": "need",
+     "t": 2.681
+    },
+    {
+     "w": "before",
+     "t": 2.976
+    },
+    {
+     "w": "the",
+     "t": 3.37
+    },
+    {
+     "w": "solstice.",
+     "t": 3.617
+    }
+   ]
+  },
+  {
+   "id": "eye",
+   "part": "eye",
+   "sign": "sagittarius",
+   "title": "a closed eye",
+   "planet": "VENUS \u00b7 12TH HOUSE",
+   "line": "You've been everyone's adventure\u2026 <b>now be still.</b>",
+   "text": "A closed eye? Sagittarius. Venus drifts into your twelfth house. You've been everyone's adventure\u2026 now be still.",
+   "start": 4.477,
+   "end": 12.912,
+   "words": [
+    {
+     "w": "A",
+     "t": 4.477
+    },
+    {
+     "w": "closed",
+     "t": 4.662
+    },
+    {
+     "w": "eye?",
+     "t": 5.154
+    },
+    {
+     "w": "Sagittarius.",
+     "t": 5.647
+    },
+    {
+     "w": "Venus",
+     "t": 6.632
+    },
+    {
+     "w": "drifts",
+     "t": 7.063
+    },
+    {
+     "w": "into",
+     "t": 7.555
+    },
+    {
+     "w": "your",
+     "t": 7.925
+    },
+    {
+     "w": "twelfth",
+     "t": 8.294
+    },
+    {
+     "w": "house.",
+     "t": 8.848
+    },
+    {
+     "w": "You've",
+     "t": 9.464
+    },
+    {
+     "w": "been",
+     "t": 9.957
+    },
+    {
+     "w": "everyone's",
+     "t": 10.326
+    },
+    {
+     "w": "adventure\u2026",
+     "t": 11.065
+    },
+    {
+     "w": "now",
+     "t": 11.742
+    },
+    {
+     "w": "be",
+     "t": 12.05
+    },
+    {
+     "w": "still.",
+     "t": 12.296
+    }
+   ]
+  },
+  {
+   "id": "moon",
+   "part": "moon",
+   "sign": "capricorn",
+   "title": "a moon",
+   "planet": "NEW MOON \u00b7 12TH HOUSE",
+   "line": "You carried the whole year\u2026 <b>put it down for one night.</b>",
+   "text": "A moon? Capricorn. The new moon falls in your twelfth house. You carried the whole year\u2026 put it down for one night.",
+   "start": 13.132,
+   "end": 21.259,
+   "words": [
+    {
+     "w": "A",
+     "t": 13.132
+    },
+    {
+     "w": "moon?",
+     "t": 13.3
+    },
+    {
+     "w": "Capricorn.",
+     "t": 13.805
+    },
+    {
+     "w": "The",
+     "t": 14.589
+    },
+    {
+     "w": "new",
+     "t": 14.869
+    },
+    {
+     "w": "moon",
+     "t": 15.15
+    },
+    {
+     "w": "falls",
+     "t": 15.486
+    },
+    {
+     "w": "in",
+     "t": 15.878
+    },
+    {
+     "w": "your",
+     "t": 16.103
+    },
+    {
+     "w": "twelfth",
+     "t": 16.439
+    },
+    {
+     "w": "house.",
+     "t": 16.943
+    },
+    {
+     "w": "You",
+     "t": 17.504
+    },
+    {
+     "w": "carried",
+     "t": 17.784
+    },
+    {
+     "w": "the",
+     "t": 18.288
+    },
+    {
+     "w": "whole",
+     "t": 18.569
+    },
+    {
+     "w": "year\u2026",
+     "t": 18.961
+    },
+    {
+     "w": "put",
+     "t": 19.297
+    },
+    {
+     "w": "it",
+     "t": 19.578
+    },
+    {
+     "w": "down",
+     "t": 19.802
+    },
+    {
+     "w": "for",
+     "t": 20.138
+    },
+    {
+     "w": "one",
+     "t": 20.418
+    },
+    {
+     "w": "night.",
+     "t": 20.699
+    }
+   ]
+  },
+  {
+   "id": "door",
+   "part": "door",
+   "sign": "aquarius",
+   "title": "a door",
+   "planet": "SOLSTICE SUN \u00b7 12TH HOUSE",
+   "line": "You keep everyone's world turning\u2026 <b>close the door, softly.</b>",
+   "text": "A door? Aquarius. The solstice Sun enters your twelfth house. You keep everyone's world turning\u2026 close the door, softly.",
+   "start": 21.479,
+   "end": 30.508,
+   "words": [
+    {
+     "w": "A",
+     "t": 21.479
+    },
+    {
+     "w": "door?",
+     "t": 21.661
+    },
+    {
+     "w": "Aquarius.",
+     "t": 22.206
+    },
+    {
+     "w": "The",
+     "t": 22.994
+    },
+    {
+     "w": "solstice",
+     "t": 23.297
+    },
+    {
+     "w": "Sun",
+     "t": 23.903
+    },
+    {
+     "w": "enters",
+     "t": 24.206
+    },
+    {
+     "w": "your",
+     "t": 24.691
+    },
+    {
+     "w": "twelfth",
+     "t": 25.054
+    },
+    {
+     "w": "house.",
+     "t": 25.6
+    },
+    {
+     "w": "You",
+     "t": 26.206
+    },
+    {
+     "w": "keep",
+     "t": 26.509
+    },
+    {
+     "w": "everyone's",
+     "t": 26.872
+    },
+    {
+     "w": "world",
+     "t": 27.599
+    },
+    {
+     "w": "turning\u2026",
+     "t": 28.023
+    },
+    {
+     "w": "close",
+     "t": 28.569
+    },
+    {
+     "w": "the",
+     "t": 28.993
+    },
+    {
+     "w": "door,",
+     "t": 29.296
+    },
+    {
+     "w": "softly.",
+     "t": 29.841
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "text": "Comment what you saw first, follow, and look again.",
+   "start": 30.728,
+   "end": 34.021,
+   "words": [
+    {
+     "w": "Comment",
+     "t": 30.728
+    },
+    {
+     "w": "what",
+     "t": 31.17
+    },
+    {
+     "w": "you",
+     "t": 31.465
+    },
+    {
+     "w": "saw",
+     "t": 31.711
+    },
+    {
+     "w": "first,",
+     "t": 31.957
+    },
+    {
+     "w": "follow,",
+     "t": 32.448
+    },
+    {
+     "w": "and",
+     "t": 32.989
+    },
+    {
+     "w": "look",
+     "t": 33.234
+    },
+    {
+     "w": "again.",
+     "t": 33.529
+    }
+   ]
+  }
+ ],
+ "hook": "What do you see first?",
+ "keys": [],
+ "style": "moonlight",
+ "format": "quiz",
+ "kicker": "look for 3 seconds",
+ "ending": "loop",
+ "palette": "dusk"
+}

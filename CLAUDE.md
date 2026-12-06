@@ -113,9 +113,11 @@ Kaynak: kullanıcının astroloji referansları (astrohanetr: 7 gün, doğduğun
 | howto | `engine/format_howto.html` | mystic (howto dalı) | §4c suluboya tekniği; S8 hesapla: akan boya lekeleri, DM Serif rakamlar; segment `rows [[etiket,değer,sonuç]]` / `sum,result` / `num,title,c[2 renk],line` (<i> mercan) |
 | secret | `engine/format_secret.html` | cosmic (PROFILES) | §4c altın nokta baskı; S14: noktalar arasında gizli kelime, her segment (`letter`: i) bir harfi altınla basar; `word`, `hook:[3 satır]`; segment `sign, letter, title, planet, line`, `reveal`, `cta` |
 | duel | `engine/format_duel.html` | ember (PROFILES) | §4c art deco; S11: iki burç kartı + VS madalyonu, konuşulan taraf parlar; `left, right, hook`; segment `round, title, l, r` (<i> mercan) |
+| quiz | `engine/format_quiz.html` | moonlight (PROFILES) | §4c tek altın çizgi; S6: tek çizgide hilal + kemerli kapı + kapalı göz; segment `part: moon|door|eye, sign, title, planet, line` (<b> altın), `cta`; yeni resimler `#art` path'leri |
+| mythfact | `engine/format_mythfact.html` | frost (PROFILES) | §4c blueprint (teknik çizim ızgarası, Space Mono notlar); S10: ekliptik bandı + Güneş, MYTH kartı ✕ damga → FACT kartı ✓; segment `myth, fact` / `fact, label` (takımyıldız figürü) / `line` / cta; `hook:[büyük, küçük]` |
 | atlas | `engine/format_atlas.html` | ink | §4c altın gravür tekniği; antik atlas levhası, tek hikâye (S5); segment `scene: sky|hunter|scorpion|fight|place|horizon`, `title`; yeni sahneler `SC` nesnesine eklenir |
 Not: `sound/design.py` artık format motorlarında da §4b PROFILES stillerini kabul eder (`"style":"healing"` vb.).
-Yapılacak motorlar (S6/S7 için): quiz/illüzyon, durdur-oku spinner.
+Yapılacak motorlar (S7 için): durdur-oku spinner.
 
 ## 4b. Storybook stil sistemi (`look.style`, 1 Ara 2026 — her stil kendi renk + parçacık + yumuşak geçiş + ses dünyası)
 `script.json`: `"look": {"style": "<ad>"}` (ses de buna göre: `sound/design.py` PROFILES + `sound/instruments.py`).
@@ -220,7 +222,7 @@ yerine bu model geçerlidir; §4b'nin SES profilleri ve yumuşak geçişleri kul
   the tarot card your birth number points to.
 - Ayak 3 (ephem ile doğrula): Cold Moon 24 Ara (element başına ne kapatır) · new moon intentions ·
   2027 tutulmaları (6 Şub halkalı, 2 Ağu tam) · Mercury retro (yalnız yaklaşırsa).
-- Ayak 4: Ophiuchus & precession · ~~Orion & the scorpion~~ (038) · Castor & Pollux · zodiac symbols' origins · why Mercury looks backward.
+- Ayak 4: ~~Ophiuchus~~ (044; precession ayrı video olabilir) · ~~Orion & the scorpion~~ (038) · Castor & Pollux · zodiac symbols' origins · why Mercury looks backward.
 - Seriler: Daily pick-a-card (033, 035 yapıldı) · aura part 2 (030'da söz: red/orange/silver aura) · which aura colour each sign carries.
 
 ## 8. Aralık 2026 "3 signs" planı (her satır FARKLI senaryo planıyla anlatılacak)
@@ -234,7 +236,7 @@ yerine bu model geçerlidir; §4b'nin SES profilleri ve yumuşak geçişleri kul
 | 6 | 13 Ara | 3 Signs Getting the Message They Waited For 💌 (3. ev = mesajlar, yakın çevre; eski "friendships/11. ev" yanlıştı) | Başak (Venüs 3.), Terazi (Yeni Ay 3.), Akrep (Güneş 3., 21 Ara sonrası) | YAPILDI 037 neonchat × neon × S13 (bulut) |
 | 7 | 15 Ara | 3 Signs Coming Home 🏡 | Aslan (Venüs 4.), Başak (Yeni Ay 4.), Koç (Soğuk Ay 4.) | YAPILDI 039 editorial × editoryal × S12 timeline (bulut) |
 | 8 | 17 Ara | 3 Signs Getting Their Spark Back ✨ (5. ev = keyif, yaratıcılık, flört; eski "adventure/9. ev" yanlıştı) | Yengeç (Venüs 5.), Aslan (Yeni Ay 5.), Başak (Güneş 5., 21 Ara sonrası) | YAPILDI 041 secret × halftone × S14 gizli kelime "JOY" (bulut) |
-| 9 | 19 Ara | 3 Signs Who Need Rest Before the Solstice 🌙 | Yay (Venüs 12.), Oğlak (Yeni Ay 12.), Kova (Güneş 12.) | öneri S6 quiz |
+| 9 | 19 Ara | 3 Signs Who Need Rest Before the Solstice 🌙 | Yay (Venüs 12.), Oğlak (Yeni Ay 12.), Kova (Güneş 12.) | YAPILDI 043 quiz × tek altın çizgi × S6 "ilk ne görüyorsun" (bulut) |
 | 10 | 22 Ara | 3 Signs the Cold Moon Changes Most 🌕 | Yengeç (dolunay kendi burcu), Oğlak (7.), Terazi (10.) | öneri S5 story |
 > NOT (2 Ara): Tüm ev numaraları tam-burç hesabıyla yeniden doğrulandı (ev = (gezegen burcu − Güneş burcu) mod 12 + 1).
 > Eski planda satır 1 (Balık), 5 (Kova: 8. değil 6.), 6 ve 8 yanlıştı; düzeltildi. Her satır üretimden önce yine kontrol edilir.
@@ -272,6 +274,8 @@ yerine bu model geçerlidir; §4b'nin SES profilleri ve yumuşak geçişleri kul
 - **5 Ara (bulut):** 041 gizli kelime "JOY" (§8 satır 8; secret × altın nokta baskı × S14 × görsel gizem, dusk, cosmic) ·
   042 Scorpio vs Gemini "we need to talk" (duel × art deco × S11 × cüretli iddia, royal, ember). PC arşivi: bulut PC'ye yazamıyor;
   kullanıcıya Remote Control klasör paylaşımı (A) ya da mp4'leri repoya koyma (B) önerildi, cevap bekleniyor.
+- **6 Ara (bulut):** 043 "What do you see first?" (§8 satır 9; quiz × tek altın çizgi × S6 × soru, dusk, moonlight) ·
+  044 Ophiuchus myth vs fact (mythfact × blueprint × S10 × şok bilgi, royal, frost; Güneş Yılancı'da 30 Kas–18 Ara, ephem ile doğrulandı).
   Not: bulutta `npm install` Playwright'ı güncelleyince render motorları `/opt/pw-browsers/chromium` varsa onu kullanır (PC'yi etkilemez).
 
 ## 10. Bekleyenler

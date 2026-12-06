@@ -631,5 +631,34 @@
   "title": "Scorpio vs Gemini: Who Handles \"We Need to Talk\" Better?",
   "date": "2026-12-05",
   "source": "cloud"
+ },
+ {
+  "id": "043_rest_quiz",
+  "pillar": 3,
+  "format": "quiz",
+  "structure": "S6 quiz",
+  "opening": "question",
+  "technique": "single line",
+  "style": "moonlight",
+  "palette": "dusk",
+  "version": "v2",
+  "title": "What Do You See First? It Shows What You Need Before the Solstice",
+  "date": "2026-12-06",
+  "plan": "december-3signs-9",
+  "source": "cloud"
+ },
+ {
+  "id": "044_ophiuchus",
+  "pillar": 4,
+  "format": "mythfact",
+  "structure": "S10 mythfact",
+  "opening": "shock fact",
+  "technique": "blueprint",
+  "style": "frost",
+  "palette": "royal",
+  "version": "v2",
+  "title": "The Sun Is in the 13th Constellation Right Now: Myth vs Fact",
+  "date": "2026-12-06",
+  "source": "cloud"
  }
 ]

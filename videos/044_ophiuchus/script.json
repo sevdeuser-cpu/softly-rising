@@ -1,0 +1,53 @@
+{
+ "title": "The 13th Constellation: Myth vs Fact",
+ "format": "mythfact",
+ "style": "frost",
+ "ending": "loop",
+ "palette": "royal",
+ "voice": "af_nicole:0.7,af_heart:0.3",
+ "speed": 1.1,
+ "hook": [
+  "13",
+  "NOT 12"
+ ],
+ "keys": [],
+ "segments": [
+  {
+   "id": "hook",
+   "sun": 12,
+   "text": "The Sun crosses thirteen constellations. Right now, it's in the thirteenth."
+  },
+  {
+   "id": "m1",
+   "sun": 12,
+   "myth": "NASA added a sign.",
+   "fact": "NASA only explained the sky. Nothing was added.",
+   "text": "Myth. NASA added a sign. Fact. NASA only explained the sky. Nothing was added."
+  },
+  {
+   "id": "m2",
+   "sun": 12,
+   "myth": "Your sign changed.",
+   "fact": "Astrology follows the seasons. Your sign is still yours.",
+   "text": "Myth. Your sign changed. Fact. Astrology follows the seasons. Your sign is still yours."
+  },
+  {
+   "id": "real",
+   "sun": 12,
+   "fact": "Nov 30 – Dec 18: the Sun stands in front of Ophiuchus, the healer.",
+   "label": "OPHIUCHUS",
+   "text": "But this is real. Until December eighteenth, the Sun stands in front of Ophiuchus… the healer."
+  },
+  {
+   "id": "twist",
+   "sun": 12,
+   "line": "December asks you to <b>heal</b> before it lets you <b>rise</b>.",
+   "text": "Maybe that's why December asks you to heal… before it lets you rise."
+  },
+  {
+   "id": "cta",
+   "sun": 12,
+   "text": "Born in those weeks? Comment healer, and follow."
+  }
+ ]
+}
