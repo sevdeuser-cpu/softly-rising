@@ -1,0 +1,514 @@
+{
+ "duration": 45.152,
+ "segments": [
+  {
+   "id": "hook",
+   "set": "snowfield",
+   "text": "Mark December twelfth. Two planets turn around that day. Stay till the end.",
+   "start": 0.12,
+   "end": 5.203,
+   "words": [
+    {
+     "w": "Mark",
+     "t": 0.12
+    },
+    {
+     "w": "December",
+     "t": 0.441
+    },
+    {
+     "w": "twelfth.",
+     "t": 0.976
+    },
+    {
+     "w": "Two",
+     "t": 1.618
+    },
+    {
+     "w": "planets",
+     "t": 1.886
+    },
+    {
+     "w": "turn",
+     "t": 2.367
+    },
+    {
+     "w": "around",
+     "t": 2.688
+    },
+    {
+     "w": "that",
+     "t": 3.116
+    },
+    {
+     "w": "day.",
+     "t": 3.437
+    },
+    {
+     "w": "Stay",
+     "t": 3.865
+    },
+    {
+     "w": "till",
+     "t": 4.187
+    },
+    {
+     "w": "the",
+     "t": 4.508
+    },
+    {
+     "w": "end.",
+     "t": 4.775
+    }
+   ]
+  },
+  {
+   "id": "twelve",
+   "set": "snowfield",
+   "title": "12 \u00b7 12",
+   "glyph": "\u2726",
+   "sub": "a full circle",
+   "text": "Twelve months, twelve signs, twelve on the clock. On twelve twelve, the circle closes twice.",
+   "start": 5.423,
+   "end": 12.516,
+   "words": [
+    {
+     "w": "Twelve",
+     "t": 5.423
+    },
+    {
+     "w": "months,",
+     "t": 5.904
+    },
+    {
+     "w": "twelve",
+     "t": 6.565
+    },
+    {
+     "w": "signs,",
+     "t": 7.046
+    },
+    {
+     "w": "twelve",
+     "t": 7.647
+    },
+    {
+     "w": "on",
+     "t": 8.128
+    },
+    {
+     "w": "the",
+     "t": 8.368
+    },
+    {
+     "w": "clock.",
+     "t": 8.669
+    },
+    {
+     "w": "On",
+     "t": 9.27
+    },
+    {
+     "w": "twelve",
+     "t": 9.51
+    },
+    {
+     "w": "twelve,",
+     "t": 9.991
+    },
+    {
+     "w": "the",
+     "t": 10.652
+    },
+    {
+     "w": "circle",
+     "t": 10.953
+    },
+    {
+     "w": "closes",
+     "t": 11.434
+    },
+    {
+     "w": "twice.",
+     "t": 11.914
+    }
+   ]
+  },
+  {
+   "id": "seven",
+   "set": "snowfield",
+   "title": "SEVEN",
+   "glyph": "\u2726",
+   "sub": "turn inward",
+   "text": "Add up the date, and it falls to seven. The number of turning inward.",
+   "start": 12.736,
+   "end": 17.572,
+   "words": [
+    {
+     "w": "Add",
+     "t": 12.736
+    },
+    {
+     "w": "up",
+     "t": 13.004
+    },
+    {
+     "w": "the",
+     "t": 13.219
+    },
+    {
+     "w": "date,",
+     "t": 13.488
+    },
+    {
+     "w": "and",
+     "t": 13.971
+    },
+    {
+     "w": "it",
+     "t": 14.24
+    },
+    {
+     "w": "falls",
+     "t": 14.455
+    },
+    {
+     "w": "to",
+     "t": 14.831
+    },
+    {
+     "w": "seven.",
+     "t": 15.046
+    },
+    {
+     "w": "The",
+     "t": 15.584
+    },
+    {
+     "w": "number",
+     "t": 15.852
+    },
+    {
+     "w": "of",
+     "t": 16.282
+    },
+    {
+     "w": "turning",
+     "t": 16.497
+    },
+    {
+     "w": "inward.",
+     "t": 16.981
+    }
+   ]
+  },
+  {
+   "id": "neptune",
+   "set": "space",
+   "title": "NEPTUNE",
+   "glyph": "\u2646",
+   "sub": "turns forward",
+   "text": "Neptune, planet of dreams, turns forward. The fog finally lifts.",
+   "start": 17.792,
+   "end": 22.75,
+   "words": [
+    {
+     "w": "Neptune,",
+     "t": 17.792
+    },
+    {
+     "w": "planet",
+     "t": 18.509
+    },
+    {
+     "w": "of",
+     "t": 18.987
+    },
+    {
+     "w": "dreams,",
+     "t": 19.226
+    },
+    {
+     "w": "turns",
+     "t": 19.883
+    },
+    {
+     "w": "forward.",
+     "t": 20.301
+    },
+    {
+     "w": "The",
+     "t": 21.018
+    },
+    {
+     "w": "fog",
+     "t": 21.316
+    },
+    {
+     "w": "finally",
+     "t": 21.615
+    },
+    {
+     "w": "lifts.",
+     "t": 22.153
+    }
+   ]
+  },
+  {
+   "id": "jupiter",
+   "set": "space",
+   "title": "JUPITER",
+   "glyph": "\u2643",
+   "sub": "turns back",
+   "text": "Hours later, Jupiter turns back. Now you grow inside.",
+   "start": 22.97,
+   "end": 27.296,
+   "words": [
+    {
+     "w": "Hours",
+     "t": 22.97
+    },
+    {
+     "w": "later,",
+     "t": 23.409
+    },
+    {
+     "w": "Jupiter",
+     "t": 24.036
+    },
+    {
+     "w": "turns",
+     "t": 24.6
+    },
+    {
+     "w": "back.",
+     "t": 25.039
+    },
+    {
+     "w": "Now",
+     "t": 25.603
+    },
+    {
+     "w": "you",
+     "t": 25.917
+    },
+    {
+     "w": "grow",
+     "t": 26.23
+    },
+    {
+     "w": "inside.",
+     "t": 26.606
+    }
+   ]
+  },
+  {
+   "id": "sky",
+   "set": "snowfield",
+   "title": "13 \u00b7 21 \u00b7 24",
+   "glyph": "\u2726",
+   "sub": "stars \u00b7 solstice \u00b7 supermoon",
+   "text": "Then shooting stars, the longest night, a supermoon. The year ends shining.",
+   "start": 27.516,
+   "end": 32.941,
+   "words": [
+    {
+     "w": "Then",
+     "t": 27.516
+    },
+    {
+     "w": "shooting",
+     "t": 27.855
+    },
+    {
+     "w": "stars,",
+     "t": 28.42
+    },
+    {
+     "w": "the",
+     "t": 28.985
+    },
+    {
+     "w": "longest",
+     "t": 29.268
+    },
+    {
+     "w": "night,",
+     "t": 29.777
+    },
+    {
+     "w": "a",
+     "t": 30.342
+    },
+    {
+     "w": "supermoon.",
+     "t": 30.511
+    },
+    {
+     "w": "The",
+     "t": 31.302
+    },
+    {
+     "w": "year",
+     "t": 31.585
+    },
+    {
+     "w": "ends",
+     "t": 31.924
+    },
+    {
+     "w": "shining.",
+     "t": 32.263
+    }
+   ]
+  },
+  {
+   "id": "ritual",
+   "set": "room",
+   "title": "00:12 \u00b7 12:12",
+   "glyph": "\u2726",
+   "sub": "two alarms",
+   "text": "Set two alarms. Twelve past midnight, and twelve twelve. When they ring, whisper: I close this year.",
+   "start": 33.161,
+   "end": 40.926,
+   "words": [
+    {
+     "w": "Set",
+     "t": 33.161
+    },
+    {
+     "w": "two",
+     "t": 33.467
+    },
+    {
+     "w": "alarms.",
+     "t": 33.773
+    },
+    {
+     "w": "Twelve",
+     "t": 34.445
+    },
+    {
+     "w": "past",
+     "t": 34.934
+    },
+    {
+     "w": "midnight,",
+     "t": 35.301
+    },
+    {
+     "w": "and",
+     "t": 36.096
+    },
+    {
+     "w": "twelve",
+     "t": 36.402
+    },
+    {
+     "w": "twelve.",
+     "t": 36.891
+    },
+    {
+     "w": "When",
+     "t": 37.563
+    },
+    {
+     "w": "they",
+     "t": 37.93
+    },
+    {
+     "w": "ring,",
+     "t": 38.297
+    },
+    {
+     "w": "whisper:",
+     "t": 38.847
+    },
+    {
+     "w": "I",
+     "t": 39.398
+    },
+    {
+     "w": "close",
+     "t": 39.581
+    },
+    {
+     "w": "this",
+     "t": 40.009
+    },
+    {
+     "w": "year.",
+     "t": 40.376
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "set": "snowfield",
+   "text": "Comment twelve if you're in. Follow, and go back.",
+   "start": 41.146,
+   "end": 44.582,
+   "words": [
+    {
+     "w": "Comment",
+     "t": 41.146
+    },
+    {
+     "w": "twelve",
+     "t": 41.622
+    },
+    {
+     "w": "if",
+     "t": 42.045
+    },
+    {
+     "w": "you're",
+     "t": 42.256
+    },
+    {
+     "w": "in.",
+     "t": 42.679
+    },
+    {
+     "w": "Follow,",
+     "t": 43.049
+    },
+    {
+     "w": "and",
+     "t": 43.631
+    },
+    {
+     "w": "go",
+     "t": 43.895
+    },
+    {
+     "w": "back.",
+     "t": 44.106
+    }
+   ]
+  }
+ ],
+ "hook": [
+  "MARK 12.12",
+  "two planets turn around",
+  "THAT DAY"
+ ],
+ "keys": [
+  "twelve",
+  "twelfth",
+  "seven",
+  "neptune",
+  "jupiter",
+  "supermoon",
+  "alarms",
+  "completely",
+  "circle"
+ ],
+ "look": {
+  "style": "rising",
+  "palette": "rising"
+ },
+ "format": "storybook",
+ "ending": "loop",
+ "palette": "dusk"
+}

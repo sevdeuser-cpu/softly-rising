@@ -1,0 +1,89 @@
+{
+ "title": "Mark December 12th",
+ "format": "storybook",
+ "scenes": "scenes_1212.js",
+ "voice": "af_nicole:0.7,af_heart:0.3",
+ "speed": 1.1,
+ "ending": "loop",
+ "palette": "dusk",
+ "look": {
+  "style": "rising",
+  "palette": "rising"
+ },
+ "hook": [
+  "MARK 12.12",
+  "two planets turn around",
+  "THAT DAY"
+ ],
+ "keys": [
+  "twelve",
+  "twelfth",
+  "seven",
+  "neptune",
+  "jupiter",
+  "supermoon",
+  "alarms",
+  "completely",
+  "circle"
+ ],
+ "segments": [
+  {
+   "id": "hook",
+   "set": "snowfield",
+   "text": "Mark December twelfth. Two planets turn around that day. Stay till the end."
+  },
+  {
+   "id": "twelve",
+   "set": "snowfield",
+   "title": "12 · 12",
+   "glyph": "✦",
+   "sub": "a full circle",
+   "text": "Twelve months, twelve signs, twelve on the clock. On twelve twelve, the circle closes twice."
+  },
+  {
+   "id": "seven",
+   "set": "snowfield",
+   "title": "SEVEN",
+   "glyph": "✦",
+   "sub": "turn inward",
+   "text": "Add up the date, and it falls to seven. The number of turning inward."
+  },
+  {
+   "id": "neptune",
+   "set": "space",
+   "title": "NEPTUNE",
+   "glyph": "♆",
+   "sub": "turns forward",
+   "text": "Neptune, planet of dreams, turns forward. The fog finally lifts."
+  },
+  {
+   "id": "jupiter",
+   "set": "space",
+   "title": "JUPITER",
+   "glyph": "♃",
+   "sub": "turns back",
+   "text": "Hours later, Jupiter turns back. Now you grow inside."
+  },
+  {
+   "id": "sky",
+   "set": "snowfield",
+   "title": "13 · 21 · 24",
+   "glyph": "✦",
+   "sub": "stars · solstice · supermoon",
+   "text": "Then shooting stars, the longest night, a supermoon. The year ends shining."
+  },
+  {
+   "id": "ritual",
+   "set": "room",
+   "title": "00:12 · 12:12",
+   "glyph": "✦",
+   "sub": "two alarms",
+   "text": "Set two alarms. Twelve past midnight, and twelve twelve. When they ring, whisper: I close this year."
+  },
+  {
+   "id": "cta",
+   "set": "snowfield",
+   "text": "Comment twelve if you're in. Follow, and go back."
+  }
+ ]
+}

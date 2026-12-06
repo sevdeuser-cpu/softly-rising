@@ -135,6 +135,16 @@ Geçişler her zaman yumuşak (kullanıcı: pro bant/ink geçişleri "çok yapay
 Karakterler: kız + mor gömlekli erkek; gerekirse çocuk/dede (`person(..,{who:'kid'|'grandpa'})`); ikinci genç kadın YOK.
 Demo: `videos/_demo_<style>` + `engine/scenes_styledemo.js`.
 
+## 4d. KONUYA ÖZEL ÇİZİM KURALI (6 Ara 2026, kullanıcı referans reel gönderdi: "çizimleri böyle istiyorum, her videonun konusuna özel ayrı çizimler yap")
+Referans: düz vektör hikâye kitabı — geniş karlı/gece dünyada KÜÇÜK figürler (çift), sakin kamera, her cümleye o cümlenin konusunu
+gösteren ayrı bir sahne/obje (gözlemevi+teleskop, 12 fener halkası, gökte saat 12, gökte toplama 1+2+…=7, sis içinde Neptün yakın çekim,
+Jüpiter'in geri dönen izi, kayan yıldız + süper ay, oda + çalar saat 00:12→12:12, kayada "12" balonu).
+- Her video kendi sahne kütüphanesini alır (`engine/scenes_<slug>.js`); hiçbir sahne başka videodan kopyalanmaz. Format motorları
+  kullanılsa bile konuya özel bir çizim (obje/mekân) eklenir.
+- Figürler küçük (sc ~.75–.95), dünya geniş; yakın çekimlerde zemin yok (`set:"space"`, opak gökyüzü).
+- Örnek ve yardımcılar: `engine/scenes_1212.js` (SETS.snowfield, pine, observatory, telescope, lantern, neptune, clockFace, zodiacRing,
+  meteor, rock; `Y(v)` = ekran y → çizim y). Storybook motoru artık `ending:"loop"`u destekler (son kareler kancayı gösterir).
+
 ## 4c. HİBRİT MODEL (2 Ara 2026 — kullanıcı onayı; storybook'u tek başına kullanma)
 Kullanıcı: "sadece renkler değişmiş… hepsi aynı" → "belli konsept üzerinde farklılık: kraliyet moru üstünde farklı çizim ve
 anlatım tarzı" → "bu ikisiyle hibrit model oluştur" → palet: "ikisi sırayla" (royal / dusk, §1).
@@ -277,6 +287,10 @@ yerine bu model geçerlidir; §4b'nin SES profilleri ve yumuşak geçişleri kul
 - **6 Ara (bulut):** 043 "What do you see first?" (§8 satır 9; quiz × tek altın çizgi × S6 × soru, dusk, moonlight) ·
   044 Ophiuchus myth vs fact (mythfact × blueprint × S10 × şok bilgi, royal, frost; Güneş Yılancı'da 30 Kas–18 Ara, ephem ile doğrulandı).
   Not: bulutta `npm install` Playwright'ı güncelleyince render motorları `/opt/pw-browsers/chromium` varsa onu kullanır (PC'yi etkilemez).
+
+- **6 Ara (bulut, kullanıcı isteği):** referans reel (12.12 takvim) analiz edildi → 045 "Mark 12.12" (storybook × düz vektör × S5 story ×
+  meydan okuma açılışı, dusk, rising sesi, 45 sn loop; Neptün direkt 12 Ara 21:00 UTC, Jüpiter retro 13 Ara 00:00 UTC, Geminidler, gündönümü,
+  24 Ara süper ay — ephem ile doğrulandı). Kural §4d eklendi.
 
 ## 10. Bekleyenler
 - Google Cloud API anahtarı (TTS / YouTube Data API / Gemini) — gelmedi.

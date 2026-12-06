@@ -660,5 +660,19 @@
   "title": "The Sun Is in the 13th Constellation Right Now: Myth vs Fact",
   "date": "2026-12-06",
   "source": "cloud"
+ },
+ {
+  "id": "045_mark_1212",
+  "pillar": 3,
+  "format": "storybook",
+  "structure": "S5 story",
+  "opening": "challenge",
+  "technique": "flat vector storybook",
+  "style": "rising",
+  "palette": "dusk",
+  "version": "v2",
+  "date": "2026-12-06",
+  "scenes": "scenes_1212.js",
+  "source_ref": "user reel (12.12 takvim), adapted"
  }
 ]
