@@ -135,7 +135,11 @@ Geçişler her zaman yumuşak (kullanıcı: pro bant/ink geçişleri "çok yapay
 Karakterler: kız + mor gömlekli erkek; gerekirse çocuk/dede (`person(..,{who:'kid'|'grandpa'})`); ikinci genç kadın YOK.
 Demo: `videos/_demo_<style>` + `engine/scenes_styledemo.js`.
 
-## 4d. KONUYA ÖZEL ÇİZİM KURALI (6 Ara 2026, kullanıcı referans reel gönderdi: "çizimleri böyle istiyorum, her videonun konusuna özel ayrı çizimler yap")
+## 4d. KONUYA ÖZEL ÇİZİM KURALI — KANALIN ANA GÖRSEL YÖNTEMİ
+> **6 Ara KESİN KARAR:** 3D/yapay zekâ görsel yolu denendi, kullanıcı vazgeçti: "eski yöntem kalsın ama bol sahneli, her videoda bambaşka
+> kareler/sahneler üretilsin." → Kodla çizilen storybook (045 tarzı) devam; HER video kendi yeni sahne kütüphanesi + yeni mekânlarıyla,
+> cümle başına ayrı kare. Kodla "sinematik/anime/painterly" denemeleri (`engine/style_tests/*1212*`) reddedildi, kullanılmaz.
+ (6 Ara 2026, kullanıcı referans reel gönderdi: "çizimleri böyle istiyorum, her videonun konusuna özel ayrı çizimler yap")
 Referans: düz vektör hikâye kitabı — geniş karlı/gece dünyada KÜÇÜK figürler (çift), sakin kamera, her cümleye o cümlenin konusunu
 gösteren ayrı bir sahne/obje (gözlemevi+teleskop, 12 fener halkası, gökte saat 12, gökte toplama 1+2+…=7, sis içinde Neptün yakın çekim,
 Jüpiter'in geri dönen izi, kayan yıldız + süper ay, oda + çalar saat 00:12→12:12, kayada "12" balonu).
@@ -214,7 +218,8 @@ yerine bu model geçerlidir; §4b'nin SES profilleri ve yumuşak geçişleri kul
 3. 2 konu seç: ayak oranı 40/25/20/15'e göre, iki video **farklı ayaktan**, yayınlanmış konu tekrar etmez (§9 listesi).
    Aralık 2026'da videolardan biri §8 planının sıradaki satırı.
 4. Her video için §2 kurallarına göre **structure + opening + format + style** seç (son videolarla çakışmasın).
-   Gerekirse yeni motor/sahne kütüphanesi yaz.
+   **§4d zorunlu:** her video YENİ `engine/scenes_<slug>.js` + yeni SETS (önceki videolarda geçmeyen mekânlar), her cümle ayrı segment =
+   ayrı kare (~3–4 sn'de bir yeni resim, 15–25 sahne). Kareleri `--stills` ile segment başına bir tane çıkarıp tek tek incele.
 5. `videos/<NNN_slug>/script.json`: English, "you" hitabı, §3 v2 kuralları (20–35 sn, `ending:"loop"`, etkileşim,
    ≤3 sn CTA + follow çağrısı), ses `af_nicole:0.7,af_heart:0.3` speed 1.1.
 6. `./make_video.sh …`; 6–8 kare çıkar ve BAK (çakışma, boş kare, okunmayan yazı, ilk kare = kanca mı, son kare = ilk kare mi). Hata varsa düzelt, yeniden render.
@@ -299,12 +304,6 @@ yerine bu model geçerlidir; §4b'nin SES profilleri ve yumuşak geçişleri kul
   24 Ara süper ay — ephem ile doğrulandı). Kural §4d eklendi.
 
 ## 10. Bekleyenler
-- **GÖRSEL KİMLİK KARARI BEKLİYOR (6 Ara):** kullanıcı "3D animation tarzında istiyorum" (Pixar/Disney tarzı sinematik 3D masal;
-  deep plum, midnight purple, dusty rose, champagne gold; kız: uzun altın sarısı saç, pembe kurdele, krem elbise; erkek: kısa koyu saç,
-  koyu mor kıyafet; her sahnede aynı tasarım; yavaş kamera, altın parçacıklar, aura halkaları; Shorts 9:16, uzun video 16:9).
-  Kodla çizilen denemeler (`engine/style_tests/painterly_1212*.html`, `cinematic_1212.html`) REDDEDİLDİ ("bu istediğim gibi değil asla").
-  Bu kalite yalnız yapay zekâ görsel/video üretimiyle olur → kullanıcıdan araç kararı bekleniyor (görsel API anahtarı / vidIQ kredisi /
-  kendi ürettiği görseller). Önce 045 kapak sahnesinin örneği gösterilecek, onaydan sonra kalıcı kural olur.
 - Google Cloud API anahtarı (TTS / YouTube Data API / Gemini) — gelmedi.
 - Kullanıcıdan YouTube Studio verisi: Shorts "Görüntülendi / Kaydırıldı" yüzdesi (v2'nin etkisini ölçmek için).
 - Verilen sözler: aura part 2 (030). (master numbers 040'ta yapıldı)
