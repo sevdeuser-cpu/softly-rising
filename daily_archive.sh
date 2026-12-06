@@ -11,10 +11,10 @@ import json
 for x in json.load(open('content/published.json', encoding='utf-8')):
     if x.get('source', 'cloud') == 'cloud': print(x['id'])
 EOF
-)
+) ; IDS=$(printf "%s" "$IDS" | tr -d '\r')
 NEW=0
 for ID in $IDS; do
-  grep -qx "$ID" "$LEDGER" && continue
+  tr -d '\r' < "$LEDGER" | grep -qx "$ID" && continue
   [ -f "videos/$ID/script.json" ] || { echo "skip $ID (no script)"; continue; }
   FMT=$(python -c "import json;print(json.load(open('videos/$ID/script.json')).get('format') or 'storybook')")
   if [ "$FMT" = storybook ]; then SC=$(python -c "import json;print(json.load(open('videos/$ID/script.json')).get('scenes',''))")
