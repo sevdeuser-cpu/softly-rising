@@ -89,7 +89,7 @@ Kaynak: kullanıcının astroloji referansları (astrohanetr: 7 gün, doğduğun
 
 ## 3. Viral v2 kuralları (1 Aralık 2026; ~250 izlenmede takılma teşhisi)
 - 250 izlenme = ilk test kitlesinden çıkamamak (kaydırma oranı + ortalama izlenme %).
-- **Süre 20–35 sn** (en fazla 45). Uzun konu → "part 1/2" seri.
+- **Süre (6 Ara, kullanıcı kararı): ortalama ~60 sn** (bol sahneli hikâye videoları, §4d). **Tarot / kart-seç (S3 pick) videoları daha kısa olabilir (~30–40 sn).** Çok uzun konu → "part 1/2" seri.
 - **İlk kare = kanca**: büyük yazı + vaat ekranda ve hareketli; sözlü kanca ≤2 sn.
 - **End card ve sting yok**: script'te `"ending": "loop"`; son cümle başa bağlanır ("…or go back and" → "Pick a card").
 - CTA ≤3 sn, değer odaklı ("follow for tomorrow's cards"); ekranda 🔔 FOLLOW/SUBSCRIBE butonu.
@@ -146,8 +146,7 @@ Jüpiter'in geri dönen izi, kayan yıldız + süper ay, oda + çalar saat 00:12
 - Her video kendi sahne kütüphanesini alır (`engine/scenes_<slug>.js`); hiçbir sahne başka videodan kopyalanmaz. Format motorları
   kullanılsa bile konuya özel bir çizim (obje/mekân) eklenir.
 - **Sahne SAYISI referans gibi çok (6 Ara, kullanıcı: "çok az sahne var"):** her cümle = ayrı segment = ayrı çizim; ~3–4 sn'de bir
-  yeni resim (045: 22 sahne). Bu tarz videolar uzun olabilir (kullanıcı: "video daha uzun olabilir"; 045 ≈ 90 sn) — §3'teki 20–35 sn sınırı
-  bu hikâye-çizim videolarında geçerli değil.
+  yeni resim (045: 22 sahne). Süre ortalama ~60 sn (045 ≈ 90 sn idi); tarot/kart-seç daha kısa olabilir (§3).
 - **Hiçbir mekân/sahne daha önceki videolarda kullanılmış olmamalı** (kullanıcı: "hep aynı sahneleri yapıyorsun"): motorun hazır
   setleri (mountains, room, garden, sea, balcony, rooftop, forest) ve eski scenes_*.js sahneleri tekrar kullanılmaz; her video yeni SETS yazar.
 - Figürler küçük (sc ~.75–.95), dünya geniş; yakın çekimlerde zemin yok (`set:"space"`, opak gökyüzü).
@@ -220,7 +219,7 @@ yerine bu model geçerlidir; §4b'nin SES profilleri ve yumuşak geçişleri kul
 4. Her video için §2 kurallarına göre **structure + opening + format + style** seç (son videolarla çakışmasın).
    **§4d zorunlu:** her video YENİ `engine/scenes_<slug>.js` + yeni SETS (önceki videolarda geçmeyen mekânlar), her cümle ayrı segment =
    ayrı kare (~3–4 sn'de bir yeni resim, 15–25 sahne). Kareleri `--stills` ile segment başına bir tane çıkarıp tek tek incele.
-5. `videos/<NNN_slug>/script.json`: English, "you" hitabı, §3 v2 kuralları (20–35 sn, `ending:"loop"`, etkileşim,
+5. `videos/<NNN_slug>/script.json`: English, "you" hitabı, §3 v2 kuralları (ortalama ~60 sn; tarot/kart-seç daha kısa, `ending:"loop"`, etkileşim,
    ≤3 sn CTA + follow çağrısı), ses `af_nicole:0.7,af_heart:0.3` speed 1.1.
 6. `./make_video.sh …`; 6–8 kare çıkar ve BAK (çakışma, boş kare, okunmayan yazı, ilk kare = kanca mı, son kare = ilk kare mi). Hata varsa düzelt, yeniden render.
 7. `videos/<id>/metadata.md`: başlık (≤70 karakter, sonda emoji), açıklama (içerik + CTA + 🔔 + "Heal. Glow. Rise." + 5 hashtag), etiketler, sabit yorum.
