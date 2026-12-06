@@ -1,0 +1,140 @@
+<!doctype html><html><head><meta charset="utf-8">
+<!-- STYLE TEST (2026-12-06): "premium cinematic storybook" — the channel's visual identity from now on (CLAUDE.md §4e).
+     Backlit adult-proportioned characters with golden rim light, volumetric beams, layered atmospheric depth, slow camera,
+     hair/fabric sway, floating gold motes, aura rings. Scene: 045 hook. setFrame(t) animates; ?t= renders one frame. -->
+<style>
+@font-face{font-family:Cinzel;font-weight:600;src:url("../../node_modules/@fontsource/cinzel/files/cinzel-latin-600-normal.woff2")}
+@font-face{font-family:Cormorant;font-weight:500;font-style:italic;src:url("../../node_modules/@fontsource/cormorant-garamond/files/cormorant-garamond-latin-500-italic.woff2")}
+*{margin:0;padding:0}html,body{width:1080px;height:1920px;overflow:hidden;background:#120620}
+</style></head><body>
+<svg id="s" width="1080" height="1920" viewBox="0 0 1080 1920"></svg>
+<script>
+const rnd=i=>{const x=Math.sin(i*127.1+311.7)*43758.5;return x-Math.floor(x)};
+const cl=x=>Math.min(1,Math.max(0,x)), eio=x=>{x=cl(x);return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2};
+const GOLD='#f3d6a0', ROSE='#d98c94', PLUM='#3b1846', MID='#160a2a';
+const DEFS=`<defs>
+ <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0d0618"/><stop offset=".3" stop-color="#1f0d36"/><stop offset=".52" stop-color="#3b1846"/><stop offset=".66" stop-color="#6e3458"/><stop offset=".74" stop-color="#b86f80"/><stop offset=".78" stop-color="#e3a98f"/></linearGradient>
+ <radialGradient id="halo" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#f6dcae" stop-opacity=".55"/><stop offset=".4" stop-color="#d98c94" stop-opacity=".18"/><stop offset="1" stop-color="#d98c94" stop-opacity="0"/></radialGradient>
+ <radialGradient id="haloB" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#c9c6ff" stop-opacity=".45"/><stop offset="1" stop-color="#8a7ad8" stop-opacity="0"/></radialGradient>
+ <radialGradient id="jup" cx=".32" cy=".3" r=".85"><stop offset="0" stop-color="#fff3d6"/><stop offset=".35" stop-color="#efc58e"/><stop offset=".72" stop-color="#b9785a"/><stop offset="1" stop-color="#4a2238"/></radialGradient>
+ <radialGradient id="nep" cx=".32" cy=".3" r=".85"><stop offset="0" stop-color="#eef0ff"/><stop offset=".4" stop-color="#a9b0ea"/><stop offset=".8" stop-color="#5a4f9e"/><stop offset="1" stop-color="#241640"/></radialGradient>
+ <linearGradient id="beam" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6dcae" stop-opacity=".22"/><stop offset="1" stop-color="#f6dcae" stop-opacity="0"/></linearGradient>
+ <linearGradient id="far" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8a5a86"/><stop offset="1" stop-color="#5a2f62"/></linearGradient>
+ <linearGradient id="midm" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5a2f62"/><stop offset="1" stop-color="#2e1440"/></linearGradient>
+ <linearGradient id="near" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a1a4e"/><stop offset="1" stop-color="#1a0b2c"/></linearGradient>
+ <linearGradient id="hill" x1=".7" y1="0" x2=".3" y2="1"><stop offset="0" stop-color="#e9c4c0"/><stop offset=".18" stop-color="#a7728e"/><stop offset=".5" stop-color="#4a2456"/><stop offset="1" stop-color="#140820"/></linearGradient>
+ <linearGradient id="capG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbe9e4" stop-opacity=".95"/><stop offset="1" stop-color="#fbe9e4" stop-opacity="0"/></linearGradient>
+ <linearGradient id="dress" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#6a4a68"/><stop offset=".45" stop-color="#b8978e"/><stop offset=".85" stop-color="#ead2b8"/><stop offset="1" stop-color="#fff0d6"/></linearGradient>
+ <linearGradient id="dressV" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#2a1236" stop-opacity=".45"/></linearGradient>
+ <linearGradient id="hairG" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7a5a3a"/><stop offset=".55" stop-color="#c8a060"/><stop offset="1" stop-color="#ffe2a0"/></linearGradient>
+ <linearGradient id="skin" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8a5a64"/><stop offset=".6" stop-color="#d8a690"/><stop offset="1" stop-color="#ffdcc0"/></linearGradient>
+ <linearGradient id="coat" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1a0b26"/><stop offset=".6" stop-color="#341a4a"/><stop offset="1" stop-color="#5a3470"/></linearGradient>
+ <linearGradient id="dhair" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#120812"/><stop offset=".7" stop-color="#2e1a22"/><stop offset="1" stop-color="#6a4a3a"/></linearGradient>
+ <filter id="b2" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="2"/></filter>
+ <filter id="b6" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="6"/></filter>
+ <filter id="b18" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="18"/></filter>
+ <filter id="b45" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="45"/></filter>
+ <filter id="rim" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="2.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <filter id="tglow" x="-20%" y="-60%" width="140%" height="220%"><feGaussianBlur stdDeviation="14" result="b"/><feColorMatrix in="b" type="matrix" values="1 0 0 0 0  0 .78 0 0 0  0 0 .5 0 0  0 0 0 .55 0" result="c"/><feMerge><feMergeNode in="c"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <filter id="tex"><feTurbulence type="fractalNoise" baseFrequency=".008 .02" numOctaves="3" seed="3"/><feColorMatrix type="matrix" values="0 0 0 0 1  0 0 0 0 .9  0 0 0 0 .95  0 0 0 .09 0"/></filter>
+ <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" seed="9"/><feColorMatrix type="matrix" values="0 0 0 0 1  0 0 0 0 .95  0 0 0 0 .9  0 0 0 .045 0"/></filter>
+ <radialGradient id="vig" cx=".5" cy=".48" r=".75"><stop offset=".55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#05020a" stop-opacity=".65"/></radialGradient>
+ <clipPath id="cJ"><circle cx="0" cy="0" r="118"/></clipPath><clipPath id="cN"><circle cx="0" cy="0" r="66"/></clipPath>
+</defs>`;
+function planet(id,x,y,r,bands,t,halo){
+  let s=`<circle cx="${x}" cy="${y}" r="${r*3.2}" fill="url(#${halo})" filter="url(#b18)"/><g transform="translate(${x},${y})"><circle r="${r}" fill="url(#${id})"/><g clip-path="url(#c${id==='jup'?'J':'N'})" filter="url(#b6)" opacity=".55">`;
+  bands.forEach(([dy,h,c],i)=>s+=`<rect x="${-r*1.3+Math.sin(t*.15+i)*6}" y="${dy*r}" width="${r*2.6}" height="${h*r}" fill="${c}"/>`);
+  s+=`</g><circle r="${r}" fill="none" stroke="#fff6e0" stroke-width="2.5" opacity=".35" filter="url(#b2)"/><path d="M${-r*.92},${-r*.3} A${r},${r} 0 0,1 ${r*.2},${-r*.98}" fill="none" stroke="#fffaf0" stroke-width="4" opacity=".55" filter="url(#b2)"/></g>`;
+  return s;}
+function auraRing(x,y,rx,ry,rot,t,col,ph){const p=.5+.5*Math.sin(t*.9+ph);
+  return `<g transform="rotate(${rot} ${x} ${y})"><ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" fill="none" stroke="${col}" stroke-width="2" opacity="${.25+.25*p}" filter="url(#b2)"/><ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" fill="none" stroke="${col}" stroke-width="10" opacity="${.06+.06*p}" filter="url(#b6)"/>
+    <circle cx="${x+Math.cos(t*.35+ph)*rx}" cy="${y+Math.sin(t*.35+ph)*ry}" r="4" fill="#fff6e0" opacity=".9" filter="url(#b2)"/></g>`;}
+function ridge(y0,amp,seed,step){let d=`M-60,${y0+400}`;for(let x=-60;x<=1140;x+=step){d+=` L${x},${y0-amp*(.55+.45*Math.sin(x*.009+seed)+.3*Math.sin(x*.023+seed*2.1))}`}return d+` L1140,${y0+400}Z`;}
+// ---------- characters: adult proportions, profile/three-quarter facing the light (right), backlit with golden rim ----------
+function woman(x,y,t){ // feet at (x,y); ~470 px tall
+  const w=Math.sin(t*1.1), w2=Math.sin(t*1.1+1.2);
+  let s=`<g transform="translate(${x},${y})">`;
+  // hair, back mass blowing left
+  s+=`<path d="M-4,-452 C-40,-450 -62,-420 -70,-380 C-84,-330 ${-108+w*8},-290 ${-128+w*14},-238 C${-112+w*10},-252 ${-98+w*6},-262 -88,-276 C${-96+w2*8},-228 ${-104+w2*12},-200 ${-118+w2*16},-170 C-84,-196 -66,-246 -54,-300 C-44,-336 -30,-370 -14,-396Z" fill="url(#hairG)"/>`;
+  s+=`<path d="M-70,-380 C-84,-330 ${-108+w*8},-290 ${-128+w*14},-238" stroke="#3a2418" stroke-width="2" fill="none" opacity=".35"/><path d="M-60,-350 C-74,-300 ${-90+w2*8},-260 ${-104+w2*14},-206" stroke="#ffe8b0" stroke-width="2" fill="none" opacity=".35"/>`;
+  // dress: fitted bodice, long skirt flowing left in the wind
+  s+=`<path d="M-26,-346 C-30,-330 -26,-300 -18,-282 L-6,-282 L-6,-350Z" fill="#9a7a7e"/>`;
+  s+=`<path d="M-20,-352 C-26,-330 -24,-300 -18,-282 C-30,-200 ${-60+w*6},-90 ${-104+w*14},-6 C${-70+w*8},6 ${-20+w2*4},4 ${34+w2*3},0 C42,-70 34,-180 22,-282 C30,-302 30,-330 22,-352 C10,-360 -8,-360 -20,-352Z" fill="url(#dress)"/>`;
+  s+=`<path d="M-20,-352 C-26,-330 -24,-300 -18,-282 C-30,-200 ${-60+w*6},-90 ${-104+w*14},-6 C${-70+w*8},6 ${-20+w2*4},4 ${34+w2*3},0 C42,-70 34,-180 22,-282 C30,-302 30,-330 22,-352Z" fill="url(#dressV)"/>`;
+  for(let k=0;k<5;k++){const sx=-12+k*9;s+=`<path d="M${sx},-280 C${sx-6-k*2},-180 ${sx-20-k*6+w*4},-90 ${sx-34-k*10+w*8},-4" stroke="${k%2?'#fff4e0':'#5a3a58'}" stroke-width="${k%2?2:3}" fill="none" opacity="${k%2?.35:.3}"/>`}
+  s+=`<path d="M-30,-336 C-34,-350 -20,-358 -6,-354 L-8,-334Z" fill="#cdb2a8"/><path d="M10,-354 C26,-358 36,-346 32,-330 C26,-322 14,-324 10,-332Z" fill="#f3e2cc"/>`;
+  s+=`<path d="M-18,-284 Q2,-276 22,-284" stroke="${GOLD}" stroke-width="3" fill="none" opacity=".8"/>`;
+  // near arm, relaxed, hand reaching back toward his
+  s+=`<path d="M14,-346 C20,-320 18,-290 6,-262 C-4,-246 -20,-236 -34,-232" stroke="url(#skin)" stroke-width="12" stroke-linecap="round" fill="none"/>`;
+  // neck + head in profile (facing right, chin slightly up)
+  s+=`<path d="M-8,-382 L-10,-350 L14,-350 L12,-384Z" fill="url(#skin)"/>`;
+  s+=`<g transform="translate(0,-400) rotate(-8)"><path d="M18,-46 C0,-64 -48,-54 -50,-14 C-52,24 -46,62 ${-40+w*4},96 L${-16+w*3},70 C-12,40 -10,10 -6,-8Z" fill="url(#hairG)"/><path d="M-24,-26 C-24,-46 -6,-54 10,-48 C22,-42 26,-30 25,-20 L27,-14 C30,-10 33,-6 31,-3 C29,-1 27,0 27,2 C29,4 29,6 27,8 C28,10 27,13 24,14 C22,22 16,28 6,29 C-4,30 -14,24 -18,14 C-24,6 -26,-10 -24,-26Z" fill="url(#skin)"/>
+    <path d="M14,-15 q5,-2 9,1" stroke="#3a1e2a" stroke-width="2.4" fill="none" stroke-linecap="round"/><path d="M20,-14 l4,-3" stroke="#3a1e2a" stroke-width="1.6"/><path d="M13,-22 q6,-4 12,-1" stroke="#6a4a3a" stroke-width="1.8" fill="none"/>
+    <path d="M26,5 q-3,1 -5,0" stroke="#b05a64" stroke-width="2" fill="none"/><ellipse cx="12" cy="0" rx="7" ry="4" fill="#f0909a" opacity=".25" filter="url(#b2)"/>
+    <path d="M10,-48 C-8,-56 -30,-44 -32,-20 C-34,0 -28,14 -22,22 C-26,0 -20,-14 -12,-20 C-4,-26 6,-30 14,-40 C20,-36 24,-30 25,-22 C26,-40 20,-46 10,-48Z" fill="url(#hairG)"/>
+    <path d="M-22,-40 C-8,-52 10,-50 20,-40" stroke="#fff0c0" stroke-width="3" fill="none" opacity=".7" filter="url(#b2)"/>
+    <g transform="translate(-26,-24) rotate(${-10+w*3})"><path d="M0,0 C-14,-16 -30,-10 -26,2 C-24,10 -10,8 0,0 C10,-14 26,-12 24,0 C22,10 8,8 0,0Z" fill="#e8909e"/><path d="M0,0 C-6,14 ${-16+w*4},26 ${-24+w*8},34 M0,0 C-2,16 ${-6+w2*4},30 ${-12+w2*8},40" stroke="#d87a8c" stroke-width="5" stroke-linecap="round" fill="none"/><circle r="4" fill="#c86476"/></g></g>`;
+  // golden rim light on the lit (right) edges
+  s+=`<g filter="url(#rim)" opacity=".9" fill="none" stroke="#ffd79a" stroke-linecap="round"><path d="M22,-352 C30,-330 30,-302 22,-282 C34,-180 42,-70 34,0" stroke-width="3"/>
+    <g transform="translate(0,-400) rotate(-8)"><path d="M10,-48 C22,-42 26,-30 25,-20 L27,-14 C30,-10 33,-6 31,-3 M27,2 C29,4 29,6 27,8 C28,10 27,13 24,14 C22,22 16,28 6,29" stroke-width="2.5"/></g><path d="M14,-346 C20,-320 18,-290 6,-262" stroke-width="2"/></g>`;
+  return s+`</g>`;}
+function man(x,y,t){ // feet at (x,y); ~520 px tall, a step behind her
+  const w=Math.sin(t*1.1+.6);
+  let s=`<g transform="translate(${x},${y})">`;
+  s+=`<path d="M-18,-150 L-22,-4 L-2,-4 L0,-150Z M6,-150 L10,-4 L30,-4 L24,-150Z" fill="#120818"/><path d="M-26,-6 L2,-6 L4,2 L-28,2Z M8,-6 L36,-6 L40,2 L6,2Z" fill="#0a0410"/>`;
+  s+=`<path d="M-50,-372 C-40,-396 -10,-402 10,-400 C34,-398 50,-388 52,-360 L-50,-350Z" fill="#2a1440"/>`;
+  s+=`<path d="M-34,-392 C-48,-370 -50,-300 -46,-240 C-44,-200 ${-50+w*6},-150 ${-58+w*10},-118 L42,-122 C44,-170 46,-250 44,-310 C44,-360 36,-388 22,-396 C6,-402 -18,-402 -34,-392Z" fill="url(#coat)"/>`;
+  s+=`<path d="M6,-394 L-2,-300 L10,-130" stroke="#0e0618" stroke-width="3" fill="none" opacity=".7"/><path d="M8,-392 L22,-340 L4,-300" fill="#4a2a64" opacity=".8"/>`;
+  s+=`<path d="M30,-380 C40,-330 40,-280 30,-232 C26,-216 16,-206 6,-202" stroke="#2a1440" stroke-width="20" stroke-linecap="round" fill="none"/><circle cx="2" cy="-200" r="9" fill="url(#skin)"/>`;
+  s+=`<path d="M-6,-430 L-8,-392 L16,-392 L16,-430Z" fill="url(#skin)"/>`;
+  s+=`<g transform="translate(4,-452) rotate(-6)"><path d="M-24,-26 C-24,-46 -4,-56 12,-50 C24,-44 28,-32 27,-22 L29,-16 C33,-12 34,-8 32,-5 C30,-3 28,-2 28,0 C30,2 30,4 28,6 C28,9 27,12 24,14 C24,22 20,30 8,32 C-4,33 -14,26 -18,16 C-24,6 -26,-10 -24,-26Z" fill="url(#skin)"/>
+    <path d="M15,-16 q5,-1 9,1" stroke="#2a1420" stroke-width="2.4" fill="none" stroke-linecap="round"/><path d="M13,-24 q6,-3 13,-1" stroke="#2a1420" stroke-width="2.6" fill="none"/><path d="M27,4 q-3,1 -6,0" stroke="#8a4a52" stroke-width="2" fill="none"/>
+    <path d="M16,-50 C-6,-66 -40,-54 -40,-18 C-40,4 -34,18 -26,26 L-14,14 C-18,0 -18,-12 -14,-20Z" fill="url(#dhair)"/><path d="M-6,-4 C-14,-6 -16,6 -8,10Z" fill="#b07a70"/><path d="M14,-50 C-4,-62 -32,-52 -30,-22 C-30,-8 -26,2 -22,8 C-22,-8 -18,-16 -10,-22 C0,-26 12,-30 18,-38 C22,-34 26,-30 27,-24 C30,-38 24,-48 14,-50Z" fill="url(#dhair)"/>
+    <path d="M-20,-46 C-4,-58 12,-54 22,-44" stroke="#c9a6ff" stroke-width="2.5" fill="none" opacity=".45" filter="url(#b2)"/></g>`;
+  s+=`<g filter="url(#rim)" opacity=".85" fill="none" stroke="#ffd79a" stroke-linecap="round"><path d="M22,-396 C36,-388 44,-360 44,-310 C46,-250 44,-170 42,-122" stroke-width="3"/>
+    <g transform="translate(4,-452) rotate(-6)"><path d="M12,-50 C24,-44 28,-32 27,-22 L29,-16 C33,-12 34,-8 32,-5 M28,0 C30,2 30,4 28,6 C28,9 27,12 24,14 C24,22 20,30 8,32" stroke-width="2.5"/></g></g>`;
+  return s+`</g>`;}
+window.setFrame=(t)=>{
+  const cam=1+.06*eio(t/12), px=-10*eio(t/12);
+  let o=DEFS+`<g transform="translate(540 1100) scale(${cam}) translate(${-540+px} -1100)">`;
+  o+=`<rect x="-100" y="-100" width="1280" height="2200" fill="url(#sky)"/>`;
+  // subtle stars, a few soft bright ones
+  for(let i=0;i<150;i++){const x=rnd(i)*1080,y=rnd(i+500)*1150,r=.5+rnd(i+900)*1.3;o+=`<circle cx="${x}" cy="${y}" r="${r}" fill="#fff4e8" opacity="${(.25+rnd(i+77)*.5)*(.7+.3*Math.sin(t*1.3+i))}"/>`}
+  [[150,140],[930,260],[80,880],[1000,1010],[640,560]].forEach(([x,y],i)=>o+=`<circle cx="${x}" cy="${y}" r="10" fill="#fff4e0" opacity="${.12+.06*Math.sin(t+i)}" filter="url(#b6)"/><circle cx="${x}" cy="${y}" r="2.2" fill="#fff"/>`);
+  // celestial haze
+  o+=`<ellipse cx="${700+Math.sin(t*.1)*20}" cy="900" rx="520" ry="300" fill="#8a4a8a" opacity=".22" filter="url(#b45)"/><ellipse cx="260" cy="760" rx="380" ry="220" fill="#5a4aa0" opacity=".2" filter="url(#b45)"/>`;
+  // planets + aura rings
+  o+=planet('nep',330,770,66,[[-.55,.12,'#e4e8ff'],[-.2,.1,'#b8bcf0'],[.2,.14,'#6a5ab0'],[.55,.12,'#3a2a6a']],t,'haloB');
+  o+=planet('jup',730,880,118,[[-.62,.12,'#fff0d0'],[-.32,.16,'#c88a5a'],[-.04,.1,'#f6d4a0'],[.2,.2,'#9a5a46'],[.55,.12,'#d8a070']],t,'halo');
+  o+=auraRing(730,880,190,58,-12,t,'#f3d6a0',0)+auraRing(330,770,118,36,8,t,'#c9c6ff',2);
+  // volumetric beams falling from Jupiter's light
+  for(let k=0;k<5;k++){const a=-.95+k*.22+Math.sin(t*.2+k)*.02,len=1300;o+=`<path d="M730,880 L${730+Math.cos(a+Math.PI/2)*len-80},${880+Math.sin(a+Math.PI/2)*len} L${730+Math.cos(a+Math.PI/2)*len+80},${880+Math.sin(a+Math.PI/2)*len}Z" fill="url(#beam)" opacity="${.5+.3*Math.sin(t*.6+k*1.7)}" filter="url(#b18)"/>`}
+  // layered mountains with atmospheric perspective + soft snow caps + rim on lit faces
+  o+=`<path d="${ridge(1250,170,1.3,40)}" fill="url(#far)" opacity=".9"/><path d="${ridge(1250,170,1.3,40)}" fill="url(#capG)" opacity=".35" transform="translate(0,6)"/>`;
+  o+=`<rect x="-100" y="1080" width="1280" height="200" fill="#d98c94" opacity=".18" filter="url(#b45)"/>`;
+  o+=`<path d="${ridge(1360,150,4.2,36)}" fill="url(#midm)"/><path d="${ridge(1360,150,4.2,36)}" fill="none" stroke="#f3c8b0" stroke-width="2.5" opacity=".45" filter="url(#b2)"/>`;
+  o+=`<rect x="-100" y="${1300+Math.sin(t*.3)*8}" width="1280" height="160" fill="#c98aa0" opacity=".2" filter="url(#b45)"/>`;
+  o+=`<path d="${ridge(1470,110,7.7,32)}" fill="url(#near)"/>`;
+  // foreground snow hill they stand on, lit from the upper right
+  o+=`<path d="M-100,1700 C160,1640 380,1570 560,1572 C760,1574 900,1610 1180,1660 L1180,2100 L-100,2100Z" fill="url(#hill)"/>`;
+  o+=`<path d="M200,1622 C380,1572 560,1566 760,1580 C880,1590 980,1612 1100,1640" stroke="#ffe6d0" stroke-width="4" fill="none" opacity=".55" filter="url(#b2)"/>`;
+  o+=`<rect x="-100" y="1560" width="1280" height="560" filter="url(#tex)" opacity=".8"/>`;
+  // soft contact shadows, cast away from the light
+  o+=`<ellipse cx="380" cy="1590" rx="120" ry="12" fill="#140820" opacity=".45" filter="url(#b6)"/><ellipse cx="470" cy="1584" rx="110" ry="11" fill="#140820" opacity=".45" filter="url(#b6)"/>`;
+  o+=man(430,1582,t)+woman(520,1578,t);
+  // floating gold motes (few, soft), drifting up
+  for(let i=0;i<34;i++){const sp=10+rnd(i)*16,x=(rnd(i+40)*1080+Math.sin(t*.4+i)*30),y=1900-((rnd(i+70)*1700+t*sp)%1700),r=1.6+rnd(i+90)*3.2,a=(.35+.45*Math.abs(Math.sin(t*.8+i*1.3)));
+    o+=`<circle cx="${x}" cy="${y}" r="${r*3}" fill="#f6d49a" opacity="${a*.18}" filter="url(#b6)"/><circle cx="${x}" cy="${y}" r="${r*.6}" fill="#fff2d0" opacity="${a}"/>`}
+  // drifting mist in front
+  o+=`<ellipse cx="${200+t*8}" cy="1700" rx="420" ry="70" fill="#e8c4d0" opacity=".12" filter="url(#b45)"/><ellipse cx="${900-t*6}" cy="1760" rx="380" ry="60" fill="#e8c4d0" opacity=".1" filter="url(#b45)"/>`;
+  o+=`</g>`;
+  // title: refined, champagne gold, soft glow (screen-fixed)
+  const ta=cl((t-.3)/1.2);
+  o+=`<g opacity="${ta}" transform="translate(0,${(1-eio(ta))*14})"><text x="540" y="300" text-anchor="middle" font-family="Cinzel" font-weight="600" font-size="112" letter-spacing="10" fill="${GOLD}" filter="url(#tglow)">MARK 12.12</text>
+    <line x1="330" y1="345" x2="510" y2="345" stroke="${GOLD}" stroke-width="1.5" opacity=".7"/><circle cx="540" cy="345" r="4" fill="${GOLD}"/><line x1="570" y1="345" x2="750" y2="345" stroke="${GOLD}" stroke-width="1.5" opacity=".7"/>
+    <text x="540" y="420" text-anchor="middle" font-family="Cormorant" font-style="italic" font-weight="500" font-size="58" fill="#f6e6d6" opacity=".92">two planets turn around that day</text></g>`;
+  o+=`<rect width="1080" height="1920" fill="url(#vig)"/><rect width="1080" height="1920" filter="url(#grain)"/>`;
+  document.getElementById('s').innerHTML=o;
+};
+setFrame(+(new URLSearchParams(location.search).get('t')||4));
+</script></body></html>
