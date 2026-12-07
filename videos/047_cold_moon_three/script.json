@@ -1,0 +1,126 @@
+{
+ "title": "The Cold Moon Changes These 3 Signs",
+ "format": "storybook",
+ "scenes": "scenes_moon_three.js",
+ "voice": "af_nicole:0.7,af_heart:0.3",
+ "speed": 1.1,
+ "ending": "loop",
+ "palette": "royal",
+ "look": {
+  "style": "moonlight"
+ },
+ "hook": [
+  "WHICH SIGN",
+  "will the last full moon of 2026",
+  "CHANGE THE MOST?"
+ ],
+ "keys": [
+  "Cold Moon",
+  "career",
+  "partners",
+  "own sign",
+  "lighter",
+  "stayed",
+  "moonlight",
+  "never mine"
+ ],
+ "segments": [
+  {
+   "id": "hook",
+   "set": "platform",
+   "text": "Which sign will the last full moon of 2026 change the most?"
+  },
+  {
+   "id": "sky",
+   "set": "moonvault",
+   "text": "On December 24th, the Cold Moon rises full in Cancer, closer to Earth than almost any night this year."
+  },
+  {
+   "id": "sky2",
+   "set": "moonvault2",
+   "text": "And it doesn't ask what you want. It shows what you've been carrying."
+  },
+  {
+   "id": "l1",
+   "set": "office",
+   "text": "Number three: Libra. It lights up your career.",
+   "title": "#3 · LIBRA",
+   "glyph": "♎",
+   "sub": "your career"
+  },
+  {
+   "id": "l2",
+   "set": "office2",
+   "text": "You've been the calm one at work, holding everyone's mess.",
+   "title": "#3 · LIBRA",
+   "glyph": "♎",
+   "sub": "your career"
+  },
+  {
+   "id": "l3",
+   "set": "lift",
+   "text": "This moon lets you put it down and say: that was never mine to carry.",
+   "title": "#3 · LIBRA",
+   "glyph": "♎",
+   "sub": "your career"
+  },
+  {
+   "id": "c1",
+   "set": "stairs",
+   "text": "Number two: Capricorn. It falls in your house of partners.",
+   "title": "#2 · CAPRICORN",
+   "glyph": "♑",
+   "sub": "your partners"
+  },
+  {
+   "id": "c2",
+   "set": "table",
+   "text": "You've been strong alone for so long, being held feels strange.",
+   "title": "#2 · CAPRICORN",
+   "glyph": "♑",
+   "sub": "your partners"
+  },
+  {
+   "id": "c3",
+   "set": "gate",
+   "text": "This moon shows you who stayed. Let them a little closer.",
+   "title": "#2 · CAPRICORN",
+   "glyph": "♑",
+   "sub": "your partners"
+  },
+  {
+   "id": "k1",
+   "set": "tidepool",
+   "text": "And number one: Cancer. The full moon is in your own sign.",
+   "title": "#1 · CANCER",
+   "glyph": "♋",
+   "sub": "yourself"
+  },
+  {
+   "id": "k2",
+   "set": "busstop",
+   "text": "You remember every feeling, even the ones that hurt you.",
+   "title": "#1 · CANCER",
+   "glyph": "♋",
+   "sub": "yourself"
+  },
+  {
+   "id": "k3",
+   "set": "fountain",
+   "text": "Under this moon, the tears you never cried finally come, and they leave you lighter.",
+   "title": "#1 · CANCER",
+   "glyph": "♋",
+   "sub": "yourself"
+  },
+  {
+   "id": "step",
+   "set": "sill",
+   "text": "That night, write one feeling on paper, and let the moonlight keep it."
+  },
+  {
+   "id": "cta",
+   "set": "platform2",
+   "text": "Save this for the twenty-fourth, follow for your sky, and tell me…"
+  }
+ ]
+}

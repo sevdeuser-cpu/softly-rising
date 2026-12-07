@@ -1,0 +1,863 @@
+{
+ "duration": 66.485,
+ "segments": [
+  {
+   "id": "hook",
+   "set": "platform",
+   "text": "Which sign will the last full moon of 2026 change the most?",
+   "start": 0.12,
+   "end": 5.598,
+   "words": [
+    {
+     "w": "Which",
+     "t": 0.12
+    },
+    {
+     "w": "sign",
+     "t": 0.638
+    },
+    {
+     "w": "will",
+     "t": 1.082
+    },
+    {
+     "w": "the",
+     "t": 1.527
+    },
+    {
+     "w": "last",
+     "t": 1.897
+    },
+    {
+     "w": "full",
+     "t": 2.341
+    },
+    {
+     "w": "moon",
+     "t": 2.785
+    },
+    {
+     "w": "of",
+     "t": 3.229
+    },
+    {
+     "w": "2026",
+     "t": 3.525
+    },
+    {
+     "w": "change",
+     "t": 3.97
+    },
+    {
+     "w": "the",
+     "t": 4.562
+    },
+    {
+     "w": "most?",
+     "t": 4.932
+    }
+   ]
+  },
+  {
+   "id": "sky",
+   "set": "moonvault",
+   "text": "On December 24th, the Cold Moon rises full in Cancer, closer to Earth than almost any night this year.",
+   "start": 5.818,
+   "end": 13.97,
+   "words": [
+    {
+     "w": "On",
+     "t": 5.818
+    },
+    {
+     "w": "December",
+     "t": 6.073
+    },
+    {
+     "w": "24th,",
+     "t": 6.71
+    },
+    {
+     "w": "the",
+     "t": 7.283
+    },
+    {
+     "w": "Cold",
+     "t": 7.602
+    },
+    {
+     "w": "Moon",
+     "t": 7.984
+    },
+    {
+     "w": "rises",
+     "t": 8.366
+    },
+    {
+     "w": "full",
+     "t": 8.812
+    },
+    {
+     "w": "in",
+     "t": 9.194
+    },
+    {
+     "w": "Cancer,",
+     "t": 9.448
+    },
+    {
+     "w": "closer",
+     "t": 10.149
+    },
+    {
+     "w": "to",
+     "t": 10.658
+    },
+    {
+     "w": "Earth",
+     "t": 10.913
+    },
+    {
+     "w": "than",
+     "t": 11.359
+    },
+    {
+     "w": "almost",
+     "t": 11.741
+    },
+    {
+     "w": "any",
+     "t": 12.251
+    },
+    {
+     "w": "night",
+     "t": 12.569
+    },
+    {
+     "w": "this",
+     "t": 13.015
+    },
+    {
+     "w": "year.",
+     "t": 13.397
+    }
+   ]
+  },
+  {
+   "id": "sky2",
+   "set": "moonvault2",
+   "text": "And it doesn't ask what you want. It shows what you've been carrying.",
+   "start": 14.19,
+   "end": 18.337,
+   "words": [
+    {
+     "w": "And",
+     "t": 14.19
+    },
+    {
+     "w": "it",
+     "t": 14.428
+    },
+    {
+     "w": "doesn't",
+     "t": 14.619
+    },
+    {
+     "w": "ask",
+     "t": 15.048
+    },
+    {
+     "w": "what",
+     "t": 15.286
+    },
+    {
+     "w": "you",
+     "t": 15.572
+    },
+    {
+     "w": "want.",
+     "t": 15.811
+    },
+    {
+     "w": "It",
+     "t": 16.24
+    },
+    {
+     "w": "shows",
+     "t": 16.43
+    },
+    {
+     "w": "what",
+     "t": 16.764
+    },
+    {
+     "w": "you've",
+     "t": 17.05
+    },
+    {
+     "w": "been",
+     "t": 17.431
+    },
+    {
+     "w": "carrying.",
+     "t": 17.717
+    }
+   ]
+  },
+  {
+   "id": "l1",
+   "set": "office",
+   "text": "Number three: Libra. It lights up your career.",
+   "title": "#3 \u00b7 LIBRA",
+   "glyph": "\u264e",
+   "sub": "your career",
+   "start": 18.557,
+   "end": 21.769,
+   "words": [
+    {
+     "w": "Number",
+     "t": 18.557
+    },
+    {
+     "w": "three:",
+     "t": 19.0
+    },
+    {
+     "w": "Libra.",
+     "t": 19.388
+    },
+    {
+     "w": "It",
+     "t": 19.941
+    },
+    {
+     "w": "lights",
+     "t": 20.163
+    },
+    {
+     "w": "up",
+     "t": 20.606
+    },
+    {
+     "w": "your",
+     "t": 20.827
+    },
+    {
+     "w": "career.",
+     "t": 21.159
+    }
+   ]
+  },
+  {
+   "id": "l2",
+   "set": "office2",
+   "text": "You've been the calm one at work, holding everyone's mess.",
+   "title": "#3 \u00b7 LIBRA",
+   "glyph": "\u264e",
+   "sub": "your career",
+   "start": 21.989,
+   "end": 25.615,
+   "words": [
+    {
+     "w": "You've",
+     "t": 21.989
+    },
+    {
+     "w": "been",
+     "t": 22.386
+    },
+    {
+     "w": "the",
+     "t": 22.684
+    },
+    {
+     "w": "calm",
+     "t": 22.932
+    },
+    {
+     "w": "one",
+     "t": 23.23
+    },
+    {
+     "w": "at",
+     "t": 23.479
+    },
+    {
+     "w": "work,",
+     "t": 23.678
+    },
+    {
+     "w": "holding",
+     "t": 24.125
+    },
+    {
+     "w": "everyone's",
+     "t": 24.572
+    },
+    {
+     "w": "mess.",
+     "t": 25.168
+    }
+   ]
+  },
+  {
+   "id": "l3",
+   "set": "lift",
+   "text": "This moon lets you put it down and say: that was never mine to carry.",
+   "title": "#3 \u00b7 LIBRA",
+   "glyph": "\u264e",
+   "sub": "your career",
+   "start": 25.835,
+   "end": 30.362,
+   "words": [
+    {
+     "w": "This",
+     "t": 25.835
+    },
+    {
+     "w": "moon",
+     "t": 26.151
+    },
+    {
+     "w": "lets",
+     "t": 26.467
+    },
+    {
+     "w": "you",
+     "t": 26.782
+    },
+    {
+     "w": "put",
+     "t": 27.046
+    },
+    {
+     "w": "it",
+     "t": 27.309
+    },
+    {
+     "w": "down",
+     "t": 27.519
+    },
+    {
+     "w": "and",
+     "t": 27.835
+    },
+    {
+     "w": "say:",
+     "t": 28.098
+    },
+    {
+     "w": "that",
+     "t": 28.362
+    },
+    {
+     "w": "was",
+     "t": 28.677
+    },
+    {
+     "w": "never",
+     "t": 28.941
+    },
+    {
+     "w": "mine",
+     "t": 29.309
+    },
+    {
+     "w": "to",
+     "t": 29.625
+    },
+    {
+     "w": "carry.",
+     "t": 29.836
+    }
+   ]
+  },
+  {
+   "id": "c1",
+   "set": "stairs",
+   "text": "Number two: Capricorn. It falls in your house of partners.",
+   "title": "#2 \u00b7 CAPRICORN",
+   "glyph": "\u2651",
+   "sub": "your partners",
+   "start": 30.582,
+   "end": 34.784,
+   "words": [
+    {
+     "w": "Number",
+     "t": 30.582
+    },
+    {
+     "w": "two:",
+     "t": 31.049
+    },
+    {
+     "w": "Capricorn.",
+     "t": 31.341
+    },
+    {
+     "w": "It",
+     "t": 32.158
+    },
+    {
+     "w": "falls",
+     "t": 32.391
+    },
+    {
+     "w": "in",
+     "t": 32.8
+    },
+    {
+     "w": "your",
+     "t": 33.033
+    },
+    {
+     "w": "house",
+     "t": 33.384
+    },
+    {
+     "w": "of",
+     "t": 33.792
+    },
+    {
+     "w": "partners.",
+     "t": 34.026
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "set": "table",
+   "text": "You've been strong alone for so long, being held feels strange.",
+   "title": "#2 \u00b7 CAPRICORN",
+   "glyph": "\u2651",
+   "sub": "your partners",
+   "start": 35.004,
+   "end": 39.039,
+   "words": [
+    {
+     "w": "You've",
+     "t": 35.004
+    },
+    {
+     "w": "been",
+     "t": 35.413
+    },
+    {
+     "w": "strong",
+     "t": 35.719
+    },
+    {
+     "w": "alone",
+     "t": 36.128
+    },
+    {
+     "w": "for",
+     "t": 36.485
+    },
+    {
+     "w": "so",
+     "t": 36.741
+    },
+    {
+     "w": "long,",
+     "t": 36.945
+    },
+    {
+     "w": "being",
+     "t": 37.405
+    },
+    {
+     "w": "held",
+     "t": 37.762
+    },
+    {
+     "w": "feels",
+     "t": 38.068
+    },
+    {
+     "w": "strange.",
+     "t": 38.426
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "set": "gate",
+   "text": "This moon shows you who stayed. Let them a little closer.",
+   "title": "#2 \u00b7 CAPRICORN",
+   "glyph": "\u2651",
+   "sub": "your partners",
+   "start": 39.259,
+   "end": 42.92,
+   "words": [
+    {
+     "w": "This",
+     "t": 39.259
+    },
+    {
+     "w": "moon",
+     "t": 39.56
+    },
+    {
+     "w": "shows",
+     "t": 39.861
+    },
+    {
+     "w": "you",
+     "t": 40.212
+    },
+    {
+     "w": "who",
+     "t": 40.462
+    },
+    {
+     "w": "stayed.",
+     "t": 40.713
+    },
+    {
+     "w": "Let",
+     "t": 41.265
+    },
+    {
+     "w": "them",
+     "t": 41.516
+    },
+    {
+     "w": "a",
+     "t": 41.816
+    },
+    {
+     "w": "little",
+     "t": 41.967
+    },
+    {
+     "w": "closer.",
+     "t": 42.368
+    }
+   ]
+  },
+  {
+   "id": "k1",
+   "set": "tidepool",
+   "text": "And number one: Cancer. The full moon is in your own sign.",
+   "title": "#1 \u00b7 CANCER",
+   "glyph": "\u264b",
+   "sub": "yourself",
+   "start": 43.14,
+   "end": 47.227,
+   "words": [
+    {
+     "w": "And",
+     "t": 43.14
+    },
+    {
+     "w": "number",
+     "t": 43.416
+    },
+    {
+     "w": "one:",
+     "t": 43.858
+    },
+    {
+     "w": "Cancer.",
+     "t": 44.134
+    },
+    {
+     "w": "The",
+     "t": 44.742
+    },
+    {
+     "w": "full",
+     "t": 45.018
+    },
+    {
+     "w": "moon",
+     "t": 45.349
+    },
+    {
+     "w": "is",
+     "t": 45.681
+    },
+    {
+     "w": "in",
+     "t": 45.901
+    },
+    {
+     "w": "your",
+     "t": 46.122
+    },
+    {
+     "w": "own",
+     "t": 46.454
+    },
+    {
+     "w": "sign.",
+     "t": 46.73
+    }
+   ]
+  },
+  {
+   "id": "k2",
+   "set": "busstop",
+   "text": "You remember every feeling, even the ones that hurt you.",
+   "title": "#1 \u00b7 CANCER",
+   "glyph": "\u264b",
+   "sub": "yourself",
+   "start": 47.447,
+   "end": 50.931,
+   "words": [
+    {
+     "w": "You",
+     "t": 47.447
+    },
+    {
+     "w": "remember",
+     "t": 47.693
+    },
+    {
+     "w": "every",
+     "t": 48.183
+    },
+    {
+     "w": "feeling,",
+     "t": 48.527
+    },
+    {
+     "w": "even",
+     "t": 49.116
+    },
+    {
+     "w": "the",
+     "t": 49.41
+    },
+    {
+     "w": "ones",
+     "t": 49.655
+    },
+    {
+     "w": "that",
+     "t": 49.95
+    },
+    {
+     "w": "hurt",
+     "t": 50.244
+    },
+    {
+     "w": "you.",
+     "t": 50.539
+    }
+   ]
+  },
+  {
+   "id": "k3",
+   "set": "fountain",
+   "text": "Under this moon, the tears you never cried finally come, and they leave you lighter.",
+   "title": "#1 \u00b7 CANCER",
+   "glyph": "\u264b",
+   "sub": "yourself",
+   "start": 51.151,
+   "end": 56.642,
+   "words": [
+    {
+     "w": "Under",
+     "t": 51.151
+    },
+    {
+     "w": "this",
+     "t": 51.514
+    },
+    {
+     "w": "moon,",
+     "t": 51.825
+    },
+    {
+     "w": "the",
+     "t": 52.291
+    },
+    {
+     "w": "tears",
+     "t": 52.55
+    },
+    {
+     "w": "you",
+     "t": 52.913
+    },
+    {
+     "w": "never",
+     "t": 53.172
+    },
+    {
+     "w": "cried",
+     "t": 53.534
+    },
+    {
+     "w": "finally",
+     "t": 53.897
+    },
+    {
+     "w": "come,",
+     "t": 54.363
+    },
+    {
+     "w": "and",
+     "t": 54.829
+    },
+    {
+     "w": "they",
+     "t": 55.088
+    },
+    {
+     "w": "leave",
+     "t": 55.399
+    },
+    {
+     "w": "you",
+     "t": 55.762
+    },
+    {
+     "w": "lighter.",
+     "t": 56.021
+    }
+   ]
+  },
+  {
+   "id": "step",
+   "set": "sill",
+   "text": "That night, write one feeling on paper, and let the moonlight keep it.",
+   "start": 56.862,
+   "end": 61.296,
+   "words": [
+    {
+     "w": "That",
+     "t": 56.862
+    },
+    {
+     "w": "night,",
+     "t": 57.158
+    },
+    {
+     "w": "write",
+     "t": 57.65
+    },
+    {
+     "w": "one",
+     "t": 57.995
+    },
+    {
+     "w": "feeling",
+     "t": 58.242
+    },
+    {
+     "w": "on",
+     "t": 58.685
+    },
+    {
+     "w": "paper,",
+     "t": 58.882
+    },
+    {
+     "w": "and",
+     "t": 59.375
+    },
+    {
+     "w": "let",
+     "t": 59.621
+    },
+    {
+     "w": "the",
+     "t": 59.867
+    },
+    {
+     "w": "moonlight",
+     "t": 60.114
+    },
+    {
+     "w": "keep",
+     "t": 60.655
+    },
+    {
+     "w": "it.",
+     "t": 60.951
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "set": "platform2",
+   "text": "Save this for the twenty-fourth, follow for your sky, and tell me\u2026",
+   "start": 61.516,
+   "end": 65.915,
+   "words": [
+    {
+     "w": "Save",
+     "t": 61.516
+    },
+    {
+     "w": "this",
+     "t": 61.842
+    },
+    {
+     "w": "for",
+     "t": 62.168
+    },
+    {
+     "w": "the",
+     "t": 62.439
+    },
+    {
+     "w": "twenty-fourth,",
+     "t": 62.711
+    },
+    {
+     "w": "follow",
+     "t": 63.634
+    },
+    {
+     "w": "for",
+     "t": 64.069
+    },
+    {
+     "w": "your",
+     "t": 64.34
+    },
+    {
+     "w": "sky,",
+     "t": 64.666
+    },
+    {
+     "w": "and",
+     "t": 65.1
+    },
+    {
+     "w": "tell",
+     "t": 65.372
+    },
+    {
+     "w": "me\u2026",
+     "t": 65.698
+    }
+   ]
+  }
+ ],
+ "hook": [
+  "WHICH SIGN",
+  "will the last full moon of 2026",
+  "CHANGE THE MOST?"
+ ],
+ "keys": [
+  "Cold Moon",
+  "career",
+  "partners",
+  "own sign",
+  "lighter",
+  "stayed",
+  "moonlight",
+  "never mine"
+ ],
+ "look": {
+  "style": "moonlight"
+ },
+ "format": "storybook",
+ "ending": "loop",
+ "palette": "royal"
+}

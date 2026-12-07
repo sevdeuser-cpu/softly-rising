@@ -693,5 +693,22 @@
   "scenes_count": 14,
   "duration": 64,
   "note": "user request: 12 signs 12 hidden talents; 13 new places (hall of 12 doors, harbor, pottery workshop, café, attic, theatre stage, greenhouse, parlour, park bench, classroom, clock tower, inventor's studio, lakeside piano)"
+ },
+ {
+  "id": "047_cold_moon_three",
+  "pillar": 3,
+  "plan": "§8 row 10",
+  "format": "storybook",
+  "structure": "S2 countdown",
+  "opening": "question",
+  "technique": "flat vector storybook",
+  "style": "moonlight",
+  "palette": "royal",
+  "version": "v2",
+  "date": "2026-12-07",
+  "scenes": "scenes_moon_three.js",
+  "scenes_count": 14,
+  "duration": 66,
+  "note": "Full moon 24 Dec 01:28 UTC Cancer 1.9°, 356,738 km (ephem). #3 Libra (10th), #2 Capricorn (7th), #1 Cancer (1st). New places: station platform, moon vault, night office, lift, tower stairs, long table, snowy gate, tide pool, bus stop, fountain square, window sill"
  }
 ]

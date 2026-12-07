@@ -258,7 +258,7 @@ yerine bu model geçerlidir; §4b'nin SES profilleri ve yumuşak geçişleri kul
 | 7 | 15 Ara | 3 Signs Coming Home 🏡 | Aslan (Venüs 4.), Başak (Yeni Ay 4.), Koç (Soğuk Ay 4.) | YAPILDI 039 editorial × editoryal × S12 timeline (bulut) |
 | 8 | 17 Ara | 3 Signs Getting Their Spark Back ✨ (5. ev = keyif, yaratıcılık, flört; eski "adventure/9. ev" yanlıştı) | Yengeç (Venüs 5.), Aslan (Yeni Ay 5.), Başak (Güneş 5., 21 Ara sonrası) | YAPILDI 041 secret × halftone × S14 gizli kelime "JOY" (bulut) |
 | 9 | 19 Ara | 3 Signs Who Need Rest Before the Solstice 🌙 | Yay (Venüs 12.), Oğlak (Yeni Ay 12.), Kova (Güneş 12.) | YAPILDI 043 quiz × tek altın çizgi × S6 "ilk ne görüyorsun" (bulut) |
-| 10 | 22 Ara | 3 Signs the Cold Moon Changes Most 🌕 | Yengeç (dolunay kendi burcu), Oğlak (7.), Terazi (10.) | öneri S5 story |
+| 10 | 22 Ara | 3 Signs the Cold Moon Changes Most 🌕 | Yengeç (dolunay kendi burcu), Oğlak (7.), Terazi (10.) | YAPILDI 047 storybook × S2 countdown × soru (bulut, 7 Ara) |
 > NOT (2 Ara): Tüm ev numaraları tam-burç hesabıyla yeniden doğrulandı (ev = (gezegen burcu − Güneş burcu) mod 12 + 1).
 > Eski planda satır 1 (Balık), 5 (Kova: 8. değil 6.), 6 ve 8 yanlıştı; düzeltildi. Her satır üretimden önce yine kontrol edilir.
 > Bu satırların başlıkları "3 Signs…" kalıbında olmak zorunda değil; senaryo planına uygun yeni başlık yaz.
@@ -307,6 +307,9 @@ yerine bu model geçerlidir; §4b'nin SES profilleri ve yumuşak geçişleri kul
   S1 list × cüretli iddia, dusk, dawn sesi, 64 sn loop, 14 sahne / 13 yeni mekân: 12 kapılı salon, liman, çömlek atölyesi, kafe, çatı katı,
   tiyatro sahnesi, sera, salon, park bankı, sınıf, saat kulesi, mucit atölyesi, göl kıyısında piyano; `scenes_talents.js`).
   Not: S1 list (10 videoda 1 kez) bu videoda kullanıldı → sonraki 9 videoda S1 yok.
+  Aynı gün 047 "The Last Full Moon of 2026 Changes These 3 Signs Most" (§8 satır 10; storybook × S2 countdown × soru, royal, moonlight,
+  66 sn, 11 yeni mekân; `scenes_moon_three.js` — DİKKAT: `scenes_coldmoon.js` PC'nin 003 videosuna ait, yeni dosya adını önce `ls` ile kontrol et).
+  Aynı gün iki video format dışında tüm eksenlerde farklı (format = storybook, §4d kararı). §8 planı tamamlandı.
 
 ## 10. Bekleyenler
 - Google Cloud API anahtarı (TTS / YouTube Data API / Gemini) — gelmedi.
