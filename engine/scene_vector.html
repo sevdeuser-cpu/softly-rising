@@ -371,9 +371,10 @@ window.setFrame=(t)=>{
   // hook title (first segment): pop + shake, captions hidden underneath
   const H=document.getElementById('hooktxt'), hk=segs[0];
   if(!H.dataset.ok){const hl=TL.hook||['YOUR BIRTH DAY','is secretly a','PLANET'];H.innerHTML=hl.map((x,j)=>`<div class="${j%2?'h2':'h1'}"${!(j%2)&&x.length>11?` style="font-size:${Math.floor(118*11/x.length)}px"`:''}>${x}</div>`).join('');   /* long hook lines shrink to fit */H.dataset.ok=1}
-  if(k===0){const pp=eb(t/.45), sh=t<.35?(Math.sin(t*90)*8*(1-t/.35)):0, out=1-eo((t-(C[1]-.35))/.3);
-    H.style.opacity=Math.min(cl(t/.15),out); H.style.transform=`translate(${sh}px,${-sh*.6}px) scale(${.7+.3*pp})`;
-    [...H.children].forEach((el,j)=>{const q=eb((t-j*.32)/.45);el.style.opacity=cl((t-j*.32)/.15);el.style.transform=`scale(${.5+.5*q})`})}
+  if(k===0){const ht=TL.ending==='loop'?t+1.3:t;   // loop: the hook is already complete on frame 0, matching the last frames
+    const pp=eb(ht/.45), sh=ht<.35?(Math.sin(ht*90)*8*(1-ht/.35)):0, out=1-eo((t-(C[1]-.35))/.3);
+    H.style.opacity=Math.min(cl(ht/.15),out); H.style.transform=`translate(${sh}px,${-sh*.6}px) scale(${.7+.3*pp})`;
+    [...H.children].forEach((el,j)=>{const q=eb((ht-j*.32)/.45);el.style.opacity=cl((ht-j*.32)/.15);el.style.transform=`scale(${.5+.5*q})`})}
   else H.style.opacity=0;
   // progress bar over the 7 days
   const days=segs.filter(x=>x.day||x.title), di=days.indexOf(s);
