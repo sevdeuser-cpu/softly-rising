@@ -10,11 +10,19 @@ const MIME = { '.html': 'text/html', '.js': 'text/javascript', '.json': 'applica
   const srv = http.createServer((q, r) => { const f = path.join(ROOT, decodeURIComponent(q.url.split('?')[0]));
     fs.readFile(f, (e, d) => { if (e) { r.writeHead(404); return r.end(); } r.writeHead(200, { 'Content-Type': MIME[path.extname(f)] || 'application/octet-stream' }); r.end(PAL.theme(d, f, PALNAME)); }); });
   await new Promise(r => srv.listen(0, r)); const port = srv.address().port;
-  const b = await chromium.launch(fs.existsSync('/opt/pw-browsers/chromium') ? { executablePath: '/opt/pw-browsers/chromium' } : {});
-  const p = await b.newPage({ viewport: { width: 1080, height: 1920 }, deviceScaleFactor: 1 });
-  p.on('console', m => m.type() === 'error' && console.error('page:', m.text()));
-  await p.goto(`http://localhost:${port}/${scene}${scene.includes('?')?'&':'?'}v=${vdir.replace(/\/$/,'')}`); await p.evaluate(() => window.init()); await p.evaluate(() => document.fonts.ready);
-  await p.waitForTimeout(300);
+  let b, p;
+  // (re)open the browser on the scene. setFrame(t) depends only on t, so a fresh page can continue from any frame.
+  const open = async () => {
+    b = await chromium.launch(fs.existsSync('/opt/pw-browsers/chromium') ? { executablePath: '/opt/pw-browsers/chromium' } : {});
+    p = await b.newPage({ viewport: { width: 1080, height: 1920 }, deviceScaleFactor: 1 });
+    p.on('console', m => m.type() === 'error' && console.error('page:', m.text()));
+    await p.goto(`http://localhost:${port}/${scene}${scene.includes('?')?'&':'?'}v=${vdir.replace(/\/$/,'')}`, { timeout: 120000 });
+    await p.evaluate(() => window.init()); await p.evaluate(() => document.fonts.ready); await p.waitForTimeout(300);
+  };
+  const shut = async () => { if (b) await Promise.race([b.close().catch(() => {}), new Promise(r => setTimeout(r, 15000))]); b = p = null; };
+  const reopen = async () => { for (let k = 1; ; k++) { await shut(); try { return await open(); } catch (e) { if (k >= 4) throw e; console.error(`browser did not open (${k}), waiting`); await new Promise(r => setTimeout(r, 20000 * k)); } } };
+  const limit = (job, ms) => { let h; job.catch(() => {}); return Promise.race([job, new Promise((_, no) => { h = setTimeout(() => no(new Error('setFrame hung')), ms); })]).finally(() => clearTimeout(h)); };
+  await reopen();
   const tl = JSON.parse(fs.readFileSync(path.join(vdir, 'timeline.json')));
   if (flag === '--stills') {
     for (const t of list.split(',').map(Number)) { await p.evaluate(t => window.setFrame(t), t); await p.waitForTimeout(60);
@@ -26,11 +34,14 @@ const MIME = { '.html': 'text/html', '.js': 'text/javascript', '.json': 'applica
       '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '256k', '-ar', '48000', '-shortest', '-movflags', '+faststart', out], { stdio: ['pipe', 'inherit', 'inherit'] });
     const t0 = Date.now();
     for (let i = 0; i < N; i++) {
-      await p.evaluate(t => window.setFrame(t), i / fps);
-      let buf;   // slow machines (or a busy CPU) can blow past Playwright's 30 s default: wait longer and retry
+      if (i && i % 400 === 0) await reopen();   // low-memory PCs: a fresh browser gives its memory back
+      let buf;   // the browser can hang or be killed when memory runs out: reopen it and redo the same frame
       for (let tries = 0; ; tries++) {
-        try { buf = await p.screenshot({ type: 'jpeg', quality: 93, timeout: 120000 }); break; }
-        catch (e) { if (tries >= 2) throw e; console.error(`frame ${i}: screenshot retry ${tries + 1}`); }
+        try { await limit(p.evaluate(t => window.setFrame(t), i / fps), 90000); buf = await p.screenshot({ type: 'jpeg', quality: 93, timeout: 60000 }); break; }
+        catch (e) {
+          if (tries >= 5 || /(Reference|Type|Syntax|Range)Error/.test(e.message)) throw e;   // a bug in the scene: fail at once
+          console.error(`frame ${i}: ${e.message.split(String.fromCharCode(10))[0]} -> reopening browser (${tries + 1})`); await reopen();
+        }
       }
       if (!ff.stdin.write(buf)) await new Promise(r => ff.stdin.once('drain', r));
       if (i % 300 === 0) console.log(`frame ${i}/${N}  ${((Date.now() - t0) / 1000).toFixed(0)}s`);
@@ -38,5 +49,5 @@ const MIME = { '.html': 'text/html', '.js': 'text/javascript', '.json': 'applica
     ff.stdin.end(); await new Promise(r => ff.on('close', r));
     console.log('wrote', out);
   }
-  await b.close(); srv.close();
+  await shut(); srv.close(); process.exit(0);
 })();
