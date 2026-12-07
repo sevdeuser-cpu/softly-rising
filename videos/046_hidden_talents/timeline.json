@@ -1,0 +1,762 @@
+{
+ "duration": 63.989,
+ "segments": [
+  {
+   "id": "hook",
+   "set": "gallery",
+   "text": "Every sign hides one talent it almost never uses. Find yours.",
+   "start": 0.12,
+   "end": 5.407,
+   "words": [
+    {
+     "w": "Every",
+     "t": 0.12
+    },
+    {
+     "w": "sign",
+     "t": 0.601
+    },
+    {
+     "w": "hides",
+     "t": 1.013
+    },
+    {
+     "w": "one",
+     "t": 1.493
+    },
+    {
+     "w": "talent",
+     "t": 1.837
+    },
+    {
+     "w": "it",
+     "t": 2.386
+    },
+    {
+     "w": "almost",
+     "t": 2.66
+    },
+    {
+     "w": "never",
+     "t": 3.21
+    },
+    {
+     "w": "uses.",
+     "t": 3.69
+    },
+    {
+     "w": "Find",
+     "t": 4.308
+    },
+    {
+     "w": "yours.",
+     "t": 4.72
+    }
+   ]
+  },
+  {
+   "id": "aries",
+   "set": "harbor",
+   "title": "ARIES",
+   "glyph": "\u2648",
+   "sub": "beginnings",
+   "text": "Aries, yours is beginnings. You start what others only talk about.",
+   "start": 5.627,
+   "end": 10.69,
+   "words": [
+    {
+     "w": "Aries,",
+     "t": 5.627
+    },
+    {
+     "w": "yours",
+     "t": 6.23
+    },
+    {
+     "w": "is",
+     "t": 6.652
+    },
+    {
+     "w": "beginnings.",
+     "t": 6.893
+    },
+    {
+     "w": "You",
+     "t": 7.797
+    },
+    {
+     "w": "start",
+     "t": 8.098
+    },
+    {
+     "w": "what",
+     "t": 8.52
+    },
+    {
+     "w": "others",
+     "t": 8.881
+    },
+    {
+     "w": "only",
+     "t": 9.364
+    },
+    {
+     "w": "talk",
+     "t": 9.725
+    },
+    {
+     "w": "about.",
+     "t": 10.087
+    }
+   ]
+  },
+  {
+   "id": "taurus",
+   "set": "workshop",
+   "title": "TAURUS",
+   "glyph": "\u2649",
+   "sub": "your hands",
+   "text": "Taurus, your hands. What you build slowly, lasts.",
+   "start": 10.91,
+   "end": 14.255,
+   "words": [
+    {
+     "w": "Taurus,",
+     "t": 10.91
+    },
+    {
+     "w": "your",
+     "t": 11.467
+    },
+    {
+     "w": "hands.",
+     "t": 11.771
+    },
+    {
+     "w": "What",
+     "t": 12.278
+    },
+    {
+     "w": "you",
+     "t": 12.582
+    },
+    {
+     "w": "build",
+     "t": 12.836
+    },
+    {
+     "w": "slowly,",
+     "t": 13.19
+    },
+    {
+     "w": "lasts.",
+     "t": 13.748
+    }
+   ]
+  },
+  {
+   "id": "gemini",
+   "set": "cafe",
+   "title": "GEMINI",
+   "glyph": "\u264a",
+   "sub": "words",
+   "text": "Gemini, words. One sentence from you can change someone's day.",
+   "start": 14.475,
+   "end": 19.144,
+   "words": [
+    {
+     "w": "Gemini,",
+     "t": 14.475
+    },
+    {
+     "w": "words.",
+     "t": 15.125
+    },
+    {
+     "w": "One",
+     "t": 15.716
+    },
+    {
+     "w": "sentence",
+     "t": 16.011
+    },
+    {
+     "w": "from",
+     "t": 16.602
+    },
+    {
+     "w": "you",
+     "t": 16.957
+    },
+    {
+     "w": "can",
+     "t": 17.252
+    },
+    {
+     "w": "change",
+     "t": 17.548
+    },
+    {
+     "w": "someone's",
+     "t": 18.021
+    },
+    {
+     "w": "day.",
+     "t": 18.671
+    }
+   ]
+  },
+  {
+   "id": "cancer",
+   "set": "attic",
+   "title": "CANCER",
+   "glyph": "\u264b",
+   "sub": "memory",
+   "text": "Cancer, memory. You keep the feelings everyone else forgot.",
+   "start": 19.364,
+   "end": 23.566,
+   "words": [
+    {
+     "w": "Cancer,",
+     "t": 19.364
+    },
+    {
+     "w": "memory.",
+     "t": 19.98
+    },
+    {
+     "w": "You",
+     "t": 20.597
+    },
+    {
+     "w": "keep",
+     "t": 20.877
+    },
+    {
+     "w": "the",
+     "t": 21.213
+    },
+    {
+     "w": "feelings",
+     "t": 21.493
+    },
+    {
+     "w": "everyone",
+     "t": 22.053
+    },
+    {
+     "w": "else",
+     "t": 22.614
+    },
+    {
+     "w": "forgot.",
+     "t": 22.95
+    }
+   ]
+  },
+  {
+   "id": "leo",
+   "set": "stage",
+   "title": "LEO",
+   "glyph": "\u264c",
+   "sub": "courage",
+   "text": "Leo, courage. You go first, and shy people feel brave.",
+   "start": 23.786,
+   "end": 27.95,
+   "words": [
+    {
+     "w": "Leo,",
+     "t": 23.786
+    },
+    {
+     "w": "courage.",
+     "t": 24.243
+    },
+    {
+     "w": "You",
+     "t": 24.927
+    },
+    {
+     "w": "go",
+     "t": 25.212
+    },
+    {
+     "w": "first,",
+     "t": 25.44
+    },
+    {
+     "w": "and",
+     "t": 26.011
+    },
+    {
+     "w": "shy",
+     "t": 26.296
+    },
+    {
+     "w": "people",
+     "t": 26.581
+    },
+    {
+     "w": "feel",
+     "t": 27.037
+    },
+    {
+     "w": "brave.",
+     "t": 27.38
+    }
+   ]
+  },
+  {
+   "id": "virgo",
+   "set": "greenhouse",
+   "title": "VIRGO",
+   "glyph": "\u264d",
+   "sub": "noticing",
+   "text": "Virgo, noticing. You see the crack before it breaks.",
+   "start": 28.17,
+   "end": 31.711,
+   "words": [
+    {
+     "w": "Virgo,",
+     "t": 28.17
+    },
+    {
+     "w": "noticing.",
+     "t": 28.691
+    },
+    {
+     "w": "You",
+     "t": 29.368
+    },
+    {
+     "w": "see",
+     "t": 29.628
+    },
+    {
+     "w": "the",
+     "t": 29.889
+    },
+    {
+     "w": "crack",
+     "t": 30.149
+    },
+    {
+     "w": "before",
+     "t": 30.513
+    },
+    {
+     "w": "it",
+     "t": 30.93
+    },
+    {
+     "w": "breaks.",
+     "t": 31.138
+    }
+   ]
+  },
+  {
+   "id": "libra",
+   "set": "parlor",
+   "title": "LIBRA",
+   "glyph": "\u264e",
+   "sub": "beauty",
+   "text": "Libra, beauty. You make any moment feel right.",
+   "start": 31.931,
+   "end": 35.004,
+   "words": [
+    {
+     "w": "Libra,",
+     "t": 31.931
+    },
+    {
+     "w": "beauty.",
+     "t": 32.435
+    },
+    {
+     "w": "You",
+     "t": 32.989
+    },
+    {
+     "w": "make",
+     "t": 33.241
+    },
+    {
+     "w": "any",
+     "t": 33.543
+    },
+    {
+     "w": "moment",
+     "t": 33.795
+    },
+    {
+     "w": "feel",
+     "t": 34.198
+    },
+    {
+     "w": "right.",
+     "t": 34.501
+    }
+   ]
+  },
+  {
+   "id": "scorpio",
+   "set": "park",
+   "title": "SCORPIO",
+   "glyph": "\u264f",
+   "sub": "truth",
+   "text": "Scorpio, truth. People tell you what they've told no one.",
+   "start": 35.224,
+   "end": 39.26,
+   "words": [
+    {
+     "w": "Scorpio,",
+     "t": 35.224
+    },
+    {
+     "w": "truth.",
+     "t": 35.879
+    },
+    {
+     "w": "People",
+     "t": 36.424
+    },
+    {
+     "w": "tell",
+     "t": 36.86
+    },
+    {
+     "w": "you",
+     "t": 37.187
+    },
+    {
+     "w": "what",
+     "t": 37.46
+    },
+    {
+     "w": "they've",
+     "t": 37.787
+    },
+    {
+     "w": "told",
+     "t": 38.278
+    },
+    {
+     "w": "no",
+     "t": 38.605
+    },
+    {
+     "w": "one.",
+     "t": 38.823
+    }
+   ]
+  },
+  {
+   "id": "sagittarius",
+   "set": "classroom",
+   "title": "SAGITTARIUS",
+   "glyph": "\u2650",
+   "sub": "teaching",
+   "text": "Sagittarius, teaching. You explain the world, and people get it.",
+   "start": 39.48,
+   "end": 44.09,
+   "words": [
+    {
+     "w": "Sagittarius,",
+     "t": 39.48
+    },
+    {
+     "w": "teaching.",
+     "t": 40.368
+    },
+    {
+     "w": "You",
+     "t": 41.09
+    },
+    {
+     "w": "explain",
+     "t": 41.368
+    },
+    {
+     "w": "the",
+     "t": 41.868
+    },
+    {
+     "w": "world,",
+     "t": 42.146
+    },
+    {
+     "w": "and",
+     "t": 42.701
+    },
+    {
+     "w": "people",
+     "t": 42.979
+    },
+    {
+     "w": "get",
+     "t": 43.423
+    },
+    {
+     "w": "it.",
+     "t": 43.701
+    }
+   ]
+  },
+  {
+   "id": "capricorn",
+   "set": "clocktower",
+   "title": "CAPRICORN",
+   "glyph": "\u2651",
+   "sub": "timing",
+   "text": "Capricorn, timing. You know when to wait, and when to move.",
+   "start": 44.31,
+   "end": 48.434,
+   "words": [
+    {
+     "w": "Capricorn,",
+     "t": 44.31
+    },
+    {
+     "w": "timing.",
+     "t": 45.041
+    },
+    {
+     "w": "You",
+     "t": 45.615
+    },
+    {
+     "w": "know",
+     "t": 45.876
+    },
+    {
+     "w": "when",
+     "t": 46.189
+    },
+    {
+     "w": "to",
+     "t": 46.503
+    },
+    {
+     "w": "wait,",
+     "t": 46.711
+    },
+    {
+     "w": "and",
+     "t": 47.181
+    },
+    {
+     "w": "when",
+     "t": 47.442
+    },
+    {
+     "w": "to",
+     "t": 47.756
+    },
+    {
+     "w": "move.",
+     "t": 47.964
+    }
+   ]
+  },
+  {
+   "id": "aquarius",
+   "set": "studio",
+   "title": "AQUARIUS",
+   "glyph": "\u2652",
+   "sub": "ideas",
+   "text": "Aquarius, ideas. You think of things the world isn't ready for.",
+   "start": 48.654,
+   "end": 53.088,
+   "words": [
+    {
+     "w": "Aquarius,",
+     "t": 48.654
+    },
+    {
+     "w": "ideas.",
+     "t": 49.366
+    },
+    {
+     "w": "You",
+     "t": 49.913
+    },
+    {
+     "w": "think",
+     "t": 50.187
+    },
+    {
+     "w": "of",
+     "t": 50.57
+    },
+    {
+     "w": "things",
+     "t": 50.789
+    },
+    {
+     "w": "the",
+     "t": 51.227
+    },
+    {
+     "w": "world",
+     "t": 51.5
+    },
+    {
+     "w": "isn't",
+     "t": 51.883
+    },
+    {
+     "w": "ready",
+     "t": 52.267
+    },
+    {
+     "w": "for.",
+     "t": 52.65
+    }
+   ]
+  },
+  {
+   "id": "pisces",
+   "set": "lakeside",
+   "title": "PISCES",
+   "glyph": "\u2653",
+   "sub": "feeling",
+   "text": "Pisces, feeling. You hear the music inside every mood.",
+   "start": 53.308,
+   "end": 57.317,
+   "words": [
+    {
+     "w": "Pisces,",
+     "t": 53.308
+    },
+    {
+     "w": "feeling.",
+     "t": 53.938
+    },
+    {
+     "w": "You",
+     "t": 54.625
+    },
+    {
+     "w": "hear",
+     "t": 54.911
+    },
+    {
+     "w": "the",
+     "t": 55.255
+    },
+    {
+     "w": "music",
+     "t": 55.541
+    },
+    {
+     "w": "inside",
+     "t": 55.942
+    },
+    {
+     "w": "every",
+     "t": 56.4
+    },
+    {
+     "w": "mood.",
+     "t": 56.801
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "set": "gallery",
+   "text": "Was that yours? Comment your sign, send this to someone hiding theirs, and go back.",
+   "start": 57.537,
+   "end": 63.419,
+   "words": [
+    {
+     "w": "Was",
+     "t": 57.537
+    },
+    {
+     "w": "that",
+     "t": 57.812
+    },
+    {
+     "w": "yours?",
+     "t": 58.141
+    },
+    {
+     "w": "Comment",
+     "t": 58.691
+    },
+    {
+     "w": "your",
+     "t": 59.186
+    },
+    {
+     "w": "sign,",
+     "t": 59.516
+    },
+    {
+     "w": "send",
+     "t": 60.011
+    },
+    {
+     "w": "this",
+     "t": 60.34
+    },
+    {
+     "w": "to",
+     "t": 60.67
+    },
+    {
+     "w": "someone",
+     "t": 60.89
+    },
+    {
+     "w": "hiding",
+     "t": 61.385
+    },
+    {
+     "w": "theirs,",
+     "t": 61.825
+    },
+    {
+     "w": "and",
+     "t": 62.43
+    },
+    {
+     "w": "go",
+     "t": 62.704
+    },
+    {
+     "w": "back.",
+     "t": 62.924
+    }
+   ]
+  }
+ ],
+ "hook": [
+  "12 SIGNS",
+  "and the talent each one",
+  "HIDES"
+ ],
+ "keys": [
+  "beginnings",
+  "hands",
+  "words",
+  "memory",
+  "courage",
+  "noticing",
+  "beauty",
+  "truth",
+  "teaching",
+  "timing",
+  "ideas",
+  "feeling",
+  "talent"
+ ],
+ "look": {
+  "style": "dawn",
+  "palette": "rising"
+ },
+ "format": "storybook",
+ "ending": "loop",
+ "palette": "dusk"
+}

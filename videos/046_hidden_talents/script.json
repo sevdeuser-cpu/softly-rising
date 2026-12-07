@@ -1,0 +1,141 @@
+{
+ "title": "12 Signs, 12 Hidden Talents",
+ "format": "storybook",
+ "scenes": "scenes_talents.js",
+ "voice": "af_nicole:0.7,af_heart:0.3",
+ "speed": 1.1,
+ "ending": "loop",
+ "palette": "dusk",
+ "look": {
+  "style": "dawn",
+  "palette": "rising"
+ },
+ "hook": [
+  "12 SIGNS",
+  "and the talent each one",
+  "HIDES"
+ ],
+ "keys": [
+  "beginnings",
+  "hands",
+  "words",
+  "memory",
+  "courage",
+  "noticing",
+  "beauty",
+  "truth",
+  "teaching",
+  "timing",
+  "ideas",
+  "feeling",
+  "talent"
+ ],
+ "segments": [
+  {
+   "id": "hook",
+   "set": "gallery",
+   "text": "Every sign hides one talent it almost never uses. Find yours."
+  },
+  {
+   "id": "aries",
+   "set": "harbor",
+   "title": "ARIES",
+   "glyph": "♈",
+   "sub": "beginnings",
+   "text": "Aries, yours is beginnings. You start what others only talk about."
+  },
+  {
+   "id": "taurus",
+   "set": "workshop",
+   "title": "TAURUS",
+   "glyph": "♉",
+   "sub": "your hands",
+   "text": "Taurus, your hands. What you build slowly, lasts."
+  },
+  {
+   "id": "gemini",
+   "set": "cafe",
+   "title": "GEMINI",
+   "glyph": "♊",
+   "sub": "words",
+   "text": "Gemini, words. One sentence from you can change someone's day."
+  },
+  {
+   "id": "cancer",
+   "set": "attic",
+   "title": "CANCER",
+   "glyph": "♋",
+   "sub": "memory",
+   "text": "Cancer, memory. You keep the feelings everyone else forgot."
+  },
+  {
+   "id": "leo",
+   "set": "stage",
+   "title": "LEO",
+   "glyph": "♌",
+   "sub": "courage",
+   "text": "Leo, courage. You go first, and shy people feel brave."
+  },
+  {
+   "id": "virgo",
+   "set": "greenhouse",
+   "title": "VIRGO",
+   "glyph": "♍",
+   "sub": "noticing",
+   "text": "Virgo, noticing. You see the crack before it breaks."
+  },
+  {
+   "id": "libra",
+   "set": "parlor",
+   "title": "LIBRA",
+   "glyph": "♎",
+   "sub": "beauty",
+   "text": "Libra, beauty. You make any moment feel right."
+  },
+  {
+   "id": "scorpio",
+   "set": "park",
+   "title": "SCORPIO",
+   "glyph": "♏",
+   "sub": "truth",
+   "text": "Scorpio, truth. People tell you what they've told no one."
+  },
+  {
+   "id": "sagittarius",
+   "set": "classroom",
+   "title": "SAGITTARIUS",
+   "glyph": "♐",
+   "sub": "teaching",
+   "text": "Sagittarius, teaching. You explain the world, and people get it."
+  },
+  {
+   "id": "capricorn",
+   "set": "clocktower",
+   "title": "CAPRICORN",
+   "glyph": "♑",
+   "sub": "timing",
+   "text": "Capricorn, timing. You know when to wait, and when to move."
+  },
+  {
+   "id": "aquarius",
+   "set": "studio",
+   "title": "AQUARIUS",
+   "glyph": "♒",
+   "sub": "ideas",
+   "text": "Aquarius, ideas. You think of things the world isn't ready for."
+  },
+  {
+   "id": "pisces",
+   "set": "lakeside",
+   "title": "PISCES",
+   "glyph": "♓",
+   "sub": "feeling",
+   "text": "Pisces, feeling. You hear the music inside every mood."
+  },
+  {
+   "id": "cta",
+   "set": "gallery",
+   "text": "Was that yours? Comment your sign, send this to someone hiding theirs, and go back."
+  }
+ ]
+}

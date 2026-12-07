@@ -147,6 +147,8 @@ Jüpiter'in geri dönen izi, kayan yıldız + süper ay, oda + çalar saat 00:12
   kullanılsa bile konuya özel bir çizim (obje/mekân) eklenir.
 - **Sahne SAYISI referans gibi çok (6 Ara, kullanıcı: "çok az sahne var"):** her cümle = ayrı segment = ayrı çizim; ~3–4 sn'de bir
   yeni resim (045: 22 sahne). Süre ortalama ~60 sn (045 ≈ 90 sn idi); tarot/kart-seç daha kısa olabilir (§3).
+- **§4d, §2'nin `format` (son 2) ve `technique` (son 3) rotasyonunu storybook için geçersiz kılar** (7 Ara): storybook her gün kullanılabilir;
+  çeşitlilik structure / opening / palette / look.style / YENİ mekânlardan gelir.
 - **Hiçbir mekân/sahne daha önceki videolarda kullanılmış olmamalı** (kullanıcı: "hep aynı sahneleri yapıyorsun"): motorun hazır
   setleri (mountains, room, garden, sea, balcony, rooftop, forest) ve eski scenes_*.js sahneleri tekrar kullanılmaz; her video yeni SETS yazar.
 - Figürler küçük (sc ~.75–.95), dünya geniş; yakın çekimlerde zemin yok (`set:"space"`, opak gökyüzü).
@@ -301,6 +303,10 @@ yerine bu model geçerlidir; §4b'nin SES profilleri ve yumuşak geçişleri kul
   meydan okuma açılışı, royal (kullanıcı: "koyu mor / kraliyet moru olsun"), rising sesi, ~90 sn loop, 22 yeni sahne: gözlemevi tepesi,
   buzlu göl, taş köprü, sisli kar, teleskop merceği, çam korusu, kulübe içi, gündönümü ovası, bulut denizi uçurumu, yuvarlak pencereli oda, veranda; Neptün direkt 12 Ara 21:00 UTC, Jüpiter retro 13 Ara 00:00 UTC, Geminidler, gündönümü,
   24 Ara süper ay — ephem ile doğrulandı). Kural §4d eklendi.
+- **7 Ara (bulut, kullanıcı isteği "12 burç 12 gizli yetenek"):** 046 "The Hidden Talent Your Zodiac Sign Almost Never Uses" (storybook × düz vektör ×
+  S1 list × cüretli iddia, dusk, dawn sesi, 64 sn loop, 14 sahne / 13 yeni mekân: 12 kapılı salon, liman, çömlek atölyesi, kafe, çatı katı,
+  tiyatro sahnesi, sera, salon, park bankı, sınıf, saat kulesi, mucit atölyesi, göl kıyısında piyano; `scenes_talents.js`).
+  Not: S1 list (10 videoda 1 kez) bu videoda kullanıldı → sonraki 9 videoda S1 yok.
 
 ## 10. Bekleyenler
 - Google Cloud API anahtarı (TTS / YouTube Data API / Gemini) — gelmedi.
