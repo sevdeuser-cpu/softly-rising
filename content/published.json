@@ -710,5 +710,37 @@
   "scenes_count": 14,
   "duration": 66,
   "note": "Full moon 24 Dec 01:28 UTC Cancer 1.9°, 356,738 km (ephem). #3 Libra (10th), #2 Capricorn (7th), #1 Cancer (1st). New places: station platform, moon vault, night office, lift, tower stairs, long table, snowy gate, tide pool, bus stop, fountain square, window sill"
+ },
+ {
+  "id": "048_new_moon_night",
+  "pillar": 3,
+  "format": "storybook",
+  "structure": "S12 timeline",
+  "opening": "POV",
+  "technique": "flat vector storybook",
+  "style": "cosmic",
+  "palette": "dusk",
+  "version": "v2",
+  "date": "2026-12-08",
+  "scenes": "scenes_newmoon_night.js",
+  "scenes_count": 13,
+  "duration": 64,
+  "note": "New moon 9 Dec 00:51 UTC Sag 16.6°, Saturn stationary direct 11 Dec (ephem). Timeline Dec 8 → 9 → 11 → 24. New places: dunes, highway, kitchen, drawer, lighthouse, campsite, tent, balloon, water mill, post box corner, vineyard, library"
+ },
+ {
+  "id": "049_birth_year_element",
+  "pillar": 2,
+  "format": "storybook",
+  "structure": "S8 howto",
+  "opening": "shock number",
+  "technique": "flat vector storybook",
+  "style": "healing",
+  "palette": "royal",
+  "version": "v2",
+  "date": "2026-12-08",
+  "scenes": "scenes_year_element.js",
+  "scenes_count": 14,
+  "duration": 57,
+  "note": "Chinese element by birth-year last digit (0/1 Metal, 2/3 Water, 4/5 Wood, 6/7 Fire, 8/9 Earth); Jan/early Feb → year before; 2026 = Fire Horse. New places: stepping-stone pond, bell tower, waterfall, treehouse, beach bonfire, terraced hills, star-horse meadow"
  }
 ]

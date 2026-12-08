@@ -1,0 +1,123 @@
+{
+ "title": "The New Moon Night, Step by Step",
+ "scenes": "scenes_newmoon_night.js",
+ "palette": "dusk",
+ "look": {
+  "style": "cosmic",
+  "palette": "rising"
+ },
+ "hook": [
+  "POV:",
+  "the moon goes dark for one night,",
+  "AND YOU CHOOSE"
+ ],
+ "keys": [
+  "choose",
+  "room",
+  "want",
+  "I am",
+  "more",
+  "moving",
+  "Say yes",
+  "grow",
+  "present tense"
+ ],
+ "format": "storybook",
+ "voice": "af_nicole:0.7,af_heart:0.3",
+ "speed": 1.1,
+ "ending": "loop",
+ "segments": [
+  {
+   "id": "hook",
+   "set": "dunes",
+   "text": "POV: the moon is about to disappear for one night, and you get to choose what comes back."
+  },
+  {
+   "id": "road",
+   "set": "highway",
+   "text": "On December 9th, the new moon rises in Sagittarius, the sign of open roads and honest hearts."
+  },
+  {
+   "id": "k1",
+   "set": "kitchen",
+   "text": "The evening before, clear one small space. A drawer, a page, a corner.",
+   "title": "DEC 8",
+   "glyph": "☾",
+   "sub": "the evening before"
+  },
+  {
+   "id": "k2",
+   "set": "drawer",
+   "text": "Because something new needs room to land.",
+   "title": "DEC 8",
+   "glyph": "☾",
+   "sub": "the evening before"
+  },
+  {
+   "id": "d1",
+   "set": "lighthouse",
+   "text": "Then the sky goes dark. No moon at all.",
+   "title": "DEC 9",
+   "glyph": "●",
+   "sub": "the dark moon"
+  },
+  {
+   "id": "d2",
+   "set": "camp",
+   "text": "And in the quiet, you can finally hear what you want.",
+   "title": "DEC 9",
+   "glyph": "●",
+   "sub": "the dark moon"
+  },
+  {
+   "id": "d3",
+   "set": "tent",
+   "text": "Write it as if it's already true. Not 'I hope.' 'I am.'",
+   "title": "DEC 9",
+   "glyph": "●",
+   "sub": "the dark moon"
+  },
+  {
+   "id": "d4",
+   "set": "balloon",
+   "text": "Sagittarius asks one thing: stop asking permission to want more.",
+   "title": "DEC 9",
+   "glyph": "♐",
+   "sub": "the dark moon"
+  },
+  {
+   "id": "s1",
+   "set": "mill",
+   "text": "Two nights later, Saturn turns forward, and what you postponed starts moving.",
+   "title": "DEC 11",
+   "glyph": "♄",
+   "sub": "saturn turns"
+  },
+  {
+   "id": "s2",
+   "set": "postbox",
+   "text": "Take one small step. Send the message. Book the ticket. Say yes.",
+   "title": "DEC 11",
+   "glyph": "♄",
+   "sub": "saturn turns"
+  },
+  {
+   "id": "f1",
+   "set": "vineyard",
+   "text": "And under the full moon on the twenty-fourth, you'll see what started to grow.",
+   "title": "DEC 24",
+   "glyph": "○",
+   "sub": "the full moon"
+  },
+  {
+   "id": "step",
+   "set": "library",
+   "text": "So tonight, one wish, written in the present tense."
+  },
+  {
+   "id": "cta",
+   "set": "dunes2",
+   "text": "Comment its first word, follow for your sky, and save this before the moon goes dark."
+  }
+ ]
+}

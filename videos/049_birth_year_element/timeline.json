@@ -1,0 +1,806 @@
+{
+ "duration": 57.353,
+ "segments": [
+  {
+   "id": "hook",
+   "set": "stones",
+   "text": "One number holds your element: the last digit of the year you were born.",
+   "start": 0.12,
+   "end": 5.117,
+   "words": [
+    {
+     "w": "One",
+     "t": 0.12
+    },
+    {
+     "w": "number",
+     "t": 0.404
+    },
+    {
+     "w": "holds",
+     "t": 0.858
+    },
+    {
+     "w": "your",
+     "t": 1.256
+    },
+    {
+     "w": "element:",
+     "t": 1.596
+    },
+    {
+     "w": "the",
+     "t": 2.107
+    },
+    {
+     "w": "last",
+     "t": 2.391
+    },
+    {
+     "w": "digit",
+     "t": 2.732
+    },
+    {
+     "w": "of",
+     "t": 3.13
+    },
+    {
+     "w": "the",
+     "t": 3.357
+    },
+    {
+     "w": "year",
+     "t": 3.641
+    },
+    {
+     "w": "you",
+     "t": 3.981
+    },
+    {
+     "w": "were",
+     "t": 4.265
+    },
+    {
+     "w": "born.",
+     "t": 4.606
+    }
+   ]
+  },
+  {
+   "id": "how",
+   "set": "stones2",
+   "text": "Find it now. And if you were born in January or early February, use the year before.",
+   "start": 5.337,
+   "end": 11.41,
+   "words": [
+    {
+     "w": "Find",
+     "t": 5.337
+    },
+    {
+     "w": "it",
+     "t": 5.674
+    },
+    {
+     "w": "now.",
+     "t": 5.899
+    },
+    {
+     "w": "And",
+     "t": 6.349
+    },
+    {
+     "w": "if",
+     "t": 6.63
+    },
+    {
+     "w": "you",
+     "t": 6.855
+    },
+    {
+     "w": "were",
+     "t": 7.136
+    },
+    {
+     "w": "born",
+     "t": 7.474
+    },
+    {
+     "w": "in",
+     "t": 7.811
+    },
+    {
+     "w": "January",
+     "t": 8.036
+    },
+    {
+     "w": "or",
+     "t": 8.542
+    },
+    {
+     "w": "early",
+     "t": 8.767
+    },
+    {
+     "w": "February,",
+     "t": 9.16
+    },
+    {
+     "w": "use",
+     "t": 9.891
+    },
+    {
+     "w": "the",
+     "t": 10.173
+    },
+    {
+     "w": "year",
+     "t": 10.454
+    },
+    {
+     "w": "before.",
+     "t": 10.791
+    }
+   ]
+  },
+  {
+   "id": "m1",
+   "set": "belltower",
+   "text": "Zero or one: Metal. You keep your word, even when it costs you.",
+   "title": "0 \u00b7 1",
+   "glyph": "\u25ef",
+   "sub": "metal",
+   "start": 11.63,
+   "end": 16.048,
+   "words": [
+    {
+     "w": "Zero",
+     "t": 11.63
+    },
+    {
+     "w": "or",
+     "t": 11.953
+    },
+    {
+     "w": "one:",
+     "t": 12.169
+    },
+    {
+     "w": "Metal.",
+     "t": 12.438
+    },
+    {
+     "w": "You",
+     "t": 12.977
+    },
+    {
+     "w": "keep",
+     "t": 13.246
+    },
+    {
+     "w": "your",
+     "t": 13.57
+    },
+    {
+     "w": "word,",
+     "t": 13.893
+    },
+    {
+     "w": "even",
+     "t": 14.378
+    },
+    {
+     "w": "when",
+     "t": 14.701
+    },
+    {
+     "w": "it",
+     "t": 15.025
+    },
+    {
+     "w": "costs",
+     "t": 15.24
+    },
+    {
+     "w": "you.",
+     "t": 15.617
+    }
+   ]
+  },
+  {
+   "id": "m2",
+   "set": "belltower2",
+   "text": "But you forget you're allowed to bend.",
+   "title": "0 \u00b7 1",
+   "glyph": "\u25ef",
+   "sub": "metal",
+   "start": 16.268,
+   "end": 17.993,
+   "words": [
+    {
+     "w": "But",
+     "t": 16.268
+    },
+    {
+     "w": "you",
+     "t": 16.448
+    },
+    {
+     "w": "forget",
+     "t": 16.628
+    },
+    {
+     "w": "you're",
+     "t": 16.915
+    },
+    {
+     "w": "allowed",
+     "t": 17.202
+    },
+    {
+     "w": "to",
+     "t": 17.526
+    },
+    {
+     "w": "bend.",
+     "t": 17.669
+    }
+   ]
+  },
+  {
+   "id": "w1",
+   "set": "waterfall",
+   "text": "Two or three: Water. You find a way around every wall.",
+   "title": "2 \u00b7 3",
+   "glyph": "\u2248",
+   "sub": "water",
+   "start": 18.213,
+   "end": 22.449,
+   "words": [
+    {
+     "w": "Two",
+     "t": 18.213
+    },
+    {
+     "w": "or",
+     "t": 18.52
+    },
+    {
+     "w": "three:",
+     "t": 18.765
+    },
+    {
+     "w": "Water.",
+     "t": 19.195
+    },
+    {
+     "w": "You",
+     "t": 19.809
+    },
+    {
+     "w": "find",
+     "t": 20.116
+    },
+    {
+     "w": "a",
+     "t": 20.485
+    },
+    {
+     "w": "way",
+     "t": 20.669
+    },
+    {
+     "w": "around",
+     "t": 20.976
+    },
+    {
+     "w": "every",
+     "t": 21.467
+    },
+    {
+     "w": "wall.",
+     "t": 21.897
+    }
+   ]
+  },
+  {
+   "id": "w2",
+   "set": "waterfall2",
+   "text": "And you feel everything, even what people don't say.",
+   "title": "2 \u00b7 3",
+   "glyph": "\u2248",
+   "sub": "water",
+   "start": 22.669,
+   "end": 25.738,
+   "words": [
+    {
+     "w": "And",
+     "t": 22.669
+    },
+    {
+     "w": "you",
+     "t": 22.902
+    },
+    {
+     "w": "feel",
+     "t": 23.134
+    },
+    {
+     "w": "everything,",
+     "t": 23.413
+    },
+    {
+     "w": "even",
+     "t": 24.111
+    },
+    {
+     "w": "what",
+     "t": 24.39
+    },
+    {
+     "w": "people",
+     "t": 24.669
+    },
+    {
+     "w": "don't",
+     "t": 25.041
+    },
+    {
+     "w": "say.",
+     "t": 25.366
+    }
+   ]
+  },
+  {
+   "id": "o1",
+   "set": "treehouse",
+   "text": "Four or five: Wood. People grow when they're near you.",
+   "title": "4 \u00b7 5",
+   "glyph": "\u2766",
+   "sub": "wood",
+   "start": 25.958,
+   "end": 29.647,
+   "words": [
+    {
+     "w": "Four",
+     "t": 25.958
+    },
+    {
+     "w": "or",
+     "t": 26.284
+    },
+    {
+     "w": "five:",
+     "t": 26.501
+    },
+    {
+     "w": "Wood.",
+     "t": 26.826
+    },
+    {
+     "w": "People",
+     "t": 27.314
+    },
+    {
+     "w": "grow",
+     "t": 27.748
+    },
+    {
+     "w": "when",
+     "t": 28.074
+    },
+    {
+     "w": "they're",
+     "t": 28.399
+    },
+    {
+     "w": "near",
+     "t": 28.887
+    },
+    {
+     "w": "you.",
+     "t": 29.213
+    }
+   ]
+  },
+  {
+   "id": "o2",
+   "set": "treehouse2",
+   "text": "Just don't give away the sunlight you need.",
+   "title": "4 \u00b7 5",
+   "glyph": "\u2766",
+   "sub": "wood",
+   "start": 29.867,
+   "end": 32.165,
+   "words": [
+    {
+     "w": "Just",
+     "t": 29.867
+    },
+    {
+     "w": "don't",
+     "t": 30.122
+    },
+    {
+     "w": "give",
+     "t": 30.42
+    },
+    {
+     "w": "away",
+     "t": 30.675
+    },
+    {
+     "w": "the",
+     "t": 30.93
+    },
+    {
+     "w": "sunlight",
+     "t": 31.143
+    },
+    {
+     "w": "you",
+     "t": 31.569
+    },
+    {
+     "w": "need.",
+     "t": 31.782
+    }
+   ]
+  },
+  {
+   "id": "f1",
+   "set": "bonfire",
+   "text": "Six or seven: Fire. You walk in, and the room warms up.",
+   "title": "6 \u00b7 7",
+   "glyph": "\u25b3",
+   "sub": "fire",
+   "start": 32.385,
+   "end": 36.517,
+   "words": [
+    {
+     "w": "Six",
+     "t": 32.385
+    },
+    {
+     "w": "or",
+     "t": 32.668
+    },
+    {
+     "w": "seven:",
+     "t": 32.894
+    },
+    {
+     "w": "Fire.",
+     "t": 33.29
+    },
+    {
+     "w": "You",
+     "t": 33.8
+    },
+    {
+     "w": "walk",
+     "t": 34.083
+    },
+    {
+     "w": "in,",
+     "t": 34.423
+    },
+    {
+     "w": "and",
+     "t": 34.819
+    },
+    {
+     "w": "the",
+     "t": 35.102
+    },
+    {
+     "w": "room",
+     "t": 35.385
+    },
+    {
+     "w": "warms",
+     "t": 35.725
+    },
+    {
+     "w": "up.",
+     "t": 36.121
+    }
+   ]
+  },
+  {
+   "id": "f2",
+   "set": "bonfire2",
+   "text": "But you burn out fast when no one gives back.",
+   "title": "6 \u00b7 7",
+   "glyph": "\u25b3",
+   "sub": "fire",
+   "start": 36.737,
+   "end": 39.435,
+   "words": [
+    {
+     "w": "But",
+     "t": 36.737
+    },
+    {
+     "w": "you",
+     "t": 36.97
+    },
+    {
+     "w": "burn",
+     "t": 37.202
+    },
+    {
+     "w": "out",
+     "t": 37.481
+    },
+    {
+     "w": "fast",
+     "t": 37.714
+    },
+    {
+     "w": "when",
+     "t": 37.993
+    },
+    {
+     "w": "no",
+     "t": 38.272
+    },
+    {
+     "w": "one",
+     "t": 38.458
+    },
+    {
+     "w": "gives",
+     "t": 38.691
+    },
+    {
+     "w": "back.",
+     "t": 39.016
+    }
+   ]
+  },
+  {
+   "id": "e1",
+   "set": "terraces",
+   "text": "Eight or nine: Earth. You're the place people come home to.",
+   "title": "8 \u00b7 9",
+   "glyph": "\u25a2",
+   "sub": "earth",
+   "start": 39.655,
+   "end": 43.558,
+   "words": [
+    {
+     "w": "Eight",
+     "t": 39.655
+    },
+    {
+     "w": "or",
+     "t": 40.024
+    },
+    {
+     "w": "nine:",
+     "t": 40.235
+    },
+    {
+     "w": "Earth.",
+     "t": 40.552
+    },
+    {
+     "w": "You're",
+     "t": 41.079
+    },
+    {
+     "w": "the",
+     "t": 41.501
+    },
+    {
+     "w": "place",
+     "t": 41.765
+    },
+    {
+     "w": "people",
+     "t": 42.134
+    },
+    {
+     "w": "come",
+     "t": 42.556
+    },
+    {
+     "w": "home",
+     "t": 42.872
+    },
+    {
+     "w": "to.",
+     "t": 43.189
+    }
+   ]
+  },
+  {
+   "id": "e2",
+   "set": "terraces2",
+   "text": "So let someone hold you, for once.",
+   "title": "8 \u00b7 9",
+   "glyph": "\u25a2",
+   "sub": "earth",
+   "start": 43.778,
+   "end": 45.914,
+   "words": [
+    {
+     "w": "So",
+     "t": 43.778
+    },
+    {
+     "w": "let",
+     "t": 43.963
+    },
+    {
+     "w": "someone",
+     "t": 44.196
+    },
+    {
+     "w": "hold",
+     "t": 44.614
+    },
+    {
+     "w": "you,",
+     "t": 44.892
+    },
+    {
+     "w": "for",
+     "t": 45.264
+    },
+    {
+     "w": "once.",
+     "t": 45.496
+    }
+   ]
+  },
+  {
+   "id": "year",
+   "set": "horse",
+   "text": "And 2026 is a Fire year. If you're Fire, this is your year.",
+   "start": 46.134,
+   "end": 51.862,
+   "words": [
+    {
+     "w": "And",
+     "t": 46.134
+    },
+    {
+     "w": "2026",
+     "t": 46.496
+    },
+    {
+     "w": "is",
+     "t": 46.931
+    },
+    {
+     "w": "a",
+     "t": 47.221
+    },
+    {
+     "w": "Fire",
+     "t": 47.439
+    },
+    {
+     "w": "year.",
+     "t": 47.874
+    },
+    {
+     "w": "If",
+     "t": 48.526
+    },
+    {
+     "w": "you're",
+     "t": 48.816
+    },
+    {
+     "w": "Fire,",
+     "t": 49.396
+    },
+    {
+     "w": "this",
+     "t": 50.049
+    },
+    {
+     "w": "is",
+     "t": 50.484
+    },
+    {
+     "w": "your",
+     "t": 50.774
+    },
+    {
+     "w": "year.",
+     "t": 51.209
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "set": "stones3",
+   "text": "Comment your digit, send this to someone with the same one, and remember:",
+   "start": 52.082,
+   "end": 56.783,
+   "words": [
+    {
+     "w": "Comment",
+     "t": 52.082
+    },
+    {
+     "w": "your",
+     "t": 52.552
+    },
+    {
+     "w": "digit,",
+     "t": 52.865
+    },
+    {
+     "w": "send",
+     "t": 53.388
+    },
+    {
+     "w": "this",
+     "t": 53.701
+    },
+    {
+     "w": "to",
+     "t": 54.015
+    },
+    {
+     "w": "someone",
+     "t": 54.224
+    },
+    {
+     "w": "with",
+     "t": 54.694
+    },
+    {
+     "w": "the",
+     "t": 55.007
+    },
+    {
+     "w": "same",
+     "t": 55.268
+    },
+    {
+     "w": "one,",
+     "t": 55.582
+    },
+    {
+     "w": "and",
+     "t": 56.0
+    },
+    {
+     "w": "remember:",
+     "t": 56.261
+    }
+   ]
+  }
+ ],
+ "hook": [
+  "ONE DIGIT",
+  "the last number of your birth year",
+  "IS YOUR ELEMENT"
+ ],
+ "keys": [
+  "Metal",
+  "Water",
+  "Wood",
+  "Fire",
+  "Earth",
+  "your word",
+  "a way",
+  "grow",
+  "warms",
+  "home",
+  "your year"
+ ],
+ "look": {
+  "style": "healing",
+  "palette": "rising"
+ },
+ "format": "storybook",
+ "ending": "loop",
+ "palette": "royal"
+}

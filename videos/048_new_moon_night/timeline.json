@@ -1,0 +1,812 @@
+{
+ "duration": 63.757,
+ "segments": [
+  {
+   "id": "hook",
+   "set": "dunes",
+   "text": "POV: the moon is about to disappear for one night, and you get to choose what comes back.",
+   "start": 0.12,
+   "end": 6.092,
+   "words": [
+    {
+     "w": "POV:",
+     "t": 0.12
+    },
+    {
+     "w": "the",
+     "t": 0.389
+    },
+    {
+     "w": "moon",
+     "t": 0.658
+    },
+    {
+     "w": "is",
+     "t": 0.981
+    },
+    {
+     "w": "about",
+     "t": 1.196
+    },
+    {
+     "w": "to",
+     "t": 1.573
+    },
+    {
+     "w": "disappear",
+     "t": 1.788
+    },
+    {
+     "w": "for",
+     "t": 2.38
+    },
+    {
+     "w": "one",
+     "t": 2.649
+    },
+    {
+     "w": "night,",
+     "t": 2.918
+    },
+    {
+     "w": "and",
+     "t": 3.456
+    },
+    {
+     "w": "you",
+     "t": 3.725
+    },
+    {
+     "w": "get",
+     "t": 3.994
+    },
+    {
+     "w": "to",
+     "t": 4.263
+    },
+    {
+     "w": "choose",
+     "t": 4.478
+    },
+    {
+     "w": "what",
+     "t": 4.908
+    },
+    {
+     "w": "comes",
+     "t": 5.231
+    },
+    {
+     "w": "back.",
+     "t": 5.608
+    }
+   ]
+  },
+  {
+   "id": "road",
+   "set": "highway",
+   "text": "On December 9th, the new moon rises in Sagittarius, the sign of open roads and honest hearts.",
+   "start": 6.312,
+   "end": 13.884,
+   "words": [
+    {
+     "w": "On",
+     "t": 6.312
+    },
+    {
+     "w": "December",
+     "t": 6.571
+    },
+    {
+     "w": "9th,",
+     "t": 7.218
+    },
+    {
+     "w": "the",
+     "t": 7.736
+    },
+    {
+     "w": "new",
+     "t": 8.059
+    },
+    {
+     "w": "moon",
+     "t": 8.383
+    },
+    {
+     "w": "rises",
+     "t": 8.771
+    },
+    {
+     "w": "in",
+     "t": 9.224
+    },
+    {
+     "w": "Sagittarius,",
+     "t": 9.483
+    },
+    {
+     "w": "the",
+     "t": 10.518
+    },
+    {
+     "w": "sign",
+     "t": 10.842
+    },
+    {
+     "w": "of",
+     "t": 11.23
+    },
+    {
+     "w": "open",
+     "t": 11.489
+    },
+    {
+     "w": "roads",
+     "t": 11.878
+    },
+    {
+     "w": "and",
+     "t": 12.331
+    },
+    {
+     "w": "honest",
+     "t": 12.654
+    },
+    {
+     "w": "hearts.",
+     "t": 13.172
+    }
+   ]
+  },
+  {
+   "id": "k1",
+   "set": "kitchen",
+   "text": "The evening before, clear one small space. A drawer, a page, a corner.",
+   "title": "DEC 8",
+   "glyph": "\u263e",
+   "sub": "the evening before",
+   "start": 14.104,
+   "end": 19.452,
+   "words": [
+    {
+     "w": "The",
+     "t": 14.104
+    },
+    {
+     "w": "evening",
+     "t": 14.388
+    },
+    {
+     "w": "before,",
+     "t": 14.9
+    },
+    {
+     "w": "clear",
+     "t": 15.526
+    },
+    {
+     "w": "one",
+     "t": 15.924
+    },
+    {
+     "w": "small",
+     "t": 16.209
+    },
+    {
+     "w": "space.",
+     "t": 16.607
+    },
+    {
+     "w": "A",
+     "t": 17.176
+    },
+    {
+     "w": "drawer,",
+     "t": 17.347
+    },
+    {
+     "w": "a",
+     "t": 17.973
+    },
+    {
+     "w": "page,",
+     "t": 18.143
+    },
+    {
+     "w": "a",
+     "t": 18.656
+    },
+    {
+     "w": "corner.",
+     "t": 18.826
+    }
+   ]
+  },
+  {
+   "id": "k2",
+   "set": "drawer",
+   "text": "Because something new needs room to land.",
+   "title": "DEC 8",
+   "glyph": "\u263e",
+   "sub": "the evening before",
+   "start": 19.672,
+   "end": 22.238,
+   "words": [
+    {
+     "w": "Because",
+     "t": 19.672
+    },
+    {
+     "w": "something",
+     "t": 20.125
+    },
+    {
+     "w": "new",
+     "t": 20.678
+    },
+    {
+     "w": "needs",
+     "t": 20.93
+    },
+    {
+     "w": "room",
+     "t": 21.282
+    },
+    {
+     "w": "to",
+     "t": 21.584
+    },
+    {
+     "w": "land.",
+     "t": 21.785
+    }
+   ]
+  },
+  {
+   "id": "d1",
+   "set": "lighthouse",
+   "text": "Then the sky goes dark. No moon at all.",
+   "title": "DEC 9",
+   "glyph": "\u25cf",
+   "sub": "the dark moon",
+   "start": 22.458,
+   "end": 25.216,
+   "words": [
+    {
+     "w": "Then",
+     "t": 22.458
+    },
+    {
+     "w": "the",
+     "t": 22.77
+    },
+    {
+     "w": "sky",
+     "t": 23.03
+    },
+    {
+     "w": "goes",
+     "t": 23.291
+    },
+    {
+     "w": "dark.",
+     "t": 23.603
+    },
+    {
+     "w": "No",
+     "t": 24.071
+    },
+    {
+     "w": "moon",
+     "t": 24.279
+    },
+    {
+     "w": "at",
+     "t": 24.592
+    },
+    {
+     "w": "all.",
+     "t": 24.8
+    }
+   ]
+  },
+  {
+   "id": "d2",
+   "set": "camp",
+   "text": "And in the quiet, you can finally hear what you want.",
+   "title": "DEC 9",
+   "glyph": "\u25cf",
+   "sub": "the dark moon",
+   "start": 25.436,
+   "end": 28.735,
+   "words": [
+    {
+     "w": "And",
+     "t": 25.436
+    },
+    {
+     "w": "in",
+     "t": 25.675
+    },
+    {
+     "w": "the",
+     "t": 25.867
+    },
+    {
+     "w": "quiet,",
+     "t": 26.106
+    },
+    {
+     "w": "you",
+     "t": 26.584
+    },
+    {
+     "w": "can",
+     "t": 26.823
+    },
+    {
+     "w": "finally",
+     "t": 27.062
+    },
+    {
+     "w": "hear",
+     "t": 27.492
+    },
+    {
+     "w": "what",
+     "t": 27.779
+    },
+    {
+     "w": "you",
+     "t": 28.066
+    },
+    {
+     "w": "want.",
+     "t": 28.305
+    }
+   ]
+  },
+  {
+   "id": "d3",
+   "set": "tent",
+   "text": "Write it as if it's already true. Not 'I hope.' 'I am.'",
+   "title": "DEC 9",
+   "glyph": "\u25cf",
+   "sub": "the dark moon",
+   "start": 28.955,
+   "end": 32.545,
+   "words": [
+    {
+     "w": "Write",
+     "t": 28.955
+    },
+    {
+     "w": "it",
+     "t": 29.325
+    },
+    {
+     "w": "as",
+     "t": 29.536
+    },
+    {
+     "w": "if",
+     "t": 29.747
+    },
+    {
+     "w": "it's",
+     "t": 29.958
+    },
+    {
+     "w": "already",
+     "t": 30.275
+    },
+    {
+     "w": "true.",
+     "t": 30.75
+    },
+    {
+     "w": "Not",
+     "t": 31.225
+    },
+    {
+     "w": "'I",
+     "t": 31.489
+    },
+    {
+     "w": "hope.'",
+     "t": 31.7
+    },
+    {
+     "w": "'I",
+     "t": 32.07
+    },
+    {
+     "w": "am.'",
+     "t": 32.281
+    }
+   ]
+  },
+  {
+   "id": "d4",
+   "set": "balloon",
+   "text": "Sagittarius asks one thing: stop asking permission to want more.",
+   "title": "DEC 9",
+   "glyph": "\u2650",
+   "sub": "the dark moon",
+   "start": 32.765,
+   "end": 37.688,
+   "words": [
+    {
+     "w": "Sagittarius",
+     "t": 32.765
+    },
+    {
+     "w": "asks",
+     "t": 33.607
+    },
+    {
+     "w": "one",
+     "t": 33.996
+    },
+    {
+     "w": "thing:",
+     "t": 34.32
+    },
+    {
+     "w": "stop",
+     "t": 34.773
+    },
+    {
+     "w": "asking",
+     "t": 35.162
+    },
+    {
+     "w": "permission",
+     "t": 35.68
+    },
+    {
+     "w": "to",
+     "t": 36.457
+    },
+    {
+     "w": "want",
+     "t": 36.716
+    },
+    {
+     "w": "more.",
+     "t": 37.105
+    }
+   ]
+  },
+  {
+   "id": "s1",
+   "set": "mill",
+   "text": "Two nights later, Saturn turns forward, and what you postponed starts moving.",
+   "title": "DEC 11",
+   "glyph": "\u2644",
+   "sub": "saturn turns",
+   "start": 37.908,
+   "end": 43.233,
+   "words": [
+    {
+     "w": "Two",
+     "t": 37.908
+    },
+    {
+     "w": "nights",
+     "t": 38.185
+    },
+    {
+     "w": "later,",
+     "t": 38.629
+    },
+    {
+     "w": "Saturn",
+     "t": 39.184
+    },
+    {
+     "w": "turns",
+     "t": 39.627
+    },
+    {
+     "w": "forward,",
+     "t": 40.016
+    },
+    {
+     "w": "and",
+     "t": 40.681
+    },
+    {
+     "w": "what",
+     "t": 40.959
+    },
+    {
+     "w": "you",
+     "t": 41.291
+    },
+    {
+     "w": "postponed",
+     "t": 41.569
+    },
+    {
+     "w": "starts",
+     "t": 42.179
+    },
+    {
+     "w": "moving.",
+     "t": 42.623
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "set": "postbox",
+   "text": "Take one small step. Send the message. Book the ticket. Say yes.",
+   "title": "DEC 11",
+   "glyph": "\u2644",
+   "sub": "saturn turns",
+   "start": 43.453,
+   "end": 48.243,
+   "words": [
+    {
+     "w": "Take",
+     "t": 43.453
+    },
+    {
+     "w": "one",
+     "t": 43.791
+    },
+    {
+     "w": "small",
+     "t": 44.073
+    },
+    {
+     "w": "step.",
+     "t": 44.467
+    },
+    {
+     "w": "Send",
+     "t": 44.974
+    },
+    {
+     "w": "the",
+     "t": 45.312
+    },
+    {
+     "w": "message.",
+     "t": 45.594
+    },
+    {
+     "w": "Book",
+     "t": 46.27
+    },
+    {
+     "w": "the",
+     "t": 46.608
+    },
+    {
+     "w": "ticket.",
+     "t": 46.89
+    },
+    {
+     "w": "Say",
+     "t": 47.51
+    },
+    {
+     "w": "yes.",
+     "t": 47.792
+    }
+   ]
+  },
+  {
+   "id": "f1",
+   "set": "vineyard",
+   "text": "And under the full moon on the twenty-fourth, you'll see what started to grow.",
+   "title": "DEC 24",
+   "glyph": "\u25cb",
+   "sub": "the full moon",
+   "start": 48.463,
+   "end": 53.171,
+   "words": [
+    {
+     "w": "And",
+     "t": 48.463
+    },
+    {
+     "w": "under",
+     "t": 48.708
+    },
+    {
+     "w": "the",
+     "t": 49.051
+    },
+    {
+     "w": "full",
+     "t": 49.296
+    },
+    {
+     "w": "moon",
+     "t": 49.591
+    },
+    {
+     "w": "on",
+     "t": 49.885
+    },
+    {
+     "w": "the",
+     "t": 50.081
+    },
+    {
+     "w": "twenty-fourth,",
+     "t": 50.326
+    },
+    {
+     "w": "you'll",
+     "t": 51.16
+    },
+    {
+     "w": "see",
+     "t": 51.553
+    },
+    {
+     "w": "what",
+     "t": 51.798
+    },
+    {
+     "w": "started",
+     "t": 52.092
+    },
+    {
+     "w": "to",
+     "t": 52.534
+    },
+    {
+     "w": "grow.",
+     "t": 52.73
+    }
+   ]
+  },
+  {
+   "id": "step",
+   "set": "library",
+   "text": "So tonight, one wish, written in the present tense.",
+   "start": 53.391,
+   "end": 56.801,
+   "words": [
+    {
+     "w": "So",
+     "t": 53.391
+    },
+    {
+     "w": "tonight,",
+     "t": 53.595
+    },
+    {
+     "w": "one",
+     "t": 54.206
+    },
+    {
+     "w": "wish,",
+     "t": 54.46
+    },
+    {
+     "w": "written",
+     "t": 54.918
+    },
+    {
+     "w": "in",
+     "t": 55.376
+    },
+    {
+     "w": "the",
+     "t": 55.58
+    },
+    {
+     "w": "present",
+     "t": 55.834
+    },
+    {
+     "w": "tense.",
+     "t": 56.292
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "set": "dunes2",
+   "text": "Comment its first word, follow for your sky, and save this before the moon goes dark.",
+   "start": 57.021,
+   "end": 63.187,
+   "words": [
+    {
+     "w": "Comment",
+     "t": 57.021
+    },
+    {
+     "w": "its",
+     "t": 57.535
+    },
+    {
+     "w": "first",
+     "t": 57.82
+    },
+    {
+     "w": "word,",
+     "t": 58.22
+    },
+    {
+     "w": "follow",
+     "t": 58.734
+    },
+    {
+     "w": "for",
+     "t": 59.191
+    },
+    {
+     "w": "your",
+     "t": 59.476
+    },
+    {
+     "w": "sky,",
+     "t": 59.819
+    },
+    {
+     "w": "and",
+     "t": 60.275
+    },
+    {
+     "w": "save",
+     "t": 60.561
+    },
+    {
+     "w": "this",
+     "t": 60.903
+    },
+    {
+     "w": "before",
+     "t": 61.246
+    },
+    {
+     "w": "the",
+     "t": 61.703
+    },
+    {
+     "w": "moon",
+     "t": 61.988
+    },
+    {
+     "w": "goes",
+     "t": 62.331
+    },
+    {
+     "w": "dark.",
+     "t": 62.673
+    }
+   ]
+  }
+ ],
+ "hook": [
+  "POV:",
+  "the moon goes dark for one night,",
+  "AND YOU CHOOSE"
+ ],
+ "keys": [
+  "choose",
+  "room",
+  "want",
+  "I am",
+  "more",
+  "moving",
+  "Say yes",
+  "grow",
+  "present tense"
+ ],
+ "look": {
+  "style": "cosmic",
+  "palette": "rising"
+ },
+ "format": "storybook",
+ "ending": "loop",
+ "palette": "dusk"
+}

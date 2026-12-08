@@ -1,0 +1,133 @@
+{
+ "title": "Your Birth Year's Last Digit Is Your Element",
+ "scenes": "scenes_year_element.js",
+ "palette": "royal",
+ "look": {
+  "style": "healing",
+  "palette": "rising"
+ },
+ "hook": [
+  "ONE DIGIT",
+  "the last number of your birth year",
+  "IS YOUR ELEMENT"
+ ],
+ "keys": [
+  "Metal",
+  "Water",
+  "Wood",
+  "Fire",
+  "Earth",
+  "your word",
+  "a way",
+  "grow",
+  "warms",
+  "home",
+  "your year"
+ ],
+ "format": "storybook",
+ "voice": "af_nicole:0.7,af_heart:0.3",
+ "speed": 1.1,
+ "ending": "loop",
+ "segments": [
+  {
+   "id": "hook",
+   "set": "stones",
+   "text": "One number holds your element: the last digit of the year you were born."
+  },
+  {
+   "id": "how",
+   "set": "stones2",
+   "text": "Find it now. And if you were born in January or early February, use the year before."
+  },
+  {
+   "id": "m1",
+   "set": "belltower",
+   "text": "Zero or one: Metal. You keep your word, even when it costs you.",
+   "title": "0 · 1",
+   "glyph": "◯",
+   "sub": "metal"
+  },
+  {
+   "id": "m2",
+   "set": "belltower2",
+   "text": "But you forget you're allowed to bend.",
+   "title": "0 · 1",
+   "glyph": "◯",
+   "sub": "metal"
+  },
+  {
+   "id": "w1",
+   "set": "waterfall",
+   "text": "Two or three: Water. You find a way around every wall.",
+   "title": "2 · 3",
+   "glyph": "≈",
+   "sub": "water"
+  },
+  {
+   "id": "w2",
+   "set": "waterfall2",
+   "text": "And you feel everything, even what people don't say.",
+   "title": "2 · 3",
+   "glyph": "≈",
+   "sub": "water"
+  },
+  {
+   "id": "o1",
+   "set": "treehouse",
+   "text": "Four or five: Wood. People grow when they're near you.",
+   "title": "4 · 5",
+   "glyph": "❦",
+   "sub": "wood"
+  },
+  {
+   "id": "o2",
+   "set": "treehouse2",
+   "text": "Just don't give away the sunlight you need.",
+   "title": "4 · 5",
+   "glyph": "❦",
+   "sub": "wood"
+  },
+  {
+   "id": "f1",
+   "set": "bonfire",
+   "text": "Six or seven: Fire. You walk in, and the room warms up.",
+   "title": "6 · 7",
+   "glyph": "△",
+   "sub": "fire"
+  },
+  {
+   "id": "f2",
+   "set": "bonfire2",
+   "text": "But you burn out fast when no one gives back.",
+   "title": "6 · 7",
+   "glyph": "△",
+   "sub": "fire"
+  },
+  {
+   "id": "e1",
+   "set": "terraces",
+   "text": "Eight or nine: Earth. You're the place people come home to.",
+   "title": "8 · 9",
+   "glyph": "▢",
+   "sub": "earth"
+  },
+  {
+   "id": "e2",
+   "set": "terraces2",
+   "text": "So let someone hold you, for once.",
+   "title": "8 · 9",
+   "glyph": "▢",
+   "sub": "earth"
+  },
+  {
+   "id": "year",
+   "set": "horse",
+   "text": "And 2026 is a Fire year. If you're Fire, this is your year."
+  },
+  {
+   "id": "cta",
+   "set": "stones3",
+   "text": "Comment your digit, send this to someone with the same one, and remember:"
+  }
+ ]
+}

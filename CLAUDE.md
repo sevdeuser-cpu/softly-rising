@@ -239,9 +239,9 @@ yerine bu model geçerlidir; §4b'nin SES profilleri ve yumuşak geçişleri kul
   what each sign needs to hear today · how each sign protects the people they love · the moment each sign falls in love ·
   what each sign is secretly afraid of losing · what each sign texts after a fight · ~~how each sign replies to "we need to talk"~~ (042, Akrep vs İkizler düello; başka ikililerle seri olabilir)
   (S1 liste yerine POV/düello/mektup/durdur-oku planlarıyla anlat).
-- Ayak 2: ~~master numbers 11/22/33~~ (040, 032'nin sözü tutuldu) · born at night vs morning · birth-year last digit & Chinese element ·
+- Ayak 2: ~~master numbers 11/22/33~~ (040, 032'nin sözü tutuldu) · born at night vs morning · ~~birth-year last digit & Chinese element~~ (049) ·
   the tarot card your birth number points to.
-- Ayak 3 (ephem ile doğrula): Cold Moon 24 Ara (element başına ne kapatır) · new moon intentions ·
+- Ayak 3 (ephem ile doğrula): ~~Cold Moon 24 Ara~~ (047) · ~~new moon intentions~~ (048) ·
   2027 tutulmaları (6 Şub halkalı, 2 Ağu tam) · Mercury retro (yalnız yaklaşırsa).
 - Ayak 4: ~~Ophiuchus~~ (044; precession ayrı video olabilir) · ~~Orion & the scorpion~~ (038) · Castor & Pollux · zodiac symbols' origins · why Mercury looks backward.
 - Seriler: Daily pick-a-card (033, 035 yapıldı) · aura part 2 (030'da söz: red/orange/silver aura) · which aura colour each sign carries.
@@ -310,6 +310,10 @@ yerine bu model geçerlidir; §4b'nin SES profilleri ve yumuşak geçişleri kul
   Aynı gün 047 "The Last Full Moon of 2026 Changes These 3 Signs Most" (§8 satır 10; storybook × S2 countdown × soru, royal, moonlight,
   66 sn, 11 yeni mekân; `scenes_moon_three.js` — DİKKAT: `scenes_coldmoon.js` PC'nin 003 videosuna ait, yeni dosya adını önce `ls` ile kontrol et).
   Aynı gün iki video format dışında tüm eksenlerde farklı (format = storybook, §4d kararı). §8 planı tamamlandı.
+- **8 Ara (bulut, günlük görev):** 048 "POV: The Moon Goes Dark Tonight" (Ayak 3; Yay'da Yeni Ay 9 Ara; storybook × S12 timeline × POV, dusk,
+  cosmic sesi, 64 sn, 12 yeni mekân; `scenes_newmoon_night.js`) · 049 "The Last Digit of Your Birth Year Is Your Element" (Ayak 2; Çin elementi;
+  storybook × S8 howto × şok sayı, royal, healing sesi, 57 sn, 7 yeni mekân; `scenes_year_element.js`).
+  Not: storybook'ta §4b stilleri renkleri değiştirir (cosmic = turkuaz) → `look.palette:"rising"` ekle ki kanal moru kalsın, ses stili yine değişir.
 
 ## 10. Bekleyenler
 - Google Cloud API anahtarı (TTS / YouTube Data API / Gemini) — gelmedi.
