@@ -57,10 +57,10 @@ SETS.camp = function (t) { // a campsite in a clearing: a hammock between two tr
   return s;
 };
 SETS.tent = function (t) { // inside a canvas tent: sloping walls, a lantern hanging from the ridge, an open flap to the stars
-  let s = wallN('#5a4a3a') + `<path d="M-60,${Y(1150)} L540,${Y(260)} L1140,${Y(1150)}Z" fill="#c9a87a"/><path d="M540,${Y(260)} L540,${Y(1150)}" stroke="#9a7a52" stroke-width="6"/>`;
+  let s = wallN('#3a2638') + `<path d="M-60,${Y(1150)} L540,${Y(260)} L1140,${Y(1150)}Z" fill="#7d5566"/><path d="M540,${Y(260)} L540,${Y(1150)}" stroke="#5f3d50" stroke-width="6"/>`;
   s += `<path d="M640,${Y(1150)} L540,${Y(500)} L800,${Y(1150)}Z" fill="${C.sky0}"/>` + `<g>${[0, 1, 2, 3, 4, 5].map(k => `<circle cx="${600 + k * 25}" cy="${Y(820 + (k % 3) * 90)}" r="2.5" fill="#fff"/>`).join('')}</g>`;
   s += `<line x1="380" y1="${Y(470)}" x2="380" y2="${Y(560)}" stroke="${INK}" stroke-width="3"/><rect x="360" y="${Y(560)}" width="40" height="60" rx="8" fill="${C.gold}" opacity=".9"/>${glowN(380, 590, 12, '#ffe2b0')}`;
-  return s + floorN(1150, '#7a5a3a', '#3a2a2a');
+  return s + floorN(1150, '#5a3a48', '#3a2a2a');
 };
 SETS.balloon = function (t) { // high above clouds in a hot-air balloon basket at night, the world tiny below
   let s = stars(t, 80, 0, 1100, 61);
@@ -146,7 +146,7 @@ var SCENES = {
   },
   s1(u, D, t) { // the old water wheel, still for months, creaks and starts to turn; Saturn's ring glows above
     const sp = eio((u - .8) / 2.2), ang = sp * u * 40;
-    let s = planet('saturn', 820, 430, 50, .95, t);
+    let s = planet('saturn', 820, 580, 50, .95, t);
     s += `<g transform="translate(640,${Y(940)}) rotate(${ang})" filter="url(#ppr)"><circle r="170" fill="none" stroke="#8a5a4a" stroke-width="22"/><circle r="40" fill="#6a3f36"/>${[0, 1, 2, 3, 4, 5, 6, 7].map(k => `<g transform="rotate(${k * 45})"><rect x="-6" y="-170" width="12" height="170" fill="#7a4a3a"/><rect x="-26" y="-200" width="52" height="34" fill="#9a6a52"/></g>`).join('')}</g>`;
     for (let k = 0; k < 8; k++) { const ph = (u * 1.4 + k / 8) % 1; s += `<circle cx="${780 + ph * 40}" cy="${Y(1000 + ph * 120)}" r="${5}" fill="#e8e0ff" opacity="${sp * (1 - ph)}"/>`; }
     return s + woman(300, Y(870), .8, { la: 15, ra: 50, look: 6 }, t);
@@ -160,7 +160,7 @@ var SCENES = {
   },
   f1(u, D, t) { // weeks later in the vineyard: the full moon is up and little green shoots glow along the rows
     const g = eo(u / (D * .8));
-    let s = planet('moon', 820, 430, 70, 1, t) + `<circle cx="820" cy="${Y(430)}" r="180" fill="#e8e0ff" opacity=".12" filter="url(#blur20)"/>`;
+    let s = planet('moon', 820, 590, 70, 1, t) + `<circle cx="820" cy="${Y(590)}" r="180" fill="#e8e0ff" opacity=".12" filter="url(#blur20)"/>`;
     for (let k = 0; k < 16; k++) { const r = k % 4, x = 80 + (k * 137) % 940, y = 900 + r * r * 22 + r * 30; s += `<g transform="translate(${x},${Y(y)}) scale(${g})"><path d="M0,0 q-4,-30 0,-50" stroke="#8ad08a" stroke-width="5" fill="none"/><ellipse cx="-12" cy="-40" rx="12" ry="6" fill="#9ae09a"/><ellipse cx="12" cy="-48" rx="12" ry="6" fill="#9ae09a"/></g><circle cx="${x}" cy="${Y(y + 40)}" r="18" fill="#c8ffb0" opacity="${.15 * g}" filter="url(#blur8)"/>`; }
     return s + woman(460, Y(870), .8, { la: 15, ra: 30, look: 4 }, t) + man(560, Y(870), .78, { la: 30, ra: 10, look: 4 }, t, { flip: true });
   },
