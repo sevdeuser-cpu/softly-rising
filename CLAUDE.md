@@ -90,6 +90,9 @@ Kaynak: kullanıcının astroloji referansları (astrohanetr: 7 gün, doğduğun
 ## 3. Viral v2 kuralları (1 Aralık 2026; ~250 izlenmede takılma teşhisi)
 - 250 izlenme = ilk test kitlesinden çıkamamak (kaydırma oranı + ortalama izlenme %).
 - **Süre (6 Ara, kullanıcı kararı): ortalama ~60 sn** (bol sahneli hikâye videoları, §4d). **Tarot / kart-seç (S3 pick) videoları daha kısa olabilir (~30–40 sn).** Çok uzun konu → "part 1/2" seri.
+- **İZLETME KURGUSU (8 Ara, kullanıcı: "tüm video izlensin"):** kanca bir soru/açık döngü açar ve cevabı yalnız SON saniyelerde verir;
+  sıralamada #1 / sürpriz hep en sona; videonun ortasında (%40–60) bir ters köşe cümlesi ("But here's what no one tells you…"/"it's not who you think");
+  her madde ≤4 sn, 2 sn'de bir görsel değişim; izleyiciye görev ver ("find your sign", "count the cards"); son cümle kancaya bağlanır (loop).
 - **İlk kare = kanca**: büyük yazı + vaat ekranda ve hareketli; sözlü kanca ≤2 sn.
 - **End card ve sting yok**: script'te `"ending": "loop"`; son cümle başa bağlanır ("…or go back and" → "Pick a card").
 - CTA ≤3 sn, değer odaklı ("follow for tomorrow's cards"); ekranda 🔔 FOLLOW/SUBSCRIBE butonu.
@@ -216,7 +219,7 @@ yerine bu model geçerlidir; §4b'nin SES profilleri ve yumuşak geçişleri kul
 ## 6. GÜNLÜK GÖREV (her gün 2 Shorts — zamanlanmış görev bu bölümü uygular)
 1. `cd /home/user/softly-rising && git pull`; `models/` veya `node_modules/` yoksa `./setup.sh`.
 2. Bu dosyanın tamamını ve `content/published.json`'u oku (son 12 videonun structure/opening/format/style'ı).
-3. 2 konu seç: ayak oranı 40/25/20/15'e göre, iki video **farklı ayaktan**, yayınlanmış konu tekrar etmez (§9 listesi).
+3. 2 konu seç: ÖNCE §7 "KULLANICI İSTEKLERİ" listesinden sıradaki (yapılanı ~~çiz~~); ikinci video ayak oranı 40/25/20/15'e göre, iki video **farklı ayaktan**, yayınlanmış konu tekrar etmez (§9 listesi).
    Aralık 2026'da videolardan biri §8 planının sıradaki satırı.
 4. Her video için §2 kurallarına göre **structure + opening + format + style** seç (son videolarla çakışmasın).
    **§4d zorunlu:** her video YENİ `engine/scenes_<slug>.js` + yeni SETS (önceki videolarda geçmeyen mekânlar), her cümle ayrı segment =
@@ -235,6 +238,20 @@ yerine bu model geçerlidir; §4b'nin SES profilleri ve yumuşak geçişleri kul
 11. Cümleler §2b kalıplarıyla; storybook ise §4b'den son videoda kullanılmamış bir `look.style` seç.
 
 ## 7. Konu havuzu (backlog) — kullanılanlar §9'da
+- **KULLANICI İSTEKLERİ (8 Ara, ÖNCELİKLİ — günlük görev önce buradan sırayla alır; kullanıcı: "öyle kurgula ki tüm video izlensin"):**
+  | # | Konu | Ayak | Plan | İzletme kurgusu |
+  |---|---|---|---|---|
+  | K1 | En kıskanç burçlar | 1 | S2 countdown | Kanca: "One of these signs will never admit it… and it's number one." #3→#2 armağan+gölge; ortada "And no, Scorpio isn't first." (yanlış yönlendirme); #1 en son, beklenmedik burç; son cümle kancaya bağlanır |
+  | K2 | En sadık burçlar | 1 | S13 chatstory | Gece 3'te tek mesaj ("I need you") 12 burca gider; kim nasıl cevap verir, biri hiç yazmaz ama kapıda belirir (sürpriz son = en sadık); "senin burcun cevap verdi mi?" |
+  | K3 | Tarotta aşk hayatın (önümüzdeki 30 gün) | 2 | S3 pick (~35–40 sn) | Kanca: "Don't scroll — one of these three cards is already yours." 3 kart → 3-2-1 → 1. ve 2. kart kısa, 3. kart en uzun ve en son; "numaranı yaz"; seri olur (her hafta yeni aşk açılımı) |
+  | K4 | Aşkı en zor gösteren ama en derin seven burçlar | 1 | S9 letter | Tek mektup: "To the sign that loves the hardest and says it the least…" — burç adı en son açılır |
+  | K5 | Kıskanınca her burç ne yapar | 1 | S4 pov | POV skeç: sevgilin biriyle gülüyor; 4 burcun tepkisi hızlı kesmelerle, punchline en son |
+  | K6 | En hızlı vs en yavaş âşık olan burç | 1 | S11 duel | İki burç kapışır, 3 tur, kazananı izleyici yorumlar |
+  | K7 | Seni gizlice özleyen burç | 1 | S14 secret | Harf harf açılan burç adı, son karede tamamlanır |
+  | K8 | Her burcun aşktaki red flag'i | 1 | S7 stop | 12 kısa red flag hızla akar, "kendi burcunda durdur" (S7 için storybook'ta hızlı akış sahnesi yazılır) |
+  | K9 | Eski sevgilin geri döner mi? (evet/hayır tarot) | 2 | S6 quiz / S3 pick | "İlk gördüğün sembol" ya da 3 kart; cevap sonda |
+  | K10 | Asla affetmeyen burçlar | 1 | S10 mythfact | "Scorpios never forgive" mit → gerçek; sonda asıl affetmeyen burç |
+  Kurallar yine geçerli: §2 eksenleri, §4d yeni mekânlar, sahte vaat yok (ör. "kartta isim var" deme), içerik cinsiyetsiz.
 - Ayak 1: what each sign needs after a breakup · what each sign's silence means · the one thing each sign can't resist ·
   what each sign needs to hear today · how each sign protects the people they love · the moment each sign falls in love ·
   what each sign is secretly afraid of losing · what each sign texts after a fight · ~~how each sign replies to "we need to talk"~~ (042, Akrep vs İkizler düello; başka ikililerle seri olabilir)
@@ -313,6 +330,7 @@ yerine bu model geçerlidir; §4b'nin SES profilleri ve yumuşak geçişleri kul
 - **8 Ara (bulut, günlük görev):** 048 "POV: The Moon Goes Dark Tonight" (Ayak 3; Yay'da Yeni Ay 9 Ara; storybook × S12 timeline × POV, dusk,
   cosmic sesi, 64 sn, 12 yeni mekân; `scenes_newmoon_night.js`) · 049 "The Last Digit of Your Birth Year Is Your Element" (Ayak 2; Çin elementi;
   storybook × S8 howto × şok sayı, royal, healing sesi, 57 sn, 7 yeni mekân; `scenes_year_element.js`).
+  Kullanıcı (8 Ara): "kalsın" → aynı gün iki video storybook olabilir (format ekseni muaf). İstek listesi K1–K10 §7'ye eklendi.
   Not: storybook'ta §4b stilleri renkleri değiştirir (cosmic = turkuaz) → `look.palette:"rising"` ekle ki kanal moru kalsın, ses stili yine değişir.
 
 ## 10. Bekleyenler
