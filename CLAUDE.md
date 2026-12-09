@@ -241,9 +241,9 @@ yerine bu model geçerlidir; §4b'nin SES profilleri ve yumuşak geçişleri kul
 - **KULLANICI İSTEKLERİ (8 Ara, ÖNCELİKLİ — günlük görev önce buradan sırayla alır; kullanıcı: "öyle kurgula ki tüm video izlensin"):**
   | # | Konu | Ayak | Plan | İzletme kurgusu |
   |---|---|---|---|---|
-  | K1 | En kıskanç burçlar | 1 | S2 countdown | Kanca: "One of these signs will never admit it… and it's number one." #3→#2 armağan+gölge; ortada "And no, Scorpio isn't first." (yanlış yönlendirme); #1 en son, beklenmedik burç; son cümle kancaya bağlanır |
+  | ~~K1~~ | ~~En kıskanç burçlar~~ (050, S2 son 6'da olduğu için S14 harf harf isim ile yapıldı) | 1 | S2 countdown | Kanca: "One of these signs will never admit it… and it's number one." #3→#2 armağan+gölge; ortada "And no, Scorpio isn't first." (yanlış yönlendirme); #1 en son, beklenmedik burç; son cümle kancaya bağlanır |
   | K2 | En sadık burçlar | 1 | S13 chatstory | Gece 3'te tek mesaj ("I need you") 12 burca gider; kim nasıl cevap verir, biri hiç yazmaz ama kapıda belirir (sürpriz son = en sadık); "senin burcun cevap verdi mi?" |
-  | K3 | Tarotta aşk hayatın (önümüzdeki 30 gün) | 2 | S3 pick (~35–40 sn) | Kanca: "Don't scroll — one of these three cards is already yours." 3 kart → 3-2-1 → 1. ve 2. kart kısa, 3. kart en uzun ve en son; "numaranı yaz"; seri olur (her hafta yeni aşk açılımı) |
+  | ~~K3~~ | ~~Tarotta aşk hayatın (önümüzdeki 30 gün)~~ (051; haftalık seri sözü verildi) | 2 | S3 pick (~35–40 sn) | Kanca: "Don't scroll — one of these three cards is already yours." 3 kart → 3-2-1 → 1. ve 2. kart kısa, 3. kart en uzun ve en son; "numaranı yaz"; seri olur (her hafta yeni aşk açılımı) |
   | K4 | Aşkı en zor gösteren ama en derin seven burçlar | 1 | S9 letter | Tek mektup: "To the sign that loves the hardest and says it the least…" — burç adı en son açılır |
   | K5 | Kıskanınca her burç ne yapar | 1 | S4 pov | POV skeç: sevgilin biriyle gülüyor; 4 burcun tepkisi hızlı kesmelerle, punchline en son |
   | K6 | En hızlı vs en yavaş âşık olan burç | 1 | S11 duel | İki burç kapışır, 3 tur, kazananı izleyici yorumlar |
@@ -332,9 +332,14 @@ yerine bu model geçerlidir; §4b'nin SES profilleri ve yumuşak geçişleri kul
   storybook × S8 howto × şok sayı, royal, healing sesi, 57 sn, 7 yeni mekân; `scenes_year_element.js`).
   Kullanıcı (8 Ara): "kalsın" → aynı gün iki video storybook olabilir (format ekseni muaf). İstek listesi K1–K10 §7'ye eklendi.
   Not: storybook'ta §4b stilleri renkleri değiştirir (cosmic = turkuaz) → `look.palette:"rising"` ekle ki kanal moru kalsın, ses stili yine değişir.
+- **9 Ara (bulut, günlük görev):** 050 "The Most Jealous Zodiac Sign Is Hiding in This Video" (K1; storybook × S14 secret harf harf TAURUS ×
+  meydan okuma, dusk, ember sesi, 56 sn, 12 sahne: lunapark, opera locası, balo salonu, labirent, sinema, telefon kulübesi, seyir tepesi, gül duvarı,
+  salıncak, fener; `scenes_jealous_name.js`) · 051 "Pick a Card: Your Love Life in the Next 30 Days" (K3; storybook × S3 pick × doğrudan hitap,
+  royal, frost sesi, 36 sn loop, falcı arabası, kart masası, buz mağarası, nehir kenarı çayevi, ayçiçeği tarlası; `scenes_love_tarot.js`).
+  Söz: her hafta yeni aşk açılımı ("next week's love reading").
 
 ## 10. Bekleyenler
 - Google Cloud API anahtarı (TTS / YouTube Data API / Gemini) — gelmedi.
 - Kullanıcıdan YouTube Studio verisi: Shorts "Görüntülendi / Kaydırıldı" yüzdesi (v2'nin etkisini ölçmek için).
-- Verilen sözler: aura part 2 (030). (master numbers 040'ta yapıldı)
+- Verilen sözler: aura part 2 (030) · haftalık aşk açılımı (051, ~16 Ara). (master numbers 040'ta yapıldı)
 - Banner alt sloganı, banner ≥2048×1152.

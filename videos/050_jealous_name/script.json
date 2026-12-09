@@ -1,0 +1,93 @@
+{
+ "title": "The Most Jealous Sign, Letter by Letter",
+ "scenes": "scenes_jealous_name.js",
+ "palette": "dusk",
+ "look": {
+  "style": "ember",
+  "palette": "rising"
+ },
+ "hook": [
+  "THE MOST JEALOUS SIGN",
+  "is hiding in this video.",
+  "DON'T SCROLL"
+ ],
+ "keys": [
+  "jealous",
+  "watches",
+  "only light",
+  "number one",
+  "keep the list",
+  "already know",
+  "temperature",
+  "keep",
+  "safe to be chosen",
+  "staying",
+  "Taurus"
+ ],
+ "format": "storybook",
+ "voice": "af_nicole:0.7,af_heart:0.3",
+ "speed": 1.1,
+ "ending": "loop",
+ "segments": [
+  {
+   "id": "hook",
+   "set": "fairground",
+   "text": "The most jealous sign in the zodiac is hiding in this video. Don't scroll until its name is complete."
+  },
+  {
+   "id": "sco",
+   "set": "operabox",
+   "text": "Two signs come close. Scorpio watches everything, and says nothing."
+  },
+  {
+   "id": "leo",
+   "set": "ballroom",
+   "text": "Leo needs to be the only light in the room."
+  },
+  {
+   "id": "not",
+   "set": "maze",
+   "text": "But neither of them is number one."
+  },
+  {
+   "id": "t",
+   "set": "cinema",
+   "text": "It starts quietly. They notice who you smiled at, and they keep the list."
+  },
+  {
+   "id": "a",
+   "set": "phonebooth",
+   "text": "They never ask where you were. They already know."
+  },
+  {
+   "id": "u1",
+   "set": "lookout",
+   "text": "They don't fight. They go silent, and the silence has a temperature."
+  },
+  {
+   "id": "r",
+   "set": "rosewall",
+   "text": "Because to them, love isn't a feeling. It's something you keep."
+  },
+  {
+   "id": "twist",
+   "set": "swing",
+   "text": "But here's what no one tells you: they get jealous because they never learned it was safe to be chosen."
+  },
+  {
+   "id": "u2",
+   "set": "lanterns",
+   "text": "So show them, once, that you're staying."
+  },
+  {
+   "id": "s",
+   "set": "bull",
+   "text": "The last letter falls into place. The most jealous sign is Taurus."
+  },
+  {
+   "id": "cta",
+   "set": "fairground2",
+   "text": "Tag a Taurus, follow for more, and tell me: did you guess it before the last letter?"
+  }
+ ]
+}

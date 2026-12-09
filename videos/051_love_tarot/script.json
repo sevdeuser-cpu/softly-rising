@@ -1,0 +1,102 @@
+{
+ "title": "Pick a Card: Your Love Life in 30 Days",
+ "scenes": "scenes_love_tarot.js",
+ "palette": "royal",
+ "look": {
+  "style": "frost",
+  "palette": "rising"
+ },
+ "hook": [
+  "YOU.",
+  "pick one card —",
+  "YOUR LOVE LIFE"
+ ],
+ "keys": [
+  "pick",
+  "The Star",
+  "closer",
+  "Two of Cups",
+  "yes",
+  "The Sun",
+  "light",
+  "looking back",
+  "number"
+ ],
+ "format": "storybook",
+ "voice": "af_nicole:0.7,af_heart:0.3",
+ "speed": 1.1,
+ "ending": "loop",
+ "segments": [
+  {
+   "id": "hook",
+   "set": "wagon",
+   "text": "You. Pick one of these three cards before your next breath. It's your love life for the next thirty days."
+  },
+  {
+   "id": "count",
+   "set": "wagon2",
+   "text": "One. Two. Three. Remember your number."
+  },
+  {
+   "id": "c1a",
+   "set": "spread",
+   "text": "Card one: The Star.",
+   "title": "CARD 1",
+   "glyph": "✦",
+   "sub": "the star"
+  },
+  {
+   "id": "c1b",
+   "set": "icecave",
+   "text": "Someone who felt far away comes closer, slowly. Let them.",
+   "title": "CARD 1",
+   "glyph": "✦",
+   "sub": "the star"
+  },
+  {
+   "id": "c2a",
+   "set": "spread2",
+   "text": "Card two: Two of Cups.",
+   "title": "CARD 2",
+   "glyph": "❦",
+   "sub": "two of cups"
+  },
+  {
+   "id": "c2b",
+   "set": "teahouse",
+   "text": "A conversation you've avoided turns into a yes.",
+   "title": "CARD 2",
+   "glyph": "❦",
+   "sub": "two of cups"
+  },
+  {
+   "id": "c3a",
+   "set": "spread3",
+   "text": "Card three: The Sun.",
+   "title": "CARD 3",
+   "glyph": "☉",
+   "sub": "the sun"
+  },
+  {
+   "id": "c3b",
+   "set": "sunfield",
+   "text": "You stop waiting to be chosen, and someone notices the light in you.",
+   "title": "CARD 3",
+   "glyph": "☉",
+   "sub": "the sun"
+  },
+  {
+   "id": "c3c",
+   "set": "sunfield2",
+   "text": "Read this twice: what you're looking for is already looking back.",
+   "title": "CARD 3",
+   "glyph": "☉",
+   "sub": "the sun"
+  },
+  {
+   "id": "cta",
+   "set": "wagon3",
+   "text": "Comment your number, follow for next week's love reading, and look again:"
+  }
+ ]
+}

@@ -1,0 +1,511 @@
+{
+ "duration": 36.328,
+ "segments": [
+  {
+   "id": "hook",
+   "set": "wagon",
+   "text": "You. Pick one of these three cards before your next breath. It's your love life for the next thirty days.",
+   "start": 0.12,
+   "end": 6.878,
+   "words": [
+    {
+     "w": "You.",
+     "t": 0.12
+    },
+    {
+     "w": "Pick",
+     "t": 0.53
+    },
+    {
+     "w": "one",
+     "t": 0.837
+    },
+    {
+     "w": "of",
+     "t": 1.093
+    },
+    {
+     "w": "these",
+     "t": 1.298
+    },
+    {
+     "w": "three",
+     "t": 1.656
+    },
+    {
+     "w": "cards",
+     "t": 2.014
+    },
+    {
+     "w": "before",
+     "t": 2.373
+    },
+    {
+     "w": "your",
+     "t": 2.782
+    },
+    {
+     "w": "next",
+     "t": 3.089
+    },
+    {
+     "w": "breath.",
+     "t": 3.397
+    },
+    {
+     "w": "It's",
+     "t": 3.96
+    },
+    {
+     "w": "your",
+     "t": 4.267
+    },
+    {
+     "w": "love",
+     "t": 4.574
+    },
+    {
+     "w": "life",
+     "t": 4.881
+    },
+    {
+     "w": "for",
+     "t": 5.189
+    },
+    {
+     "w": "the",
+     "t": 5.445
+    },
+    {
+     "w": "next",
+     "t": 5.701
+    },
+    {
+     "w": "thirty",
+     "t": 6.008
+    },
+    {
+     "w": "days.",
+     "t": 6.417
+    }
+   ]
+  },
+  {
+   "id": "count",
+   "set": "wagon2",
+   "text": "One. Two. Three. Remember your number.",
+   "start": 7.098,
+   "end": 9.487,
+   "words": [
+    {
+     "w": "One.",
+     "t": 7.098
+    },
+    {
+     "w": "Two.",
+     "t": 7.459
+    },
+    {
+     "w": "Three.",
+     "t": 7.819
+    },
+    {
+     "w": "Remember",
+     "t": 8.27
+    },
+    {
+     "w": "your",
+     "t": 8.721
+    },
+    {
+     "w": "number.",
+     "t": 8.991
+    }
+   ]
+  },
+  {
+   "id": "c1a",
+   "set": "spread",
+   "text": "Card one: The Star.",
+   "title": "CARD 1",
+   "glyph": "\u2726",
+   "sub": "the star",
+   "start": 9.707,
+   "end": 11.002,
+   "words": [
+    {
+     "w": "Card",
+     "t": 9.707
+    },
+    {
+     "w": "one:",
+     "t": 10.018
+    },
+    {
+     "w": "The",
+     "t": 10.277
+    },
+    {
+     "w": "Star.",
+     "t": 10.536
+    }
+   ]
+  },
+  {
+   "id": "c1b",
+   "set": "icecave",
+   "text": "Someone who felt far away comes closer, slowly. Let them.",
+   "title": "CARD 1",
+   "glyph": "\u2726",
+   "sub": "the star",
+   "start": 11.222,
+   "end": 15.733,
+   "words": [
+    {
+     "w": "Someone",
+     "t": 11.222
+    },
+    {
+     "w": "who",
+     "t": 11.771
+    },
+    {
+     "w": "felt",
+     "t": 12.076
+    },
+    {
+     "w": "far",
+     "t": 12.441
+    },
+    {
+     "w": "away",
+     "t": 12.746
+    },
+    {
+     "w": "comes",
+     "t": 13.112
+    },
+    {
+     "w": "closer,",
+     "t": 13.538
+    },
+    {
+     "w": "slowly.",
+     "t": 14.209
+    },
+    {
+     "w": "Let",
+     "t": 14.879
+    },
+    {
+     "w": "them.",
+     "t": 15.184
+    }
+   ]
+  },
+  {
+   "id": "c2a",
+   "set": "spread2",
+   "text": "Card two: Two of Cups.",
+   "title": "CARD 2",
+   "glyph": "\u2766",
+   "sub": "two of cups",
+   "start": 15.953,
+   "end": 17.438,
+   "words": [
+    {
+     "w": "Card",
+     "t": 15.953
+    },
+    {
+     "w": "two:",
+     "t": 16.26
+    },
+    {
+     "w": "Two",
+     "t": 16.516
+    },
+    {
+     "w": "of",
+     "t": 16.772
+    },
+    {
+     "w": "Cups.",
+     "t": 16.977
+    }
+   ]
+  },
+  {
+   "id": "c2b",
+   "set": "teahouse",
+   "text": "A conversation you've avoided turns into a yes.",
+   "title": "CARD 2",
+   "glyph": "\u2766",
+   "sub": "two of cups",
+   "start": 17.658,
+   "end": 20.955,
+   "words": [
+    {
+     "w": "A",
+     "t": 17.658
+    },
+    {
+     "w": "conversation",
+     "t": 17.829
+    },
+    {
+     "w": "you've",
+     "t": 18.624
+    },
+    {
+     "w": "avoided",
+     "t": 19.079
+    },
+    {
+     "w": "turns",
+     "t": 19.591
+    },
+    {
+     "w": "into",
+     "t": 19.988
+    },
+    {
+     "w": "a",
+     "t": 20.329
+    },
+    {
+     "w": "yes.",
+     "t": 20.5
+    }
+   ]
+  },
+  {
+   "id": "c3a",
+   "set": "spread3",
+   "text": "Card three: The Sun.",
+   "title": "CARD 3",
+   "glyph": "\u2609",
+   "sub": "the sun",
+   "start": 21.175,
+   "end": 22.452,
+   "words": [
+    {
+     "w": "Card",
+     "t": 21.175
+    },
+    {
+     "w": "three:",
+     "t": 21.47
+    },
+    {
+     "w": "The",
+     "t": 21.813
+    },
+    {
+     "w": "Sun.",
+     "t": 22.059
+    }
+   ]
+  },
+  {
+   "id": "c3b",
+   "set": "sunfield",
+   "text": "You stop waiting to be chosen, and someone notices the light in you.",
+   "title": "CARD 3",
+   "glyph": "\u2609",
+   "sub": "the sun",
+   "start": 22.672,
+   "end": 26.917,
+   "words": [
+    {
+     "w": "You",
+     "t": 22.672
+    },
+    {
+     "w": "stop",
+     "t": 22.919
+    },
+    {
+     "w": "waiting",
+     "t": 23.215
+    },
+    {
+     "w": "to",
+     "t": 23.66
+    },
+    {
+     "w": "be",
+     "t": 23.857
+    },
+    {
+     "w": "chosen,",
+     "t": 24.054
+    },
+    {
+     "w": "and",
+     "t": 24.597
+    },
+    {
+     "w": "someone",
+     "t": 24.844
+    },
+    {
+     "w": "notices",
+     "t": 25.288
+    },
+    {
+     "w": "the",
+     "t": 25.733
+    },
+    {
+     "w": "light",
+     "t": 25.979
+    },
+    {
+     "w": "in",
+     "t": 26.325
+    },
+    {
+     "w": "you.",
+     "t": 26.522
+    }
+   ]
+  },
+  {
+   "id": "c3c",
+   "set": "sunfield2",
+   "text": "Read this twice: what you're looking for is already looking back.",
+   "title": "CARD 3",
+   "glyph": "\u2609",
+   "sub": "the sun",
+   "start": 27.137,
+   "end": 30.982,
+   "words": [
+    {
+     "w": "Read",
+     "t": 27.137
+    },
+    {
+     "w": "this",
+     "t": 27.433
+    },
+    {
+     "w": "twice:",
+     "t": 27.729
+    },
+    {
+     "w": "what",
+     "t": 28.074
+    },
+    {
+     "w": "you're",
+     "t": 28.369
+    },
+    {
+     "w": "looking",
+     "t": 28.764
+    },
+    {
+     "w": "for",
+     "t": 29.207
+    },
+    {
+     "w": "is",
+     "t": 29.454
+    },
+    {
+     "w": "already",
+     "t": 29.651
+    },
+    {
+     "w": "looking",
+     "t": 30.095
+    },
+    {
+     "w": "back.",
+     "t": 30.538
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "set": "wagon3",
+   "text": "Comment your number, follow for next week's love reading, and look again:",
+   "start": 31.202,
+   "end": 35.758,
+   "words": [
+    {
+     "w": "Comment",
+     "t": 31.202
+    },
+    {
+     "w": "your",
+     "t": 31.663
+    },
+    {
+     "w": "number,",
+     "t": 31.97
+    },
+    {
+     "w": "follow",
+     "t": 32.533
+    },
+    {
+     "w": "for",
+     "t": 32.942
+    },
+    {
+     "w": "next",
+     "t": 33.198
+    },
+    {
+     "w": "week's",
+     "t": 33.506
+    },
+    {
+     "w": "love",
+     "t": 33.915
+    },
+    {
+     "w": "reading,",
+     "t": 34.222
+    },
+    {
+     "w": "and",
+     "t": 34.837
+    },
+    {
+     "w": "look",
+     "t": 35.093
+    },
+    {
+     "w": "again:",
+     "t": 35.4
+    }
+   ]
+  }
+ ],
+ "hook": [
+  "YOU.",
+  "pick one card \u2014",
+  "YOUR LOVE LIFE"
+ ],
+ "keys": [
+  "pick",
+  "The Star",
+  "closer",
+  "Two of Cups",
+  "yes",
+  "The Sun",
+  "light",
+  "looking back",
+  "number"
+ ],
+ "look": {
+  "style": "frost",
+  "palette": "rising"
+ },
+ "format": "storybook",
+ "ending": "loop",
+ "palette": "royal"
+}

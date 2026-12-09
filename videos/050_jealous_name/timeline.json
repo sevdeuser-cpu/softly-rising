@@ -1,0 +1,730 @@
+{
+ "duration": 55.529,
+ "segments": [
+  {
+   "id": "hook",
+   "set": "fairground",
+   "text": "The most jealous sign in the zodiac is hiding in this video. Don't scroll until its name is complete.",
+   "start": 0.12,
+   "end": 7.915,
+   "words": [
+    {
+     "w": "The",
+     "t": 0.12
+    },
+    {
+     "w": "most",
+     "t": 0.432
+    },
+    {
+     "w": "jealous",
+     "t": 0.806
+    },
+    {
+     "w": "sign",
+     "t": 1.367
+    },
+    {
+     "w": "in",
+     "t": 1.741
+    },
+    {
+     "w": "the",
+     "t": 1.991
+    },
+    {
+     "w": "zodiac",
+     "t": 2.303
+    },
+    {
+     "w": "is",
+     "t": 2.801
+    },
+    {
+     "w": "hiding",
+     "t": 3.051
+    },
+    {
+     "w": "in",
+     "t": 3.55
+    },
+    {
+     "w": "this",
+     "t": 3.799
+    },
+    {
+     "w": "video.",
+     "t": 4.173
+    },
+    {
+     "w": "Don't",
+     "t": 4.797
+    },
+    {
+     "w": "scroll",
+     "t": 5.233
+    },
+    {
+     "w": "until",
+     "t": 5.732
+    },
+    {
+     "w": "its",
+     "t": 6.169
+    },
+    {
+     "w": "name",
+     "t": 6.481
+    },
+    {
+     "w": "is",
+     "t": 6.855
+    },
+    {
+     "w": "complete.",
+     "t": 7.104
+    }
+   ]
+  },
+  {
+   "id": "sco",
+   "set": "operabox",
+   "text": "Two signs come close. Scorpio watches everything, and says nothing.",
+   "start": 8.135,
+   "end": 12.981,
+   "words": [
+    {
+     "w": "Two",
+     "t": 8.135
+    },
+    {
+     "w": "signs",
+     "t": 8.423
+    },
+    {
+     "w": "come",
+     "t": 8.827
+    },
+    {
+     "w": "close.",
+     "t": 9.173
+    },
+    {
+     "w": "Scorpio",
+     "t": 9.75
+    },
+    {
+     "w": "watches",
+     "t": 10.27
+    },
+    {
+     "w": "everything,",
+     "t": 10.789
+    },
+    {
+     "w": "and",
+     "t": 11.654
+    },
+    {
+     "w": "says",
+     "t": 11.943
+    },
+    {
+     "w": "nothing.",
+     "t": 12.289
+    }
+   ]
+  },
+  {
+   "id": "leo",
+   "set": "ballroom",
+   "text": "Leo needs to be the only light in the room.",
+   "start": 13.201,
+   "end": 15.7,
+   "words": [
+    {
+     "w": "Leo",
+     "t": 13.201
+    },
+    {
+     "w": "needs",
+     "t": 13.424
+    },
+    {
+     "w": "to",
+     "t": 13.737
+    },
+    {
+     "w": "be",
+     "t": 13.915
+    },
+    {
+     "w": "the",
+     "t": 14.094
+    },
+    {
+     "w": "only",
+     "t": 14.317
+    },
+    {
+     "w": "light",
+     "t": 14.584
+    },
+    {
+     "w": "in",
+     "t": 14.897
+    },
+    {
+     "w": "the",
+     "t": 15.075
+    },
+    {
+     "w": "room.",
+     "t": 15.298
+    }
+   ]
+  },
+  {
+   "id": "not",
+   "set": "maze",
+   "text": "But neither of them is number one.",
+   "start": 15.92,
+   "end": 18.066,
+   "words": [
+    {
+     "w": "But",
+     "t": 15.92
+    },
+    {
+     "w": "neither",
+     "t": 16.164
+    },
+    {
+     "w": "of",
+     "t": 16.603
+    },
+    {
+     "w": "them",
+     "t": 16.798
+    },
+    {
+     "w": "is",
+     "t": 17.09
+    },
+    {
+     "w": "number",
+     "t": 17.286
+    },
+    {
+     "w": "one.",
+     "t": 17.676
+    }
+   ]
+  },
+  {
+   "id": "t",
+   "set": "cinema",
+   "text": "It starts quietly. They notice who you smiled at, and they keep the list.",
+   "start": 18.286,
+   "end": 23.297,
+   "words": [
+    {
+     "w": "It",
+     "t": 18.286
+    },
+    {
+     "w": "starts",
+     "t": 18.499
+    },
+    {
+     "w": "quietly.",
+     "t": 18.926
+    },
+    {
+     "w": "They",
+     "t": 19.565
+    },
+    {
+     "w": "notice",
+     "t": 19.885
+    },
+    {
+     "w": "who",
+     "t": 20.312
+    },
+    {
+     "w": "you",
+     "t": 20.578
+    },
+    {
+     "w": "smiled",
+     "t": 20.845
+    },
+    {
+     "w": "at,",
+     "t": 21.271
+    },
+    {
+     "w": "and",
+     "t": 21.645
+    },
+    {
+     "w": "they",
+     "t": 21.911
+    },
+    {
+     "w": "keep",
+     "t": 22.231
+    },
+    {
+     "w": "the",
+     "t": 22.551
+    },
+    {
+     "w": "list.",
+     "t": 22.818
+    }
+   ]
+  },
+  {
+   "id": "a",
+   "set": "phonebooth",
+   "text": "They never ask where you were. They already know.",
+   "start": 23.517,
+   "end": 26.217,
+   "words": [
+    {
+     "w": "They",
+     "t": 23.517
+    },
+    {
+     "w": "never",
+     "t": 23.774
+    },
+    {
+     "w": "ask",
+     "t": 24.074
+    },
+    {
+     "w": "where",
+     "t": 24.289
+    },
+    {
+     "w": "you",
+     "t": 24.589
+    },
+    {
+     "w": "were.",
+     "t": 24.803
+    },
+    {
+     "w": "They",
+     "t": 25.189
+    },
+    {
+     "w": "already",
+     "t": 25.446
+    },
+    {
+     "w": "know.",
+     "t": 25.831
+    }
+   ]
+  },
+  {
+   "id": "u1",
+   "set": "lookout",
+   "text": "They don't fight. They go silent, and the silence has a temperature.",
+   "start": 26.437,
+   "end": 30.818,
+   "words": [
+    {
+     "w": "They",
+     "t": 26.437
+    },
+    {
+     "w": "don't",
+     "t": 26.739
+    },
+    {
+     "w": "fight.",
+     "t": 27.092
+    },
+    {
+     "w": "They",
+     "t": 27.595
+    },
+    {
+     "w": "go",
+     "t": 27.898
+    },
+    {
+     "w": "silent,",
+     "t": 28.099
+    },
+    {
+     "w": "and",
+     "t": 28.653
+    },
+    {
+     "w": "the",
+     "t": 28.905
+    },
+    {
+     "w": "silence",
+     "t": 29.157
+    },
+    {
+     "w": "has",
+     "t": 29.61
+    },
+    {
+     "w": "a",
+     "t": 29.862
+    },
+    {
+     "w": "temperature.",
+     "t": 30.013
+    }
+   ]
+  },
+  {
+   "id": "r",
+   "set": "rosewall",
+   "text": "Because to them, love isn't a feeling. It's something you keep.",
+   "start": 31.038,
+   "end": 35.237,
+   "words": [
+    {
+     "w": "Because",
+     "t": 31.038
+    },
+    {
+     "w": "to",
+     "t": 31.505
+    },
+    {
+     "w": "them,",
+     "t": 31.712
+    },
+    {
+     "w": "love",
+     "t": 32.179
+    },
+    {
+     "w": "isn't",
+     "t": 32.49
+    },
+    {
+     "w": "a",
+     "t": 32.853
+    },
+    {
+     "w": "feeling.",
+     "t": 33.008
+    },
+    {
+     "w": "It's",
+     "t": 33.63
+    },
+    {
+     "w": "something",
+     "t": 33.941
+    },
+    {
+     "w": "you",
+     "t": 34.511
+    },
+    {
+     "w": "keep.",
+     "t": 34.77
+    }
+   ]
+  },
+  {
+   "id": "twist",
+   "set": "swing",
+   "text": "But here's what no one tells you: they get jealous because they never learned it was safe to be chosen.",
+   "start": 35.457,
+   "end": 41.882,
+   "words": [
+    {
+     "w": "But",
+     "t": 35.457
+    },
+    {
+     "w": "here's",
+     "t": 35.714
+    },
+    {
+     "w": "what",
+     "t": 36.125
+    },
+    {
+     "w": "no",
+     "t": 36.433
+    },
+    {
+     "w": "one",
+     "t": 36.639
+    },
+    {
+     "w": "tells",
+     "t": 36.896
+    },
+    {
+     "w": "you:",
+     "t": 37.256
+    },
+    {
+     "w": "they",
+     "t": 37.513
+    },
+    {
+     "w": "get",
+     "t": 37.821
+    },
+    {
+     "w": "jealous",
+     "t": 38.078
+    },
+    {
+     "w": "because",
+     "t": 38.541
+    },
+    {
+     "w": "they",
+     "t": 39.003
+    },
+    {
+     "w": "never",
+     "t": 39.312
+    },
+    {
+     "w": "learned",
+     "t": 39.672
+    },
+    {
+     "w": "it",
+     "t": 40.134
+    },
+    {
+     "w": "was",
+     "t": 40.34
+    },
+    {
+     "w": "safe",
+     "t": 40.597
+    },
+    {
+     "w": "to",
+     "t": 40.905
+    },
+    {
+     "w": "be",
+     "t": 41.111
+    },
+    {
+     "w": "chosen.",
+     "t": 41.316
+    }
+   ]
+  },
+  {
+   "id": "u2",
+   "set": "lanterns",
+   "text": "So show them, once, that you're staying.",
+   "start": 42.102,
+   "end": 44.465,
+   "words": [
+    {
+     "w": "So",
+     "t": 42.102
+    },
+    {
+     "w": "show",
+     "t": 42.277
+    },
+    {
+     "w": "them,",
+     "t": 42.539
+    },
+    {
+     "w": "once,",
+     "t": 42.933
+    },
+    {
+     "w": "that",
+     "t": 43.327
+    },
+    {
+     "w": "you're",
+     "t": 43.59
+    },
+    {
+     "w": "staying.",
+     "t": 43.94
+    }
+   ]
+  },
+  {
+   "id": "s",
+   "set": "bull",
+   "text": "The last letter falls into place. The most jealous sign is Taurus.",
+   "start": 44.685,
+   "end": 49.38,
+   "words": [
+    {
+     "w": "The",
+     "t": 44.685
+    },
+    {
+     "w": "last",
+     "t": 44.968
+    },
+    {
+     "w": "letter",
+     "t": 45.307
+    },
+    {
+     "w": "falls",
+     "t": 45.76
+    },
+    {
+     "w": "into",
+     "t": 46.156
+    },
+    {
+     "w": "place.",
+     "t": 46.495
+    },
+    {
+     "w": "The",
+     "t": 47.061
+    },
+    {
+     "w": "most",
+     "t": 47.344
+    },
+    {
+     "w": "jealous",
+     "t": 47.683
+    },
+    {
+     "w": "sign",
+     "t": 48.192
+    },
+    {
+     "w": "is",
+     "t": 48.532
+    },
+    {
+     "w": "Taurus.",
+     "t": 48.758
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "set": "fairground2",
+   "text": "Tag a Taurus, follow for more, and tell me: did you guess it before the last letter?",
+   "start": 49.6,
+   "end": 54.959,
+   "words": [
+    {
+     "w": "Tag",
+     "t": 49.6
+    },
+    {
+     "w": "a",
+     "t": 49.851
+    },
+    {
+     "w": "Taurus,",
+     "t": 50.001
+    },
+    {
+     "w": "follow",
+     "t": 50.552
+    },
+    {
+     "w": "for",
+     "t": 50.953
+    },
+    {
+     "w": "more,",
+     "t": 51.203
+    },
+    {
+     "w": "and",
+     "t": 51.654
+    },
+    {
+     "w": "tell",
+     "t": 51.904
+    },
+    {
+     "w": "me:",
+     "t": 52.205
+    },
+    {
+     "w": "did",
+     "t": 52.405
+    },
+    {
+     "w": "you",
+     "t": 52.655
+    },
+    {
+     "w": "guess",
+     "t": 52.906
+    },
+    {
+     "w": "it",
+     "t": 53.256
+    },
+    {
+     "w": "before",
+     "t": 53.457
+    },
+    {
+     "w": "the",
+     "t": 53.857
+    },
+    {
+     "w": "last",
+     "t": 54.108
+    },
+    {
+     "w": "letter?",
+     "t": 54.408
+    }
+   ]
+  }
+ ],
+ "hook": [
+  "THE MOST JEALOUS SIGN",
+  "is hiding in this video.",
+  "DON'T SCROLL"
+ ],
+ "keys": [
+  "jealous",
+  "watches",
+  "only light",
+  "number one",
+  "keep the list",
+  "already know",
+  "temperature",
+  "keep",
+  "safe to be chosen",
+  "staying",
+  "Taurus"
+ ],
+ "look": {
+  "style": "ember",
+  "palette": "rising"
+ },
+ "format": "storybook",
+ "ending": "loop",
+ "palette": "dusk"
+}

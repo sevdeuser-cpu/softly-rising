@@ -742,5 +742,40 @@
   "scenes_count": 14,
   "duration": 57,
   "note": "Chinese element by birth-year last digit (0/1 Metal, 2/3 Water, 4/5 Wood, 6/7 Fire, 8/9 Earth); Jan/early Feb → year before; 2026 = Fire Horse. New places: stepping-stone pond, bell tower, waterfall, treehouse, beach bonfire, terraced hills, star-horse meadow"
+ },
+ {
+  "id": "050_jealous_name",
+  "pillar": 1,
+  "format": "storybook",
+  "structure": "S14 secret",
+  "opening": "challenge",
+  "technique": "flat vector storybook",
+  "style": "ember",
+  "palette": "dusk",
+  "version": "v2",
+  "date": "2026-12-09",
+  "plan": "K1",
+  "scenes": "scenes_jealous_name.js",
+  "scenes_count": 12,
+  "duration": 56,
+  "note": "Most jealous sign spelled letter by letter (T-A-U-R-U-S); misdirection Scorpio/Leo 'neither is number one'; twist at ~60% (never learned it was safe to be chosen). New places: fairground + ferris wheel, opera box, ballroom, hedge maze, cinema, phone booth, lookout car, rose wall, swing, lantern release"
+ },
+ {
+  "id": "051_love_tarot",
+  "pillar": 2,
+  "format": "storybook",
+  "structure": "S3 pick",
+  "opening": "direct address",
+  "technique": "flat vector storybook",
+  "style": "frost",
+  "palette": "royal",
+  "version": "v2",
+  "date": "2026-12-09",
+  "plan": "K3",
+  "series": "weekly love reading",
+  "scenes": "scenes_love_tarot.js",
+  "scenes_count": 10,
+  "duration": 36,
+  "note": "Pick a card love life next 30 days: 1 The Star, 2 Two of Cups, 3 The Sun (longest, last). New places: fortune-teller wagon, velvet card table, ice cave, riverside tea house, sunflower field at dawn"
  }
 ]
