@@ -1,0 +1,99 @@
+{
+ "title": "Castor & Pollux: The Promise Behind the Geminids",
+ "scenes": "scenes_castor_pollux.js",
+ "palette": "royal",
+ "look": {
+  "style": "cosmic",
+  "palette": "rising"
+ },
+ "hook": [
+  "THE SKY RAINS LIGHT",
+  "every December, from one spot —",
+  "A PROMISE"
+ ],
+ "keys": [
+  "promise",
+  "inseparable",
+  "Immortal",
+  "side by side",
+  "alone",
+  "refused",
+  "split",
+  "Always together",
+  "Gemini",
+  "six stars",
+  "Geminid",
+  "count"
+ ],
+ "format": "storybook",
+ "voice": "af_nicole:0.7,af_heart:0.3",
+ "speed": 1.1,
+ "ending": "loop",
+ "segments": [
+  {
+   "id": "hook",
+   "set": "twinsky",
+   "text": "Every December, the sky rains light from one spot. That spot is a promise between two brothers."
+  },
+  {
+   "id": "twins",
+   "set": "temple",
+   "text": "In Greek myth, Castor and Pollux were twins. Inseparable."
+  },
+  {
+   "id": "secret",
+   "set": "nursery",
+   "text": "But one secret split them. Pollux was a son of Zeus. Immortal. Castor was not."
+  },
+  {
+   "id": "argo",
+   "set": "stormsea",
+   "text": "They sailed with the Argonauts, and fought side by side."
+  },
+  {
+   "id": "fall",
+   "set": "duskfield",
+   "text": "Then one day, Castor was struck down."
+  },
+  {
+   "id": "alone",
+   "set": "duskfield2",
+   "text": "And for the first time, Pollux was alone."
+  },
+  {
+   "id": "twist",
+   "set": "olympus",
+   "text": "But here's what no one tells you: Pollux refused to live forever without him."
+  },
+  {
+   "id": "ask",
+   "set": "olympus2",
+   "text": "He asked Zeus to split his immortality in two."
+  },
+  {
+   "id": "share",
+   "set": "halfdoor",
+   "text": "So they share it. One day among the gods, one day beneath the earth. Always together."
+  },
+  {
+   "id": "sky",
+   "set": "twinsky2",
+   "text": "Zeus set them in the sky as Gemini. Two bright stars, side by side."
+  },
+  {
+   "id": "fact",
+   "set": "starclose",
+   "text": "Look closer: Pollux glows orange, and Castor is not one star. It's six."
+  },
+  {
+   "id": "geminids",
+   "set": "vineyard",
+   "text": "Around December thirteenth and fourteenth, the Geminid meteors fall from right beside them."
+  },
+  {
+   "id": "cta",
+   "set": "twinsky3",
+   "text": "Find the twins after dark, count the shooting stars, and send this to the one you'd share forever with."
+  }
+ ]
+}

@@ -1,0 +1,138 @@
+{
+ "title": "3 AM: Who Shows Up?",
+ "scenes": "scenes_three_am_loyal.js",
+ "palette": "dusk",
+ "look": {
+  "style": "moonlight",
+  "palette": "rising"
+ },
+ "hook": [
+  "IT'S 3 AM.",
+  "you text twelve signs: “I need you”",
+  "WHO SHOWS UP?"
+ ],
+ "keys": [
+  "I need you",
+  "coming",
+  "soup",
+  "Wrong city, right heart",
+  "Who?",
+  "breakfast",
+  "never answered",
+  "knocks",
+  "Capricorn",
+  "already driving",
+  "show up"
+ ],
+ "format": "storybook",
+ "voice": "af_nicole:0.7,af_heart:0.3",
+ "speed": 1.1,
+ "ending": "loop",
+ "segments": [
+  {
+   "id": "hook",
+   "set": "nighttrain",
+   "text": "It's three a.m. You text twelve signs: I need you. Who shows up?"
+  },
+  {
+   "id": "ari",
+   "set": "laundromat",
+   "text": "Aries replies in four seconds: Where are you? I'm coming.",
+   "title": "ARIES",
+   "glyph": "♈",
+   "sub": "4 seconds"
+  },
+  {
+   "id": "gem",
+   "set": "hostel",
+   "text": "Gemini sends six messages, a meme, and a voice note.",
+   "title": "GEMINI",
+   "glyph": "♊",
+   "sub": "6 messages"
+  },
+  {
+   "id": "leo",
+   "set": "karaoke",
+   "text": "Leo calls. Loudly. Asking who hurt you.",
+   "title": "LEO",
+   "glyph": "♌",
+   "sub": "calling…"
+  },
+  {
+   "id": "can",
+   "set": "kitchen",
+   "text": "Cancer is already making soup, just in case.",
+   "title": "CANCER",
+   "glyph": "♋",
+   "sub": "cooking"
+  },
+  {
+   "id": "lib",
+   "set": "busstop",
+   "text": "Libra types, deletes, and types again: are you okay, really?",
+   "title": "LIBRA",
+   "glyph": "♎",
+   "sub": "typing…"
+  },
+  {
+   "id": "sag",
+   "set": "camper",
+   "text": "Sagittarius sends a plane ticket. Wrong city, right heart.",
+   "title": "SAGITTARIUS",
+   "glyph": "♐",
+   "sub": "ticket sent"
+  },
+  {
+   "id": "aqu",
+   "set": "radiohut",
+   "text": "Aquarius answers at noon. With a solution.",
+   "title": "AQUARIUS",
+   "glyph": "♒",
+   "sub": "12:04 pm"
+  },
+  {
+   "id": "sco",
+   "set": "stairwell",
+   "text": "Scorpio replies with one word: Who?",
+   "title": "SCORPIO",
+   "glyph": "♏",
+   "sub": "1 word"
+  },
+  {
+   "id": "tau",
+   "set": "bakery",
+   "text": "Taurus is asleep. Taurus will apologise with breakfast.",
+   "title": "TAURUS",
+   "glyph": "♉",
+   "sub": "asleep"
+  },
+  {
+   "id": "twist",
+   "set": "chatlist",
+   "text": "But here's what no one tells you: one sign never answered at all."
+  },
+  {
+   "id": "silence",
+   "set": "hallway",
+   "text": "No seen. No typing. Just silence."
+  },
+  {
+   "id": "knock",
+   "set": "doorway",
+   "text": "Twenty minutes later, someone knocks on your door."
+  },
+  {
+   "id": "cap",
+   "set": "doorway2",
+   "text": "Capricorn. Still in their coat. They never texted back. They were already driving.",
+   "title": "CAPRICORN",
+   "glyph": "♑",
+   "sub": "at your door"
+  },
+  {
+   "id": "cta",
+   "set": "nighttrain2",
+   "text": "Loyalty doesn't always type. Tag the one who'd show up, and tell me: who would you text at three a.m.?"
+  }
+ ]
+}

@@ -1,0 +1,804 @@
+{
+ "duration": 68.809,
+ "segments": [
+  {
+   "id": "hook",
+   "set": "twinsky",
+   "text": "Every December, the sky rains light from one spot. That spot is a promise between two brothers.",
+   "start": 0.12,
+   "end": 7.562,
+   "words": [
+    {
+     "w": "Every",
+     "t": 0.12
+    },
+    {
+     "w": "December,",
+     "t": 0.558
+    },
+    {
+     "w": "the",
+     "t": 1.371
+    },
+    {
+     "w": "sky",
+     "t": 1.684
+    },
+    {
+     "w": "rains",
+     "t": 1.996
+    },
+    {
+     "w": "light",
+     "t": 2.434
+    },
+    {
+     "w": "from",
+     "t": 2.872
+    },
+    {
+     "w": "one",
+     "t": 3.247
+    },
+    {
+     "w": "spot.",
+     "t": 3.56
+    },
+    {
+     "w": "That",
+     "t": 4.123
+    },
+    {
+     "w": "spot",
+     "t": 4.498
+    },
+    {
+     "w": "is",
+     "t": 4.873
+    },
+    {
+     "w": "a",
+     "t": 5.123
+    },
+    {
+     "w": "promise",
+     "t": 5.311
+    },
+    {
+     "w": "between",
+     "t": 5.874
+    },
+    {
+     "w": "two",
+     "t": 6.437
+    },
+    {
+     "w": "brothers.",
+     "t": 6.749
+    }
+   ]
+  },
+  {
+   "id": "twins",
+   "set": "temple",
+   "text": "In Greek myth, Castor and Pollux were twins. Inseparable.",
+   "start": 7.782,
+   "end": 12.208,
+   "words": [
+    {
+     "w": "In",
+     "t": 7.782
+    },
+    {
+     "w": "Greek",
+     "t": 8.025
+    },
+    {
+     "w": "myth,",
+     "t": 8.449
+    },
+    {
+     "w": "Castor",
+     "t": 8.995
+    },
+    {
+     "w": "and",
+     "t": 9.48
+    },
+    {
+     "w": "Pollux",
+     "t": 9.783
+    },
+    {
+     "w": "were",
+     "t": 10.268
+    },
+    {
+     "w": "twins.",
+     "t": 10.632
+    },
+    {
+     "w": "Inseparable.",
+     "t": 11.238
+    }
+   ]
+  },
+  {
+   "id": "secret",
+   "set": "nursery",
+   "text": "But one secret split them. Pollux was a son of Zeus. Immortal. Castor was not.",
+   "start": 12.428,
+   "end": 18.517,
+   "words": [
+    {
+     "w": "But",
+     "t": 12.428
+    },
+    {
+     "w": "one",
+     "t": 12.727
+    },
+    {
+     "w": "secret",
+     "t": 13.025
+    },
+    {
+     "w": "split",
+     "t": 13.503
+    },
+    {
+     "w": "them.",
+     "t": 13.921
+    },
+    {
+     "w": "Pollux",
+     "t": 14.458
+    },
+    {
+     "w": "was",
+     "t": 14.935
+    },
+    {
+     "w": "a",
+     "t": 15.234
+    },
+    {
+     "w": "son",
+     "t": 15.413
+    },
+    {
+     "w": "of",
+     "t": 15.711
+    },
+    {
+     "w": "Zeus.",
+     "t": 15.95
+    },
+    {
+     "w": "Immortal.",
+     "t": 16.487
+    },
+    {
+     "w": "Castor",
+     "t": 17.263
+    },
+    {
+     "w": "was",
+     "t": 17.741
+    },
+    {
+     "w": "not.",
+     "t": 18.039
+    }
+   ]
+  },
+  {
+   "id": "argo",
+   "set": "stormsea",
+   "text": "They sailed with the Argonauts, and fought side by side.",
+   "start": 18.737,
+   "end": 22.422,
+   "words": [
+    {
+     "w": "They",
+     "t": 18.737
+    },
+    {
+     "w": "sailed",
+     "t": 19.048
+    },
+    {
+     "w": "with",
+     "t": 19.464
+    },
+    {
+     "w": "the",
+     "t": 19.775
+    },
+    {
+     "w": "Argonauts,",
+     "t": 20.034
+    },
+    {
+     "w": "and",
+     "t": 20.761
+    },
+    {
+     "w": "fought",
+     "t": 21.021
+    },
+    {
+     "w": "side",
+     "t": 21.436
+    },
+    {
+     "w": "by",
+     "t": 21.747
+    },
+    {
+     "w": "side.",
+     "t": 21.955
+    }
+   ]
+  },
+  {
+   "id": "fall",
+   "set": "duskfield",
+   "text": "Then one day, Castor was struck down.",
+   "start": 22.642,
+   "end": 24.891,
+   "words": [
+    {
+     "w": "Then",
+     "t": 22.642
+    },
+    {
+     "w": "one",
+     "t": 22.917
+    },
+    {
+     "w": "day,",
+     "t": 23.147
+    },
+    {
+     "w": "Castor",
+     "t": 23.514
+    },
+    {
+     "w": "was",
+     "t": 23.881
+    },
+    {
+     "w": "struck",
+     "t": 24.111
+    },
+    {
+     "w": "down.",
+     "t": 24.478
+    }
+   ]
+  },
+  {
+   "id": "alone",
+   "set": "duskfield2",
+   "text": "And for the first time, Pollux was alone.",
+   "start": 25.111,
+   "end": 27.768,
+   "words": [
+    {
+     "w": "And",
+     "t": 25.111
+    },
+    {
+     "w": "for",
+     "t": 25.357
+    },
+    {
+     "w": "the",
+     "t": 25.603
+    },
+    {
+     "w": "first",
+     "t": 25.849
+    },
+    {
+     "w": "time,",
+     "t": 26.193
+    },
+    {
+     "w": "Pollux",
+     "t": 26.636
+    },
+    {
+     "w": "was",
+     "t": 27.03
+    },
+    {
+     "w": "alone.",
+     "t": 27.276
+    }
+   ]
+  },
+  {
+   "id": "twist",
+   "set": "olympus",
+   "text": "But here's what no one tells you: Pollux refused to live forever without him.",
+   "start": 27.988,
+   "end": 33.046,
+   "words": [
+    {
+     "w": "But",
+     "t": 27.988
+    },
+    {
+     "w": "here's",
+     "t": 28.26
+    },
+    {
+     "w": "what",
+     "t": 28.695
+    },
+    {
+     "w": "no",
+     "t": 29.021
+    },
+    {
+     "w": "one",
+     "t": 29.239
+    },
+    {
+     "w": "tells",
+     "t": 29.511
+    },
+    {
+     "w": "you:",
+     "t": 29.892
+    },
+    {
+     "w": "Pollux",
+     "t": 30.164
+    },
+    {
+     "w": "refused",
+     "t": 30.599
+    },
+    {
+     "w": "to",
+     "t": 31.088
+    },
+    {
+     "w": "live",
+     "t": 31.306
+    },
+    {
+     "w": "forever",
+     "t": 31.632
+    },
+    {
+     "w": "without",
+     "t": 32.122
+    },
+    {
+     "w": "him.",
+     "t": 32.611
+    }
+   ]
+  },
+  {
+   "id": "ask",
+   "set": "olympus2",
+   "text": "He asked Zeus to split his immortality in two.",
+   "start": 33.266,
+   "end": 36.156,
+   "words": [
+    {
+     "w": "He",
+     "t": 33.266
+    },
+    {
+     "w": "asked",
+     "t": 33.466
+    },
+    {
+     "w": "Zeus",
+     "t": 33.814
+    },
+    {
+     "w": "to",
+     "t": 34.113
+    },
+    {
+     "w": "split",
+     "t": 34.313
+    },
+    {
+     "w": "his",
+     "t": 34.662
+    },
+    {
+     "w": "immortality",
+     "t": 34.911
+    },
+    {
+     "w": "in",
+     "t": 35.559
+    },
+    {
+     "w": "two.",
+     "t": 35.758
+    }
+   ]
+  },
+  {
+   "id": "share",
+   "set": "halfdoor",
+   "text": "So they share it. One day among the gods, one day beneath the earth. Always together.",
+   "start": 36.376,
+   "end": 42.381,
+   "words": [
+    {
+     "w": "So",
+     "t": 36.376
+    },
+    {
+     "w": "they",
+     "t": 36.595
+    },
+    {
+     "w": "share",
+     "t": 36.922
+    },
+    {
+     "w": "it.",
+     "t": 37.304
+    },
+    {
+     "w": "One",
+     "t": 37.687
+    },
+    {
+     "w": "day",
+     "t": 37.96
+    },
+    {
+     "w": "among",
+     "t": 38.232
+    },
+    {
+     "w": "the",
+     "t": 38.615
+    },
+    {
+     "w": "gods,",
+     "t": 38.888
+    },
+    {
+     "w": "one",
+     "t": 39.379
+    },
+    {
+     "w": "day",
+     "t": 39.652
+    },
+    {
+     "w": "beneath",
+     "t": 39.925
+    },
+    {
+     "w": "the",
+     "t": 40.416
+    },
+    {
+     "w": "earth.",
+     "t": 40.689
+    },
+    {
+     "w": "Always",
+     "t": 41.235
+    },
+    {
+     "w": "together.",
+     "t": 41.672
+    }
+   ]
+  },
+  {
+   "id": "sky",
+   "set": "twinsky2",
+   "text": "Zeus set them in the sky as Gemini. Two bright stars, side by side.",
+   "start": 42.601,
+   "end": 48.348,
+   "words": [
+    {
+     "w": "Zeus",
+     "t": 42.601
+    },
+    {
+     "w": "set",
+     "t": 42.993
+    },
+    {
+     "w": "them",
+     "t": 43.319
+    },
+    {
+     "w": "in",
+     "t": 43.711
+    },
+    {
+     "w": "the",
+     "t": 43.972
+    },
+    {
+     "w": "sky",
+     "t": 44.299
+    },
+    {
+     "w": "as",
+     "t": 44.625
+    },
+    {
+     "w": "Gemini.",
+     "t": 44.887
+    },
+    {
+     "w": "Two",
+     "t": 45.605
+    },
+    {
+     "w": "bright",
+     "t": 45.932
+    },
+    {
+     "w": "stars,",
+     "t": 46.454
+    },
+    {
+     "w": "side",
+     "t": 47.107
+    },
+    {
+     "w": "by",
+     "t": 47.499
+    },
+    {
+     "w": "side.",
+     "t": 47.76
+    }
+   ]
+  },
+  {
+   "id": "fact",
+   "set": "starclose",
+   "text": "Look closer: Pollux glows orange, and Castor is not one star. It's six.",
+   "start": 48.568,
+   "end": 54.352,
+   "words": [
+    {
+     "w": "Look",
+     "t": 48.568
+    },
+    {
+     "w": "closer:",
+     "t": 48.953
+    },
+    {
+     "w": "Pollux",
+     "t": 49.467
+    },
+    {
+     "w": "glows",
+     "t": 49.982
+    },
+    {
+     "w": "orange,",
+     "t": 50.432
+    },
+    {
+     "w": "and",
+     "t": 51.139
+    },
+    {
+     "w": "Castor",
+     "t": 51.46
+    },
+    {
+     "w": "is",
+     "t": 51.974
+    },
+    {
+     "w": "not",
+     "t": 52.231
+    },
+    {
+     "w": "one",
+     "t": 52.552
+    },
+    {
+     "w": "star.",
+     "t": 52.874
+    },
+    {
+     "w": "It's",
+     "t": 53.452
+    },
+    {
+     "w": "six.",
+     "t": 53.838
+    }
+   ]
+  },
+  {
+   "id": "geminids",
+   "set": "vineyard",
+   "text": "Around December thirteenth and fourteenth, the Geminid meteors fall from right beside them.",
+   "start": 54.572,
+   "end": 60.831,
+   "words": [
+    {
+     "w": "Around",
+     "t": 54.572
+    },
+    {
+     "w": "December",
+     "t": 55.031
+    },
+    {
+     "w": "thirteenth",
+     "t": 55.606
+    },
+    {
+     "w": "and",
+     "t": 56.295
+    },
+    {
+     "w": "fourteenth,",
+     "t": 56.582
+    },
+    {
+     "w": "the",
+     "t": 57.443
+    },
+    {
+     "w": "Geminid",
+     "t": 57.73
+    },
+    {
+     "w": "meteors",
+     "t": 58.247
+    },
+    {
+     "w": "fall",
+     "t": 58.764
+    },
+    {
+     "w": "from",
+     "t": 59.108
+    },
+    {
+     "w": "right",
+     "t": 59.453
+    },
+    {
+     "w": "beside",
+     "t": 59.855
+    },
+    {
+     "w": "them.",
+     "t": 60.314
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "set": "twinsky3",
+   "text": "Find the twins after dark, count the shooting stars, and send this to the one you'd share forever with.",
+   "start": 61.051,
+   "end": 68.239,
+   "words": [
+    {
+     "w": "Find",
+     "t": 61.051
+    },
+    {
+     "w": "the",
+     "t": 61.385
+    },
+    {
+     "w": "twins",
+     "t": 61.664
+    },
+    {
+     "w": "after",
+     "t": 62.054
+    },
+    {
+     "w": "dark,",
+     "t": 62.444
+    },
+    {
+     "w": "count",
+     "t": 62.945
+    },
+    {
+     "w": "the",
+     "t": 63.335
+    },
+    {
+     "w": "shooting",
+     "t": 63.614
+    },
+    {
+     "w": "stars,",
+     "t": 64.171
+    },
+    {
+     "w": "and",
+     "t": 64.728
+    },
+    {
+     "w": "send",
+     "t": 65.007
+    },
+    {
+     "w": "this",
+     "t": 65.341
+    },
+    {
+     "w": "to",
+     "t": 65.675
+    },
+    {
+     "w": "the",
+     "t": 65.898
+    },
+    {
+     "w": "one",
+     "t": 66.177
+    },
+    {
+     "w": "you'd",
+     "t": 66.455
+    },
+    {
+     "w": "share",
+     "t": 66.846
+    },
+    {
+     "w": "forever",
+     "t": 67.236
+    },
+    {
+     "w": "with.",
+     "t": 67.737
+    }
+   ]
+  }
+ ],
+ "hook": [
+  "THE SKY RAINS LIGHT",
+  "every December, from one spot \u2014",
+  "A PROMISE"
+ ],
+ "keys": [
+  "promise",
+  "inseparable",
+  "Immortal",
+  "side by side",
+  "alone",
+  "refused",
+  "split",
+  "Always together",
+  "Gemini",
+  "six stars",
+  "Geminid",
+  "count"
+ ],
+ "look": {
+  "style": "cosmic",
+  "palette": "rising"
+ },
+ "format": "storybook",
+ "ending": "loop",
+ "palette": "royal"
+}

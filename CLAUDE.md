@@ -242,7 +242,7 @@ yerine bu model geçerlidir; §4b'nin SES profilleri ve yumuşak geçişleri kul
   | # | Konu | Ayak | Plan | İzletme kurgusu |
   |---|---|---|---|---|
   | ~~K1~~ | ~~En kıskanç burçlar~~ (050, S2 son 6'da olduğu için S14 harf harf isim ile yapıldı) | 1 | S2 countdown | Kanca: "One of these signs will never admit it… and it's number one." #3→#2 armağan+gölge; ortada "And no, Scorpio isn't first." (yanlış yönlendirme); #1 en son, beklenmedik burç; son cümle kancaya bağlanır |
-  | K2 | En sadık burçlar | 1 | S13 chatstory | Gece 3'te tek mesaj ("I need you") 12 burca gider; kim nasıl cevap verir, biri hiç yazmaz ama kapıda belirir (sürpriz son = en sadık); "senin burcun cevap verdi mi?" |
+  | ~~K2~~ | ~~En sadık burçlar~~ (052) | 1 | S13 chatstory | Gece 3'te tek mesaj ("I need you") 12 burca gider; kim nasıl cevap verir, biri hiç yazmaz ama kapıda belirir (sürpriz son = en sadık); "senin burcun cevap verdi mi?" |
   | ~~K3~~ | ~~Tarotta aşk hayatın (önümüzdeki 30 gün)~~ (051; haftalık seri sözü verildi) | 2 | S3 pick (~35–40 sn) | Kanca: "Don't scroll — one of these three cards is already yours." 3 kart → 3-2-1 → 1. ve 2. kart kısa, 3. kart en uzun ve en son; "numaranı yaz"; seri olur (her hafta yeni aşk açılımı) |
   | K4 | Aşkı en zor gösteren ama en derin seven burçlar | 1 | S9 letter | Tek mektup: "To the sign that loves the hardest and says it the least…" — burç adı en son açılır |
   | K5 | Kıskanınca her burç ne yapar | 1 | S4 pov | POV skeç: sevgilin biriyle gülüyor; 4 burcun tepkisi hızlı kesmelerle, punchline en son |
@@ -260,7 +260,7 @@ yerine bu model geçerlidir; §4b'nin SES profilleri ve yumuşak geçişleri kul
   the tarot card your birth number points to.
 - Ayak 3 (ephem ile doğrula): ~~Cold Moon 24 Ara~~ (047) · ~~new moon intentions~~ (048) ·
   2027 tutulmaları (6 Şub halkalı, 2 Ağu tam) · Mercury retro (yalnız yaklaşırsa).
-- Ayak 4: ~~Ophiuchus~~ (044; precession ayrı video olabilir) · ~~Orion & the scorpion~~ (038) · Castor & Pollux · zodiac symbols' origins · why Mercury looks backward.
+- Ayak 4: ~~Ophiuchus~~ (044; precession ayrı video olabilir) · ~~Orion & the scorpion~~ (038) · ~~Castor & Pollux~~ (053, Geminidler) · zodiac symbols' origins · why Mercury looks backward.
 - Seriler: Daily pick-a-card (033, 035 yapıldı) · aura part 2 (030'da söz: red/orange/silver aura) · which aura colour each sign carries.
 
 ## 8. Aralık 2026 "3 signs" planı (her satır FARKLI senaryo planıyla anlatılacak)
@@ -337,6 +337,10 @@ yerine bu model geçerlidir; §4b'nin SES profilleri ve yumuşak geçişleri kul
   salıncak, fener; `scenes_jealous_name.js`) · 051 "Pick a Card: Your Love Life in the Next 30 Days" (K3; storybook × S3 pick × doğrudan hitap,
   royal, frost sesi, 36 sn loop, falcı arabası, kart masası, buz mağarası, nehir kenarı çayevi, ayçiçeği tarlası; `scenes_love_tarot.js`).
   Söz: her hafta yeni aşk açılımı ("next week's love reading").
+- **10 Ara (bulut, günlük görev):** 052 "You Text 'I Need You' at 3 AM — The Most Loyal Sign Shows Up" (K2; storybook × S13 chatstory × soru, dusk,
+  moonlight sesi, 64 sn, 15 sahne: gece treni kompartımanı, çamaşırhane, hostel ranzası, karaoke, gece mutfağı, yağmurlu durak, çölde karavan, radyo kulübesi,
+  mumlu merdiven, fırın, koridor, ön kapı; sürpriz son Oğlak kapıda; `scenes_three_am_loyal.js`) · 053 "The Geminid Meteors Fall From a Promise Between
+  Two Brothers" (Ayak 4; Castor & Pollux mit + Geminidler ~13–14 Ara; storybook × S5 story × cüretli iddia, royal, cosmic sesi, 68 sn, 13 sahne; `scenes_castor_pollux.js`).
 
 ## 10. Bekleyenler
 - Google Cloud API anahtarı (TTS / YouTube Data API / Gemini) — gelmedi.

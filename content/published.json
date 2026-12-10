@@ -777,5 +777,38 @@
   "scenes_count": 10,
   "duration": 36,
   "note": "Pick a card love life next 30 days: 1 The Star, 2 Two of Cups, 3 The Sun (longest, last). New places: fortune-teller wagon, velvet card table, ice cave, riverside tea house, sunflower field at dawn"
+ },
+ {
+  "id": "052_three_am_loyal",
+  "pillar": 1,
+  "format": "storybook",
+  "structure": "S13 chatstory",
+  "opening": "question",
+  "technique": "flat vector storybook",
+  "style": "moonlight",
+  "palette": "dusk",
+  "version": "v2",
+  "date": "2026-12-10",
+  "plan": "K2",
+  "scenes": "scenes_three_am_loyal.js",
+  "scenes_count": 15,
+  "duration": 64,
+  "note": "3 a.m. 'I need you' to 12 signs; 9 replies as chat bubbles (Aries, Gemini, Leo, Cancer, Libra, Sagittarius, Aquarius, Scorpio, Taurus); twist: one never answered; Capricorn knocks at the door. New places: night-train compartment, laundromat, hostel bunks, karaoke bar, night kitchen, rainy bus stop, desert campervan, radio hut, candle stairwell, bakery, hallway, front door"
+ },
+ {
+  "id": "053_castor_pollux",
+  "pillar": 4,
+  "format": "storybook",
+  "structure": "S5 story",
+  "opening": "bold claim",
+  "technique": "flat vector storybook",
+  "style": "cosmic",
+  "palette": "royal",
+  "version": "v2",
+  "date": "2026-12-10",
+  "scenes": "scenes_castor_pollux.js",
+  "scenes_count": 13,
+  "duration": 68,
+  "note": "Castor & Pollux myth -> Gemini; facts: Pollux orange giant, Castor a six-star system; Geminids peak ~Dec 13-14 (waxing crescent ~19%, dark skies). New places: twin-star sky, cliff temple, royal nursery, Argo in a storm, dusk battlefield, Olympus stair, split day/night door, star close-up, vineyard hill"
  }
 ]

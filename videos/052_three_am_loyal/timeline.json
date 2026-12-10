@@ -1,0 +1,787 @@
+{
+ "duration": 65.089,
+ "segments": [
+  {
+   "id": "hook",
+   "set": "nighttrain",
+   "text": "It's three a.m. You text twelve signs: I need you. Who shows up?",
+   "start": 0.12,
+   "end": 4.882,
+   "words": [
+    {
+     "w": "It's",
+     "t": 0.12
+    },
+    {
+     "w": "three",
+     "t": 0.468
+    },
+    {
+     "w": "a.m.",
+     "t": 0.875
+    },
+    {
+     "w": "You",
+     "t": 1.281
+    },
+    {
+     "w": "text",
+     "t": 1.572
+    },
+    {
+     "w": "twelve",
+     "t": 1.92
+    },
+    {
+     "w": "signs:",
+     "t": 2.385
+    },
+    {
+     "w": "I",
+     "t": 2.791
+    },
+    {
+     "w": "need",
+     "t": 2.965
+    },
+    {
+     "w": "you.",
+     "t": 3.314
+    },
+    {
+     "w": "Who",
+     "t": 3.778
+    },
+    {
+     "w": "shows",
+     "t": 4.069
+    },
+    {
+     "w": "up?",
+     "t": 4.475
+    }
+   ]
+  },
+  {
+   "id": "ari",
+   "set": "laundromat",
+   "text": "Aries replies in four seconds: Where are you? I'm coming.",
+   "title": "ARIES",
+   "glyph": "\u2648",
+   "sub": "4 seconds",
+   "start": 5.102,
+   "end": 9.124,
+   "words": [
+    {
+     "w": "Aries",
+     "t": 5.102
+    },
+    {
+     "w": "replies",
+     "t": 5.498
+    },
+    {
+     "w": "in",
+     "t": 6.008
+    },
+    {
+     "w": "four",
+     "t": 6.235
+    },
+    {
+     "w": "seconds:",
+     "t": 6.574
+    },
+    {
+     "w": "Where",
+     "t": 7.084
+    },
+    {
+     "w": "are",
+     "t": 7.481
+    },
+    {
+     "w": "you?",
+     "t": 7.764
+    },
+    {
+     "w": "I'm",
+     "t": 8.217
+    },
+    {
+     "w": "coming.",
+     "t": 8.501
+    }
+   ]
+  },
+  {
+   "id": "gem",
+   "set": "hostel",
+   "text": "Gemini sends six messages, a meme, and a voice note.",
+   "title": "GEMINI",
+   "glyph": "\u264a",
+   "sub": "6 messages",
+   "start": 9.344,
+   "end": 13.688,
+   "words": [
+    {
+     "w": "Gemini",
+     "t": 9.344
+    },
+    {
+     "w": "sends",
+     "t": 9.847
+    },
+    {
+     "w": "six",
+     "t": 10.288
+    },
+    {
+     "w": "messages,",
+     "t": 10.603
+    },
+    {
+     "w": "a",
+     "t": 11.421
+    },
+    {
+     "w": "meme,",
+     "t": 11.61
+    },
+    {
+     "w": "and",
+     "t": 12.177
+    },
+    {
+     "w": "a",
+     "t": 12.492
+    },
+    {
+     "w": "voice",
+     "t": 12.68
+    },
+    {
+     "w": "note.",
+     "t": 13.121
+    }
+   ]
+  },
+  {
+   "id": "leo",
+   "set": "karaoke",
+   "text": "Leo calls. Loudly. Asking who hurt you.",
+   "title": "LEO",
+   "glyph": "\u264c",
+   "sub": "calling\u2026",
+   "start": 13.908,
+   "end": 16.913,
+   "words": [
+    {
+     "w": "Leo",
+     "t": 13.908
+    },
+    {
+     "w": "calls.",
+     "t": 14.191
+    },
+    {
+     "w": "Loudly.",
+     "t": 14.758
+    },
+    {
+     "w": "Asking",
+     "t": 15.382
+    },
+    {
+     "w": "who",
+     "t": 15.835
+    },
+    {
+     "w": "hurt",
+     "t": 16.119
+    },
+    {
+     "w": "you.",
+     "t": 16.459
+    }
+   ]
+  },
+  {
+   "id": "can",
+   "set": "kitchen",
+   "text": "Cancer is already making soup, just in case.",
+   "title": "CANCER",
+   "glyph": "\u264b",
+   "sub": "cooking",
+   "start": 17.133,
+   "end": 20.28,
+   "words": [
+    {
+     "w": "Cancer",
+     "t": 17.133
+    },
+    {
+     "w": "is",
+     "t": 17.574
+    },
+    {
+     "w": "already",
+     "t": 17.795
+    },
+    {
+     "w": "making",
+     "t": 18.292
+    },
+    {
+     "w": "soup,",
+     "t": 18.734
+    },
+    {
+     "w": "just",
+     "t": 19.231
+    },
+    {
+     "w": "in",
+     "t": 19.562
+    },
+    {
+     "w": "case.",
+     "t": 19.783
+    }
+   ]
+  },
+  {
+   "id": "lib",
+   "set": "busstop",
+   "text": "Libra types, deletes, and types again: are you okay, really?",
+   "title": "LIBRA",
+   "glyph": "\u264e",
+   "sub": "typing\u2026",
+   "start": 20.5,
+   "end": 24.727,
+   "words": [
+    {
+     "w": "Libra",
+     "t": 20.5
+    },
+    {
+     "w": "types,",
+     "t": 20.88
+    },
+    {
+     "w": "deletes,",
+     "t": 21.422
+    },
+    {
+     "w": "and",
+     "t": 22.072
+    },
+    {
+     "w": "types",
+     "t": 22.343
+    },
+    {
+     "w": "again:",
+     "t": 22.722
+    },
+    {
+     "w": "are",
+     "t": 23.101
+    },
+    {
+     "w": "you",
+     "t": 23.372
+    },
+    {
+     "w": "okay,",
+     "t": 23.643
+    },
+    {
+     "w": "really?",
+     "t": 24.131
+    }
+   ]
+  },
+  {
+   "id": "sag",
+   "set": "camper",
+   "text": "Sagittarius sends a plane ticket. Wrong city, right heart.",
+   "title": "SAGITTARIUS",
+   "glyph": "\u2650",
+   "sub": "ticket sent",
+   "start": 24.947,
+   "end": 29.393,
+   "words": [
+    {
+     "w": "Sagittarius",
+     "t": 24.947
+    },
+    {
+     "w": "sends",
+     "t": 25.728
+    },
+    {
+     "w": "a",
+     "t": 26.149
+    },
+    {
+     "w": "plane",
+     "t": 26.329
+    },
+    {
+     "w": "ticket.",
+     "t": 26.749
+    },
+    {
+     "w": "Wrong",
+     "t": 27.41
+    },
+    {
+     "w": "city,",
+     "t": 27.831
+    },
+    {
+     "w": "right",
+     "t": 28.372
+    },
+    {
+     "w": "heart.",
+     "t": 28.792
+    }
+   ]
+  },
+  {
+   "id": "aqu",
+   "set": "radiohut",
+   "text": "Aquarius answers at noon. With a solution.",
+   "title": "AQUARIUS",
+   "glyph": "\u2652",
+   "sub": "12:04 pm",
+   "start": 29.613,
+   "end": 32.732,
+   "words": [
+    {
+     "w": "Aquarius",
+     "t": 29.613
+    },
+    {
+     "w": "answers",
+     "t": 30.191
+    },
+    {
+     "w": "at",
+     "t": 30.71
+    },
+    {
+     "w": "noon.",
+     "t": 30.942
+    },
+    {
+     "w": "With",
+     "t": 31.461
+    },
+    {
+     "w": "a",
+     "t": 31.808
+    },
+    {
+     "w": "solution.",
+     "t": 31.981
+    }
+   ]
+  },
+  {
+   "id": "sco",
+   "set": "stairwell",
+   "text": "Scorpio replies with one word: Who?",
+   "title": "SCORPIO",
+   "glyph": "\u264f",
+   "sub": "1 word",
+   "start": 32.952,
+   "end": 35.695,
+   "words": [
+    {
+     "w": "Scorpio",
+     "t": 32.952
+    },
+    {
+     "w": "replies",
+     "t": 33.526
+    },
+    {
+     "w": "with",
+     "t": 34.1
+    },
+    {
+     "w": "one",
+     "t": 34.483
+    },
+    {
+     "w": "word:",
+     "t": 34.802
+    },
+    {
+     "w": "Who?",
+     "t": 35.185
+    }
+   ]
+  },
+  {
+   "id": "tau",
+   "set": "bakery",
+   "text": "Taurus is asleep. Taurus will apologise with breakfast.",
+   "title": "TAURUS",
+   "glyph": "\u2649",
+   "sub": "asleep",
+   "start": 35.915,
+   "end": 40.078,
+   "words": [
+    {
+     "w": "Taurus",
+     "t": 35.915
+    },
+    {
+     "w": "is",
+     "t": 36.405
+    },
+    {
+     "w": "asleep.",
+     "t": 36.65
+    },
+    {
+     "w": "Taurus",
+     "t": 37.323
+    },
+    {
+     "w": "will",
+     "t": 37.813
+    },
+    {
+     "w": "apologise",
+     "t": 38.18
+    },
+    {
+     "w": "with",
+     "t": 38.854
+    },
+    {
+     "w": "breakfast.",
+     "t": 39.221
+    }
+   ]
+  },
+  {
+   "id": "twist",
+   "set": "chatlist",
+   "text": "But here's what no one tells you: one sign never answered at all.",
+   "start": 40.298,
+   "end": 44.707,
+   "words": [
+    {
+     "w": "But",
+     "t": 40.298
+    },
+    {
+     "w": "here's",
+     "t": 40.574
+    },
+    {
+     "w": "what",
+     "t": 41.015
+    },
+    {
+     "w": "no",
+     "t": 41.346
+    },
+    {
+     "w": "one",
+     "t": 41.566
+    },
+    {
+     "w": "tells",
+     "t": 41.842
+    },
+    {
+     "w": "you:",
+     "t": 42.227
+    },
+    {
+     "w": "one",
+     "t": 42.503
+    },
+    {
+     "w": "sign",
+     "t": 42.778
+    },
+    {
+     "w": "never",
+     "t": 43.109
+    },
+    {
+     "w": "answered",
+     "t": 43.495
+    },
+    {
+     "w": "at",
+     "t": 44.046
+    },
+    {
+     "w": "all.",
+     "t": 44.267
+    }
+   ]
+  },
+  {
+   "id": "silence",
+   "set": "hallway",
+   "text": "No seen. No typing. Just silence.",
+   "start": 44.927,
+   "end": 47.669,
+   "words": [
+    {
+     "w": "No",
+     "t": 44.927
+    },
+    {
+     "w": "seen.",
+     "t": 45.166
+    },
+    {
+     "w": "No",
+     "t": 45.702
+    },
+    {
+     "w": "typing.",
+     "t": 45.941
+    },
+    {
+     "w": "Just",
+     "t": 46.596
+    },
+    {
+     "w": "silence.",
+     "t": 46.954
+    }
+   ]
+  },
+  {
+   "id": "knock",
+   "set": "doorway",
+   "text": "Twenty minutes later, someone knocks on your door.",
+   "start": 47.889,
+   "end": 50.86,
+   "words": [
+    {
+     "w": "Twenty",
+     "t": 47.889
+    },
+    {
+     "w": "minutes",
+     "t": 48.266
+    },
+    {
+     "w": "later,",
+     "t": 48.691
+    },
+    {
+     "w": "someone",
+     "t": 49.162
+    },
+    {
+     "w": "knocks",
+     "t": 49.587
+    },
+    {
+     "w": "on",
+     "t": 49.964
+    },
+    {
+     "w": "your",
+     "t": 50.153
+    },
+    {
+     "w": "door.",
+     "t": 50.436
+    }
+   ]
+  },
+  {
+   "id": "cap",
+   "set": "doorway2",
+   "text": "Capricorn. Still in their coat. They never texted back. They were already driving.",
+   "title": "CAPRICORN",
+   "glyph": "\u2651",
+   "sub": "at your door",
+   "start": 51.08,
+   "end": 56.822,
+   "words": [
+    {
+     "w": "Capricorn.",
+     "t": 51.08
+    },
+    {
+     "w": "Still",
+     "t": 51.853
+    },
+    {
+     "w": "in",
+     "t": 52.24
+    },
+    {
+     "w": "their",
+     "t": 52.461
+    },
+    {
+     "w": "coat.",
+     "t": 52.847
+    },
+    {
+     "w": "They",
+     "t": 53.344
+    },
+    {
+     "w": "never",
+     "t": 53.675
+    },
+    {
+     "w": "texted",
+     "t": 54.062
+    },
+    {
+     "w": "back.",
+     "t": 54.503
+    },
+    {
+     "w": "They",
+     "t": 55.0
+    },
+    {
+     "w": "were",
+     "t": 55.332
+    },
+    {
+     "w": "already",
+     "t": 55.663
+    },
+    {
+     "w": "driving.",
+     "t": 56.16
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "set": "nighttrain2",
+   "text": "Loyalty doesn't always type. Tag the one who'd show up, and tell me: who would you text at three a.m.?",
+   "start": 57.042,
+   "end": 64.519,
+   "words": [
+    {
+     "w": "Loyalty",
+     "t": 57.042
+    },
+    {
+     "w": "doesn't",
+     "t": 57.576
+    },
+    {
+     "w": "always",
+     "t": 58.11
+    },
+    {
+     "w": "type.",
+     "t": 58.585
+    },
+    {
+     "w": "Tag",
+     "t": 59.119
+    },
+    {
+     "w": "the",
+     "t": 59.416
+    },
+    {
+     "w": "one",
+     "t": 59.712
+    },
+    {
+     "w": "who'd",
+     "t": 60.009
+    },
+    {
+     "w": "show",
+     "t": 60.424
+    },
+    {
+     "w": "up,",
+     "t": 60.78
+    },
+    {
+     "w": "and",
+     "t": 61.196
+    },
+    {
+     "w": "tell",
+     "t": 61.493
+    },
+    {
+     "w": "me:",
+     "t": 61.849
+    },
+    {
+     "w": "who",
+     "t": 62.086
+    },
+    {
+     "w": "would",
+     "t": 62.383
+    },
+    {
+     "w": "you",
+     "t": 62.798
+    },
+    {
+     "w": "text",
+     "t": 63.095
+    },
+    {
+     "w": "at",
+     "t": 63.451
+    },
+    {
+     "w": "three",
+     "t": 63.688
+    },
+    {
+     "w": "a.m.?",
+     "t": 64.103
+    }
+   ]
+  }
+ ],
+ "hook": [
+  "IT'S 3 AM.",
+  "you text twelve signs: \u201cI need you\u201d",
+  "WHO SHOWS UP?"
+ ],
+ "keys": [
+  "I need you",
+  "coming",
+  "soup",
+  "Wrong city, right heart",
+  "Who?",
+  "breakfast",
+  "never answered",
+  "knocks",
+  "Capricorn",
+  "already driving",
+  "show up"
+ ],
+ "look": {
+  "style": "moonlight",
+  "palette": "rising"
+ },
+ "format": "storybook",
+ "ending": "loop",
+ "palette": "dusk"
+}
