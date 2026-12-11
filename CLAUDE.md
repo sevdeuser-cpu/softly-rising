@@ -244,7 +244,7 @@ yerine bu model geçerlidir; §4b'nin SES profilleri ve yumuşak geçişleri kul
   | ~~K1~~ | ~~En kıskanç burçlar~~ (050, S2 son 6'da olduğu için S14 harf harf isim ile yapıldı) | 1 | S2 countdown | Kanca: "One of these signs will never admit it… and it's number one." #3→#2 armağan+gölge; ortada "And no, Scorpio isn't first." (yanlış yönlendirme); #1 en son, beklenmedik burç; son cümle kancaya bağlanır |
   | ~~K2~~ | ~~En sadık burçlar~~ (052) | 1 | S13 chatstory | Gece 3'te tek mesaj ("I need you") 12 burca gider; kim nasıl cevap verir, biri hiç yazmaz ama kapıda belirir (sürpriz son = en sadık); "senin burcun cevap verdi mi?" |
   | ~~K3~~ | ~~Tarotta aşk hayatın (önümüzdeki 30 gün)~~ (051; haftalık seri sözü verildi) | 2 | S3 pick (~35–40 sn) | Kanca: "Don't scroll — one of these three cards is already yours." 3 kart → 3-2-1 → 1. ve 2. kart kısa, 3. kart en uzun ve en son; "numaranı yaz"; seri olur (her hafta yeni aşk açılımı) |
-  | K4 | Aşkı en zor gösteren ama en derin seven burçlar | 1 | S9 letter | Tek mektup: "To the sign that loves the hardest and says it the least…" — burç adı en son açılır |
+  | ~~K4~~ | ~~Aşkı en zor gösteren ama en derin seven burçlar~~ (054, Başak) | 1 | S9 letter | Tek mektup: "To the sign that loves the hardest and says it the least…" — burç adı en son açılır |
   | K5 | Kıskanınca her burç ne yapar | 1 | S4 pov | POV skeç: sevgilin biriyle gülüyor; 4 burcun tepkisi hızlı kesmelerle, punchline en son |
   | K6 | En hızlı vs en yavaş âşık olan burç | 1 | S11 duel | İki burç kapışır, 3 tur, kazananı izleyici yorumlar |
   | K7 | Seni gizlice özleyen burç | 1 | S14 secret | Harf harf açılan burç adı, son karede tamamlanır |
@@ -341,6 +341,10 @@ yerine bu model geçerlidir; §4b'nin SES profilleri ve yumuşak geçişleri kul
   moonlight sesi, 64 sn, 15 sahne: gece treni kompartımanı, çamaşırhane, hostel ranzası, karaoke, gece mutfağı, yağmurlu durak, çölde karavan, radyo kulübesi,
   mumlu merdiven, fırın, koridor, ön kapı; sürpriz son Oğlak kapıda; `scenes_three_am_loyal.js`) · 053 "The Geminid Meteors Fall From a Promise Between
   Two Brothers" (Ayak 4; Castor & Pollux mit + Geminidler ~13–14 Ara; storybook × S5 story × cüretli iddia, royal, cosmic sesi, 68 sn, 13 sahne; `scenes_castor_pollux.js`).
+- **11 Ara (bulut, günlük görev):** 054 "This Letter Has No Name — Only One Zodiac Sign Will Know It's Theirs" (K4; storybook × S9 letter × görsel gizem,
+  dusk, healing sesi, 54 sn, 12 sahne; isim en son: Başak; `scenes_unnamed_letter.js`) · 055 "After 137 Days, Saturn Stops Walking Backwards — 3 Signs Feel It Most"
+  (Ayak 3; Satürn direkt 11 Ara Koç 7.5°, retro 28 Tem'den beri — ephem; storybook × S2 countdown × şok sayı, royal, rising sesi, 57 sn; #3 Yengeç 10. ev,
+  #2 Terazi 7. ev, #1 Oğlak (yönetici, 4. ev); `scenes_saturn_stops.js`).
 
 ## 10. Bekleyenler
 - Google Cloud API anahtarı (TTS / YouTube Data API / Gemini) — gelmedi.

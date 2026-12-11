@@ -1,0 +1,659 @@
+{
+ "duration": 57.774,
+ "segments": [
+  {
+   "id": "hook",
+   "set": "ringspace",
+   "text": "A hundred and thirty-seven days. That's how long Saturn has been walking backwards. Today, it stops.",
+   "start": 0.12,
+   "end": 7.661,
+   "words": [
+    {
+     "w": "A",
+     "t": 0.12
+    },
+    {
+     "w": "hundred",
+     "t": 0.302
+    },
+    {
+     "w": "and",
+     "t": 0.85
+    },
+    {
+     "w": "thirty-seven",
+     "t": 1.154
+    },
+    {
+     "w": "days.",
+     "t": 1.945
+    },
+    {
+     "w": "That's",
+     "t": 2.492
+    },
+    {
+     "w": "how",
+     "t": 2.978
+    },
+    {
+     "w": "long",
+     "t": 3.282
+    },
+    {
+     "w": "Saturn",
+     "t": 3.647
+    },
+    {
+     "w": "has",
+     "t": 4.134
+    },
+    {
+     "w": "been",
+     "t": 4.438
+    },
+    {
+     "w": "walking",
+     "t": 4.803
+    },
+    {
+     "w": "backwards.",
+     "t": 5.35
+    },
+    {
+     "w": "Today,",
+     "t": 6.202
+    },
+    {
+     "w": "it",
+     "t": 6.81
+    },
+    {
+     "w": "stops.",
+     "t": 7.053
+    }
+   ]
+  },
+  {
+   "id": "info",
+   "set": "clockhall",
+   "text": "Saturn turns forward in Aries, and everything you postponed starts moving again.",
+   "start": 7.881,
+   "end": 13.548,
+   "words": [
+    {
+     "w": "Saturn",
+     "t": 7.881
+    },
+    {
+     "w": "turns",
+     "t": 8.349
+    },
+    {
+     "w": "forward",
+     "t": 8.758
+    },
+    {
+     "w": "in",
+     "t": 9.283
+    },
+    {
+     "w": "Aries,",
+     "t": 9.517
+    },
+    {
+     "w": "and",
+     "t": 10.101
+    },
+    {
+     "w": "everything",
+     "t": 10.393
+    },
+    {
+     "w": "you",
+     "t": 11.095
+    },
+    {
+     "w": "postponed",
+     "t": 11.387
+    },
+    {
+     "w": "starts",
+     "t": 12.029
+    },
+    {
+     "w": "moving",
+     "t": 12.497
+    },
+    {
+     "w": "again.",
+     "t": 12.964
+    }
+   ]
+  },
+  {
+   "id": "can",
+   "set": "tower",
+   "text": "Number three: Cancer. Saturn crosses your career zone.",
+   "title": "#3 CANCER",
+   "glyph": "\u264b",
+   "sub": "career zone",
+   "start": 13.768,
+   "end": 17.704,
+   "words": [
+    {
+     "w": "Number",
+     "t": 13.768
+    },
+    {
+     "w": "three:",
+     "t": 14.245
+    },
+    {
+     "w": "Cancer.",
+     "t": 14.663
+    },
+    {
+     "w": "Saturn",
+     "t": 15.319
+    },
+    {
+     "w": "crosses",
+     "t": 15.796
+    },
+    {
+     "w": "your",
+     "t": 16.333
+    },
+    {
+     "w": "career",
+     "t": 16.69
+    },
+    {
+     "w": "zone.",
+     "t": 17.167
+    }
+   ]
+  },
+  {
+   "id": "can2",
+   "set": "nameplate",
+   "text": "The work you did in silence finally gets a name.",
+   "title": "#3 CANCER",
+   "glyph": "\u264b",
+   "sub": "career zone",
+   "start": 17.924,
+   "end": 21.227,
+   "words": [
+    {
+     "w": "The",
+     "t": 17.924
+    },
+    {
+     "w": "work",
+     "t": 18.195
+    },
+    {
+     "w": "you",
+     "t": 18.52
+    },
+    {
+     "w": "did",
+     "t": 18.79
+    },
+    {
+     "w": "in",
+     "t": 19.061
+    },
+    {
+     "w": "silence",
+     "t": 19.278
+    },
+    {
+     "w": "finally",
+     "t": 19.765
+    },
+    {
+     "w": "gets",
+     "t": 20.252
+    },
+    {
+     "w": "a",
+     "t": 20.577
+    },
+    {
+     "w": "name.",
+     "t": 20.74
+    }
+   ]
+  },
+  {
+   "id": "lib",
+   "set": "pier",
+   "text": "Number two: Libra. Your relationship zone. Someone stops hesitating.",
+   "title": "#2 LIBRA",
+   "glyph": "\u264e",
+   "sub": "partnership zone",
+   "start": 21.447,
+   "end": 26.92,
+   "words": [
+    {
+     "w": "Number",
+     "t": 21.447
+    },
+    {
+     "w": "two:",
+     "t": 21.974
+    },
+    {
+     "w": "Libra.",
+     "t": 22.304
+    },
+    {
+     "w": "Your",
+     "t": 22.963
+    },
+    {
+     "w": "relationship",
+     "t": 23.359
+    },
+    {
+     "w": "zone.",
+     "t": 24.282
+    },
+    {
+     "w": "Someone",
+     "t": 24.876
+    },
+    {
+     "w": "stops",
+     "t": 25.469
+    },
+    {
+     "w": "hesitating.",
+     "t": 25.931
+    }
+   ]
+  },
+  {
+   "id": "lib2",
+   "set": "pier2",
+   "text": "A promise, or a goodbye. But finally, clear.",
+   "title": "#2 LIBRA",
+   "glyph": "\u264e",
+   "sub": "partnership zone",
+   "start": 27.14,
+   "end": 30.582,
+   "words": [
+    {
+     "w": "A",
+     "t": 27.14
+    },
+    {
+     "w": "promise,",
+     "t": 27.309
+    },
+    {
+     "w": "or",
+     "t": 27.986
+    },
+    {
+     "w": "a",
+     "t": 28.212
+    },
+    {
+     "w": "goodbye.",
+     "t": 28.381
+    },
+    {
+     "w": "But",
+     "t": 29.059
+    },
+    {
+     "w": "finally,",
+     "t": 29.341
+    },
+    {
+     "w": "clear.",
+     "t": 30.018
+    }
+   ]
+  },
+  {
+   "id": "twist",
+   "set": "ramcliff",
+   "text": "You'd expect Aries at number one. Saturn is in your sign. But here's what no one tells you.",
+   "start": 30.802,
+   "end": 37.526,
+   "words": [
+    {
+     "w": "You'd",
+     "t": 30.802
+    },
+    {
+     "w": "expect",
+     "t": 31.208
+    },
+    {
+     "w": "Aries",
+     "t": 31.672
+    },
+    {
+     "w": "at",
+     "t": 32.077
+    },
+    {
+     "w": "number",
+     "t": 32.309
+    },
+    {
+     "w": "one.",
+     "t": 32.773
+    },
+    {
+     "w": "Saturn",
+     "t": 33.237
+    },
+    {
+     "w": "is",
+     "t": 33.7
+    },
+    {
+     "w": "in",
+     "t": 33.932
+    },
+    {
+     "w": "your",
+     "t": 34.164
+    },
+    {
+     "w": "sign.",
+     "t": 34.512
+    },
+    {
+     "w": "But",
+     "t": 35.033
+    },
+    {
+     "w": "here's",
+     "t": 35.323
+    },
+    {
+     "w": "what",
+     "t": 35.787
+    },
+    {
+     "w": "no",
+     "t": 36.135
+    },
+    {
+     "w": "one",
+     "t": 36.366
+    },
+    {
+     "w": "tells",
+     "t": 36.656
+    },
+    {
+     "w": "you.",
+     "t": 37.062
+    }
+   ]
+  },
+  {
+   "id": "cap",
+   "set": "stonehouse",
+   "text": "Number one is Capricorn. Saturn is your ruler, and it's lighting up your home.",
+   "title": "#1 CAPRICORN",
+   "glyph": "\u2651",
+   "sub": "home zone",
+   "start": 37.746,
+   "end": 43.304,
+   "words": [
+    {
+     "w": "Number",
+     "t": 37.746
+    },
+    {
+     "w": "one",
+     "t": 38.195
+    },
+    {
+     "w": "is",
+     "t": 38.475
+    },
+    {
+     "w": "Capricorn.",
+     "t": 38.7
+    },
+    {
+     "w": "Saturn",
+     "t": 39.486
+    },
+    {
+     "w": "is",
+     "t": 39.935
+    },
+    {
+     "w": "your",
+     "t": 40.16
+    },
+    {
+     "w": "ruler,",
+     "t": 40.497
+    },
+    {
+     "w": "and",
+     "t": 41.058
+    },
+    {
+     "w": "it's",
+     "t": 41.339
+    },
+    {
+     "w": "lighting",
+     "t": 41.676
+    },
+    {
+     "w": "up",
+     "t": 42.238
+    },
+    {
+     "w": "your",
+     "t": 42.462
+    },
+    {
+     "w": "home.",
+     "t": 42.799
+    }
+   ]
+  },
+  {
+   "id": "cap2",
+   "set": "oldlock",
+   "text": "The family talk you avoided. The move you kept delaying. It starts now.",
+   "title": "#1 CAPRICORN",
+   "glyph": "\u2651",
+   "sub": "home zone",
+   "start": 43.524,
+   "end": 48.621,
+   "words": [
+    {
+     "w": "The",
+     "t": 43.524
+    },
+    {
+     "w": "family",
+     "t": 43.804
+    },
+    {
+     "w": "talk",
+     "t": 44.253
+    },
+    {
+     "w": "you",
+     "t": 44.589
+    },
+    {
+     "w": "avoided.",
+     "t": 44.869
+    },
+    {
+     "w": "The",
+     "t": 45.541
+    },
+    {
+     "w": "move",
+     "t": 45.821
+    },
+    {
+     "w": "you",
+     "t": 46.157
+    },
+    {
+     "w": "kept",
+     "t": 46.437
+    },
+    {
+     "w": "delaying.",
+     "t": 46.773
+    },
+    {
+     "w": "It",
+     "t": 47.501
+    },
+    {
+     "w": "starts",
+     "t": 47.725
+    },
+    {
+     "w": "now.",
+     "t": 48.173
+    }
+   ]
+  },
+  {
+   "id": "cap3",
+   "set": "stairs",
+   "text": "One step. That's all Saturn asks.",
+   "title": "#1 CAPRICORN",
+   "glyph": "\u2651",
+   "sub": "home zone",
+   "start": 48.841,
+   "end": 51.243,
+   "words": [
+    {
+     "w": "One",
+     "t": 48.841
+    },
+    {
+     "w": "step.",
+     "t": 49.114
+    },
+    {
+     "w": "That's",
+     "t": 49.605
+    },
+    {
+     "w": "all",
+     "t": 50.042
+    },
+    {
+     "w": "Saturn",
+     "t": 50.315
+    },
+    {
+     "w": "asks.",
+     "t": 50.752
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "set": "ringspace2",
+   "text": "Comment your sign, follow for more, and remember: a hundred and thirty-seven days.",
+   "start": 51.463,
+   "end": 57.204,
+   "words": [
+    {
+     "w": "Comment",
+     "t": 51.463
+    },
+    {
+     "w": "your",
+     "t": 51.98
+    },
+    {
+     "w": "sign,",
+     "t": 52.324
+    },
+    {
+     "w": "follow",
+     "t": 52.841
+    },
+    {
+     "w": "for",
+     "t": 53.3
+    },
+    {
+     "w": "more,",
+     "t": 53.587
+    },
+    {
+     "w": "and",
+     "t": 54.104
+    },
+    {
+     "w": "remember:",
+     "t": 54.391
+    },
+    {
+     "w": "a",
+     "t": 54.965
+    },
+    {
+     "w": "hundred",
+     "t": 55.137
+    },
+    {
+     "w": "and",
+     "t": 55.654
+    },
+    {
+     "w": "thirty-seven",
+     "t": 55.941
+    },
+    {
+     "w": "days.",
+     "t": 56.688
+    }
+   ]
+  }
+ ],
+ "hook": [
+  "137 DAYS",
+  "Saturn walked backwards. Today it stops.",
+  "3 SIGNS FEEL IT"
+ ],
+ "keys": [
+  "137",
+  "stops",
+  "postponed",
+  "Cancer",
+  "gets a name",
+  "Libra",
+  "clear",
+  "Aries",
+  "no one tells you",
+  "Capricorn",
+  "home",
+  "One step"
+ ],
+ "look": {
+  "style": "rising",
+  "palette": "rising"
+ },
+ "format": "storybook",
+ "ending": "loop",
+ "palette": "royal"
+}

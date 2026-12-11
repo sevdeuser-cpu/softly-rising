@@ -1,0 +1,93 @@
+{
+ "title": "A Letter With No Name",
+ "scenes": "scenes_unnamed_letter.js",
+ "palette": "dusk",
+ "look": {
+  "style": "healing",
+  "palette": "rising"
+ },
+ "hook": [
+  "THIS LETTER",
+  "has no name on it.",
+  "WHOSE IS IT?"
+ ],
+ "keys": [
+  "no name",
+  "loves the hardest",
+  "umbrella",
+  "broken",
+  "medicine",
+  "showing up",
+  "in your hands",
+  "couldn't say",
+  "take care of you",
+  "allowed",
+  "Virgo"
+ ],
+ "format": "storybook",
+ "voice": "af_nicole:0.7,af_heart:0.3",
+ "speed": 1.1,
+ "ending": "loop",
+ "segments": [
+  {
+   "id": "hook",
+   "set": "lane",
+   "text": "This letter has no name on it. Only one sign will know it's theirs."
+  },
+  {
+   "id": "l1",
+   "set": "keeperdesk",
+   "text": "To the one who loves the hardest, and says it the least."
+  },
+  {
+   "id": "l2",
+   "set": "crosswalk",
+   "text": "You never said I love you first. You just brought an umbrella."
+  },
+  {
+   "id": "l3",
+   "set": "bikeshed",
+   "text": "You fixed the thing no one noticed was broken."
+  },
+  {
+   "id": "l4",
+   "set": "pharmacy",
+   "text": "You remembered the medicine, the allergy, the name of their childhood dog."
+  },
+  {
+   "id": "l5",
+   "set": "terrace",
+   "text": "When they called you cold, you said nothing. You just kept showing up."
+  },
+  {
+   "id": "twist",
+   "set": "dressing",
+   "text": "But here's what no one tells you: you don't hide your heart. You keep it in your hands."
+  },
+  {
+   "id": "l6",
+   "set": "allotment",
+   "text": "Every little thing you do for someone is a sentence you couldn't say."
+  },
+  {
+   "id": "l7",
+   "set": "tram",
+   "text": "So tonight, let someone take care of you for once."
+  },
+  {
+   "id": "l8",
+   "set": "seal",
+   "text": "You're allowed to be loved without earning it."
+  },
+  {
+   "id": "reveal",
+   "set": "lane2",
+   "text": "If you've read this far, you already know. Virgo, this one is yours."
+  },
+  {
+   "id": "cta",
+   "set": "lane3",
+   "text": "Send it to the Virgo who never says it, and follow for more. Because this letter has no name on it."
+  }
+ ]
+}

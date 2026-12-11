@@ -810,5 +810,38 @@
   "scenes_count": 13,
   "duration": 68,
   "note": "Castor & Pollux myth -> Gemini; facts: Pollux orange giant, Castor a six-star system; Geminids peak ~Dec 13-14 (waxing crescent ~19%, dark skies). New places: twin-star sky, cliff temple, royal nursery, Argo in a storm, dusk battlefield, Olympus stair, split day/night door, star close-up, vineyard hill"
+ },
+ {
+  "id": "054_unnamed_letter",
+  "pillar": 1,
+  "format": "storybook",
+  "structure": "S9 letter",
+  "opening": "visual mystery",
+  "technique": "flat vector storybook",
+  "style": "healing",
+  "palette": "dusk",
+  "version": "v2",
+  "date": "2026-12-11",
+  "plan": "K4",
+  "scenes": "scenes_unnamed_letter.js",
+  "scenes_count": 12,
+  "duration": 54,
+  "note": "Letter to the sign that loves hardest and says it least; name revealed last (Virgo). New places: country lane mailbox, lighthouse keeper's desk, rainy crosswalk, bike repair shed, night pharmacy, terrace, dressing-room mirror, allotment, night tram, wax seal"
+ },
+ {
+  "id": "055_saturn_stops",
+  "pillar": 3,
+  "format": "storybook",
+  "structure": "S2 countdown",
+  "opening": "shock number",
+  "technique": "flat vector storybook",
+  "style": "rising",
+  "palette": "royal",
+  "version": "v2",
+  "date": "2026-12-11",
+  "scenes": "scenes_saturn_stops.js",
+  "scenes_count": 11,
+  "duration": 57,
+  "note": "Saturn direct Dec 11 in Aries 7.5° after retrograde from Jul 28 (ephem, ~137 days). #3 Cancer (10th), #2 Libra (7th), #1 Capricorn (ruler, 4th). New places: clock hall, office tower, nameplate door, lake pier, ram cliff, stone farmhouse, old lock, stone stair"
  }
 ]

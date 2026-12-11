@@ -1,0 +1,110 @@
+{
+ "title": "Saturn Stops Walking Backwards",
+ "scenes": "scenes_saturn_stops.js",
+ "palette": "royal",
+ "look": {
+  "style": "rising",
+  "palette": "rising"
+ },
+ "hook": [
+  "137 DAYS",
+  "Saturn walked backwards. Today it stops.",
+  "3 SIGNS FEEL IT"
+ ],
+ "keys": [
+  "137",
+  "stops",
+  "postponed",
+  "Cancer",
+  "gets a name",
+  "Libra",
+  "clear",
+  "Aries",
+  "no one tells you",
+  "Capricorn",
+  "home",
+  "One step"
+ ],
+ "format": "storybook",
+ "voice": "af_nicole:0.7,af_heart:0.3",
+ "speed": 1.1,
+ "ending": "loop",
+ "segments": [
+  {
+   "id": "hook",
+   "set": "ringspace",
+   "text": "A hundred and thirty-seven days. That's how long Saturn has been walking backwards. Today, it stops."
+  },
+  {
+   "id": "info",
+   "set": "clockhall",
+   "text": "Saturn turns forward in Aries, and everything you postponed starts moving again."
+  },
+  {
+   "id": "can",
+   "set": "tower",
+   "text": "Number three: Cancer. Saturn crosses your career zone.",
+   "title": "#3 CANCER",
+   "glyph": "♋",
+   "sub": "career zone"
+  },
+  {
+   "id": "can2",
+   "set": "nameplate",
+   "text": "The work you did in silence finally gets a name.",
+   "title": "#3 CANCER",
+   "glyph": "♋",
+   "sub": "career zone"
+  },
+  {
+   "id": "lib",
+   "set": "pier",
+   "text": "Number two: Libra. Your relationship zone. Someone stops hesitating.",
+   "title": "#2 LIBRA",
+   "glyph": "♎",
+   "sub": "partnership zone"
+  },
+  {
+   "id": "lib2",
+   "set": "pier2",
+   "text": "A promise, or a goodbye. But finally, clear.",
+   "title": "#2 LIBRA",
+   "glyph": "♎",
+   "sub": "partnership zone"
+  },
+  {
+   "id": "twist",
+   "set": "ramcliff",
+   "text": "You'd expect Aries at number one. Saturn is in your sign. But here's what no one tells you."
+  },
+  {
+   "id": "cap",
+   "set": "stonehouse",
+   "text": "Number one is Capricorn. Saturn is your ruler, and it's lighting up your home.",
+   "title": "#1 CAPRICORN",
+   "glyph": "♑",
+   "sub": "home zone"
+  },
+  {
+   "id": "cap2",
+   "set": "oldlock",
+   "text": "The family talk you avoided. The move you kept delaying. It starts now.",
+   "title": "#1 CAPRICORN",
+   "glyph": "♑",
+   "sub": "home zone"
+  },
+  {
+   "id": "cap3",
+   "set": "stairs",
+   "text": "One step. That's all Saturn asks.",
+   "title": "#1 CAPRICORN",
+   "glyph": "♑",
+   "sub": "home zone"
+  },
+  {
+   "id": "cta",
+   "set": "ringspace2",
+   "text": "Comment your sign, follow for more, and remember: a hundred and thirty-seven days."
+  }
+ ]
+}
