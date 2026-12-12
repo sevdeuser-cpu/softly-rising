@@ -1,0 +1,604 @@
+{
+ "duration": 50.966,
+ "segments": [
+  {
+   "id": "hook",
+   "set": "hall",
+   "text": "POV: your partner laughs a little too long at someone else's joke. Watch what each sign does.",
+   "start": 0.12,
+   "end": 6.64,
+   "words": [
+    {
+     "w": "POV:",
+     "t": 0.12
+    },
+    {
+     "w": "your",
+     "t": 0.406
+    },
+    {
+     "w": "partner",
+     "t": 0.749
+    },
+    {
+     "w": "laughs",
+     "t": 1.264
+    },
+    {
+     "w": "a",
+     "t": 1.721
+    },
+    {
+     "w": "little",
+     "t": 1.893
+    },
+    {
+     "w": "too",
+     "t": 2.351
+    },
+    {
+     "w": "long",
+     "t": 2.637
+    },
+    {
+     "w": "at",
+     "t": 2.98
+    },
+    {
+     "w": "someone",
+     "t": 3.209
+    },
+    {
+     "w": "else's",
+     "t": 3.723
+    },
+    {
+     "w": "joke.",
+     "t": 4.181
+    },
+    {
+     "w": "Watch",
+     "t": 4.696
+    },
+    {
+     "w": "what",
+     "t": 5.096
+    },
+    {
+     "w": "each",
+     "t": 5.439
+    },
+    {
+     "w": "sign",
+     "t": 5.782
+    },
+    {
+     "w": "does.",
+     "t": 6.126
+    }
+   ]
+  },
+  {
+   "id": "ari",
+   "set": "dancefloor",
+   "text": "Aries walks straight over and joins the conversation. Loudly.",
+   "title": "ARIES",
+   "glyph": "\u2648",
+   "sub": "joins in",
+   "start": 6.86,
+   "end": 11.481,
+   "words": [
+    {
+     "w": "Aries",
+     "t": 6.86
+    },
+    {
+     "w": "walks",
+     "t": 7.292
+    },
+    {
+     "w": "straight",
+     "t": 7.723
+    },
+    {
+     "w": "over",
+     "t": 8.339
+    },
+    {
+     "w": "and",
+     "t": 8.709
+    },
+    {
+     "w": "joins",
+     "t": 9.017
+    },
+    {
+     "w": "the",
+     "t": 9.448
+    },
+    {
+     "w": "conversation.",
+     "t": 9.756
+    },
+    {
+     "w": "Loudly.",
+     "t": 10.803
+    }
+   ]
+  },
+  {
+   "id": "tau",
+   "set": "caketable",
+   "text": "Taurus stays calm, finishes the whole cake, and remembers this forever.",
+   "title": "TAURUS",
+   "glyph": "\u2649",
+   "sub": "remembers",
+   "start": 11.701,
+   "end": 16.751,
+   "words": [
+    {
+     "w": "Taurus",
+     "t": 11.701
+    },
+    {
+     "w": "stays",
+     "t": 12.155
+    },
+    {
+     "w": "calm,",
+     "t": 12.552
+    },
+    {
+     "w": "finishes",
+     "t": 13.063
+    },
+    {
+     "w": "the",
+     "t": 13.63
+    },
+    {
+     "w": "whole",
+     "t": 13.914
+    },
+    {
+     "w": "cake,",
+     "t": 14.311
+    },
+    {
+     "w": "and",
+     "t": 14.821
+    },
+    {
+     "w": "remembers",
+     "t": 15.105
+    },
+    {
+     "w": "this",
+     "t": 15.729
+    },
+    {
+     "w": "forever.",
+     "t": 16.07
+    }
+   ]
+  },
+  {
+   "id": "gem",
+   "set": "photobooth",
+   "text": "Gemini laughs even louder, with someone even funnier.",
+   "title": "GEMINI",
+   "glyph": "\u264a",
+   "sub": "counter-move",
+   "start": 16.971,
+   "end": 21.142,
+   "words": [
+    {
+     "w": "Gemini",
+     "t": 16.971
+    },
+    {
+     "w": "laughs",
+     "t": 17.476
+    },
+    {
+     "w": "even",
+     "t": 17.982
+    },
+    {
+     "w": "louder,",
+     "t": 18.361
+    },
+    {
+     "w": "with",
+     "t": 19.056
+    },
+    {
+     "w": "someone",
+     "t": 19.435
+    },
+    {
+     "w": "even",
+     "t": 20.004
+    },
+    {
+     "w": "funnier.",
+     "t": 20.383
+    }
+   ]
+  },
+  {
+   "id": "leo",
+   "set": "bandstage",
+   "text": "Leo takes the microphone. Now everyone is watching Leo.",
+   "title": "LEO",
+   "glyph": "\u264c",
+   "sub": "spotlight",
+   "start": 21.362,
+   "end": 25.719,
+   "words": [
+    {
+     "w": "Leo",
+     "t": 21.362
+    },
+    {
+     "w": "takes",
+     "t": 21.677
+    },
+    {
+     "w": "the",
+     "t": 22.119
+    },
+    {
+     "w": "microphone.",
+     "t": 22.435
+    },
+    {
+     "w": "Now",
+     "t": 23.383
+    },
+    {
+     "w": "everyone",
+     "t": 23.698
+    },
+    {
+     "w": "is",
+     "t": 24.33
+    },
+    {
+     "w": "watching",
+     "t": 24.583
+    },
+    {
+     "w": "Leo.",
+     "t": 25.214
+    }
+   ]
+  },
+  {
+   "id": "sco",
+   "set": "curtain",
+   "text": "Scorpio says nothing. Scorpio already knows that person's full name.",
+   "title": "SCORPIO",
+   "glyph": "\u264f",
+   "sub": "silent",
+   "start": 25.939,
+   "end": 30.978,
+   "words": [
+    {
+     "w": "Scorpio",
+     "t": 25.939
+    },
+    {
+     "w": "says",
+     "t": 26.486
+    },
+    {
+     "w": "nothing.",
+     "t": 26.85
+    },
+    {
+     "w": "Scorpio",
+     "t": 27.579
+    },
+    {
+     "w": "already",
+     "t": 28.125
+    },
+    {
+     "w": "knows",
+     "t": 28.671
+    },
+    {
+     "w": "that",
+     "t": 29.096
+    },
+    {
+     "w": "person's",
+     "t": 29.461
+    },
+    {
+     "w": "full",
+     "t": 30.068
+    },
+    {
+     "w": "name.",
+     "t": 30.432
+    }
+   ]
+  },
+  {
+   "id": "twist",
+   "set": "hall2",
+   "text": "But here's what no one tells you: the hardest jealousy isn't loud.",
+   "start": 31.198,
+   "end": 35.651,
+   "words": [
+    {
+     "w": "But",
+     "t": 31.198
+    },
+    {
+     "w": "here's",
+     "t": 31.477
+    },
+    {
+     "w": "what",
+     "t": 31.922
+    },
+    {
+     "w": "no",
+     "t": 32.256
+    },
+    {
+     "w": "one",
+     "t": 32.479
+    },
+    {
+     "w": "tells",
+     "t": 32.757
+    },
+    {
+     "w": "you:",
+     "t": 33.146
+    },
+    {
+     "w": "the",
+     "t": 33.425
+    },
+    {
+     "w": "hardest",
+     "t": 33.703
+    },
+    {
+     "w": "jealousy",
+     "t": 34.204
+    },
+    {
+     "w": "isn't",
+     "t": 34.76
+    },
+    {
+     "w": "loud.",
+     "t": 35.15
+    }
+   ]
+  },
+  {
+   "id": "can",
+   "set": "cloakroom",
+   "text": "Cancer quietly gets their coat, and waits to be asked what's wrong.",
+   "title": "CANCER",
+   "glyph": "\u264b",
+   "sub": "coat on",
+   "start": 35.871,
+   "end": 39.983,
+   "words": [
+    {
+     "w": "Cancer",
+     "t": 35.871
+    },
+    {
+     "w": "quietly",
+     "t": 36.262
+    },
+    {
+     "w": "gets",
+     "t": 36.703
+    },
+    {
+     "w": "their",
+     "t": 36.997
+    },
+    {
+     "w": "coat,",
+     "t": 37.339
+    },
+    {
+     "w": "and",
+     "t": 37.78
+    },
+    {
+     "w": "waits",
+     "t": 38.025
+    },
+    {
+     "w": "to",
+     "t": 38.367
+    },
+    {
+     "w": "be",
+     "t": 38.563
+    },
+    {
+     "w": "asked",
+     "t": 38.759
+    },
+    {
+     "w": "what's",
+     "t": 39.102
+    },
+    {
+     "w": "wrong.",
+     "t": 39.493
+    }
+   ]
+  },
+  {
+   "id": "punch",
+   "set": "hall3",
+   "text": "And Libra? Libra was the one telling the joke.",
+   "title": "LIBRA",
+   "glyph": "\u264e",
+   "sub": "plot twist",
+   "start": 40.203,
+   "end": 43.493,
+   "words": [
+    {
+     "w": "And",
+     "t": 40.203
+    },
+    {
+     "w": "Libra?",
+     "t": 40.477
+    },
+    {
+     "w": "Libra",
+     "t": 41.025
+    },
+    {
+     "w": "was",
+     "t": 41.409
+    },
+    {
+     "w": "the",
+     "t": 41.684
+    },
+    {
+     "w": "one",
+     "t": 41.958
+    },
+    {
+     "w": "telling",
+     "t": 42.232
+    },
+    {
+     "w": "the",
+     "t": 42.726
+    },
+    {
+     "w": "joke.",
+     "t": 43.0
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "set": "hall4",
+   "text": "Tag the sign who'd grab the mic, follow for more, and tell me what you'd do in this POV.",
+   "start": 43.713,
+   "end": 50.396,
+   "words": [
+    {
+     "w": "Tag",
+     "t": 43.713
+    },
+    {
+     "w": "the",
+     "t": 44.007
+    },
+    {
+     "w": "sign",
+     "t": 44.3
+    },
+    {
+     "w": "who'd",
+     "t": 44.651
+    },
+    {
+     "w": "grab",
+     "t": 45.062
+    },
+    {
+     "w": "the",
+     "t": 45.413
+    },
+    {
+     "w": "mic,",
+     "t": 45.706
+    },
+    {
+     "w": "follow",
+     "t": 46.175
+    },
+    {
+     "w": "for",
+     "t": 46.644
+    },
+    {
+     "w": "more,",
+     "t": 46.937
+    },
+    {
+     "w": "and",
+     "t": 47.465
+    },
+    {
+     "w": "tell",
+     "t": 47.758
+    },
+    {
+     "w": "me",
+     "t": 48.11
+    },
+    {
+     "w": "what",
+     "t": 48.344
+    },
+    {
+     "w": "you'd",
+     "t": 48.696
+    },
+    {
+     "w": "do",
+     "t": 49.106
+    },
+    {
+     "w": "in",
+     "t": 49.341
+    },
+    {
+     "w": "this",
+     "t": 49.575
+    },
+    {
+     "w": "POV.",
+     "t": 49.927
+    }
+   ]
+  }
+ ],
+ "hook": [
+  "POV:",
+  "they laugh a little too long at someone else's joke",
+  "WATCH EACH SIGN"
+ ],
+ "keys": [
+  "too long",
+  "Loudly",
+  "remembers this forever",
+  "even funnier",
+  "microphone",
+  "full name",
+  "isn't loud",
+  "what's wrong",
+  "Libra",
+  "telling the joke"
+ ],
+ "look": {
+  "style": "ember",
+  "palette": "rising"
+ },
+ "format": "storybook",
+ "ending": "loop",
+ "palette": "dusk"
+}

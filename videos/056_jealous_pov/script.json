@@ -1,0 +1,103 @@
+{
+ "title": "POV: They Laugh at Someone Else's Joke",
+ "scenes": "scenes_jealous_pov.js",
+ "palette": "dusk",
+ "look": {
+  "style": "ember",
+  "palette": "rising"
+ },
+ "hook": [
+  "POV:",
+  "they laugh a little too long at someone else's joke",
+  "WATCH EACH SIGN"
+ ],
+ "keys": [
+  "too long",
+  "Loudly",
+  "remembers this forever",
+  "even funnier",
+  "microphone",
+  "full name",
+  "isn't loud",
+  "what's wrong",
+  "Libra",
+  "telling the joke"
+ ],
+ "format": "storybook",
+ "voice": "af_nicole:0.7,af_heart:0.3",
+ "speed": 1.1,
+ "ending": "loop",
+ "segments": [
+  {
+   "id": "hook",
+   "set": "hall",
+   "text": "POV: your partner laughs a little too long at someone else's joke. Watch what each sign does."
+  },
+  {
+   "id": "ari",
+   "set": "dancefloor",
+   "text": "Aries walks straight over and joins the conversation. Loudly.",
+   "title": "ARIES",
+   "glyph": "♈",
+   "sub": "joins in"
+  },
+  {
+   "id": "tau",
+   "set": "caketable",
+   "text": "Taurus stays calm, finishes the whole cake, and remembers this forever.",
+   "title": "TAURUS",
+   "glyph": "♉",
+   "sub": "remembers"
+  },
+  {
+   "id": "gem",
+   "set": "photobooth",
+   "text": "Gemini laughs even louder, with someone even funnier.",
+   "title": "GEMINI",
+   "glyph": "♊",
+   "sub": "counter-move"
+  },
+  {
+   "id": "leo",
+   "set": "bandstage",
+   "text": "Leo takes the microphone. Now everyone is watching Leo.",
+   "title": "LEO",
+   "glyph": "♌",
+   "sub": "spotlight"
+  },
+  {
+   "id": "sco",
+   "set": "curtain",
+   "text": "Scorpio says nothing. Scorpio already knows that person's full name.",
+   "title": "SCORPIO",
+   "glyph": "♏",
+   "sub": "silent"
+  },
+  {
+   "id": "twist",
+   "set": "hall2",
+   "text": "But here's what no one tells you: the hardest jealousy isn't loud."
+  },
+  {
+   "id": "can",
+   "set": "cloakroom",
+   "text": "Cancer quietly gets their coat, and waits to be asked what's wrong.",
+   "title": "CANCER",
+   "glyph": "♋",
+   "sub": "coat on"
+  },
+  {
+   "id": "punch",
+   "set": "hall3",
+   "text": "And Libra? Libra was the one telling the joke.",
+   "title": "LIBRA",
+   "glyph": "♎",
+   "sub": "plot twist"
+  },
+  {
+   "id": "cta",
+   "set": "hall4",
+   "text": "Tag the sign who'd grab the mic, follow for more, and tell me what you'd do in this POV."
+  }
+ ]
+}

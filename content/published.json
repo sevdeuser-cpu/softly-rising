@@ -843,5 +843,38 @@
   "scenes_count": 11,
   "duration": 57,
   "note": "Saturn direct Dec 11 in Aries 7.5° after retrograde from Jul 28 (ephem, ~137 days). #3 Cancer (10th), #2 Libra (7th), #1 Capricorn (ruler, 4th). New places: clock hall, office tower, nameplate door, lake pier, ram cliff, stone farmhouse, old lock, stone stair"
+ },
+ {
+  "id": "056_jealous_pov",
+  "pillar": 1,
+  "format": "storybook",
+  "structure": "S4 pov",
+  "opening": "POV",
+  "technique": "flat vector storybook",
+  "style": "ember",
+  "palette": "dusk",
+  "version": "v2",
+  "date": "2026-12-12",
+  "plan": "K5",
+  "scenes": "scenes_jealous_pov.js",
+  "scenes_count": 10,
+  "duration": 51,
+  "note": "K5: what each sign does when jealous. Winter wedding marquee POV; Aries, Taurus, Gemini, Leo, Scorpio, twist, Cancer, punchline Libra told the joke. New places: wedding marquee, dance floor, cake table, photo booth, band stage, velvet curtain, cloakroom"
+ },
+ {
+  "id": "057_day_night_born",
+  "pillar": 2,
+  "format": "storybook",
+  "structure": "S11 duel",
+  "opening": "question",
+  "technique": "flat vector storybook",
+  "style": "dawn",
+  "palette": "royal",
+  "version": "v2",
+  "date": "2026-12-12",
+  "scenes": "scenes_day_night_born.js",
+  "scenes_count": 10,
+  "duration": 57,
+  "note": "Born by day vs night, 3 rounds (energy, love, secret); twist: sect (day/night chart). New places: split day/night ridge, running track, jazz club, picnic hill, apartment windows, beach, night meadow, chart wheel"
  }
 ]

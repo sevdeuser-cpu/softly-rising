@@ -1,0 +1,682 @@
+{
+ "duration": 56.518,
+ "segments": [
+  {
+   "id": "hook",
+   "set": "split",
+   "text": "Were you born while the sun was up, or after it went down? It says more than you think.",
+   "start": 0.12,
+   "end": 5.987,
+   "words": [
+    {
+     "w": "Were",
+     "t": 0.12
+    },
+    {
+     "w": "you",
+     "t": 0.432
+    },
+    {
+     "w": "born",
+     "t": 0.691
+    },
+    {
+     "w": "while",
+     "t": 1.003
+    },
+    {
+     "w": "the",
+     "t": 1.366
+    },
+    {
+     "w": "sun",
+     "t": 1.626
+    },
+    {
+     "w": "was",
+     "t": 1.885
+    },
+    {
+     "w": "up,",
+     "t": 2.145
+    },
+    {
+     "w": "or",
+     "t": 2.508
+    },
+    {
+     "w": "after",
+     "t": 2.716
+    },
+    {
+     "w": "it",
+     "t": 3.079
+    },
+    {
+     "w": "went",
+     "t": 3.287
+    },
+    {
+     "w": "down?",
+     "t": 3.599
+    },
+    {
+     "w": "It",
+     "t": 4.066
+    },
+    {
+     "w": "says",
+     "t": 4.274
+    },
+    {
+     "w": "more",
+     "t": 4.585
+    },
+    {
+     "w": "than",
+     "t": 4.897
+    },
+    {
+     "w": "you",
+     "t": 5.208
+    },
+    {
+     "w": "think.",
+     "t": 5.468
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "set": "split2",
+   "text": "Day-born against night-born. Three rounds. You pick the winner.",
+   "start": 6.207,
+   "end": 10.439,
+   "words": [
+    {
+     "w": "Day-born",
+     "t": 6.207
+    },
+    {
+     "w": "against",
+     "t": 6.702
+    },
+    {
+     "w": "night-born.",
+     "t": 7.196
+    },
+    {
+     "w": "Three",
+     "t": 7.966
+    },
+    {
+     "w": "rounds.",
+     "t": 8.35
+    },
+    {
+     "w": "You",
+     "t": 8.955
+    },
+    {
+     "w": "pick",
+     "t": 9.23
+    },
+    {
+     "w": "the",
+     "t": 9.559
+    },
+    {
+     "w": "winner.",
+     "t": 9.834
+    }
+   ]
+  },
+  {
+   "id": "r1d",
+   "set": "track",
+   "text": "Round one: energy. Day-born start fast, and fade when the sun does.",
+   "title": "ROUND 1",
+   "glyph": "\u2600",
+   "sub": "energy \u00b7 day",
+   "start": 10.659,
+   "end": 15.857,
+   "words": [
+    {
+     "w": "Round",
+     "t": 10.659
+    },
+    {
+     "w": "one:",
+     "t": 11.092
+    },
+    {
+     "w": "energy.",
+     "t": 11.401
+    },
+    {
+     "w": "Day-born",
+     "t": 12.082
+    },
+    {
+     "w": "start",
+     "t": 12.639
+    },
+    {
+     "w": "fast,",
+     "t": 13.072
+    },
+    {
+     "w": "and",
+     "t": 13.629
+    },
+    {
+     "w": "fade",
+     "t": 13.938
+    },
+    {
+     "w": "when",
+     "t": 14.31
+    },
+    {
+     "w": "the",
+     "t": 14.681
+    },
+    {
+     "w": "sun",
+     "t": 14.99
+    },
+    {
+     "w": "does.",
+     "t": 15.3
+    }
+   ]
+  },
+  {
+   "id": "r1n",
+   "set": "jazz",
+   "text": "Night-born warm up slowly, then glow at midnight.",
+   "title": "ROUND 1",
+   "glyph": "\u263e",
+   "sub": "energy \u00b7 night",
+   "start": 16.077,
+   "end": 19.546,
+   "words": [
+    {
+     "w": "Night-born",
+     "t": 16.077
+    },
+    {
+     "w": "warm",
+     "t": 16.702
+    },
+    {
+     "w": "up",
+     "t": 17.043
+    },
+    {
+     "w": "slowly,",
+     "t": 17.271
+    },
+    {
+     "w": "then",
+     "t": 17.896
+    },
+    {
+     "w": "glow",
+     "t": 18.238
+    },
+    {
+     "w": "at",
+     "t": 18.579
+    },
+    {
+     "w": "midnight.",
+     "t": 18.806
+    }
+   ]
+  },
+  {
+   "id": "r2d",
+   "set": "picnic",
+   "text": "Round two: love. Day-born say it out loud, in front of everyone.",
+   "title": "ROUND 2",
+   "glyph": "\u2600",
+   "sub": "love \u00b7 day",
+   "start": 19.766,
+   "end": 24.685,
+   "words": [
+    {
+     "w": "Round",
+     "t": 19.766
+    },
+    {
+     "w": "two:",
+     "t": 20.191
+    },
+    {
+     "w": "love.",
+     "t": 20.494
+    },
+    {
+     "w": "Day-born",
+     "t": 21.041
+    },
+    {
+     "w": "say",
+     "t": 21.587
+    },
+    {
+     "w": "it",
+     "t": 21.891
+    },
+    {
+     "w": "out",
+     "t": 22.134
+    },
+    {
+     "w": "loud,",
+     "t": 22.438
+    },
+    {
+     "w": "in",
+     "t": 22.984
+    },
+    {
+     "w": "front",
+     "t": 23.227
+    },
+    {
+     "w": "of",
+     "t": 23.652
+    },
+    {
+     "w": "everyone.",
+     "t": 23.895
+    }
+   ]
+  },
+  {
+   "id": "r2n",
+   "set": "window",
+   "text": "Night-born say it once, in a three a.m. message you'll keep forever.",
+   "title": "ROUND 2",
+   "glyph": "\u263e",
+   "sub": "love \u00b7 night",
+   "start": 24.905,
+   "end": 29.858,
+   "words": [
+    {
+     "w": "Night-born",
+     "t": 24.905
+    },
+    {
+     "w": "say",
+     "t": 25.546
+    },
+    {
+     "w": "it",
+     "t": 25.837
+    },
+    {
+     "w": "once,",
+     "t": 26.07
+    },
+    {
+     "w": "in",
+     "t": 26.594
+    },
+    {
+     "w": "a",
+     "t": 26.828
+    },
+    {
+     "w": "three",
+     "t": 27.002
+    },
+    {
+     "w": "a.m.",
+     "t": 27.41
+    },
+    {
+     "w": "message",
+     "t": 27.818
+    },
+    {
+     "w": "you'll",
+     "t": 28.343
+    },
+    {
+     "w": "keep",
+     "t": 28.809
+    },
+    {
+     "w": "forever.",
+     "t": 29.158
+    }
+   ]
+  },
+  {
+   "id": "r3d",
+   "set": "shore",
+   "text": "Round three: the secret. Day-born hide a little night inside, a softness no one sees.",
+   "title": "ROUND 3",
+   "glyph": "\u2600",
+   "sub": "secret \u00b7 day",
+   "start": 30.078,
+   "end": 36.69,
+   "words": [
+    {
+     "w": "Round",
+     "t": 30.078
+    },
+    {
+     "w": "three:",
+     "t": 30.518
+    },
+    {
+     "w": "the",
+     "t": 30.959
+    },
+    {
+     "w": "secret.",
+     "t": 31.274
+    },
+    {
+     "w": "Day-born",
+     "t": 31.967
+    },
+    {
+     "w": "hide",
+     "t": 32.534
+    },
+    {
+     "w": "a",
+     "t": 32.911
+    },
+    {
+     "w": "little",
+     "t": 33.1
+    },
+    {
+     "w": "night",
+     "t": 33.604
+    },
+    {
+     "w": "inside,",
+     "t": 34.045
+    },
+    {
+     "w": "a",
+     "t": 34.738
+    },
+    {
+     "w": "softness",
+     "t": 34.927
+    },
+    {
+     "w": "no",
+     "t": 35.556
+    },
+    {
+     "w": "one",
+     "t": 35.808
+    },
+    {
+     "w": "sees.",
+     "t": 36.123
+    }
+   ]
+  },
+  {
+   "id": "r3n",
+   "set": "meadow",
+   "text": "Night-born carry a sunrise, a hope that never fully goes out.",
+   "title": "ROUND 3",
+   "glyph": "\u263e",
+   "sub": "secret \u00b7 night",
+   "start": 36.91,
+   "end": 41.234,
+   "words": [
+    {
+     "w": "Night-born",
+     "t": 36.91
+    },
+    {
+     "w": "carry",
+     "t": 37.536
+    },
+    {
+     "w": "a",
+     "t": 37.934
+    },
+    {
+     "w": "sunrise,",
+     "t": 38.105
+    },
+    {
+     "w": "a",
+     "t": 38.787
+    },
+    {
+     "w": "hope",
+     "t": 38.958
+    },
+    {
+     "w": "that",
+     "t": 39.299
+    },
+    {
+     "w": "never",
+     "t": 39.641
+    },
+    {
+     "w": "fully",
+     "t": 40.039
+    },
+    {
+     "w": "goes",
+     "t": 40.437
+    },
+    {
+     "w": "out.",
+     "t": 40.779
+    }
+   ]
+  },
+  {
+   "id": "twist",
+   "set": "chart",
+   "text": "But here's what no one tells you: astrologers read a day chart and a night chart differently. Different planets lead.",
+   "start": 41.454,
+   "end": 50.139,
+   "words": [
+    {
+     "w": "But",
+     "t": 41.454
+    },
+    {
+     "w": "here's",
+     "t": 41.762
+    },
+    {
+     "w": "what",
+     "t": 42.254
+    },
+    {
+     "w": "no",
+     "t": 42.624
+    },
+    {
+     "w": "one",
+     "t": 42.87
+    },
+    {
+     "w": "tells",
+     "t": 43.178
+    },
+    {
+     "w": "you:",
+     "t": 43.61
+    },
+    {
+     "w": "astrologers",
+     "t": 43.918
+    },
+    {
+     "w": "read",
+     "t": 44.719
+    },
+    {
+     "w": "a",
+     "t": 45.088
+    },
+    {
+     "w": "day",
+     "t": 45.273
+    },
+    {
+     "w": "chart",
+     "t": 45.581
+    },
+    {
+     "w": "and",
+     "t": 46.012
+    },
+    {
+     "w": "a",
+     "t": 46.32
+    },
+    {
+     "w": "night",
+     "t": 46.505
+    },
+    {
+     "w": "chart",
+     "t": 46.936
+    },
+    {
+     "w": "differently.",
+     "t": 47.367
+    },
+    {
+     "w": "Different",
+     "t": 48.353
+    },
+    {
+     "w": "planets",
+     "t": 49.031
+    },
+    {
+     "w": "lead.",
+     "t": 49.585
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "set": "split3",
+   "text": "Comment day or night, follow for more, and tell me: were you born while the sun was up?",
+   "start": 50.359,
+   "end": 55.948,
+   "words": [
+    {
+     "w": "Comment",
+     "t": 50.359
+    },
+    {
+     "w": "day",
+     "t": 50.813
+    },
+    {
+     "w": "or",
+     "t": 51.064
+    },
+    {
+     "w": "night,",
+     "t": 51.266
+    },
+    {
+     "w": "follow",
+     "t": 51.769
+    },
+    {
+     "w": "for",
+     "t": 52.172
+    },
+    {
+     "w": "more,",
+     "t": 52.424
+    },
+    {
+     "w": "and",
+     "t": 52.877
+    },
+    {
+     "w": "tell",
+     "t": 53.128
+    },
+    {
+     "w": "me:",
+     "t": 53.43
+    },
+    {
+     "w": "were",
+     "t": 53.632
+    },
+    {
+     "w": "you",
+     "t": 53.934
+    },
+    {
+     "w": "born",
+     "t": 54.186
+    },
+    {
+     "w": "while",
+     "t": 54.488
+    },
+    {
+     "w": "the",
+     "t": 54.84
+    },
+    {
+     "w": "sun",
+     "t": 55.092
+    },
+    {
+     "w": "was",
+     "t": 55.343
+    },
+    {
+     "w": "up?",
+     "t": 55.595
+    }
+   ]
+  }
+ ],
+ "hook": [
+  "BORN BY DAY",
+  "or born at night?",
+  "IT SAYS MORE THAN YOU THINK"
+ ],
+ "keys": [
+  "sun was up",
+  "you pick",
+  "start fast",
+  "midnight",
+  "out loud",
+  "three a.m.",
+  "softness",
+  "sunrise",
+  "day chart",
+  "night chart",
+  "Comment"
+ ],
+ "look": {
+  "style": "dawn",
+  "palette": "rising"
+ },
+ "format": "storybook",
+ "ending": "loop",
+ "palette": "royal"
+}

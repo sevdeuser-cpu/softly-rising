@@ -245,7 +245,7 @@ yerine bu model geçerlidir; §4b'nin SES profilleri ve yumuşak geçişleri kul
   | ~~K2~~ | ~~En sadık burçlar~~ (052) | 1 | S13 chatstory | Gece 3'te tek mesaj ("I need you") 12 burca gider; kim nasıl cevap verir, biri hiç yazmaz ama kapıda belirir (sürpriz son = en sadık); "senin burcun cevap verdi mi?" |
   | ~~K3~~ | ~~Tarotta aşk hayatın (önümüzdeki 30 gün)~~ (051; haftalık seri sözü verildi) | 2 | S3 pick (~35–40 sn) | Kanca: "Don't scroll — one of these three cards is already yours." 3 kart → 3-2-1 → 1. ve 2. kart kısa, 3. kart en uzun ve en son; "numaranı yaz"; seri olur (her hafta yeni aşk açılımı) |
   | ~~K4~~ | ~~Aşkı en zor gösteren ama en derin seven burçlar~~ (054, Başak) | 1 | S9 letter | Tek mektup: "To the sign that loves the hardest and says it the least…" — burç adı en son açılır |
-  | K5 | Kıskanınca her burç ne yapar | 1 | S4 pov | POV skeç: sevgilin biriyle gülüyor; 4 burcun tepkisi hızlı kesmelerle, punchline en son |
+  | ~~K5~~ | ~~Kıskanınca her burç ne yapar~~ (056) | 1 | S4 pov | POV skeç: sevgilin biriyle gülüyor; 4 burcun tepkisi hızlı kesmelerle, punchline en son |
   | K6 | En hızlı vs en yavaş âşık olan burç | 1 | S11 duel | İki burç kapışır, 3 tur, kazananı izleyici yorumlar |
   | K7 | Seni gizlice özleyen burç | 1 | S14 secret | Harf harf açılan burç adı, son karede tamamlanır |
   | K8 | Her burcun aşktaki red flag'i | 1 | S7 stop | 12 kısa red flag hızla akar, "kendi burcunda durdur" (S7 için storybook'ta hızlı akış sahnesi yazılır) |
@@ -256,7 +256,7 @@ yerine bu model geçerlidir; §4b'nin SES profilleri ve yumuşak geçişleri kul
   what each sign needs to hear today · how each sign protects the people they love · the moment each sign falls in love ·
   what each sign is secretly afraid of losing · what each sign texts after a fight · ~~how each sign replies to "we need to talk"~~ (042, Akrep vs İkizler düello; başka ikililerle seri olabilir)
   (S1 liste yerine POV/düello/mektup/durdur-oku planlarıyla anlat).
-- Ayak 2: ~~master numbers 11/22/33~~ (040, 032'nin sözü tutuldu) · born at night vs morning · ~~birth-year last digit & Chinese element~~ (049) ·
+- Ayak 2: ~~master numbers 11/22/33~~ (040, 032'nin sözü tutuldu) · ~~born at night vs morning~~ (057, S11 düello) · ~~birth-year last digit & Chinese element~~ (049) ·
   the tarot card your birth number points to.
 - Ayak 3 (ephem ile doğrula): ~~Cold Moon 24 Ara~~ (047) · ~~new moon intentions~~ (048) ·
   2027 tutulmaları (6 Şub halkalı, 2 Ağu tam) · Mercury retro (yalnız yaklaşırsa).
@@ -345,6 +345,10 @@ yerine bu model geçerlidir; §4b'nin SES profilleri ve yumuşak geçişleri kul
   dusk, healing sesi, 54 sn, 12 sahne; isim en son: Başak; `scenes_unnamed_letter.js`) · 055 "After 137 Days, Saturn Stops Walking Backwards — 3 Signs Feel It Most"
   (Ayak 3; Satürn direkt 11 Ara Koç 7.5°, retro 28 Tem'den beri — ephem; storybook × S2 countdown × şok sayı, royal, rising sesi, 57 sn; #3 Yengeç 10. ev,
   #2 Terazi 7. ev, #1 Oğlak (yönetici, 4. ev); `scenes_saturn_stops.js`).
+- **12 Ara (bulut, günlük görev):** 056 "POV: They Laugh Too Long at Someone Else's Joke — Watch Each Sign" (K5; storybook × S4 pov × POV açılışı, dusk,
+  ember sesi, 51 sn, 10 sahne: kış düğünü çadırı, dans pisti, pasta masası, fotoğraf kabini, orkestra sahnesi, kadife perde, vestiyer; punchline: şakayı yapan Terazi;
+  `scenes_jealous_pov.js`) · 057 "Born by Day or Born at Night?" (Ayak 2; storybook × S11 duel 3 tur × soru, royal, dawn sesi, 57 sn, ters köşe: gündüz/gece haritası
+  (sect); `scenes_day_night_born.js`). Not: K6 da S11 duel → S11 son 6'da olduğundan K6 başka planla (ör. S12/S6) ya da 6 video sonra yapılır.
 
 ## 10. Bekleyenler
 - Google Cloud API anahtarı (TTS / YouTube Data API / Gemini) — gelmedi.

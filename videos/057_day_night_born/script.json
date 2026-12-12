@@ -1,0 +1,101 @@
+{
+ "title": "Born by Day or Born at Night?",
+ "scenes": "scenes_day_night_born.js",
+ "palette": "royal",
+ "look": {
+  "style": "dawn",
+  "palette": "rising"
+ },
+ "hook": [
+  "BORN BY DAY",
+  "or born at night?",
+  "IT SAYS MORE THAN YOU THINK"
+ ],
+ "keys": [
+  "sun was up",
+  "you pick",
+  "start fast",
+  "midnight",
+  "out loud",
+  "three a.m.",
+  "softness",
+  "sunrise",
+  "day chart",
+  "night chart",
+  "Comment"
+ ],
+ "format": "storybook",
+ "voice": "af_nicole:0.7,af_heart:0.3",
+ "speed": 1.1,
+ "ending": "loop",
+ "segments": [
+  {
+   "id": "hook",
+   "set": "split",
+   "text": "Were you born while the sun was up, or after it went down? It says more than you think."
+  },
+  {
+   "id": "intro",
+   "set": "split2",
+   "text": "Day-born against night-born. Three rounds. You pick the winner."
+  },
+  {
+   "id": "r1d",
+   "set": "track",
+   "text": "Round one: energy. Day-born start fast, and fade when the sun does.",
+   "title": "ROUND 1",
+   "glyph": "☀",
+   "sub": "energy · day"
+  },
+  {
+   "id": "r1n",
+   "set": "jazz",
+   "text": "Night-born warm up slowly, then glow at midnight.",
+   "title": "ROUND 1",
+   "glyph": "☾",
+   "sub": "energy · night"
+  },
+  {
+   "id": "r2d",
+   "set": "picnic",
+   "text": "Round two: love. Day-born say it out loud, in front of everyone.",
+   "title": "ROUND 2",
+   "glyph": "☀",
+   "sub": "love · day"
+  },
+  {
+   "id": "r2n",
+   "set": "window",
+   "text": "Night-born say it once, in a three a.m. message you'll keep forever.",
+   "title": "ROUND 2",
+   "glyph": "☾",
+   "sub": "love · night"
+  },
+  {
+   "id": "r3d",
+   "set": "shore",
+   "text": "Round three: the secret. Day-born hide a little night inside, a softness no one sees.",
+   "title": "ROUND 3",
+   "glyph": "☀",
+   "sub": "secret · day"
+  },
+  {
+   "id": "r3n",
+   "set": "meadow",
+   "text": "Night-born carry a sunrise, a hope that never fully goes out.",
+   "title": "ROUND 3",
+   "glyph": "☾",
+   "sub": "secret · night"
+  },
+  {
+   "id": "twist",
+   "set": "chart",
+   "text": "But here's what no one tells you: astrologers read a day chart and a night chart differently. Different planets lead."
+  },
+  {
+   "id": "cta",
+   "set": "split3",
+   "text": "Comment day or night, follow for more, and tell me: were you born while the sun was up?"
+  }
+ ]
+}
