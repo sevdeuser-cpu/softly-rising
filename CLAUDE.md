@@ -215,6 +215,18 @@ yerine bu model geçerlidir; §4b'nin SES profilleri ve yumuşak geçişleri kul
   tekrar üretilmez). Bulut: kapak + metadata'yı videoyla aynı sabah commit et ki 13:00'te hazır olsun; storybook videolarında
   `script.json`'a `"scenes": "scenes_<slug>.js"` yaz (PC hangi kütüphaneyle render edeceğini oradan bilir).
 - Uzun videolar (PC): L01 "2027 every sign", L02 "2027 love shift" (`videos/L0x_*`, `sound/build_voice_long.py`, `design_long.py`).
+- **UZUN VİDEO YENİ YOLU (8 Ara, kullanıcı: "çocuk şeysi gibi oldu, daha profesyonel, başka yol bulalım"; 1 dk örnekten sonra tam senaryoya onay):**
+  anime/çizgi karakter YOK; kamu malı müze tabloları + eski yıldız kartlarından altın ışık figürleri, 2.5D kamera, tek hikâye (liste değil).
+  Motor `engine/cinema/film.py` + `figure.py`, ses `sound/design_cinema.py`, örnek `videos/L04_dark_zodiac/sample`. Yalnız UZUN videolar; Shorts §4d ile devam.
+- **UZUN TAROT SERİSİ (9 Ara, kullanıcı):** "belgesel gibi değil, çizgi karakter değil, çocuk kanalı gibi değil ama izlemesi keyifli" → mum ışığında
+  mor kadife masa + altın çizgi tarot kartları, insan figürü yok. Motor `engine/format_pile.html` (1920x1080: `VW=1920 VH=1080 node engine/render_video.js ...`),
+  ses `sound/design_cinema.py` + `score.py`, anlatıcı hızı 1.0 (tarot sakin). Örnek: `videos/L05_pick_a_pile/sample` (onaylandı).
+  Seri: 4 element okuması (Ateş → Toprak → Hava → Su), her biri **10 dakikadan uzun**, ortak 5 kart + her burca 1 kart + baştan ters duran son kart; kartlar seride tekrar etmez.
+  **ZAMANSIZ KURALI (kullanıcı):** uzun tarotlarda tarih, "yeni yıl", ay adı, gökyüzü olayı YOK; anlatıcı "bu okumayı zamansız niyetledim, gördüğün andan itibaren etkili" der
+  → video ne zaman karşısına çıkarsa izlenmeye devam eder. **MÜHÜRLEME (kullanıcı, zorunlu):** her uzun tarotun sonunda "okumayı mühürlemek için
+  abone ol, yoruma *sealed + burcun* yaz (ör. sealed, Leo)" bölümü olur. Ateş senaryosu `videos/L05_fire_timeless`. "Pick a Pile" 30 gün senaryosu `videos/L05_pick_a_pile` (ileride, zamansız yapılarak).
+- **Uzun tarotların tanıtım Short'ları (13 Ara, kullanıcı: "uzun videoya bağlayacağım"):** `L05s_fire_pick` (S3 kart seç, 42 sn, royal) ve `L06s_earth_count` (S6 çubukları say,
+  46 sn, dusk). Motor `engine/format_tarot_short.html` + `engine/tarot_cards.js` (uzun videonun kartları); son kart Short'ta ASLA açılmaz, izleyici uzun videoya gider.
 
 ## 6. GÜNLÜK GÖREV (her gün 2 Shorts — zamanlanmış görev bu bölümü uygular)
 1. `cd /home/user/softly-rising && git pull`; `models/` veya `node_modules/` yoksa `./setup.sh`.

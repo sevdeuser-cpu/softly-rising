@@ -1,0 +1,634 @@
+{
+ "duration": 46.456,
+ "segments": [
+  {
+   "id": "hook",
+   "text": "Taurus, Virgo, Capricorn. Count every stick you're carrying.",
+   "start": 0.12,
+   "end": 4.504,
+   "words": [
+    {
+     "w": "Taurus,",
+     "t": 0.12
+    },
+    {
+     "w": "Virgo,",
+     "t": 0.746
+    },
+    {
+     "w": "Capricorn.",
+     "t": 1.316
+    },
+    {
+     "w": "Count",
+     "t": 2.113
+    },
+    {
+     "w": "every",
+     "t": 2.511
+    },
+    {
+     "w": "stick",
+     "t": 2.91
+    },
+    {
+     "w": "you're",
+     "t": 3.308
+    },
+    {
+     "w": "carrying.",
+     "t": 3.764
+    }
+   ]
+  },
+  {
+   "id": "w1",
+   "icon": "people",
+   "text": "Other people's problems.",
+   "start": 4.724,
+   "end": 6.114,
+   "words": [
+    {
+     "w": "Other",
+     "t": 4.724
+    },
+    {
+     "w": "people's",
+     "t": 5.048
+    },
+    {
+     "w": "problems.",
+     "t": 5.512
+    }
+   ]
+  },
+  {
+   "id": "w2",
+   "icon": "map",
+   "text": "The plan no one helps you with.",
+   "start": 6.334,
+   "end": 8.187,
+   "words": [
+    {
+     "w": "The",
+     "t": 6.334
+    },
+    {
+     "w": "plan",
+     "t": 6.56
+    },
+    {
+     "w": "no",
+     "t": 6.831
+    },
+    {
+     "w": "one",
+     "t": 7.012
+    },
+    {
+     "w": "helps",
+     "t": 7.238
+    },
+    {
+     "w": "you",
+     "t": 7.554
+    },
+    {
+     "w": "with.",
+     "t": 7.78
+    }
+   ]
+  },
+  {
+   "id": "w3",
+   "icon": "letter",
+   "text": "An apology you never got.",
+   "start": 8.407,
+   "end": 10.284,
+   "words": [
+    {
+     "w": "An",
+     "t": 8.407
+    },
+    {
+     "w": "apology",
+     "t": 8.635
+    },
+    {
+     "w": "you",
+     "t": 9.147
+    },
+    {
+     "w": "never",
+     "t": 9.431
+    },
+    {
+     "w": "got.",
+     "t": 9.829
+    }
+   ]
+  },
+  {
+   "id": "w4",
+   "icon": "clock",
+   "text": "Being the one who's never late.",
+   "start": 10.504,
+   "end": 12.224,
+   "words": [
+    {
+     "w": "Being",
+     "t": 10.504
+    },
+    {
+     "w": "the",
+     "t": 10.805
+    },
+    {
+     "w": "one",
+     "t": 11.02
+    },
+    {
+     "w": "who's",
+     "t": 11.235
+    },
+    {
+     "w": "never",
+     "t": 11.536
+    },
+    {
+     "w": "late.",
+     "t": 11.837
+    }
+   ]
+  },
+  {
+   "id": "w5",
+   "icon": "phone",
+   "text": "The message you still haven't answered.",
+   "start": 12.444,
+   "end": 14.696,
+   "words": [
+    {
+     "w": "The",
+     "t": 12.444
+    },
+    {
+     "w": "message",
+     "t": 12.679
+    },
+    {
+     "w": "you",
+     "t": 13.101
+    },
+    {
+     "w": "still",
+     "t": 13.336
+    },
+    {
+     "w": "haven't",
+     "t": 13.664
+    },
+    {
+     "w": "answered.",
+     "t": 14.086
+    }
+   ]
+  },
+  {
+   "id": "w6",
+   "icon": "cloud",
+   "text": "Someone else's mood.",
+   "start": 14.916,
+   "end": 16.307,
+   "words": [
+    {
+     "w": "Someone",
+     "t": 14.916
+    },
+    {
+     "w": "else's",
+     "t": 15.398
+    },
+    {
+     "w": "mood.",
+     "t": 15.826
+    }
+   ]
+  },
+  {
+   "id": "w7",
+   "icon": "heart",
+   "text": "The love you're being careful with.",
+   "start": 16.527,
+   "end": 18.145,
+   "words": [
+    {
+     "w": "The",
+     "t": 16.527
+    },
+    {
+     "w": "love",
+     "t": 16.711
+    },
+    {
+     "w": "you're",
+     "t": 16.932
+    },
+    {
+     "w": "being",
+     "t": 17.226
+    },
+    {
+     "w": "careful",
+     "t": 17.483
+    },
+    {
+     "w": "with.",
+     "t": 17.814
+    }
+   ]
+  },
+  {
+   "id": "w8",
+   "icon": "list",
+   "text": "Everything on everyone's list.",
+   "start": 18.365,
+   "end": 20.335,
+   "words": [
+    {
+     "w": "Everything",
+     "t": 18.365
+    },
+    {
+     "w": "on",
+     "t": 19.004
+    },
+    {
+     "w": "everyone's",
+     "t": 19.217
+    },
+    {
+     "w": "list.",
+     "t": 19.856
+    }
+   ]
+  },
+  {
+   "id": "w9",
+   "icon": "tower",
+   "text": "The fear that if you stop, it all falls.",
+   "start": 20.555,
+   "end": 23.002,
+   "words": [
+    {
+     "w": "The",
+     "t": 20.555
+    },
+    {
+     "w": "fear",
+     "t": 20.781
+    },
+    {
+     "w": "that",
+     "t": 21.053
+    },
+    {
+     "w": "if",
+     "t": 21.325
+    },
+    {
+     "w": "you",
+     "t": 21.507
+    },
+    {
+     "w": "stop,",
+     "t": 21.733
+    },
+    {
+     "w": "it",
+     "t": 22.141
+    },
+    {
+     "w": "all",
+     "t": 22.322
+    },
+    {
+     "w": "falls.",
+     "t": 22.549
+    }
+   ]
+  },
+  {
+   "id": "w10",
+   "icon": "mask",
+   "text": "And the words, I'm fine.",
+   "start": 23.222,
+   "end": 24.614,
+   "words": [
+    {
+     "w": "And",
+     "t": 23.222
+    },
+    {
+     "w": "the",
+     "t": 23.427
+    },
+    {
+     "w": "words,",
+     "t": 23.631
+    },
+    {
+     "w": "I'm",
+     "t": 24.041
+    },
+    {
+     "w": "fine.",
+     "t": 24.245
+    }
+   ]
+  },
+  {
+   "id": "card",
+   "title": "X",
+   "text": "This is the Ten of Wands. Carrying everything, and calling it strength.",
+   "start": 24.834,
+   "end": 29.371,
+   "words": [
+    {
+     "w": "This",
+     "t": 24.834
+    },
+    {
+     "w": "is",
+     "t": 25.136
+    },
+    {
+     "w": "the",
+     "t": 25.338
+    },
+    {
+     "w": "Ten",
+     "t": 25.59
+    },
+    {
+     "w": "of",
+     "t": 25.842
+    },
+    {
+     "w": "Wands.",
+     "t": 26.044
+    },
+    {
+     "w": "Carrying",
+     "t": 26.548
+    },
+    {
+     "w": "everything,",
+     "t": 27.052
+    },
+    {
+     "w": "and",
+     "t": 27.808
+    },
+    {
+     "w": "calling",
+     "t": 28.061
+    },
+    {
+     "w": "it",
+     "t": 28.514
+    },
+    {
+     "w": "strength.",
+     "t": 28.716
+    }
+   ]
+  },
+  {
+   "id": "tw",
+   "text": "But here's what no one tells you. Some of these were never yours.",
+   "start": 29.591,
+   "end": 33.886,
+   "words": [
+    {
+     "w": "But",
+     "t": 29.591
+    },
+    {
+     "w": "here's",
+     "t": 29.85
+    },
+    {
+     "w": "what",
+     "t": 30.264
+    },
+    {
+     "w": "no",
+     "t": 30.575
+    },
+    {
+     "w": "one",
+     "t": 30.782
+    },
+    {
+     "w": "tells",
+     "t": 31.04
+    },
+    {
+     "w": "you.",
+     "t": 31.402
+    },
+    {
+     "w": "Some",
+     "t": 31.816
+    },
+    {
+     "w": "of",
+     "t": 32.127
+    },
+    {
+     "w": "these",
+     "t": 32.334
+    },
+    {
+     "w": "were",
+     "t": 32.696
+    },
+    {
+     "w": "never",
+     "t": 33.006
+    },
+    {
+     "w": "yours.",
+     "t": 33.369
+    }
+   ]
+  },
+  {
+   "id": "four",
+   "text": "So who holds you? One card knows, and it's still face down.",
+   "start": 34.106,
+   "end": 38.38,
+   "words": [
+    {
+     "w": "So",
+     "t": 34.106
+    },
+    {
+     "w": "who",
+     "t": 34.325
+    },
+    {
+     "w": "holds",
+     "t": 34.599
+    },
+    {
+     "w": "you?",
+     "t": 34.983
+    },
+    {
+     "w": "One",
+     "t": 35.421
+    },
+    {
+     "w": "card",
+     "t": 35.695
+    },
+    {
+     "w": "knows,",
+     "t": 36.024
+    },
+    {
+     "w": "and",
+     "t": 36.572
+    },
+    {
+     "w": "it's",
+     "t": 36.846
+    },
+    {
+     "w": "still",
+     "t": 37.174
+    },
+    {
+     "w": "face",
+     "t": 37.558
+    },
+    {
+     "w": "down.",
+     "t": 37.887
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "text": "I turn it over in the full reading, linked right here.",
+   "start": 38.6,
+   "end": 41.915,
+   "words": [
+    {
+     "w": "I",
+     "t": 38.6
+    },
+    {
+     "w": "turn",
+     "t": 38.742
+    },
+    {
+     "w": "it",
+     "t": 39.026
+    },
+    {
+     "w": "over",
+     "t": 39.215
+    },
+    {
+     "w": "in",
+     "t": 39.5
+    },
+    {
+     "w": "the",
+     "t": 39.689
+    },
+    {
+     "w": "full",
+     "t": 39.926
+    },
+    {
+     "w": "reading,",
+     "t": 40.21
+    },
+    {
+     "w": "linked",
+     "t": 40.778
+    },
+    {
+     "w": "right",
+     "t": 41.157
+    },
+    {
+     "w": "here.",
+     "t": 41.489
+    }
+   ]
+  },
+  {
+   "id": "loop",
+   "text": "Comment your number, and follow. And if you lost count...",
+   "start": 42.135,
+   "end": 45.886,
+   "words": [
+    {
+     "w": "Comment",
+     "t": 42.135
+    },
+    {
+     "w": "your",
+     "t": 42.604
+    },
+    {
+     "w": "number,",
+     "t": 42.916
+    },
+    {
+     "w": "and",
+     "t": 43.489
+    },
+    {
+     "w": "follow.",
+     "t": 43.75
+    },
+    {
+     "w": "And",
+     "t": 44.323
+    },
+    {
+     "w": "if",
+     "t": 44.583
+    },
+    {
+     "w": "you",
+     "t": 44.792
+    },
+    {
+     "w": "lost",
+     "t": 45.052
+    },
+    {
+     "w": "count...",
+     "t": 45.365
+    }
+   ]
+  }
+ ],
+ "hook": [
+  "COUNT WHAT",
+  "YOU'RE",
+  "CARRYING"
+ ],
+ "style": "healing",
+ "format": "tarot_short",
+ "kicker": "TAURUS \u00b7 VIRGO \u00b7 CAPRICORN",
+ "ending": "loop",
+ "palette": "dusk"
+}

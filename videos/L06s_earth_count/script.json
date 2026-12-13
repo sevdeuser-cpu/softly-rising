@@ -1,0 +1,102 @@
+{
+ "title": "Taurus, Virgo, Capricorn: Count What You're Carrying",
+ "format": "tarot_short",
+ "mode": "count",
+ "element": "earth",
+ "long": "L06_earth_timeless",
+ "palette": "dusk",
+ "style": "healing",
+ "ending": "loop",
+ "voice": "af_nicole:0.7,af_heart:0.3",
+ "speed": 1.1,
+ "cards": [
+  [
+   "ten_wands",
+   "capricorn"
+  ]
+ ],
+ "final": "world",
+ "hook": [
+  "COUNT WHAT",
+  "YOU'RE",
+  "CARRYING"
+ ],
+ "kicker": "TAURUS · VIRGO · CAPRICORN",
+ "segments": [
+  {
+   "id": "hook",
+   "text": "Taurus, Virgo, Capricorn. Count every stick you're carrying."
+  },
+  {
+   "id": "w1",
+   "icon": "people",
+   "text": "Other people's problems."
+  },
+  {
+   "id": "w2",
+   "icon": "map",
+   "text": "The plan no one helps you with."
+  },
+  {
+   "id": "w3",
+   "icon": "letter",
+   "text": "An apology you never got."
+  },
+  {
+   "id": "w4",
+   "icon": "clock",
+   "text": "Being the one who's never late."
+  },
+  {
+   "id": "w5",
+   "icon": "phone",
+   "text": "The message you still haven't answered."
+  },
+  {
+   "id": "w6",
+   "icon": "cloud",
+   "text": "Someone else's mood."
+  },
+  {
+   "id": "w7",
+   "icon": "heart",
+   "text": "The love you're being careful with."
+  },
+  {
+   "id": "w8",
+   "icon": "list",
+   "text": "Everything on everyone's list."
+  },
+  {
+   "id": "w9",
+   "icon": "tower",
+   "text": "The fear that if you stop, it all falls."
+  },
+  {
+   "id": "w10",
+   "icon": "mask",
+   "text": "And the words, I'm fine."
+  },
+  {
+   "id": "card",
+   "title": "X",
+   "text": "This is the Ten of Wands. Carrying everything, and calling it strength."
+  },
+  {
+   "id": "tw",
+   "text": "But here's what no one tells you. Some of these were never yours."
+  },
+  {
+   "id": "four",
+   "text": "So who holds you? One card knows, and it's still face down."
+  },
+  {
+   "id": "cta",
+   "text": "I turn it over in the full reading, linked right here."
+  },
+  {
+   "id": "loop",
+   "text": "Comment your number, and follow. And if you lost count..."
+  }
+ ]
+}

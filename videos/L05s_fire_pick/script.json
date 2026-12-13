@@ -1,0 +1,92 @@
+{
+ "title": "Aries, Leo, Sagittarius: One of These Cards Is Already Yours",
+ "format": "tarot_short",
+ "mode": "pick",
+ "element": "fire",
+ "long": "L05_fire_timeless",
+ "palette": "royal",
+ "style": "ember",
+ "ending": "loop",
+ "voice": "af_nicole:0.7,af_heart:0.3",
+ "speed": 1.1,
+ "cards": [
+  [
+   "four_wands",
+   "aries"
+  ],
+  [
+   "ace_cups",
+   "sagittarius"
+  ],
+  [
+   "hanged_man",
+   "leo"
+  ]
+ ],
+ "final": "judgement",
+ "hook": [
+  "ONE OF THESE",
+  "IS ALREADY",
+  "YOURS"
+ ],
+ "kicker": "ARIES · LEO · SAGITTARIUS",
+ "segments": [
+  {
+   "id": "hook",
+   "text": "Aries, Leo, Sagittarius. One of these cards is already yours."
+  },
+  {
+   "id": "pick",
+   "text": "Choose the one that pulls you. Three, two, one."
+  },
+  {
+   "id": "c1",
+   "flip": 0,
+   "title": "1",
+   "text": "One is for Aries. The Four of Wands."
+  },
+  {
+   "id": "c1b",
+   "flip": 0,
+   "text": "You've been at war with time. Take your armor off now."
+  },
+  {
+   "id": "c2",
+   "flip": 1,
+   "title": "2",
+   "text": "Two, Sagittarius. The Ace of Cups."
+  },
+  {
+   "id": "c2b",
+   "flip": 1,
+   "text": "You say you're fine, then make a joke. Your heart wants something new."
+  },
+  {
+   "id": "tw",
+   "text": "Now, don't be afraid of number three."
+  },
+  {
+   "id": "c3",
+   "flip": 2,
+   "title": "3",
+   "text": "Leo. The Hanged Man."
+  },
+  {
+   "id": "c3b",
+   "flip": 2,
+   "text": "What felt like a delay... was protection."
+  },
+  {
+   "id": "four",
+   "text": "But there's a fourth card, still face down. It speaks for all three of you."
+  },
+  {
+   "id": "cta",
+   "text": "I turn it over in the full reading, linked right here."
+  },
+  {
+   "id": "loop",
+   "text": "Comment one, two or three, and follow. Still not sure?"
+  }
+ ]
+}
