@@ -1,0 +1,110 @@
+{
+ "title": "Jupiter Looks Backward Tonight",
+ "scenes": "scenes_jupiter_backward.js",
+ "palette": "royal",
+ "look": {
+  "style": "moonlight",
+  "palette": "rising"
+ },
+ "hook": [
+  "WHAT DREW",
+  "this loop in the sky?",
+  "JUPITER STARTS ANOTHER TONIGHT"
+ ],
+ "keys": [
+  "loop",
+  "backward",
+  "never does",
+  "forward",
+  "faster",
+  "slide backward",
+  "overtaking",
+  "no one tells you",
+  "brightest",
+  "ruins everything",
+  "review",
+  "today",
+  "mid-April",
+  "second look",
+  "Save"
+ ],
+ "format": "storybook",
+ "voice": "af_nicole:0.7,af_heart:0.3",
+ "speed": 1.1,
+ "ending": "loop",
+ "segments": [
+  {
+   "id": "hook",
+   "set": "wheatfield",
+   "text": "Look at this loop in the sky. Tonight, Jupiter starts drawing another one."
+  },
+  {
+   "id": "myth1",
+   "set": "library",
+   "text": "They say retrograde means a planet walks backward.",
+   "title": "MYTH",
+   "sub": "retrograde"
+  },
+  {
+   "id": "fact1",
+   "set": "orbits",
+   "text": "It never does. Every planet keeps moving forward.",
+   "title": "FACT",
+   "sub": "retrograde"
+  },
+  {
+   "id": "trains",
+   "set": "railway",
+   "text": "Picture two trains. Yours is faster.",
+   "title": "WHY",
+   "sub": "two trains"
+  },
+  {
+   "id": "pass",
+   "set": "railway2",
+   "text": "As you pass, the slow one seems to slide backward."
+  },
+  {
+   "id": "earth",
+   "set": "orbits2",
+   "text": "That's retrograde. Earth is overtaking Jupiter."
+  },
+  {
+   "id": "twist",
+   "set": "jupiter",
+   "text": "But here's what no one tells you: it only looks backward when it's closest and brightest."
+  },
+  {
+   "id": "myth2",
+   "set": "desk",
+   "text": "Another myth: retrograde ruins everything.",
+   "title": "MYTH",
+   "sub": "ruins everything"
+  },
+  {
+   "id": "fact2",
+   "set": "recordshop",
+   "text": "Astrologers read it as a review. Going back, not breaking.",
+   "title": "FACT",
+   "sub": "a review"
+  },
+  {
+   "id": "date",
+   "set": "leosky",
+   "text": "Jupiter turns retrograde in Leo today, until mid-April.",
+   "title": "DEC 13",
+   "glyph": "♃",
+   "sub": "jupiter in leo"
+  },
+  {
+   "id": "feel",
+   "set": "river",
+   "text": "So if an old dream comes back this winter, it's not a step back. It's a second look."
+  },
+  {
+   "id": "cta",
+   "set": "wheatfield2",
+   "text": "Save this, follow for more, and look at that loop again."
+  }
+ ]
+}

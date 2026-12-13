@@ -876,5 +876,38 @@
   "scenes_count": 10,
   "duration": 57,
   "note": "Born by day vs night, 3 rounds (energy, love, secret); twist: sect (day/night chart). New places: split day/night ridge, running track, jazz club, picnic hill, apartment windows, beach, night meadow, chart wheel"
+ },
+ {
+  "id": "058_love_clock",
+  "pillar": 1,
+  "format": "storybook",
+  "structure": "S12 timeline",
+  "opening": "bold claim",
+  "technique": "flat vector storybook",
+  "style": "frost",
+  "palette": "dusk",
+  "version": "v2",
+  "date": "2026-12-13",
+  "plan": "K6",
+  "scenes": "scenes_love_clock.js",
+  "scenes_count": 14,
+  "duration": 59,
+  "note": "K6 fastest vs slowest to fall in love, told as a timeline (S11 was blocked): hour 1 Aries -> day 365 Capricorn, twist 'slowest are hardest to leave', punchline Aquarius fell on day one and told no one. New places: dune hourglass, coffee cart, misty rowboat, portrait gallery, bookshop ladder, dance studio, courtyard washing lines, apple orchard, metro platform, post office mailboxes, mountain switchbacks, planetarium"
+ },
+ {
+  "id": "059_jupiter_backward",
+  "pillar": 4,
+  "format": "storybook",
+  "structure": "S10 mythfact",
+  "opening": "visual mystery",
+  "technique": "flat vector storybook",
+  "style": "moonlight",
+  "palette": "royal",
+  "version": "v2",
+  "date": "2026-12-13",
+  "scenes": "scenes_jupiter_backward.js",
+  "scenes_count": 12,
+  "duration": 52,
+  "note": "Jupiter stations retrograde in Leo 26.6 deg Dec 13 2026, direct ~Apr 13 2027 (ephem). Myth/fact: planets never move backward (Earth overtakes, two-trains analogy); retrograde = review. New places: night wheat field with drawn loop, library lectern, orbit diagram, valley railway, Jupiter close-up, messy desk, record shop, Leo constellation, river with paper boat"
  }
 ]

@@ -1,0 +1,762 @@
+{
+ "duration": 58.959,
+ "segments": [
+  {
+   "id": "hook",
+   "set": "hourglass",
+   "text": "One sign falls in love in an hour. Another takes a whole year. Which one are you?",
+   "start": 0.12,
+   "end": 6.142,
+   "words": [
+    {
+     "w": "One",
+     "t": 0.12
+    },
+    {
+     "w": "sign",
+     "t": 0.407
+    },
+    {
+     "w": "falls",
+     "t": 0.751
+    },
+    {
+     "w": "in",
+     "t": 1.152
+    },
+    {
+     "w": "love",
+     "t": 1.382
+    },
+    {
+     "w": "in",
+     "t": 1.726
+    },
+    {
+     "w": "an",
+     "t": 1.955
+    },
+    {
+     "w": "hour.",
+     "t": 2.185
+    },
+    {
+     "w": "Another",
+     "t": 2.701
+    },
+    {
+     "w": "takes",
+     "t": 3.217
+    },
+    {
+     "w": "a",
+     "t": 3.619
+    },
+    {
+     "w": "whole",
+     "t": 3.791
+    },
+    {
+     "w": "year.",
+     "t": 4.192
+    },
+    {
+     "w": "Which",
+     "t": 4.708
+    },
+    {
+     "w": "one",
+     "t": 5.11
+    },
+    {
+     "w": "are",
+     "t": 5.397
+    },
+    {
+     "w": "you?",
+     "t": 5.683
+    }
+   ]
+  },
+  {
+   "id": "ari",
+   "set": "coffeecart",
+   "text": "Hour one. Aries falls before the coffee cools.",
+   "title": "HOUR 1",
+   "glyph": "\u2648",
+   "sub": "aries",
+   "start": 6.362,
+   "end": 9.83,
+   "words": [
+    {
+     "w": "Hour",
+     "t": 6.362
+    },
+    {
+     "w": "one.",
+     "t": 6.715
+    },
+    {
+     "w": "Aries",
+     "t": 7.185
+    },
+    {
+     "w": "falls",
+     "t": 7.597
+    },
+    {
+     "w": "before",
+     "t": 8.008
+    },
+    {
+     "w": "the",
+     "t": 8.478
+    },
+    {
+     "w": "coffee",
+     "t": 8.772
+    },
+    {
+     "w": "cools.",
+     "t": 9.242
+    }
+   ]
+  },
+  {
+   "id": "pis",
+   "set": "rowboat",
+   "text": "Night one. Pisces falls in a dream.",
+   "title": "NIGHT 1",
+   "glyph": "\u2653",
+   "sub": "pisces",
+   "start": 10.05,
+   "end": 12.715,
+   "words": [
+    {
+     "w": "Night",
+     "t": 10.05
+    },
+    {
+     "w": "one.",
+     "t": 10.447
+    },
+    {
+     "w": "Pisces",
+     "t": 10.901
+    },
+    {
+     "w": "falls",
+     "t": 11.354
+    },
+    {
+     "w": "in",
+     "t": 11.751
+    },
+    {
+     "w": "a",
+     "t": 11.978
+    },
+    {
+     "w": "dream.",
+     "t": 12.148
+    }
+   ]
+  },
+  {
+   "id": "leo",
+   "set": "gallery",
+   "text": "Day three. Leo falls for the way you look at them.",
+   "title": "DAY 3",
+   "glyph": "\u264c",
+   "sub": "leo",
+   "start": 12.935,
+   "end": 16.139,
+   "words": [
+    {
+     "w": "Day",
+     "t": 12.935
+    },
+    {
+     "w": "three.",
+     "t": 13.178
+    },
+    {
+     "w": "Leo",
+     "t": 13.664
+    },
+    {
+     "w": "falls",
+     "t": 13.906
+    },
+    {
+     "w": "for",
+     "t": 14.246
+    },
+    {
+     "w": "the",
+     "t": 14.489
+    },
+    {
+     "w": "way",
+     "t": 14.731
+    },
+    {
+     "w": "you",
+     "t": 14.974
+    },
+    {
+     "w": "look",
+     "t": 15.217
+    },
+    {
+     "w": "at",
+     "t": 15.508
+    },
+    {
+     "w": "them.",
+     "t": 15.702
+    }
+   ]
+  },
+  {
+   "id": "gem",
+   "set": "bookshop",
+   "text": "Week one. Gemini falls for one laugh.",
+   "title": "WEEK 1",
+   "glyph": "\u264a",
+   "sub": "gemini",
+   "start": 16.359,
+   "end": 19.31,
+   "words": [
+    {
+     "w": "Week",
+     "t": 16.359
+    },
+    {
+     "w": "one.",
+     "t": 16.72
+    },
+    {
+     "w": "Gemini",
+     "t": 17.202
+    },
+    {
+     "w": "falls",
+     "t": 17.684
+    },
+    {
+     "w": "for",
+     "t": 18.106
+    },
+    {
+     "w": "one",
+     "t": 18.407
+    },
+    {
+     "w": "laugh.",
+     "t": 18.708
+    }
+   ]
+  },
+  {
+   "id": "lib",
+   "set": "dancestudio",
+   "text": "Week two. Libra falls mid-dance, and pretends it didn't.",
+   "title": "WEEK 2",
+   "glyph": "\u264e",
+   "sub": "libra",
+   "start": 19.53,
+   "end": 23.746,
+   "words": [
+    {
+     "w": "Week",
+     "t": 19.53
+    },
+    {
+     "w": "two.",
+     "t": 19.886
+    },
+    {
+     "w": "Libra",
+     "t": 20.361
+    },
+    {
+     "w": "falls",
+     "t": 20.777
+    },
+    {
+     "w": "mid-dance,",
+     "t": 21.193
+    },
+    {
+     "w": "and",
+     "t": 21.965
+    },
+    {
+     "w": "pretends",
+     "t": 22.262
+    },
+    {
+     "w": "it",
+     "t": 22.855
+    },
+    {
+     "w": "didn't.",
+     "t": 23.093
+    }
+   ]
+  },
+  {
+   "id": "twist",
+   "set": "hourglass2",
+   "text": "But here's what no one tells you: the slowest to fall are the hardest to leave.",
+   "start": 23.966,
+   "end": 29.224,
+   "words": [
+    {
+     "w": "But",
+     "t": 23.966
+    },
+    {
+     "w": "here's",
+     "t": 24.237
+    },
+    {
+     "w": "what",
+     "t": 24.671
+    },
+    {
+     "w": "no",
+     "t": 24.996
+    },
+    {
+     "w": "one",
+     "t": 25.213
+    },
+    {
+     "w": "tells",
+     "t": 25.484
+    },
+    {
+     "w": "you:",
+     "t": 25.863
+    },
+    {
+     "w": "the",
+     "t": 26.134
+    },
+    {
+     "w": "slowest",
+     "t": 26.405
+    },
+    {
+     "w": "to",
+     "t": 26.893
+    },
+    {
+     "w": "fall",
+     "t": 27.11
+    },
+    {
+     "w": "are",
+     "t": 27.435
+    },
+    {
+     "w": "the",
+     "t": 27.706
+    },
+    {
+     "w": "hardest",
+     "t": 27.977
+    },
+    {
+     "w": "to",
+     "t": 28.465
+    },
+    {
+     "w": "leave.",
+     "t": 28.682
+    }
+   ]
+  },
+  {
+   "id": "can",
+   "set": "courtyard",
+   "text": "Month two. Cancer falls when you remember their tea.",
+   "title": "MONTH 2",
+   "glyph": "\u264b",
+   "sub": "cancer",
+   "start": 29.444,
+   "end": 32.937,
+   "words": [
+    {
+     "w": "Month",
+     "t": 29.444
+    },
+    {
+     "w": "two.",
+     "t": 29.814
+    },
+    {
+     "w": "Cancer",
+     "t": 30.238
+    },
+    {
+     "w": "falls",
+     "t": 30.661
+    },
+    {
+     "w": "when",
+     "t": 31.032
+    },
+    {
+     "w": "you",
+     "t": 31.349
+    },
+    {
+     "w": "remember",
+     "t": 31.614
+    },
+    {
+     "w": "their",
+     "t": 32.143
+    },
+    {
+     "w": "tea.",
+     "t": 32.513
+    }
+   ]
+  },
+  {
+   "id": "tau",
+   "set": "orchard",
+   "text": "Month three. Taurus falls quietly, between the apples.",
+   "title": "MONTH 3",
+   "glyph": "\u2649",
+   "sub": "taurus",
+   "start": 33.157,
+   "end": 37.093,
+   "words": [
+    {
+     "w": "Month",
+     "t": 33.157
+    },
+    {
+     "w": "three.",
+     "t": 33.556
+    },
+    {
+     "w": "Taurus",
+     "t": 34.127
+    },
+    {
+     "w": "falls",
+     "t": 34.583
+    },
+    {
+     "w": "quietly,",
+     "t": 34.982
+    },
+    {
+     "w": "between",
+     "t": 35.667
+    },
+    {
+     "w": "the",
+     "t": 36.18
+    },
+    {
+     "w": "apples.",
+     "t": 36.465
+    }
+   ]
+  },
+  {
+   "id": "sco",
+   "set": "platform",
+   "text": "Month six. Scorpio finally lets you in.",
+   "title": "MONTH 6",
+   "glyph": "\u264f",
+   "sub": "scorpio",
+   "start": 37.313,
+   "end": 40.409,
+   "words": [
+    {
+     "w": "Month",
+     "t": 37.313
+    },
+    {
+     "w": "six.",
+     "t": 37.738
+    },
+    {
+     "w": "Scorpio",
+     "t": 38.223
+    },
+    {
+     "w": "finally",
+     "t": 38.77
+    },
+    {
+     "w": "lets",
+     "t": 39.316
+    },
+    {
+     "w": "you",
+     "t": 39.68
+    },
+    {
+     "w": "in.",
+     "t": 39.984
+    }
+   ]
+  },
+  {
+   "id": "vir",
+   "set": "postoffice",
+   "text": "Month nine. Virgo checks the list. Every box says you.",
+   "title": "MONTH 9",
+   "glyph": "\u264d",
+   "sub": "virgo",
+   "start": 40.629,
+   "end": 44.713,
+   "words": [
+    {
+     "w": "Month",
+     "t": 40.629
+    },
+    {
+     "w": "nine.",
+     "t": 41.032
+    },
+    {
+     "w": "Virgo",
+     "t": 41.549
+    },
+    {
+     "w": "checks",
+     "t": 41.952
+    },
+    {
+     "w": "the",
+     "t": 42.412
+    },
+    {
+     "w": "list.",
+     "t": 42.7
+    },
+    {
+     "w": "Every",
+     "t": 43.218
+    },
+    {
+     "w": "box",
+     "t": 43.62
+    },
+    {
+     "w": "says",
+     "t": 43.908
+    },
+    {
+     "w": "you.",
+     "t": 44.253
+    }
+   ]
+  },
+  {
+   "id": "cap",
+   "set": "summit",
+   "text": "Day three sixty-five. Capricorn says it, and means it forever.",
+   "title": "DAY 365",
+   "glyph": "\u2651",
+   "sub": "capricorn",
+   "start": 44.933,
+   "end": 49.838,
+   "words": [
+    {
+     "w": "Day",
+     "t": 44.933
+    },
+    {
+     "w": "three",
+     "t": 45.248
+    },
+    {
+     "w": "sixty-five.",
+     "t": 45.688
+    },
+    {
+     "w": "Capricorn",
+     "t": 46.568
+    },
+    {
+     "w": "says",
+     "t": 47.26
+    },
+    {
+     "w": "it,",
+     "t": 47.637
+    },
+    {
+     "w": "and",
+     "t": 48.077
+    },
+    {
+     "w": "means",
+     "t": 48.392
+    },
+    {
+     "w": "it",
+     "t": 48.832
+    },
+    {
+     "w": "forever.",
+     "t": 49.084
+    }
+   ]
+  },
+  {
+   "id": "aqu",
+   "set": "planetarium",
+   "text": "And Aquarius? Fell on day one. Told no one.",
+   "title": "DAY 1?",
+   "glyph": "\u2652",
+   "sub": "aquarius",
+   "start": 50.058,
+   "end": 53.119,
+   "words": [
+    {
+     "w": "And",
+     "t": 50.058
+    },
+    {
+     "w": "Aquarius?",
+     "t": 50.318
+    },
+    {
+     "w": "Fell",
+     "t": 50.992
+    },
+    {
+     "w": "on",
+     "t": 51.303
+    },
+    {
+     "w": "day",
+     "t": 51.511
+    },
+    {
+     "w": "one.",
+     "t": 51.77
+    },
+    {
+     "w": "Told",
+     "t": 52.185
+    },
+    {
+     "w": "no",
+     "t": 52.496
+    },
+    {
+     "w": "one.",
+     "t": 52.704
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "set": "hourglass3",
+   "text": "Comment fast or slow, follow, and tell me: one hour, or a whole year?",
+   "start": 53.339,
+   "end": 58.389,
+   "words": [
+    {
+     "w": "Comment",
+     "t": 53.339
+    },
+    {
+     "w": "fast",
+     "t": 53.838
+    },
+    {
+     "w": "or",
+     "t": 54.171
+    },
+    {
+     "w": "slow,",
+     "t": 54.393
+    },
+    {
+     "w": "follow,",
+     "t": 54.893
+    },
+    {
+     "w": "and",
+     "t": 55.503
+    },
+    {
+     "w": "tell",
+     "t": 55.781
+    },
+    {
+     "w": "me:",
+     "t": 56.114
+    },
+    {
+     "w": "one",
+     "t": 56.336
+    },
+    {
+     "w": "hour,",
+     "t": 56.613
+    },
+    {
+     "w": "or",
+     "t": 57.113
+    },
+    {
+     "w": "a",
+     "t": 57.335
+    },
+    {
+     "w": "whole",
+     "t": 57.501
+    },
+    {
+     "w": "year?",
+     "t": 57.89
+    }
+   ]
+  }
+ ],
+ "hook": [
+  "ONE SIGN FALLS IN AN HOUR",
+  "another takes a whole year",
+  "WHICH ONE ARE YOU?"
+ ],
+ "keys": [
+  "an hour",
+  "whole year",
+  "coffee",
+  "dream",
+  "look at",
+  "laugh",
+  "mid-dance",
+  "no one tells you",
+  "hardest to leave",
+  "tea",
+  "apples",
+  "lets you in",
+  "list",
+  "forever",
+  "told no one",
+  "Comment"
+ ],
+ "look": {
+  "style": "frost",
+  "palette": "rising"
+ },
+ "format": "storybook",
+ "ending": "loop",
+ "palette": "dusk"
+}

@@ -246,7 +246,7 @@ yerine bu model geçerlidir; §4b'nin SES profilleri ve yumuşak geçişleri kul
   | ~~K3~~ | ~~Tarotta aşk hayatın (önümüzdeki 30 gün)~~ (051; haftalık seri sözü verildi) | 2 | S3 pick (~35–40 sn) | Kanca: "Don't scroll — one of these three cards is already yours." 3 kart → 3-2-1 → 1. ve 2. kart kısa, 3. kart en uzun ve en son; "numaranı yaz"; seri olur (her hafta yeni aşk açılımı) |
   | ~~K4~~ | ~~Aşkı en zor gösteren ama en derin seven burçlar~~ (054, Başak) | 1 | S9 letter | Tek mektup: "To the sign that loves the hardest and says it the least…" — burç adı en son açılır |
   | ~~K5~~ | ~~Kıskanınca her burç ne yapar~~ (056) | 1 | S4 pov | POV skeç: sevgilin biriyle gülüyor; 4 burcun tepkisi hızlı kesmelerle, punchline en son |
-  | K6 | En hızlı vs en yavaş âşık olan burç | 1 | S11 duel | İki burç kapışır, 3 tur, kazananı izleyici yorumlar |
+  | ~~K6~~ | ~~En hızlı vs en yavaş âşık olan burç~~ (058, S11 son 6'da olduğu için S12 timeline ile) | 1 | S11 duel | İki burç kapışır, 3 tur, kazananı izleyici yorumlar |
   | K7 | Seni gizlice özleyen burç | 1 | S14 secret | Harf harf açılan burç adı, son karede tamamlanır |
   | K8 | Her burcun aşktaki red flag'i | 1 | S7 stop | 12 kısa red flag hızla akar, "kendi burcunda durdur" (S7 için storybook'ta hızlı akış sahnesi yazılır) |
   | K9 | Eski sevgilin geri döner mi? (evet/hayır tarot) | 2 | S6 quiz / S3 pick | "İlk gördüğün sembol" ya da 3 kart; cevap sonda |
@@ -260,7 +260,7 @@ yerine bu model geçerlidir; §4b'nin SES profilleri ve yumuşak geçişleri kul
   the tarot card your birth number points to.
 - Ayak 3 (ephem ile doğrula): ~~Cold Moon 24 Ara~~ (047) · ~~new moon intentions~~ (048) ·
   2027 tutulmaları (6 Şub halkalı, 2 Ağu tam) · Mercury retro (yalnız yaklaşırsa).
-- Ayak 4: ~~Ophiuchus~~ (044; precession ayrı video olabilir) · ~~Orion & the scorpion~~ (038) · ~~Castor & Pollux~~ (053, Geminidler) · zodiac symbols' origins · why Mercury looks backward.
+- Ayak 4: ~~Ophiuchus~~ (044; precession ayrı video olabilir) · ~~Orion & the scorpion~~ (038) · ~~Castor & Pollux~~ (053, Geminidler) · zodiac symbols' origins · ~~why planets look backward~~ (059, Jüpiter retrosu; Merkür retrosu ~10 Şub 2027'de ayrı video olabilir).
 - Seriler: Daily pick-a-card (033, 035 yapıldı) · aura part 2 (030'da söz: red/orange/silver aura) · which aura colour each sign carries.
 
 ## 8. Aralık 2026 "3 signs" planı (her satır FARKLI senaryo planıyla anlatılacak)
@@ -349,6 +349,11 @@ yerine bu model geçerlidir; §4b'nin SES profilleri ve yumuşak geçişleri kul
   ember sesi, 51 sn, 10 sahne: kış düğünü çadırı, dans pisti, pasta masası, fotoğraf kabini, orkestra sahnesi, kadife perde, vestiyer; punchline: şakayı yapan Terazi;
   `scenes_jealous_pov.js`) · 057 "Born by Day or Born at Night?" (Ayak 2; storybook × S11 duel 3 tur × soru, royal, dawn sesi, 57 sn, ters köşe: gündüz/gece haritası
   (sect); `scenes_day_night_born.js`). Not: K6 da S11 duel → S11 son 6'da olduğundan K6 başka planla (ör. S12/S6) ya da 6 video sonra yapılır.
+- **13 Ara (bulut, günlük görev):** 058 "One Sign Falls in Love in an Hour, One Takes a Year" (K6; storybook × S12 timeline HOUR 1→DAY 365 × cüretli iddia, dusk,
+  frost sesi, 59 sn, 14 sahne: kum saati çölü, kahve arabası, sisli göl sandalı, portre galerisi, kitapçı merdiveni, dans stüdyosu, çamaşırlı avlu, elma bahçesi,
+  metro peronu, postane, zirve patikası, planetaryum; punchline Kova; `scenes_love_clock.js`) · 059 "Jupiter Starts Walking 'Backward' Today" (Ayak 4; Jüpiter
+  Aslan 26.6°'de 13 Ara retro, ~13 Nis 2027 direkt — ephem; storybook × S10 mythfact × görsel gizem (gökte ilmek), royal, moonlight sesi, 52 sn, 12 sahne; `scenes_jupiter_backward.js`).
+  Not: K10 da S10 mythfact → S10 artık son 6'da; K7 (S14) sıradaki.
 
 ## 10. Bekleyenler
 - Google Cloud API anahtarı (TTS / YouTube Data API / Gemini) — gelmedi.

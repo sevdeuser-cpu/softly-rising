@@ -1,0 +1,141 @@
+{
+ "title": "How Fast Each Sign Falls in Love",
+ "scenes": "scenes_love_clock.js",
+ "palette": "dusk",
+ "look": {
+  "style": "frost",
+  "palette": "rising"
+ },
+ "hook": [
+  "ONE SIGN FALLS IN AN HOUR",
+  "another takes a whole year",
+  "WHICH ONE ARE YOU?"
+ ],
+ "keys": [
+  "an hour",
+  "whole year",
+  "coffee",
+  "dream",
+  "look at",
+  "laugh",
+  "mid-dance",
+  "no one tells you",
+  "hardest to leave",
+  "tea",
+  "apples",
+  "lets you in",
+  "list",
+  "forever",
+  "told no one",
+  "Comment"
+ ],
+ "format": "storybook",
+ "voice": "af_nicole:0.7,af_heart:0.3",
+ "speed": 1.1,
+ "ending": "loop",
+ "segments": [
+  {
+   "id": "hook",
+   "set": "hourglass",
+   "text": "One sign falls in love in an hour. Another takes a whole year. Which one are you?"
+  },
+  {
+   "id": "ari",
+   "set": "coffeecart",
+   "text": "Hour one. Aries falls before the coffee cools.",
+   "title": "HOUR 1",
+   "glyph": "♈",
+   "sub": "aries"
+  },
+  {
+   "id": "pis",
+   "set": "rowboat",
+   "text": "Night one. Pisces falls in a dream.",
+   "title": "NIGHT 1",
+   "glyph": "♓",
+   "sub": "pisces"
+  },
+  {
+   "id": "leo",
+   "set": "gallery",
+   "text": "Day three. Leo falls for the way you look at them.",
+   "title": "DAY 3",
+   "glyph": "♌",
+   "sub": "leo"
+  },
+  {
+   "id": "gem",
+   "set": "bookshop",
+   "text": "Week one. Gemini falls for one laugh.",
+   "title": "WEEK 1",
+   "glyph": "♊",
+   "sub": "gemini"
+  },
+  {
+   "id": "lib",
+   "set": "dancestudio",
+   "text": "Week two. Libra falls mid-dance, and pretends it didn't.",
+   "title": "WEEK 2",
+   "glyph": "♎",
+   "sub": "libra"
+  },
+  {
+   "id": "twist",
+   "set": "hourglass2",
+   "text": "But here's what no one tells you: the slowest to fall are the hardest to leave."
+  },
+  {
+   "id": "can",
+   "set": "courtyard",
+   "text": "Month two. Cancer falls when you remember their tea.",
+   "title": "MONTH 2",
+   "glyph": "♋",
+   "sub": "cancer"
+  },
+  {
+   "id": "tau",
+   "set": "orchard",
+   "text": "Month three. Taurus falls quietly, between the apples.",
+   "title": "MONTH 3",
+   "glyph": "♉",
+   "sub": "taurus"
+  },
+  {
+   "id": "sco",
+   "set": "platform",
+   "text": "Month six. Scorpio finally lets you in.",
+   "title": "MONTH 6",
+   "glyph": "♏",
+   "sub": "scorpio"
+  },
+  {
+   "id": "vir",
+   "set": "postoffice",
+   "text": "Month nine. Virgo checks the list. Every box says you.",
+   "title": "MONTH 9",
+   "glyph": "♍",
+   "sub": "virgo"
+  },
+  {
+   "id": "cap",
+   "set": "summit",
+   "text": "Day three sixty-five. Capricorn says it, and means it forever.",
+   "title": "DAY 365",
+   "glyph": "♑",
+   "sub": "capricorn"
+  },
+  {
+   "id": "aqu",
+   "set": "planetarium",
+   "text": "And Aquarius? Fell on day one. Told no one.",
+   "title": "DAY 1?",
+   "glyph": "♒",
+   "sub": "aquarius"
+  },
+  {
+   "id": "cta",
+   "set": "hourglass3",
+   "text": "Comment fast or slow, follow, and tell me: one hour, or a whole year?"
+  }
+ ]
+}

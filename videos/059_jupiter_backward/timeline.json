@@ -1,0 +1,631 @@
+{
+ "duration": 52.425,
+ "segments": [
+  {
+   "id": "hook",
+   "set": "wheatfield",
+   "text": "Look at this loop in the sky. Tonight, Jupiter starts drawing another one.",
+   "start": 0.12,
+   "end": 5.142,
+   "words": [
+    {
+     "w": "Look",
+     "t": 0.12
+    },
+    {
+     "w": "at",
+     "t": 0.441
+    },
+    {
+     "w": "this",
+     "t": 0.654
+    },
+    {
+     "w": "loop",
+     "t": 0.975
+    },
+    {
+     "w": "in",
+     "t": 1.295
+    },
+    {
+     "w": "the",
+     "t": 1.509
+    },
+    {
+     "w": "sky.",
+     "t": 1.776
+    },
+    {
+     "w": "Tonight,",
+     "t": 2.204
+    },
+    {
+     "w": "Jupiter",
+     "t": 2.845
+    },
+    {
+     "w": "starts",
+     "t": 3.325
+    },
+    {
+     "w": "drawing",
+     "t": 3.753
+    },
+    {
+     "w": "another",
+     "t": 4.234
+    },
+    {
+     "w": "one.",
+     "t": 4.715
+    }
+   ]
+  },
+  {
+   "id": "myth1",
+   "set": "library",
+   "text": "They say retrograde means a planet walks backward.",
+   "title": "MYTH",
+   "sub": "retrograde",
+   "start": 5.362,
+   "end": 8.837,
+   "words": [
+    {
+     "w": "They",
+     "t": 5.362
+    },
+    {
+     "w": "say",
+     "t": 5.704
+    },
+    {
+     "w": "retrograde",
+     "t": 5.989
+    },
+    {
+     "w": "means",
+     "t": 6.672
+    },
+    {
+     "w": "a",
+     "t": 7.071
+    },
+    {
+     "w": "planet",
+     "t": 7.242
+    },
+    {
+     "w": "walks",
+     "t": 7.698
+    },
+    {
+     "w": "backward.",
+     "t": 8.096
+    }
+   ]
+  },
+  {
+   "id": "fact1",
+   "set": "orbits",
+   "text": "It never does. Every planet keeps moving forward.",
+   "title": "FACT",
+   "sub": "retrograde",
+   "start": 9.057,
+   "end": 12.443,
+   "words": [
+    {
+     "w": "It",
+     "t": 9.057
+    },
+    {
+     "w": "never",
+     "t": 9.275
+    },
+    {
+     "w": "does.",
+     "t": 9.658
+    },
+    {
+     "w": "Every",
+     "t": 10.149
+    },
+    {
+     "w": "planet",
+     "t": 10.532
+    },
+    {
+     "w": "keeps",
+     "t": 10.969
+    },
+    {
+     "w": "moving",
+     "t": 11.351
+    },
+    {
+     "w": "forward.",
+     "t": 11.788
+    }
+   ]
+  },
+  {
+   "id": "trains",
+   "set": "railway",
+   "text": "Picture two trains. Yours is faster.",
+   "title": "WHY",
+   "sub": "two trains",
+   "start": 12.663,
+   "end": 15.477,
+   "words": [
+    {
+     "w": "Picture",
+     "t": 12.663
+    },
+    {
+     "w": "two",
+     "t": 13.202
+    },
+    {
+     "w": "trains.",
+     "t": 13.502
+    },
+    {
+     "w": "Yours",
+     "t": 14.16
+    },
+    {
+     "w": "is",
+     "t": 14.579
+    },
+    {
+     "w": "faster.",
+     "t": 14.819
+    }
+   ]
+  },
+  {
+   "id": "pass",
+   "set": "railway2",
+   "text": "As you pass, the slow one seems to slide backward.",
+   "start": 15.697,
+   "end": 19.094,
+   "words": [
+    {
+     "w": "As",
+     "t": 15.697
+    },
+    {
+     "w": "you",
+     "t": 15.906
+    },
+    {
+     "w": "pass,",
+     "t": 16.167
+    },
+    {
+     "w": "the",
+     "t": 16.638
+    },
+    {
+     "w": "slow",
+     "t": 16.899
+    },
+    {
+     "w": "one",
+     "t": 17.212
+    },
+    {
+     "w": "seems",
+     "t": 17.474
+    },
+    {
+     "w": "to",
+     "t": 17.84
+    },
+    {
+     "w": "slide",
+     "t": 18.049
+    },
+    {
+     "w": "backward.",
+     "t": 18.414
+    }
+   ]
+  },
+  {
+   "id": "earth",
+   "set": "orbits2",
+   "text": "That's retrograde. Earth is overtaking Jupiter.",
+   "start": 19.314,
+   "end": 22.968,
+   "words": [
+    {
+     "w": "That's",
+     "t": 19.314
+    },
+    {
+     "w": "retrograde.",
+     "t": 19.818
+    },
+    {
+     "w": "Earth",
+     "t": 20.763
+    },
+    {
+     "w": "is",
+     "t": 21.204
+    },
+    {
+     "w": "overtaking",
+     "t": 21.456
+    },
+    {
+     "w": "Jupiter.",
+     "t": 22.212
+    }
+   ]
+  },
+  {
+   "id": "twist",
+   "set": "jupiter",
+   "text": "But here's what no one tells you: it only looks backward when it's closest and brightest.",
+   "start": 23.188,
+   "end": 29.088,
+   "words": [
+    {
+     "w": "But",
+     "t": 23.188
+    },
+    {
+     "w": "here's",
+     "t": 23.463
+    },
+    {
+     "w": "what",
+     "t": 23.905
+    },
+    {
+     "w": "no",
+     "t": 24.235
+    },
+    {
+     "w": "one",
+     "t": 24.456
+    },
+    {
+     "w": "tells",
+     "t": 24.732
+    },
+    {
+     "w": "you:",
+     "t": 25.118
+    },
+    {
+     "w": "it",
+     "t": 25.393
+    },
+    {
+     "w": "only",
+     "t": 25.614
+    },
+    {
+     "w": "looks",
+     "t": 25.945
+    },
+    {
+     "w": "backward",
+     "t": 26.331
+    },
+    {
+     "w": "when",
+     "t": 26.882
+    },
+    {
+     "w": "it's",
+     "t": 27.213
+    },
+    {
+     "w": "closest",
+     "t": 27.544
+    },
+    {
+     "w": "and",
+     "t": 28.04
+    },
+    {
+     "w": "brightest.",
+     "t": 28.316
+    }
+   ]
+  },
+  {
+   "id": "myth2",
+   "set": "desk",
+   "text": "Another myth: retrograde ruins everything.",
+   "title": "MYTH",
+   "sub": "ruins everything",
+   "start": 29.308,
+   "end": 32.407,
+   "words": [
+    {
+     "w": "Another",
+     "t": 29.308
+    },
+    {
+     "w": "myth:",
+     "t": 29.877
+    },
+    {
+     "w": "retrograde",
+     "t": 30.256
+    },
+    {
+     "w": "ruins",
+     "t": 31.015
+    },
+    {
+     "w": "everything.",
+     "t": 31.458
+    }
+   ]
+  },
+  {
+   "id": "fact2",
+   "set": "recordshop",
+   "text": "Astrologers read it as a review. Going back, not breaking.",
+   "title": "FACT",
+   "sub": "a review",
+   "start": 32.627,
+   "end": 37.102,
+   "words": [
+    {
+     "w": "Astrologers",
+     "t": 32.627
+    },
+    {
+     "w": "read",
+     "t": 33.402
+    },
+    {
+     "w": "it",
+     "t": 33.76
+    },
+    {
+     "w": "as",
+     "t": 33.999
+    },
+    {
+     "w": "a",
+     "t": 34.238
+    },
+    {
+     "w": "review.",
+     "t": 34.417
+    },
+    {
+     "w": "Going",
+     "t": 35.073
+    },
+    {
+     "w": "back,",
+     "t": 35.491
+    },
+    {
+     "w": "not",
+     "t": 36.028
+    },
+    {
+     "w": "breaking.",
+     "t": 36.326
+    }
+   ]
+  },
+  {
+   "id": "date",
+   "set": "leosky",
+   "text": "Jupiter turns retrograde in Leo today, until mid-April.",
+   "title": "DEC 13",
+   "glyph": "\u2643",
+   "sub": "jupiter in leo",
+   "start": 37.322,
+   "end": 41.824,
+   "words": [
+    {
+     "w": "Jupiter",
+     "t": 37.322
+    },
+    {
+     "w": "turns",
+     "t": 37.927
+    },
+    {
+     "w": "retrograde",
+     "t": 38.397
+    },
+    {
+     "w": "in",
+     "t": 39.203
+    },
+    {
+     "w": "Leo",
+     "t": 39.472
+    },
+    {
+     "w": "today,",
+     "t": 39.808
+    },
+    {
+     "w": "until",
+     "t": 40.48
+    },
+    {
+     "w": "mid-April.",
+     "t": 40.95
+    }
+   ]
+  },
+  {
+   "id": "feel",
+   "set": "river",
+   "text": "So if an old dream comes back this winter, it's not a step back. It's a second look.",
+   "start": 42.044,
+   "end": 48.085,
+   "words": [
+    {
+     "w": "So",
+     "t": 42.044
+    },
+    {
+     "w": "if",
+     "t": 42.265
+    },
+    {
+     "w": "an",
+     "t": 42.487
+    },
+    {
+     "w": "old",
+     "t": 42.709
+    },
+    {
+     "w": "dream",
+     "t": 42.986
+    },
+    {
+     "w": "comes",
+     "t": 43.374
+    },
+    {
+     "w": "back",
+     "t": 43.762
+    },
+    {
+     "w": "this",
+     "t": 44.094
+    },
+    {
+     "w": "winter,",
+     "t": 44.427
+    },
+    {
+     "w": "it's",
+     "t": 45.037
+    },
+    {
+     "w": "not",
+     "t": 45.369
+    },
+    {
+     "w": "a",
+     "t": 45.646
+    },
+    {
+     "w": "step",
+     "t": 45.812
+    },
+    {
+     "w": "back.",
+     "t": 46.145
+    },
+    {
+     "w": "It's",
+     "t": 46.644
+    },
+    {
+     "w": "a",
+     "t": 46.976
+    },
+    {
+     "w": "second",
+     "t": 47.143
+    },
+    {
+     "w": "look.",
+     "t": 47.586
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "set": "wheatfield2",
+   "text": "Save this, follow for more, and look at that loop again.",
+   "start": 48.305,
+   "end": 51.855,
+   "words": [
+    {
+     "w": "Save",
+     "t": 48.305
+    },
+    {
+     "w": "this,",
+     "t": 48.593
+    },
+    {
+     "w": "follow",
+     "t": 49.025
+    },
+    {
+     "w": "for",
+     "t": 49.408
+    },
+    {
+     "w": "more,",
+     "t": 49.648
+    },
+    {
+     "w": "and",
+     "t": 50.08
+    },
+    {
+     "w": "look",
+     "t": 50.32
+    },
+    {
+     "w": "at",
+     "t": 50.608
+    },
+    {
+     "w": "that",
+     "t": 50.8
+    },
+    {
+     "w": "loop",
+     "t": 51.088
+    },
+    {
+     "w": "again.",
+     "t": 51.375
+    }
+   ]
+  }
+ ],
+ "hook": [
+  "WHAT DREW",
+  "this loop in the sky?",
+  "JUPITER STARTS ANOTHER TONIGHT"
+ ],
+ "keys": [
+  "loop",
+  "backward",
+  "never does",
+  "forward",
+  "faster",
+  "slide backward",
+  "overtaking",
+  "no one tells you",
+  "brightest",
+  "ruins everything",
+  "review",
+  "today",
+  "mid-April",
+  "second look",
+  "Save"
+ ],
+ "look": {
+  "style": "moonlight",
+  "palette": "rising"
+ },
+ "format": "storybook",
+ "ending": "loop",
+ "palette": "royal"
+}
