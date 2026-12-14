@@ -909,5 +909,38 @@
   "scenes_count": 12,
   "duration": 52,
   "note": "Jupiter stations retrograde in Leo 26.6 deg Dec 13 2026, direct ~Apr 13 2027 (ephem). Myth/fact: planets never move backward (Earth overtakes, two-trains analogy); retrograde = review. New places: night wheat field with drawn loop, library lectern, orbit diagram, valley railway, Jupiter close-up, messy desk, record shop, Leo constellation, river with paper boat"
+ },
+ {
+  "id": "060_typing_2am",
+  "pillar": 1,
+  "format": "storybook",
+  "structure": "S13 chatstory",
+  "opening": "POV",
+  "technique": "flat vector storybook",
+  "style": "cosmic",
+  "palette": "dusk",
+  "version": "v2",
+  "date": "2026-12-14",
+  "plan": "K7",
+  "scenes": "scenes_typing_2am.js",
+  "scenes_count": 11,
+  "duration": 59,
+  "note": "K7 who secretly misses you: one 2 AM draft typed and deleted sign by sign (S14 avoided: 050 already did letter-by-letter); twist 'the one who misses you most never types'; reveal Sagittarius, who left first. New places: houseboat cabin, night basketball court, pizza window, night bus, neon diner, parked car under streetlight, rainy window seat, night office, desert motel"
+ },
+ {
+  "id": "061_birth_card",
+  "pillar": 2,
+  "format": "storybook",
+  "structure": "S8 howto",
+  "opening": "shock number",
+  "technique": "flat vector storybook",
+  "style": "healing",
+  "palette": "royal",
+  "version": "v2",
+  "date": "2026-12-14",
+  "scenes": "scenes_birth_card.js",
+  "scenes_count": 12,
+  "duration": 60,
+  "note": "Tarot birth card: add every digit of the full birth date, reduce to <=22 (22 = Fool); example 14.3.1995 -> 32 -> 5 Hierophant; twist 19+ = two cards. New places: dawn balloon meadow, beach sand writing, forest stream stepping stones, fireworks over river town, kite hill, hilltop temple, stone well, lavender clothesline, chapel windows, desert card constellations, canoe at sunrise"
  }
 ]

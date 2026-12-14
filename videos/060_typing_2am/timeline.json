@@ -1,0 +1,716 @@
+{
+ "duration": 58.897,
+ "segments": [
+  {
+   "id": "hook",
+   "set": "houseboat",
+   "text": "POV: it's two a.m. Someone starts typing to you, and stops. Here's who it was.",
+   "start": 0.12,
+   "end": 6.251,
+   "words": [
+    {
+     "w": "POV:",
+     "t": 0.12
+    },
+    {
+     "w": "it's",
+     "t": 0.427
+    },
+    {
+     "w": "two",
+     "t": 0.794
+    },
+    {
+     "w": "a.m.",
+     "t": 1.101
+    },
+    {
+     "w": "Someone",
+     "t": 1.53
+    },
+    {
+     "w": "starts",
+     "t": 2.082
+    },
+    {
+     "w": "typing",
+     "t": 2.573
+    },
+    {
+     "w": "to",
+     "t": 3.063
+    },
+    {
+     "w": "you,",
+     "t": 3.308
+    },
+    {
+     "w": "and",
+     "t": 3.799
+    },
+    {
+     "w": "stops.",
+     "t": 4.105
+    },
+    {
+     "w": "Here's",
+     "t": 4.718
+    },
+    {
+     "w": "who",
+     "t": 5.209
+    },
+    {
+     "w": "it",
+     "t": 5.516
+    },
+    {
+     "w": "was.",
+     "t": 5.761
+    }
+   ]
+  },
+  {
+   "id": "ari",
+   "set": "court",
+   "text": "Aries types hey, deletes it, and goes for a midnight run instead.",
+   "title": "ARIES",
+   "glyph": "\u2648",
+   "sub": "deleted: hey",
+   "start": 6.471,
+   "end": 11.199,
+   "words": [
+    {
+     "w": "Aries",
+     "t": 6.471
+    },
+    {
+     "w": "types",
+     "t": 6.865
+    },
+    {
+     "w": "hey,",
+     "t": 7.259
+    },
+    {
+     "w": "deletes",
+     "t": 7.709
+    },
+    {
+     "w": "it,",
+     "t": 8.216
+    },
+    {
+     "w": "and",
+     "t": 8.61
+    },
+    {
+     "w": "goes",
+     "t": 8.891
+    },
+    {
+     "w": "for",
+     "t": 9.229
+    },
+    {
+     "w": "a",
+     "t": 9.51
+    },
+    {
+     "w": "midnight",
+     "t": 9.679
+    },
+    {
+     "w": "run",
+     "t": 10.242
+    },
+    {
+     "w": "instead.",
+     "t": 10.523
+    }
+   ]
+  },
+  {
+   "id": "tau",
+   "set": "pizza",
+   "text": "Taurus types, do you still have my hoodie. Deletes. Keeps wearing yours.",
+   "title": "TAURUS",
+   "glyph": "\u2649",
+   "sub": "deleted: my hoodie",
+   "start": 11.419,
+   "end": 16.53,
+   "words": [
+    {
+     "w": "Taurus",
+     "t": 11.419
+    },
+    {
+     "w": "types,",
+     "t": 11.858
+    },
+    {
+     "w": "do",
+     "t": 12.408
+    },
+    {
+     "w": "you",
+     "t": 12.628
+    },
+    {
+     "w": "still",
+     "t": 12.902
+    },
+    {
+     "w": "have",
+     "t": 13.287
+    },
+    {
+     "w": "my",
+     "t": 13.617
+    },
+    {
+     "w": "hoodie.",
+     "t": 13.837
+    },
+    {
+     "w": "Deletes.",
+     "t": 14.441
+    },
+    {
+     "w": "Keeps",
+     "t": 15.101
+    },
+    {
+     "w": "wearing",
+     "t": 15.485
+    },
+    {
+     "w": "yours.",
+     "t": 15.98
+    }
+   ]
+  },
+  {
+   "id": "gem",
+   "set": "nightbus",
+   "text": "Gemini writes a whole paragraph, then sends a meme to someone else.",
+   "title": "GEMINI",
+   "glyph": "\u264a",
+   "sub": "deleted: a paragraph",
+   "start": 16.75,
+   "end": 21.366,
+   "words": [
+    {
+     "w": "Gemini",
+     "t": 16.75
+    },
+    {
+     "w": "writes",
+     "t": 17.189
+    },
+    {
+     "w": "a",
+     "t": 17.629
+    },
+    {
+     "w": "whole",
+     "t": 17.794
+    },
+    {
+     "w": "paragraph,",
+     "t": 18.179
+    },
+    {
+     "w": "then",
+     "t": 18.948
+    },
+    {
+     "w": "sends",
+     "t": 19.278
+    },
+    {
+     "w": "a",
+     "t": 19.663
+    },
+    {
+     "w": "meme",
+     "t": 19.827
+    },
+    {
+     "w": "to",
+     "t": 20.157
+    },
+    {
+     "w": "someone",
+     "t": 20.377
+    },
+    {
+     "w": "else.",
+     "t": 20.872
+    }
+   ]
+  },
+  {
+   "id": "leo",
+   "set": "diner",
+   "text": "Leo types, I'm doing great by the way. Deletes it. Not doing great.",
+   "title": "LEO",
+   "glyph": "\u264c",
+   "sub": "deleted: doing great",
+   "start": 21.586,
+   "end": 26.775,
+   "words": [
+    {
+     "w": "Leo",
+     "t": 21.586
+    },
+    {
+     "w": "types,",
+     "t": 21.878
+    },
+    {
+     "w": "I'm",
+     "t": 22.461
+    },
+    {
+     "w": "doing",
+     "t": 22.752
+    },
+    {
+     "w": "great",
+     "t": 23.161
+    },
+    {
+     "w": "by",
+     "t": 23.569
+    },
+    {
+     "w": "the",
+     "t": 23.802
+    },
+    {
+     "w": "way.",
+     "t": 24.093
+    },
+    {
+     "w": "Deletes",
+     "t": 24.56
+    },
+    {
+     "w": "it.",
+     "t": 25.084
+    },
+    {
+     "w": "Not",
+     "t": 25.493
+    },
+    {
+     "w": "doing",
+     "t": 25.784
+    },
+    {
+     "w": "great.",
+     "t": 26.192
+    }
+   ]
+  },
+  {
+   "id": "sco",
+   "set": "parkedcar",
+   "text": "Scorpio never types. Scorpio already watched your story. Twice.",
+   "title": "SCORPIO",
+   "glyph": "\u264f",
+   "sub": "seen",
+   "start": 26.995,
+   "end": 32.005,
+   "words": [
+    {
+     "w": "Scorpio",
+     "t": 26.995
+    },
+    {
+     "w": "never",
+     "t": 27.566
+    },
+    {
+     "w": "types.",
+     "t": 28.01
+    },
+    {
+     "w": "Scorpio",
+     "t": 28.644
+    },
+    {
+     "w": "already",
+     "t": 29.215
+    },
+    {
+     "w": "watched",
+     "t": 29.786
+    },
+    {
+     "w": "your",
+     "t": 30.356
+    },
+    {
+     "w": "story.",
+     "t": 30.737
+    },
+    {
+     "w": "Twice.",
+     "t": 31.371
+    }
+   ]
+  },
+  {
+   "id": "twist",
+   "set": "houseboat2",
+   "text": "But here's what no one tells you: the one who misses you most never types at all.",
+   "start": 32.225,
+   "end": 37.303,
+   "words": [
+    {
+     "w": "But",
+     "t": 32.225
+    },
+    {
+     "w": "here's",
+     "t": 32.479
+    },
+    {
+     "w": "what",
+     "t": 32.885
+    },
+    {
+     "w": "no",
+     "t": 33.19
+    },
+    {
+     "w": "one",
+     "t": 33.393
+    },
+    {
+     "w": "tells",
+     "t": 33.647
+    },
+    {
+     "w": "you:",
+     "t": 34.003
+    },
+    {
+     "w": "the",
+     "t": 34.256
+    },
+    {
+     "w": "one",
+     "t": 34.51
+    },
+    {
+     "w": "who",
+     "t": 34.764
+    },
+    {
+     "w": "misses",
+     "t": 35.018
+    },
+    {
+     "w": "you",
+     "t": 35.424
+    },
+    {
+     "w": "most",
+     "t": 35.678
+    },
+    {
+     "w": "never",
+     "t": 35.983
+    },
+    {
+     "w": "types",
+     "t": 36.338
+    },
+    {
+     "w": "at",
+     "t": 36.694
+    },
+    {
+     "w": "all.",
+     "t": 36.897
+    }
+   ]
+  },
+  {
+   "id": "can",
+   "set": "rainseat",
+   "text": "Cancer just scrolls up, and rereads your old messages until the sun comes up.",
+   "title": "CANCER",
+   "glyph": "\u264b",
+   "sub": "reading",
+   "start": 37.523,
+   "end": 43.233,
+   "words": [
+    {
+     "w": "Cancer",
+     "t": 37.523
+    },
+    {
+     "w": "just",
+     "t": 37.999
+    },
+    {
+     "w": "scrolls",
+     "t": 38.356
+    },
+    {
+     "w": "up,",
+     "t": 38.891
+    },
+    {
+     "w": "and",
+     "t": 39.307
+    },
+    {
+     "w": "rereads",
+     "t": 39.605
+    },
+    {
+     "w": "your",
+     "t": 40.14
+    },
+    {
+     "w": "old",
+     "t": 40.497
+    },
+    {
+     "w": "messages",
+     "t": 40.794
+    },
+    {
+     "w": "until",
+     "t": 41.389
+    },
+    {
+     "w": "the",
+     "t": 41.806
+    },
+    {
+     "w": "sun",
+     "t": 42.103
+    },
+    {
+     "w": "comes",
+     "t": 42.4
+    },
+    {
+     "w": "up.",
+     "t": 42.817
+    }
+   ]
+  },
+  {
+   "id": "cap",
+   "set": "office",
+   "text": "Capricorn saves a draft called someday.",
+   "title": "CAPRICORN",
+   "glyph": "\u2651",
+   "sub": "draft: someday",
+   "start": 43.453,
+   "end": 45.93,
+   "words": [
+    {
+     "w": "Capricorn",
+     "t": 43.453
+    },
+    {
+     "w": "saves",
+     "t": 44.021
+    },
+    {
+     "w": "a",
+     "t": 44.382
+    },
+    {
+     "w": "draft",
+     "t": 44.537
+    },
+    {
+     "w": "called",
+     "t": 44.898
+    },
+    {
+     "w": "someday.",
+     "t": 45.311
+    }
+   ]
+  },
+  {
+   "id": "sag",
+   "set": "motel",
+   "text": "And the one who left first? Sagittarius. A thousand miles away, your song still on repeat.",
+   "title": "SAGITTARIUS",
+   "glyph": "\u2650",
+   "sub": "on repeat",
+   "start": 46.15,
+   "end": 53.076,
+   "words": [
+    {
+     "w": "And",
+     "t": 46.15
+    },
+    {
+     "w": "the",
+     "t": 46.451
+    },
+    {
+     "w": "one",
+     "t": 46.752
+    },
+    {
+     "w": "who",
+     "t": 47.053
+    },
+    {
+     "w": "left",
+     "t": 47.355
+    },
+    {
+     "w": "first?",
+     "t": 47.716
+    },
+    {
+     "w": "Sagittarius.",
+     "t": 48.318
+    },
+    {
+     "w": "A",
+     "t": 49.282
+    },
+    {
+     "w": "thousand",
+     "t": 49.463
+    },
+    {
+     "w": "miles",
+     "t": 50.065
+    },
+    {
+     "w": "away,",
+     "t": 50.487
+    },
+    {
+     "w": "your",
+     "t": 51.029
+    },
+    {
+     "w": "song",
+     "t": 51.39
+    },
+    {
+     "w": "still",
+     "t": 51.751
+    },
+    {
+     "w": "on",
+     "t": 52.173
+    },
+    {
+     "w": "repeat.",
+     "t": 52.414
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "set": "houseboat3",
+   "text": "Tag the one who left first, follow for more, and watch who's typing tonight.",
+   "start": 53.296,
+   "end": 58.327,
+   "words": [
+    {
+     "w": "Tag",
+     "t": 53.296
+    },
+    {
+     "w": "the",
+     "t": 53.556
+    },
+    {
+     "w": "one",
+     "t": 53.815
+    },
+    {
+     "w": "who",
+     "t": 54.074
+    },
+    {
+     "w": "left",
+     "t": 54.334
+    },
+    {
+     "w": "first,",
+     "t": 54.645
+    },
+    {
+     "w": "follow",
+     "t": 55.164
+    },
+    {
+     "w": "for",
+     "t": 55.578
+    },
+    {
+     "w": "more,",
+     "t": 55.838
+    },
+    {
+     "w": "and",
+     "t": 56.304
+    },
+    {
+     "w": "watch",
+     "t": 56.564
+    },
+    {
+     "w": "who's",
+     "t": 56.927
+    },
+    {
+     "w": "typing",
+     "t": 57.29
+    },
+    {
+     "w": "tonight.",
+     "t": 57.705
+    }
+   ]
+  }
+ ],
+ "hook": [
+  "POV: 2:00 AM",
+  "someone is typing to you\u2026 then stops",
+  "HERE'S WHO"
+ ],
+ "keys": [
+  "typing",
+  "stops",
+  "hey",
+  "midnight run",
+  "hoodie",
+  "paragraph",
+  "doing great",
+  "no one tells you",
+  "never types",
+  "old messages",
+  "someday",
+  "left first",
+  "song",
+  "Tag"
+ ],
+ "look": {
+  "style": "cosmic",
+  "palette": "rising"
+ },
+ "format": "storybook",
+ "ending": "loop",
+ "palette": "dusk"
+}

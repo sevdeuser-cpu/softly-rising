@@ -259,7 +259,7 @@ yerine bu model geçerlidir; §4b'nin SES profilleri ve yumuşak geçişleri kul
   | ~~K4~~ | ~~Aşkı en zor gösteren ama en derin seven burçlar~~ (054, Başak) | 1 | S9 letter | Tek mektup: "To the sign that loves the hardest and says it the least…" — burç adı en son açılır |
   | ~~K5~~ | ~~Kıskanınca her burç ne yapar~~ (056) | 1 | S4 pov | POV skeç: sevgilin biriyle gülüyor; 4 burcun tepkisi hızlı kesmelerle, punchline en son |
   | ~~K6~~ | ~~En hızlı vs en yavaş âşık olan burç~~ (058, S11 son 6'da olduğu için S12 timeline ile) | 1 | S11 duel | İki burç kapışır, 3 tur, kazananı izleyici yorumlar |
-  | K7 | Seni gizlice özleyen burç | 1 | S14 secret | Harf harf açılan burç adı, son karede tamamlanır |
+  | ~~K7~~ | ~~Seni gizlice özleyen burç~~ (060, S14 050'ye çok benzeyeceği için S13 chatstory ile) | 1 | S14 secret | Harf harf açılan burç adı, son karede tamamlanır |
   | K8 | Her burcun aşktaki red flag'i | 1 | S7 stop | 12 kısa red flag hızla akar, "kendi burcunda durdur" (S7 için storybook'ta hızlı akış sahnesi yazılır) |
   | K9 | Eski sevgilin geri döner mi? (evet/hayır tarot) | 2 | S6 quiz / S3 pick | "İlk gördüğün sembol" ya da 3 kart; cevap sonda |
   | K10 | Asla affetmeyen burçlar | 1 | S10 mythfact | "Scorpios never forgive" mit → gerçek; sonda asıl affetmeyen burç |
@@ -269,7 +269,7 @@ yerine bu model geçerlidir; §4b'nin SES profilleri ve yumuşak geçişleri kul
   what each sign is secretly afraid of losing · what each sign texts after a fight · ~~how each sign replies to "we need to talk"~~ (042, Akrep vs İkizler düello; başka ikililerle seri olabilir)
   (S1 liste yerine POV/düello/mektup/durdur-oku planlarıyla anlat).
 - Ayak 2: ~~master numbers 11/22/33~~ (040, 032'nin sözü tutuldu) · ~~born at night vs morning~~ (057, S11 düello) · ~~birth-year last digit & Chinese element~~ (049) ·
-  the tarot card your birth number points to.
+  ~~the tarot card your birth number points to~~ (061).
 - Ayak 3 (ephem ile doğrula): ~~Cold Moon 24 Ara~~ (047) · ~~new moon intentions~~ (048) ·
   2027 tutulmaları (6 Şub halkalı, 2 Ağu tam) · Mercury retro (yalnız yaklaşırsa).
 - Ayak 4: ~~Ophiuchus~~ (044; precession ayrı video olabilir) · ~~Orion & the scorpion~~ (038) · ~~Castor & Pollux~~ (053, Geminidler) · zodiac symbols' origins · ~~why planets look backward~~ (059, Jüpiter retrosu; Merkür retrosu ~10 Şub 2027'de ayrı video olabilir).
@@ -366,6 +366,11 @@ yerine bu model geçerlidir; §4b'nin SES profilleri ve yumuşak geçişleri kul
   metro peronu, postane, zirve patikası, planetaryum; punchline Kova; `scenes_love_clock.js`) · 059 "Jupiter Starts Walking 'Backward' Today" (Ayak 4; Jüpiter
   Aslan 26.6°'de 13 Ara retro, ~13 Nis 2027 direkt — ephem; storybook × S10 mythfact × görsel gizem (gökte ilmek), royal, moonlight sesi, 52 sn, 12 sahne; `scenes_jupiter_backward.js`).
   Not: K10 da S10 mythfact → S10 artık son 6'da; K7 (S14) sıradaki.
+- **14 Ara (bulut, günlük görev):** 060 "POV: Someone Was Typing to You at 2 AM… Then Stopped" (K7; storybook × S13 chatstory × POV, dusk, cosmic sesi, 59 sn,
+  11 sahne: tekne evi kamarası, gece basket sahası, pizza penceresi, gece otobüsü, neon diner, sokak lambası altında araba, yağmurlu pencere köşesi, gece ofisi,
+  çöl moteli; ters köşe "en çok özleyen hiç yazmaz", sonda ilk giden Yay; `scenes_typing_2am.js`) · 061 "22 Tarot Cards — One Was Dealt to You the Day You Were Born"
+  (Ayak 2; doğum kartı: tüm rakamlar toplanır, 22'ye indirgenir; storybook × S8 howto × şok sayı, royal, healing sesi, 60 sn, 12 sahne; `scenes_birth_card.js`).
+  Not: açık renkli gökyüzlerinde başlık etiketi okunmuyordu → sahneye üstte koyu mor `topShade()` bandı eklendi (yeni açık sahnelerde de kullan).
 
 ## 10. Bekleyenler
 - Google Cloud API anahtarı (TTS / YouTube Data API / Gemini) — gelmedi.

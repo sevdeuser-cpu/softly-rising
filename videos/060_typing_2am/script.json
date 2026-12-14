@@ -1,0 +1,115 @@
+{
+ "title": "Someone Was Typing at 2 AM",
+ "scenes": "scenes_typing_2am.js",
+ "palette": "dusk",
+ "look": {
+  "style": "cosmic",
+  "palette": "rising"
+ },
+ "hook": [
+  "POV: 2:00 AM",
+  "someone is typing to you… then stops",
+  "HERE'S WHO"
+ ],
+ "keys": [
+  "typing",
+  "stops",
+  "hey",
+  "midnight run",
+  "hoodie",
+  "paragraph",
+  "doing great",
+  "no one tells you",
+  "never types",
+  "old messages",
+  "someday",
+  "left first",
+  "song",
+  "Tag"
+ ],
+ "format": "storybook",
+ "voice": "af_nicole:0.7,af_heart:0.3",
+ "speed": 1.1,
+ "ending": "loop",
+ "segments": [
+  {
+   "id": "hook",
+   "set": "houseboat",
+   "text": "POV: it's two a.m. Someone starts typing to you, and stops. Here's who it was."
+  },
+  {
+   "id": "ari",
+   "set": "court",
+   "text": "Aries types hey, deletes it, and goes for a midnight run instead.",
+   "title": "ARIES",
+   "glyph": "♈",
+   "sub": "deleted: hey"
+  },
+  {
+   "id": "tau",
+   "set": "pizza",
+   "text": "Taurus types, do you still have my hoodie. Deletes. Keeps wearing yours.",
+   "title": "TAURUS",
+   "glyph": "♉",
+   "sub": "deleted: my hoodie"
+  },
+  {
+   "id": "gem",
+   "set": "nightbus",
+   "text": "Gemini writes a whole paragraph, then sends a meme to someone else.",
+   "title": "GEMINI",
+   "glyph": "♊",
+   "sub": "deleted: a paragraph"
+  },
+  {
+   "id": "leo",
+   "set": "diner",
+   "text": "Leo types, I'm doing great by the way. Deletes it. Not doing great.",
+   "title": "LEO",
+   "glyph": "♌",
+   "sub": "deleted: doing great"
+  },
+  {
+   "id": "sco",
+   "set": "parkedcar",
+   "text": "Scorpio never types. Scorpio already watched your story. Twice.",
+   "title": "SCORPIO",
+   "glyph": "♏",
+   "sub": "seen"
+  },
+  {
+   "id": "twist",
+   "set": "houseboat2",
+   "text": "But here's what no one tells you: the one who misses you most never types at all."
+  },
+  {
+   "id": "can",
+   "set": "rainseat",
+   "text": "Cancer just scrolls up, and rereads your old messages until the sun comes up.",
+   "title": "CANCER",
+   "glyph": "♋",
+   "sub": "reading"
+  },
+  {
+   "id": "cap",
+   "set": "office",
+   "text": "Capricorn saves a draft called someday.",
+   "title": "CAPRICORN",
+   "glyph": "♑",
+   "sub": "draft: someday"
+  },
+  {
+   "id": "sag",
+   "set": "motel",
+   "text": "And the one who left first? Sagittarius. A thousand miles away, your song still on repeat.",
+   "title": "SAGITTARIUS",
+   "glyph": "♐",
+   "sub": "on repeat"
+  },
+  {
+   "id": "cta",
+   "set": "houseboat3",
+   "text": "Tag the one who left first, follow for more, and watch who's typing tonight."
+  }
+ ]
+}

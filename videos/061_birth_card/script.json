@@ -1,0 +1,113 @@
+{
+ "title": "The Tarot Card Your Birthday Points To",
+ "scenes": "scenes_birth_card.js",
+ "palette": "royal",
+ "look": {
+  "style": "healing",
+  "palette": "rising"
+ },
+ "hook": [
+  "22 CARDS",
+  "one was dealt to you",
+  "THE DAY YOU WERE BORN"
+ ],
+ "keys": [
+  "twenty-two",
+  "dealt",
+  "birthday",
+  "every single digit",
+  "thirty-two",
+  "add again",
+  "five",
+  "no one tells you",
+  "two cards",
+  "Magician",
+  "Strength",
+  "Devil",
+  "Fool",
+  "lesson",
+  "Comment"
+ ],
+ "format": "storybook",
+ "voice": "af_nicole:0.7,af_heart:0.3",
+ "speed": 1.1,
+ "ending": "loop",
+ "segments": [
+  {
+   "id": "hook",
+   "set": "balloons",
+   "text": "There are twenty-two cards, and one of them was dealt to you the day you were born."
+  },
+  {
+   "id": "s1",
+   "set": "sand",
+   "text": "Write your full birthday. Day, month, year.",
+   "title": "STEP 1",
+   "sub": "your birthday"
+  },
+  {
+   "id": "s2",
+   "set": "stones",
+   "text": "Now add every single digit. One, four, three, one, nine, nine, five.",
+   "title": "STEP 2",
+   "sub": "add every digit"
+  },
+  {
+   "id": "s3",
+   "set": "fireworks",
+   "text": "That's thirty-two.",
+   "title": "= 32",
+   "sub": "too big"
+  },
+  {
+   "id": "s4",
+   "set": "kites",
+   "text": "Over twenty-two? Add again. Three plus two. Five.",
+   "title": "STEP 3",
+   "sub": "3 + 2"
+  },
+  {
+   "id": "s5",
+   "set": "temple",
+   "text": "Five is the Hierophant, the one people come to for answers.",
+   "title": "V",
+   "sub": "the hierophant"
+  },
+  {
+   "id": "twist",
+   "set": "well",
+   "text": "But here's what no one tells you: if you got nineteen or more, add once more. You carry two cards, not one."
+  },
+  {
+   "id": "c1",
+   "set": "lavender",
+   "text": "One to seven. Magician, Priestess, Empress, Emperor, Hierophant, Lovers, Chariot.",
+   "title": "1 – 7",
+   "sub": "find your number"
+  },
+  {
+   "id": "c2",
+   "set": "chapel",
+   "text": "Eight to fourteen. Strength, Hermit, Wheel, Justice, Hanged Man, Death, Temperance.",
+   "title": "8 – 14",
+   "sub": "find your number"
+  },
+  {
+   "id": "c3",
+   "set": "desert",
+   "text": "Fifteen to twenty-two. Devil, Tower, Star, Moon, Sun, Judgement, World, and the Fool.",
+   "title": "15 – 22",
+   "sub": "find your number"
+  },
+  {
+   "id": "feel",
+   "set": "canoe",
+   "text": "Your card isn't a prediction. It's the lesson you came here to learn."
+  },
+  {
+   "id": "cta",
+   "set": "balloons2",
+   "text": "Comment your card, follow for more, and remember: twenty-two cards."
+  }
+ ]
+}

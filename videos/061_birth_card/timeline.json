@@ -1,0 +1,702 @@
+{
+ "duration": 60.482,
+ "segments": [
+  {
+   "id": "hook",
+   "set": "balloons",
+   "text": "There are twenty-two cards, and one of them was dealt to you the day you were born.",
+   "start": 0.12,
+   "end": 5.184,
+   "words": [
+    {
+     "w": "There",
+     "t": 0.12
+    },
+    {
+     "w": "are",
+     "t": 0.461
+    },
+    {
+     "w": "twenty-two",
+     "t": 0.704
+    },
+    {
+     "w": "cards,",
+     "t": 1.24
+    },
+    {
+     "w": "and",
+     "t": 1.727
+    },
+    {
+     "w": "one",
+     "t": 1.97
+    },
+    {
+     "w": "of",
+     "t": 2.214
+    },
+    {
+     "w": "them",
+     "t": 2.408
+    },
+    {
+     "w": "was",
+     "t": 2.7
+    },
+    {
+     "w": "dealt",
+     "t": 2.944
+    },
+    {
+     "w": "to",
+     "t": 3.285
+    },
+    {
+     "w": "you",
+     "t": 3.479
+    },
+    {
+     "w": "the",
+     "t": 3.723
+    },
+    {
+     "w": "day",
+     "t": 3.966
+    },
+    {
+     "w": "you",
+     "t": 4.21
+    },
+    {
+     "w": "were",
+     "t": 4.453
+    },
+    {
+     "w": "born.",
+     "t": 4.745
+    }
+   ]
+  },
+  {
+   "id": "s1",
+   "set": "sand",
+   "text": "Write your full birthday. Day, month, year.",
+   "title": "STEP 1",
+   "sub": "your birthday",
+   "start": 5.404,
+   "end": 8.208,
+   "words": [
+    {
+     "w": "Write",
+     "t": 5.404
+    },
+    {
+     "w": "your",
+     "t": 5.736
+    },
+    {
+     "w": "full",
+     "t": 6.022
+    },
+    {
+     "w": "birthday.",
+     "t": 6.307
+    },
+    {
+     "w": "Day,",
+     "t": 6.925
+    },
+    {
+     "w": "month,",
+     "t": 7.305
+    },
+    {
+     "w": "year.",
+     "t": 7.781
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "set": "stones",
+   "text": "Now add every single digit. One, four, three, one, nine, nine, five.",
+   "title": "STEP 2",
+   "sub": "add every digit",
+   "start": 8.428,
+   "end": 13.742,
+   "words": [
+    {
+     "w": "Now",
+     "t": 8.428
+    },
+    {
+     "w": "add",
+     "t": 8.702
+    },
+    {
+     "w": "every",
+     "t": 8.976
+    },
+    {
+     "w": "single",
+     "t": 9.36
+    },
+    {
+     "w": "digit.",
+     "t": 9.798
+    },
+    {
+     "w": "One,",
+     "t": 10.346
+    },
+    {
+     "w": "four,",
+     "t": 10.784
+    },
+    {
+     "w": "three,",
+     "t": 11.277
+    },
+    {
+     "w": "one,",
+     "t": 11.825
+    },
+    {
+     "w": "nine,",
+     "t": 12.263
+    },
+    {
+     "w": "nine,",
+     "t": 12.756
+    },
+    {
+     "w": "five.",
+     "t": 13.249
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "set": "fireworks",
+   "text": "That's thirty-two.",
+   "title": "= 32",
+   "sub": "too big",
+   "start": 13.962,
+   "end": 14.991,
+   "words": [
+    {
+     "w": "That's",
+     "t": 13.962
+    },
+    {
+     "w": "thirty-two.",
+     "t": 14.336
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "set": "kites",
+   "text": "Over twenty-two? Add again. Three plus two. Five.",
+   "title": "STEP 3",
+   "sub": "3 + 2",
+   "start": 15.211,
+   "end": 18.6,
+   "words": [
+    {
+     "w": "Over",
+     "t": 15.211
+    },
+    {
+     "w": "twenty-two?",
+     "t": 15.524
+    },
+    {
+     "w": "Add",
+     "t": 16.254
+    },
+    {
+     "w": "again.",
+     "t": 16.514
+    },
+    {
+     "w": "Three",
+     "t": 17.036
+    },
+    {
+     "w": "plus",
+     "t": 17.401
+    },
+    {
+     "w": "two.",
+     "t": 17.714
+    },
+    {
+     "w": "Five.",
+     "t": 18.131
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "set": "temple",
+   "text": "Five is the Hierophant, the one people come to for answers.",
+   "title": "V",
+   "sub": "the hierophant",
+   "start": 18.82,
+   "end": 23.275,
+   "words": [
+    {
+     "w": "Five",
+     "t": 18.82
+    },
+    {
+     "w": "is",
+     "t": 19.177
+    },
+    {
+     "w": "the",
+     "t": 19.414
+    },
+    {
+     "w": "Hierophant,",
+     "t": 19.711
+    },
+    {
+     "w": "the",
+     "t": 20.602
+    },
+    {
+     "w": "one",
+     "t": 20.899
+    },
+    {
+     "w": "people",
+     "t": 21.196
+    },
+    {
+     "w": "come",
+     "t": 21.671
+    },
+    {
+     "w": "to",
+     "t": 22.028
+    },
+    {
+     "w": "for",
+     "t": 22.265
+    },
+    {
+     "w": "answers.",
+     "t": 22.562
+    }
+   ]
+  },
+  {
+   "id": "twist",
+   "set": "well",
+   "text": "But here's what no one tells you: if you got nineteen or more, add once more. You carry two cards, not one.",
+   "start": 23.495,
+   "end": 31.441,
+   "words": [
+    {
+     "w": "But",
+     "t": 23.495
+    },
+    {
+     "w": "here's",
+     "t": 23.785
+    },
+    {
+     "w": "what",
+     "t": 24.249
+    },
+    {
+     "w": "no",
+     "t": 24.597
+    },
+    {
+     "w": "one",
+     "t": 24.829
+    },
+    {
+     "w": "tells",
+     "t": 25.119
+    },
+    {
+     "w": "you:",
+     "t": 25.525
+    },
+    {
+     "w": "if",
+     "t": 25.815
+    },
+    {
+     "w": "you",
+     "t": 26.047
+    },
+    {
+     "w": "got",
+     "t": 26.337
+    },
+    {
+     "w": "nineteen",
+     "t": 26.627
+    },
+    {
+     "w": "or",
+     "t": 27.207
+    },
+    {
+     "w": "more,",
+     "t": 27.439
+    },
+    {
+     "w": "add",
+     "t": 27.961
+    },
+    {
+     "w": "once",
+     "t": 28.251
+    },
+    {
+     "w": "more.",
+     "t": 28.599
+    },
+    {
+     "w": "You",
+     "t": 29.121
+    },
+    {
+     "w": "carry",
+     "t": 29.411
+    },
+    {
+     "w": "two",
+     "t": 29.817
+    },
+    {
+     "w": "cards,",
+     "t": 30.107
+    },
+    {
+     "w": "not",
+     "t": 30.687
+    },
+    {
+     "w": "one.",
+     "t": 30.977
+    }
+   ]
+  },
+  {
+   "id": "c1",
+   "set": "lavender",
+   "text": "One to seven. Magician, Priestess, Empress, Emperor, Hierophant, Lovers, Chariot.",
+   "title": "1 \u2013 7",
+   "sub": "find your number",
+   "start": 31.661,
+   "end": 37.832,
+   "words": [
+    {
+     "w": "One",
+     "t": 31.661
+    },
+    {
+     "w": "to",
+     "t": 31.947
+    },
+    {
+     "w": "seven.",
+     "t": 32.175
+    },
+    {
+     "w": "Magician,",
+     "t": 32.747
+    },
+    {
+     "w": "Priestess,",
+     "t": 33.489
+    },
+    {
+     "w": "Empress,",
+     "t": 34.289
+    },
+    {
+     "w": "Emperor,",
+     "t": 34.975
+    },
+    {
+     "w": "Hierophant,",
+     "t": 35.661
+    },
+    {
+     "w": "Lovers,",
+     "t": 36.518
+    },
+    {
+     "w": "Chariot.",
+     "t": 37.146
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "set": "chapel",
+   "text": "Eight to fourteen. Strength, Hermit, Wheel, Justice, Hanged Man, Death, Temperance.",
+   "title": "8 \u2013 14",
+   "sub": "find your number",
+   "start": 38.052,
+   "end": 43.713,
+   "words": [
+    {
+     "w": "Eight",
+     "t": 38.052
+    },
+    {
+     "w": "to",
+     "t": 38.409
+    },
+    {
+     "w": "fourteen.",
+     "t": 38.613
+    },
+    {
+     "w": "Strength,",
+     "t": 39.276
+    },
+    {
+     "w": "Hermit,",
+     "t": 39.939
+    },
+    {
+     "w": "Wheel,",
+     "t": 40.5
+    },
+    {
+     "w": "Justice,",
+     "t": 41.01
+    },
+    {
+     "w": "Hanged",
+     "t": 41.622
+    },
+    {
+     "w": "Man,",
+     "t": 42.03
+    },
+    {
+     "w": "Death,",
+     "t": 42.438
+    },
+    {
+     "w": "Temperance.",
+     "t": 42.948
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "set": "desert",
+   "text": "Fifteen to twenty-two. Devil, Tower, Star, Moon, Sun, Judgement, World, and the Fool.",
+   "title": "15 \u2013 22",
+   "sub": "find your number",
+   "start": 43.933,
+   "end": 50.336,
+   "words": [
+    {
+     "w": "Fifteen",
+     "t": 43.933
+    },
+    {
+     "w": "to",
+     "t": 44.43
+    },
+    {
+     "w": "twenty-two.",
+     "t": 44.651
+    },
+    {
+     "w": "Devil,",
+     "t": 45.423
+    },
+    {
+     "w": "Tower,",
+     "t": 45.975
+    },
+    {
+     "w": "Star,",
+     "t": 46.527
+    },
+    {
+     "w": "Moon,",
+     "t": 47.024
+    },
+    {
+     "w": "Sun,",
+     "t": 47.521
+    },
+    {
+     "w": "Judgement,",
+     "t": 47.962
+    },
+    {
+     "w": "World,",
+     "t": 48.735
+    },
+    {
+     "w": "and",
+     "t": 49.287
+    },
+    {
+     "w": "the",
+     "t": 49.563
+    },
+    {
+     "w": "Fool.",
+     "t": 49.839
+    }
+   ]
+  },
+  {
+   "id": "feel",
+   "set": "canoe",
+   "text": "Your card isn't a prediction. It's the lesson you came here to learn.",
+   "start": 50.556,
+   "end": 55.051,
+   "words": [
+    {
+     "w": "Your",
+     "t": 50.556
+    },
+    {
+     "w": "card",
+     "t": 50.866
+    },
+    {
+     "w": "isn't",
+     "t": 51.176
+    },
+    {
+     "w": "a",
+     "t": 51.538
+    },
+    {
+     "w": "prediction.",
+     "t": 51.693
+    },
+    {
+     "w": "It's",
+     "t": 52.468
+    },
+    {
+     "w": "the",
+     "t": 52.778
+    },
+    {
+     "w": "lesson",
+     "t": 53.036
+    },
+    {
+     "w": "you",
+     "t": 53.449
+    },
+    {
+     "w": "came",
+     "t": 53.708
+    },
+    {
+     "w": "here",
+     "t": 54.018
+    },
+    {
+     "w": "to",
+     "t": 54.328
+    },
+    {
+     "w": "learn.",
+     "t": 54.535
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "set": "balloons2",
+   "text": "Comment your card, follow for more, and remember: twenty-two cards.",
+   "start": 55.271,
+   "end": 59.912,
+   "words": [
+    {
+     "w": "Comment",
+     "t": 55.271
+    },
+    {
+     "w": "your",
+     "t": 55.781
+    },
+    {
+     "w": "card,",
+     "t": 56.12
+    },
+    {
+     "w": "follow",
+     "t": 56.629
+    },
+    {
+     "w": "for",
+     "t": 57.082
+    },
+    {
+     "w": "more,",
+     "t": 57.365
+    },
+    {
+     "w": "and",
+     "t": 57.874
+    },
+    {
+     "w": "remember:",
+     "t": 58.157
+    },
+    {
+     "w": "twenty-two",
+     "t": 58.723
+    },
+    {
+     "w": "cards.",
+     "t": 59.346
+    }
+   ]
+  }
+ ],
+ "hook": [
+  "22 CARDS",
+  "one was dealt to you",
+  "THE DAY YOU WERE BORN"
+ ],
+ "keys": [
+  "twenty-two",
+  "dealt",
+  "birthday",
+  "every single digit",
+  "thirty-two",
+  "add again",
+  "five",
+  "no one tells you",
+  "two cards",
+  "Magician",
+  "Strength",
+  "Devil",
+  "Fool",
+  "lesson",
+  "Comment"
+ ],
+ "look": {
+  "style": "healing",
+  "palette": "rising"
+ },
+ "format": "storybook",
+ "ending": "loop",
+ "palette": "royal"
+}
