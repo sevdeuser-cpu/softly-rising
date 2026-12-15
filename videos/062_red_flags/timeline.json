@@ -1,0 +1,803 @@
+{
+ "duration": 63.063,
+ "segments": [
+  {
+   "id": "hook",
+   "set": "station",
+   "text": "Stop the video on your sign. Whatever you land on, that's your red flag in love.",
+   "start": 0.12,
+   "end": 5.736,
+   "words": [
+    {
+     "w": "Stop",
+     "t": 0.12
+    },
+    {
+     "w": "the",
+     "t": 0.447
+    },
+    {
+     "w": "video",
+     "t": 0.72
+    },
+    {
+     "w": "on",
+     "t": 1.101
+    },
+    {
+     "w": "your",
+     "t": 1.319
+    },
+    {
+     "w": "sign.",
+     "t": 1.647
+    },
+    {
+     "w": "Whatever",
+     "t": 2.137
+    },
+    {
+     "w": "you",
+     "t": 2.682
+    },
+    {
+     "w": "land",
+     "t": 2.955
+    },
+    {
+     "w": "on,",
+     "t": 3.282
+    },
+    {
+     "w": "that's",
+     "t": 3.664
+    },
+    {
+     "w": "your",
+     "t": 4.1
+    },
+    {
+     "w": "red",
+     "t": 4.427
+    },
+    {
+     "w": "flag",
+     "t": 4.7
+    },
+    {
+     "w": "in",
+     "t": 5.027
+    },
+    {
+     "w": "love.",
+     "t": 5.245
+    }
+   ]
+  },
+  {
+   "id": "ari",
+   "set": "ring",
+   "text": "Aries. Starts the fight, then forgets it ever happened.",
+   "title": "ARIES",
+   "glyph": "\u2648",
+   "sub": "red flag",
+   "start": 5.956,
+   "end": 9.982,
+   "words": [
+    {
+     "w": "Aries.",
+     "t": 5.956
+    },
+    {
+     "w": "Starts",
+     "t": 6.523
+    },
+    {
+     "w": "the",
+     "t": 6.976
+    },
+    {
+     "w": "fight,",
+     "t": 7.26
+    },
+    {
+     "w": "then",
+     "t": 7.827
+    },
+    {
+     "w": "forgets",
+     "t": 8.167
+    },
+    {
+     "w": "it",
+     "t": 8.678
+    },
+    {
+     "w": "ever",
+     "t": 8.904
+    },
+    {
+     "w": "happened.",
+     "t": 9.245
+    }
+   ]
+  },
+  {
+   "id": "tau",
+   "set": "hammock",
+   "text": "Taurus. Says I'm fine, for three weeks straight.",
+   "title": "TAURUS",
+   "glyph": "\u2649",
+   "sub": "red flag",
+   "start": 10.202,
+   "end": 13.357,
+   "words": [
+    {
+     "w": "Taurus.",
+     "t": 10.202
+    },
+    {
+     "w": "Says",
+     "t": 10.753
+    },
+    {
+     "w": "I'm",
+     "t": 11.053
+    },
+    {
+     "w": "fine,",
+     "t": 11.303
+    },
+    {
+     "w": "for",
+     "t": 11.754
+    },
+    {
+     "w": "three",
+     "t": 12.005
+    },
+    {
+     "w": "weeks",
+     "t": 12.355
+    },
+    {
+     "w": "straight.",
+     "t": 12.706
+    }
+   ]
+  },
+  {
+   "id": "gem",
+   "set": "arcade",
+   "text": "Gemini. Replies in seconds, then vanishes for days.",
+   "title": "GEMINI",
+   "glyph": "\u264a",
+   "sub": "red flag",
+   "start": 13.576,
+   "end": 17.631,
+   "words": [
+    {
+     "w": "Gemini.",
+     "t": 13.576
+    },
+    {
+     "w": "Replies",
+     "t": 14.252
+    },
+    {
+     "w": "in",
+     "t": 14.805
+    },
+    {
+     "w": "seconds,",
+     "t": 15.051
+    },
+    {
+     "w": "then",
+     "t": 15.788
+    },
+    {
+     "w": "vanishes",
+     "t": 16.157
+    },
+    {
+     "w": "for",
+     "t": 16.771
+    },
+    {
+     "w": "days.",
+     "t": 17.078
+    }
+   ]
+  },
+  {
+   "id": "can",
+   "set": "darkroom",
+   "text": "Cancer. Remembers every word you said in twenty nineteen.",
+   "title": "CANCER",
+   "glyph": "\u264b",
+   "sub": "red flag",
+   "start": 17.851,
+   "end": 21.389,
+   "words": [
+    {
+     "w": "Cancer.",
+     "t": 17.851
+    },
+    {
+     "w": "Remembers",
+     "t": 18.399
+    },
+    {
+     "w": "every",
+     "t": 18.947
+    },
+    {
+     "w": "word",
+     "t": 19.296
+    },
+    {
+     "w": "you",
+     "t": 19.595
+    },
+    {
+     "w": "said",
+     "t": 19.844
+    },
+    {
+     "w": "in",
+     "t": 20.143
+    },
+    {
+     "w": "twenty",
+     "t": 20.342
+    },
+    {
+     "w": "nineteen.",
+     "t": 20.741
+    }
+   ]
+  },
+  {
+   "id": "leo",
+   "set": "rink",
+   "text": "Leo. Needs you to clap. Every single time.",
+   "title": "LEO",
+   "glyph": "\u264c",
+   "sub": "red flag",
+   "start": 21.609,
+   "end": 24.613,
+   "words": [
+    {
+     "w": "Leo.",
+     "t": 21.609
+    },
+    {
+     "w": "Needs",
+     "t": 22.031
+    },
+    {
+     "w": "you",
+     "t": 22.4
+    },
+    {
+     "w": "to",
+     "t": 22.663
+    },
+    {
+     "w": "clap.",
+     "t": 22.874
+    },
+    {
+     "w": "Every",
+     "t": 23.348
+    },
+    {
+     "w": "single",
+     "t": 23.717
+    },
+    {
+     "w": "time.",
+     "t": 24.139
+    }
+   ]
+  },
+  {
+   "id": "vir",
+   "set": "bikeshop",
+   "text": "Virgo. Fixes you, when you only wanted a hug.",
+   "title": "VIRGO",
+   "glyph": "\u264d",
+   "sub": "red flag",
+   "start": 24.833,
+   "end": 27.93,
+   "words": [
+    {
+     "w": "Virgo.",
+     "t": 24.833
+    },
+    {
+     "w": "Fixes",
+     "t": 25.341
+    },
+    {
+     "w": "you,",
+     "t": 25.696
+    },
+    {
+     "w": "when",
+     "t": 26.103
+    },
+    {
+     "w": "you",
+     "t": 26.407
+    },
+    {
+     "w": "only",
+     "t": 26.661
+    },
+    {
+     "w": "wanted",
+     "t": 26.966
+    },
+    {
+     "w": "a",
+     "t": 27.372
+    },
+    {
+     "w": "hug.",
+     "t": 27.524
+    }
+   ]
+  },
+  {
+   "id": "twist",
+   "set": "station2",
+   "text": "But here's what no one tells you: a red flag is just an old wound, talking.",
+   "start": 28.15,
+   "end": 33.379,
+   "words": [
+    {
+     "w": "But",
+     "t": 28.15
+    },
+    {
+     "w": "here's",
+     "t": 28.425
+    },
+    {
+     "w": "what",
+     "t": 28.866
+    },
+    {
+     "w": "no",
+     "t": 29.196
+    },
+    {
+     "w": "one",
+     "t": 29.416
+    },
+    {
+     "w": "tells",
+     "t": 29.691
+    },
+    {
+     "w": "you:",
+     "t": 30.076
+    },
+    {
+     "w": "a",
+     "t": 30.352
+    },
+    {
+     "w": "red",
+     "t": 30.517
+    },
+    {
+     "w": "flag",
+     "t": 30.792
+    },
+    {
+     "w": "is",
+     "t": 31.122
+    },
+    {
+     "w": "just",
+     "t": 31.342
+    },
+    {
+     "w": "an",
+     "t": 31.673
+    },
+    {
+     "w": "old",
+     "t": 31.893
+    },
+    {
+     "w": "wound,",
+     "t": 32.168
+    },
+    {
+     "w": "talking.",
+     "t": 32.718
+    }
+   ]
+  },
+  {
+   "id": "lib",
+   "set": "terrace",
+   "text": "Libra. Agrees with everyone. Even your ex.",
+   "title": "LIBRA",
+   "glyph": "\u264e",
+   "sub": "red flag",
+   "start": 33.599,
+   "end": 36.803,
+   "words": [
+    {
+     "w": "Libra.",
+     "t": 33.599
+    },
+    {
+     "w": "Agrees",
+     "t": 34.171
+    },
+    {
+     "w": "with",
+     "t": 34.629
+    },
+    {
+     "w": "everyone.",
+     "t": 34.972
+    },
+    {
+     "w": "Even",
+     "t": 35.716
+    },
+    {
+     "w": "your",
+     "t": 36.059
+    },
+    {
+     "w": "ex.",
+     "t": 36.402
+    }
+   ]
+  },
+  {
+   "id": "sco",
+   "set": "chessclub",
+   "text": "Scorpio. Tests your loyalty, and never says it was a test.",
+   "title": "SCORPIO",
+   "glyph": "\u264f",
+   "sub": "red flag",
+   "start": 37.023,
+   "end": 41.025,
+   "words": [
+    {
+     "w": "Scorpio.",
+     "t": 37.023
+    },
+    {
+     "w": "Tests",
+     "t": 37.655
+    },
+    {
+     "w": "your",
+     "t": 38.023
+    },
+    {
+     "w": "loyalty,",
+     "t": 38.339
+    },
+    {
+     "w": "and",
+     "t": 38.971
+    },
+    {
+     "w": "never",
+     "t": 39.235
+    },
+    {
+     "w": "says",
+     "t": 39.603
+    },
+    {
+     "w": "it",
+     "t": 39.919
+    },
+    {
+     "w": "was",
+     "t": 40.13
+    },
+    {
+     "w": "a",
+     "t": 40.393
+    },
+    {
+     "w": "test.",
+     "t": 40.551
+    }
+   ]
+  },
+  {
+   "id": "sag",
+   "set": "airport",
+   "text": "Sagittarius. Plans a future, then books a one-way ticket.",
+   "title": "SAGITTARIUS",
+   "glyph": "\u2650",
+   "sub": "red flag",
+   "start": 41.245,
+   "end": 45.704,
+   "words": [
+    {
+     "w": "Sagittarius.",
+     "t": 41.245
+    },
+    {
+     "w": "Plans",
+     "t": 42.236
+    },
+    {
+     "w": "a",
+     "t": 42.67
+    },
+    {
+     "w": "future,",
+     "t": 42.856
+    },
+    {
+     "w": "then",
+     "t": 43.537
+    },
+    {
+     "w": "books",
+     "t": 43.908
+    },
+    {
+     "w": "a",
+     "t": 44.342
+    },
+    {
+     "w": "one-way",
+     "t": 44.528
+    },
+    {
+     "w": "ticket.",
+     "t": 45.023
+    }
+   ]
+  },
+  {
+   "id": "cap",
+   "set": "loft",
+   "text": "Capricorn. Schedules feelings for next quarter.",
+   "title": "CAPRICORN",
+   "glyph": "\u2651",
+   "sub": "red flag",
+   "start": 45.924,
+   "end": 49.423,
+   "words": [
+    {
+     "w": "Capricorn.",
+     "t": 45.924
+    },
+    {
+     "w": "Schedules",
+     "t": 46.769
+    },
+    {
+     "w": "feelings",
+     "t": 47.432
+    },
+    {
+     "w": "for",
+     "t": 48.035
+    },
+    {
+     "w": "next",
+     "t": 48.337
+    },
+    {
+     "w": "quarter.",
+     "t": 48.699
+    }
+   ]
+  },
+  {
+   "id": "aqu",
+   "set": "dishes",
+   "text": "Aquarius. Loves all of humanity. Ignores your texts.",
+   "title": "AQUARIUS",
+   "glyph": "\u2652",
+   "sub": "red flag",
+   "start": 49.643,
+   "end": 53.867,
+   "words": [
+    {
+     "w": "Aquarius.",
+     "t": 49.643
+    },
+    {
+     "w": "Loves",
+     "t": 50.462
+    },
+    {
+     "w": "all",
+     "t": 50.904
+    },
+    {
+     "w": "of",
+     "t": 51.219
+    },
+    {
+     "w": "humanity.",
+     "t": 51.471
+    },
+    {
+     "w": "Ignores",
+     "t": 52.291
+    },
+    {
+     "w": "your",
+     "t": 52.858
+    },
+    {
+     "w": "texts.",
+     "t": 53.237
+    }
+   ]
+  },
+  {
+   "id": "pis",
+   "set": "aquarium",
+   "text": "Pisces. Falls for who you could be, not who you are.",
+   "title": "PISCES",
+   "glyph": "\u2653",
+   "sub": "red flag",
+   "start": 54.087,
+   "end": 57.756,
+   "words": [
+    {
+     "w": "Pisces.",
+     "t": 54.087
+    },
+    {
+     "w": "Falls",
+     "t": 54.664
+    },
+    {
+     "w": "for",
+     "t": 55.031
+    },
+    {
+     "w": "who",
+     "t": 55.293
+    },
+    {
+     "w": "you",
+     "t": 55.555
+    },
+    {
+     "w": "could",
+     "t": 55.817
+    },
+    {
+     "w": "be,",
+     "t": 56.184
+    },
+    {
+     "w": "not",
+     "t": 56.551
+    },
+    {
+     "w": "who",
+     "t": 56.813
+    },
+    {
+     "w": "you",
+     "t": 57.075
+    },
+    {
+     "w": "are.",
+     "t": 57.337
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "set": "station3",
+   "text": "Tag the one whose red flag you love anyway, follow, and stop it again.",
+   "start": 57.976,
+   "end": 62.493,
+   "words": [
+    {
+     "w": "Tag",
+     "t": 57.976
+    },
+    {
+     "w": "the",
+     "t": 58.224
+    },
+    {
+     "w": "one",
+     "t": 58.472
+    },
+    {
+     "w": "whose",
+     "t": 58.721
+    },
+    {
+     "w": "red",
+     "t": 59.068
+    },
+    {
+     "w": "flag",
+     "t": 59.316
+    },
+    {
+     "w": "you",
+     "t": 59.614
+    },
+    {
+     "w": "love",
+     "t": 59.862
+    },
+    {
+     "w": "anyway,",
+     "t": 60.16
+    },
+    {
+     "w": "follow,",
+     "t": 60.706
+    },
+    {
+     "w": "and",
+     "t": 61.252
+    },
+    {
+     "w": "stop",
+     "t": 61.5
+    },
+    {
+     "w": "it",
+     "t": 61.798
+    },
+    {
+     "w": "again.",
+     "t": 61.997
+    }
+   ]
+  }
+ ],
+ "hook": [
+  "STOP ON YOUR SIGN",
+  "whatever you land on\u2026",
+  "IS YOUR RED FLAG"
+ ],
+ "keys": [
+  "Stop",
+  "red flag",
+  "fight",
+  "fine",
+  "vanishes",
+  "every word",
+  "clap",
+  "Fixes",
+  "no one tells you",
+  "old wound",
+  "Even your ex",
+  "test",
+  "one-way",
+  "next quarter",
+  "Ignores",
+  "could be",
+  "Tag"
+ ],
+ "look": {
+  "style": "rising",
+  "palette": "rising"
+ },
+ "format": "storybook",
+ "ending": "loop",
+ "palette": "dusk"
+}

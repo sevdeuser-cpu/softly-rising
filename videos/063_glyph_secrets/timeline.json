@@ -1,0 +1,889 @@
+{
+ "duration": 68.758,
+ "segments": [
+  {
+   "id": "hook",
+   "set": "cave",
+   "text": "Ever wondered why Leo's symbol looks like a tail? Every zodiac sign is hiding a tiny drawing.",
+   "start": 0.12,
+   "end": 7.254,
+   "words": [
+    {
+     "w": "Ever",
+     "t": 0.12
+    },
+    {
+     "w": "wondered",
+     "t": 0.492
+    },
+    {
+     "w": "why",
+     "t": 1.113
+    },
+    {
+     "w": "Leo's",
+     "t": 1.423
+    },
+    {
+     "w": "symbol",
+     "t": 1.857
+    },
+    {
+     "w": "looks",
+     "t": 2.353
+    },
+    {
+     "w": "like",
+     "t": 2.787
+    },
+    {
+     "w": "a",
+     "t": 3.16
+    },
+    {
+     "w": "tail?",
+     "t": 3.346
+    },
+    {
+     "w": "Every",
+     "t": 3.904
+    },
+    {
+     "w": "zodiac",
+     "t": 4.338
+    },
+    {
+     "w": "sign",
+     "t": 4.835
+    },
+    {
+     "w": "is",
+     "t": 5.207
+    },
+    {
+     "w": "hiding",
+     "t": 5.455
+    },
+    {
+     "w": "a",
+     "t": 5.951
+    },
+    {
+     "w": "tiny",
+     "t": 6.137
+    },
+    {
+     "w": "drawing.",
+     "t": 6.51
+    }
+   ]
+  },
+  {
+   "id": "story",
+   "set": "cave2",
+   "text": "Long ago, sky-watchers had no letters for the stars. So they drew them.",
+   "start": 7.474,
+   "end": 12.183,
+   "words": [
+    {
+     "w": "Long",
+     "t": 7.474
+    },
+    {
+     "w": "ago,",
+     "t": 7.788
+    },
+    {
+     "w": "sky-watchers",
+     "t": 8.206
+    },
+    {
+     "w": "had",
+     "t": 8.887
+    },
+    {
+     "w": "no",
+     "t": 9.148
+    },
+    {
+     "w": "letters",
+     "t": 9.358
+    },
+    {
+     "w": "for",
+     "t": 9.828
+    },
+    {
+     "w": "the",
+     "t": 10.09
+    },
+    {
+     "w": "stars.",
+     "t": 10.352
+    },
+    {
+     "w": "So",
+     "t": 10.875
+    },
+    {
+     "w": "they",
+     "t": 11.084
+    },
+    {
+     "w": "drew",
+     "t": 11.398
+    },
+    {
+     "w": "them.",
+     "t": 11.712
+    }
+   ]
+  },
+  {
+   "id": "ari",
+   "set": "pasture",
+   "text": "Aries: two curled ram's horns.",
+   "title": "ARIES",
+   "glyph": "\u2648",
+   "sub": "ram's horns",
+   "start": 12.403,
+   "end": 14.491,
+   "words": [
+    {
+     "w": "Aries:",
+     "t": 12.403
+    },
+    {
+     "w": "two",
+     "t": 12.798
+    },
+    {
+     "w": "curled",
+     "t": 13.08
+    },
+    {
+     "w": "ram's",
+     "t": 13.532
+    },
+    {
+     "w": "horns.",
+     "t": 13.927
+    }
+   ]
+  },
+  {
+   "id": "tau",
+   "set": "meadowbull",
+   "text": "Taurus: a bull's head, horns up.",
+   "title": "TAURUS",
+   "glyph": "\u2649",
+   "sub": "bull's head",
+   "start": 14.711,
+   "end": 16.931,
+   "words": [
+    {
+     "w": "Taurus:",
+     "t": 14.711
+    },
+    {
+     "w": "a",
+     "t": 15.134
+    },
+    {
+     "w": "bull's",
+     "t": 15.293
+    },
+    {
+     "w": "head,",
+     "t": 15.715
+    },
+    {
+     "w": "horns",
+     "t": 16.191
+    },
+    {
+     "w": "up.",
+     "t": 16.561
+    }
+   ]
+  },
+  {
+   "id": "gem",
+   "set": "pillars",
+   "text": "Gemini: two pillars, side by side. The twins.",
+   "title": "GEMINI",
+   "glyph": "\u264a",
+   "sub": "two pillars",
+   "start": 17.151,
+   "end": 20.932,
+   "words": [
+    {
+     "w": "Gemini:",
+     "t": 17.151
+    },
+    {
+     "w": "two",
+     "t": 17.663
+    },
+    {
+     "w": "pillars,",
+     "t": 17.984
+    },
+    {
+     "w": "side",
+     "t": 18.753
+    },
+    {
+     "w": "by",
+     "t": 19.138
+    },
+    {
+     "w": "side.",
+     "t": 19.394
+    },
+    {
+     "w": "The",
+     "t": 19.971
+    },
+    {
+     "w": "twins.",
+     "t": 20.291
+    }
+   ]
+  },
+  {
+   "id": "can",
+   "set": "tidepool",
+   "text": "Cancer: two crab claws, curled toward each other.",
+   "title": "CANCER",
+   "glyph": "\u264b",
+   "sub": "two claws",
+   "start": 21.152,
+   "end": 24.489,
+   "words": [
+    {
+     "w": "Cancer:",
+     "t": 21.152
+    },
+    {
+     "w": "two",
+     "t": 21.59
+    },
+    {
+     "w": "crab",
+     "t": 21.863
+    },
+    {
+     "w": "claws,",
+     "t": 22.192
+    },
+    {
+     "w": "curled",
+     "t": 22.739
+    },
+    {
+     "w": "toward",
+     "t": 23.176
+    },
+    {
+     "w": "each",
+     "t": 23.614
+    },
+    {
+     "w": "other.",
+     "t": 23.942
+    }
+   ]
+  },
+  {
+   "id": "leo",
+   "set": "savanna",
+   "text": "Leo: the lion's tail, with the mane at the top.",
+   "title": "LEO",
+   "glyph": "\u264c",
+   "sub": "mane and tail",
+   "start": 24.709,
+   "end": 27.966,
+   "words": [
+    {
+     "w": "Leo:",
+     "t": 24.709
+    },
+    {
+     "w": "the",
+     "t": 24.976
+    },
+    {
+     "w": "lion's",
+     "t": 25.243
+    },
+    {
+     "w": "tail,",
+     "t": 25.67
+    },
+    {
+     "w": "with",
+     "t": 26.151
+    },
+    {
+     "w": "the",
+     "t": 26.471
+    },
+    {
+     "w": "mane",
+     "t": 26.738
+    },
+    {
+     "w": "at",
+     "t": 27.058
+    },
+    {
+     "w": "the",
+     "t": 27.272
+    },
+    {
+     "w": "top.",
+     "t": 27.539
+    }
+   ]
+  },
+  {
+   "id": "twist",
+   "set": "wheat",
+   "text": "But here's what no one tells you: nobody agrees on Virgo. A maiden, a sheaf of wheat, or a hidden letter.",
+   "title": "VIRGO",
+   "glyph": "\u264d",
+   "sub": "still a mystery",
+   "start": 28.186,
+   "end": 35.993,
+   "words": [
+    {
+     "w": "But",
+     "t": 28.186
+    },
+    {
+     "w": "here's",
+     "t": 28.477
+    },
+    {
+     "w": "what",
+     "t": 28.943
+    },
+    {
+     "w": "no",
+     "t": 29.293
+    },
+    {
+     "w": "one",
+     "t": 29.526
+    },
+    {
+     "w": "tells",
+     "t": 29.817
+    },
+    {
+     "w": "you:",
+     "t": 30.225
+    },
+    {
+     "w": "nobody",
+     "t": 30.516
+    },
+    {
+     "w": "agrees",
+     "t": 30.982
+    },
+    {
+     "w": "on",
+     "t": 31.448
+    },
+    {
+     "w": "Virgo.",
+     "t": 31.682
+    },
+    {
+     "w": "A",
+     "t": 32.264
+    },
+    {
+     "w": "maiden,",
+     "t": 32.439
+    },
+    {
+     "w": "a",
+     "t": 33.08
+    },
+    {
+     "w": "sheaf",
+     "t": 33.255
+    },
+    {
+     "w": "of",
+     "t": 33.663
+    },
+    {
+     "w": "wheat,",
+     "t": 33.896
+    },
+    {
+     "w": "or",
+     "t": 34.478
+    },
+    {
+     "w": "a",
+     "t": 34.711
+    },
+    {
+     "w": "hidden",
+     "t": 34.886
+    },
+    {
+     "w": "letter.",
+     "t": 35.352
+    }
+   ]
+  },
+  {
+   "id": "lib",
+   "set": "horizon",
+   "text": "Libra: the scales, or the sun setting on the horizon.",
+   "title": "LIBRA",
+   "glyph": "\u264e",
+   "sub": "sunset scales",
+   "start": 36.213,
+   "end": 40.06,
+   "words": [
+    {
+     "w": "Libra:",
+     "t": 36.213
+    },
+    {
+     "w": "the",
+     "t": 36.615
+    },
+    {
+     "w": "scales,",
+     "t": 36.902
+    },
+    {
+     "w": "or",
+     "t": 37.534
+    },
+    {
+     "w": "the",
+     "t": 37.763
+    },
+    {
+     "w": "sun",
+     "t": 38.051
+    },
+    {
+     "w": "setting",
+     "t": 38.338
+    },
+    {
+     "w": "on",
+     "t": 38.854
+    },
+    {
+     "w": "the",
+     "t": 39.084
+    },
+    {
+     "w": "horizon.",
+     "t": 39.371
+    }
+   ]
+  },
+  {
+   "id": "sco",
+   "set": "dunes",
+   "text": "Scorpio: the stinger, raised at the very end.",
+   "title": "SCORPIO",
+   "glyph": "\u264f",
+   "sub": "the stinger",
+   "start": 40.28,
+   "end": 43.483,
+   "words": [
+    {
+     "w": "Scorpio:",
+     "t": 40.28
+    },
+    {
+     "w": "the",
+     "t": 40.786
+    },
+    {
+     "w": "stinger,",
+     "t": 41.067
+    },
+    {
+     "w": "raised",
+     "t": 41.741
+    },
+    {
+     "w": "at",
+     "t": 42.191
+    },
+    {
+     "w": "the",
+     "t": 42.415
+    },
+    {
+     "w": "very",
+     "t": 42.696
+    },
+    {
+     "w": "end.",
+     "t": 43.033
+    }
+   ]
+  },
+  {
+   "id": "sag",
+   "set": "canyon",
+   "text": "Sagittarius: the archer's arrow, aimed at the sky.",
+   "title": "SAGITTARIUS",
+   "glyph": "\u2650",
+   "sub": "the arrow",
+   "start": 43.703,
+   "end": 47.161,
+   "words": [
+    {
+     "w": "Sagittarius:",
+     "t": 43.703
+    },
+    {
+     "w": "the",
+     "t": 44.428
+    },
+    {
+     "w": "archer's",
+     "t": 44.707
+    },
+    {
+     "w": "arrow,",
+     "t": 45.265
+    },
+    {
+     "w": "aimed",
+     "t": 45.822
+    },
+    {
+     "w": "at",
+     "t": 46.213
+    },
+    {
+     "w": "the",
+     "t": 46.436
+    },
+    {
+     "w": "sky.",
+     "t": 46.715
+    }
+   ]
+  },
+  {
+   "id": "cap",
+   "set": "seacliff",
+   "text": "Capricorn: a goat, with the tail of a fish.",
+   "title": "CAPRICORN",
+   "glyph": "\u2651",
+   "sub": "sea-goat",
+   "start": 47.381,
+   "end": 50.358,
+   "words": [
+    {
+     "w": "Capricorn:",
+     "t": 47.381
+    },
+    {
+     "w": "a",
+     "t": 47.966
+    },
+    {
+     "w": "goat,",
+     "t": 48.125
+    },
+    {
+     "w": "with",
+     "t": 48.604
+    },
+    {
+     "w": "the",
+     "t": 48.922
+    },
+    {
+     "w": "tail",
+     "t": 49.188
+    },
+    {
+     "w": "of",
+     "t": 49.507
+    },
+    {
+     "w": "a",
+     "t": 49.72
+    },
+    {
+     "w": "fish.",
+     "t": 49.879
+    }
+   ]
+  },
+  {
+   "id": "aqu",
+   "set": "waterfall",
+   "text": "Aquarius: two waves of water, poured from a jar.",
+   "title": "AQUARIUS",
+   "glyph": "\u2652",
+   "sub": "two waves",
+   "start": 50.578,
+   "end": 54.03,
+   "words": [
+    {
+     "w": "Aquarius:",
+     "t": 50.578
+    },
+    {
+     "w": "two",
+     "t": 51.143
+    },
+    {
+     "w": "waves",
+     "t": 51.426
+    },
+    {
+     "w": "of",
+     "t": 51.823
+    },
+    {
+     "w": "water,",
+     "t": 52.049
+    },
+    {
+     "w": "poured",
+     "t": 52.615
+    },
+    {
+     "w": "from",
+     "t": 53.068
+    },
+    {
+     "w": "a",
+     "t": 53.407
+    },
+    {
+     "w": "jar.",
+     "t": 53.577
+    }
+   ]
+  },
+  {
+   "id": "pis",
+   "set": "lagoon",
+   "text": "Pisces: two fish swimming apart, tied by one cord.",
+   "title": "PISCES",
+   "glyph": "\u2653",
+   "sub": "two fish",
+   "start": 54.25,
+   "end": 58.268,
+   "words": [
+    {
+     "w": "Pisces:",
+     "t": 54.25
+    },
+    {
+     "w": "two",
+     "t": 54.76
+    },
+    {
+     "w": "fish",
+     "t": 55.079
+    },
+    {
+     "w": "swimming",
+     "t": 55.461
+    },
+    {
+     "w": "apart,",
+     "t": 56.099
+    },
+    {
+     "w": "tied",
+     "t": 56.737
+    },
+    {
+     "w": "by",
+     "t": 57.12
+    },
+    {
+     "w": "one",
+     "t": 57.375
+    },
+    {
+     "w": "cord.",
+     "t": 57.694
+    }
+   ]
+  },
+  {
+   "id": "feel",
+   "set": "desk",
+   "text": "So every time you write your sign, you draw a story thousands of years old.",
+   "start": 58.488,
+   "end": 63.364,
+   "words": [
+    {
+     "w": "So",
+     "t": 58.488
+    },
+    {
+     "w": "every",
+     "t": 58.693
+    },
+    {
+     "w": "time",
+     "t": 59.052
+    },
+    {
+     "w": "you",
+     "t": 59.36
+    },
+    {
+     "w": "write",
+     "t": 59.617
+    },
+    {
+     "w": "your",
+     "t": 59.976
+    },
+    {
+     "w": "sign,",
+     "t": 60.284
+    },
+    {
+     "w": "you",
+     "t": 60.746
+    },
+    {
+     "w": "draw",
+     "t": 61.003
+    },
+    {
+     "w": "a",
+     "t": 61.311
+    },
+    {
+     "w": "story",
+     "t": 61.465
+    },
+    {
+     "w": "thousands",
+     "t": 61.824
+    },
+    {
+     "w": "of",
+     "t": 62.389
+    },
+    {
+     "w": "years",
+     "t": 62.594
+    },
+    {
+     "w": "old.",
+     "t": 62.954
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "set": "cave3",
+   "text": "Comment your symbol, follow for more, and look again at Leo's tail.",
+   "start": 63.584,
+   "end": 68.188,
+   "words": [
+    {
+     "w": "Comment",
+     "t": 63.584
+    },
+    {
+     "w": "your",
+     "t": 64.066
+    },
+    {
+     "w": "symbol,",
+     "t": 64.387
+    },
+    {
+     "w": "follow",
+     "t": 64.976
+    },
+    {
+     "w": "for",
+     "t": 65.405
+    },
+    {
+     "w": "more,",
+     "t": 65.672
+    },
+    {
+     "w": "and",
+     "t": 66.154
+    },
+    {
+     "w": "look",
+     "t": 66.422
+    },
+    {
+     "w": "again",
+     "t": 66.743
+    },
+    {
+     "w": "at",
+     "t": 67.118
+    },
+    {
+     "w": "Leo's",
+     "t": 67.332
+    },
+    {
+     "w": "tail.",
+     "t": 67.706
+    }
+   ]
+  }
+ ],
+ "hook": [
+  "WHY DOES LEO",
+  "look like a tail?",
+  "EVERY SYMBOL HIDES A DRAWING"
+ ],
+ "keys": [
+  "tail",
+  "tiny drawing",
+  "drew them",
+  "horns",
+  "bull",
+  "twins",
+  "claws",
+  "mane",
+  "no one tells you",
+  "Virgo",
+  "sun setting",
+  "stinger",
+  "fish",
+  "arrow",
+  "waves",
+  "two fish",
+  "story",
+  "Comment"
+ ],
+ "look": {
+  "style": "dawn",
+  "palette": "rising"
+ },
+ "format": "storybook",
+ "ending": "loop",
+ "palette": "royal"
+}

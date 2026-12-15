@@ -1,0 +1,156 @@
+{
+ "title": "The Hidden Drawing in Your Zodiac Symbol",
+ "scenes": "scenes_glyph_secrets.js",
+ "palette": "royal",
+ "look": {
+  "style": "dawn",
+  "palette": "rising"
+ },
+ "hook": [
+  "WHY DOES LEO",
+  "look like a tail?",
+  "EVERY SYMBOL HIDES A DRAWING"
+ ],
+ "keys": [
+  "tail",
+  "tiny drawing",
+  "drew them",
+  "horns",
+  "bull",
+  "twins",
+  "claws",
+  "mane",
+  "no one tells you",
+  "Virgo",
+  "sun setting",
+  "stinger",
+  "fish",
+  "arrow",
+  "waves",
+  "two fish",
+  "story",
+  "Comment"
+ ],
+ "segments": [
+  {
+   "id": "hook",
+   "set": "cave",
+   "text": "Ever wondered why Leo's symbol looks like a tail? Every zodiac sign is hiding a tiny drawing."
+  },
+  {
+   "id": "story",
+   "set": "cave2",
+   "text": "Long ago, sky-watchers had no letters for the stars. So they drew them."
+  },
+  {
+   "id": "ari",
+   "set": "pasture",
+   "text": "Aries: two curled ram's horns.",
+   "title": "ARIES",
+   "glyph": "♈",
+   "sub": "ram's horns"
+  },
+  {
+   "id": "tau",
+   "set": "meadowbull",
+   "text": "Taurus: a bull's head, horns up.",
+   "title": "TAURUS",
+   "glyph": "♉",
+   "sub": "bull's head"
+  },
+  {
+   "id": "gem",
+   "set": "pillars",
+   "text": "Gemini: two pillars, side by side. The twins.",
+   "title": "GEMINI",
+   "glyph": "♊",
+   "sub": "two pillars"
+  },
+  {
+   "id": "can",
+   "set": "tidepool",
+   "text": "Cancer: two crab claws, curled toward each other.",
+   "title": "CANCER",
+   "glyph": "♋",
+   "sub": "two claws"
+  },
+  {
+   "id": "leo",
+   "set": "savanna",
+   "text": "Leo: the lion's tail, with the mane at the top.",
+   "title": "LEO",
+   "glyph": "♌",
+   "sub": "mane and tail"
+  },
+  {
+   "id": "twist",
+   "set": "wheat",
+   "text": "But here's what no one tells you: nobody agrees on Virgo. A maiden, a sheaf of wheat, or a hidden letter.",
+   "title": "VIRGO",
+   "glyph": "♍",
+   "sub": "still a mystery"
+  },
+  {
+   "id": "lib",
+   "set": "horizon",
+   "text": "Libra: the scales, or the sun setting on the horizon.",
+   "title": "LIBRA",
+   "glyph": "♎",
+   "sub": "sunset scales"
+  },
+  {
+   "id": "sco",
+   "set": "dunes",
+   "text": "Scorpio: the stinger, raised at the very end.",
+   "title": "SCORPIO",
+   "glyph": "♏",
+   "sub": "the stinger"
+  },
+  {
+   "id": "sag",
+   "set": "canyon",
+   "text": "Sagittarius: the archer's arrow, aimed at the sky.",
+   "title": "SAGITTARIUS",
+   "glyph": "♐",
+   "sub": "the arrow"
+  },
+  {
+   "id": "cap",
+   "set": "seacliff",
+   "text": "Capricorn: a goat, with the tail of a fish.",
+   "title": "CAPRICORN",
+   "glyph": "♑",
+   "sub": "sea-goat"
+  },
+  {
+   "id": "aqu",
+   "set": "waterfall",
+   "text": "Aquarius: two waves of water, poured from a jar.",
+   "title": "AQUARIUS",
+   "glyph": "♒",
+   "sub": "two waves"
+  },
+  {
+   "id": "pis",
+   "set": "lagoon",
+   "text": "Pisces: two fish swimming apart, tied by one cord.",
+   "title": "PISCES",
+   "glyph": "♓",
+   "sub": "two fish"
+  },
+  {
+   "id": "feel",
+   "set": "desk",
+   "text": "So every time you write your sign, you draw a story thousands of years old."
+  },
+  {
+   "id": "cta",
+   "set": "cave3",
+   "text": "Comment your symbol, follow for more, and look again at Leo's tail."
+  }
+ ],
+ "format": "storybook",
+ "voice": "af_nicole:0.7,af_heart:0.3",
+ "speed": 1.1,
+ "ending": "loop"
+}

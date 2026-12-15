@@ -120,7 +120,7 @@ Kaynak: kullanıcının astroloji referansları (astrohanetr: 7 gün, doğduğun
 | mythfact | `engine/format_mythfact.html` | frost (PROFILES) | §4c blueprint (teknik çizim ızgarası, Space Mono notlar); S10: ekliptik bandı + Güneş, MYTH kartı ✕ damga → FACT kartı ✓; segment `myth, fact` / `fact, label` (takımyıldız figürü) / `line` / cta; `hook:[büyük, küçük]` |
 | atlas | `engine/format_atlas.html` | ink | §4c altın gravür tekniği; antik atlas levhası, tek hikâye (S5); segment `scene: sky|hunter|scorpion|fight|place|horizon`, `title`; yeni sahneler `SC` nesnesine eklenir |
 Not: `sound/design.py` artık format motorlarında da §4b PROFILES stillerini kabul eder (`"style":"healing"` vb.).
-Yapılacak motorlar (S7 için): durdur-oku spinner.
+S7 durdur-oku: storybook'ta split-flap kalkış panosu + STOP düğmesi (`scenes_red_flags.js`, 062); başka S7'de farklı obje kullan.
 
 ## 4b. Storybook stil sistemi (`look.style`, 1 Ara 2026 — her stil kendi renk + parçacık + yumuşak geçiş + ses dünyası)
 `script.json`: `"look": {"style": "<ad>"}` (ses de buna göre: `sound/design.py` PROFILES + `sound/instruments.py`).
@@ -260,7 +260,7 @@ yerine bu model geçerlidir; §4b'nin SES profilleri ve yumuşak geçişleri kul
   | ~~K5~~ | ~~Kıskanınca her burç ne yapar~~ (056) | 1 | S4 pov | POV skeç: sevgilin biriyle gülüyor; 4 burcun tepkisi hızlı kesmelerle, punchline en son |
   | ~~K6~~ | ~~En hızlı vs en yavaş âşık olan burç~~ (058, S11 son 6'da olduğu için S12 timeline ile) | 1 | S11 duel | İki burç kapışır, 3 tur, kazananı izleyici yorumlar |
   | ~~K7~~ | ~~Seni gizlice özleyen burç~~ (060, S14 050'ye çok benzeyeceği için S13 chatstory ile) | 1 | S14 secret | Harf harf açılan burç adı, son karede tamamlanır |
-  | K8 | Her burcun aşktaki red flag'i | 1 | S7 stop | 12 kısa red flag hızla akar, "kendi burcunda durdur" (S7 için storybook'ta hızlı akış sahnesi yazılır) |
+  | ~~K8~~ | ~~Her burcun aşktaki red flag'i~~ (062) | 1 | S7 stop | 12 kısa red flag hızla akar, "kendi burcunda durdur" (S7 için storybook'ta hızlı akış sahnesi yazılır) |
   | K9 | Eski sevgilin geri döner mi? (evet/hayır tarot) | 2 | S6 quiz / S3 pick | "İlk gördüğün sembol" ya da 3 kart; cevap sonda |
   | K10 | Asla affetmeyen burçlar | 1 | S10 mythfact | "Scorpios never forgive" mit → gerçek; sonda asıl affetmeyen burç |
   Kurallar yine geçerli: §2 eksenleri, §4d yeni mekânlar, sahte vaat yok (ör. "kartta isim var" deme), içerik cinsiyetsiz.
@@ -272,7 +272,7 @@ yerine bu model geçerlidir; §4b'nin SES profilleri ve yumuşak geçişleri kul
   ~~the tarot card your birth number points to~~ (061).
 - Ayak 3 (ephem ile doğrula): ~~Cold Moon 24 Ara~~ (047) · ~~new moon intentions~~ (048) ·
   2027 tutulmaları (6 Şub halkalı, 2 Ağu tam) · Mercury retro (yalnız yaklaşırsa).
-- Ayak 4: ~~Ophiuchus~~ (044; precession ayrı video olabilir) · ~~Orion & the scorpion~~ (038) · ~~Castor & Pollux~~ (053, Geminidler) · zodiac symbols' origins · ~~why planets look backward~~ (059, Jüpiter retrosu; Merkür retrosu ~10 Şub 2027'de ayrı video olabilir).
+- Ayak 4: ~~Ophiuchus~~ (044; precession ayrı video olabilir) · ~~Orion & the scorpion~~ (038) · ~~Castor & Pollux~~ (053, Geminidler) · ~~zodiac symbols' origins~~ (063) · ~~why planets look backward~~ (059, Jüpiter retrosu; Merkür retrosu ~10 Şub 2027'de ayrı video olabilir).
 - Seriler: Daily pick-a-card (033, 035 yapıldı) · aura part 2 (030'da söz: red/orange/silver aura) · which aura colour each sign carries.
 
 ## 8. Aralık 2026 "3 signs" planı (her satır FARKLI senaryo planıyla anlatılacak)
@@ -371,6 +371,10 @@ yerine bu model geçerlidir; §4b'nin SES profilleri ve yumuşak geçişleri kul
   çöl moteli; ters köşe "en çok özleyen hiç yazmaz", sonda ilk giden Yay; `scenes_typing_2am.js`) · 061 "22 Tarot Cards — One Was Dealt to You the Day You Were Born"
   (Ayak 2; doğum kartı: tüm rakamlar toplanır, 22'ye indirgenir; storybook × S8 howto × şok sayı, royal, healing sesi, 60 sn, 12 sahne; `scenes_birth_card.js`).
   Not: açık renkli gökyüzlerinde başlık etiketi okunmuyordu → sahneye üstte koyu mor `topShade()` bandı eklendi (yeni açık sahnelerde de kullan).
+- **15 Ara (bulut, günlük görev):** 062 "Stop the Video on Your Sign — That's Your Red Flag in Love" (K8; storybook × S7 stop × meydan okuma, dusk, rising sesi, 63 sn,
+  15 sahne: gar holü split-flap pano, boks ringi, hamak, atari salonu, karanlık oda, buz pisti, bisiklet dükkânı, teras, satranç kulübü, havalimanı kapısı, çatı katı,
+  bulaşık lavabosu, akvaryum; ters köşe "red flag = konuşan eski yara"; `scenes_red_flags.js`) · 063 "Why Does Leo's Symbol Look Like a Tail?" (Ayak 4; burç sembollerinin
+  kökeni; storybook × S5 story × soru, royal, dawn sesi, 68 sn, 16 sahne: her resim kendini çizer, sembol üstünde parlar; ters köşe Başak'ın kökeni tartışmalı; `scenes_glyph_secrets.js`).
 
 ## 10. Bekleyenler
 - Google Cloud API anahtarı (TTS / YouTube Data API / Gemini) — gelmedi.

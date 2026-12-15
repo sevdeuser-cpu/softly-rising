@@ -1,0 +1,150 @@
+{
+ "title": "Your Sign's Red Flag in Love",
+ "scenes": "scenes_red_flags.js",
+ "palette": "dusk",
+ "look": {
+  "style": "rising",
+  "palette": "rising"
+ },
+ "hook": [
+  "STOP ON YOUR SIGN",
+  "whatever you land on…",
+  "IS YOUR RED FLAG"
+ ],
+ "keys": [
+  "Stop",
+  "red flag",
+  "fight",
+  "fine",
+  "vanishes",
+  "every word",
+  "clap",
+  "Fixes",
+  "no one tells you",
+  "old wound",
+  "Even your ex",
+  "test",
+  "one-way",
+  "next quarter",
+  "Ignores",
+  "could be",
+  "Tag"
+ ],
+ "segments": [
+  {
+   "id": "hook",
+   "set": "station",
+   "text": "Stop the video on your sign. Whatever you land on, that's your red flag in love."
+  },
+  {
+   "id": "ari",
+   "set": "ring",
+   "text": "Aries. Starts the fight, then forgets it ever happened.",
+   "title": "ARIES",
+   "glyph": "♈",
+   "sub": "red flag"
+  },
+  {
+   "id": "tau",
+   "set": "hammock",
+   "text": "Taurus. Says I'm fine, for three weeks straight.",
+   "title": "TAURUS",
+   "glyph": "♉",
+   "sub": "red flag"
+  },
+  {
+   "id": "gem",
+   "set": "arcade",
+   "text": "Gemini. Replies in seconds, then vanishes for days.",
+   "title": "GEMINI",
+   "glyph": "♊",
+   "sub": "red flag"
+  },
+  {
+   "id": "can",
+   "set": "darkroom",
+   "text": "Cancer. Remembers every word you said in twenty nineteen.",
+   "title": "CANCER",
+   "glyph": "♋",
+   "sub": "red flag"
+  },
+  {
+   "id": "leo",
+   "set": "rink",
+   "text": "Leo. Needs you to clap. Every single time.",
+   "title": "LEO",
+   "glyph": "♌",
+   "sub": "red flag"
+  },
+  {
+   "id": "vir",
+   "set": "bikeshop",
+   "text": "Virgo. Fixes you, when you only wanted a hug.",
+   "title": "VIRGO",
+   "glyph": "♍",
+   "sub": "red flag"
+  },
+  {
+   "id": "twist",
+   "set": "station2",
+   "text": "But here's what no one tells you: a red flag is just an old wound, talking."
+  },
+  {
+   "id": "lib",
+   "set": "terrace",
+   "text": "Libra. Agrees with everyone. Even your ex.",
+   "title": "LIBRA",
+   "glyph": "♎",
+   "sub": "red flag"
+  },
+  {
+   "id": "sco",
+   "set": "chessclub",
+   "text": "Scorpio. Tests your loyalty, and never says it was a test.",
+   "title": "SCORPIO",
+   "glyph": "♏",
+   "sub": "red flag"
+  },
+  {
+   "id": "sag",
+   "set": "airport",
+   "text": "Sagittarius. Plans a future, then books a one-way ticket.",
+   "title": "SAGITTARIUS",
+   "glyph": "♐",
+   "sub": "red flag"
+  },
+  {
+   "id": "cap",
+   "set": "loft",
+   "text": "Capricorn. Schedules feelings for next quarter.",
+   "title": "CAPRICORN",
+   "glyph": "♑",
+   "sub": "red flag"
+  },
+  {
+   "id": "aqu",
+   "set": "dishes",
+   "text": "Aquarius. Loves all of humanity. Ignores your texts.",
+   "title": "AQUARIUS",
+   "glyph": "♒",
+   "sub": "red flag"
+  },
+  {
+   "id": "pis",
+   "set": "aquarium",
+   "text": "Pisces. Falls for who you could be, not who you are.",
+   "title": "PISCES",
+   "glyph": "♓",
+   "sub": "red flag"
+  },
+  {
+   "id": "cta",
+   "set": "station3",
+   "text": "Tag the one whose red flag you love anyway, follow, and stop it again."
+  }
+ ],
+ "format": "storybook",
+ "voice": "af_nicole:0.7,af_heart:0.3",
+ "speed": 1.1,
+ "ending": "loop"
+}

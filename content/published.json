@@ -942,5 +942,38 @@
   "scenes_count": 12,
   "duration": 60,
   "note": "Tarot birth card: add every digit of the full birth date, reduce to <=22 (22 = Fool); example 14.3.1995 -> 32 -> 5 Hierophant; twist 19+ = two cards. New places: dawn balloon meadow, beach sand writing, forest stream stepping stones, fireworks over river town, kite hill, hilltop temple, stone well, lavender clothesline, chapel windows, desert card constellations, canoe at sunrise"
+ },
+ {
+  "id": "062_red_flags",
+  "pillar": 1,
+  "format": "storybook",
+  "structure": "S7 stop",
+  "opening": "challenge",
+  "technique": "flat vector storybook",
+  "style": "rising",
+  "palette": "dusk",
+  "version": "v2",
+  "date": "2026-12-15",
+  "plan": "K8",
+  "scenes": "scenes_red_flags.js",
+  "scenes_count": 15,
+  "duration": 63,
+  "note": "K8 every sign's red flag in love; S7 stop-read implemented as a split-flap \"NOW DEPARTING\" board + STOP button; twist: a red flag is an old wound talking. New places: station hall, boxing ring, hammock, arcade, darkroom, ice rink, bike shop, terrace, chess club, airport gate, loft, dish sink, aquarium"
+ },
+ {
+  "id": "063_glyph_secrets",
+  "pillar": 4,
+  "format": "storybook",
+  "structure": "S5 story",
+  "opening": "question",
+  "technique": "flat vector storybook",
+  "style": "dawn",
+  "palette": "royal",
+  "version": "v2",
+  "date": "2026-12-15",
+  "scenes": "scenes_glyph_secrets.js",
+  "scenes_count": 16,
+  "duration": 68,
+  "note": "Origins of the 12 zodiac glyphs: each picture draws itself, then the glyph glows over it; twist: Virgo origin debated (maiden / wheat / letter). New places: firelit cave, ram pasture, bull meadow, desert ruin pillars, tide pool, savanna, harvest-moon wheat, sea horizon jetty, dunes, red canyon, sea cliff, fern waterfall, lagoon, writing desk"
  }
 ]
