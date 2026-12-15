@@ -214,6 +214,12 @@ yerine bu model geçerlidir; §4b'nin SES profilleri ve yumuşak geçişleri kul
   olmayanları format motoruyla render eder → arşive `Bulut Shorts\<id>\` koyar → id'yi deftere yazar (kullanıcının sildikleri
   tekrar üretilmez). Bulut: kapak + metadata'yı videoyla aynı sabah commit et ki 13:00'te hazır olsun; storybook videolarında
   `script.json`'a `"scenes": "scenes_<slug>.js"` yaz (PC hangi kütüphaneyle render edeceğini oradan bilir).
+- **ARŞİV YOLU (15 Ara, kullanıcı onayı "Release yolunu kur"):** GitHub release bu oturum türünde yasak (403) → yerine yalnız medya tutan
+  yetim dal **`archive-media`**: bulut her videonun sıkıştırılmış mp4'ünü (`<id>.mp4`, §6 adım 9'daki ffmpeg çıktısı) bu dala commit + push eder.
+  PC'deki `daily_archive.sh` artık render ETMEZ: `https://raw.githubusercontent.com/sevdeuser-cpu/softly-rising/archive-media/<id>.mp4`'ü indirir
+  (saniyeler), kapak + başlık/açıklama main'den; dalda olmayan id'ler atlanır (`RENDER=1 ./daily_archive.sh` ile elle render). 037–063 yüklendi.
+  Dal büyürse (>~1 GB) PC'nin arşivlediği eski dosyalar çıkarılıp dal tek commit'e sıkıştırılabilir (force push yalnız bu dalda).
+  Bulut adımı: `git worktree add <scratchpad>/archive-media archive-media` (yoksa `git fetch origin archive-media` önce), mp4'leri kopyala, commit, `git push origin archive-media`.
 - Uzun videolar (PC): L01 "2027 every sign", L02 "2027 love shift" (`videos/L0x_*`, `sound/build_voice_long.py`, `design_long.py`).
 - **UZUN VİDEO YENİ YOLU (8 Ara, kullanıcı: "çocuk şeysi gibi oldu, daha profesyonel, başka yol bulalım"; 1 dk örnekten sonra tam senaryoya onay):**
   anime/çizgi karakter YOK; kamu malı müze tabloları + eski yıldız kartlarından altın ışık figürleri, 2.5D kamera, tek hikâye (liste değil).
@@ -246,7 +252,7 @@ yerine bu model geçerlidir; §4b'nin SES profilleri ve yumuşak geçişleri kul
    `ffmpeg -i out/<id>.mp4 -c:v libx264 -preset medium -crf 21 -maxrate 6M -bufsize 12M -pix_fmt yuv420p -c:a aac -b:a 192k -movflags +faststart <scratchpad>/<id>.mp4`
    + `metadata.md` → `<id>_baslik_aciklama.txt` + kapak png. **Zip ASLA.** SendUserFile ile gönder.
    Türkçe kısa özet: başlıklar, ayak, süre, hangi senaryo planı, karar gerektiren şey.
-10. Arşiv: §5b kuralıyla videoyu, kapağı ve başlık/açıklamayı arşive kaydet (PC'de doğrudan; bulutta PC oturumu tamamlar).
+10. Arşiv: sıkıştırılmış iki mp4'ü `archive-media` dalına commit + push et (§5b ARŞİV YOLU); PC 13:00'te oradan indirip arşive koyar.
 11. Cümleler §2b kalıplarıyla; storybook ise §4b'den son videoda kullanılmamış bir `look.style` seç.
 
 ## 7. Konu havuzu (backlog) — kullanılanlar §9'da

@@ -1,9 +1,10 @@
 #!/usr/bin/env bash
-# PC daily job (CLAUDE.md §5b): pull the cloud's new Shorts and render them into the archive, because the cloud's mp4s
-# never reach this computer. Each id is rendered ONCE: out/archived_ids.txt remembers what was already archived, so videos
+# PC daily job (CLAUDE.md §5b): put the cloud's new Shorts into the archive. The cloud pushes each compressed mp4 to the
+# `archive-media` branch; this script DOWNLOADS it from there (seconds). Rendering locally (~40 min/video) is only a fallback. Each id is rendered ONCE: out/archived_ids.txt remembers what was already archived, so videos
 # the user deleted from the archive after uploading are never rendered again.
 cd "$(dirname "$0")"; export PYTHONUTF8=1
 ARC="$HOME/OneDrive/Masaüstü/The Softly Rising Arşiv/Bulut Shorts"
+MEDIA="https://raw.githubusercontent.com/sevdeuser-cpu/softly-rising/archive-media"
 LEDGER=out/archived_ids.txt; touch "$LEDGER"
 git pull -q origin main || echo "WARN git pull failed"
 IDS=$(python - <<'EOF'
@@ -15,6 +16,15 @@ EOF
 NEW=0
 for ID in $IDS; do
   tr -d '\r' < "$LEDGER" | grep -qx "$ID" && continue
+  mkdir -p "$ARC/$ID"
+  if curl -fsSL --retry 3 -o "$ARC/$ID/video.mp4.part" "$MEDIA/$ID.mp4" && [ "$(wc -c < "$ARC/$ID/video.mp4.part")" -gt 100000 ]; then
+    mv -f "$ARC/$ID/video.mp4.part" "$ARC/$ID/video.mp4"; NEW=$((NEW+1))
+    [ -f out/covers/${ID}_cover.png ] && cp out/covers/${ID}_cover.png "$ARC/$ID/kapak.png"
+    [ -f videos/$ID/metadata.md ] && sed 's/$/\r/' videos/$ID/metadata.md > "$ARC/$ID/baslik_aciklama.txt"
+    echo "$ID" >> "$LEDGER"; echo "OK $ID (downloaded)"; continue
+  fi
+  rm -f "$ARC/$ID/video.mp4.part"; echo "no download for $ID"
+  [ "${RENDER:-0}" = 1 ] || { echo "skip $ID (not on archive-media; run with RENDER=1 to render it here)"; rmdir "$ARC/$ID" 2>/dev/null; continue; }
   [ -f "videos/$ID/script.json" ] || { echo "skip $ID (no script)"; continue; }
   FMT=$(python -c "import json;print(json.load(open('videos/$ID/script.json')).get('format') or 'storybook')")
   if [ "$FMT" = storybook ]; then SC=$(python -c "import json;print(json.load(open('videos/$ID/script.json')).get('scenes',''))")
