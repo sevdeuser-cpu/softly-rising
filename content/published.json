@@ -1009,5 +1009,36 @@
   "scenes_count": 11,
   "duration": 58,
   "note": "What each sign texts after a fight: Aries vs Cancer, 3 rounds (10 min / midnight / next morning); twist: texting first != caring more; end: Aries texts first, Cancer says sorry first without words. New places: two facing windows over a narrow street, gas station, tiled bathroom, campsite tent, walk-in closet, playground seesaw, sunrise skatepark, dawn market, cable cars over a valley"
+ },
+ {
+  "id": "066_im_fine",
+  "source": "local",
+  "pillar": 1,
+  "format": "onescreen",
+  "structure": "S7 stop",
+  "opening": "question",
+  "technique": "rainy window + chat bubble",
+  "style": "moonlight",
+  "palette": "dusk",
+  "version": "v3 reach",
+  "date": "2026-12-16",
+  "duration": 10.6,
+  "note": "12 signs on one screen: what each means by I'm fine"
+ },
+ {
+  "id": "067_letter_sagittarius",
+  "source": "local",
+  "pillar": 1,
+  "format": "letter",
+  "structure": "S9 letter",
+  "opening": "direct address",
+  "technique": "ink letter that writes itself",
+  "style": "healing",
+  "palette": "royal",
+  "version": "v3 subscribe",
+  "series": "Letters You Never Got",
+  "date": "2026-12-16",
+  "duration": 35.5,
+  "note": "Sagittarius letter; promised next: Scorpio"
  }
 ]

@@ -101,6 +101,30 @@ Kaynak: kullanıcının astroloji referansları (astrohanetr: 7 gün, doğduğun
 - Seriler abone getirir: "Daily pick-a-card", "part 2" sözleri (verilen sözler §8'de takip edilir).
 - Her CTA'da abone/follow çağrısı + yorum/paylaşım çağrısı; açıklamada 🔔 satırı.
 
+## 3b. BÜYÜME DÜZENİ (16 Ara 2026, kullanıcı: "abone olmaya odaklı, büyüme odaklı içerikler… insanların duygularına hitap etsin" → plan sunuldu → "sen üret")
+**Bu bölüm §3'teki ~60 sn ve §4d'deki 15–25 sahne kuralını, §2'deki "S1 en fazla 10'da 1" kuralını günlük 2 video için GEÇERSİZ KILAR.**
+Araştırma (16 Ara, herkese açık sayfalar): kanal 47 abone / 8.942 izlenme (1000 izlenmede ~5 abone) → sorun erişim. Küçük kanallarda patlayan biçim:
+5–12 sn, TEK ekran, 12 burç kısa metin (584 aboneli kanalda 130–195 bin izlenme; abonesi az, 1000'de ~0,3). Abone getiren biçim: "bu mesaj sana" duygusal konuşma
+(Universal Law: 25 videoda 2.070 abone, 1000'de ~23). Sahte vaatleri kopyalanmaz.
+**Her gün 2 video:**
+1. **Erişim videosu (8–12 sn):** 12 burç (ya da 12 doğum ayı / sıralama 12→1) ilk kareden itibaren tek ekranda okunur; izleyici durdurup okur. Motor `engine/format_onescreen.html`
+   (script: `lead, bubble, foot, rows [[sembol, ad, cümle]]`). **Her videoda FARKLI mekân + başlık objesi + yerleşim** (066 = yağmurlu cam + konuşma balonu; tekrar yok). Satır ≤ 30 harf, bir duyguya dokunur.
+2. **Abone videosu (~35–45 sn): "Letters You Never Got" (Hiç Almadığın Mektuplar)** — her gün TEK burca mektup; armağan + gölge, ortada ters köşe ("But here's what nobody told you…"),
+   izin cümlesi, son: "Tomorrow, the letter is for <burç>. Follow, so yours finds you." Motor `engine/format_letter.html`; her mektup YENİ mürekkep çizimleri alır
+   (`engine/letters/<burç>.js`, 5 sayfa = 5 yeni çizim; `ln/wash/man` yardımcıları). Mekân/kağıt/ışık da 2–3 mektupta bir değişsin (mum → pencere önü → tren → kar…), yoksa şablon görünür.
+   Vaat edilen burç ertesi gün MUTLAKA gelir; kullanıcı mektupları tablo sırasıyla paylaşır.
+Sıra (bulut: üstü çizili olmayan ilk satırı yapar; gün değil sıra önemli):
+| # | Erişim videosu | Mektup |
+|---|---|---|
+| ~~1~~ | ~~"I'm fine" derken her burç ne demek ister~~ (066, PC) | ~~Yay: herkesi güldürürsün, kimse iyi misin demez~~ (067, PC; sonraki = Akrep) |
+| 2 | Kalbi vazgeçince her burç ne yapar | Akrep: "You're not cold. You just forget nothing." (sonraki = Balık) |
+| 3 | Doğum ayına göre duyman gereken cümle | Balık: "You felt it before they said it." (sonraki = Yengeç) |
+| 4 | Affetmesi en zor burçlar 12→1 (K10) | Yengeç: "You take care of everyone. Who takes care of you?" (sonraki = Oğlak) |
+| 5 | 2027 her burca neyi geri verir (para/sağlık vaadi yok) | Oğlak: "You had to be strong too early." (sonraki = Boğa) |
+| 6 | En derin seven burçlar 12→1 | Boğa: "You stayed longer than you should have." |
+| 7 | Dolunayda her burç neyi bırakmalı (24 Ara'dan önce) | Haftalık aşk açılımı #3 (verilen söz, ~23 Ara) |
+§2'nin palet sırası, §2b duygu kalıpları, ses kuralı ve sahte vaat yasağı aynen geçerli. ~7 gün sonra Studio'dan "videoya göre kazanılan abone" ile değerlendirilir; kullanıcıya abone garantisi verilmez.
+
 ## 4. Görsel motorlar (format) ve ses stilleri
 | format | motor | ses `style` | not |
 |---|---|---|---|
@@ -231,13 +255,14 @@ yerine bu model geçerlidir; §4b'nin SES profilleri ve yumuşak geçişleri kul
   **ZAMANSIZ KURALI (kullanıcı):** uzun tarotlarda tarih, "yeni yıl", ay adı, gökyüzü olayı YOK; anlatıcı "bu okumayı zamansız niyetledim, gördüğün andan itibaren etkili" der
   → video ne zaman karşısına çıkarsa izlenmeye devam eder. **MÜHÜRLEME (kullanıcı, zorunlu):** her uzun tarotun sonunda "okumayı mühürlemek için
   abone ol, yoruma *sealed + burcun* yaz (ör. sealed, Leo)" bölümü olur. Ateş senaryosu `videos/L05_fire_timeless`. "Pick a Pile" 30 gün senaryosu `videos/L05_pick_a_pile` (ileride, zamansız yapılarak).
+- **Uzun tarot durumu (15 Ara):** L05 Ateş yayınlandı; kullanıcı arşivden sildi, geri koyma. L06 Toprak bitti (15 Ara'da arşiv klasörü artık yoktu, sorulmadan geri koyma; kopyası `out/`ta). L07 Hava bitti (arşivde). L08 Su bitti (15 Ara, arşivde); dört element serisi tamam. Motor `engine/format_element.html` (`element`: fire/earth/air/water); uzun render `engine/render_long.js` (parça parça; kesilirse aynı komut kaldığı yerden devam eder).
 - **Uzun tarotların tanıtım Short'ları (13 Ara, kullanıcı: "uzun videoya bağlayacağım"):** `L05s_fire_pick` (S3 kart seç, 42 sn, royal) ve `L06s_earth_count` (S6 çubukları say,
   46 sn, dusk). Motor `engine/format_tarot_short.html` + `engine/tarot_cards.js` (uzun videonun kartları); son kart Short'ta ASLA açılmaz, izleyici uzun videoya gider.
 
 ## 6. GÜNLÜK GÖREV (her gün 2 Shorts — zamanlanmış görev bu bölümü uygular)
 1. `cd /home/user/softly-rising && git pull`; `models/` veya `node_modules/` yoksa `./setup.sh`.
 2. Bu dosyanın tamamını ve `content/published.json`'u oku (son 12 videonun structure/opening/format/style'ı).
-3. 2 konu seç: ÖNCE §7 "KULLANICI İSTEKLERİ" listesinden sıradaki (yapılanı ~~çiz~~); ikinci video ayak oranı 40/25/20/15'e göre, iki video **farklı ayaktan**, yayınlanmış konu tekrar etmez (§9 listesi).
+3. **16 Ara'dan beri konular §3b tablosundan sırayla alınır (erişim videosu + mektup);** tablo bitince §3b biçimleriyle yeni satırlar yazılır. Eski düzen (tablo dışında gerekirse): 2 konu seç: ÖNCE §7 "KULLANICI İSTEKLERİ" listesinden sıradaki (yapılanı ~~çiz~~); ikinci video ayak oranı 40/25/20/15'e göre, iki video **farklı ayaktan**, yayınlanmış konu tekrar etmez (§9 listesi).
    Aralık 2026'da videolardan biri §8 planının sıradaki satırı.
 4. Her video için §2 kurallarına göre **structure + opening + format + style** seç (son videolarla çakışmasın).
    **§4d zorunlu:** her video YENİ `engine/scenes_<slug>.js` + yeni SETS (önceki videolarda geçmeyen mekânlar), her cümle ayrı segment =
@@ -386,6 +411,10 @@ yerine bu model geçerlidir; §4b'nin SES profilleri ve yumuşak geçişleri kul
   şafakta nehir salı, gün doğumu tepesi; kartlar Kupa Altılısı / Kupa Sekizlisi / Mahkeme; `scenes_ex_tarot.js`) · 065 "After a Fight, One of These Signs Always Texts First:
   Aries vs Cancer" (Ayak 1; storybook × S11 duel 3 tur × cüretli iddia, royal, ember sesi, 58 sn, 11 sahne: karşılıklı iki pencere, benzin istasyonu, fayanslı banyo,
   kamp çadırı, giyinme odası, oyun parkı tahterevallisi, gün doğumu kaykay parkı, sabah pazarı, vadide iki teleferik; `scenes_after_fight.js`).
+
+- **16 Ara (PC, kullanıcı isteği "büyüme/abone odaklı… sen üret, karışık paylaşayım"):** §3b büyüme düzeni yazıldı. 066 "What Your Zodiac Sign Really Means by I'm Fine" (onescreen × yağmurlu cam ×
+  S7 stop × soru, dusk, moonlight sesi, 10,5 sn) · 067 "Letters You Never Got: Sagittarius" (letter × kendini yazan mürekkep mektup × S9 letter × doğrudan hitap, royal, healing sesi, 35,5 sn).
+  Kullanıcı arşivdeki yüklenmemiş videolarla karışık paylaşıyor; arşivde hâlâ duran = çoğunlukla yüklenmemiş.
 
 ## 10. Bekleyenler
 - Google Cloud API anahtarı (TTS / YouTube Data API / Gemini) — gelmedi.

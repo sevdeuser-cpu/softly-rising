@@ -1,0 +1,11 @@
+{
+ "title": "What Your Sign Means by I'm Fine",
+ "format": "onescreen", "technique": "rainy window + chat bubble", "palette": "dusk", "ending": "loop", "style": "moonlight", "look": {"style": "moonlight"},
+ "voice": "af_nicole:0.7,af_heart:0.3", "speed": 1.05,
+ "lead": "WHAT YOUR SIGN MEANS BY", "bubble": "“I’m fine.”", "foot": "was I right about yours?",
+ "rows": [["♈","Aries","I’m hurt, so I’ll act angry."],["♉","Taurus","I’ve needed a hug for weeks."],["♊","Gemini","I joke so you won’t ask."],["♋","Cancer","I cried before you called."],["♌","Leo","I wish you had noticed."],["♍","Virgo","I’m tired of holding it all."],["♎","Libra","I don’t want to upset you."],["♏","Scorpio","I know more than I’m saying."],["♐","Sagittarius","If I stop moving, I’ll feel it."],["♑","Capricorn","I can’t ask for help."],["♒","Aquarius","I left the room in my head."],["♓","Pisces","I’m not. Please ask me twice."]],
+ "segments": [
+  {"id": "hook", "text": "This is what your sign really means… when they say, I'm fine."},
+  {"id": "cta", "pre": 3.2, "text": "Tell me your sign. Was I right?"}
+ ]
+}

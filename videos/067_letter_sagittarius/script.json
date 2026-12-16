@@ -1,0 +1,17 @@
+{
+ "title": "Letters You Never Got: Sagittarius",
+ "format": "letter", "technique": "ink letter that writes itself", "palette": "royal", "ending": "loop", "style": "healing", "look": {"style": "healing"},
+ "voice": "af_nicole:0.7,af_heart:0.3", "speed": 1.05, "gap": 0.42,
+ "letters": "sagittarius.js", "series": "LETTERS YOU NEVER GOT", "seal": "♐", "name": "Sagittarius", "nextseal": "♏", "nextname": "Scorpio",
+ "hooklines": ["Sagittarius, someone", "should have sent you this."], "ctalines": ["Tomorrow: Scorpio.", "Don’t miss yours."],
+ "keys": ["okay", "leave", "go", "none", "quieter", "missed", "tired"],
+ "segments": [
+  {"id": "hook", "text": "Sagittarius, someone should have sent you this letter."},
+  {"id": "p1", "title": "1", "sketch": "party", "text": "You make every room laugh. So nobody asks if you're okay."},
+  {"id": "p2", "title": "2", "sketch": "door", "text": "They think you leave because you don't care. You leave before anyone can ask you to go."},
+  {"id": "p3", "title": "3", "sketch": "lanterns", "text": "You hand everyone hope… and walk home with none left for you."},
+  {"id": "p4", "title": "4", "sketch": "chair", "text": "But here's what nobody told you. The room gets quieter when you're gone. You are missed."},
+  {"id": "p5", "title": "5", "sketch": "stars", "text": "So tonight, you don't have to be the fun one. You're allowed to be tired."},
+  {"id": "cta", "text": "Tomorrow, the letter is for Scorpio. Follow, so yours finds you."}
+ ]
+}
