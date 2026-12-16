@@ -1,0 +1,112 @@
+{
+ "title": "Pick a Card: Is Your Ex Coming Back?",
+ "scenes": "scenes_ex_tarot.js",
+ "palette": "dusk",
+ "look": {
+  "style": "moonlight",
+  "palette": "rising"
+ },
+ "hook": [
+  "STILL CHECKING THEIR PROFILE?",
+  "pick one card —",
+  "ARE THEY COMING BACK?"
+ ],
+ "keys": [
+  "stop scrolling",
+  "coming back",
+  "number",
+  "Six of Cups",
+  "remember",
+  "Eight of Cups",
+  "kindest no",
+  "Judgement",
+  "you",
+  "allowed",
+  "Comment"
+ ],
+ "format": "storybook",
+ "voice": "af_nicole:0.7,af_heart:0.3",
+ "speed": 1.1,
+ "ending": "loop",
+ "segments": [
+  {
+   "id": "hook",
+   "set": "canal",
+   "text": "If you still check their profile at night, stop scrolling. One of these three cards knows if they're coming back."
+  },
+  {
+   "id": "count",
+   "set": "canal2",
+   "text": "Pick one. One, two, or three. Hold your number."
+  },
+  {
+   "id": "c1a",
+   "set": "spread",
+   "text": "Card one: the Six of Cups.",
+   "title": "CARD 1",
+   "glyph": "✦",
+   "sub": "six of cups"
+  },
+  {
+   "id": "c1b",
+   "set": "schoolyard",
+   "text": "They remember you more than they show.",
+   "title": "CARD 1",
+   "glyph": "✦",
+   "sub": "six of cups"
+  },
+  {
+   "id": "c1c",
+   "set": "schoolyard2",
+   "text": "But ask yourself: do you want them back, or the old you?",
+   "title": "CARD 1",
+   "glyph": "✦",
+   "sub": "six of cups"
+  },
+  {
+   "id": "c2a",
+   "set": "spread2",
+   "text": "Card two: the Eight of Cups.",
+   "title": "CARD 2",
+   "glyph": "☾",
+   "sub": "eight of cups"
+  },
+  {
+   "id": "c2b",
+   "set": "cupshore",
+   "text": "No. And it's the kindest no. Nothing new fits in hands that are still full.",
+   "title": "CARD 2",
+   "glyph": "☾",
+   "sub": "eight of cups"
+  },
+  {
+   "id": "c3a",
+   "set": "spread3",
+   "text": "Card three: Judgement.",
+   "title": "CARD 3",
+   "glyph": "✧",
+   "sub": "judgement"
+  },
+  {
+   "id": "c3b",
+   "set": "ferry",
+   "text": "Someone does come back. It's you, the version of you they couldn't keep.",
+   "title": "CARD 3",
+   "glyph": "✧",
+   "sub": "judgement"
+  },
+  {
+   "id": "c3c",
+   "set": "dawnhill",
+   "text": "Read that twice. You're allowed to stop waiting tonight.",
+   "title": "CARD 3",
+   "glyph": "✧",
+   "sub": "judgement"
+  },
+  {
+   "id": "cta",
+   "set": "canal3",
+   "text": "Comment your number, follow for next week's love reading, and if you still check their profile…"
+  }
+ ]
+}

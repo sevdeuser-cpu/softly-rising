@@ -1,0 +1,110 @@
+{
+ "title": "After a Fight: Aries vs Cancer",
+ "scenes": "scenes_after_fight.js",
+ "palette": "royal",
+ "look": {
+  "style": "ember",
+  "palette": "rising"
+ },
+ "hook": [
+  "AFTER A FIGHT",
+  "one always texts first…",
+  "ARIES VS CANCER"
+ ],
+ "keys": [
+  "texts first",
+  "another country",
+  "ten minutes",
+  "typed",
+  "kitchen",
+  "Midnight",
+  "asleep",
+  "rereading",
+  "no one tells you",
+  "cares more",
+  "morning",
+  "meme",
+  "breakfast",
+  "sorry",
+  "Comment"
+ ],
+ "format": "storybook",
+ "voice": "af_nicole:0.7,af_heart:0.3",
+ "speed": 1.1,
+ "ending": "loop",
+ "segments": [
+  {
+   "id": "hook",
+   "set": "windows",
+   "text": "After a fight, one of these two signs always texts first. The other would rather move to another country."
+  },
+  {
+   "id": "intro",
+   "set": "windows2",
+   "text": "Aries on the left. Cancer on the right. Three rounds."
+  },
+  {
+   "id": "r1l",
+   "set": "gasstation",
+   "text": "Round one, ten minutes later. Aries has typed, deleted, and typed again: are we good?",
+   "title": "ROUND 1",
+   "glyph": "♈",
+   "sub": "ten minutes later"
+  },
+  {
+   "id": "r1r",
+   "set": "bathroom",
+   "text": "Cancer is scrubbing the whole bathroom. Twice.",
+   "title": "ROUND 1",
+   "glyph": "♋",
+   "sub": "ten minutes later"
+  },
+  {
+   "id": "r2l",
+   "set": "campsite",
+   "text": "Round two, midnight. Aries is asleep. Fight forgotten.",
+   "title": "ROUND 2",
+   "glyph": "♈",
+   "sub": "midnight"
+  },
+  {
+   "id": "r2r",
+   "set": "closet",
+   "text": "Cancer is on the closet floor, rereading every message from last year.",
+   "title": "ROUND 2",
+   "glyph": "♋",
+   "sub": "midnight"
+  },
+  {
+   "id": "twist",
+   "set": "seesaw",
+   "text": "But here's what no one tells you: the one who texts first isn't always the one who cares more."
+  },
+  {
+   "id": "r3l",
+   "set": "skatepark",
+   "text": "Round three, the next morning. Aries sends a meme, like nothing happened.",
+   "title": "ROUND 3",
+   "glyph": "♈",
+   "sub": "next morning"
+  },
+  {
+   "id": "r3r",
+   "set": "market",
+   "text": "Cancer leaves your favourite breakfast at your door. No note.",
+   "title": "ROUND 3",
+   "glyph": "♋",
+   "sub": "next morning"
+  },
+  {
+   "id": "end",
+   "set": "cablecar",
+   "text": "So who texted first? Aries. Who said sorry first? Cancer, without a single word."
+  },
+  {
+   "id": "cta",
+   "set": "windows3",
+   "text": "Comment which one you are, follow for more, and remember:"
+  }
+ ]
+}

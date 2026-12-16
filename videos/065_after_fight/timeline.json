@@ -1,0 +1,695 @@
+{
+ "duration": 59.012,
+ "segments": [
+  {
+   "id": "hook",
+   "set": "windows",
+   "text": "After a fight, one of these two signs always texts first. The other would rather move to another country.",
+   "start": 0.12,
+   "end": 7.791,
+   "words": [
+    {
+     "w": "After",
+     "t": 0.12
+    },
+    {
+     "w": "a",
+     "t": 0.53
+    },
+    {
+     "w": "fight,",
+     "t": 0.706
+    },
+    {
+     "w": "one",
+     "t": 1.291
+    },
+    {
+     "w": "of",
+     "t": 1.584
+    },
+    {
+     "w": "these",
+     "t": 1.818
+    },
+    {
+     "w": "two",
+     "t": 2.228
+    },
+    {
+     "w": "signs",
+     "t": 2.521
+    },
+    {
+     "w": "always",
+     "t": 2.931
+    },
+    {
+     "w": "texts",
+     "t": 3.399
+    },
+    {
+     "w": "first.",
+     "t": 3.809
+    },
+    {
+     "w": "The",
+     "t": 4.395
+    },
+    {
+     "w": "other",
+     "t": 4.687
+    },
+    {
+     "w": "would",
+     "t": 5.097
+    },
+    {
+     "w": "rather",
+     "t": 5.507
+    },
+    {
+     "w": "move",
+     "t": 5.976
+    },
+    {
+     "w": "to",
+     "t": 6.327
+    },
+    {
+     "w": "another",
+     "t": 6.561
+    },
+    {
+     "w": "country.",
+     "t": 7.088
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "set": "windows2",
+   "text": "Aries on the left. Cancer on the right. Three rounds.",
+   "start": 8.011,
+   "end": 11.988,
+   "words": [
+    {
+     "w": "Aries",
+     "t": 8.011
+    },
+    {
+     "w": "on",
+     "t": 8.409
+    },
+    {
+     "w": "the",
+     "t": 8.636
+    },
+    {
+     "w": "left.",
+     "t": 8.92
+    },
+    {
+     "w": "Cancer",
+     "t": 9.431
+    },
+    {
+     "w": "on",
+     "t": 9.886
+    },
+    {
+     "w": "the",
+     "t": 10.113
+    },
+    {
+     "w": "right.",
+     "t": 10.397
+    },
+    {
+     "w": "Three",
+     "t": 10.965
+    },
+    {
+     "w": "rounds.",
+     "t": 11.363
+    }
+   ]
+  },
+  {
+   "id": "r1l",
+   "set": "gasstation",
+   "text": "Round one, ten minutes later. Aries has typed, deleted, and typed again: are we good?",
+   "title": "ROUND 1",
+   "glyph": "\u2648",
+   "sub": "ten minutes later",
+   "start": 12.208,
+   "end": 18.93,
+   "words": [
+    {
+     "w": "Round",
+     "t": 12.208
+    },
+    {
+     "w": "one,",
+     "t": 12.636
+    },
+    {
+     "w": "ten",
+     "t": 13.125
+    },
+    {
+     "w": "minutes",
+     "t": 13.43
+    },
+    {
+     "w": "later.",
+     "t": 13.98
+    },
+    {
+     "w": "Aries",
+     "t": 14.591
+    },
+    {
+     "w": "has",
+     "t": 15.019
+    },
+    {
+     "w": "typed,",
+     "t": 15.325
+    },
+    {
+     "w": "deleted,",
+     "t": 15.936
+    },
+    {
+     "w": "and",
+     "t": 16.669
+    },
+    {
+     "w": "typed",
+     "t": 16.975
+    },
+    {
+     "w": "again:",
+     "t": 17.403
+    },
+    {
+     "w": "are",
+     "t": 17.83
+    },
+    {
+     "w": "we",
+     "t": 18.136
+    },
+    {
+     "w": "good?",
+     "t": 18.38
+    }
+   ]
+  },
+  {
+   "id": "r1r",
+   "set": "bathroom",
+   "text": "Cancer is scrubbing the whole bathroom. Twice.",
+   "title": "ROUND 1",
+   "glyph": "\u264b",
+   "sub": "ten minutes later",
+   "start": 19.15,
+   "end": 22.295,
+   "words": [
+    {
+     "w": "Cancer",
+     "t": 19.15
+    },
+    {
+     "w": "is",
+     "t": 19.584
+    },
+    {
+     "w": "scrubbing",
+     "t": 19.801
+    },
+    {
+     "w": "the",
+     "t": 20.397
+    },
+    {
+     "w": "whole",
+     "t": 20.669
+    },
+    {
+     "w": "bathroom.",
+     "t": 21.048
+    },
+    {
+     "w": "Twice.",
+     "t": 21.753
+    }
+   ]
+  },
+  {
+   "id": "r2l",
+   "set": "campsite",
+   "text": "Round two, midnight. Aries is asleep. Fight forgotten.",
+   "title": "ROUND 2",
+   "glyph": "\u2648",
+   "sub": "midnight",
+   "start": 22.515,
+   "end": 26.4,
+   "words": [
+    {
+     "w": "Round",
+     "t": 22.515
+    },
+    {
+     "w": "two,",
+     "t": 22.898
+    },
+    {
+     "w": "midnight.",
+     "t": 23.336
+    },
+    {
+     "w": "Aries",
+     "t": 24.047
+    },
+    {
+     "w": "is",
+     "t": 24.43
+    },
+    {
+     "w": "asleep.",
+     "t": 24.649
+    },
+    {
+     "w": "Fight",
+     "t": 25.251
+    },
+    {
+     "w": "forgotten.",
+     "t": 25.634
+    }
+   ]
+  },
+  {
+   "id": "r2r",
+   "set": "closet",
+   "text": "Cancer is on the closet floor, rereading every message from last year.",
+   "title": "ROUND 2",
+   "glyph": "\u264b",
+   "sub": "midnight",
+   "start": 26.62,
+   "end": 31.461,
+   "words": [
+    {
+     "w": "Cancer",
+     "t": 26.62
+    },
+    {
+     "w": "is",
+     "t": 27.065
+    },
+    {
+     "w": "on",
+     "t": 27.288
+    },
+    {
+     "w": "the",
+     "t": 27.51
+    },
+    {
+     "w": "closet",
+     "t": 27.789
+    },
+    {
+     "w": "floor,",
+     "t": 28.234
+    },
+    {
+     "w": "rereading",
+     "t": 28.79
+    },
+    {
+     "w": "every",
+     "t": 29.402
+    },
+    {
+     "w": "message",
+     "t": 29.792
+    },
+    {
+     "w": "from",
+     "t": 30.293
+    },
+    {
+     "w": "last",
+     "t": 30.627
+    },
+    {
+     "w": "year.",
+     "t": 30.96
+    }
+   ]
+  },
+  {
+   "id": "twist",
+   "set": "seesaw",
+   "text": "But here's what no one tells you: the one who texts first isn't always the one who cares more.",
+   "start": 31.681,
+   "end": 38.296,
+   "words": [
+    {
+     "w": "But",
+     "t": 31.681
+    },
+    {
+     "w": "here's",
+     "t": 31.969
+    },
+    {
+     "w": "what",
+     "t": 32.429
+    },
+    {
+     "w": "no",
+     "t": 32.774
+    },
+    {
+     "w": "one",
+     "t": 33.004
+    },
+    {
+     "w": "tells",
+     "t": 33.292
+    },
+    {
+     "w": "you:",
+     "t": 33.694
+    },
+    {
+     "w": "the",
+     "t": 33.982
+    },
+    {
+     "w": "one",
+     "t": 34.27
+    },
+    {
+     "w": "who",
+     "t": 34.557
+    },
+    {
+     "w": "texts",
+     "t": 34.845
+    },
+    {
+     "w": "first",
+     "t": 35.248
+    },
+    {
+     "w": "isn't",
+     "t": 35.65
+    },
+    {
+     "w": "always",
+     "t": 36.053
+    },
+    {
+     "w": "the",
+     "t": 36.513
+    },
+    {
+     "w": "one",
+     "t": 36.801
+    },
+    {
+     "w": "who",
+     "t": 37.088
+    },
+    {
+     "w": "cares",
+     "t": 37.376
+    },
+    {
+     "w": "more.",
+     "t": 37.778
+    }
+   ]
+  },
+  {
+   "id": "r3l",
+   "set": "skatepark",
+   "text": "Round three, the next morning. Aries sends a meme, like nothing happened.",
+   "title": "ROUND 3",
+   "glyph": "\u2648",
+   "sub": "next morning",
+   "start": 38.516,
+   "end": 43.83,
+   "words": [
+    {
+     "w": "Round",
+     "t": 38.516
+    },
+    {
+     "w": "three,",
+     "t": 38.912
+    },
+    {
+     "w": "the",
+     "t": 39.477
+    },
+    {
+     "w": "next",
+     "t": 39.76
+    },
+    {
+     "w": "morning.",
+     "t": 40.099
+    },
+    {
+     "w": "Aries",
+     "t": 40.777
+    },
+    {
+     "w": "sends",
+     "t": 41.173
+    },
+    {
+     "w": "a",
+     "t": 41.569
+    },
+    {
+     "w": "meme,",
+     "t": 41.738
+    },
+    {
+     "w": "like",
+     "t": 42.247
+    },
+    {
+     "w": "nothing",
+     "t": 42.586
+    },
+    {
+     "w": "happened.",
+     "t": 43.095
+    }
+   ]
+  },
+  {
+   "id": "r3r",
+   "set": "market",
+   "text": "Cancer leaves your favourite breakfast at your door. No note.",
+   "title": "ROUND 3",
+   "glyph": "\u264b",
+   "sub": "next morning",
+   "start": 44.05,
+   "end": 48.21,
+   "words": [
+    {
+     "w": "Cancer",
+     "t": 44.05
+    },
+    {
+     "w": "leaves",
+     "t": 44.488
+    },
+    {
+     "w": "your",
+     "t": 44.926
+    },
+    {
+     "w": "favourite",
+     "t": 45.254
+    },
+    {
+     "w": "breakfast",
+     "t": 45.856
+    },
+    {
+     "w": "at",
+     "t": 46.458
+    },
+    {
+     "w": "your",
+     "t": 46.677
+    },
+    {
+     "w": "door.",
+     "t": 47.006
+    },
+    {
+     "w": "No",
+     "t": 47.498
+    },
+    {
+     "w": "note.",
+     "t": 47.717
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "set": "cablecar",
+   "text": "So who texted first? Aries. Who said sorry first? Cancer, without a single word.",
+   "start": 48.43,
+   "end": 54.564,
+   "words": [
+    {
+     "w": "So",
+     "t": 48.43
+    },
+    {
+     "w": "who",
+     "t": 48.664
+    },
+    {
+     "w": "texted",
+     "t": 48.956
+    },
+    {
+     "w": "first?",
+     "t": 49.423
+    },
+    {
+     "w": "Aries.",
+     "t": 50.007
+    },
+    {
+     "w": "Who",
+     "t": 50.592
+    },
+    {
+     "w": "said",
+     "t": 50.884
+    },
+    {
+     "w": "sorry",
+     "t": 51.234
+    },
+    {
+     "w": "first?",
+     "t": 51.643
+    },
+    {
+     "w": "Cancer,",
+     "t": 52.228
+    },
+    {
+     "w": "without",
+     "t": 52.87
+    },
+    {
+     "w": "a",
+     "t": 53.396
+    },
+    {
+     "w": "single",
+     "t": 53.571
+    },
+    {
+     "w": "word.",
+     "t": 54.039
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "set": "windows3",
+   "text": "Comment which one you are, follow for more, and remember:",
+   "start": 54.784,
+   "end": 58.442,
+   "words": [
+    {
+     "w": "Comment",
+     "t": 54.784
+    },
+    {
+     "w": "which",
+     "t": 55.248
+    },
+    {
+     "w": "one",
+     "t": 55.609
+    },
+    {
+     "w": "you",
+     "t": 55.866
+    },
+    {
+     "w": "are,",
+     "t": 56.124
+    },
+    {
+     "w": "follow",
+     "t": 56.536
+    },
+    {
+     "w": "for",
+     "t": 56.948
+    },
+    {
+     "w": "more,",
+     "t": 57.206
+    },
+    {
+     "w": "and",
+     "t": 57.669
+    },
+    {
+     "w": "remember:",
+     "t": 57.927
+    }
+   ]
+  }
+ ],
+ "hook": [
+  "AFTER A FIGHT",
+  "one always texts first\u2026",
+  "ARIES VS CANCER"
+ ],
+ "keys": [
+  "texts first",
+  "another country",
+  "ten minutes",
+  "typed",
+  "kitchen",
+  "Midnight",
+  "asleep",
+  "rereading",
+  "no one tells you",
+  "cares more",
+  "morning",
+  "meme",
+  "breakfast",
+  "sorry",
+  "Comment"
+ ],
+ "look": {
+  "style": "ember",
+  "palette": "rising"
+ },
+ "format": "storybook",
+ "ending": "loop",
+ "palette": "royal"
+}

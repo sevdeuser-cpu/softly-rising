@@ -975,5 +975,39 @@
   "scenes_count": 16,
   "duration": 68,
   "note": "Origins of the 12 zodiac glyphs: each picture draws itself, then the glyph glows over it; twist: Virgo origin debated (maiden / wheat / letter). New places: firelit cave, ram pasture, bull meadow, desert ruin pillars, tide pool, savanna, harvest-moon wheat, sea horizon jetty, dunes, red canyon, sea cliff, fern waterfall, lagoon, writing desk"
+ },
+ {
+  "id": "064_ex_tarot",
+  "pillar": 2,
+  "format": "storybook",
+  "structure": "S3 pick",
+  "opening": "direct address",
+  "technique": "flat vector storybook",
+  "style": "moonlight",
+  "palette": "dusk",
+  "version": "v2",
+  "date": "2026-12-16",
+  "plan": "K9",
+  "series": "weekly love reading #2",
+  "scenes": "scenes_ex_tarot.js",
+  "scenes_count": 11,
+  "duration": 43,
+  "note": "K9 is your ex coming back: Six of Cups (they remember / old you), Eight of Cups (the kindest no), Judgement (the one who comes back is you). New places: lantern canal boat, dusk schoolyard swing, moonlit shore with eight cups + cliff path, river ferry at first light, dawn hilltop"
+ },
+ {
+  "id": "065_after_fight",
+  "pillar": 1,
+  "format": "storybook",
+  "structure": "S11 duel",
+  "opening": "bold claim",
+  "technique": "flat vector storybook",
+  "style": "ember",
+  "palette": "royal",
+  "version": "v2",
+  "date": "2026-12-16",
+  "scenes": "scenes_after_fight.js",
+  "scenes_count": 11,
+  "duration": 58,
+  "note": "What each sign texts after a fight: Aries vs Cancer, 3 rounds (10 min / midnight / next morning); twist: texting first != caring more; end: Aries texts first, Cancer says sorry first without words. New places: two facing windows over a narrow street, gas station, tiled bathroom, campsite tent, walk-in closet, playground seesaw, sunrise skatepark, dawn market, cable cars over a valley"
  }
 ]

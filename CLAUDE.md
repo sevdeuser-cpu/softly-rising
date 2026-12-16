@@ -267,12 +267,12 @@ yerine bu model geçerlidir; §4b'nin SES profilleri ve yumuşak geçişleri kul
   | ~~K6~~ | ~~En hızlı vs en yavaş âşık olan burç~~ (058, S11 son 6'da olduğu için S12 timeline ile) | 1 | S11 duel | İki burç kapışır, 3 tur, kazananı izleyici yorumlar |
   | ~~K7~~ | ~~Seni gizlice özleyen burç~~ (060, S14 050'ye çok benzeyeceği için S13 chatstory ile) | 1 | S14 secret | Harf harf açılan burç adı, son karede tamamlanır |
   | ~~K8~~ | ~~Her burcun aşktaki red flag'i~~ (062) | 1 | S7 stop | 12 kısa red flag hızla akar, "kendi burcunda durdur" (S7 için storybook'ta hızlı akış sahnesi yazılır) |
-  | K9 | Eski sevgilin geri döner mi? (evet/hayır tarot) | 2 | S6 quiz / S3 pick | "İlk gördüğün sembol" ya da 3 kart; cevap sonda |
+  | ~~K9~~ | ~~Eski sevgilin geri döner mi? (evet/hayır tarot)~~ (064, haftalık aşk açılımı #2) | 2 | S6 quiz / S3 pick | "İlk gördüğün sembol" ya da 3 kart; cevap sonda |
   | K10 | Asla affetmeyen burçlar | 1 | S10 mythfact | "Scorpios never forgive" mit → gerçek; sonda asıl affetmeyen burç |
   Kurallar yine geçerli: §2 eksenleri, §4d yeni mekânlar, sahte vaat yok (ör. "kartta isim var" deme), içerik cinsiyetsiz.
 - Ayak 1: what each sign needs after a breakup · what each sign's silence means · the one thing each sign can't resist ·
   what each sign needs to hear today · how each sign protects the people they love · the moment each sign falls in love ·
-  what each sign is secretly afraid of losing · what each sign texts after a fight · ~~how each sign replies to "we need to talk"~~ (042, Akrep vs İkizler düello; başka ikililerle seri olabilir)
+  what each sign is secretly afraid of losing · ~~what each sign texts after a fight~~ (065, Koç vs Yengeç düello; başka ikililerle seri olabilir) · ~~how each sign replies to "we need to talk"~~ (042, Akrep vs İkizler düello; başka ikililerle seri olabilir)
   (S1 liste yerine POV/düello/mektup/durdur-oku planlarıyla anlat).
 - Ayak 2: ~~master numbers 11/22/33~~ (040, 032'nin sözü tutuldu) · ~~born at night vs morning~~ (057, S11 düello) · ~~birth-year last digit & Chinese element~~ (049) ·
   ~~the tarot card your birth number points to~~ (061).
@@ -381,9 +381,14 @@ yerine bu model geçerlidir; §4b'nin SES profilleri ve yumuşak geçişleri kul
   15 sahne: gar holü split-flap pano, boks ringi, hamak, atari salonu, karanlık oda, buz pisti, bisiklet dükkânı, teras, satranç kulübü, havalimanı kapısı, çatı katı,
   bulaşık lavabosu, akvaryum; ters köşe "red flag = konuşan eski yara"; `scenes_red_flags.js`) · 063 "Why Does Leo's Symbol Look Like a Tail?" (Ayak 4; burç sembollerinin
   kökeni; storybook × S5 story × soru, royal, dawn sesi, 68 sn, 16 sahne: her resim kendini çizer, sembol üstünde parlar; ters köşe Başak'ın kökeni tartışmalı; `scenes_glyph_secrets.js`).
+- **16 Ara (bulut, günlük görev):** 064 "Still Checking Their Profile? Pick a Card: Are They Coming Back?" (K9 + haftalık aşk açılımı #2; storybook × S3 pick ×
+  doğrudan hitap, dusk, moonlight sesi, 43 sn, 11 sahne: fenerli kanalda kayık, alacakaranlıkta okul bahçesi salıncağı, sekiz kupalı ay ışığı kıyısı + yamaç patikası,
+  şafakta nehir salı, gün doğumu tepesi; kartlar Kupa Altılısı / Kupa Sekizlisi / Mahkeme; `scenes_ex_tarot.js`) · 065 "After a Fight, One of These Signs Always Texts First:
+  Aries vs Cancer" (Ayak 1; storybook × S11 duel 3 tur × cüretli iddia, royal, ember sesi, 58 sn, 11 sahne: karşılıklı iki pencere, benzin istasyonu, fayanslı banyo,
+  kamp çadırı, giyinme odası, oyun parkı tahterevallisi, gün doğumu kaykay parkı, sabah pazarı, vadide iki teleferik; `scenes_after_fight.js`).
 
 ## 10. Bekleyenler
 - Google Cloud API anahtarı (TTS / YouTube Data API / Gemini) — gelmedi.
 - Kullanıcıdan YouTube Studio verisi: Shorts "Görüntülendi / Kaydırıldı" yüzdesi (v2'nin etkisini ölçmek için).
-- Verilen sözler: aura part 2 (030) · haftalık aşk açılımı (051, ~16 Ara). (master numbers 040'ta yapıldı)
+- Verilen sözler: aura part 2 (030) · haftalık aşk açılımı (051 → #2 = 064 16 Ara; #3 ~23 Ara). (master numbers 040'ta yapıldı)
 - Banner alt sloganı, banner ≥2048×1152.
