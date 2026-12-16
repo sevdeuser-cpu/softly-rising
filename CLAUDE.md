@@ -415,6 +415,8 @@ yerine bu model geçerlidir; §4b'nin SES profilleri ve yumuşak geçişleri kul
 - **16 Ara (PC, kullanıcı isteği "büyüme/abone odaklı… sen üret, karışık paylaşayım"):** §3b büyüme düzeni yazıldı. 066 "What Your Zodiac Sign Really Means by I'm Fine" (onescreen × yağmurlu cam ×
   S7 stop × soru, dusk, moonlight sesi, 10,5 sn) · 067 "Letters You Never Got: Sagittarius" (letter × kendini yazan mürekkep mektup × S9 letter × doğrudan hitap, royal, healing sesi, 35,5 sn).
   Kullanıcı arşivdeki yüklenmemiş videolarla karışık paylaşıyor; arşivde hâlâ duran = çoğunlukla yüklenmemiş.
+  Önerilen sıra (günde 3: erişim + mektup + 1 arşiv): 17 Ara 044 · 18: 051 · 19: 041 · 20: 047 · 21: 064 · 22: 003 · 23: 062 · 24: 052 · sonra 054, 058, 065, 060, 061, 056, 057, 063, 040, 038, 010, 009.
+  Tarihi geçen: 013, 039, 055 (yükletme).
 
 ## 10. Bekleyenler
 - Google Cloud API anahtarı (TTS / YouTube Data API / Gemini) — gelmedi.
