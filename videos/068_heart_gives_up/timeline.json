@@ -1,0 +1,125 @@
+{
+ "duration": 11.726,
+ "segments": [
+  {
+   "id": "hook",
+   "text": "Pause on your sign. This is what you do when your heart finally says, I'm done.",
+   "start": 0.12,
+   "end": 5.529,
+   "words": [
+    {
+     "w": "Pause",
+     "t": 0.12
+    },
+    {
+     "w": "on",
+     "t": 0.491
+    },
+    {
+     "w": "your",
+     "t": 0.703
+    },
+    {
+     "w": "sign.",
+     "t": 1.021
+    },
+    {
+     "w": "This",
+     "t": 1.499
+    },
+    {
+     "w": "is",
+     "t": 1.817
+    },
+    {
+     "w": "what",
+     "t": 2.029
+    },
+    {
+     "w": "you",
+     "t": 2.347
+    },
+    {
+     "w": "do",
+     "t": 2.612
+    },
+    {
+     "w": "when",
+     "t": 2.824
+    },
+    {
+     "w": "your",
+     "t": 3.143
+    },
+    {
+     "w": "heart",
+     "t": 3.461
+    },
+    {
+     "w": "finally",
+     "t": 3.832
+    },
+    {
+     "w": "says,",
+     "t": 4.309
+    },
+    {
+     "w": "I'm",
+     "t": 4.786
+    },
+    {
+     "w": "done.",
+     "t": 5.052
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "pre": 3.2,
+   "text": "Tell me your sign. Have you been here?",
+   "start": 8.949,
+   "end": 11.156,
+   "words": [
+    {
+     "w": "Tell",
+     "t": 8.949
+    },
+    {
+     "w": "me",
+     "t": 9.209
+    },
+    {
+     "w": "your",
+     "t": 9.382
+    },
+    {
+     "w": "sign.",
+     "t": 9.641
+    },
+    {
+     "w": "Have",
+     "t": 10.031
+    },
+    {
+     "w": "you",
+     "t": 10.291
+    },
+    {
+     "w": "been",
+     "t": 10.507
+    },
+    {
+     "w": "here?",
+     "t": 10.767
+    }
+   ]
+  }
+ ],
+ "look": {
+  "style": "ember"
+ },
+ "style": "ember",
+ "format": "onescreen",
+ "ending": "loop",
+ "palette": "dusk"
+}

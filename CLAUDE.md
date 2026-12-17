@@ -108,7 +108,7 @@ Araştırma (16 Ara, herkese açık sayfalar): kanal 47 abone / 8.942 izlenme (1
 (Universal Law: 25 videoda 2.070 abone, 1000'de ~23). Sahte vaatleri kopyalanmaz.
 **Her gün 2 video:**
 1. **Erişim videosu (8–12 sn):** 12 burç (ya da 12 doğum ayı / sıralama 12→1) ilk kareden itibaren tek ekranda okunur; izleyici durdurup okur. Motor `engine/format_onescreen.html`
-   (script: `lead, bubble, foot, rows [[sembol, ad, cümle]]`). **Her videoda FARKLI mekân + başlık objesi + yerleşim** (066 = yağmurlu cam + konuşma balonu; tekrar yok). Satır ≤ 30 harf, bir duyguya dokunur.
+   (script: `lead, bubble, foot, rows [[sembol, ad, cümle]]`, `set`: "rain" (066) | "embers" (068); CTA segmentinde `"pre": 3.2` = okuma sessizliği, `build_voice.py` destekler). **Her videoda FARKLI mekân + başlık objesi + yerleşim** (066 = yağmurlu cam + konuşma balonu; tekrar yok). Satır ≤ 30 harf, bir duyguya dokunur.
 2. **Abone videosu (~35–45 sn): "Letters You Never Got" (Hiç Almadığın Mektuplar)** — her gün TEK burca mektup; armağan + gölge, ortada ters köşe ("But here's what nobody told you…"),
    izin cümlesi, son: "Tomorrow, the letter is for <burç>. Follow, so yours finds you." Motor `engine/format_letter.html`; her mektup YENİ mürekkep çizimleri alır
    (`engine/letters/<burç>.js`, 5 sayfa = 5 yeni çizim; `ln/wash/man` yardımcıları). Mekân/kağıt/ışık da 2–3 mektupta bir değişsin (mum → pencere önü → tren → kar…), yoksa şablon görünür.
@@ -117,7 +117,7 @@ Sıra (bulut: üstü çizili olmayan ilk satırı yapar; gün değil sıra önem
 | # | Erişim videosu | Mektup |
 |---|---|---|
 | ~~1~~ | ~~"I'm fine" derken her burç ne demek ister~~ (066, PC) | ~~Yay: herkesi güldürürsün, kimse iyi misin demez~~ (067, PC; sonraki = Akrep) |
-| 2 | Kalbi vazgeçince her burç ne yapar | Akrep: "You're not cold. You just forget nothing." (sonraki = Balık) |
+| ~~2~~ | ~~Kalbi vazgeçince her burç ne yapar~~ (068, set "embers": mum + yırtık kâğıt not) | ~~Akrep: "You're not cold. You just forget nothing."~~ (069; sonraki = Balık) |
 | 3 | Doğum ayına göre duyman gereken cümle | Balık: "You felt it before they said it." (sonraki = Yengeç) |
 | 4 | Affetmesi en zor burçlar 12→1 (K10) | Yengeç: "You take care of everyone. Who takes care of you?" (sonraki = Oğlak) |
 | 5 | 2027 her burca neyi geri verir (para/sağlık vaadi yok) | Oğlak: "You had to be strong too early." (sonraki = Boğa) |
@@ -417,6 +417,10 @@ yerine bu model geçerlidir; §4b'nin SES profilleri ve yumuşak geçişleri kul
   Kullanıcı arşivdeki yüklenmemiş videolarla karışık paylaşıyor; arşivde hâlâ duran = çoğunlukla yüklenmemiş.
   Önerilen sıra (günde 3: erişim + mektup + 1 arşiv): 17 Ara 044 · 18: 051 · 19: 041 · 20: 047 · 21: 064 · 22: 003 · 23: 062 · 24: 052 · sonra 054, 058, 065, 060, 061, 056, 057, 063, 040, 038, 010, 009.
   Tarihi geçen: 013, 039, 055 (yükletme).
+- **17 Ara (bulut, günlük görev, §3b satır 2):** 068 "What Each Zodiac Sign Does When Their Heart Says I'm Done" (onescreen × set "embers": karanlık oda, dibine kadar yanmış mum,
+  duman + kıvılcım, bantlı yırtık kâğıt not (Caveat) × S7 stop × meydan okuma, dusk, ember sesi, 11,7 sn) · 069 "Letters You Never Got: Scorpio" (letter × mürekkep mektup × S9 × doğrudan hitap,
+  royal, frost sesi, 40 sn; yeni çizimler `engine/letters/scorpio.js`: üç kilitli kapı + anahtar halkası, kalpli defter, deniz feneri, bağlı taş çuvalı + parlayan taş, aralık kapı). Söz: yarın Balık.
+  Not: mektup masası (mum + kâğıt) 067–069'da aynı; Balık'tan sonraki mektupta mekân/ışık değişmeli (§3b).
 
 ## 10. Bekleyenler
 - Google Cloud API anahtarı (TTS / YouTube Data API / Gemini) — gelmedi.

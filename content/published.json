@@ -1040,5 +1040,35 @@
   "date": "2026-12-16",
   "duration": 35.5,
   "note": "Sagittarius letter; promised next: Scorpio"
+ },
+ {
+  "id": "068_heart_gives_up",
+  "pillar": 1,
+  "format": "onescreen",
+  "structure": "S7 stop",
+  "opening": "challenge",
+  "style": "ember",
+  "palette": "dusk",
+  "technique": "candle smoke + torn paper note",
+  "version": "v3 reach",
+  "date": "2026-12-17",
+  "title": "What Each Zodiac Sign Does When Their Heart Says \"I'm Done\" 🕯️",
+  "duration": 11.7
+ },
+ {
+  "id": "069_letter_scorpio",
+  "pillar": 1,
+  "format": "letter",
+  "structure": "S9 letter",
+  "opening": "direct address",
+  "style": "frost",
+  "palette": "royal",
+  "technique": "ink letter that writes itself",
+  "version": "v3 subscribe",
+  "series": "Letters You Never Got",
+  "date": "2026-12-17",
+  "title": "Scorpio, Someone Should Have Sent You This Letter 💌 ♏",
+  "duration": 40.1,
+  "note": "Scorpio letter; promised next: Pisces"
  }
 ]

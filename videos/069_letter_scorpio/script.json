@@ -1,0 +1,17 @@
+{
+ "title": "Letters You Never Got: Scorpio",
+ "format": "letter", "technique": "ink letter that writes itself", "palette": "royal", "ending": "loop", "style": "frost", "look": {"style": "frost"},
+ "voice": "af_nicole:0.7,af_heart:0.3", "speed": 1.05, "gap": 0.42,
+ "letters": "scorpio.js", "series": "LETTERS YOU NEVER GOT", "seal": "♏", "name": "Scorpio", "nextseal": "♓", "nextname": "Pisces",
+ "hooklines": ["Scorpio, someone", "should have sent you this."], "ctalines": ["Tomorrow: Pisces.", "Don’t miss yours."],
+ "keys": ["cold", "leave", "no", "carrying", "allowed", "knock"],
+ "segments": [
+  {"id": "hook", "text": "Scorpio, someone should have sent you this letter."},
+  {"id": "p1", "title": "1", "sketch": "keys", "text": "They call you cold. But you only lock the doors that someone once kicked open."},
+  {"id": "p2", "title": "2", "sketch": "notebook", "text": "You forget nothing. Not the kindness, and not the moment someone chose to leave."},
+  {"id": "p3", "title": "3", "sketch": "lighthouse", "text": "You watch everyone so closely… because no one ever watched over you."},
+  {"id": "p4", "title": "4", "sketch": "stones", "text": "But here's what nobody told you. Remembering is not the same as carrying. You're allowed to put some of it down."},
+  {"id": "p5", "title": "5", "sketch": "doorajar", "text": "So tonight, leave one door open. Just a little. The right person will knock."},
+  {"id": "cta", "text": "Tomorrow, the letter is for Pisces. Follow, so yours finds you."}
+ ]
+}

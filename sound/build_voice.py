@@ -11,6 +11,8 @@ GAP = S.get("gap", GAP)   # stories breathe: longer pause between sentences
 TAIL = S.get("tail", TAIL)   # short demos can end sooner
 pieces, t, tl = [np.zeros(int(LEAD * SR))], LEAD, []
 for seg in S["segments"]:
+    if seg.get("pre"):   # onescreen reach videos: silent reading time before this segment
+        pieces.append(np.zeros(int(seg["pre"] * SR))); t += seg["pre"]
     a, sr = tts(seg["text"], S["voice"], S["speed"])
     a = resample_poly(a, SR, sr).astype(np.float32)
     # trim leading/trailing near-silence

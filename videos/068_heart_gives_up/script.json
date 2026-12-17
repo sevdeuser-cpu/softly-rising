@@ -1,0 +1,11 @@
+{
+ "title": "What Each Sign Does When Their Heart Says I'm Done",
+ "format": "onescreen", "technique": "candle smoke + torn paper note", "palette": "dusk", "ending": "loop", "style": "ember", "look": {"style": "ember"}, "set": "embers",
+ "voice": "af_nicole:0.7,af_heart:0.3", "speed": 1.05,
+ "lead": "WHEN YOUR SIGN'S HEART SAYS", "bubble": "“I’m done.”", "foot": "did yours already say it?",
+ "rows": [["♈","Aries","Stops fighting. That’s it."],["♉","Taurus","Stays… but the warmth is gone."],["♊","Gemini","Gets funny. Then gets gone."],["♋","Cancer","Keeps caring, from far away."],["♌","Leo","Stops performing for you."],["♍","Virgo","Stops fixing what you break."],["♎","Libra","Agrees with you. Too easily."],["♏","Scorpio","Goes silent. Forever."],["♐","Sagittarius","Already booked the ticket."],["♑","Capricorn","Removes you from the plan."],["♒","Aquarius","Detaches mid-conversation."],["♓","Pisces","Cries once, then lets go."]],
+ "segments": [
+  {"id": "hook", "text": "Pause on your sign. This is what you do when your heart finally says, I'm done."},
+  {"id": "cta", "pre": 3.2, "text": "Tell me your sign. Have you been here?"}
+ ]
+}

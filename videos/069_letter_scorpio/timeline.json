@@ -1,0 +1,466 @@
+{
+ "duration": 40.082,
+ "segments": [
+  {
+   "id": "hook",
+   "text": "Scorpio, someone should have sent you this letter.",
+   "start": 0.12,
+   "end": 2.673,
+   "words": [
+    {
+     "w": "Scorpio,",
+     "t": 0.12
+    },
+    {
+     "w": "someone",
+     "t": 0.606
+    },
+    {
+     "w": "should",
+     "t": 0.971
+    },
+    {
+     "w": "have",
+     "t": 1.295
+    },
+    {
+     "w": "sent",
+     "t": 1.538
+    },
+    {
+     "w": "you",
+     "t": 1.782
+    },
+    {
+     "w": "this",
+     "t": 1.984
+    },
+    {
+     "w": "letter.",
+     "t": 2.227
+    }
+   ]
+  },
+  {
+   "id": "p1",
+   "title": "1",
+   "sketch": "keys",
+   "text": "They call you cold. But you only lock the doors that someone once kicked open.",
+   "start": 3.093,
+   "end": 8.326,
+   "words": [
+    {
+     "w": "They",
+     "t": 3.093
+    },
+    {
+     "w": "call",
+     "t": 3.414
+    },
+    {
+     "w": "you",
+     "t": 3.734
+    },
+    {
+     "w": "cold.",
+     "t": 4.001
+    },
+    {
+     "w": "But",
+     "t": 4.482
+    },
+    {
+     "w": "you",
+     "t": 4.748
+    },
+    {
+     "w": "only",
+     "t": 5.015
+    },
+    {
+     "w": "lock",
+     "t": 5.336
+    },
+    {
+     "w": "the",
+     "t": 5.656
+    },
+    {
+     "w": "doors",
+     "t": 5.923
+    },
+    {
+     "w": "that",
+     "t": 6.297
+    },
+    {
+     "w": "someone",
+     "t": 6.617
+    },
+    {
+     "w": "once",
+     "t": 7.098
+    },
+    {
+     "w": "kicked",
+     "t": 7.418
+    },
+    {
+     "w": "open.",
+     "t": 7.845
+    }
+   ]
+  },
+  {
+   "id": "p2",
+   "title": "2",
+   "sketch": "notebook",
+   "text": "You forget nothing. Not the kindness, and not the moment someone chose to leave.",
+   "start": 8.746,
+   "end": 14.378,
+   "words": [
+    {
+     "w": "You",
+     "t": 8.746
+    },
+    {
+     "w": "forget",
+     "t": 9.025
+    },
+    {
+     "w": "nothing.",
+     "t": 9.471
+    },
+    {
+     "w": "Not",
+     "t": 10.14
+    },
+    {
+     "w": "the",
+     "t": 10.419
+    },
+    {
+     "w": "kindness,",
+     "t": 10.698
+    },
+    {
+     "w": "and",
+     "t": 11.423
+    },
+    {
+     "w": "not",
+     "t": 11.702
+    },
+    {
+     "w": "the",
+     "t": 11.98
+    },
+    {
+     "w": "moment",
+     "t": 12.259
+    },
+    {
+     "w": "someone",
+     "t": 12.705
+    },
+    {
+     "w": "chose",
+     "t": 13.207
+    },
+    {
+     "w": "to",
+     "t": 13.598
+    },
+    {
+     "w": "leave.",
+     "t": 13.821
+    }
+   ]
+  },
+  {
+   "id": "p3",
+   "title": "3",
+   "sketch": "lighthouse",
+   "text": "You watch everyone so closely\u2026 because no one ever watched over you.",
+   "start": 14.798,
+   "end": 19.802,
+   "words": [
+    {
+     "w": "You",
+     "t": 14.798
+    },
+    {
+     "w": "watch",
+     "t": 15.103
+    },
+    {
+     "w": "everyone",
+     "t": 15.531
+    },
+    {
+     "w": "so",
+     "t": 16.141
+    },
+    {
+     "w": "closely\u2026",
+     "t": 16.385
+    },
+    {
+     "w": "because",
+     "t": 16.934
+    },
+    {
+     "w": "no",
+     "t": 17.483
+    },
+    {
+     "w": "one",
+     "t": 17.727
+    },
+    {
+     "w": "ever",
+     "t": 18.032
+    },
+    {
+     "w": "watched",
+     "t": 18.398
+    },
+    {
+     "w": "over",
+     "t": 18.948
+    },
+    {
+     "w": "you.",
+     "t": 19.314
+    }
+   ]
+  },
+  {
+   "id": "p4",
+   "title": "4",
+   "sketch": "stones",
+   "text": "But here's what nobody told you. Remembering is not the same as carrying. You're allowed to put some of it down.",
+   "start": 20.222,
+   "end": 27.862,
+   "words": [
+    {
+     "w": "But",
+     "t": 20.222
+    },
+    {
+     "w": "here's",
+     "t": 20.495
+    },
+    {
+     "w": "what",
+     "t": 20.931
+    },
+    {
+     "w": "nobody",
+     "t": 21.259
+    },
+    {
+     "w": "told",
+     "t": 21.695
+    },
+    {
+     "w": "you.",
+     "t": 22.023
+    },
+    {
+     "w": "Remembering",
+     "t": 22.459
+    },
+    {
+     "w": "is",
+     "t": 23.169
+    },
+    {
+     "w": "not",
+     "t": 23.387
+    },
+    {
+     "w": "the",
+     "t": 23.66
+    },
+    {
+     "w": "same",
+     "t": 23.933
+    },
+    {
+     "w": "as",
+     "t": 24.26
+    },
+    {
+     "w": "carrying.",
+     "t": 24.478
+    },
+    {
+     "w": "You're",
+     "t": 25.188
+    },
+    {
+     "w": "allowed",
+     "t": 25.624
+    },
+    {
+     "w": "to",
+     "t": 26.116
+    },
+    {
+     "w": "put",
+     "t": 26.334
+    },
+    {
+     "w": "some",
+     "t": 26.607
+    },
+    {
+     "w": "of",
+     "t": 26.934
+    },
+    {
+     "w": "it",
+     "t": 27.152
+    },
+    {
+     "w": "down.",
+     "t": 27.371
+    }
+   ]
+  },
+  {
+   "id": "p5",
+   "title": "5",
+   "sketch": "doorajar",
+   "text": "So tonight, leave one door open. Just a little. The right person will knock.",
+   "start": 28.282,
+   "end": 34.041,
+   "words": [
+    {
+     "w": "So",
+     "t": 28.282
+    },
+    {
+     "w": "tonight,",
+     "t": 28.515
+    },
+    {
+     "w": "leave",
+     "t": 29.213
+    },
+    {
+     "w": "one",
+     "t": 29.62
+    },
+    {
+     "w": "door",
+     "t": 29.911
+    },
+    {
+     "w": "open.",
+     "t": 30.26
+    },
+    {
+     "w": "Just",
+     "t": 30.783
+    },
+    {
+     "w": "a",
+     "t": 31.132
+    },
+    {
+     "w": "little.",
+     "t": 31.307
+    },
+    {
+     "w": "The",
+     "t": 31.947
+    },
+    {
+     "w": "right",
+     "t": 32.238
+    },
+    {
+     "w": "person",
+     "t": 32.645
+    },
+    {
+     "w": "will",
+     "t": 33.11
+    },
+    {
+     "w": "knock.",
+     "t": 33.459
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "text": "Tomorrow, the letter is for Pisces. Follow, so yours finds you.",
+   "start": 34.461,
+   "end": 39.312,
+   "words": [
+    {
+     "w": "Tomorrow,",
+     "t": 34.461
+    },
+    {
+     "w": "the",
+     "t": 35.221
+    },
+    {
+     "w": "letter",
+     "t": 35.513
+    },
+    {
+     "w": "is",
+     "t": 35.981
+    },
+    {
+     "w": "for",
+     "t": 36.214
+    },
+    {
+     "w": "Pisces.",
+     "t": 36.507
+    },
+    {
+     "w": "Follow,",
+     "t": 37.15
+    },
+    {
+     "w": "so",
+     "t": 37.793
+    },
+    {
+     "w": "yours",
+     "t": 38.026
+    },
+    {
+     "w": "finds",
+     "t": 38.436
+    },
+    {
+     "w": "you.",
+     "t": 38.845
+    }
+   ]
+  }
+ ],
+ "keys": [
+  "cold",
+  "leave",
+  "no",
+  "carrying",
+  "allowed",
+  "knock"
+ ],
+ "look": {
+  "style": "frost"
+ },
+ "style": "frost",
+ "format": "letter",
+ "ending": "loop",
+ "palette": "royal"
+}
