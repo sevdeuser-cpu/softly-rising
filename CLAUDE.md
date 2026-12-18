@@ -108,7 +108,7 @@ Araştırma (16 Ara, herkese açık sayfalar): kanal 47 abone / 8.942 izlenme (1
 (Universal Law: 25 videoda 2.070 abone, 1000'de ~23). Sahte vaatleri kopyalanmaz.
 **Her gün 2 video:**
 1. **Erişim videosu (8–12 sn):** 12 burç (ya da 12 doğum ayı / sıralama 12→1) ilk kareden itibaren tek ekranda okunur; izleyici durdurup okur. Motor `engine/format_onescreen.html`
-   (script: `lead, bubble, foot, rows [[sembol, ad, cümle]]`, `set`: "rain" (066) | "embers" (068); CTA segmentinde `"pre": 3.2` = okuma sessizliği, `build_voice.py` destekler). **Her videoda FARKLI mekân + başlık objesi + yerleşim** (066 = yağmurlu cam + konuşma balonu; tekrar yok). Satır ≤ 30 harf, bir duyguya dokunur.
+   (script: `lead, bubble, foot, rows [[sembol, ad, cümle]]`, `set`: "rain" (066) | "embers" (068) | "lake" (070; `cols` + 4 elemanlı satır = iki sütun); CTA segmentinde `"pre": 3.2` = okuma sessizliği, `build_voice.py` destekler). **Her videoda FARKLI mekân + başlık objesi + yerleşim** (066 = yağmurlu cam + konuşma balonu; tekrar yok). Satır ≤ 30 harf, bir duyguya dokunur.
 2. **Abone videosu (~35–45 sn): "Letters You Never Got" (Hiç Almadığın Mektuplar)** — her gün TEK burca mektup; armağan + gölge, ortada ters köşe ("But here's what nobody told you…"),
    izin cümlesi, son: "Tomorrow, the letter is for <burç>. Follow, so yours finds you." Motor `engine/format_letter.html`; her mektup YENİ mürekkep çizimleri alır
    (`engine/letters/<burç>.js`, 5 sayfa = 5 yeni çizim; `ln/wash/man` yardımcıları). Mekân/kağıt/ışık da 2–3 mektupta bir değişsin (mum → pencere önü → tren → kar…), yoksa şablon görünür.
@@ -118,7 +118,7 @@ Sıra (bulut: üstü çizili olmayan ilk satırı yapar; gün değil sıra önem
 |---|---|---|
 | ~~1~~ | ~~"I'm fine" derken her burç ne demek ister~~ (066, PC) | ~~Yay: herkesi güldürürsün, kimse iyi misin demez~~ (067, PC; sonraki = Akrep) |
 | ~~2~~ | ~~Kalbi vazgeçince her burç ne yapar~~ (068, set "embers": mum + yırtık kâğıt not) | ~~Akrep: "You're not cold. You just forget nothing."~~ (069; sonraki = Balık) |
-| 3 | *(18 Ara §3c)* "Your Soulmate Sign vs the Sign That Breaks You" — 12 satır `sembol, burç, ♥ eş / ✕ kırıcı` (ikili biçim: UTK 49B, RIZ 15B); alt pill "find yours" | Balık: "You felt it before they said it." (sonraki = Yengeç) |
+| ~~3~~ | ~~*(18 Ara §3c)* "Your Soulmate Sign vs the Sign That Breaks You"~~ (070, set "lake": ay ışıklı iskele + altın başlık plaketi, iki sütun ♥/✕, pill) | ~~Balık: "You felt it before they said it."~~ (071; sonraki = Yengeç) |
 | 4 | *(18 Ara)* "Zodiac Signs Ranked: Hardest to Forgive" 12→1 (K10) — numaralı sıra, burç + 3–5 kelimelik ifade (Dream 43B), #1 en altta vurgulu, pill "where's your sign?" | Yengeç: "You take care of everyone. Who takes care of you?" (sonraki = Oğlak) |
 | 5 | *(18 Ara)* "What 2027 Gives Back to Your Sign" — kategori grupları (UTK 195B düzeni): "Peace: …", "A second chance: …", "Being seen: …" + burç adları (para/sağlık vaadi yok) | Oğlak: "You had to be strong too early." (sonraki = Boğa) |
 | 6 | *(18 Ara)* "Zodiac Signs Ranked: Loves the Deepest, Says It the Least" 12→1 — 4'tekinden farklı mekân/obje | Boğa: "You stayed longer than you should have." |
@@ -436,6 +436,10 @@ yerine bu model geçerlidir; §4b'nin SES profilleri ve yumuşak geçişleri kul
   duman + kıvılcım, bantlı yırtık kâğıt not (Caveat) × S7 stop × meydan okuma, dusk, ember sesi, 11,7 sn) · 069 "Letters You Never Got: Scorpio" (letter × mürekkep mektup × S9 × doğrudan hitap,
   royal, frost sesi, 40 sn; yeni çizimler `engine/letters/scorpio.js`: üç kilitli kapı + anahtar halkası, kalpli defter, deniz feneri, bağlı taş çuvalı + parlayan taş, aralık kapı). Söz: yarın Balık.
   Not: mektup masası (mum + kâğıt) 067–069'da aynı; Balık'tan sonraki mektupta mekân/ışık değişmeli (§3b).
+- **18 Ara (bulut, günlük görev, §3b satır 3):** 070 "Your Soulmate Sign vs the Sign That Breaks You" (onescreen × set "lake": gece gölü, iskelede iki küçük siluet, ateş böcekleri,
+  altın çerçeveli başlık plaketi, iki sütun SOULMATE ♥ / BREAKS YOU ✕, mercan pill "find yours · was I right?" × S7 × soru, dusk, cosmic sesi, 9,6 sn) · 071 "Letters You Never Got: Pisces"
+  (letter × S9 × doğrudan hitap, royal, moonlight sesi, 40 sn; `engine/letters/pisces.js`: taş düşmeden yayılan halkalar, şemsiyeyi başkalarına tutan, dalgada kâğıt kayık,
+  gri bulutu sahibine geri veren, ay altında suda süzülen + iki balık). Söz: yarın Yengeç. **Yengeç mektubunda mum masası DEĞİŞMELİ** (067–071 aynı masa).
 
 ## 10. Bekleyenler
 - Google Cloud API anahtarı (TTS / YouTube Data API / Gemini) — gelmedi.

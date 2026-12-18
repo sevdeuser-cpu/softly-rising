@@ -1,0 +1,109 @@
+{
+ "duration": 9.601,
+ "segments": [
+  {
+   "id": "hook",
+   "text": "Who feels like home to your sign\u2026 and who breaks you? Find yours.",
+   "start": 0.12,
+   "end": 4.516,
+   "words": [
+    {
+     "w": "Who",
+     "t": 0.12
+    },
+    {
+     "w": "feels",
+     "t": 0.388
+    },
+    {
+     "w": "like",
+     "t": 0.763
+    },
+    {
+     "w": "home",
+     "t": 1.085
+    },
+    {
+     "w": "to",
+     "t": 1.407
+    },
+    {
+     "w": "your",
+     "t": 1.621
+    },
+    {
+     "w": "sign\u2026",
+     "t": 1.943
+    },
+    {
+     "w": "and",
+     "t": 2.265
+    },
+    {
+     "w": "who",
+     "t": 2.533
+    },
+    {
+     "w": "breaks",
+     "t": 2.801
+    },
+    {
+     "w": "you?",
+     "t": 3.23
+    },
+    {
+     "w": "Find",
+     "t": 3.659
+    },
+    {
+     "w": "yours.",
+     "t": 3.98
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "pre": 2.6,
+   "text": "Tell me, did I get yours right?",
+   "start": 7.336,
+   "end": 9.031,
+   "words": [
+    {
+     "w": "Tell",
+     "t": 7.336
+    },
+    {
+     "w": "me,",
+     "t": 7.573
+    },
+    {
+     "w": "did",
+     "t": 7.849
+    },
+    {
+     "w": "I",
+     "t": 8.046
+    },
+    {
+     "w": "get",
+     "t": 8.164
+    },
+    {
+     "w": "yours",
+     "t": 8.361
+    },
+    {
+     "w": "right?",
+     "t": 8.637
+    }
+   ]
+  }
+ ],
+ "look": {
+  "style": "cosmic"
+ },
+ "style": "cosmic",
+ "format": "onescreen",
+ "ending": "loop",
+ "palette": "dusk"
+}

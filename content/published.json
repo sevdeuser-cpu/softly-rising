@@ -1070,5 +1070,35 @@
   "title": "Scorpio, Someone Should Have Sent You This Letter 💌 ♏",
   "duration": 40.1,
   "note": "Scorpio letter; promised next: Pisces"
+ },
+ {
+  "id": "070_soulmate_vs_breaker",
+  "pillar": 1,
+  "format": "onescreen",
+  "structure": "S7 stop",
+  "opening": "question",
+  "style": "cosmic",
+  "palette": "dusk",
+  "technique": "moonlit pier + gold title plaque, two columns",
+  "version": "v3 reach",
+  "date": "2026-12-18",
+  "duration": 9.6,
+  "title": "Your Soulmate Sign vs the Sign That Breaks You 💔 Each Zodiac Sign"
+ },
+ {
+  "id": "071_letter_pisces",
+  "pillar": 1,
+  "format": "letter",
+  "structure": "S9 letter",
+  "opening": "direct address",
+  "style": "moonlight",
+  "palette": "royal",
+  "technique": "ink letter that writes itself",
+  "version": "v3 subscribe",
+  "series": "Letters You Never Got",
+  "date": "2026-12-18",
+  "duration": 40.1,
+  "note": "Pisces letter; promised next: Cancer",
+  "title": "Pisces, Someone Should Have Sent You This Letter 💌 ♓"
  }
 ]

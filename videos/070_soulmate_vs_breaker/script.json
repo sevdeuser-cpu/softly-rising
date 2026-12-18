@@ -1,0 +1,12 @@
+{
+ "title": "Your Soulmate Sign vs the Sign That Breaks You",
+ "format": "onescreen", "technique": "moonlit pier + gold title plaque, two columns", "palette": "dusk", "ending": "loop", "style": "cosmic", "look": {"style": "cosmic"}, "set": "lake",
+ "voice": "af_nicole:0.7,af_heart:0.3", "speed": 1.1,
+ "lead": "EACH ZODIAC SIGN'S", "bubble": "SOULMATE <em>vs</em> HEARTBREAK", "foot": "find yours · was I right?",
+ "cols": ["SOULMATE", "BREAKS YOU"],
+ "rows": [["♈","Aries","Leo","Cancer"],["♉","Taurus","Virgo","Aquarius"],["♊","Gemini","Libra","Scorpio"],["♋","Cancer","Pisces","Aries"],["♌","Leo","Sagittarius","Scorpio"],["♍","Virgo","Capricorn","Gemini"],["♎","Libra","Aquarius","Capricorn"],["♏","Scorpio","Cancer","Leo"],["♐","Sagittarius","Aries","Virgo"],["♑","Capricorn","Taurus","Libra"],["♒","Aquarius","Gemini","Taurus"],["♓","Pisces","Scorpio","Sagittarius"]],
+ "segments": [
+  {"id": "hook", "text": "Who feels like home to your sign… and who breaks you? Find yours."},
+  {"id": "cta", "pre": 2.6, "text": "Tell me, did I get yours right?"}
+ ]
+}

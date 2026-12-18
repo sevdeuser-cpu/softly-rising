@@ -1,0 +1,470 @@
+{
+ "duration": 40.074,
+ "segments": [
+  {
+   "id": "hook",
+   "text": "Pisces, someone should have sent you this letter.",
+   "start": 0.12,
+   "end": 2.663,
+   "words": [
+    {
+     "w": "Pisces,",
+     "t": 0.12
+    },
+    {
+     "w": "someone",
+     "t": 0.571
+    },
+    {
+     "w": "should",
+     "t": 0.94
+    },
+    {
+     "w": "have",
+     "t": 1.268
+    },
+    {
+     "w": "sent",
+     "t": 1.514
+    },
+    {
+     "w": "you",
+     "t": 1.76
+    },
+    {
+     "w": "this",
+     "t": 1.966
+    },
+    {
+     "w": "letter.",
+     "t": 2.212
+    }
+   ]
+  },
+  {
+   "id": "p1",
+   "title": "1",
+   "sketch": "ripples",
+   "text": "You felt it before they said it. The goodbye, the lie, the love. You always knew first.",
+   "start": 3.083,
+   "end": 9.4,
+   "words": [
+    {
+     "w": "You",
+     "t": 3.083
+    },
+    {
+     "w": "felt",
+     "t": 3.357
+    },
+    {
+     "w": "it",
+     "t": 3.687
+    },
+    {
+     "w": "before",
+     "t": 3.907
+    },
+    {
+     "w": "they",
+     "t": 4.346
+    },
+    {
+     "w": "said",
+     "t": 4.676
+    },
+    {
+     "w": "it.",
+     "t": 5.006
+    },
+    {
+     "w": "The",
+     "t": 5.39
+    },
+    {
+     "w": "goodbye,",
+     "t": 5.665
+    },
+    {
+     "w": "the",
+     "t": 6.324
+    },
+    {
+     "w": "lie,",
+     "t": 6.599
+    },
+    {
+     "w": "the",
+     "t": 7.038
+    },
+    {
+     "w": "love.",
+     "t": 7.313
+    },
+    {
+     "w": "You",
+     "t": 7.807
+    },
+    {
+     "w": "always",
+     "t": 8.082
+    },
+    {
+     "w": "knew",
+     "t": 8.521
+    },
+    {
+     "w": "first.",
+     "t": 8.851
+    }
+   ]
+  },
+  {
+   "id": "p2",
+   "title": "2",
+   "sketch": "umbrella",
+   "text": "You carry everyone's rain like it's yours. Then they wonder why you go quiet.",
+   "start": 9.82,
+   "end": 15.408,
+   "words": [
+    {
+     "w": "You",
+     "t": 9.82
+    },
+    {
+     "w": "carry",
+     "t": 10.111
+    },
+    {
+     "w": "everyone's",
+     "t": 10.519
+    },
+    {
+     "w": "rain",
+     "t": 11.217
+    },
+    {
+     "w": "like",
+     "t": 11.566
+    },
+    {
+     "w": "it's",
+     "t": 11.916
+    },
+    {
+     "w": "yours.",
+     "t": 12.265
+    },
+    {
+     "w": "Then",
+     "t": 12.847
+    },
+    {
+     "w": "they",
+     "t": 13.196
+    },
+    {
+     "w": "wonder",
+     "t": 13.545
+    },
+    {
+     "w": "why",
+     "t": 14.011
+    },
+    {
+     "w": "you",
+     "t": 14.302
+    },
+    {
+     "w": "go",
+     "t": 14.593
+    },
+    {
+     "w": "quiet.",
+     "t": 14.826
+    }
+   ]
+  },
+  {
+   "id": "p3",
+   "title": "3",
+   "sketch": "paperboat",
+   "text": "They call you soft. But soft is how you stayed afloat through every storm.",
+   "start": 15.828,
+   "end": 21.061,
+   "words": [
+    {
+     "w": "They",
+     "t": 15.828
+    },
+    {
+     "w": "call",
+     "t": 16.165
+    },
+    {
+     "w": "you",
+     "t": 16.503
+    },
+    {
+     "w": "soft.",
+     "t": 16.784
+    },
+    {
+     "w": "But",
+     "t": 17.291
+    },
+    {
+     "w": "soft",
+     "t": 17.572
+    },
+    {
+     "w": "is",
+     "t": 17.91
+    },
+    {
+     "w": "how",
+     "t": 18.135
+    },
+    {
+     "w": "you",
+     "t": 18.416
+    },
+    {
+     "w": "stayed",
+     "t": 18.697
+    },
+    {
+     "w": "afloat",
+     "t": 19.147
+    },
+    {
+     "w": "through",
+     "t": 19.598
+    },
+    {
+     "w": "every",
+     "t": 20.104
+    },
+    {
+     "w": "storm.",
+     "t": 20.498
+    }
+   ]
+  },
+  {
+   "id": "p4",
+   "title": "4",
+   "sketch": "handback",
+   "text": "But here's what nobody told you. Not every feeling in the room is yours. You can hand some back.",
+   "start": 21.481,
+   "end": 28.438,
+   "words": [
+    {
+     "w": "But",
+     "t": 21.481
+    },
+    {
+     "w": "here's",
+     "t": 21.766
+    },
+    {
+     "w": "what",
+     "t": 22.222
+    },
+    {
+     "w": "nobody",
+     "t": 22.564
+    },
+    {
+     "w": "told",
+     "t": 23.02
+    },
+    {
+     "w": "you.",
+     "t": 23.362
+    },
+    {
+     "w": "Not",
+     "t": 23.819
+    },
+    {
+     "w": "every",
+     "t": 24.104
+    },
+    {
+     "w": "feeling",
+     "t": 24.503
+    },
+    {
+     "w": "in",
+     "t": 25.016
+    },
+    {
+     "w": "the",
+     "t": 25.244
+    },
+    {
+     "w": "room",
+     "t": 25.529
+    },
+    {
+     "w": "is",
+     "t": 25.872
+    },
+    {
+     "w": "yours.",
+     "t": 26.1
+    },
+    {
+     "w": "You",
+     "t": 26.67
+    },
+    {
+     "w": "can",
+     "t": 26.955
+    },
+    {
+     "w": "hand",
+     "t": 27.24
+    },
+    {
+     "w": "some",
+     "t": 27.582
+    },
+    {
+     "w": "back.",
+     "t": 27.924
+    }
+   ]
+  },
+  {
+   "id": "p5",
+   "title": "5",
+   "sketch": "floating",
+   "text": "So tonight, feel only what's yours. That is enough. You're allowed to rest.",
+   "start": 28.858,
+   "end": 34.155,
+   "words": [
+    {
+     "w": "So",
+     "t": 28.858
+    },
+    {
+     "w": "tonight,",
+     "t": 29.076
+    },
+    {
+     "w": "feel",
+     "t": 29.731
+    },
+    {
+     "w": "only",
+     "t": 30.059
+    },
+    {
+     "w": "what's",
+     "t": 30.387
+    },
+    {
+     "w": "yours.",
+     "t": 30.824
+    },
+    {
+     "w": "That",
+     "t": 31.37
+    },
+    {
+     "w": "is",
+     "t": 31.697
+    },
+    {
+     "w": "enough.",
+     "t": 31.916
+    },
+    {
+     "w": "You're",
+     "t": 32.517
+    },
+    {
+     "w": "allowed",
+     "t": 32.953
+    },
+    {
+     "w": "to",
+     "t": 33.445
+    },
+    {
+     "w": "rest.",
+     "t": 33.663
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "text": "Tomorrow, the letter is for Cancer. Follow, so yours finds you.",
+   "start": 34.575,
+   "end": 39.304,
+   "words": [
+    {
+     "w": "Tomorrow,",
+     "t": 34.575
+    },
+    {
+     "w": "the",
+     "t": 35.316
+    },
+    {
+     "w": "letter",
+     "t": 35.6
+    },
+    {
+     "w": "is",
+     "t": 36.056
+    },
+    {
+     "w": "for",
+     "t": 36.284
+    },
+    {
+     "w": "Cancer.",
+     "t": 36.569
+    },
+    {
+     "w": "Follow,",
+     "t": 37.196
+    },
+    {
+     "w": "so",
+     "t": 37.822
+    },
+    {
+     "w": "yours",
+     "t": 38.05
+    },
+    {
+     "w": "finds",
+     "t": 38.449
+    },
+    {
+     "w": "you.",
+     "t": 38.848
+    }
+   ]
+  }
+ ],
+ "keys": [
+  "knew",
+  "quiet",
+  "soft",
+  "yours",
+  "rest",
+  "enough"
+ ],
+ "look": {
+  "style": "moonlight"
+ },
+ "style": "moonlight",
+ "format": "letter",
+ "ending": "loop",
+ "palette": "royal"
+}

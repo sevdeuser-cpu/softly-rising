@@ -1,0 +1,17 @@
+{
+ "title": "Letters You Never Got: Pisces",
+ "format": "letter", "technique": "ink letter that writes itself", "palette": "royal", "ending": "loop", "style": "moonlight", "look": {"style": "moonlight"},
+ "voice": "af_nicole:0.7,af_heart:0.3", "speed": 1.05, "gap": 0.42,
+ "letters": "pisces.js", "series": "LETTERS YOU NEVER GOT", "seal": "♓", "name": "Pisces", "nextseal": "♋", "nextname": "Cancer",
+ "hooklines": ["Pisces, someone", "should have sent you this."], "ctalines": ["Tomorrow: Cancer.", "Don’t miss yours."],
+ "keys": ["knew", "quiet", "soft", "yours", "rest", "enough"],
+ "segments": [
+  {"id": "hook", "text": "Pisces, someone should have sent you this letter."},
+  {"id": "p1", "title": "1", "sketch": "ripples", "text": "You felt it before they said it. The goodbye, the lie, the love. You always knew first."},
+  {"id": "p2", "title": "2", "sketch": "umbrella", "text": "You carry everyone's rain like it's yours. Then they wonder why you go quiet."},
+  {"id": "p3", "title": "3", "sketch": "paperboat", "text": "They call you soft. But soft is how you stayed afloat through every storm."},
+  {"id": "p4", "title": "4", "sketch": "handback", "text": "But here's what nobody told you. Not every feeling in the room is yours. You can hand some back."},
+  {"id": "p5", "title": "5", "sketch": "floating", "text": "So tonight, feel only what's yours. That is enough. You're allowed to rest."},
+  {"id": "cta", "text": "Tomorrow, the letter is for Cancer. Follow, so yours finds you."}
+ ]
+}
