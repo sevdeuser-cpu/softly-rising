@@ -124,6 +124,9 @@ Sıra (bulut: üstü çizili olmayan ilk satırı yapar; gün değil sıra önem
 | 6 | En derin seven burçlar 12→1 | Boğa: "You stayed longer than you should have." |
 | 7 | Dolunayda her burç neyi bırakmalı (24 Ara'dan önce) | Haftalık aşk açılımı #3 (verilen söz, ~23 Ara) |
 §2'nin palet sırası, §2b duygu kalıpları, ses kuralı ve sahte vaat yasağı aynen geçerli. ~7 gün sonra Studio'dan "videoya göre kazanılan abone" ile değerlendirilir; kullanıcıya abone garantisi verilmez.
+**Rakip analizi (18 Ara, kullanıcı: "sürekli belli aralıklarla benim gibi kanalların en çok izlenenlerini analiz et, bana uygula"):** PC'de zamanlanmış görev
+`softly-rising-rakip-analizi` her Pazartesi ve Perşembe 10:00'da kendi kanalı + benzer küçük kanalların en çok izlenen Shorts'larını inceler, §3b tablosunun yapılmamış satırlarını
+günceller ve bulguları §3c'ye yazar (son 3 analiz). Ses/palet/güvenlik kuralları değişmez; büyük değişiklikler kullanıcıya soru olarak gider. İlk sonuç: 066 tek ekran liste 1 günde 2.300 izlenme (diğerleri 20–300).
 
 ## 4. Görsel motorlar (format) ve ses stilleri
 | format | motor | ses `style` | not |
