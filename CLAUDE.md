@@ -118,15 +118,27 @@ Sıra (bulut: üstü çizili olmayan ilk satırı yapar; gün değil sıra önem
 |---|---|---|
 | ~~1~~ | ~~"I'm fine" derken her burç ne demek ister~~ (066, PC) | ~~Yay: herkesi güldürürsün, kimse iyi misin demez~~ (067, PC; sonraki = Akrep) |
 | ~~2~~ | ~~Kalbi vazgeçince her burç ne yapar~~ (068, set "embers": mum + yırtık kâğıt not) | ~~Akrep: "You're not cold. You just forget nothing."~~ (069; sonraki = Balık) |
-| 3 | Doğum ayına göre duyman gereken cümle | Balık: "You felt it before they said it." (sonraki = Yengeç) |
-| 4 | Affetmesi en zor burçlar 12→1 (K10) | Yengeç: "You take care of everyone. Who takes care of you?" (sonraki = Oğlak) |
-| 5 | 2027 her burca neyi geri verir (para/sağlık vaadi yok) | Oğlak: "You had to be strong too early." (sonraki = Boğa) |
-| 6 | En derin seven burçlar 12→1 | Boğa: "You stayed longer than you should have." |
-| 7 | Dolunayda her burç neyi bırakmalı (24 Ara'dan önce) | Haftalık aşk açılımı #3 (verilen söz, ~23 Ara) |
+| 3 | *(18 Ara §3c)* "Your Soulmate Sign vs the Sign That Breaks You" — 12 satır `sembol, burç, ♥ eş / ✕ kırıcı` (ikili biçim: UTK 49B, RIZ 15B); alt pill "find yours" | Balık: "You felt it before they said it." (sonraki = Yengeç) |
+| 4 | *(18 Ara)* "Zodiac Signs Ranked: Hardest to Forgive" 12→1 (K10) — numaralı sıra, burç + 3–5 kelimelik ifade (Dream 43B), #1 en altta vurgulu, pill "where's your sign?" | Yengeç: "You take care of everyone. Who takes care of you?" (sonraki = Oğlak) |
+| 5 | *(18 Ara)* "What 2027 Gives Back to Your Sign" — kategori grupları (UTK 195B düzeni): "Peace: …", "A second chance: …", "Being seen: …" + burç adları (para/sağlık vaadi yok) | Oğlak: "You had to be strong too early." (sonraki = Boğa) |
+| 6 | *(18 Ara)* "Zodiac Signs Ranked: Loves the Deepest, Says It the Least" 12→1 — 4'tekinden farklı mekân/obje | Boğa: "You stayed longer than you should have." |
+| 7 | Dolunayda her burç neyi bırakmalı (24 Ara'dan önce; ephem ile doğrula) — 12 kısa satır | Haftalık aşk açılımı #3 (verilen söz, ~23 Ara) |
+**Erişim videosu ayarı (18 Ara, §3c):** 8–10 sn; başlık ekranda kutu içinde ilk karede; satırlar ≤ 5 kelime (uzun cümle değil); listenin altında tek pill (yorum çağrısı);
+açıklamada "Like it if it read you. Follow for a new sign list every day." satırı. Başlıkta "Ranked" / "vs" / "Each Zodiac Sign" kalıpları. Mektup sırası DEĞİŞMEDİ.
 §2'nin palet sırası, §2b duygu kalıpları, ses kuralı ve sahte vaat yasağı aynen geçerli. ~7 gün sonra Studio'dan "videoya göre kazanılan abone" ile değerlendirilir; kullanıcıya abone garantisi verilmez.
 **Rakip analizi (18 Ara, kullanıcı: "sürekli belli aralıklarla benim gibi kanalların en çok izlenenlerini analiz et, bana uygula"):** PC'de zamanlanmış görev
 `softly-rising-rakip-analizi` her Pazartesi ve Perşembe 10:00'da kendi kanalı + benzer küçük kanalların en çok izlenen Shorts'larını inceler, §3b tablosunun yapılmamış satırlarını
 günceller ve bulguları §3c'ye yazar (son 3 analiz). Ses/palet/güvenlik kuralları değişmez; büyük değişiklikler kullanıcıya soru olarak gider. İlk sonuç: 066 tek ekran liste 1 günde 2.300 izlenme (diğerleri 20–300).
+
+## 3c. Rakip analizi (son bulgular — yalnız son 3 analiz tutulur)
+**18 Ara 2026 (1. analiz; YouTube araması "bu ay + Shorts", ~60 video, 20'si açıldı):**
+- Kendi kanal: 50 abone. 066 "I'm Fine" tek ekran = **2,7 bin** (en iyi); 067 Yay mektubu 66; 068 "I'm Done" 18 (henüz 1 gün); storybook'lar 17–107; eski 013–024 aylık burç serisi 187–791.
+- **UTK Zodiac Signs (4,97 bin abone):** 8–9 sn, siyah ekran, yeşil başlık kutusu, kategori → burç adları grupları ("Natural Leaders: Leo, Aries…"). "What your sign is born to do" 195 bin, 163 bin; "Most toxic" 143 bin; "Loyalty code" 104 bin; "Soulmate vs toughest sign" 49 bin. Seslendirme yok, durdurup okutuyor.
+- **Dream (1,8 bin abone):** 10 sn, beyaz başlık kutusu + 12 numaralı satır (burç + 3–5 kelime: "plans the revenge", "cries, then forgives"), altta kırmızı pill "where's your sign?". "Ranked: Most dangerous when hurt" 43 bin, "Best to marry" 31 bin. Açıklama: "like it if it read you. subscribe for a new sign list every day."
+- **RIZ Zodiac Signs (654 abone):** 9 sn "Best friend sign vs worst enemy" 15,6 bin; **Astranota (1 bin):** 9 sn "How each sign shows they like you" 18 bin → küçük kanalda bile 10 sn liste patlıyor.
+- **Which One Are You? (9,5 bin):** 39 sn, resimli, "Every sign vs its opposite — pick your fighter" (6 tur, iki ses) 71 bin → bizim düello (S11) fikrinin uzun ve resimli hâli de çalışabiliyor; ama karşıt burç eşleşmesi + "pick your fighter" yorum çağrısı şart.
+- Uzun listeler zayıf: ytabdulcraze (77 bin abone) 53 sn "red flag of every sign" 761; Astrologify 58 sn "5 most…" 8–26 bin. → erişimde 10 sn sınırı doğru.
+- **Uyguladık:** §3b satır 3–6 erişim videoları "Ranked 12→1" ve "X vs Y eşleşme" + kategori grubu düzenine çevrildi, satırlar ≤5 kelime, pill + "like it if it read you" açıklaması. Kopya yok: konular/ifadeler bizim (duygusal), görünüm kendi mor paletimiz ve her videoda yeni mekân.
 
 ## 4. Görsel motorlar (format) ve ses stilleri
 | format | motor | ses `style` | not |
