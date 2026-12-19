@@ -1,0 +1,17 @@
+{
+ "title": "Letters You Never Got: Cancer",
+ "format": "letter", "technique": "ink letter on a dawn window sill", "palette": "royal", "ending": "loop", "style": "dawn", "look": {"style": "dawn"}, "desk": "window",
+ "voice": "af_nicole:0.7,af_heart:0.3", "speed": 1.05, "gap": 0.42,
+ "letters": "cancer.js", "series": "LETTERS YOU NEVER GOT", "seal": "♋", "name": "Cancer", "nextseal": "♑", "nextname": "Capricorn",
+ "hooklines": ["Cancer, someone", "should have sent you this."], "ctalines": ["Tomorrow: Capricorn.", "Don’t miss yours."],
+ "keys": ["home", "fine", "burden", "human", "deserve"],
+ "segments": [
+  {"id": "hook", "text": "Cancer, someone should have sent you this letter."},
+  {"id": "p1", "title": "1", "sketch": "house", "text": "You remember everyone's birthday and everyone's bad day. You're the home people run to."},
+  {"id": "p2", "title": "2", "sketch": "bowls", "text": "You take care of everyone. But tell me… who takes care of you?"},
+  {"id": "p3", "title": "3", "sketch": "shell", "text": "When you're hurt, you hide inside your shell and call it being fine."},
+  {"id": "p4", "title": "4", "sketch": "hand", "text": "But here's what nobody told you. Asking for help doesn't make you a burden. It makes you human."},
+  {"id": "p5", "title": "5", "sketch": "blanket", "text": "So today, let someone take care of you. You deserve the softness you give."},
+  {"id": "cta", "text": "Tomorrow, the letter is for Capricorn. Follow, so yours finds you."}
+ ]
+}

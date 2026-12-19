@@ -1100,5 +1100,36 @@
   "duration": 40.1,
   "note": "Pisces letter; promised next: Cancer",
   "title": "Pisces, Someone Should Have Sent You This Letter 💌 ♓"
+ },
+ {
+  "id": "072_hardest_to_forgive",
+  "pillar": 1,
+  "format": "onescreen",
+  "structure": "S2 countdown",
+  "opening": "bold claim",
+  "style": "frost",
+  "palette": "dusk",
+  "technique": "winter bridge + cream title card, numbered ranking 12→1",
+  "version": "v3 reach",
+  "date": "2026-12-19",
+  "duration": 9.9,
+  "plan": "K10",
+  "title": "Zodiac Signs Ranked: Hardest to Forgive 🌉 (#1 Isn't Scorpio)"
+ },
+ {
+  "id": "073_letter_cancer",
+  "pillar": 1,
+  "format": "letter",
+  "structure": "S9 letter",
+  "opening": "direct address",
+  "style": "dawn",
+  "palette": "royal",
+  "technique": "ink letter on a dawn window sill",
+  "version": "v3 subscribe",
+  "series": "Letters You Never Got",
+  "date": "2026-12-19",
+  "duration": 37.0,
+  "note": "Cancer letter; promised next: Capricorn",
+  "title": "Cancer, Someone Should Have Sent You This Letter 💌 ♋"
  }
 ]

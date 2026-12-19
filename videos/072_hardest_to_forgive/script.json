@@ -1,0 +1,11 @@
+{
+ "title": "Zodiac Signs Ranked: Hardest to Forgive",
+ "format": "onescreen", "technique": "winter bridge + cream title card, numbered ranking", "palette": "dusk", "ending": "loop", "style": "frost", "look": {"style": "frost"}, "set": "bridge", "rank": true,
+ "voice": "af_nicole:0.7,af_heart:0.3", "speed": 1.1,
+ "lead": "ZODIAC SIGNS RANKED", "bubble": "HARDEST TO FORGIVE", "foot": "where's your sign?",
+ "rows": [["12","♓","Pisces","Forgives before you apologize"],["11","♎","Libra","Forgives to keep the peace"],["10","♐","Sagittarius","Forgets it by Friday"],["9","♊","Gemini","Jokes about it later"],["8","♌","Leo","Needs a real apology"],["7","♈","Aries","Explodes, then lets go"],["6","♋","Cancer","Forgives. Never forgets."],["5","♍","Virgo","Remembers every detail"],["4","♒","Aquarius","Quietly closes the door"],["3","♉","Taurus","Holds it for years"],["2","♏","Scorpio","Remembers the exact date"],["1","♑","Capricorn","Forgives you. Never trusts again."]],
+ "segments": [
+  {"id": "hook", "text": "The hardest signs to forgive, ranked. And number one isn't Scorpio."},
+  {"id": "cta", "pre": 2.6, "text": "Where's your sign? Tell me."}
+ ]
+}

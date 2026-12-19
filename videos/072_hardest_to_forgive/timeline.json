@@ -1,0 +1,93 @@
+{
+ "duration": 9.942,
+ "segments": [
+  {
+   "id": "hook",
+   "text": "The hardest signs to forgive, ranked. And number one isn't Scorpio.",
+   "start": 0.12,
+   "end": 5.166,
+   "words": [
+    {
+     "w": "The",
+     "t": 0.12
+    },
+    {
+     "w": "hardest",
+     "t": 0.417
+    },
+    {
+     "w": "signs",
+     "t": 0.951
+    },
+    {
+     "w": "to",
+     "t": 1.367
+    },
+    {
+     "w": "forgive,",
+     "t": 1.604
+    },
+    {
+     "w": "ranked.",
+     "t": 2.317
+    },
+    {
+     "w": "And",
+     "t": 2.97
+    },
+    {
+     "w": "number",
+     "t": 3.267
+    },
+    {
+     "w": "one",
+     "t": 3.742
+    },
+    {
+     "w": "isn't",
+     "t": 4.038
+    },
+    {
+     "w": "Scorpio.",
+     "t": 4.454
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "pre": 2.6,
+   "text": "Where's your sign? Tell me.",
+   "start": 7.986,
+   "end": 9.372,
+   "words": [
+    {
+     "w": "Where's",
+     "t": 7.986
+    },
+    {
+     "w": "your",
+     "t": 8.323
+    },
+    {
+     "w": "sign?",
+     "t": 8.548
+    },
+    {
+     "w": "Tell",
+     "t": 8.885
+    },
+    {
+     "w": "me.",
+     "t": 9.11
+    }
+   ]
+  }
+ ],
+ "look": {
+  "style": "frost"
+ },
+ "style": "frost",
+ "format": "onescreen",
+ "ending": "loop",
+ "palette": "dusk"
+}

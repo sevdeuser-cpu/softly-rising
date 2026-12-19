@@ -1,0 +1,450 @@
+{
+ "duration": 37.019,
+ "segments": [
+  {
+   "id": "hook",
+   "text": "Cancer, someone should have sent you this letter.",
+   "start": 0.12,
+   "end": 2.485,
+   "words": [
+    {
+     "w": "Cancer,",
+     "t": 0.12
+    },
+    {
+     "w": "someone",
+     "t": 0.54
+    },
+    {
+     "w": "should",
+     "t": 0.883
+    },
+    {
+     "w": "have",
+     "t": 1.188
+    },
+    {
+     "w": "sent",
+     "t": 1.417
+    },
+    {
+     "w": "you",
+     "t": 1.646
+    },
+    {
+     "w": "this",
+     "t": 1.836
+    },
+    {
+     "w": "letter.",
+     "t": 2.065
+    }
+   ]
+  },
+  {
+   "id": "p1",
+   "title": "1",
+   "sketch": "house",
+   "text": "You remember everyone's birthday and everyone's bad day. You're the home people run to.",
+   "start": 2.905,
+   "end": 9.152,
+   "words": [
+    {
+     "w": "You",
+     "t": 2.905
+    },
+    {
+     "w": "remember",
+     "t": 3.199
+    },
+    {
+     "w": "everyone's",
+     "t": 3.789
+    },
+    {
+     "w": "birthday",
+     "t": 4.496
+    },
+    {
+     "w": "and",
+     "t": 5.085
+    },
+    {
+     "w": "everyone's",
+     "t": 5.38
+    },
+    {
+     "w": "bad",
+     "t": 6.087
+    },
+    {
+     "w": "day.",
+     "t": 6.382
+    },
+    {
+     "w": "You're",
+     "t": 6.853
+    },
+    {
+     "w": "the",
+     "t": 7.325
+    },
+    {
+     "w": "home",
+     "t": 7.619
+    },
+    {
+     "w": "people",
+     "t": 7.973
+    },
+    {
+     "w": "run",
+     "t": 8.445
+    },
+    {
+     "w": "to.",
+     "t": 8.739
+    }
+   ]
+  },
+  {
+   "id": "p2",
+   "title": "2",
+   "sketch": "bowls",
+   "text": "You take care of everyone. But tell me\u2026 who takes care of you?",
+   "start": 9.572,
+   "end": 13.886,
+   "words": [
+    {
+     "w": "You",
+     "t": 9.572
+    },
+    {
+     "w": "take",
+     "t": 9.845
+    },
+    {
+     "w": "care",
+     "t": 10.172
+    },
+    {
+     "w": "of",
+     "t": 10.5
+    },
+    {
+     "w": "everyone.",
+     "t": 10.719
+    },
+    {
+     "w": "But",
+     "t": 11.428
+    },
+    {
+     "w": "tell",
+     "t": 11.701
+    },
+    {
+     "w": "me\u2026",
+     "t": 12.029
+    },
+    {
+     "w": "who",
+     "t": 12.248
+    },
+    {
+     "w": "takes",
+     "t": 12.521
+    },
+    {
+     "w": "care",
+     "t": 12.903
+    },
+    {
+     "w": "of",
+     "t": 13.231
+    },
+    {
+     "w": "you?",
+     "t": 13.449
+    }
+   ]
+  },
+  {
+   "id": "p3",
+   "title": "3",
+   "sketch": "shell",
+   "text": "When you're hurt, you hide inside your shell and call it being fine.",
+   "start": 14.306,
+   "end": 18.16,
+   "words": [
+    {
+     "w": "When",
+     "t": 14.306
+    },
+    {
+     "w": "you're",
+     "t": 14.575
+    },
+    {
+     "w": "hurt,",
+     "t": 14.933
+    },
+    {
+     "w": "you",
+     "t": 15.337
+    },
+    {
+     "w": "hide",
+     "t": 15.561
+    },
+    {
+     "w": "inside",
+     "t": 15.83
+    },
+    {
+     "w": "your",
+     "t": 16.188
+    },
+    {
+     "w": "shell",
+     "t": 16.457
+    },
+    {
+     "w": "and",
+     "t": 16.771
+    },
+    {
+     "w": "call",
+     "t": 16.995
+    },
+    {
+     "w": "it",
+     "t": 17.264
+    },
+    {
+     "w": "being",
+     "t": 17.443
+    },
+    {
+     "w": "fine.",
+     "t": 17.757
+    }
+   ]
+  },
+  {
+   "id": "p4",
+   "title": "4",
+   "sketch": "hand",
+   "text": "But here's what nobody told you. Asking for help doesn't make you a burden. It makes you human.",
+   "start": 18.58,
+   "end": 25.464,
+   "words": [
+    {
+     "w": "But",
+     "t": 18.58
+    },
+    {
+     "w": "here's",
+     "t": 18.867
+    },
+    {
+     "w": "what",
+     "t": 19.326
+    },
+    {
+     "w": "nobody",
+     "t": 19.67
+    },
+    {
+     "w": "told",
+     "t": 20.129
+    },
+    {
+     "w": "you.",
+     "t": 20.473
+    },
+    {
+     "w": "Asking",
+     "t": 20.932
+    },
+    {
+     "w": "for",
+     "t": 21.391
+    },
+    {
+     "w": "help",
+     "t": 21.678
+    },
+    {
+     "w": "doesn't",
+     "t": 22.022
+    },
+    {
+     "w": "make",
+     "t": 22.538
+    },
+    {
+     "w": "you",
+     "t": 22.882
+    },
+    {
+     "w": "a",
+     "t": 23.169
+    },
+    {
+     "w": "burden.",
+     "t": 23.341
+    },
+    {
+     "w": "It",
+     "t": 23.972
+    },
+    {
+     "w": "makes",
+     "t": 24.202
+    },
+    {
+     "w": "you",
+     "t": 24.603
+    },
+    {
+     "w": "human.",
+     "t": 24.89
+    }
+   ]
+  },
+  {
+   "id": "p5",
+   "title": "5",
+   "sketch": "blanket",
+   "text": "So today, let someone take care of you. You deserve the softness you give.",
+   "start": 25.884,
+   "end": 30.801,
+   "words": [
+    {
+     "w": "So",
+     "t": 25.884
+    },
+    {
+     "w": "today,",
+     "t": 26.091
+    },
+    {
+     "w": "let",
+     "t": 26.608
+    },
+    {
+     "w": "someone",
+     "t": 26.867
+    },
+    {
+     "w": "take",
+     "t": 27.333
+    },
+    {
+     "w": "care",
+     "t": 27.643
+    },
+    {
+     "w": "of",
+     "t": 27.954
+    },
+    {
+     "w": "you.",
+     "t": 28.161
+    },
+    {
+     "w": "You",
+     "t": 28.575
+    },
+    {
+     "w": "deserve",
+     "t": 28.834
+    },
+    {
+     "w": "the",
+     "t": 29.3
+    },
+    {
+     "w": "softness",
+     "t": 29.559
+    },
+    {
+     "w": "you",
+     "t": 30.076
+    },
+    {
+     "w": "give.",
+     "t": 30.335
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "text": "Tomorrow, the letter is for Capricorn. Follow, so yours finds you.",
+   "start": 31.221,
+   "end": 36.249,
+   "words": [
+    {
+     "w": "Tomorrow,",
+     "t": 31.221
+    },
+    {
+     "w": "the",
+     "t": 31.981
+    },
+    {
+     "w": "letter",
+     "t": 32.273
+    },
+    {
+     "w": "is",
+     "t": 32.741
+    },
+    {
+     "w": "for",
+     "t": 32.975
+    },
+    {
+     "w": "Capricorn.",
+     "t": 33.267
+    },
+    {
+     "w": "Follow,",
+     "t": 34.086
+    },
+    {
+     "w": "so",
+     "t": 34.729
+    },
+    {
+     "w": "yours",
+     "t": 34.963
+    },
+    {
+     "w": "finds",
+     "t": 35.372
+    },
+    {
+     "w": "you.",
+     "t": 35.782
+    }
+   ]
+  }
+ ],
+ "keys": [
+  "home",
+  "you",
+  "fine",
+  "burden",
+  "human",
+  "deserve"
+ ],
+ "look": {
+  "style": "dawn"
+ },
+ "style": "dawn",
+ "format": "letter",
+ "ending": "loop",
+ "palette": "royal"
+}

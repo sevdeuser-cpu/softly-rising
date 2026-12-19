@@ -108,10 +108,10 @@ Araştırma (16 Ara, herkese açık sayfalar): kanal 47 abone / 8.942 izlenme (1
 (Universal Law: 25 videoda 2.070 abone, 1000'de ~23). Sahte vaatleri kopyalanmaz.
 **Her gün 2 video:**
 1. **Erişim videosu (8–12 sn):** 12 burç (ya da 12 doğum ayı / sıralama 12→1) ilk kareden itibaren tek ekranda okunur; izleyici durdurup okur. Motor `engine/format_onescreen.html`
-   (script: `lead, bubble, foot, rows [[sembol, ad, cümle]]`, `set`: "rain" (066) | "embers" (068) | "lake" (070; `cols` + 4 elemanlı satır = iki sütun); CTA segmentinde `"pre": 3.2` = okuma sessizliği, `build_voice.py` destekler). **Her videoda FARKLI mekân + başlık objesi + yerleşim** (066 = yağmurlu cam + konuşma balonu; tekrar yok). Satır ≤ 30 harf, bir duyguya dokunur.
+   (script: `lead, bubble, foot, rows [[sembol, ad, cümle]]`, `set`: "rain" (066) | "embers" (068) | "lake" (070; `cols` + 4 elemanlı satır = iki sütun) | "bridge" (072; `rank:true`, satır [no, sembol, ad, ifade]); CTA segmentinde `"pre": 3.2` = okuma sessizliği, `build_voice.py` destekler). **Her videoda FARKLI mekân + başlık objesi + yerleşim** (066 = yağmurlu cam + konuşma balonu; tekrar yok). Satır ≤ 30 harf, bir duyguya dokunur.
 2. **Abone videosu (~35–45 sn): "Letters You Never Got" (Hiç Almadığın Mektuplar)** — her gün TEK burca mektup; armağan + gölge, ortada ters köşe ("But here's what nobody told you…"),
    izin cümlesi, son: "Tomorrow, the letter is for <burç>. Follow, so yours finds you." Motor `engine/format_letter.html`; her mektup YENİ mürekkep çizimleri alır
-   (`engine/letters/<burç>.js`, 5 sayfa = 5 yeni çizim; `ln/wash/man` yardımcıları). Mekân/kağıt/ışık da 2–3 mektupta bir değişsin (mum → pencere önü → tren → kar…), yoksa şablon görünür.
+   (`engine/letters/<burç>.js`, 5 sayfa = 5 yeni çizim; `ln/wash/man` yardımcıları). Masa: `desk` yok = mum masası (067–071), `"window"` = şafakta pencere önü (073); 2–3 mektupta bir yeni `desk` yaz (tren, kar…). Mekân/kağıt/ışık da 2–3 mektupta bir değişsin (mum → pencere önü → tren → kar…), yoksa şablon görünür.
    Vaat edilen burç ertesi gün MUTLAKA gelir; kullanıcı mektupları tablo sırasıyla paylaşır.
 Sıra (bulut: üstü çizili olmayan ilk satırı yapar; gün değil sıra önemli):
 | # | Erişim videosu | Mektup |
@@ -119,7 +119,7 @@ Sıra (bulut: üstü çizili olmayan ilk satırı yapar; gün değil sıra önem
 | ~~1~~ | ~~"I'm fine" derken her burç ne demek ister~~ (066, PC) | ~~Yay: herkesi güldürürsün, kimse iyi misin demez~~ (067, PC; sonraki = Akrep) |
 | ~~2~~ | ~~Kalbi vazgeçince her burç ne yapar~~ (068, set "embers": mum + yırtık kâğıt not) | ~~Akrep: "You're not cold. You just forget nothing."~~ (069; sonraki = Balık) |
 | ~~3~~ | ~~*(18 Ara §3c)* "Your Soulmate Sign vs the Sign That Breaks You"~~ (070, set "lake": ay ışıklı iskele + altın başlık plaketi, iki sütun ♥/✕, pill) | ~~Balık: "You felt it before they said it."~~ (071; sonraki = Yengeç) |
-| 4 | *(18 Ara)* "Zodiac Signs Ranked: Hardest to Forgive" 12→1 (K10) — numaralı sıra, burç + 3–5 kelimelik ifade (Dream 43B), #1 en altta vurgulu, pill "where's your sign?" | Yengeç: "You take care of everyone. Who takes care of you?" (sonraki = Oğlak) |
+| ~~4~~ | ~~*(18 Ara)* "Zodiac Signs Ranked: Hardest to Forgive" 12→1 (K10)~~ (072, set "bridge": kış köprüsü + krem başlık kartı + "RANKED" şeridi, #1 Oğlak parlıyor) | ~~Yengeç: "You take care of everyone. Who takes care of you?"~~ (073, `desk:"window"` şafakta pencere önü; sonraki = Oğlak) |
 | 5 | *(18 Ara)* "What 2027 Gives Back to Your Sign" — kategori grupları (UTK 195B düzeni): "Peace: …", "A second chance: …", "Being seen: …" + burç adları (para/sağlık vaadi yok) | Oğlak: "You had to be strong too early." (sonraki = Boğa) |
 | 6 | *(18 Ara)* "Zodiac Signs Ranked: Loves the Deepest, Says It the Least" 12→1 — 4'tekinden farklı mekân/obje | Boğa: "You stayed longer than you should have." |
 | 7 | Dolunayda her burç neyi bırakmalı (24 Ara'dan önce; ephem ile doğrula) — 12 kısa satır | Haftalık aşk açılımı #3 (verilen söz, ~23 Ara) |
@@ -308,7 +308,7 @@ yerine bu model geçerlidir; §4b'nin SES profilleri ve yumuşak geçişleri kul
   | ~~K7~~ | ~~Seni gizlice özleyen burç~~ (060, S14 050'ye çok benzeyeceği için S13 chatstory ile) | 1 | S14 secret | Harf harf açılan burç adı, son karede tamamlanır |
   | ~~K8~~ | ~~Her burcun aşktaki red flag'i~~ (062) | 1 | S7 stop | 12 kısa red flag hızla akar, "kendi burcunda durdur" (S7 için storybook'ta hızlı akış sahnesi yazılır) |
   | ~~K9~~ | ~~Eski sevgilin geri döner mi? (evet/hayır tarot)~~ (064, haftalık aşk açılımı #2) | 2 | S6 quiz / S3 pick | "İlk gördüğün sembol" ya da 3 kart; cevap sonda |
-  | K10 | Asla affetmeyen burçlar | 1 | S10 mythfact | "Scorpios never forgive" mit → gerçek; sonda asıl affetmeyen burç |
+  | ~~K10~~ | ~~Asla affetmeyen burçlar~~ (072, §3b tek ekran sıralama; #1 Oğlak, "#1 isn't Scorpio") | 1 | S10 mythfact | "Scorpios never forgive" mit → gerçek; sonda asıl affetmeyen burç |
   Kurallar yine geçerli: §2 eksenleri, §4d yeni mekânlar, sahte vaat yok (ör. "kartta isim var" deme), içerik cinsiyetsiz.
 - Ayak 1: what each sign needs after a breakup · what each sign's silence means · the one thing each sign can't resist ·
   what each sign needs to hear today · how each sign protects the people they love · the moment each sign falls in love ·
@@ -440,6 +440,10 @@ yerine bu model geçerlidir; §4b'nin SES profilleri ve yumuşak geçişleri kul
   altın çerçeveli başlık plaketi, iki sütun SOULMATE ♥ / BREAKS YOU ✕, mercan pill "find yours · was I right?" × S7 × soru, dusk, cosmic sesi, 9,6 sn) · 071 "Letters You Never Got: Pisces"
   (letter × S9 × doğrudan hitap, royal, moonlight sesi, 40 sn; `engine/letters/pisces.js`: taş düşmeden yayılan halkalar, şemsiyeyi başkalarına tutan, dalgada kâğıt kayık,
   gri bulutu sahibine geri veren, ay altında suda süzülen + iki balık). Söz: yarın Yengeç. **Yengeç mektubunda mum masası DEĞİŞMELİ** (067–071 aynı masa).
+- **19 Ara (bulut, günlük görev, §3b satır 4):** 072 "Zodiac Signs Ranked: Hardest to Forgive (#1 Isn't Scorpio)" (K10; onescreen × set "bridge": kış nehri üstünde taş köprü, tek fener, korkuluk başında siluet, kar;
+  krem başlık kartı + mercan "ZODIAC SIGNS RANKED" şeridi, Bebas numaralar 12→1, #1 Oğlak mercan çerçeveyle en altta, krem pill "where's your sign?" × S2 countdown × cüretli iddia, dusk, frost sesi, 9,9 sn) ·
+  073 "Letters You Never Got: Cancer" (letter × S9 × doğrudan hitap, royal, dawn sesi, 37 sn; YENİ masa `desk:"window"`: şafakta pencere önü, buharı tüten fincan, saksı;
+  `engine/letters/cancer.js`: ışıklı ev + ona yürüyenler, herkese çorba dağıtıp kendi kâsesi boş kalan, büyük deniz kabuğunda büzülen, fenerin iki yanında uzanan eller, battaniyede ona çay getirilen). Söz: yarın Oğlak.
 
 ## 10. Bekleyenler
 - Google Cloud API anahtarı (TTS / YouTube Data API / Gemini) — gelmedi.

@@ -2,12 +2,14 @@
 <!-- "onescreen" (2026-12-16, CLAUDE.md §3b): REACH video, 8-12 s. All 12 signs readable on ONE screen from frame 0; the viewer
      pauses to read. script.json: bubble (big line inside the chat bubble), lead (small line above), rows [[glyph,name,line] x12],
      foot, set ("rain": rainy window; "embers": burnt-down candle in a dark room, smoke + rising embers, torn paper note;
-     "lake": two people on a pier at a moonlit lake, fireflies, gold title plaque + two-column rows [glyph,name,soulmate,breaker], "cols" headers, pill foot). Every new list needs its own "set" + header object: never reuse one look twice in a row. -->
+     "lake": two people on a pier at a moonlit lake, fireflies, gold title plaque + two-column rows [glyph,name,soulmate,breaker], "cols" headers, pill foot;
+     "bridge": stone bridge over a winter river, one lamp, snow; cream title card under a "RANKED" ribbon; rank:true rows [num,glyph,name,phrase], #1 last and glowing). Every new list needs its own "set" + header object: never reuse one look twice in a row. -->
 <style>
 @font-face{font-family:Cinzel;font-weight:600;src:url("../node_modules/@fontsource/cinzel/files/cinzel-latin-600-normal.woff2")}
 @font-face{font-family:Cormorant;font-weight:500;font-style:italic;src:url("../node_modules/@fontsource/cormorant-garamond/files/cormorant-garamond-latin-500-italic.woff2")}
 @font-face{font-family:Grotesk;font-weight:500;src:url("../node_modules/@fontsource/space-grotesk/files/space-grotesk-latin-500-normal.woff2")}
 @font-face{font-family:Caveat;font-weight:700;src:url("../node_modules/@fontsource/caveat/files/caveat-latin-700-normal.woff2")}
+@font-face{font-family:Bebas;src:url("../node_modules/@fontsource/bebas-neue/files/bebas-neue-latin-400-normal.woff2")}
 @font-face{font-family:DejaVu;src:url("../node_modules/dejavu-fonts-ttf/ttf/DejaVuSans.ttf")}
 *{box-sizing:border-box;margin:0;padding:0}
 html,body{width:1080px;height:1920px;overflow:hidden;background:#1a0a2e}
@@ -50,6 +52,20 @@ body.lake .r span.x{color:#ff9d8a}
 body.lake .hd{height:54px;display:flex;gap:14px;padding:0 18px 0 10px;font:500 27px Grotesk;letter-spacing:.2em;align-items:center}
 body.lake .hd u{text-decoration:none;flex:none}
 body.lake #foot{top:1496px;left:50%;right:auto;transform:translateX(-50%);padding:14px 52px 18px;border-radius:60px;background:linear-gradient(180deg,#ffc79a,#e9786a);color:#2d1150;font:500 46px Grotesk;white-space:nowrap;text-shadow:none;box-shadow:0 0 40px rgba(233,120,106,.5)}
+/* set "bridge" (072): cream title card + ribbon, numbered 12→1 ranking, #1 glows at the bottom */
+body.bridge #bg{background:linear-gradient(180deg,#1a0a2e 0%,#2d1150 50%,#5a2a8a 78%,#2d1150 100%)}
+body.bridge #shade{background:linear-gradient(180deg,rgba(26,10,46,.15),rgba(26,10,46,.5) 20%,rgba(26,10,46,.5) 80%,rgba(26,10,46,0) 86%)}
+body.bridge #lead{top:112px;white-space:nowrap;left:50%;right:auto;transform:translateX(-50%) rotate(-1.5deg);z-index:2;padding:10px 40px 12px;background:#e9786a;color:#fff6ea;font:400 40px Bebas;letter-spacing:.2em;text-shadow:none;clip-path:polygon(0 0,100% 0,96% 50%,100% 100%,0 100%,4% 50%)}
+body.bridge #bub{top:150px;padding:52px 64px 22px;border-radius:6px;background:#f4e6cf;color:#3b1462;font:400 104px/1 Bebas;letter-spacing:.03em;box-shadow:0 16px 40px rgba(0,0,0,.5)}
+body.bridge #rows{top:384px;left:48px;right:48px}
+body.bridge .r{height:86px;gap:12px;border-radius:14px;padding:0 16px 0 6px}
+body.bridge .r em{font:400 56px Bebas;color:#ffc79a;width:62px;text-align:right;flex:none;font-style:normal}
+body.bridge .r i{border:none;width:48px;font-size:38px}
+body.bridge .r b{font:600 30px Cinzel;width:206px}
+body.bridge .r span{font:500 37px Grotesk}
+body.bridge .r.one{background:rgba(233,120,106,.28)!important;box-shadow:0 0 0 3px #e9786a,0 0 40px rgba(233,120,106,.55)}
+body.bridge .r.one em{color:#fff3dc}
+body.bridge #foot{top:1460px;left:50%;right:auto;transform:translateX(-50%);padding:12px 50px 16px;border-radius:60px;background:#f4e6cf;color:#3b1462;font:500 44px Grotesk;white-space:nowrap;text-shadow:none;box-shadow:0 8px 24px rgba(0,0,0,.4)}
 </style></head><body>
 <div id="bg"></div><svg id="st" width="1080" height="1920" viewBox="0 0 1080 1920"></svg><div id="shade"></div>
 <svg id="fr" width="1080" height="1920" viewBox="0 0 1080 1920"></svg>
@@ -59,7 +75,7 @@ const cl=x=>Math.min(1,Math.max(0,x)),rnd=i=>{const x=Math.sin(i*127.1+311.7)*43
 let TL,S,R=[];
 window.init=async()=>{const v='../'+new URLSearchParams(location.search).get('v')+'/';TL=await (await fetch(v+'timeline.json')).json();S=await (await fetch(v+'script.json')).json();
   if(S.set)document.body.classList.add(S.set);document.getElementById('lead').textContent=S.lead;document.getElementById('bub').innerHTML=S.bubble;document.getElementById('foot').textContent=S.foot;
-  document.getElementById('rows').innerHTML=(S.cols?`<div class="hd"><u style="width:52px"></u><u style="width:214px"></u><u style="width:316px;color:#f6d49a">${S.cols[0]}</u><u style="color:#ff9d8a">${S.cols[1]}</u></div>`:'')+S.rows.map(r=>r.length>3?`<div class="r"><i>${r[0]}</i><b>${r[1]}</b><span class="p">♥ ${r[2]}</span><span class="x">✕ ${r[3]}</span></div>`:`<div class="r"><i>${r[0]}</i><b>${r[1]}</b><span>${r[2]}</span></div>`).join('');
+  document.getElementById('rows').innerHTML=(S.cols?`<div class="hd"><u style="width:52px"></u><u style="width:214px"></u><u style="width:316px;color:#f6d49a">${S.cols[0]}</u><u style="color:#ff9d8a">${S.cols[1]}</u></div>`:'')+S.rows.map((r,k)=>S.rank?`<div class="r${r[0]==1?' one':''}"><em>${r[0]}</em><i>${r[1]}</i><b>${r[2]}</b><span>${r[3]}</span></div>`:r.length>3?`<div class="r"><i>${r[0]}</i><b>${r[1]}</b><span class="p">♥ ${r[2]}</span><span class="x">✕ ${r[3]}</span></div>`:`<div class="r"><i>${r[0]}</i><b>${r[1]}</b><span>${r[2]}</span></div>`).join('');
   await document.fonts.ready;R=[...document.querySelectorAll('.r')];
   R.forEach(r=>{const s=r.querySelector('span:last-child');let f=43;while(s.scrollWidth+s.offsetLeft>r.clientWidth-10&&f>28)s.style.fontSize=(--f)+'px'});};
 // every motion runs a whole number of cycles in the video, so the last frame flows into the first
@@ -111,7 +127,25 @@ function lake(t){let s='<defs><radialGradient id="mg"><stop offset="0" stop-colo
   for(let i=0;i<40;i++){const p=cyc(t,1,rnd(i+90)),x=rnd(i+300)*1080+40*Math.sin(2*Math.PI*p+i),y=rnd(i+330)*1700+30*Math.cos(2*Math.PI*p*2+i),o=.25+.6*Math.max(0,Math.sin(2*Math.PI*cyc(t,2+i%3,rnd(i))));
     s+=`<circle cx="${x}" cy="${y}" r="${5+rnd(i)*4}" fill="#f6d49a" opacity="${o*.35}"/><circle cx="${x}" cy="${y}" r="2.4" fill="#fff3dc" opacity="${o}"/>`}
   return s;}
+// ---- set "bridge": an old stone bridge over a winter river, one lamp, slow snow
+function bridge(t){let s='<defs><radialGradient id="lg"><stop offset="0" stop-color="#ffc79a" stop-opacity=".6"/><stop offset="1" stop-color="#ffc79a" stop-opacity="0"/></radialGradient></defs>';
+  s+=`<path d="M0,1600 Q200,1560 420,1590 Q700,1540 1080,1580 L1080,1660 L0,1660Z" fill="#44266e"/>`;
+  s+=`<rect x="0" y="1650" width="1080" height="270" fill="#1a0a2e"/>`;
+  // the bridge: deck + three arches, with their reflections
+  const arch=(x,w,h)=>`M${x},1700 L${x},${1700-0} Q${x+w/2},${1700-h} ${x+w},1700`;
+  s+=`<path d="M-20,1610 L1100,1610 L1100,1704 L-20,1704Z ${arch(40,300,90)} ${arch(390,300,120)} ${arch(740,300,90)}" fill="#321a55" fill-rule="evenodd"/>`;
+  s+=`<rect x="-20" y="1592" width="1120" height="20" fill="#5e3a8e"/>`;for(let k=0;k<23;k++)s+=`<rect x="${k*48}" y="1562" width="12" height="32" fill="#44266e"/>`;s+=`<rect x="-20" y="1556" width="1120" height="10" fill="#5e3a8e"/>`;
+  for(let i=0;i<12;i++){const y=1720+i*16,w=(150-i*8)*(1+.2*Math.sin(2*Math.PI*cyc(t,2,i*.1)));s+=`<rect x="${540-w}" y="${y}" width="${2*w}" height="3" fill="#5e3a8e" opacity="${.5-i*.035}"/>`}
+  // the lamp on the bridge
+  const f=1+.05*Math.sin(2*Math.PI*cyc(t,7));s+=`<circle cx="950" cy="1470" r="${170*f}" fill="url(#lg)"/><rect x="945" y="1480" width="10" height="80" fill="#14081f"/><path d="M932,1450 L968,1450 L962,1484 L938,1484Z" fill="#ffc79a"/><path d="M928,1450 L972,1450 L950,1432Z" fill="#14081f"/>`;
+  for(let i=0;i<8;i++){const y=1740+i*20;s+=`<rect x="${950-40+i*3}" y="${y}" width="${80-i*6}" height="4" fill="#ffc79a" opacity="${.45-i*.05}"/>`}
+  // one figure at the rail, looking at the water
+  s+=`<g fill="#14081f"><circle cx="150" cy="1506" r="15"/><path d="M134,1560 Q134,1522 150,1518 Q166,1522 166,1560Z"/></g>`;
+  // snow
+  for(let i=0;i<70;i++){const p=cyc(t,1+i%2,rnd(i+5)),x=rnd(i+500)*1080+18*Math.sin(2*Math.PI*p*2+i),y=-20+p*1960;s+=`<circle cx="${x}" cy="${y}" r="${1.6+rnd(i+9)*3}" fill="#f3e9ff" opacity="${.25+.4*rnd(i+3)}"/>`}
+  return s;}
 window.setFrame=t=>{const T=TL.duration;
+  if(S.set==='bridge')document.getElementById('st').innerHTML=bridge(t);else
   if(S.set==='lake')document.getElementById('st').innerHTML=lake(t);else
   if(S.set==='embers'){document.getElementById('st').innerHTML=room(t);
     const tp=(id,x,r)=>{const e=document.getElementById(id);e.style.left=x+'px';e.style.transform=`rotate(${r}deg)`};
