@@ -121,7 +121,7 @@ Sıra (bulut: üstü çizili olmayan ilk satırı yapar; gün değil sıra önem
 | ~~3~~ | ~~*(18 Ara §3c)* "Your Soulmate Sign vs the Sign That Breaks You"~~ (070, set "lake": ay ışıklı iskele + altın başlık plaketi, iki sütun ♥/✕, pill) | ~~Balık: "You felt it before they said it."~~ (071; sonraki = Yengeç) |
 | ~~4~~ | ~~*(18 Ara)* "Zodiac Signs Ranked: Hardest to Forgive" 12→1 (K10)~~ (072, set "bridge": kış köprüsü + krem başlık kartı + "RANKED" şeridi, #1 Oğlak parlıyor) | ~~Yengeç: "You take care of everyone. Who takes care of you?"~~ (073, `desk:"window"` şafakta pencere önü; sonraki = Oğlak) |
 | ~~5~~ | ~~*(18 Ara)* "What 2027 Gives Back to Your Sign" — kategori grupları~~ (074, set "lanterns": gece çatıları + uçan fenerler, asılı krem hediye etiketi başlık, 2×3 kategori kartı `groups`) | ~~Oğlak: "You had to be strong too early."~~ (075, `desk:"window"` 2. kez; sonraki = Boğa — Boğa mektubunda YENİ masa yaz) |
-| 6 | *(18 Ara)* "Zodiac Signs Ranked: Loves the Deepest, Says It the Least" 12→1 — 4'tekinden farklı mekân/obje | Boğa: "You stayed longer than you should have." |
+| 6 | *(18 Ara)* "Zodiac Signs Ranked: Loves the Deepest, Says It the Least" 12→1 *(20 Ara §3d: başlığa "(#1 Isn't …)" ters köşesi, tek sütun)* — 4'tekinden farklı mekân/obje | Boğa: "You stayed longer than you should have." |
 | 7 | Dolunayda her burç neyi bırakmalı (24 Ara'dan önce; ephem ile doğrula) — 12 kısa satır | Haftalık aşk açılımı #3 (verilen söz, ~23 Ara) |
 **Erişim videosu ayarı (18 Ara, §3c):** 8–10 sn; başlık ekranda kutu içinde ilk karede; satırlar ≤ 5 kelime (uzun cümle değil); listenin altında tek pill (yorum çağrısı);
 açıklamada "Like it if it read you. Follow for a new sign list every day." satırı. Başlıkta "Ranked" / "vs" / "Each Zodiac Sign" kalıpları. Mektup sırası DEĞİŞMEDİ.
@@ -139,6 +139,17 @@ günceller ve bulguları §3c'ye yazar (son 3 analiz). Ses/palet/güvenlik kural
 - **Which One Are You? (9,5 bin):** 39 sn, resimli, "Every sign vs its opposite — pick your fighter" (6 tur, iki ses) 71 bin → bizim düello (S11) fikrinin uzun ve resimli hâli de çalışabiliyor; ama karşıt burç eşleşmesi + "pick your fighter" yorum çağrısı şart.
 - Uzun listeler zayıf: ytabdulcraze (77 bin abone) 53 sn "red flag of every sign" 761; Astrologify 58 sn "5 most…" 8–26 bin. → erişimde 10 sn sınırı doğru.
 - **Uyguladık:** §3b satır 3–6 erişim videoları "Ranked 12→1" ve "X vs Y eşleşme" + kategori grubu düzenine çevrildi, satırlar ≤5 kelime, pill + "like it if it read you" açıklaması. Kopya yok: konular/ifadeler bizim (duygusal), görünüm kendi mor paletimiz ve her videoda yeni mekân.
+
+## 3d. KANAL İZLENME TAKİBİ (20 Ara 2026, kullanıcı: "belli aralıklarla sayfamın izlenmelerini incele, ona göre yeni Shorts'ları hazırla")
+- **Her günlük görevde (§6 adım 2b)** `python3 tools/channel_views.py` çalıştırılır: herkese açık @thesoftlyrising/shorts sayfasından (vidIQ kredisi YOK, API anahtarı yok)
+  her Short'un izlenmesi + abone sayısı alınır, `content/views_log.json`'a günlük kayıt düşülür (son 30 gün), önceki güne göre artış gösterilir. "?" = başlık eşleşmedi.
+- Karar kuralı: son 7 günün en çok izlenen 2 erişim videosunun **yerleşimi + başlık kalıbı** sıradaki erişim videosunda korunur (mekân/obje yine YENİ);
+  3 günde 300'ün altında kalan yerleşim/kalıp bir hafta kullanılmaz. Mektuplar abone aracı: izlenme düşük olsa da seri sırası bozulmaz.
+  Bulgu + uygulanan değişiklik aşağıya tek satır yazılır (yalnız son 5 satır tutulur); büyük değişiklik (günlük video sayısı, seri iptali) kullanıcıya sorulur.
+- **20 Ara:** 62 abone (18 Ara: 50). Tek ekran erişim videoları açık ara önde: 072 "Ranked: Hardest to Forgive (#1 Isn't Scorpio)" 4,7 bin (1 günde) · 066 "I'm Fine" 4,4 bin ·
+  068 "I'm Done" 1 bin · 070 iki sütun "Soulmate vs Breaks You" 921. Mektuplar 130–200 (073 yeni). Storybook/eski formatlar 18–500.
+  → **Uygulandı:** erişimde tek sütun 12 satır + "Ranked 12→1" + başlıkta ters köşe parantez "(#1 Isn't X)" öncelikli; iki sütun/kart düzeni ikinci planda.
+  §3b satır 6 zaten "Ranked" → başlığa "(#1 Isn't …)" eklenecek; satır 7 (dolunay) tek sütun 12 satır. 074 (kart düzeni) yayından 3 gün sonra kontrol edilecek.
 
 ## 4. Görsel motorlar (format) ve ses stilleri
 | format | motor | ses `style` | not |
@@ -277,6 +288,7 @@ yerine bu model geçerlidir; §4b'nin SES profilleri ve yumuşak geçişleri kul
 ## 6. GÜNLÜK GÖREV (her gün 2 Shorts — zamanlanmış görev bu bölümü uygular)
 1. `cd /home/user/softly-rising && git pull`; `models/` veya `node_modules/` yoksa `./setup.sh`.
 2. Bu dosyanın tamamını ve `content/published.json`'u oku (son 12 videonun structure/opening/format/style'ı).
+   2b. `python3 tools/channel_views.py` → izlenmelere bak, §3d karar kuralını uygula, §3d'ye tek satır bulgu yaz; `content/views_log.json` commit'e girer.
 3. **16 Ara'dan beri konular §3b tablosundan sırayla alınır (erişim videosu + mektup);** tablo bitince §3b biçimleriyle yeni satırlar yazılır. Eski düzen (tablo dışında gerekirse): 2 konu seç: ÖNCE §7 "KULLANICI İSTEKLERİ" listesinden sıradaki (yapılanı ~~çiz~~); ikinci video ayak oranı 40/25/20/15'e göre, iki video **farklı ayaktan**, yayınlanmış konu tekrar etmez (§9 listesi).
    Aralık 2026'da videolardan biri §8 planının sıradaki satırı.
 4. Her video için §2 kurallarına göre **structure + opening + format + style** seç (son videolarla çakışmasın).
