@@ -1,0 +1,105 @@
+{
+ "duration": 10.387,
+ "segments": [
+  {
+   "id": "hook",
+   "text": "What did this year take from you? Here is what 2027 gives back.",
+   "start": 0.12,
+   "end": 5.245,
+   "words": [
+    {
+     "w": "What",
+     "t": 0.12
+    },
+    {
+     "w": "did",
+     "t": 0.5
+    },
+    {
+     "w": "this",
+     "t": 0.816
+    },
+    {
+     "w": "year",
+     "t": 1.196
+    },
+    {
+     "w": "take",
+     "t": 1.575
+    },
+    {
+     "w": "from",
+     "t": 1.955
+    },
+    {
+     "w": "you?",
+     "t": 2.334
+    },
+    {
+     "w": "Here",
+     "t": 2.841
+    },
+    {
+     "w": "is",
+     "t": 3.22
+    },
+    {
+     "w": "what",
+     "t": 3.473
+    },
+    {
+     "w": "2027",
+     "t": 3.853
+    },
+    {
+     "w": "gives",
+     "t": 4.232
+    },
+    {
+     "w": "back.",
+     "t": 4.675
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "pre": 2.6,
+   "text": "Did yours come back? Tell me.",
+   "start": 8.065,
+   "end": 9.817,
+   "words": [
+    {
+     "w": "Did",
+     "t": 8.065
+    },
+    {
+     "w": "yours",
+     "t": 8.284
+    },
+    {
+     "w": "come",
+     "t": 8.591
+    },
+    {
+     "w": "back?",
+     "t": 8.853
+    },
+    {
+     "w": "Tell",
+     "t": 9.248
+    },
+    {
+     "w": "me.",
+     "t": 9.511
+    }
+   ]
+  }
+ ],
+ "look": {
+  "style": "healing"
+ },
+ "style": "healing",
+ "format": "onescreen",
+ "ending": "loop",
+ "palette": "dusk"
+}

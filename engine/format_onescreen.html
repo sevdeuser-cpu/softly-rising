@@ -3,7 +3,8 @@
      pauses to read. script.json: bubble (big line inside the chat bubble), lead (small line above), rows [[glyph,name,line] x12],
      foot, set ("rain": rainy window; "embers": burnt-down candle in a dark room, smoke + rising embers, torn paper note;
      "lake": two people on a pier at a moonlit lake, fireflies, gold title plaque + two-column rows [glyph,name,soulmate,breaker], "cols" headers, pill foot;
-     "bridge": stone bridge over a winter river, one lamp, snow; cream title card under a "RANKED" ribbon; rank:true rows [num,glyph,name,phrase], #1 last and glowing). Every new list needs its own "set" + header object: never reuse one look twice in a row. -->
+     "bridge": stone bridge over a winter river, one lamp, snow; cream title card under a "RANKED" ribbon; rank:true rows [num,glyph,name,phrase], #1 last and glowing;
+     "lanterns" (074): sky lanterns rising over night rooftops, a hanging cream gift tag as title; "groups" [[category,[[glyph,name],[glyph,name]]] x6] as a 2x3 card grid). Every new list needs its own "set" + header object: never reuse one look twice in a row. -->
 <style>
 @font-face{font-family:Cinzel;font-weight:600;src:url("../node_modules/@fontsource/cinzel/files/cinzel-latin-600-normal.woff2")}
 @font-face{font-family:Cormorant;font-weight:500;font-style:italic;src:url("../node_modules/@fontsource/cormorant-garamond/files/cormorant-garamond-latin-500-italic.woff2")}
@@ -66,6 +67,20 @@ body.bridge .r span{font:500 37px Grotesk}
 body.bridge .r.one{background:rgba(233,120,106,.28)!important;box-shadow:0 0 0 3px #e9786a,0 0 40px rgba(233,120,106,.55)}
 body.bridge .r.one em{color:#fff3dc}
 body.bridge #foot{top:1460px;left:50%;right:auto;transform:translateX(-50%);padding:12px 50px 16px;border-radius:60px;background:#f4e6cf;color:#3b1462;font:500 44px Grotesk;white-space:nowrap;text-shadow:none;box-shadow:0 8px 24px rgba(0,0,0,.4)}
+/* set "lanterns" (074): hanging gift tag title, 2x3 grid of category cards, each card = one gift + two signs */
+body.lanterns #bg{background:linear-gradient(180deg,#14081f 0%,#2d1150 48%,#5a2a8a 80%,#3b1462 100%)}
+body.lanterns #shade{background:linear-gradient(180deg,rgba(20,8,31,.1),rgba(20,8,31,.45) 22%,rgba(20,8,31,.45) 78%,rgba(20,8,31,0) 86%)}
+body.lanterns #lead{top:84px;font:500 34px Grotesk;letter-spacing:.3em;color:#ffc79a}
+body.lanterns #bub{top:150px;padding:30px 70px 30px 96px;border-radius:10px 40px 40px 10px;background:#f4e6cf;color:#3b1462;font:600 70px/1.02 Cinzel;text-align:center;letter-spacing:.02em;box-shadow:0 16px 40px rgba(0,0,0,.5);clip-path:polygon(9% 0,100% 0,100% 100%,9% 100%,0 50%)}
+body.lanterns #bub em{display:block;font:500 italic 62px Cormorant;color:#a8463f;letter-spacing:0}
+body.lanterns #bub:before{content:"";position:absolute;left:44px;top:50%;width:26px;height:26px;margin-top:-13px;border-radius:50%;background:#2d1150;box-shadow:inset 0 0 0 4px #f6d49a}
+body.lanterns #rows{top:420px;left:44px;right:44px;display:grid;grid-template-columns:1fr 1fr;gap:22px}
+body.lanterns .g{display:block;height:318px;gap:0;border-radius:26px;border:2.5px solid rgba(246,212,154,.55);background:rgba(26,10,46,.76);padding:26px 22px 0;text-align:center;position:relative}
+body.lanterns .g h3{font:500 italic 58px/1 Cormorant;color:#f6d49a;margin-bottom:22px;white-space:nowrap}
+body.lanterns .g p{display:flex;align-items:center;justify-content:center;gap:14px;height:92px;font:500 44px Grotesk;color:#fff6ea}
+body.lanterns .g p i{font:normal 40px DejaVu;color:#ffc79a;width:50px}
+body.lanterns .g p+p{border-top:2px dashed rgba(246,212,154,.25)}
+body.lanterns #foot{top:1478px;left:50%;right:auto;transform:translateX(-50%);padding:12px 50px 16px;border-radius:60px;background:linear-gradient(180deg,#ffc79a,#e9786a);color:#2d1150;font:500 44px Grotesk;white-space:nowrap;text-shadow:none;box-shadow:0 0 40px rgba(233,120,106,.5)}
 </style></head><body>
 <div id="bg"></div><svg id="st" width="1080" height="1920" viewBox="0 0 1080 1920"></svg><div id="shade"></div>
 <svg id="fr" width="1080" height="1920" viewBox="0 0 1080 1920"></svg>
@@ -75,9 +90,9 @@ const cl=x=>Math.min(1,Math.max(0,x)),rnd=i=>{const x=Math.sin(i*127.1+311.7)*43
 let TL,S,R=[];
 window.init=async()=>{const v='../'+new URLSearchParams(location.search).get('v')+'/';TL=await (await fetch(v+'timeline.json')).json();S=await (await fetch(v+'script.json')).json();
   if(S.set)document.body.classList.add(S.set);document.getElementById('lead').textContent=S.lead;document.getElementById('bub').innerHTML=S.bubble;document.getElementById('foot').textContent=S.foot;
-  document.getElementById('rows').innerHTML=(S.cols?`<div class="hd"><u style="width:52px"></u><u style="width:214px"></u><u style="width:316px;color:#f6d49a">${S.cols[0]}</u><u style="color:#ff9d8a">${S.cols[1]}</u></div>`:'')+S.rows.map((r,k)=>S.rank?`<div class="r${r[0]==1?' one':''}"><em>${r[0]}</em><i>${r[1]}</i><b>${r[2]}</b><span>${r[3]}</span></div>`:r.length>3?`<div class="r"><i>${r[0]}</i><b>${r[1]}</b><span class="p">♥ ${r[2]}</span><span class="x">✕ ${r[3]}</span></div>`:`<div class="r"><i>${r[0]}</i><b>${r[1]}</b><span>${r[2]}</span></div>`).join('');
+  document.getElementById('rows').innerHTML=S.groups?S.groups.map(g=>`<div class="r g"><h3>${g[0]}</h3>${g[1].map(x=>`<p><i>${x[0]}</i>${x[1]}</p>`).join('')}</div>`).join(''):(S.cols?`<div class="hd"><u style="width:52px"></u><u style="width:214px"></u><u style="width:316px;color:#f6d49a">${S.cols[0]}</u><u style="color:#ff9d8a">${S.cols[1]}</u></div>`:'')+S.rows.map((r,k)=>S.rank?`<div class="r${r[0]==1?' one':''}"><em>${r[0]}</em><i>${r[1]}</i><b>${r[2]}</b><span>${r[3]}</span></div>`:r.length>3?`<div class="r"><i>${r[0]}</i><b>${r[1]}</b><span class="p">♥ ${r[2]}</span><span class="x">✕ ${r[3]}</span></div>`:`<div class="r"><i>${r[0]}</i><b>${r[1]}</b><span>${r[2]}</span></div>`).join('');
   await document.fonts.ready;R=[...document.querySelectorAll('.r')];
-  R.forEach(r=>{const s=r.querySelector('span:last-child');let f=43;while(s.scrollWidth+s.offsetLeft>r.clientWidth-10&&f>28)s.style.fontSize=(--f)+'px'});};
+  R.forEach(r=>{const s=r.querySelector('span:last-child');if(!s)return;let f=43;while(s.scrollWidth+s.offsetLeft>r.clientWidth-10&&f>28)s.style.fontSize=(--f)+'px'});};
 // every motion runs a whole number of cycles in the video, so the last frame flows into the first
 const cyc=(t,n,ph=0)=>((t/TL.duration*n+ph)%1+1)%1;
 function city(t){let s='<defs><filter id="b"><feGaussianBlur stdDeviation="9"/></filter></defs><g filter="url(#b)">';
@@ -144,7 +159,20 @@ function bridge(t){let s='<defs><radialGradient id="lg"><stop offset="0" stop-co
   // snow
   for(let i=0;i<70;i++){const p=cyc(t,1+i%2,rnd(i+5)),x=rnd(i+500)*1080+18*Math.sin(2*Math.PI*p*2+i),y=-20+p*1960;s+=`<circle cx="${x}" cy="${y}" r="${1.6+rnd(i+9)*3}" fill="#f3e9ff" opacity="${.25+.4*rnd(i+3)}"/>`}
   return s;}
+// ---- set "lanterns": night rooftops, one person on a roof letting a lantern go, sky lanterns rising past the cards
+function lanterns(t){let s='<defs><radialGradient id="ln"><stop offset="0" stop-color="#ffc79a" stop-opacity=".7"/><stop offset="1" stop-color="#ffc79a" stop-opacity="0"/></radialGradient></defs>';
+  const lan=(x,y,k,o)=>{const w=16*k,h=24*k,f=1+.08*Math.sin(2*Math.PI*cyc(t,5,x/900));return `<g opacity="${o}"><circle cx="${x}" cy="${y}" r="${h*1.9*f}" fill="url(#ln)"/><path d="M${x-w},${y-h} L${x+w},${y-h} L${x+w*.75},${y+h} L${x-w*.75},${y+h}Z" fill="#ffc79a"/><path d="M${x-w*.5},${y-h*.4} L${x+w*.5},${y-h*.4} L${x+w*.4},${y+h*.8} L${x-w*.4},${y+h*.8}Z" fill="#fff3d6" opacity=".8"/></g>`};
+  for(let i=0;i<34;i++){const n=1+(i%2),p=cyc(t,n,rnd(i+21)),k=.5+rnd(i+61)*1.1,x=rnd(i+141)*1080+30*Math.sin(2*Math.PI*p+i),y=1700-p*1900;s+=lan(x,y,k,Math.min(1,(1-p)*2.2)*(.45+.4*rnd(i)))}
+  // rooftops: three rows of houses with chimneys and a few warm windows
+  const row=(y,c,seed)=>{let d=`M-20,1920 L-20,${y}`,x=-20,w='';for(let k=0;x<1100;k++){const bw=110+rnd(seed+k)*90,h=rnd(seed+k+40)*70;d+=` L${x},${y-h} L${x+bw/2},${y-h-60} L${x+bw},${y-h}`;if(rnd(seed+k+80)>.55)w+=`<rect x="${x+bw/2-14}" y="${y-h+30}" width="28" height="34" fill="#ffc79a" opacity=".75"/>`;if(rnd(seed+k+9)>.6)w+=`<rect x="${x+bw*.7}" y="${y-h-70}" width="18" height="44" fill="${c}"/>`;x+=bw}return `<path d="${d} L1100,1920Z" fill="${c}"/>`+w};
+  s+=row(1650,'#44266e',300)+row(1730,'#321a55',400);
+  s+=`<path d="M-20,1920 L-20,1800 L560,1780 L820,1800 L1100,1790 L1100,1920Z" fill="#1a0a2e"/>`;
+  // the person on the front roof, arms up, letting one lantern go
+  const p=cyc(t,1),ly=1690-p*120;s+=lan(612,ly,1.2,1);
+  s+=`<g fill="#14081f"><circle cx="600" cy="1718" r="15"/><path d="M584,1786 Q582,1742 600,1734 Q618,1742 616,1786Z"/><path d="M588,1744 L598,${1700-p*20} M612,1744 L626,${1700-p*20}" stroke="#14081f" stroke-width="8" stroke-linecap="round"/></g>`;
+  return s;}
 window.setFrame=t=>{const T=TL.duration;
+  if(S.set==='lanterns')document.getElementById('st').innerHTML=lanterns(t);else
   if(S.set==='bridge')document.getElementById('st').innerHTML=bridge(t);else
   if(S.set==='lake')document.getElementById('st').innerHTML=lake(t);else
   if(S.set==='embers'){document.getElementById('st').innerHTML=room(t);
@@ -154,7 +182,7 @@ window.setFrame=t=>{const T=TL.duration;
   document.getElementById('fr').innerHTML=`<rect x="22" y="22" width="1036" height="1876" rx="26" fill="none" stroke="#3b1462" stroke-width="30"/><rect x="38" y="38" width="1004" height="1844" rx="18" fill="none" stroke="#f6d49a" stroke-width="2.5" opacity=".6"/>`;
   const b=1+.018*Math.sin(2*Math.PI*cyc(t,4));document.getElementById('bub').style.transform=`translateX(-50%) scale(${b})`+(S.set==='embers'?' rotate(-2deg)':'');
   // a warm light visits each sign once; every row stays readable all the time
-  const pos=cyc(t,1)*12-.5;
-  R.forEach((r,i)=>{let d=Math.abs(i-pos);d=Math.min(d,12-d);const g=cl(1-d/1.15);r.style.background=S.set==='lake'?`rgba(246,212,154,${.05*(i%2)+.2*g})`:S.set==='embers'?`linear-gradient(90deg,rgba(233,120,106,${.32*g}),rgba(233,120,106,0))`:`rgba(246,212,154,${.06*(i%2)+.24*g})`;r.style.transform=`translateX(${8*g}px)`;});
+  const N=R.length,pos=cyc(t,1)*N-.5;
+  R.forEach((r,i)=>{let d=Math.abs(i-pos);d=Math.min(d,N-d);const g=cl(1-d/1.15);if(S.groups){r.style.boxShadow=`0 0 ${50*g}px rgba(255,199,154,${.5*g})`;r.style.borderColor=`rgba(246,212,154,${.55+.45*g})`;r.style.transform=`scale(${1+.03*g})`;return}r.style.background=S.set==='lake'?`rgba(246,212,154,${.05*(i%2)+.2*g})`:S.set==='embers'?`linear-gradient(90deg,rgba(233,120,106,${.32*g}),rgba(233,120,106,0))`:`rgba(246,212,154,${.06*(i%2)+.24*g})`;r.style.transform=`translateX(${8*g}px)`;});
 };
 </script></body></html>

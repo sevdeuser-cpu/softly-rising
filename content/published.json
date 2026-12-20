@@ -1131,5 +1131,35 @@
   "duration": 37.0,
   "note": "Cancer letter; promised next: Capricorn",
   "title": "Cancer, Someone Should Have Sent You This Letter 💌 ♋"
+ },
+ {
+  "id": "074_2027_gives_back",
+  "pillar": 1,
+  "format": "onescreen",
+  "structure": "S7 stop",
+  "opening": "question",
+  "style": "healing",
+  "palette": "dusk",
+  "technique": "sky lanterns over night rooftops + hanging gift tag, 2x3 category cards",
+  "version": "v3 reach",
+  "date": "2026-12-20",
+  "duration": 10.4,
+  "title": "What 2027 Gives Back to Each Zodiac Sign 🏮 Find Yours"
+ },
+ {
+  "id": "075_letter_capricorn",
+  "pillar": 1,
+  "format": "letter",
+  "structure": "S9 letter",
+  "opening": "direct address",
+  "style": "rising",
+  "palette": "royal",
+  "technique": "ink letter on a dawn window sill",
+  "version": "v3 subscribe",
+  "series": "Letters You Never Got",
+  "date": "2026-12-20",
+  "duration": 37.3,
+  "note": "Capricorn letter; promised next: Taurus",
+  "title": "Capricorn, Someone Should Have Sent You This Letter 💌 ♑"
  }
 ]

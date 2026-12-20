@@ -1,0 +1,19 @@
+{
+ "title": "What 2027 Gives Back to Your Sign",
+ "format": "onescreen", "technique": "sky lanterns over night rooftops + hanging gift tag, 2x3 category cards", "palette": "dusk", "ending": "loop", "style": "healing", "look": {"style": "healing"}, "set": "lanterns",
+ "voice": "af_nicole:0.7,af_heart:0.3", "speed": 1.1,
+ "lead": "EACH ZODIAC SIGN", "bubble": "WHAT 2027<em>gives back to you</em>", "foot": "did yours come back?",
+ "groups": [
+  ["Peace", [["♋","Cancer"],["♍","Virgo"]]],
+  ["A second chance", [["♏","Scorpio"],["♎","Libra"]]],
+  ["Being seen", [["♑","Capricorn"],["♓","Pisces"]]],
+  ["Their spark", [["♌","Leo"],["♐","Sagittarius"]]],
+  ["Softness", [["♈","Aries"],["♒","Aquarius"]]],
+  ["A place to belong", [["♉","Taurus"],["♊","Gemini"]]]
+ ],
+ "rows": [],
+ "segments": [
+  {"id": "hook", "text": "What did this year take from you? Here is what 2027 gives back."},
+  {"id": "cta", "pre": 2.6, "text": "Did yours come back? Tell me."}
+ ]
+}

@@ -1,0 +1,465 @@
+{
+ "duration": 37.325,
+ "segments": [
+  {
+   "id": "hook",
+   "text": "Capricorn, someone should have sent you this letter.",
+   "start": 0.12,
+   "end": 2.981,
+   "words": [
+    {
+     "w": "Capricorn,",
+     "t": 0.12
+    },
+    {
+     "w": "someone",
+     "t": 0.736
+    },
+    {
+     "w": "should",
+     "t": 1.132
+    },
+    {
+     "w": "have",
+     "t": 1.484
+    },
+    {
+     "w": "sent",
+     "t": 1.748
+    },
+    {
+     "w": "you",
+     "t": 2.012
+    },
+    {
+     "w": "this",
+     "t": 2.233
+    },
+    {
+     "w": "letter.",
+     "t": 2.497
+    }
+   ]
+  },
+  {
+   "id": "p1",
+   "title": "1",
+   "sketch": "climb",
+   "text": "While other kids were still playing, you were already carrying the bags. You grew up early.",
+   "start": 3.401,
+   "end": 9.044,
+   "words": [
+    {
+     "w": "While",
+     "t": 3.401
+    },
+    {
+     "w": "other",
+     "t": 3.747
+    },
+    {
+     "w": "kids",
+     "t": 4.094
+    },
+    {
+     "w": "were",
+     "t": 4.391
+    },
+    {
+     "w": "still",
+     "t": 4.688
+    },
+    {
+     "w": "playing,",
+     "t": 5.034
+    },
+    {
+     "w": "you",
+     "t": 5.628
+    },
+    {
+     "w": "were",
+     "t": 5.876
+    },
+    {
+     "w": "already",
+     "t": 6.173
+    },
+    {
+     "w": "carrying",
+     "t": 6.619
+    },
+    {
+     "w": "the",
+     "t": 7.114
+    },
+    {
+     "w": "bags.",
+     "t": 7.361
+    },
+    {
+     "w": "You",
+     "t": 7.807
+    },
+    {
+     "w": "grew",
+     "t": 8.054
+    },
+    {
+     "w": "up",
+     "t": 8.351
+    },
+    {
+     "w": "early.",
+     "t": 8.549
+    }
+   ]
+  },
+  {
+   "id": "p2",
+   "title": "2",
+   "sketch": "office",
+   "text": "You never ask for help. So everyone thinks you're fine\u2026 and leaves you alone with it.",
+   "start": 9.464,
+   "end": 14.942,
+   "words": [
+    {
+     "w": "You",
+     "t": 9.464
+    },
+    {
+     "w": "never",
+     "t": 9.725
+    },
+    {
+     "w": "ask",
+     "t": 10.09
+    },
+    {
+     "w": "for",
+     "t": 10.351
+    },
+    {
+     "w": "help.",
+     "t": 10.612
+    },
+    {
+     "w": "So",
+     "t": 11.081
+    },
+    {
+     "w": "everyone",
+     "t": 11.29
+    },
+    {
+     "w": "thinks",
+     "t": 11.812
+    },
+    {
+     "w": "you're",
+     "t": 12.229
+    },
+    {
+     "w": "fine\u2026",
+     "t": 12.646
+    },
+    {
+     "w": "and",
+     "t": 12.959
+    },
+    {
+     "w": "leaves",
+     "t": 13.22
+    },
+    {
+     "w": "you",
+     "t": 13.638
+    },
+    {
+     "w": "alone",
+     "t": 13.899
+    },
+    {
+     "w": "with",
+     "t": 14.264
+    },
+    {
+     "w": "it.",
+     "t": 14.577
+    }
+   ]
+  },
+  {
+   "id": "p3",
+   "title": "3",
+   "sketch": "wall",
+   "text": "You built a wall so strong, even the people who love you can't get in.",
+   "start": 15.362,
+   "end": 20.415,
+   "words": [
+    {
+     "w": "You",
+     "t": 15.362
+    },
+    {
+     "w": "built",
+     "t": 15.643
+    },
+    {
+     "w": "a",
+     "t": 16.036
+    },
+    {
+     "w": "wall",
+     "t": 16.204
+    },
+    {
+     "w": "so",
+     "t": 16.541
+    },
+    {
+     "w": "strong,",
+     "t": 16.765
+    },
+    {
+     "w": "even",
+     "t": 17.383
+    },
+    {
+     "w": "the",
+     "t": 17.72
+    },
+    {
+     "w": "people",
+     "t": 18.001
+    },
+    {
+     "w": "who",
+     "t": 18.45
+    },
+    {
+     "w": "love",
+     "t": 18.731
+    },
+    {
+     "w": "you",
+     "t": 19.067
+    },
+    {
+     "w": "can't",
+     "t": 19.348
+    },
+    {
+     "w": "get",
+     "t": 19.741
+    },
+    {
+     "w": "in.",
+     "t": 20.022
+    }
+   ]
+  },
+  {
+   "id": "p4",
+   "title": "4",
+   "sketch": "younger",
+   "text": "But here's what nobody told you. You had to be strong too early. That was never your job.",
+   "start": 20.835,
+   "end": 27.124,
+   "words": [
+    {
+     "w": "But",
+     "t": 20.835
+    },
+    {
+     "w": "here's",
+     "t": 21.111
+    },
+    {
+     "w": "what",
+     "t": 21.552
+    },
+    {
+     "w": "nobody",
+     "t": 21.883
+    },
+    {
+     "w": "told",
+     "t": 22.324
+    },
+    {
+     "w": "you.",
+     "t": 22.655
+    },
+    {
+     "w": "You",
+     "t": 23.097
+    },
+    {
+     "w": "had",
+     "t": 23.372
+    },
+    {
+     "w": "to",
+     "t": 23.648
+    },
+    {
+     "w": "be",
+     "t": 23.869
+    },
+    {
+     "w": "strong",
+     "t": 24.09
+    },
+    {
+     "w": "too",
+     "t": 24.531
+    },
+    {
+     "w": "early.",
+     "t": 24.807
+    },
+    {
+     "w": "That",
+     "t": 25.358
+    },
+    {
+     "w": "was",
+     "t": 25.689
+    },
+    {
+     "w": "never",
+     "t": 25.965
+    },
+    {
+     "w": "your",
+     "t": 26.351
+    },
+    {
+     "w": "job.",
+     "t": 26.682
+    }
+   ]
+  },
+  {
+   "id": "p5",
+   "title": "5",
+   "sketch": "setdown",
+   "text": "So tonight, put the bag down. You're allowed to rest now.",
+   "start": 27.544,
+   "end": 31.457,
+   "words": [
+    {
+     "w": "So",
+     "t": 27.544
+    },
+    {
+     "w": "tonight,",
+     "t": 27.752
+    },
+    {
+     "w": "put",
+     "t": 28.378
+    },
+    {
+     "w": "the",
+     "t": 28.639
+    },
+    {
+     "w": "bag",
+     "t": 28.9
+    },
+    {
+     "w": "down.",
+     "t": 29.161
+    },
+    {
+     "w": "You're",
+     "t": 29.631
+    },
+    {
+     "w": "allowed",
+     "t": 30.048
+    },
+    {
+     "w": "to",
+     "t": 30.518
+    },
+    {
+     "w": "rest",
+     "t": 30.727
+    },
+    {
+     "w": "now.",
+     "t": 31.04
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "text": "Tomorrow, the letter is for Taurus. Follow, so yours finds you.",
+   "start": 31.877,
+   "end": 36.555,
+   "words": [
+    {
+     "w": "Tomorrow,",
+     "t": 31.877
+    },
+    {
+     "w": "the",
+     "t": 32.61
+    },
+    {
+     "w": "letter",
+     "t": 32.892
+    },
+    {
+     "w": "is",
+     "t": 33.343
+    },
+    {
+     "w": "for",
+     "t": 33.568
+    },
+    {
+     "w": "Taurus.",
+     "t": 33.85
+    },
+    {
+     "w": "Follow,",
+     "t": 34.47
+    },
+    {
+     "w": "so",
+     "t": 35.09
+    },
+    {
+     "w": "yours",
+     "t": 35.315
+    },
+    {
+     "w": "finds",
+     "t": 35.709
+    },
+    {
+     "w": "you.",
+     "t": 36.104
+    }
+   ]
+  }
+ ],
+ "keys": [
+  "early",
+  "alone",
+  "wall",
+  "job",
+  "down"
+ ],
+ "look": {
+  "style": "rising"
+ },
+ "style": "rising",
+ "format": "letter",
+ "ending": "loop",
+ "palette": "royal"
+}

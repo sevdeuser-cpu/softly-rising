@@ -1,0 +1,17 @@
+{
+ "title": "Letters You Never Got: Capricorn",
+ "format": "letter", "technique": "ink letter on a dawn window sill", "palette": "royal", "ending": "loop", "style": "rising", "look": {"style": "rising"}, "desk": "window",
+ "voice": "af_nicole:0.7,af_heart:0.3", "speed": 1.05, "gap": 0.42,
+ "letters": "capricorn.js", "series": "LETTERS YOU NEVER GOT", "seal": "♑", "name": "Capricorn", "nextseal": "♉", "nextname": "Taurus",
+ "hooklines": ["Capricorn, someone", "should have sent you this."], "ctalines": ["Tomorrow: Taurus.", "Don’t miss yours."],
+ "keys": ["early", "alone", "wall", "job", "down"],
+ "segments": [
+  {"id": "hook", "text": "Capricorn, someone should have sent you this letter."},
+  {"id": "p1", "title": "1", "sketch": "climb", "text": "While other kids were still playing, you were already carrying the bags. You grew up early."},
+  {"id": "p2", "title": "2", "sketch": "office", "text": "You never ask for help. So everyone thinks you're fine… and leaves you alone with it."},
+  {"id": "p3", "title": "3", "sketch": "wall", "text": "You built a wall so strong, even the people who love you can't get in."},
+  {"id": "p4", "title": "4", "sketch": "younger", "text": "But here's what nobody told you. You had to be strong too early. That was never your job."},
+  {"id": "p5", "title": "5", "sketch": "setdown", "text": "So tonight, put the bag down. You're allowed to rest now."},
+  {"id": "cta", "text": "Tomorrow, the letter is for Taurus. Follow, so yours finds you."}
+ ]
+}
