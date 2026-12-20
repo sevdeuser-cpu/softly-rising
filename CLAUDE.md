@@ -286,7 +286,7 @@ yerine bu model geçerlidir; §4b'nin SES profilleri ve yumuşak geçişleri kul
   10–134 bin, aynı kanalın zamansız haftalık okumaları 0,6–8,5 bin. Bizim uzun videolar 17–234. Nedenler: başlıkta aranan kelime yok (burç + 2027 + horoscope), zamansız kuralı aramadan koparıyor,
   bir videoda 3–12 burç, Shorts kitlesi uzun video açmıyor, başlıkta somut vaat yok. Çalışma: `videos/L09_leo_2027/plan.md` + `script_draft.md` (Aslan 2027, tek burç, ephem ile 6 tarih,
   tarot masası görünümü). Kullanıcı cevabı: "tek tek ay yorumu, ocak ayı için" → **OCAK 2027 AYLIK SERİSİ** (`videos/L10_jan2027_series/plan.md`: gökyüzü + 12 burcun ev tablosu + sıra; her burç ayrı, tarihli, ~8–9 dk,
-  tarot masası görünümü, mühürleme). İlk senaryo `capricorn.md` hazır; render PC'de (uzun motorlar yalnız PC'de). Sıradaki senaryolar: Aslan, Başak, Kova, Yay, Koç… Hedef yayın 26 Ara – 2 Oca. L09 (Aslan 2027 yıllık) beklemede.
+  tarot masası görünümü, mühürleme). Hazır senaryolar: `pisces.md` (kullanıcı isteğiyle İLK), `capricorn.md`; render PC'de (uzun motorlar yalnız PC'de). Sıradaki senaryolar: Aslan, Başak, Kova, Yay, Koç… Hedef yayın 26 Ara – 2 Oca. L09 (Aslan 2027 yıllık) beklemede.
 - **Uzun tarotların tanıtım Short'ları (13 Ara, kullanıcı: "uzun videoya bağlayacağım"):** `L05s_fire_pick` (S3 kart seç, 42 sn, royal) ve `L06s_earth_count` (S6 çubukları say,
   46 sn, dusk). Motor `engine/format_tarot_short.html` + `engine/tarot_cards.js` (uzun videonun kartları); son kart Short'ta ASLA açılmaz, izleyici uzun videoya gider.
 

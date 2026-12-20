@@ -35,11 +35,12 @@ Neden: rakip analizi (L09 plan.md) → izlenmeyi getiren şey burç adı + tarih
 | Kova | 12 | 11 | 8 | **1** | 7 | 3 |
 | Balık | 11 | 10 | 7 | 12 | 6 | 2 |
 
-## Sıra (ayın en güçlü olayı kendi burcunda olanlar önce)
-1. **Oğlak** — Yeni Ay kendi burcunda (senaryo: `capricorn.md`, hazır)
-2. Aslan — Dolunay kendi burcunda + Jüpiter
-3. Başak — Mars kendi burcunda geri dönüyor
-4. Kova — Güneş + Merkür burcuna giriyor
-5. Yay — Venüs burcuna giriyor
-6. Koç — Satürn + Neptün kendi burcunda
-7–12. Akrep, Balık, Yengeç, Boğa, İkizler, Terazi
+## Sıra (kullanıcı 20 Ara: "neden Balık'tan başlamıyoruz" → Balık ilk)
+1. **Balık** — Mars 7. evde (aşk/ilişki) geri: en çok tıklanan konu; Pisces Collective Balık kitlesinin bu içeriği izlediğini kanıtlıyor (senaryo: `pisces.md`, hazır)
+2. **Oğlak** — Yeni Ay kendi burcunda (senaryo: `capricorn.md`, hazır)
+3. Aslan — Dolunay kendi burcunda + Jüpiter
+4. Başak — Mars kendi burcunda geri dönüyor
+5. Kova — Güneş + Merkür burcuna giriyor
+6. Yay — Venüs burcuna giriyor
+7. Koç — Satürn + Neptün kendi burcunda
+8–12. Akrep, Yengeç, Boğa, İkizler, Terazi
