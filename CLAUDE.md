@@ -282,6 +282,10 @@ yerine bu model geçerlidir; §4b'nin SES profilleri ve yumuşak geçişleri kul
   → video ne zaman karşısına çıkarsa izlenmeye devam eder. **MÜHÜRLEME (kullanıcı, zorunlu):** her uzun tarotun sonunda "okumayı mühürlemek için
   abone ol, yoruma *sealed + burcun* yaz (ör. sealed, Leo)" bölümü olur. Ateş senaryosu `videos/L05_fire_timeless`. "Pick a Pile" 30 gün senaryosu `videos/L05_pick_a_pile` (ileride, zamansız yapılarak).
 - **Uzun tarot durumu (15 Ara):** L05 Ateş yayınlandı; kullanıcı arşivden sildi, geri koyma. L06 Toprak bitti (15 Ara'da arşiv klasörü artık yoktu, sorulmadan geri koyma; kopyası `out/`ta). L07 Hava bitti (arşivde). L08 Su bitti (15 Ara, arşivde); dört element serisi tamam. Motor `engine/format_element.html` (`element`: fire/earth/air/water); uzun render `engine/render_long.js` (parça parça; kesilirse aynı komut kaldığı yerden devam eder).
+- **UZUN VİDEO ANALİZİ (20 Ara, kullanıcı: "piscescollective sayfasını incele, uzun videolarım neden düşük"):** Pisces Collective (1,67 bin abone, yalnız Balık) 2027 yıllık videoları
+  10–134 bin, aynı kanalın zamansız haftalık okumaları 0,6–8,5 bin. Bizim uzun videolar 17–234. Nedenler: başlıkta aranan kelime yok (burç + 2027 + horoscope), zamansız kuralı aramadan koparıyor,
+  bir videoda 3–12 burç, Shorts kitlesi uzun video açmıyor, başlıkta somut vaat yok. Çalışma: `videos/L09_leo_2027/plan.md` + `script_draft.md` (Aslan 2027, tek burç, ephem ile 6 tarih,
+  tarot masası görünümü). **KARAR BEKLİYOR:** yeni "<Burç> 2027" serisinde zamansız kural kalkıyor mu (öneri: evet, element tarotlarında kalsın).
 - **Uzun tarotların tanıtım Short'ları (13 Ara, kullanıcı: "uzun videoya bağlayacağım"):** `L05s_fire_pick` (S3 kart seç, 42 sn, royal) ve `L06s_earth_count` (S6 çubukları say,
   46 sn, dusk). Motor `engine/format_tarot_short.html` + `engine/tarot_cards.js` (uzun videonun kartları); son kart Short'ta ASLA açılmaz, izleyici uzun videoya gider.
 
