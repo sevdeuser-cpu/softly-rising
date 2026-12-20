@@ -123,25 +123,27 @@ Sıra (bulut: üstü çizili olmayan ilk satırı yapar; gün değil sıra önem
 | ~~5~~ | ~~*(18 Ara)* "What 2027 Gives Back to Your Sign" — kategori grupları~~ (074, set "lanterns": gece çatıları + uçan fenerler, asılı krem hediye etiketi başlık, 2×3 kategori kartı `groups`) | ~~Oğlak: "You had to be strong too early."~~ (075, `desk:"window"` 2. kez; sonraki = Boğa — Boğa mektubunda YENİ masa yaz) |
 | 6–15 | aşağıdaki **10 GÜNLÜK TAKVİM** (21–30 Ara) | |
 
-**10 GÜNLÜK TAKVİM (20 Ara, kullanıcı: "bu 10 gün için en az 3 video planlayalım") — her gün 3 video: erişim Short'u + mektup Short'u + Ocak 2027 uzun yorumu.**
-Erişim: §3d'ye göre çoğunlukla "Ranked 12→1" tek sütun + "(#1 Isn't …)"; her biri YENİ mekân/obje. Mektuplar sırayla 12 burcu tamamlar (Taurus sözü verildi), sonra
-2. tur "Letters for 2027" başlar (aynı sıra: Yay, Akrep, Balık…; konu: o burcun 2027'ye taşıması gereken tek cümle). Uzun: `videos/L10_jan2027_series/` (plan + senaryolar), 16:9 ~8–9 dk.
-| Gün | Erişim Short'u (8–10 sn) | Mektup Short'u (35–45 sn) | Ocak 2027 uzun yorumu |
-|---|---|---|---|
-| 21 Ara | Zodiac Signs Ranked: Loves the Deepest, Says It the Least (#1 Isn't Cancer) | Taurus: "You stayed longer than you should have." | **Balık** (senaryo hazır) |
-| 22 Ara | What Each Zodiac Sign Should Release Under the Cold Moon (24 Ara 01:28 UTC, Yengeç 2° — ephem) | Aries | **Oğlak** (senaryo hazır) |
-| 23 Ara | Zodiac Signs Ranked: Misses Their Ex Most on the Holidays (#1 Isn't Scorpio) | Gemini | Aslan · + haftalık aşk açılımı #3 (söz, 4. video) |
-| 24 Ara | Each Zodiac Sign on Christmas Eve, in 5 Words | Leo | Başak |
-| 25 Ara | What Each Zodiac Sign Secretly Wants This Christmas (Not a Gift) | Virgo | Kova |
-| 26 Ara | Zodiac Signs Ranked: Most Likely to Cry at Midnight on New Year's | Libra | Yay |
-| 27 Ara | Each Zodiac Sign's One Word for 2027 | Aquarius (12 burç tamam) | Koç |
-| 28 Ara | Zodiac Signs Ranked: Who Changes the Most in 2027 (#1 Isn't Aries) | Letters for 2027 #1: Sagittarius | Akrep |
-| 29 Ara | Zodiac Signs Ranked: Most Ready for a Fresh Start | Letters for 2027 #2: Scorpio | Yengeç |
-| 30 Ara | Your 2027 in One Sentence, Every Zodiac Sign | Letters for 2027 #3: Pisces | Boğa · (31 Ara: İkizler + Terazi) |
-Uzun video üretimi: uzun motorlar (`format_element`, `render_long`, `design_cinema`) repoda YOK (yalnız PC'de). Bulut 21 Ara'da kendi 16:9 motorunu yazar (`engine/format_month.html`:
-mor kadife masa + mum + altın mürekkep tarih şeridi + her bölümde açılan kart (`engine/tarot_cards.js`), karaoke altyazı; `render_video.js`'e `VW/VH` env) ve her gün o günün uzun videosunu render eder
-(bulutta ~12 kare/sn → 9 dk ≈ 25 dk); ertesi günün senaryosunu da yazar (`L10_jan2027_series/<burç>.md`, plan.md ev tablosundan). Uzun videoya `ending` yok; sonda mühürleme. Tanıtım Short'u gerekmez (erişim Short'u yeter).
-Takvim kayarsa sıra korunur (gün değil sıra önemli); 24 Ara'dan sonra Cold Moon videosu yapılmaz (atlanır).
+**10 GÜNLÜK TAKVİM (20 Ara, kullanıcı düzeltmesi: "en az 3 video" UZUN video içindi; "etkileşim ve abone getirecek şekilde yap ama günde 3 Shorts devam")**
+Her gün 3 SHORT: erişim (8–10 sn) + mektup (35–45 sn) + **etkileşim Short'u** (20–35 sn; izleyiciye seçim/yorum görevi verir: kart seç, ilk gördüğün, tarih işaretle, durdur;
+sonda "comment your number/sign" + follow çağrısı; uzun video günlerinde o uzun videonun tanıtımı olur ve uzun videoyu işaret eder). 10 günde **3 UZUN video** (Ocak 2027 burç yorumları, `videos/L10_jan2027_series/`).
+Erişim: §3d'ye göre çoğunlukla "Ranked 12→1" tek sütun + "(#1 Isn't …)"; her biri YENİ mekân/obje. Mektuplar sırayla 12 burcu tamamlar (Taurus sözü verildi), sonra 2. tur "Letters for 2027" (Yay, Akrep, Balık…; o burcun 2027'ye taşıması gereken tek cümle).
+| Gün | Erişim Short'u | Mektup Short'u | Etkileşim Short'u | Uzun |
+|---|---|---|---|---|
+| 21 Ara | Zodiac Signs Ranked: Loves the Deepest, Says It the Least (#1 Isn't Cancer) | Taurus: "You stayed longer than you should have." | Pick a Card: The Last Message 2026 Leaves You (S3, "comment 1, 2 or 3") | |
+| 22 Ara | What Each Zodiac Sign Should Release Under the Cold Moon (24 Ara 01:28 UTC, Yengeç 2°) | Aries | "Pisces, Circle One Date in January" (L10 Balık tanıtımı, tarih seç + yorum) | **Balık Ocak 2027** |
+| 23 Ara | Zodiac Signs Ranked: Misses Their Ex Most on the Holidays (#1 Isn't Scorpio) | Gemini | Haftalık aşk açılımı #3 (verilen söz; S3 pick) | |
+| 24 Ara | Each Zodiac Sign on Christmas Eve, in 5 Words | Leo | What Do You See First? Your Christmas Message (S6 quiz) | |
+| 25 Ara | What Each Zodiac Sign Secretly Wants This Christmas (Not a Gift) | Virgo | "Capricorn, Your Year Starts January 7, Not the 1st" (L10 Oğlak tanıtımı) | **Oğlak Ocak 2027** |
+| 26 Ara | Zodiac Signs Ranked: Most Likely to Cry at Midnight on New Year's | Libra | Add Your Birth Day Digits: Your 2027 Number (S8, "comment your number") | |
+| 27 Ara | Each Zodiac Sign's One Word for 2027 | Aquarius (12 burç tamam) | This or That: Which Door Do You Walk Through in 2027? (S11, "comment left or right") | |
+| 28 Ara | Zodiac Signs Ranked: Who Changes the Most in 2027 (#1 Isn't Aries) | Letters for 2027 #1: Sagittarius | "Leo, the Full Moon in Your Sign Is January 22" (L10 Aslan tanıtımı) | **Aslan Ocak 2027** |
+| 29 Ara | Zodiac Signs Ranked: Most Ready for a Fresh Start | Letters for 2027 #2: Scorpio | Pick a Card: Who Is Thinking of You Before the Year Ends (S3) | |
+| 30 Ara | Your 2027 in One Sentence, Every Zodiac Sign | Letters for 2027 #3: Pisces | Stop on Your Number: Your 2027 Message 1–9 (S7) | |
+Etkileşim Short'ları için §2 eksenleri geçerli (structure/opening farklı; her biri YENİ sahne kütüphanesi `engine/scenes_<slug>.js` ya da format motoru + yeni çizim). Sahte vaat yok ("kartta isim var" deme).
+**Uzun videolar (abone odaklı):** her biri tek burç, tarihli, ~8–9 dk; kanca tarih sözü verir, cevap sonda; ortada ters köşe; "hangi tarih senin? yorum yaz"; sonda mühürleme ("subscribe + comment *sealed, <sign>*") ve sıradaki burç sözü;
+açıklamada bölüm (chapter) zaman damgaları + "Subscribe — next sign's January reading tomorrow". Uzun motorlar (`format_element`, `render_long`, `design_cinema`) repoda YOK (yalnız PC'de) → bulut 22 Ara'da kendi 16:9 motorunu yazar
+(`engine/format_month.html`: mor kadife masa + mum + altın mürekkep tarih şeridi + her bölümde açılan kart `engine/tarot_cards.js`, karaoke altyazı; `render_video.js`'e `VW/VH` env), render eder (~25 dk). Uzun videodan önceki gün sıradaki senaryoyu yaz (Aslan).
+Takvim kayarsa sıra korunur; Cold Moon erişim videosu 24 Ara'dan sonra yapılmaz (atlanır).
 **Erişim videosu ayarı (18 Ara, §3c):** 8–10 sn; başlık ekranda kutu içinde ilk karede; satırlar ≤ 5 kelime (uzun cümle değil); listenin altında tek pill (yorum çağrısı);
 açıklamada "Like it if it read you. Follow for a new sign list every day." satırı. Başlıkta "Ranked" / "vs" / "Each Zodiac Sign" kalıpları. Mektup sırası DEĞİŞMEDİ.
 §2'nin palet sırası, §2b duygu kalıpları, ses kuralı ve sahte vaat yasağı aynen geçerli. ~7 gün sonra Studio'dan "videoya göre kazanılan abone" ile değerlendirilir; kullanıcıya abone garantisi verilmez.
@@ -309,7 +311,7 @@ yerine bu model geçerlidir; §4b'nin SES profilleri ve yumuşak geçişleri kul
 - **Uzun tarotların tanıtım Short'ları (13 Ara, kullanıcı: "uzun videoya bağlayacağım"):** `L05s_fire_pick` (S3 kart seç, 42 sn, royal) ve `L06s_earth_count` (S6 çubukları say,
   46 sn, dusk). Motor `engine/format_tarot_short.html` + `engine/tarot_cards.js` (uzun videonun kartları); son kart Short'ta ASLA açılmaz, izleyici uzun videoya gider.
 
-## 6. GÜNLÜK GÖREV (her gün 2 Shorts; 21–30 Ara arası + 1 Ocak 2027 uzun yorumu = 3 video, §3b takvimi — zamanlanmış görev bu bölümü uygular)
+## 6. GÜNLÜK GÖREV (her gün 3 Shorts (21 Ara'dan itibaren; §3b takvimi) + takvimdeki günlerde 1 uzun video — zamanlanmış görev bu bölümü uygular)
 1. `cd /home/user/softly-rising && git pull`; `models/` veya `node_modules/` yoksa `./setup.sh`.
 2. Bu dosyanın tamamını ve `content/published.json`'u oku (son 12 videonun structure/opening/format/style'ı).
    2b. `python3 tools/channel_views.py` → izlenmelere bak, §3d karar kuralını uygula, §3d'ye tek satır bulgu yaz; `content/views_log.json` commit'e girer.

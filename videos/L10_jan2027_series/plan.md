@@ -8,7 +8,7 @@ Neden: rakip analizi (L09 plan.md) → izlenmeyi getiren şey burç adı + tarih
 - Görünüm: onaylı uzun tarot dili (mor kadife masa, mum, altın çizgi kartlar, insan figürü yok; PC'deki `engine/format_element.html` / `format_pile.html`), her bölümde altın mürekkeple tarih + bir kart. Ses aynı, hız 1.0.
 - Akış: kanca (bir tarih sözü, cevap sonda) → 5–6 tarih bölümü → ortada ters köşe → "hangi tarih senin" yorum çağrısı → mühürleme ("sealed, <sign>") → bir sonraki burç sözü.
 - Para/sağlık vaadi YOK (2./8. ev = değer, güven, paylaşılan şeyler olarak anlatılır). "For entertainment & reflection."
-- Yayın: 26 Ara – 2 Oca arası, günde 1–2. Her videonun 10 sn tek ekran tanıtım Short'u (§3b erişim yerleşimi) + uzun videoya bağlantı.
+- Yayın (20 Ara kararı): 10 günde 3 uzun video — 22 Ara Balık, 25 Ara Oğlak, 28 Ara Aslan; sonra kullanıcıyla değerlendirilir. Her videonun 10 sn tek ekran tanıtım Short'u (§3b erişim yerleşimi) + uzun videoya bağlantı.
 
 ## Ocak 2027 gökyüzü (ephem ile doğrulandı, UTC)
 - 7 Oca 20:24 Yeni Ay Oğlak 17,3°
