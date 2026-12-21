@@ -132,13 +132,13 @@ Erişim: §3d'ye göre çoğunlukla "Ranked 12→1" tek sütun + "(#1 Isn't …)
 | 21 Ara | Zodiac Signs Ranked: Loves the Deepest, Says It the Least (#1 Isn't Cancer) | Taurus: "You stayed longer than you should have." | Pick a Card: The Last Message 2026 Leaves You (S3, "comment 1, 2 or 3") | |
 | 22 Ara | What Each Zodiac Sign Should Release Under the Cold Moon (24 Ara 01:28 UTC, Yengeç 2°) | Aries | "Pisces, Circle One Date in January" (L10 Balık tanıtımı, tarih seç + yorum) | **Balık Ocak 2027** |
 | 23 Ara | Zodiac Signs Ranked: Misses Their Ex Most on the Holidays (#1 Isn't Scorpio) | Gemini | Haftalık aşk açılımı #3 (verilen söz; S3 pick) | |
-| 24 Ara | Each Zodiac Sign on Christmas Eve, in 5 Words | Leo | What Do You See First? Your Christmas Message (S6 quiz) | |
+| 24 Ara | *(21 Ara §3c)* Zodiac Signs Ranked: Best at Hiding Their Feelings (#1 Isn't Capricorn) | Leo | What Do You See First? Your Christmas Message (S6 quiz) | |
 | 25 Ara | What Each Zodiac Sign Secretly Wants This Christmas (Not a Gift) | Virgo | "Capricorn, Your Year Starts January 7, Not the 1st" (L10 Oğlak tanıtımı) | **Oğlak Ocak 2027** |
-| 26 Ara | Zodiac Signs Ranked: Most Likely to Cry at Midnight on New Year's | Libra | Add Your Birth Day Digits: Your 2027 Number (S8, "comment your number") | |
-| 27 Ara | Each Zodiac Sign's One Word for 2027 | Aquarius (12 burç tamam) | This or That: Which Door Do You Walk Through in 2027? (S11, "comment left or right") | |
+| 26 Ara | *(21 Ara §3c)* Zodiac Signs Ranked: Strongest Walls vs Softest Heart — İKİ SIRALAMA SÜTUNU (sol 1st–12th duvar, sağ 1st–12th yumuşak kalp; 070'in eşleşme sütunu DEĞİL) | Libra | Add Your Birth Day Digits: Your 2027 Number (S8, "comment your number") | |
+| 27 Ara | *(21 Ara §3c)* Zodiac Signs Ranked: Luckiest in Love in 2027 (#1 Isn't Libra) — ephem ile 2027 Venüs/Jüpiter geçişlerine dayan; para vaadi yok | Aquarius (12 burç tamam) | This or That: Which Door Do You Walk Through in 2027? (S11, "comment left or right") | |
 | 28 Ara | Zodiac Signs Ranked: Who Changes the Most in 2027 (#1 Isn't Aries) | Letters for 2027 #1: Sagittarius | "Leo, the Full Moon in Your Sign Is January 22" (L10 Aslan tanıtımı) | **Aslan Ocak 2027** |
 | 29 Ara | Zodiac Signs Ranked: Most Ready for a Fresh Start | Letters for 2027 #2: Scorpio | Pick a Card: Who Is Thinking of You Before the Year Ends (S3) | |
-| 30 Ara | Your 2027 in One Sentence, Every Zodiac Sign | Letters for 2027 #3: Pisces | Stop on Your Number: Your 2027 Message 1–9 (S7) | |
+| 30 Ara | *(21 Ara §3c)* What Your Zodiac Sign Finally Does in 2027 (12 satır, ≤5 kelime) | Letters for 2027 #3: Pisces | Stop on Your Number: Your 2027 Message 1–9 (S7) | |
 Etkileşim Short'ları için §2 eksenleri geçerli (structure/opening farklı; her biri YENİ sahne kütüphanesi `engine/scenes_<slug>.js` ya da format motoru + yeni çizim). Sahte vaat yok ("kartta isim var" deme).
 **Uzun videolar (abone odaklı):** her biri tek burç, tarihli, ~8–9 dk; kanca tarih sözü verir, cevap sonda; ortada ters köşe; "hangi tarih senin? yorum yaz"; sonda mühürleme ("subscribe + comment *sealed, <sign>*") ve sıradaki burç sözü;
 açıklamada bölüm (chapter) zaman damgaları + "Subscribe — next sign's January reading tomorrow". Uzun motorlar (`format_element`, `render_long`, `design_cinema`) repoda YOK (yalnız PC'de) → bulut 22 Ara'da kendi 16:9 motorunu yazar
@@ -152,6 +152,15 @@ açıklamada "Like it if it read you. Follow for a new sign list every day." sat
 günceller ve bulguları §3c'ye yazar (son 3 analiz). Ses/palet/güvenlik kuralları değişmez; büyük değişiklikler kullanıcıya soru olarak gider. İlk sonuç: 066 tek ekran liste 1 günde 2.300 izlenme (diğerleri 20–300).
 
 ## 3c. Rakip analizi (son bulgular — yalnız son 3 analiz tutulur)
+**21 Ara 2026 (2. analiz; arama "bu ay + Shorts": ranked / each zodiac sign / zodiac signs as / 2027, ~70 video, 19'unun kanal + süre + izlenmesi okundu):**
+- Kendi kanal: **71 abone** (18 Ara: 50). **072 "Ranked: Hardest to Forgive (#1 Isn't Scorpio)" = 24 bin** (20 Ara 5,5 bin → hâlâ büyüyor, en iyi); 066 "I'm Fine" 4,5 bin; 068 1 bin; 070 iki sütun eşleşme 930; mektuplar 80–207 (073 Yengeç 80); 047 dolunay storybook 330; 074 kart düzeni yeni (31 dk'da 2). → "Ranked 12→1 + (#1 Isn't X)" kalıbı doğrulandı.
+- **RIZ Zodiac Signs (734 abone):** 6 sn, siyah zemin, **iki sıralama sütunu yan yana** "Highest IQ vs Highest EQ" (1st–12th / 1st–12th) **132 bin**; "2027 luck tiers" 6 sn 66 bin. İki zıt sıralama = tek ekranda iki kez "burcumu bul" → yorum tartışması.
+- **SkyReadings (566 abone):** 9 sn "What will your zodiac sign do in 2027?" **250 bin**; **Astrology Day (2,3 bin):** 10 sn "Luckiest zodiac signs in 2027" 105 bin; AastroHealsU (1 bin) "Luckiest Signs of 2027, Ranked 1 to 12" 15 bin. → Yıl sonu "2027" sıralamaları şu an en sıcak konu.
+- **Nora Vance (28 abone!):** 8 sn "What each zodiac sign hides when they love you" **33 bin** → duygusal "saklanan duygu" konusu abonesi olmayan kanalı bile taşıyor (bizim tonumuz).
+- **UTK Zodiac Signs (5,3 bin):** 9 sn "Hidden personalities" 154 bin, "Zodiac couples" 114 bin, "Most noticeable qualities" 103 bin; **Zodiac Vibes Daily (585):** "Which sign is #1 in each trait" 60 bin. **Dream (1,85 bin):** "Ranked: Most dangerous when ignored" 15 bin, "Most likely to fall for you" 9,7 bin.
+- Süre: patlayanlar 6–10 sn (RIZ 6 sn); 13 sn'lik duygusal liste (Dasha Takisho) 6 bin'de kaldı → 10 sn sınırı korunur, seslendirme gerektirmeyen erişimde 7–8 sn denenebilir.
+- **Uyguladık:** §3b takviminde erişim sütunu 24/26/27/30 Ara değişti: 24 "Ranked: Best at Hiding Their Feelings (#1 Isn't Capricorn)", 26 iki sıralama sütunu "Strongest Walls vs Softest Heart", 27 "Ranked: Luckiest in Love in 2027 (#1 Isn't Libra)", 30 "What Your Zodiac Sign Finally Does in 2027". Mektup ve etkileşim sütunları, Boğa'dan başlayan mektup zinciri DEĞİŞMEDİ. Kopya yok: başlık ve satırlar bizim, görünüm mor palet + her videoda yeni mekân.
+
 **18 Ara 2026 (1. analiz; YouTube araması "bu ay + Shorts", ~60 video, 20'si açıldı):**
 - Kendi kanal: 50 abone. 066 "I'm Fine" tek ekran = **2,7 bin** (en iyi); 067 Yay mektubu 66; 068 "I'm Done" 18 (henüz 1 gün); storybook'lar 17–107; eski 013–024 aylık burç serisi 187–791.
 - **UTK Zodiac Signs (4,97 bin abone):** 8–9 sn, siyah ekran, yeşil başlık kutusu, kategori → burç adları grupları ("Natural Leaders: Leo, Aries…"). "What your sign is born to do" 195 bin, 163 bin; "Most toxic" 143 bin; "Loyalty code" 104 bin; "Soulmate vs toughest sign" 49 bin. Seslendirme yok, durdurup okutuyor.
