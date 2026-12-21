@@ -1,0 +1,50 @@
+{
+ "title": "Pick a Card: The Last Message 2026 Leaves You",
+ "format": "pick",
+ "technique": "sealed envelope cards under a midnight clock",
+ "palette": "dusk",
+ "set": "yearend",
+ "style": "ember",
+ "ending": "loop",
+ "voice": "af_nicole:0.7,af_heart:0.3",
+ "speed": 1.1,
+ "hook": "PICK A CARD",
+ "kicker": "the last message 2026 leaves you",
+ "ctatitle": "COMMENT<br>YOUR NUMBER",
+ "keys": [],
+ "segments": [
+  {
+   "id": "hook",
+   "text": "Don't scroll. 2026 left you one last message. Pick a card."
+  },
+  {
+   "id": "wait",
+   "text": "Locked in? No switching."
+  },
+  {
+   "id": "c1",
+   "title": "SIX OF SWORDS",
+   "num": "VI",
+   "icon": "boat",
+   "text": "Card one. The Six of Swords. You're already leaving the heavy part behind. The water gets calmer from here."
+  },
+  {
+   "id": "c2",
+   "title": "ACE OF CUPS",
+   "num": "ACE",
+   "icon": "cup",
+   "text": "Card two. The Ace of Cups. Your heart was empty for a while. Something gentle is about to fill it again. Let it."
+  },
+  {
+   "id": "c3",
+   "title": "THE WORLD",
+   "num": "XXI",
+   "icon": "wreath",
+   "text": "Card three. The World. This year, you finished something you thought would finish you. You made it."
+  },
+  {
+   "id": "cta",
+   "text": "Comment your number, and follow. Or go back, and pick again."
+  }
+ ]
+}

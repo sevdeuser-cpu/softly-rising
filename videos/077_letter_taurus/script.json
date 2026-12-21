@@ -1,0 +1,17 @@
+{
+ "title": "Letters You Never Got: Taurus",
+ "format": "letter", "technique": "ink letter on a night train", "palette": "royal", "ending": "loop", "style": "cosmic", "look": {"style": "cosmic"}, "desk": "train",
+ "voice": "af_nicole:0.7,af_heart:0.3", "speed": 1.05, "gap": 0.42,
+ "letters": "taurus.js", "series": "LETTERS YOU NEVER GOT", "seal": "♉", "name": "Taurus", "nextseal": "♈", "nextname": "Aries",
+ "hooklines": ["Taurus, this letter", "waited for you."], "ctalines": ["Tomorrow: Aries.", "Don’t miss yours."],
+ "keys": ["stayed", "longer", "loyalty", "leaving", "allowed"],
+ "segments": [
+  {"id": "hook", "text": "Taurus, this letter waited for you. The way you always wait for everyone."},
+  {"id": "p1", "title": "1", "sketch": "room", "text": "You stayed. In the love, in the job, in the room that stopped feeling like home. Longer than you should have."},
+  {"id": "p2", "title": "2", "sketch": "water", "text": "Because you don't leave things half-grown. You keep watering, even when nothing grows back."},
+  {"id": "p3", "title": "3", "sketch": "rope", "text": "They call it stubborn. It's loyalty that forgot to protect you."},
+  {"id": "p4", "title": "4", "sketch": "platform", "text": "But here's what nobody told you. Leaving isn't giving up. Sometimes it's the most loyal thing you can do, for yourself."},
+  {"id": "p5", "title": "5", "sketch": "field", "text": "So if it hurts to stay, you're allowed to go. Good things still grow where you're going."},
+  {"id": "cta", "text": "Tomorrow, the letter is for Aries. Follow, so yours finds you."}
+ ]
+}

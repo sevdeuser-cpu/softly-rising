@@ -2,7 +2,8 @@
 <!-- "letter" (2026-12-16, CLAUDE.md §3b): SUBSCRIBE video, series "Letters You Never Got". A candle-lit desk, an envelope, and a letter
      that writes itself in step with the voice; every page has its own ink sketch that draws itself. Each sign gets NEW sketches:
      engine/letters/<slug>.js fills window.SK = {name: (line) => svg}; segment "sketch" picks one.
-     script "desk": (default) candle-lit desk | "window" (073): dawn window sill, steam from a cup, a plant, light through the panes. -->
+     script "desk": (default) candle-lit desk | "window" (073): dawn window sill, steam from a cup, a plant, light through the panes
+     | "train" (077): a night train compartment; dark hills, poles and far town lights slide past the window, a small brass lamp, a ticket and a rattling tea glass on the fold-down table. -->
 <style>
 @font-face{font-family:Cinzel;font-weight:600;src:url("../node_modules/@fontsource/cinzel/files/cinzel-latin-600-normal.woff2")}
 @font-face{font-family:Caveat;font-weight:600;src:url("../node_modules/@fontsource/caveat/files/caveat-latin-600-normal.woff2")}
@@ -69,6 +70,31 @@ function cupPlant(t){let s='<g transform="translate(150,1760)"><ellipse cx="0" c
   s+='</g><g transform="translate(930,1790)"><ellipse cx="0" cy="34" rx="70" ry="12" fill="#1a0a2e" opacity=".5"/><path d="M-44,-40 L44,-40 L36,30 Q0,44 -36,30Z" fill="#fff3dc"/><path d="M44,-24 q30,0 28,22 q-2,20 -32,18" stroke="#fff3dc" stroke-width="9" fill="none"/><ellipse cx="0" cy="-40" rx="44" ry="9" fill="#d49a5a"/>';
   for(let k=0;k<3;k++){const p=(t*.4+k/3)%1;s+=`<path d="M${-16+k*16},${-50-p*120} q${12*Math.sin(p*6+k)},-20 0,-40" stroke="#fff3dc" stroke-width="5" fill="none" opacity="${.5*(1-p)}" stroke-linecap="round"/>`}
   return s+'</g>';}
+// ---- desk "train": the letter is read on a night train; the landscape slides past, the carriage sways a little
+function train(t){const sw=3*Math.sin(t*2.1)+1.5*Math.sin(t*5.3);let s=`<defs><linearGradient id="tn" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a0a2e"/><stop offset=".6" stop-color="#3b1462"/><stop offset="1" stop-color="#5a2a8a"/></linearGradient><radialGradient id="lm"><stop offset="0" stop-color="#ffc79a" stop-opacity=".5"/><stop offset="1" stop-color="#ffc79a" stop-opacity="0"/></radialGradient></defs><g transform="translate(0,${sw})">`;
+  s+=`<rect x="70" y="80" width="940" height="1420" rx="70" fill="url(#tn)"/>`;
+  for(let i=0;i<40;i++){const x=(rnd(i)*940-t*4)%940;s+=`<circle cx="${70+((x+940)%940)}" cy="${120+rnd(i+5)*700}" r="${1.5+rnd(i+2)*2.5}" fill="#fff3dc" opacity="${.3+.5*Math.abs(Math.sin(t*.8+i))}"/>`}
+  s+=`<circle cx="${780-t*2}" cy="300" r="62" fill="#fff3dc" opacity=".9"/><circle cx="${805-t*2}" cy="285" r="58" fill="#3b1462" opacity=".55"/>`;
+  const band=(sp,y,a,c,seed)=>{let d=`M70,1500 L70,${y}`;const off=(t*sp)%300;for(let x=-300;x<=1300;x+=100){const h=a*(.5+rnd(seed+Math.floor((x+t*sp)/100))*.5);d+=` L${x-off%100+70},${y-h}`}return `<path d="${d} L1010,${y} L1010,1500Z" fill="${c}"/>`};
+  s+=band(40,1100,180,'#5e3a8e',11)+band(110,1230,120,'#44266e',31);
+  for(let k=0;k<9;k++){const x=1100-((t*110+k*260)%1300);s+=`<circle cx="${x}" cy="${1170+rnd(k+40)*30}" r="5" fill="#ffc79a" opacity=".85"/>`}
+  s+=`<rect x="70" y="1330" width="940" height="170" fill="#321a55"/>`;
+  for(let k=0;k<3;k++){const x=1200-((t*420+k*520)%1600);s+=`<rect x="${x}" y="700" width="16" height="640" fill="#1a0a2e"/><path d="M${x-40},740 L${x+56},740" stroke="#1a0a2e" stroke-width="10"/>`}
+  // the carriage wall + frame
+  s+=`<path d="M0,0 L1080,0 L1080,1920 L0,1920Z M140,80 Q70,80 70,150 L70,1430 Q70,1500 140,1500 L940,1500 Q1010,1500 1010,1430 L1010,150 Q1010,80 940,80Z" fill="#2d1150" fill-rule="evenodd"/>`;
+  s+=`<path d="M140,80 Q70,80 70,150 L70,1430 Q70,1500 140,1500 L940,1500 Q1010,1500 1010,1430 L1010,150 Q1010,80 940,80Z" fill="none" stroke="#d49a5a" stroke-width="12" opacity=".7"/>`;
+  s+=`<rect x="70" y="${1340+0}" width="940" height="10" fill="#d49a5a" opacity=".35"/>`;
+  s+=`<path d="M70,80 Q260,170 260,620 L70,620Z" fill="#c9503f" opacity=".85"/><path d="M1010,80 Q820,170 820,620 L1010,620Z" fill="#c9503f" opacity=".85"/>`;
+  for(let k=0;k<4;k++)s+=`<path d="M${100+k*40},${120+k*10} Q${150+k*30},400 ${120+k*35},610" stroke="#8c3a30" stroke-width="5" fill="none" opacity=".6"/><path d="M${980-k*40},${120+k*10} Q${930-k*30},400 ${960-k*35},610" stroke="#8c3a30" stroke-width="5" fill="none" opacity=".6"/>`;
+  // fold-down table
+  s+=`<path d="M-20,1560 L1100,1560 L1100,1620 L-20,1620Z" fill="#5e3a8e"/><rect x="-20" y="1620" width="1120" height="320" fill="#321a55"/>`;
+  for(let i=0;i<4;i++)s+=`<path d="M-20,${1680+i*60} Q540,${1670+i*60} 1100,${1684+i*60}" stroke="#1a0a2e" stroke-width="4" opacity=".4" fill="none"/>`;
+  return s+`<circle cx="930" cy="1700" r="420" fill="url(#lm)"/></g>`;}
+function trainProps(t){const sw=3*Math.sin(t*2.1)+1.5*Math.sin(t*5.3),rt=2.5*Math.sin(t*9);
+  let s=`<g transform="translate(0,${sw})"><g transform="translate(930,1800)"><ellipse cx="0" cy="40" rx="72" ry="14" fill="#1a0a2e" opacity=".5"/><rect x="-10" y="-110" width="20" height="140" fill="#d49a5a"/><path d="M-62,-110 L62,-110 L40,-200 L-40,-200Z" fill="#e9786a"/><path d="M-62,-110 L62,-110 L40,-200 L-40,-200Z" fill="#ffc79a" opacity="${.25+.08*Math.sin(t*3)}"/><rect x="-48" y="26" width="96" height="16" rx="6" fill="#d49a5a"/></g>`;
+  s+=`<g transform="translate(150,1790) rotate(${rt})"><ellipse cx="0" cy="40" rx="62" ry="12" fill="#1a0a2e" opacity=".5"/><path d="M-36,-60 L36,-60 L28,36 L-28,36Z" fill="#fff3dc" opacity=".35" stroke="#fff3dc" stroke-width="4"/><path d="M-32,-20 L32,-20 L28,36 L-28,36Z" fill="#c9503f" opacity=".85"/><path d="M-44,-64 L44,-64 L40,-50 L-40,-50Z" fill="#d49a5a"/><path d="M36,-40 q26,0 24,26 q-2,22 -28,20" stroke="#d49a5a" stroke-width="7" fill="none"/>`;
+  for(let k=0;k<3;k++){const p=(t*.4+k/3)%1;s+=`<path d="M${-12+k*12},${-70-p*110} q${10*Math.sin(p*6+k)},-18 0,-36" stroke="#fff3dc" stroke-width="5" fill="none" opacity="${.45*(1-p)}" stroke-linecap="round"/>`}
+  return s+`</g><g transform="translate(300,1850) rotate(-8)"><rect x="-90" y="-32" width="180" height="64" rx="6" fill="#f6d49a"/><path d="M50,-32 L50,32" stroke="#8c5a34" stroke-width="3" stroke-dasharray="6 6"/><text x="-18" y="9" text-anchor="middle" font-family="Cinzel" font-weight="600" font-size="21" fill="#3b1462">ONE WAY</text></g></g>`;}
 function candle(t){const k=Math.sin(t*9)*5+Math.sin(t*5.3)*4;return `<g transform="translate(905,1800)"><ellipse cx="0" cy="36" rx="92" ry="20" fill="#d49a5a"/><rect x="-36" y="-130" width="72" height="162" rx="10" fill="#fff3dc"/><path d="M-36,-120 q12,44 22,6 q12,60 28,-4 q12,30 22,-2 l0,-12 l-72,0z" fill="#f3dfbd"/><path d="M0,-134 l0,-22" stroke="#3b1462" stroke-width="5"/><path d="M0,-150 C-30,-180 ${-8+k},-214 ${k},-250 C${12+k},-212 30,-180 0,-150Z" fill="#ffc79a"/><path d="M0,-152 C-14,-172 ${k*.5},-190 ${k*.6},-208 C${8+k*.4},-188 14,-170 0,-152Z" fill="#fff6e2"/></g>`}
 // envelope: o = flap 0..1, seal glyph, name, shift/rotation
 function envelope(cx,cy,o,seal,name,rot=0,op=1){const w=760,h=500,x=-w/2,y=-h/2,fy=lerp(70,-330,eio(o));
@@ -79,7 +105,7 @@ function envelope(cx,cy,o,seal,name,rot=0,op=1){const w=760,h=500,x=-w/2,y=-h/2,
    (o<.12?`<g transform="translate(0,20)"><path d="M-74,6 C-80,-50 -40,-80 4,-76 C56,-78 80,-40 76,8 C78,54 40,78 -4,74 C-50,78 -76,50 -74,6Z" fill="#c9503f"/><circle r="54" fill="#e9786a"/><text y="25" text-anchor="middle" font-family="DejaVu" font-size="68" fill="#fff3dc">${seal}</text></g>`:'')+`</g>`;}
 function words(p,s,t){p.w.forEach((e,i)=>{const w=s.words[i],q=eo((t-w.t+.04)/.28),k=KEY.test(w.w.replace(/[^\w']/g,''));e.style.opacity=q;e.style.transform=`translateY(${(1-q)*12}px)`;e.style.color=k?'#c4473c':'#3b1462'});}
 window.setFrame=t=>{const G=TL.segments,T=TL.duration,first=G[0],last=G[G.length-1];let k=0;for(let i=0;i<G.length;i++)if(t>=G[i].start-.22)k=i;
-  document.getElementById('st').innerHTML=S.desk==='window'?sill(t):desk(t);
+  document.getElementById('st').innerHTML=S.desk==='window'?sill(t):S.desk==='train'?train(t):desk(t);
   // pages: the read page lifts away softly, the next one is already underneath
   PG.forEach((p,i)=>{if(!p)return;const s=G[i],nx=G[i+1].start-.22,inn=eio((t-(s.start-.5))/.6),out=eio((t-nx)/.6);
     const vis=t>s.start-.5&&out<1;p.d.style.display=vis?'block':'none';if(!vis)return;p.d.style.zIndex=50-i;
@@ -96,6 +122,6 @@ window.setFrame=t=>{const G=TL.segments,T=TL.duration,first=G[0],last=G[G.length
     if(end>0&&end<1){const sx=Math.abs(1-2*end);e=`<g transform="translate(540,0) scale(${Math.max(.02,sx)},1) translate(-540,0)">${e}</g>`}
     H.style.top='330px';H.style.opacity=end<.5?cl(u/.35)*(1-end*2):(end-.5)*2;H.innerHTML=(end<.5?S.ctalines:S.hooklines).join('<br>');
     const q=eb((u-1.1)/.4);SB.style.opacity=cl((u-1.1)/.2)*(1-cl(end*2));SB.style.transform=`translateX(-50%) scale(${.6+.4*q+.03*Math.sin(u*7)})`;}
-  E.innerHTML=e+(S.desk==='window'?cupPlant(t):candle(t));
+  E.innerHTML=e+(S.desk==='window'?cupPlant(t):S.desk==='train'?trainProps(t):candle(t));
 };
 </script></body></html>

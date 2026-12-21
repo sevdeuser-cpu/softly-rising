@@ -1,0 +1,11 @@
+{
+ "title": "Zodiac Signs Ranked: Loves the Deepest, Says It the Least",
+ "format": "onescreen", "technique": "night street post box + envelope title card, wax-seal ranking 12→1", "palette": "dusk", "ending": "loop", "style": "moonlight", "look": {"style": "moonlight"}, "set": "postbox", "rank": true,
+ "voice": "af_nicole:0.7,af_heart:0.3", "speed": 1.1,
+ "lead": "ZODIAC SIGNS RANKED", "bubble": "LOVES THE DEEPEST<em>says it the least</em>", "foot": "is your sign right?",
+ "rows": [["12","♌","Leo","Says it every five minutes"],["11","♎","Libra","Says it with roses"],["10","♐","Sagittarius","Says it, then jokes"],["9","♊","Gemini","Says it in memes"],["8","♈","Aries","Says it first, loudly"],["7","♓","Pisces","Writes it in poems"],["6","♉","Taurus","Says it with food"],["5","♏","Scorpio","Says it once. Forever."],["4","♒","Aquarius","Just shows up instead"],["3","♑","Capricorn","Says it with plans"],["2","♋","Cancer","Remembers your coffee order"],["1","♍","Virgo","Fixes your life quietly"]],
+ "segments": [
+  {"id": "hook", "text": "The signs who love the deepest, and say it the least. And no, number one isn't Cancer."},
+  {"id": "cta", "pre": 2.4, "text": "Is your sign right? Tell me."}
+ ]
+}

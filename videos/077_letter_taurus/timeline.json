@@ -1,0 +1,517 @@
+{
+ "duration": 46.16,
+ "segments": [
+  {
+   "id": "hook",
+   "text": "Taurus, this letter waited for you. The way you always wait for everyone.",
+   "start": 0.12,
+   "end": 5.072,
+   "words": [
+    {
+     "w": "Taurus,",
+     "t": 0.12
+    },
+    {
+     "w": "this",
+     "t": 0.706
+    },
+    {
+     "w": "letter",
+     "t": 1.025
+    },
+    {
+     "w": "waited",
+     "t": 1.451
+    },
+    {
+     "w": "for",
+     "t": 1.877
+    },
+    {
+     "w": "you.",
+     "t": 2.143
+    },
+    {
+     "w": "The",
+     "t": 2.569
+    },
+    {
+     "w": "way",
+     "t": 2.836
+    },
+    {
+     "w": "you",
+     "t": 3.102
+    },
+    {
+     "w": "always",
+     "t": 3.368
+    },
+    {
+     "w": "wait",
+     "t": 3.794
+    },
+    {
+     "w": "for",
+     "t": 4.113
+    },
+    {
+     "w": "everyone.",
+     "t": 4.38
+    }
+   ]
+  },
+  {
+   "id": "p1",
+   "title": "1",
+   "sketch": "room",
+   "text": "You stayed. In the love, in the job, in the room that stopped feeling like home. Longer than you should have.",
+   "start": 5.492,
+   "end": 13.208,
+   "words": [
+    {
+     "w": "You",
+     "t": 5.492
+    },
+    {
+     "w": "stayed.",
+     "t": 5.766
+    },
+    {
+     "w": "In",
+     "t": 6.368
+    },
+    {
+     "w": "the",
+     "t": 6.586
+    },
+    {
+     "w": "love,",
+     "t": 6.86
+    },
+    {
+     "w": "in",
+     "t": 7.353
+    },
+    {
+     "w": "the",
+     "t": 7.571
+    },
+    {
+     "w": "job,",
+     "t": 7.845
+    },
+    {
+     "w": "in",
+     "t": 8.283
+    },
+    {
+     "w": "the",
+     "t": 8.502
+    },
+    {
+     "w": "room",
+     "t": 8.775
+    },
+    {
+     "w": "that",
+     "t": 9.104
+    },
+    {
+     "w": "stopped",
+     "t": 9.432
+    },
+    {
+     "w": "feeling",
+     "t": 9.925
+    },
+    {
+     "w": "like",
+     "t": 10.417
+    },
+    {
+     "w": "home.",
+     "t": 10.746
+    },
+    {
+     "w": "Longer",
+     "t": 11.238
+    },
+    {
+     "w": "than",
+     "t": 11.676
+    },
+    {
+     "w": "you",
+     "t": 12.004
+    },
+    {
+     "w": "should",
+     "t": 12.278
+    },
+    {
+     "w": "have.",
+     "t": 12.716
+    }
+   ]
+  },
+  {
+   "id": "p2",
+   "title": "2",
+   "sketch": "water",
+   "text": "Because you don't leave things half-grown. You keep watering, even when nothing grows back.",
+   "start": 13.628,
+   "end": 19.669,
+   "words": [
+    {
+     "w": "Because",
+     "t": 13.628
+    },
+    {
+     "w": "you",
+     "t": 14.118
+    },
+    {
+     "w": "don't",
+     "t": 14.39
+    },
+    {
+     "w": "leave",
+     "t": 14.771
+    },
+    {
+     "w": "things",
+     "t": 15.152
+    },
+    {
+     "w": "half-grown.",
+     "t": 15.587
+    },
+    {
+     "w": "You",
+     "t": 16.349
+    },
+    {
+     "w": "keep",
+     "t": 16.622
+    },
+    {
+     "w": "watering,",
+     "t": 16.948
+    },
+    {
+     "w": "even",
+     "t": 17.656
+    },
+    {
+     "w": "when",
+     "t": 17.982
+    },
+    {
+     "w": "nothing",
+     "t": 18.309
+    },
+    {
+     "w": "grows",
+     "t": 18.799
+    },
+    {
+     "w": "back.",
+     "t": 19.18
+    }
+   ]
+  },
+  {
+   "id": "p3",
+   "title": "3",
+   "sketch": "rope",
+   "text": "They call it stubborn. It's loyalty that forgot to protect you.",
+   "start": 20.089,
+   "end": 24.337,
+   "words": [
+    {
+     "w": "They",
+     "t": 20.089
+    },
+    {
+     "w": "call",
+     "t": 20.412
+    },
+    {
+     "w": "it",
+     "t": 20.735
+    },
+    {
+     "w": "stubborn.",
+     "t": 20.95
+    },
+    {
+     "w": "It's",
+     "t": 21.649
+    },
+    {
+     "w": "loyalty",
+     "t": 21.971
+    },
+    {
+     "w": "that",
+     "t": 22.455
+    },
+    {
+     "w": "forgot",
+     "t": 22.778
+    },
+    {
+     "w": "to",
+     "t": 23.208
+    },
+    {
+     "w": "protect",
+     "t": 23.423
+    },
+    {
+     "w": "you.",
+     "t": 23.907
+    }
+   ]
+  },
+  {
+   "id": "p4",
+   "title": "4",
+   "sketch": "platform",
+   "text": "But here's what nobody told you. Leaving isn't giving up. Sometimes it's the most loyal thing you can do, for yourself.",
+   "start": 24.757,
+   "end": 33.895,
+   "words": [
+    {
+     "w": "But",
+     "t": 24.757
+    },
+    {
+     "w": "here's",
+     "t": 25.064
+    },
+    {
+     "w": "what",
+     "t": 25.554
+    },
+    {
+     "w": "nobody",
+     "t": 25.922
+    },
+    {
+     "w": "told",
+     "t": 26.413
+    },
+    {
+     "w": "you.",
+     "t": 26.781
+    },
+    {
+     "w": "Leaving",
+     "t": 27.271
+    },
+    {
+     "w": "isn't",
+     "t": 27.823
+    },
+    {
+     "w": "giving",
+     "t": 28.253
+    },
+    {
+     "w": "up.",
+     "t": 28.743
+    },
+    {
+     "w": "Sometimes",
+     "t": 29.173
+    },
+    {
+     "w": "it's",
+     "t": 29.847
+    },
+    {
+     "w": "the",
+     "t": 30.215
+    },
+    {
+     "w": "most",
+     "t": 30.522
+    },
+    {
+     "w": "loyal",
+     "t": 30.89
+    },
+    {
+     "w": "thing",
+     "t": 31.319
+    },
+    {
+     "w": "you",
+     "t": 31.748
+    },
+    {
+     "w": "can",
+     "t": 32.055
+    },
+    {
+     "w": "do,",
+     "t": 32.362
+    },
+    {
+     "w": "for",
+     "t": 32.791
+    },
+    {
+     "w": "yourself.",
+     "t": 33.098
+    }
+   ]
+  },
+  {
+   "id": "p5",
+   "title": "5",
+   "sketch": "field",
+   "text": "So if it hurts to stay, you're allowed to go. Good things still grow where you're going.",
+   "start": 34.315,
+   "end": 40.291,
+   "words": [
+    {
+     "w": "So",
+     "t": 34.315
+    },
+    {
+     "w": "if",
+     "t": 34.528
+    },
+    {
+     "w": "it",
+     "t": 34.742
+    },
+    {
+     "w": "hurts",
+     "t": 34.955
+    },
+    {
+     "w": "to",
+     "t": 35.329
+    },
+    {
+     "w": "stay,",
+     "t": 35.542
+    },
+    {
+     "w": "you're",
+     "t": 36.022
+    },
+    {
+     "w": "allowed",
+     "t": 36.449
+    },
+    {
+     "w": "to",
+     "t": 36.929
+    },
+    {
+     "w": "go.",
+     "t": 37.143
+    },
+    {
+     "w": "Good",
+     "t": 37.516
+    },
+    {
+     "w": "things",
+     "t": 37.837
+    },
+    {
+     "w": "still",
+     "t": 38.263
+    },
+    {
+     "w": "grow",
+     "t": 38.637
+    },
+    {
+     "w": "where",
+     "t": 38.957
+    },
+    {
+     "w": "you're",
+     "t": 39.331
+    },
+    {
+     "w": "going.",
+     "t": 39.757
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "text": "Tomorrow, the letter is for Aries. Follow, so yours finds you.",
+   "start": 40.711,
+   "end": 45.39,
+   "words": [
+    {
+     "w": "Tomorrow,",
+     "t": 40.711
+    },
+    {
+     "w": "the",
+     "t": 41.453
+    },
+    {
+     "w": "letter",
+     "t": 41.738
+    },
+    {
+     "w": "is",
+     "t": 42.195
+    },
+    {
+     "w": "for",
+     "t": 42.423
+    },
+    {
+     "w": "Aries.",
+     "t": 42.708
+    },
+    {
+     "w": "Follow,",
+     "t": 43.279
+    },
+    {
+     "w": "so",
+     "t": 43.906
+    },
+    {
+     "w": "yours",
+     "t": 44.135
+    },
+    {
+     "w": "finds",
+     "t": 44.534
+    },
+    {
+     "w": "you.",
+     "t": 44.933
+    }
+   ]
+  }
+ ],
+ "keys": [
+  "stayed",
+  "longer",
+  "loyalty",
+  "leaving",
+  "allowed"
+ ],
+ "look": {
+  "style": "cosmic"
+ },
+ "style": "cosmic",
+ "format": "letter",
+ "ending": "loop",
+ "palette": "royal"
+}

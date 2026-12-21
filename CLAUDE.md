@@ -129,7 +129,7 @@ sonda "comment your number/sign" + follow çağrısı; uzun video günlerinde o 
 Erişim: §3d'ye göre çoğunlukla "Ranked 12→1" tek sütun + "(#1 Isn't …)"; her biri YENİ mekân/obje. Mektuplar sırayla 12 burcu tamamlar (Taurus sözü verildi), sonra 2. tur "Letters for 2027" (Yay, Akrep, Balık…; o burcun 2027'ye taşıması gereken tek cümle).
 | Gün | Erişim Short'u | Mektup Short'u | Etkileşim Short'u | Uzun |
 |---|---|---|---|---|
-| 21 Ara | Zodiac Signs Ranked: Loves the Deepest, Says It the Least (#1 Isn't Cancer) | Taurus: "You stayed longer than you should have." | Pick a Card: The Last Message 2026 Leaves You (S3, "comment 1, 2 or 3") | |
+| ~~21 Ara~~ | ~~Zodiac Signs Ranked: Loves the Deepest, Says It the Least (#1 Isn't Cancer)~~ (076, set "postbox") | ~~Taurus: "You stayed longer than you should have."~~ (077, `desk:"train"`) | ~~Pick a Card: The Last Message 2026 Leaves You~~ (078, pick `set:"yearend"`) | |
 | 22 Ara | What Each Zodiac Sign Should Release Under the Cold Moon (24 Ara 01:28 UTC, Yengeç 2°) | Aries | "Pisces, Circle One Date in January" (L10 Balık tanıtımı, tarih seç + yorum) | **Balık Ocak 2027** |
 | 23 Ara | Zodiac Signs Ranked: Misses Their Ex Most on the Holidays (#1 Isn't Scorpio) | Gemini | Haftalık aşk açılımı #3 (verilen söz; S3 pick) | |
 | 24 Ara | *(21 Ara §3c)* Zodiac Signs Ranked: Best at Hiding Their Feelings (#1 Isn't Capricorn) | Leo | What Do You See First? Your Christmas Message (S6 quiz) | |
@@ -180,6 +180,7 @@ günceller ve bulguları §3c'ye yazar (son 3 analiz). Ses/palet/güvenlik kural
   068 "I'm Done" 1 bin · 070 iki sütun "Soulmate vs Breaks You" 921. Mektuplar 130–200 (073 yeni). Storybook/eski formatlar 18–500.
   → **Uygulandı:** erişimde tek sütun 12 satır + "Ranked 12→1" + başlıkta ters köşe parantez "(#1 Isn't X)" öncelikli; iki sütun/kart düzeni ikinci planda.
   §3b satır 6 zaten "Ranked" → başlığa "(#1 Isn't …)" eklenecek; satır 7 (dolunay) tek sütun 12 satır. 074 (kart düzeni) yayından 3 gün sonra kontrol edilecek.
+- **21 Ara:** 71 abone. 072 "Ranked: Hardest to Forgive (#1 Isn't Scorpio)" **25 bin** (hâlâ büyüyor) · 066 4,5 bin · 068 1,1 bin · 070 1 bin · mektuplar 80–207. → **Uygulandı:** 076 aynı kalıp (tek sütun, Ranked 12→1, "(#1 Isn't Cancer)"), yeni mekân (gece sokağı + posta kutusu, zarf başlık kartı).
 
 ## 4. Görsel motorlar (format) ve ses stilleri
 | format | motor | ses `style` | not |
@@ -492,6 +493,7 @@ yerine bu model geçerlidir; §4b'nin SES profilleri ve yumuşak geçişleri kul
   073 "Letters You Never Got: Cancer" (letter × S9 × doğrudan hitap, royal, dawn sesi, 37 sn; YENİ masa `desk:"window"`: şafakta pencere önü, buharı tüten fincan, saksı;
   `engine/letters/cancer.js`: ışıklı ev + ona yürüyenler, herkese çorba dağıtıp kendi kâsesi boş kalan, büyük deniz kabuğunda büzülen, fenerin iki yanında uzanan eller, battaniyede ona çay getirilen). Söz: yarın Oğlak.
 - **20 Ara (bulut, günlük görev, §3b satır 5):** 074 "What 2027 Gives Back to Each Zodiac Sign" (onescreen × set "lanterns": gece çatıları, kolunu kaldırıp fener bırakan siluet, yükselen fenerler; krem hediye etiketi başlık; 6 kategori kartı (Peace / A second chance / Being seen / Their spark / Softness / A place to belong) × 2 burç, sırayla parlayan kart; mercan pill "did yours come back?" × S7 × soru, dusk, healing sesi, 10,4 sn) · 075 "Letters You Never Got: Capricorn" (letter × S9 × doğrudan hitap, royal, rising sesi, 37 sn; `desk:"window"` 2. kez; `engine/letters/capricorn.js`: dev sırt çantasıyla yokuş tırmanan çocuk, gece yarısı tek ışığı yanan ofis, çiçek uzatılan taş duvarın ardında tek başına oturan, büyüğün küçük hâline uçurtma vermesi, tepede çantayı bırakıp yıldızlara bakan). Söz: yarın Boğa (YENİ masa).
+- **21 Ara (bulut, günlük görev, takvim 21 Ara):** 076 "Zodiac Signs Ranked: Loves the Deepest, Says It the Least (#1 Isn't Cancer)" (onescreen × YENİ set "postbox": gece sokağı, kırmızı posta kutusuna mektup atan siluet, sokak lambası, uçuşan zarflar; zarf biçimli krem başlık kartı, mum mühürlü numaralar, #1 Başak altın × S2 × cüretli iddia, dusk, moonlight, 11,3 sn) · 077 "Letters You Never Got: Taurus" (letter × S9 × doğrudan hitap, royal, cosmic, 46 sn; YENİ masa `desk:"train"`: gece treni kompartımanı, kayan tepeler/direkler/kasaba ışıkları, pirinç lamba, titreyen çay bardağı, "ONE WAY" bilet; `engine/letters/taurus.js`: soğumuş odada koltuk + açık kapı, büyümeyen saksıyı sulayan, uzaklaşan kayığın ipini bırakmayan, gece peronu + bavul, gün doğumuna yürürken arkasında açan çiçekler) · 078 "Pick a Card: The Last Message 2026 Leaves You" (pick × YENİ `set:"yearend"`: gece yarısına ilerleyen dev saat, kar, ışıklı çatılar; kartlar "from 2026" mühürlü zarf; yeni kart çizimleri boat/cup/wreath = Kılıç Altılısı / Kupa Ası / Dünya × S3 × meydan okuma, dusk, ember, 36,5 sn). Söz: yarın Koç.
 
 ## 10. Bekleyenler
 - Google Cloud API anahtarı (TTS / YouTube Data API / Gemini) — gelmedi.

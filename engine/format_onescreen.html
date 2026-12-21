@@ -4,7 +4,8 @@
      foot, set ("rain": rainy window; "embers": burnt-down candle in a dark room, smoke + rising embers, torn paper note;
      "lake": two people on a pier at a moonlit lake, fireflies, gold title plaque + two-column rows [glyph,name,soulmate,breaker], "cols" headers, pill foot;
      "bridge": stone bridge over a winter river, one lamp, snow; cream title card under a "RANKED" ribbon; rank:true rows [num,glyph,name,phrase], #1 last and glowing;
-     "lanterns" (074): sky lanterns rising over night rooftops, a hanging cream gift tag as title; "groups" [[category,[[glyph,name],[glyph,name]]] x6] as a 2x3 card grid). Every new list needs its own "set" + header object: never reuse one look twice in a row. -->
+     "lanterns" (074): sky lanterns rising over night rooftops, a hanging cream gift tag as title; "groups" [[category,[[glyph,name],[glyph,name]]] x6] as a 2x3 card grid;
+     "postbox" (076): night street, an old post box, someone holding a letter they never post, little envelopes drifting up; cream ENVELOPE title card with a wax seal; rank:true rows, numbers in wax seals). Every new list needs its own "set" + header object: never reuse one look twice in a row. -->
 <style>
 @font-face{font-family:Cinzel;font-weight:600;src:url("../node_modules/@fontsource/cinzel/files/cinzel-latin-600-normal.woff2")}
 @font-face{font-family:Cormorant;font-weight:500;font-style:italic;src:url("../node_modules/@fontsource/cormorant-garamond/files/cormorant-garamond-latin-500-italic.woff2")}
@@ -81,6 +82,22 @@ body.lanterns .g p{display:flex;align-items:center;justify-content:center;gap:14
 body.lanterns .g p i{font:normal 40px DejaVu;color:#ffc79a;width:50px}
 body.lanterns .g p+p{border-top:2px dashed rgba(246,212,154,.25)}
 body.lanterns #foot{top:1478px;left:50%;right:auto;transform:translateX(-50%);padding:12px 50px 16px;border-radius:60px;background:linear-gradient(180deg,#ffc79a,#e9786a);color:#2d1150;font:500 44px Grotesk;white-space:nowrap;text-shadow:none;box-shadow:0 0 40px rgba(233,120,106,.5)}
+/* set "postbox" (076): envelope title card + wax-seal numbers */
+body.postbox #bg{background:linear-gradient(180deg,#14081f 0%,#2d1150 50%,#44266e 80%,#1a0a2e 100%)}
+body.postbox #shade{background:linear-gradient(180deg,rgba(20,8,31,.1),rgba(20,8,31,.5) 20%,rgba(20,8,31,.5) 80%,rgba(20,8,31,0) 86%)}
+body.postbox #lead{top:96px;font:500 32px Grotesk;letter-spacing:.32em;color:#ffc79a;z-index:3}
+body.postbox #bub{top:146px;width:860px;padding:34px 40px 30px;border-radius:8px;background:linear-gradient(180deg,#f8ecd6,#efdcbc);color:#3b1462;font:600 64px/1 Cinzel;text-align:center;white-space:normal;box-shadow:0 16px 40px rgba(0,0,0,.5);overflow:hidden}
+body.postbox #bub em{display:block;margin-top:8px;font:500 italic 56px Cormorant;color:#a8463f}
+body.postbox #bub:before{content:"";position:absolute;left:0;right:0;top:0;height:120px;background:linear-gradient(to bottom right,transparent 49.6%,rgba(59,20,98,.18) 50%,transparent 50.6%),linear-gradient(to bottom left,transparent 49.6%,rgba(59,20,98,.18) 50%,transparent 50.6%);background-size:50% 100%;background-repeat:no-repeat;background-position:left top,right top}
+body.postbox #rows{top:400px;left:52px;right:52px}
+body.postbox .r{height:86px;gap:14px;border-radius:12px;padding:0 16px 0 4px}
+body.postbox .r em{flex:none;width:62px;height:62px;border-radius:50%;background:radial-gradient(circle at 40% 35%,#f08a78,#c4473c 70%);box-shadow:0 0 0 4px rgba(196,71,60,.35);color:#fff3dc;font:600 30px Cinzel;font-style:normal;display:flex;align-items:center;justify-content:center}
+body.postbox .r i{border:none;width:46px;font-size:38px}
+body.postbox .r b{font:600 30px Cinzel;width:206px}
+body.postbox .r span{font:500 38px Grotesk}
+body.postbox .r.one{background:rgba(246,212,154,.24)!important;box-shadow:0 0 0 3px #f6d49a,0 0 44px rgba(246,212,154,.5)}
+body.postbox .r.one em{background:radial-gradient(circle at 40% 35%,#fff3dc,#f6d49a 70%);color:#3b1462}
+body.postbox #foot{top:1464px;left:50%;right:auto;transform:translateX(-50%);padding:12px 50px 16px;border-radius:60px;background:#c4473c;color:#fff3dc;font:500 44px Grotesk;white-space:nowrap;text-shadow:none;box-shadow:0 8px 24px rgba(0,0,0,.4)}
 </style></head><body>
 <div id="bg"></div><svg id="st" width="1080" height="1920" viewBox="0 0 1080 1920"></svg><div id="shade"></div>
 <svg id="fr" width="1080" height="1920" viewBox="0 0 1080 1920"></svg>
@@ -171,7 +188,24 @@ function lanterns(t){let s='<defs><radialGradient id="ln"><stop offset="0" stop-
   const p=cyc(t,1),ly=1690-p*120;s+=lan(612,ly,1.2,1);
   s+=`<g fill="#14081f"><circle cx="600" cy="1718" r="15"/><path d="M584,1786 Q582,1742 600,1734 Q618,1742 616,1786Z"/><path d="M588,1744 L598,${1700-p*20} M612,1744 L626,${1700-p*20}" stroke="#14081f" stroke-width="8" stroke-linecap="round"/></g>`;
   return s;}
+// ---- set "postbox": a quiet night street; an old post box; someone holding a letter they never post; small envelopes drifting up
+function postbox(t){let s='<defs><radialGradient id="pl"><stop offset="0" stop-color="#ffc79a" stop-opacity=".55"/><stop offset="1" stop-color="#ffc79a" stop-opacity="0"/></radialGradient></defs>';
+  // houses along the street, a few warm windows
+  let d='M-20,1640';for(let k=0;k<9;k++){const x=-20+k*140,h=120+rnd(k+70)*90;d+=` L${x},${1640-h} L${x+70},${1640-h-50} L${x+140},${1640-h}`;}s+=`<path d="${d} L1120,1640 L1120,1920 L-20,1920Z" fill="#321a55"/>`;
+  for(let k=0;k<9;k++)if(rnd(k+5)>.4)s+=`<rect x="${-20+k*140+56}" y="${1640-(120+rnd(k+70)*90)*.55}" width="28" height="36" fill="#ffc79a" opacity="${.55+.25*Math.sin(2*Math.PI*cyc(t,1,k*.2))}"/>`;
+  s+=`<rect x="0" y="1700" width="1080" height="220" fill="#1a0a2e"/><rect x="0" y="1690" width="1080" height="14" fill="#44266e"/>`;
+  // street lamp
+  const f=1+.04*Math.sin(2*Math.PI*cyc(t,6));s+=`<circle cx="860" cy="1520" r="${190*f}" fill="url(#pl)"/><rect x="855" y="1530" width="10" height="165" fill="#14081f"/><path d="M838,1500 L882,1500 L876,1536 L844,1536Z" fill="#ffc79a"/><path d="M832,1500 L888,1500 L860,1480Z" fill="#14081f"/>`;
+  // the post box
+  s+=`<g><rect x="560" y="1590" width="76" height="104" rx="6" fill="#c4473c"/><path d="M556,1594 Q598,1546 640,1594Z" fill="#c4473c"/><rect x="556" y="1590" width="84" height="10" fill="#a8363a"/><rect x="578" y="1614" width="40" height="7" rx="3" fill="#14081f"/><rect x="552" y="1688" width="92" height="10" fill="#a8363a"/></g>`;
+  // the person beside it, one hand holding the letter, not posting
+  const k=3*Math.sin(2*Math.PI*cyc(t,2));s+=`<g fill="#14081f"><circle cx="500" cy="1584" r="15"/><path d="M484,1690 Q482,1606 500,1600 Q518,1606 516,1690Z"/><path d="M514,1620 L${540+k},1636" stroke="#14081f" stroke-width="8" stroke-linecap="round"/></g><rect x="${536+k}" y="1626" width="30" height="20" rx="2" fill="#f4e6cf"/><path d="M${536+k},1626 l15,10 l15,-10" stroke="#c4473c" stroke-width="2" fill="none"/>`;
+  // envelopes drifting up past the list
+  for(let i=0;i<26;i++){const p=cyc(t,1,rnd(i+31)),x=rnd(i+131)*1080+40*Math.sin(2*Math.PI*p*1.5+i),y=1700-p*1900,r=18*Math.sin(2*Math.PI*p+i),w=22+rnd(i+9)*18,o=Math.min(1,(1-p)*2.5)*(.18+.3*rnd(i+3));
+    s+=`<g transform="translate(${x},${y}) rotate(${r})" opacity="${o}"><rect x="${-w/2}" y="${-w*.33}" width="${w}" height="${w*.66}" rx="2" fill="#f4e6cf"/><path d="M${-w/2},${-w*.33} L0,${w*.08} L${w/2},${-w*.33}" stroke="#c4473c" stroke-width="2" fill="none"/></g>`}
+  return s;}
 window.setFrame=t=>{const T=TL.duration;
+  if(S.set==='postbox')document.getElementById('st').innerHTML=postbox(t);else
   if(S.set==='lanterns')document.getElementById('st').innerHTML=lanterns(t);else
   if(S.set==='bridge')document.getElementById('st').innerHTML=bridge(t);else
   if(S.set==='lake')document.getElementById('st').innerHTML=lake(t);else

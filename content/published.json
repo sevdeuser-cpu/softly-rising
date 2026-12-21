@@ -1161,5 +1161,49 @@
   "duration": 37.3,
   "note": "Capricorn letter; promised next: Taurus",
   "title": "Capricorn, Someone Should Have Sent You This Letter 💌 ♑"
+ },
+ {
+  "id": "076_loves_deepest_ranked",
+  "pillar": 1,
+  "format": "onescreen",
+  "structure": "S2 countdown",
+  "opening": "bold claim",
+  "style": "moonlight",
+  "palette": "dusk",
+  "technique": "envelope title card + wax-seal ranks on a night street with a post box",
+  "version": "v3 reach",
+  "date": "2026-12-21",
+  "duration": 11.3,
+  "title": "Zodiac Signs Ranked: Loves the Deepest, Says It the Least (#1 Isn't Cancer) 💌"
+ },
+ {
+  "id": "077_letter_taurus",
+  "pillar": 1,
+  "format": "letter",
+  "structure": "S9 letter",
+  "opening": "direct address",
+  "style": "cosmic",
+  "palette": "royal",
+  "technique": "ink letter on a night train",
+  "version": "v3 subscribe",
+  "series": "Letters You Never Got",
+  "date": "2026-12-21",
+  "duration": 46.2,
+  "note": "Taurus letter; new desk 'train'; promised next: Aries",
+  "title": "Taurus, You Stayed Longer Than You Should Have 💌 ♉"
+ },
+ {
+  "id": "078_pick_last_message",
+  "pillar": 2,
+  "format": "pick",
+  "structure": "S3 pick",
+  "opening": "challenge",
+  "style": "ember",
+  "palette": "dusk",
+  "technique": "sealed envelope cards under a midnight clock",
+  "version": "v3 engage",
+  "date": "2026-12-21",
+  "duration": 36.5,
+  "title": "Pick a Card: The Last Message 2026 Leaves You 💌 1, 2 or 3?"
  }
 ]

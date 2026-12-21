@@ -1,0 +1,410 @@
+{
+ "duration": 36.508,
+ "segments": [
+  {
+   "id": "hook",
+   "text": "Don't scroll. 2026 left you one last message. Pick a card.",
+   "start": 0.12,
+   "end": 6.296,
+   "words": [
+    {
+     "w": "Don't",
+     "t": 0.12
+    },
+    {
+     "w": "scroll.",
+     "t": 0.689
+    },
+    {
+     "w": "2026",
+     "t": 1.583
+    },
+    {
+     "w": "left",
+     "t": 2.07
+    },
+    {
+     "w": "you",
+     "t": 2.558
+    },
+    {
+     "w": "one",
+     "t": 2.964
+    },
+    {
+     "w": "last",
+     "t": 3.37
+    },
+    {
+     "w": "message.",
+     "t": 3.858
+    },
+    {
+     "w": "Pick",
+     "t": 4.833
+    },
+    {
+     "w": "a",
+     "t": 5.32
+    },
+    {
+     "w": "card.",
+     "t": 5.564
+    }
+   ]
+  },
+  {
+   "id": "wait",
+   "text": "Locked in? No switching.",
+   "start": 6.516,
+   "end": 7.914,
+   "words": [
+    {
+     "w": "Locked",
+     "t": 6.516
+    },
+    {
+     "w": "in?",
+     "t": 6.855
+    },
+    {
+     "w": "No",
+     "t": 7.151
+    },
+    {
+     "w": "switching.",
+     "t": 7.321
+    }
+   ]
+  },
+  {
+   "id": "c1",
+   "title": "SIX OF SWORDS",
+   "num": "VI",
+   "icon": "boat",
+   "text": "Card one. The Six of Swords. You're already leaving the heavy part behind. The water gets calmer from here.",
+   "start": 8.134,
+   "end": 16.011,
+   "words": [
+    {
+     "w": "Card",
+     "t": 8.134
+    },
+    {
+     "w": "one.",
+     "t": 8.484
+    },
+    {
+     "w": "The",
+     "t": 8.951
+    },
+    {
+     "w": "Six",
+     "t": 9.243
+    },
+    {
+     "w": "of",
+     "t": 9.535
+    },
+    {
+     "w": "Swords.",
+     "t": 9.768
+    },
+    {
+     "w": "You're",
+     "t": 10.41
+    },
+    {
+     "w": "already",
+     "t": 10.876
+    },
+    {
+     "w": "leaving",
+     "t": 11.402
+    },
+    {
+     "w": "the",
+     "t": 11.927
+    },
+    {
+     "w": "heavy",
+     "t": 12.218
+    },
+    {
+     "w": "part",
+     "t": 12.627
+    },
+    {
+     "w": "behind.",
+     "t": 12.977
+    },
+    {
+     "w": "The",
+     "t": 13.619
+    },
+    {
+     "w": "water",
+     "t": 13.91
+    },
+    {
+     "w": "gets",
+     "t": 14.319
+    },
+    {
+     "w": "calmer",
+     "t": 14.669
+    },
+    {
+     "w": "from",
+     "t": 15.136
+    },
+    {
+     "w": "here.",
+     "t": 15.486
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "title": "ACE OF CUPS",
+   "num": "ACE",
+   "icon": "cup",
+   "text": "Card two. The Ace of Cups. Your heart was empty for a while. Something gentle is about to fill it again. Let it.",
+   "start": 16.231,
+   "end": 25.154,
+   "words": [
+    {
+     "w": "Card",
+     "t": 16.231
+    },
+    {
+     "w": "two.",
+     "t": 16.597
+    },
+    {
+     "w": "The",
+     "t": 17.086
+    },
+    {
+     "w": "Ace",
+     "t": 17.392
+    },
+    {
+     "w": "of",
+     "t": 17.697
+    },
+    {
+     "w": "Cups.",
+     "t": 17.942
+    },
+    {
+     "w": "Your",
+     "t": 18.492
+    },
+    {
+     "w": "heart",
+     "t": 18.859
+    },
+    {
+     "w": "was",
+     "t": 19.286
+    },
+    {
+     "w": "empty",
+     "t": 19.592
+    },
+    {
+     "w": "for",
+     "t": 20.02
+    },
+    {
+     "w": "a",
+     "t": 20.325
+    },
+    {
+     "w": "while.",
+     "t": 20.509
+    },
+    {
+     "w": "Something",
+     "t": 21.12
+    },
+    {
+     "w": "gentle",
+     "t": 21.792
+    },
+    {
+     "w": "is",
+     "t": 22.281
+    },
+    {
+     "w": "about",
+     "t": 22.526
+    },
+    {
+     "w": "to",
+     "t": 22.954
+    },
+    {
+     "w": "fill",
+     "t": 23.198
+    },
+    {
+     "w": "it",
+     "t": 23.565
+    },
+    {
+     "w": "again.",
+     "t": 23.809
+    },
+    {
+     "w": "Let",
+     "t": 24.42
+    },
+    {
+     "w": "it.",
+     "t": 24.726
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "title": "THE WORLD",
+   "num": "XXI",
+   "icon": "wreath",
+   "text": "Card three. The World. This year, you finished something you thought would finish you. You made it.",
+   "start": 25.374,
+   "end": 31.586,
+   "words": [
+    {
+     "w": "Card",
+     "t": 25.374
+    },
+    {
+     "w": "three.",
+     "t": 25.667
+    },
+    {
+     "w": "The",
+     "t": 26.156
+    },
+    {
+     "w": "World.",
+     "t": 26.401
+    },
+    {
+     "w": "This",
+     "t": 26.89
+    },
+    {
+     "w": "year,",
+     "t": 27.184
+    },
+    {
+     "w": "you",
+     "t": 27.624
+    },
+    {
+     "w": "finished",
+     "t": 27.868
+    },
+    {
+     "w": "something",
+     "t": 28.358
+    },
+    {
+     "w": "you",
+     "t": 28.896
+    },
+    {
+     "w": "thought",
+     "t": 29.14
+    },
+    {
+     "w": "would",
+     "t": 29.58
+    },
+    {
+     "w": "finish",
+     "t": 29.923
+    },
+    {
+     "w": "you.",
+     "t": 30.314
+    },
+    {
+     "w": "You",
+     "t": 30.705
+    },
+    {
+     "w": "made",
+     "t": 30.95
+    },
+    {
+     "w": "it.",
+     "t": 31.243
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "text": "Comment your number, and follow. Or go back, and pick again.",
+   "start": 31.806,
+   "end": 35.938,
+   "words": [
+    {
+     "w": "Comment",
+     "t": 31.806
+    },
+    {
+     "w": "your",
+     "t": 32.271
+    },
+    {
+     "w": "number,",
+     "t": 32.581
+    },
+    {
+     "w": "and",
+     "t": 33.149
+    },
+    {
+     "w": "follow.",
+     "t": 33.407
+    },
+    {
+     "w": "Or",
+     "t": 33.975
+    },
+    {
+     "w": "go",
+     "t": 34.182
+    },
+    {
+     "w": "back,",
+     "t": 34.388
+    },
+    {
+     "w": "and",
+     "t": 34.853
+    },
+    {
+     "w": "pick",
+     "t": 35.112
+    },
+    {
+     "w": "again.",
+     "t": 35.422
+    }
+   ]
+  }
+ ],
+ "hook": "PICK A CARD",
+ "keys": [],
+ "style": "ember",
+ "format": "pick",
+ "ctatitle": "COMMENT<br>YOUR NUMBER",
+ "kicker": "the last message 2026 leaves you",
+ "ending": "loop",
+ "palette": "dusk"
+}
