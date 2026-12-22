@@ -1,0 +1,5006 @@
+{
+ "duration": 494.282,
+ "segments": [
+  {
+   "id": "s0",
+   "kind": "hook",
+   "ch": -1,
+   "text": "Pisces, if someone has been on your mind lately, someone you thought you'd let go of, this reading found you on purpose.",
+   "start": 0.12,
+   "end": 8.84,
+   "words": [
+    {
+     "w": "Pisces,",
+     "t": 0.12
+    },
+    {
+     "w": "if",
+     "t": 0.755
+    },
+    {
+     "w": "someone",
+     "t": 0.986
+    },
+    {
+     "w": "has",
+     "t": 1.506
+    },
+    {
+     "w": "been",
+     "t": 1.795
+    },
+    {
+     "w": "on",
+     "t": 2.141
+    },
+    {
+     "w": "your",
+     "t": 2.372
+    },
+    {
+     "w": "mind",
+     "t": 2.719
+    },
+    {
+     "w": "lately,",
+     "t": 3.065
+    },
+    {
+     "w": "someone",
+     "t": 3.7
+    },
+    {
+     "w": "you",
+     "t": 4.22
+    },
+    {
+     "w": "thought",
+     "t": 4.509
+    },
+    {
+     "w": "you'd",
+     "t": 5.029
+    },
+    {
+     "w": "let",
+     "t": 5.433
+    },
+    {
+     "w": "go",
+     "t": 5.722
+    },
+    {
+     "w": "of,",
+     "t": 5.953
+    },
+    {
+     "w": "this",
+     "t": 6.357
+    },
+    {
+     "w": "reading",
+     "t": 6.703
+    },
+    {
+     "w": "found",
+     "t": 7.223
+    },
+    {
+     "w": "you",
+     "t": 7.627
+    },
+    {
+     "w": "on",
+     "t": 7.916
+    },
+    {
+     "w": "purpose.",
+     "t": 8.147
+    }
+   ]
+  },
+  {
+   "id": "s1",
+   "kind": "hook",
+   "ch": -1,
+   "text": "In January 2027, Mars turns backwards in your house of relationships. And it stays there until spring.",
+   "start": 9.39,
+   "end": 19.79,
+   "words": [
+    {
+     "w": "In",
+     "t": 9.39
+    },
+    {
+     "w": "January",
+     "t": 9.72
+    },
+    {
+     "w": "2027,",
+     "t": 10.463
+    },
+    {
+     "w": "Mars",
+     "t": 11.206
+    },
+    {
+     "w": "turns",
+     "t": 11.701
+    },
+    {
+     "w": "backwards",
+     "t": 12.279
+    },
+    {
+     "w": "in",
+     "t": 13.187
+    },
+    {
+     "w": "your",
+     "t": 13.517
+    },
+    {
+     "w": "house",
+     "t": 14.012
+    },
+    {
+     "w": "of",
+     "t": 14.59
+    },
+    {
+     "w": "relationships.",
+     "t": 14.92
+    },
+    {
+     "w": "And",
+     "t": 16.406
+    },
+    {
+     "w": "it",
+     "t": 16.819
+    },
+    {
+     "w": "stays",
+     "t": 17.149
+    },
+    {
+     "w": "there",
+     "t": 17.727
+    },
+    {
+     "w": "until",
+     "t": 18.305
+    },
+    {
+     "w": "spring.",
+     "t": 18.882
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "kind": "hook",
+   "ch": -1,
+   "text": "There are five dates this month. One of them is when the past knocks. One of them is when you decide whether to open.",
+   "start": 20.34,
+   "end": 29.334,
+   "words": [
+    {
+     "w": "There",
+     "t": 20.34
+    },
+    {
+     "w": "are",
+     "t": 20.766
+    },
+    {
+     "w": "five",
+     "t": 21.07
+    },
+    {
+     "w": "dates",
+     "t": 21.434
+    },
+    {
+     "w": "this",
+     "t": 21.86
+    },
+    {
+     "w": "month.",
+     "t": 22.224
+    },
+    {
+     "w": "One",
+     "t": 22.832
+    },
+    {
+     "w": "of",
+     "t": 23.136
+    },
+    {
+     "w": "them",
+     "t": 23.379
+    },
+    {
+     "w": "is",
+     "t": 23.743
+    },
+    {
+     "w": "when",
+     "t": 23.986
+    },
+    {
+     "w": "the",
+     "t": 24.351
+    },
+    {
+     "w": "past",
+     "t": 24.655
+    },
+    {
+     "w": "knocks.",
+     "t": 25.019
+    },
+    {
+     "w": "One",
+     "t": 25.688
+    },
+    {
+     "w": "of",
+     "t": 25.992
+    },
+    {
+     "w": "them",
+     "t": 26.235
+    },
+    {
+     "w": "is",
+     "t": 26.599
+    },
+    {
+     "w": "when",
+     "t": 26.842
+    },
+    {
+     "w": "you",
+     "t": 27.207
+    },
+    {
+     "w": "decide",
+     "t": 27.511
+    },
+    {
+     "w": "whether",
+     "t": 27.997
+    },
+    {
+     "w": "to",
+     "t": 28.544
+    },
+    {
+     "w": "open.",
+     "t": 28.787
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "kind": "hook",
+   "ch": -1,
+   "text": "Stay with me. I'll tell you which is which at the end.",
+   "start": 29.884,
+   "end": 33.256,
+   "words": [
+    {
+     "w": "Stay",
+     "t": 29.884
+    },
+    {
+     "w": "with",
+     "t": 30.169
+    },
+    {
+     "w": "me.",
+     "t": 30.454
+    },
+    {
+     "w": "I'll",
+     "t": 30.786
+    },
+    {
+     "w": "tell",
+     "t": 31.071
+    },
+    {
+     "w": "you",
+     "t": 31.356
+    },
+    {
+     "w": "which",
+     "t": 31.593
+    },
+    {
+     "w": "is",
+     "t": 31.926
+    },
+    {
+     "w": "which",
+     "t": 32.116
+    },
+    {
+     "w": "at",
+     "t": 32.448
+    },
+    {
+     "w": "the",
+     "t": 32.638
+    },
+    {
+     "w": "end.",
+     "t": 32.876
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "kind": "hook",
+   "ch": -1,
+   "text": "Before we start, take one breath. Put your hand on your chest, and think of the one question you're carrying into the new year. Hold it while we read.",
+   "start": 33.806,
+   "end": 44.874,
+   "words": [
+    {
+     "w": "Before",
+     "t": 33.806
+    },
+    {
+     "w": "we",
+     "t": 34.272
+    },
+    {
+     "w": "start,",
+     "t": 34.505
+    },
+    {
+     "w": "take",
+     "t": 35.087
+    },
+    {
+     "w": "one",
+     "t": 35.437
+    },
+    {
+     "w": "breath.",
+     "t": 35.728
+    },
+    {
+     "w": "Put",
+     "t": 36.369
+    },
+    {
+     "w": "your",
+     "t": 36.66
+    },
+    {
+     "w": "hand",
+     "t": 37.01
+    },
+    {
+     "w": "on",
+     "t": 37.359
+    },
+    {
+     "w": "your",
+     "t": 37.592
+    },
+    {
+     "w": "chest,",
+     "t": 37.942
+    },
+    {
+     "w": "and",
+     "t": 38.524
+    },
+    {
+     "w": "think",
+     "t": 38.815
+    },
+    {
+     "w": "of",
+     "t": 39.223
+    },
+    {
+     "w": "the",
+     "t": 39.456
+    },
+    {
+     "w": "one",
+     "t": 39.747
+    },
+    {
+     "w": "question",
+     "t": 40.039
+    },
+    {
+     "w": "you're",
+     "t": 40.621
+    },
+    {
+     "w": "carrying",
+     "t": 41.087
+    },
+    {
+     "w": "into",
+     "t": 41.67
+    },
+    {
+     "w": "the",
+     "t": 42.019
+    },
+    {
+     "w": "new",
+     "t": 42.311
+    },
+    {
+     "w": "year.",
+     "t": 42.602
+    },
+    {
+     "w": "Hold",
+     "t": 43.126
+    },
+    {
+     "w": "it",
+     "t": 43.476
+    },
+    {
+     "w": "while",
+     "t": 43.709
+    },
+    {
+     "w": "we",
+     "t": 44.116
+    },
+    {
+     "w": "read.",
+     "t": 44.349
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "kind": "hook",
+   "ch": -1,
+   "text": "Each date comes with one card. The cards don't decide anything for you. They just hold up a mirror, so you can see what you already feel.",
+   "start": 45.424,
+   "end": 55.738,
+   "words": [
+    {
+     "w": "Each",
+     "t": 45.424
+    },
+    {
+     "w": "date",
+     "t": 45.781
+    },
+    {
+     "w": "comes",
+     "t": 46.139
+    },
+    {
+     "w": "with",
+     "t": 46.556
+    },
+    {
+     "w": "one",
+     "t": 46.914
+    },
+    {
+     "w": "card.",
+     "t": 47.212
+    },
+    {
+     "w": "The",
+     "t": 47.749
+    },
+    {
+     "w": "cards",
+     "t": 48.047
+    },
+    {
+     "w": "don't",
+     "t": 48.464
+    },
+    {
+     "w": "decide",
+     "t": 48.882
+    },
+    {
+     "w": "anything",
+     "t": 49.359
+    },
+    {
+     "w": "for",
+     "t": 49.955
+    },
+    {
+     "w": "you.",
+     "t": 50.253
+    },
+    {
+     "w": "They",
+     "t": 50.73
+    },
+    {
+     "w": "just",
+     "t": 51.088
+    },
+    {
+     "w": "hold",
+     "t": 51.446
+    },
+    {
+     "w": "up",
+     "t": 51.803
+    },
+    {
+     "w": "a",
+     "t": 52.042
+    },
+    {
+     "w": "mirror,",
+     "t": 52.221
+    },
+    {
+     "w": "so",
+     "t": 52.877
+    },
+    {
+     "w": "you",
+     "t": 53.115
+    },
+    {
+     "w": "can",
+     "t": 53.413
+    },
+    {
+     "w": "see",
+     "t": 53.711
+    },
+    {
+     "w": "what",
+     "t": 54.009
+    },
+    {
+     "w": "you",
+     "t": 54.367
+    },
+    {
+     "w": "already",
+     "t": 54.665
+    },
+    {
+     "w": "feel.",
+     "t": 55.202
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "kind": "chapter",
+   "ch": 0,
+   "text": "On January 7th, the New Moon rises in Capricorn, your house of friends and hopes.",
+   "start": 56.288,
+   "end": 63.302,
+   "words": [
+    {
+     "w": "On",
+     "t": 56.288
+    },
+    {
+     "w": "January",
+     "t": 56.561
+    },
+    {
+     "w": "7th,",
+     "t": 57.174
+    },
+    {
+     "w": "the",
+     "t": 57.718
+    },
+    {
+     "w": "New",
+     "t": 58.059
+    },
+    {
+     "w": "Moon",
+     "t": 58.399
+    },
+    {
+     "w": "rises",
+     "t": 58.808
+    },
+    {
+     "w": "in",
+     "t": 59.284
+    },
+    {
+     "w": "Capricorn,",
+     "t": 59.557
+    },
+    {
+     "w": "your",
+     "t": 60.51
+    },
+    {
+     "w": "house",
+     "t": 60.919
+    },
+    {
+     "w": "of",
+     "t": 61.395
+    },
+    {
+     "w": "friends",
+     "t": 61.668
+    },
+    {
+     "w": "and",
+     "t": 62.28
+    },
+    {
+     "w": "hopes.",
+     "t": 62.621
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "kind": "chapter",
+   "ch": 0,
+   "text": "Look at who's around you. Who lifts you, and who only drinks your light.",
+   "start": 63.852,
+   "end": 68.633,
+   "words": [
+    {
+     "w": "Look",
+     "t": 63.852
+    },
+    {
+     "w": "at",
+     "t": 64.16
+    },
+    {
+     "w": "who's",
+     "t": 64.366
+    },
+    {
+     "w": "around",
+     "t": 64.726
+    },
+    {
+     "w": "you.",
+     "t": 65.137
+    },
+    {
+     "w": "Who",
+     "t": 65.548
+    },
+    {
+     "w": "lifts",
+     "t": 65.805
+    },
+    {
+     "w": "you,",
+     "t": 66.165
+    },
+    {
+     "w": "and",
+     "t": 66.577
+    },
+    {
+     "w": "who",
+     "t": 66.834
+    },
+    {
+     "w": "only",
+     "t": 67.091
+    },
+    {
+     "w": "drinks",
+     "t": 67.399
+    },
+    {
+     "w": "your",
+     "t": 67.811
+    },
+    {
+     "w": "light.",
+     "t": 68.119
+    }
+   ]
+  },
+  {
+   "id": "s8",
+   "kind": "chapter",
+   "ch": 0,
+   "text": "A new circle, a group, a shared dream can begin here.",
+   "start": 69.183,
+   "end": 73.076,
+   "words": [
+    {
+     "w": "A",
+     "t": 69.183
+    },
+    {
+     "w": "new",
+     "t": 69.348
+    },
+    {
+     "w": "circle,",
+     "t": 69.622
+    },
+    {
+     "w": "a",
+     "t": 70.225
+    },
+    {
+     "w": "group,",
+     "t": 70.39
+    },
+    {
+     "w": "a",
+     "t": 70.938
+    },
+    {
+     "w": "shared",
+     "t": 71.102
+    },
+    {
+     "w": "dream",
+     "t": 71.541
+    },
+    {
+     "w": "can",
+     "t": 71.925
+    },
+    {
+     "w": "begin",
+     "t": 72.199
+    },
+    {
+     "w": "here.",
+     "t": 72.583
+    }
+   ]
+  },
+  {
+   "id": "s9",
+   "kind": "chapter",
+   "ch": 0,
+   "text": "Say your wish out loud, to one person you trust. Wishes grow faster when someone else holds them too.",
+   "start": 73.626,
+   "end": 81.351,
+   "words": [
+    {
+     "w": "Say",
+     "t": 73.626
+    },
+    {
+     "w": "your",
+     "t": 73.931
+    },
+    {
+     "w": "wish",
+     "t": 74.295
+    },
+    {
+     "w": "out",
+     "t": 74.66
+    },
+    {
+     "w": "loud,",
+     "t": 74.964
+    },
+    {
+     "w": "to",
+     "t": 75.512
+    },
+    {
+     "w": "one",
+     "t": 75.755
+    },
+    {
+     "w": "person",
+     "t": 76.059
+    },
+    {
+     "w": "you",
+     "t": 76.546
+    },
+    {
+     "w": "trust.",
+     "t": 76.85
+    },
+    {
+     "w": "Wishes",
+     "t": 77.458
+    },
+    {
+     "w": "grow",
+     "t": 77.945
+    },
+    {
+     "w": "faster",
+     "t": 78.31
+    },
+    {
+     "w": "when",
+     "t": 78.796
+    },
+    {
+     "w": "someone",
+     "t": 79.161
+    },
+    {
+     "w": "else",
+     "t": 79.708
+    },
+    {
+     "w": "holds",
+     "t": 80.073
+    },
+    {
+     "w": "them",
+     "t": 80.499
+    },
+    {
+     "w": "too.",
+     "t": 80.864
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "kind": "chapter",
+   "ch": 0,
+   "text": "And notice who stays quiet when you share good news. That silence is information. You don't have to fight it. You just have to stop pouring into it.",
+   "start": 81.901,
+   "end": 92.659,
+   "words": [
+    {
+     "w": "And",
+     "t": 81.901
+    },
+    {
+     "w": "notice",
+     "t": 82.191
+    },
+    {
+     "w": "who",
+     "t": 82.657
+    },
+    {
+     "w": "stays",
+     "t": 82.947
+    },
+    {
+     "w": "quiet",
+     "t": 83.354
+    },
+    {
+     "w": "when",
+     "t": 83.762
+    },
+    {
+     "w": "you",
+     "t": 84.11
+    },
+    {
+     "w": "share",
+     "t": 84.401
+    },
+    {
+     "w": "good",
+     "t": 84.808
+    },
+    {
+     "w": "news.",
+     "t": 85.157
+    },
+    {
+     "w": "That",
+     "t": 85.681
+    },
+    {
+     "w": "silence",
+     "t": 86.03
+    },
+    {
+     "w": "is",
+     "t": 86.553
+    },
+    {
+     "w": "information.",
+     "t": 86.786
+    },
+    {
+     "w": "You",
+     "t": 87.716
+    },
+    {
+     "w": "don't",
+     "t": 88.007
+    },
+    {
+     "w": "have",
+     "t": 88.414
+    },
+    {
+     "w": "to",
+     "t": 88.763
+    },
+    {
+     "w": "fight",
+     "t": 88.995
+    },
+    {
+     "w": "it.",
+     "t": 89.403
+    },
+    {
+     "w": "You",
+     "t": 89.81
+    },
+    {
+     "w": "just",
+     "t": 90.1
+    },
+    {
+     "w": "have",
+     "t": 90.449
+    },
+    {
+     "w": "to",
+     "t": 90.798
+    },
+    {
+     "w": "stop",
+     "t": 91.031
+    },
+    {
+     "w": "pouring",
+     "t": 91.38
+    },
+    {
+     "w": "into",
+     "t": 91.903
+    },
+    {
+     "w": "it.",
+     "t": 92.252
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "kind": "chapter",
+   "ch": 0,
+   "text": "For a Pisces, friendship is never small. You feel your friends' storms like they're your own. This month asks you to feel your own weather first.",
+   "start": 93.209,
+   "end": 104.391,
+   "words": [
+    {
+     "w": "For",
+     "t": 93.209
+    },
+    {
+     "w": "a",
+     "t": 93.52
+    },
+    {
+     "w": "Pisces,",
+     "t": 93.706
+    },
+    {
+     "w": "friendship",
+     "t": 94.389
+    },
+    {
+     "w": "is",
+     "t": 95.135
+    },
+    {
+     "w": "never",
+     "t": 95.383
+    },
+    {
+     "w": "small.",
+     "t": 95.818
+    },
+    {
+     "w": "You",
+     "t": 96.439
+    },
+    {
+     "w": "feel",
+     "t": 96.75
+    },
+    {
+     "w": "your",
+     "t": 97.123
+    },
+    {
+     "w": "friends'",
+     "t": 97.495
+    },
+    {
+     "w": "storms",
+     "t": 98.117
+    },
+    {
+     "w": "like",
+     "t": 98.614
+    },
+    {
+     "w": "they're",
+     "t": 98.986
+    },
+    {
+     "w": "your",
+     "t": 99.545
+    },
+    {
+     "w": "own.",
+     "t": 99.918
+    },
+    {
+     "w": "This",
+     "t": 100.415
+    },
+    {
+     "w": "month",
+     "t": 100.788
+    },
+    {
+     "w": "asks",
+     "t": 101.223
+    },
+    {
+     "w": "you",
+     "t": 101.595
+    },
+    {
+     "w": "to",
+     "t": 101.906
+    },
+    {
+     "w": "feel",
+     "t": 102.154
+    },
+    {
+     "w": "your",
+     "t": 102.527
+    },
+    {
+     "w": "own",
+     "t": 102.9
+    },
+    {
+     "w": "weather",
+     "t": 103.21
+    },
+    {
+     "w": "first.",
+     "t": 103.769
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "kind": "chapter",
+   "ch": 0,
+   "text": "Your card is the Three of Cups. The people who celebrate you are the medicine. Let them.",
+   "start": 104.941,
+   "end": 111.827,
+   "words": [
+    {
+     "w": "Your",
+     "t": 104.941
+    },
+    {
+     "w": "card",
+     "t": 105.31
+    },
+    {
+     "w": "is",
+     "t": 105.678
+    },
+    {
+     "w": "the",
+     "t": 105.924
+    },
+    {
+     "w": "Three",
+     "t": 106.232
+    },
+    {
+     "w": "of",
+     "t": 106.662
+    },
+    {
+     "w": "Cups.",
+     "t": 106.908
+    },
+    {
+     "w": "The",
+     "t": 107.462
+    },
+    {
+     "w": "people",
+     "t": 107.769
+    },
+    {
+     "w": "who",
+     "t": 108.261
+    },
+    {
+     "w": "celebrate",
+     "t": 108.568
+    },
+    {
+     "w": "you",
+     "t": 109.245
+    },
+    {
+     "w": "are",
+     "t": 109.552
+    },
+    {
+     "w": "the",
+     "t": 109.86
+    },
+    {
+     "w": "medicine.",
+     "t": 110.167
+    },
+    {
+     "w": "Let",
+     "t": 110.966
+    },
+    {
+     "w": "them.",
+     "t": 111.274
+    }
+   ]
+  },
+  {
+   "id": "s13",
+   "kind": "chapter",
+   "ch": 1,
+   "text": "On January 8th, Venus moves into Sagittarius, the highest point of your chart.",
+   "start": 112.377,
+   "end": 119.033,
+   "words": [
+    {
+     "w": "On",
+     "t": 112.377
+    },
+    {
+     "w": "January",
+     "t": 112.649
+    },
+    {
+     "w": "8th,",
+     "t": 113.26
+    },
+    {
+     "w": "Venus",
+     "t": 113.803
+    },
+    {
+     "w": "moves",
+     "t": 114.279
+    },
+    {
+     "w": "into",
+     "t": 114.754
+    },
+    {
+     "w": "Sagittarius,",
+     "t": 115.162
+    },
+    {
+     "w": "the",
+     "t": 116.249
+    },
+    {
+     "w": "highest",
+     "t": 116.588
+    },
+    {
+     "w": "point",
+     "t": 117.199
+    },
+    {
+     "w": "of",
+     "t": 117.675
+    },
+    {
+     "w": "your",
+     "t": 117.947
+    },
+    {
+     "w": "chart.",
+     "t": 118.354
+    }
+   ]
+  },
+  {
+   "id": "s14",
+   "kind": "chapter",
+   "ch": 1,
+   "text": "For the rest of the month, people notice your gift. Your kindness, your art, your way of seeing.",
+   "start": 119.583,
+   "end": 126.339,
+   "words": [
+    {
+     "w": "For",
+     "t": 119.583
+    },
+    {
+     "w": "the",
+     "t": 119.854
+    },
+    {
+     "w": "rest",
+     "t": 120.124
+    },
+    {
+     "w": "of",
+     "t": 120.448
+    },
+    {
+     "w": "the",
+     "t": 120.664
+    },
+    {
+     "w": "month,",
+     "t": 120.934
+    },
+    {
+     "w": "people",
+     "t": 121.475
+    },
+    {
+     "w": "notice",
+     "t": 121.907
+    },
+    {
+     "w": "your",
+     "t": 122.34
+    },
+    {
+     "w": "gift.",
+     "t": 122.664
+    },
+    {
+     "w": "Your",
+     "t": 123.15
+    },
+    {
+     "w": "kindness,",
+     "t": 123.475
+    },
+    {
+     "w": "your",
+     "t": 124.177
+    },
+    {
+     "w": "art,",
+     "t": 124.502
+    },
+    {
+     "w": "your",
+     "t": 124.934
+    },
+    {
+     "w": "way",
+     "t": 125.258
+    },
+    {
+     "w": "of",
+     "t": 125.528
+    },
+    {
+     "w": "seeing.",
+     "t": 125.745
+    }
+   ]
+  },
+  {
+   "id": "s15",
+   "kind": "chapter",
+   "ch": 1,
+   "text": "You've spent so long being the quiet one in the room. The one who notices everyone, and hopes no one notices back.",
+   "start": 126.889,
+   "end": 135.196,
+   "words": [
+    {
+     "w": "You've",
+     "t": 126.889
+    },
+    {
+     "w": "spent",
+     "t": 127.354
+    },
+    {
+     "w": "so",
+     "t": 127.76
+    },
+    {
+     "w": "long",
+     "t": 127.993
+    },
+    {
+     "w": "being",
+     "t": 128.341
+    },
+    {
+     "w": "the",
+     "t": 128.748
+    },
+    {
+     "w": "quiet",
+     "t": 129.038
+    },
+    {
+     "w": "one",
+     "t": 129.445
+    },
+    {
+     "w": "in",
+     "t": 129.735
+    },
+    {
+     "w": "the",
+     "t": 129.968
+    },
+    {
+     "w": "room.",
+     "t": 130.258
+    },
+    {
+     "w": "The",
+     "t": 130.781
+    },
+    {
+     "w": "one",
+     "t": 131.071
+    },
+    {
+     "w": "who",
+     "t": 131.362
+    },
+    {
+     "w": "notices",
+     "t": 131.652
+    },
+    {
+     "w": "everyone,",
+     "t": 132.175
+    },
+    {
+     "w": "and",
+     "t": 132.93
+    },
+    {
+     "w": "hopes",
+     "t": 133.221
+    },
+    {
+     "w": "no",
+     "t": 133.627
+    },
+    {
+     "w": "one",
+     "t": 133.86
+    },
+    {
+     "w": "notices",
+     "t": 134.15
+    },
+    {
+     "w": "back.",
+     "t": 134.673
+    }
+   ]
+  },
+  {
+   "id": "s16",
+   "kind": "chapter",
+   "ch": 1,
+   "text": "You don't have to perform it. You just have to stop hiding it.",
+   "start": 135.746,
+   "end": 139.657,
+   "words": [
+    {
+     "w": "You",
+     "t": 135.746
+    },
+    {
+     "w": "don't",
+     "t": 135.99
+    },
+    {
+     "w": "have",
+     "t": 136.332
+    },
+    {
+     "w": "to",
+     "t": 136.626
+    },
+    {
+     "w": "perform",
+     "t": 136.821
+    },
+    {
+     "w": "it.",
+     "t": 137.261
+    },
+    {
+     "w": "You",
+     "t": 137.604
+    },
+    {
+     "w": "just",
+     "t": 137.848
+    },
+    {
+     "w": "have",
+     "t": 138.141
+    },
+    {
+     "w": "to",
+     "t": 138.435
+    },
+    {
+     "w": "stop",
+     "t": 138.63
+    },
+    {
+     "w": "hiding",
+     "t": 138.924
+    },
+    {
+     "w": "it.",
+     "t": 139.315
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "kind": "chapter",
+   "ch": 1,
+   "text": "Someone may offer you a chance, a role, a little stage. Your first instinct will be to say, oh, I'm not ready.",
+   "start": 140.207,
+   "end": 149.179,
+   "words": [
+    {
+     "w": "Someone",
+     "t": 140.207
+    },
+    {
+     "w": "may",
+     "t": 140.764
+    },
+    {
+     "w": "offer",
+     "t": 141.073
+    },
+    {
+     "w": "you",
+     "t": 141.506
+    },
+    {
+     "w": "a",
+     "t": 141.816
+    },
+    {
+     "w": "chance,",
+     "t": 142.001
+    },
+    {
+     "w": "a",
+     "t": 142.682
+    },
+    {
+     "w": "role,",
+     "t": 142.868
+    },
+    {
+     "w": "a",
+     "t": 143.425
+    },
+    {
+     "w": "little",
+     "t": 143.61
+    },
+    {
+     "w": "stage.",
+     "t": 144.105
+    },
+    {
+     "w": "Your",
+     "t": 144.724
+    },
+    {
+     "w": "first",
+     "t": 145.095
+    },
+    {
+     "w": "instinct",
+     "t": 145.528
+    },
+    {
+     "w": "will",
+     "t": 146.147
+    },
+    {
+     "w": "be",
+     "t": 146.518
+    },
+    {
+     "w": "to",
+     "t": 146.766
+    },
+    {
+     "w": "say,",
+     "t": 147.014
+    },
+    {
+     "w": "oh,",
+     "t": 147.509
+    },
+    {
+     "w": "I'm",
+     "t": 147.942
+    },
+    {
+     "w": "not",
+     "t": 148.251
+    },
+    {
+     "w": "ready.",
+     "t": 148.56
+    }
+   ]
+  },
+  {
+   "id": "s18",
+   "kind": "chapter",
+   "ch": 1,
+   "text": "Say yes before your fear finishes the sentence. Ready is something you become on the way.",
+   "start": 149.729,
+   "end": 156.341,
+   "words": [
+    {
+     "w": "Say",
+     "t": 149.729
+    },
+    {
+     "w": "yes",
+     "t": 150.03
+    },
+    {
+     "w": "before",
+     "t": 150.33
+    },
+    {
+     "w": "your",
+     "t": 150.811
+    },
+    {
+     "w": "fear",
+     "t": 151.172
+    },
+    {
+     "w": "finishes",
+     "t": 151.532
+    },
+    {
+     "w": "the",
+     "t": 152.133
+    },
+    {
+     "w": "sentence.",
+     "t": 152.434
+    },
+    {
+     "w": "Ready",
+     "t": 153.215
+    },
+    {
+     "w": "is",
+     "t": 153.636
+    },
+    {
+     "w": "something",
+     "t": 153.876
+    },
+    {
+     "w": "you",
+     "t": 154.538
+    },
+    {
+     "w": "become",
+     "t": 154.838
+    },
+    {
+     "w": "on",
+     "t": 155.319
+    },
+    {
+     "w": "the",
+     "t": 155.559
+    },
+    {
+     "w": "way.",
+     "t": 155.86
+    }
+   ]
+  },
+  {
+   "id": "s19",
+   "kind": "chapter",
+   "ch": 1,
+   "text": "Your card is the Page of Cups. A soft idea that wants to be shown. Post the thing. Send the drawing. Say the sentence.",
+   "start": 156.891,
+   "end": 166.874,
+   "words": [
+    {
+     "w": "Your",
+     "t": 156.891
+    },
+    {
+     "w": "card",
+     "t": 157.282
+    },
+    {
+     "w": "is",
+     "t": 157.674
+    },
+    {
+     "w": "the",
+     "t": 157.935
+    },
+    {
+     "w": "Page",
+     "t": 158.261
+    },
+    {
+     "w": "of",
+     "t": 158.653
+    },
+    {
+     "w": "Cups.",
+     "t": 158.914
+    },
+    {
+     "w": "A",
+     "t": 159.501
+    },
+    {
+     "w": "soft",
+     "t": 159.697
+    },
+    {
+     "w": "idea",
+     "t": 160.088
+    },
+    {
+     "w": "that",
+     "t": 160.48
+    },
+    {
+     "w": "wants",
+     "t": 160.871
+    },
+    {
+     "w": "to",
+     "t": 161.328
+    },
+    {
+     "w": "be",
+     "t": 161.589
+    },
+    {
+     "w": "shown.",
+     "t": 161.85
+    },
+    {
+     "w": "Post",
+     "t": 162.503
+    },
+    {
+     "w": "the",
+     "t": 162.894
+    },
+    {
+     "w": "thing.",
+     "t": 163.22
+    },
+    {
+     "w": "Send",
+     "t": 163.873
+    },
+    {
+     "w": "the",
+     "t": 164.264
+    },
+    {
+     "w": "drawing.",
+     "t": 164.591
+    },
+    {
+     "w": "Say",
+     "t": 165.374
+    },
+    {
+     "w": "the",
+     "t": 165.7
+    },
+    {
+     "w": "sentence.",
+     "t": 166.026
+    }
+   ]
+  },
+  {
+   "id": "s20",
+   "kind": "chapter",
+   "ch": 2,
+   "text": "And now, the date that matters most for your heart.",
+   "start": 167.424,
+   "end": 170.754,
+   "words": [
+    {
+     "w": "And",
+     "t": 167.424
+    },
+    {
+     "w": "now,",
+     "t": 167.677
+    },
+    {
+     "w": "the",
+     "t": 168.08
+    },
+    {
+     "w": "date",
+     "t": 168.333
+    },
+    {
+     "w": "that",
+     "t": 168.635
+    },
+    {
+     "w": "matters",
+     "t": 168.938
+    },
+    {
+     "w": "most",
+     "t": 169.392
+    },
+    {
+     "w": "for",
+     "t": 169.695
+    },
+    {
+     "w": "your",
+     "t": 169.947
+    },
+    {
+     "w": "heart.",
+     "t": 170.25
+    }
+   ]
+  },
+  {
+   "id": "s21",
+   "kind": "chapter",
+   "ch": 2,
+   "text": "On January 12th, Mars, the planet of desire and conflict, turns backwards in Virgo, your opposite sign. Your house of love and commitment.",
+   "start": 171.304,
+   "end": 183.606,
+   "words": [
+    {
+     "w": "On",
+     "t": 171.304
+    },
+    {
+     "w": "January",
+     "t": 171.587
+    },
+    {
+     "w": "12th,",
+     "t": 172.223
+    },
+    {
+     "w": "Mars,",
+     "t": 172.86
+    },
+    {
+     "w": "the",
+     "t": 173.496
+    },
+    {
+     "w": "planet",
+     "t": 173.849
+    },
+    {
+     "w": "of",
+     "t": 174.415
+    },
+    {
+     "w": "desire",
+     "t": 174.698
+    },
+    {
+     "w": "and",
+     "t": 175.263
+    },
+    {
+     "w": "conflict,",
+     "t": 175.617
+    },
+    {
+     "w": "turns",
+     "t": 176.536
+    },
+    {
+     "w": "backwards",
+     "t": 177.031
+    },
+    {
+     "w": "in",
+     "t": 177.808
+    },
+    {
+     "w": "Virgo,",
+     "t": 178.091
+    },
+    {
+     "w": "your",
+     "t": 178.798
+    },
+    {
+     "w": "opposite",
+     "t": 179.222
+    },
+    {
+     "w": "sign.",
+     "t": 179.929
+    },
+    {
+     "w": "Your",
+     "t": 180.566
+    },
+    {
+     "w": "house",
+     "t": 180.99
+    },
+    {
+     "w": "of",
+     "t": 181.485
+    },
+    {
+     "w": "love",
+     "t": 181.768
+    },
+    {
+     "w": "and",
+     "t": 182.192
+    },
+    {
+     "w": "commitment.",
+     "t": 182.545
+    }
+   ]
+  },
+  {
+   "id": "s22",
+   "kind": "chapter",
+   "ch": 2,
+   "text": "Until April 3rd, relationships move in reverse. Old conversations return. An unfinished we asks to be finished, one way or another.",
+   "start": 184.156,
+   "end": 195.959,
+   "words": [
+    {
+     "w": "Until",
+     "t": 184.156
+    },
+    {
+     "w": "April",
+     "t": 184.663
+    },
+    {
+     "w": "3rd,",
+     "t": 185.169
+    },
+    {
+     "w": "relationships",
+     "t": 185.749
+    },
+    {
+     "w": "move",
+     "t": 186.835
+    },
+    {
+     "w": "in",
+     "t": 187.269
+    },
+    {
+     "w": "reverse.",
+     "t": 187.559
+    },
+    {
+     "w": "Old",
+     "t": 188.428
+    },
+    {
+     "w": "conversations",
+     "t": 188.79
+    },
+    {
+     "w": "return.",
+     "t": 189.876
+    },
+    {
+     "w": "An",
+     "t": 190.673
+    },
+    {
+     "w": "unfinished",
+     "t": 190.963
+    },
+    {
+     "w": "we",
+     "t": 191.832
+    },
+    {
+     "w": "asks",
+     "t": 192.121
+    },
+    {
+     "w": "to",
+     "t": 192.556
+    },
+    {
+     "w": "be",
+     "t": 192.845
+    },
+    {
+     "w": "finished,",
+     "t": 193.135
+    },
+    {
+     "w": "one",
+     "t": 194.076
+    },
+    {
+     "w": "way",
+     "t": 194.439
+    },
+    {
+     "w": "or",
+     "t": 194.801
+    },
+    {
+     "w": "another.",
+     "t": 195.09
+    }
+   ]
+  },
+  {
+   "id": "s23",
+   "kind": "chapter",
+   "ch": 2,
+   "text": "Someone from your past may come back into view. A message. A memory. A song in a shop that stops you in the middle of the aisle.",
+   "start": 196.509,
+   "end": 206.677,
+   "words": [
+    {
+     "w": "Someone",
+     "t": 196.509
+    },
+    {
+     "w": "from",
+     "t": 197.067
+    },
+    {
+     "w": "your",
+     "t": 197.439
+    },
+    {
+     "w": "past",
+     "t": 197.811
+    },
+    {
+     "w": "may",
+     "t": 198.183
+    },
+    {
+     "w": "come",
+     "t": 198.493
+    },
+    {
+     "w": "back",
+     "t": 198.865
+    },
+    {
+     "w": "into",
+     "t": 199.237
+    },
+    {
+     "w": "view.",
+     "t": 199.609
+    },
+    {
+     "w": "A",
+     "t": 200.167
+    },
+    {
+     "w": "message.",
+     "t": 200.353
+    },
+    {
+     "w": "A",
+     "t": 201.097
+    },
+    {
+     "w": "memory.",
+     "t": 201.283
+    },
+    {
+     "w": "A",
+     "t": 201.965
+    },
+    {
+     "w": "song",
+     "t": 202.151
+    },
+    {
+     "w": "in",
+     "t": 202.523
+    },
+    {
+     "w": "a",
+     "t": 202.771
+    },
+    {
+     "w": "shop",
+     "t": 202.957
+    },
+    {
+     "w": "that",
+     "t": 203.329
+    },
+    {
+     "w": "stops",
+     "t": 203.701
+    },
+    {
+     "w": "you",
+     "t": 204.135
+    },
+    {
+     "w": "in",
+     "t": 204.445
+    },
+    {
+     "w": "the",
+     "t": 204.693
+    },
+    {
+     "w": "middle",
+     "t": 205.003
+    },
+    {
+     "w": "of",
+     "t": 205.499
+    },
+    {
+     "w": "the",
+     "t": 205.747
+    },
+    {
+     "w": "aisle.",
+     "t": 206.057
+    }
+   ]
+  },
+  {
+   "id": "s24",
+   "kind": "chapter",
+   "ch": 2,
+   "text": "But here's what nobody tells you, Pisces.",
+   "start": 207.227,
+   "end": 209.835,
+   "words": [
+    {
+     "w": "But",
+     "t": 207.227
+    },
+    {
+     "w": "here's",
+     "t": 207.473
+    },
+    {
+     "w": "what",
+     "t": 207.866
+    },
+    {
+     "w": "nobody",
+     "t": 208.162
+    },
+    {
+     "w": "tells",
+     "t": 208.556
+    },
+    {
+     "w": "you,",
+     "t": 208.9
+    },
+    {
+     "w": "Pisces.",
+     "t": 209.294
+    }
+   ]
+  },
+  {
+   "id": "s25",
+   "kind": "chapter",
+   "ch": 2,
+   "text": "Mars backwards isn't asking you to go back. It's asking you to go back to yourself. To the moment you gave too much, and take that part of you home.",
+   "start": 210.385,
+   "end": 221.513,
+   "words": [
+    {
+     "w": "Mars",
+     "t": 210.385
+    },
+    {
+     "w": "backwards",
+     "t": 210.742
+    },
+    {
+     "w": "isn't",
+     "t": 211.397
+    },
+    {
+     "w": "asking",
+     "t": 211.813
+    },
+    {
+     "w": "you",
+     "t": 212.289
+    },
+    {
+     "w": "to",
+     "t": 212.587
+    },
+    {
+     "w": "go",
+     "t": 212.825
+    },
+    {
+     "w": "back.",
+     "t": 213.063
+    },
+    {
+     "w": "It's",
+     "t": 213.599
+    },
+    {
+     "w": "asking",
+     "t": 213.956
+    },
+    {
+     "w": "you",
+     "t": 214.432
+    },
+    {
+     "w": "to",
+     "t": 214.729
+    },
+    {
+     "w": "go",
+     "t": 214.967
+    },
+    {
+     "w": "back",
+     "t": 215.205
+    },
+    {
+     "w": "to",
+     "t": 215.562
+    },
+    {
+     "w": "yourself.",
+     "t": 215.8
+    },
+    {
+     "w": "To",
+     "t": 216.574
+    },
+    {
+     "w": "the",
+     "t": 216.812
+    },
+    {
+     "w": "moment",
+     "t": 217.109
+    },
+    {
+     "w": "you",
+     "t": 217.586
+    },
+    {
+     "w": "gave",
+     "t": 217.883
+    },
+    {
+     "w": "too",
+     "t": 218.24
+    },
+    {
+     "w": "much,",
+     "t": 218.538
+    },
+    {
+     "w": "and",
+     "t": 219.073
+    },
+    {
+     "w": "take",
+     "t": 219.371
+    },
+    {
+     "w": "that",
+     "t": 219.728
+    },
+    {
+     "w": "part",
+     "t": 220.085
+    },
+    {
+     "w": "of",
+     "t": 220.442
+    },
+    {
+     "w": "you",
+     "t": 220.68
+    },
+    {
+     "w": "home.",
+     "t": 220.977
+    }
+   ]
+  },
+  {
+   "id": "s26",
+   "kind": "chapter",
+   "ch": 2,
+   "text": "If they return, you can listen without leaving yourself behind.",
+   "start": 222.063,
+   "end": 226.333,
+   "words": [
+    {
+     "w": "If",
+     "t": 222.063
+    },
+    {
+     "w": "they",
+     "t": 222.282
+    },
+    {
+     "w": "return,",
+     "t": 222.61
+    },
+    {
+     "w": "you",
+     "t": 223.213
+    },
+    {
+     "w": "can",
+     "t": 223.486
+    },
+    {
+     "w": "listen",
+     "t": 223.76
+    },
+    {
+     "w": "without",
+     "t": 224.198
+    },
+    {
+     "w": "leaving",
+     "t": 224.691
+    },
+    {
+     "w": "yourself",
+     "t": 225.183
+    },
+    {
+     "w": "behind.",
+     "t": 225.731
+    }
+   ]
+  },
+  {
+   "id": "s27",
+   "kind": "chapter",
+   "ch": 2,
+   "text": "Ask yourself three questions before you answer any message from the past.",
+   "start": 226.883,
+   "end": 232.01,
+   "words": [
+    {
+     "w": "Ask",
+     "t": 226.883
+    },
+    {
+     "w": "yourself",
+     "t": 227.174
+    },
+    {
+     "w": "three",
+     "t": 227.757
+    },
+    {
+     "w": "questions",
+     "t": 228.165
+    },
+    {
+     "w": "before",
+     "t": 228.805
+    },
+    {
+     "w": "you",
+     "t": 229.272
+    },
+    {
+     "w": "answer",
+     "t": 229.563
+    },
+    {
+     "w": "any",
+     "t": 230.029
+    },
+    {
+     "w": "message",
+     "t": 230.32
+    },
+    {
+     "w": "from",
+     "t": 230.844
+    },
+    {
+     "w": "the",
+     "t": 231.194
+    },
+    {
+     "w": "past.",
+     "t": 231.485
+    }
+   ]
+  },
+  {
+   "id": "s28",
+   "kind": "chapter",
+   "ch": 2,
+   "text": "Do I miss them, or do I miss who I was back then? Would I choose this today, if I met them for the first time? And what did I promise myself when it ended?",
+   "start": 232.56,
+   "end": 244.354,
+   "words": [
+    {
+     "w": "Do",
+     "t": 232.56
+    },
+    {
+     "w": "I",
+     "t": 232.794
+    },
+    {
+     "w": "miss",
+     "t": 232.97
+    },
+    {
+     "w": "them,",
+     "t": 233.322
+    },
+    {
+     "w": "or",
+     "t": 233.85
+    },
+    {
+     "w": "do",
+     "t": 234.085
+    },
+    {
+     "w": "I",
+     "t": 234.32
+    },
+    {
+     "w": "miss",
+     "t": 234.496
+    },
+    {
+     "w": "who",
+     "t": 234.848
+    },
+    {
+     "w": "I",
+     "t": 235.141
+    },
+    {
+     "w": "was",
+     "t": 235.317
+    },
+    {
+     "w": "back",
+     "t": 235.611
+    },
+    {
+     "w": "then?",
+     "t": 235.963
+    },
+    {
+     "w": "Would",
+     "t": 236.491
+    },
+    {
+     "w": "I",
+     "t": 236.902
+    },
+    {
+     "w": "choose",
+     "t": 237.078
+    },
+    {
+     "w": "this",
+     "t": 237.547
+    },
+    {
+     "w": "today,",
+     "t": 237.899
+    },
+    {
+     "w": "if",
+     "t": 238.486
+    },
+    {
+     "w": "I",
+     "t": 238.721
+    },
+    {
+     "w": "met",
+     "t": 238.897
+    },
+    {
+     "w": "them",
+     "t": 239.19
+    },
+    {
+     "w": "for",
+     "t": 239.542
+    },
+    {
+     "w": "the",
+     "t": 239.836
+    },
+    {
+     "w": "first",
+     "t": 240.129
+    },
+    {
+     "w": "time?",
+     "t": 240.54
+    },
+    {
+     "w": "And",
+     "t": 241.068
+    },
+    {
+     "w": "what",
+     "t": 241.362
+    },
+    {
+     "w": "did",
+     "t": 241.714
+    },
+    {
+     "w": "I",
+     "t": 242.007
+    },
+    {
+     "w": "promise",
+     "t": 242.183
+    },
+    {
+     "w": "myself",
+     "t": 242.711
+    },
+    {
+     "w": "when",
+     "t": 243.181
+    },
+    {
+     "w": "it",
+     "t": 243.533
+    },
+    {
+     "w": "ended?",
+     "t": 243.767
+    }
+   ]
+  },
+  {
+   "id": "s29",
+   "kind": "chapter",
+   "ch": 2,
+   "text": "Whatever you decide, decide it slowly. Mars backwards rewards the slow answer, not the fast one. You have until spring. Nobody gets to rush your heart.",
+   "start": 244.904,
+   "end": 257.829,
+   "words": [
+    {
+     "w": "Whatever",
+     "t": 244.904
+    },
+    {
+     "w": "you",
+     "t": 245.585
+    },
+    {
+     "w": "decide,",
+     "t": 245.925
+    },
+    {
+     "w": "decide",
+     "t": 246.673
+    },
+    {
+     "w": "it",
+     "t": 247.217
+    },
+    {
+     "w": "slowly.",
+     "t": 247.489
+    },
+    {
+     "w": "Mars",
+     "t": 248.238
+    },
+    {
+     "w": "backwards",
+     "t": 248.646
+    },
+    {
+     "w": "rewards",
+     "t": 249.394
+    },
+    {
+     "w": "the",
+     "t": 250.006
+    },
+    {
+     "w": "slow",
+     "t": 250.346
+    },
+    {
+     "w": "answer,",
+     "t": 250.755
+    },
+    {
+     "w": "not",
+     "t": 251.503
+    },
+    {
+     "w": "the",
+     "t": 251.843
+    },
+    {
+     "w": "fast",
+     "t": 252.183
+    },
+    {
+     "w": "one.",
+     "t": 252.591
+    },
+    {
+     "w": "You",
+     "t": 253.135
+    },
+    {
+     "w": "have",
+     "t": 253.476
+    },
+    {
+     "w": "until",
+     "t": 253.884
+    },
+    {
+     "w": "spring.",
+     "t": 254.36
+    },
+    {
+     "w": "Nobody",
+     "t": 255.108
+    },
+    {
+     "w": "gets",
+     "t": 255.652
+    },
+    {
+     "w": "to",
+     "t": 256.061
+    },
+    {
+     "w": "rush",
+     "t": 256.333
+    },
+    {
+     "w": "your",
+     "t": 256.741
+    },
+    {
+     "w": "heart.",
+     "t": 257.149
+    }
+   ]
+  },
+  {
+   "id": "s30",
+   "kind": "chapter",
+   "ch": 2,
+   "text": "Your card is the Six of Cups. The past, held gently. Not moved into.",
+   "start": 258.379,
+   "end": 264.345,
+   "words": [
+    {
+     "w": "Your",
+     "t": 258.379
+    },
+    {
+     "w": "card",
+     "t": 258.773
+    },
+    {
+     "w": "is",
+     "t": 259.166
+    },
+    {
+     "w": "the",
+     "t": 259.428
+    },
+    {
+     "w": "Six",
+     "t": 259.756
+    },
+    {
+     "w": "of",
+     "t": 260.084
+    },
+    {
+     "w": "Cups.",
+     "t": 260.346
+    },
+    {
+     "w": "The",
+     "t": 260.936
+    },
+    {
+     "w": "past,",
+     "t": 261.264
+    },
+    {
+     "w": "held",
+     "t": 261.854
+    },
+    {
+     "w": "gently.",
+     "t": 262.247
+    },
+    {
+     "w": "Not",
+     "t": 262.968
+    },
+    {
+     "w": "moved",
+     "t": 263.296
+    },
+    {
+     "w": "into.",
+     "t": 263.755
+    }
+   ]
+  },
+  {
+   "id": "s31",
+   "kind": "chapter",
+   "ch": 3,
+   "text": "On January 14th, Mercury slips into Aquarius, the most hidden part of your chart. On January 20th, the Sun follows.",
+   "start": 264.895,
+   "end": 275.609,
+   "words": [
+    {
+     "w": "On",
+     "t": 264.895
+    },
+    {
+     "w": "January",
+     "t": 265.189
+    },
+    {
+     "w": "14th,",
+     "t": 265.849
+    },
+    {
+     "w": "Mercury",
+     "t": 266.51
+    },
+    {
+     "w": "slips",
+     "t": 267.17
+    },
+    {
+     "w": "into",
+     "t": 267.684
+    },
+    {
+     "w": "Aquarius,",
+     "t": 268.124
+    },
+    {
+     "w": "the",
+     "t": 269.078
+    },
+    {
+     "w": "most",
+     "t": 269.445
+    },
+    {
+     "w": "hidden",
+     "t": 269.885
+    },
+    {
+     "w": "part",
+     "t": 270.472
+    },
+    {
+     "w": "of",
+     "t": 270.912
+    },
+    {
+     "w": "your",
+     "t": 271.206
+    },
+    {
+     "w": "chart.",
+     "t": 271.646
+    },
+    {
+     "w": "On",
+     "t": 272.38
+    },
+    {
+     "w": "January",
+     "t": 272.673
+    },
+    {
+     "w": "20th,",
+     "t": 273.334
+    },
+    {
+     "w": "the",
+     "t": 273.994
+    },
+    {
+     "w": "Sun",
+     "t": 274.361
+    },
+    {
+     "w": "follows.",
+     "t": 274.728
+    }
+   ]
+  },
+  {
+   "id": "s32",
+   "kind": "chapter",
+   "ch": 3,
+   "text": "This is the month before your birthday season. Your dreams get louder. Your sleep has messages.",
+   "start": 276.159,
+   "end": 283.706,
+   "words": [
+    {
+     "w": "This",
+     "t": 276.159
+    },
+    {
+     "w": "is",
+     "t": 276.542
+    },
+    {
+     "w": "the",
+     "t": 276.798
+    },
+    {
+     "w": "month",
+     "t": 277.118
+    },
+    {
+     "w": "before",
+     "t": 277.566
+    },
+    {
+     "w": "your",
+     "t": 278.077
+    },
+    {
+     "w": "birthday",
+     "t": 278.461
+    },
+    {
+     "w": "season.",
+     "t": 279.101
+    },
+    {
+     "w": "Your",
+     "t": 279.804
+    },
+    {
+     "w": "dreams",
+     "t": 280.188
+    },
+    {
+     "w": "get",
+     "t": 280.7
+    },
+    {
+     "w": "louder.",
+     "t": 281.02
+    },
+    {
+     "w": "Your",
+     "t": 281.723
+    },
+    {
+     "w": "sleep",
+     "t": 282.107
+    },
+    {
+     "w": "has",
+     "t": 282.555
+    },
+    {
+     "w": "messages.",
+     "t": 282.875
+    }
+   ]
+  },
+  {
+   "id": "s33",
+   "kind": "chapter",
+   "ch": 3,
+   "text": "You need more alone time than usual. And that's not something to fix.",
+   "start": 284.256,
+   "end": 289.518,
+   "words": [
+    {
+     "w": "You",
+     "t": 284.256
+    },
+    {
+     "w": "need",
+     "t": 284.559
+    },
+    {
+     "w": "more",
+     "t": 284.922
+    },
+    {
+     "w": "alone",
+     "t": 285.284
+    },
+    {
+     "w": "time",
+     "t": 285.708
+    },
+    {
+     "w": "than",
+     "t": 286.071
+    },
+    {
+     "w": "usual.",
+     "t": 286.434
+    },
+    {
+     "w": "And",
+     "t": 287.038
+    },
+    {
+     "w": "that's",
+     "t": 287.341
+    },
+    {
+     "w": "not",
+     "t": 287.825
+    },
+    {
+     "w": "something",
+     "t": 288.127
+    },
+    {
+     "w": "to",
+     "t": 288.792
+    },
+    {
+     "w": "fix.",
+     "t": 289.034
+    }
+   ]
+  },
+  {
+   "id": "s34",
+   "kind": "chapter",
+   "ch": 3,
+   "text": "Write down the dreams. Light a candle and sit with nothing for ten minutes. You'll be surprised what comes up when the world goes quiet.",
+   "start": 290.068,
+   "end": 300.43,
+   "words": [
+    {
+     "w": "Write",
+     "t": 290.068
+    },
+    {
+     "w": "down",
+     "t": 290.5
+    },
+    {
+     "w": "the",
+     "t": 290.87
+    },
+    {
+     "w": "dreams.",
+     "t": 291.178
+    },
+    {
+     "w": "Light",
+     "t": 291.857
+    },
+    {
+     "w": "a",
+     "t": 292.289
+    },
+    {
+     "w": "candle",
+     "t": 292.474
+    },
+    {
+     "w": "and",
+     "t": 292.967
+    },
+    {
+     "w": "sit",
+     "t": 293.275
+    },
+    {
+     "w": "with",
+     "t": 293.584
+    },
+    {
+     "w": "nothing",
+     "t": 293.954
+    },
+    {
+     "w": "for",
+     "t": 294.509
+    },
+    {
+     "w": "ten",
+     "t": 294.817
+    },
+    {
+     "w": "minutes.",
+     "t": 295.126
+    },
+    {
+     "w": "You'll",
+     "t": 295.866
+    },
+    {
+     "w": "be",
+     "t": 296.359
+    },
+    {
+     "w": "surprised",
+     "t": 296.606
+    },
+    {
+     "w": "what",
+     "t": 297.285
+    },
+    {
+     "w": "comes",
+     "t": 297.655
+    },
+    {
+     "w": "up",
+     "t": 298.086
+    },
+    {
+     "w": "when",
+     "t": 298.333
+    },
+    {
+     "w": "the",
+     "t": 298.703
+    },
+    {
+     "w": "world",
+     "t": 299.012
+    },
+    {
+     "w": "goes",
+     "t": 299.443
+    },
+    {
+     "w": "quiet.",
+     "t": 299.813
+    }
+   ]
+  },
+  {
+   "id": "s35",
+   "kind": "chapter",
+   "ch": 3,
+   "text": "Pay attention to the symbols. Water, doors, old houses, people you haven't seen in years. Your 12th house speaks in pictures, not words.",
+   "start": 300.98,
+   "end": 312.45,
+   "words": [
+    {
+     "w": "Pay",
+     "t": 300.98
+    },
+    {
+     "w": "attention",
+     "t": 301.31
+    },
+    {
+     "w": "to",
+     "t": 302.035
+    },
+    {
+     "w": "the",
+     "t": 302.299
+    },
+    {
+     "w": "symbols.",
+     "t": 302.628
+    },
+    {
+     "w": "Water,",
+     "t": 303.419
+    },
+    {
+     "w": "doors,",
+     "t": 304.078
+    },
+    {
+     "w": "old",
+     "t": 304.737
+    },
+    {
+     "w": "houses,",
+     "t": 305.067
+    },
+    {
+     "w": "people",
+     "t": 305.792
+    },
+    {
+     "w": "you",
+     "t": 306.319
+    },
+    {
+     "w": "haven't",
+     "t": 306.649
+    },
+    {
+     "w": "seen",
+     "t": 307.242
+    },
+    {
+     "w": "in",
+     "t": 307.638
+    },
+    {
+     "w": "years.",
+     "t": 307.901
+    },
+    {
+     "w": "Your",
+     "t": 308.561
+    },
+    {
+     "w": "12th",
+     "t": 308.956
+    },
+    {
+     "w": "house",
+     "t": 309.352
+    },
+    {
+     "w": "speaks",
+     "t": 309.813
+    },
+    {
+     "w": "in",
+     "t": 310.34
+    },
+    {
+     "w": "pictures,",
+     "t": 310.604
+    },
+    {
+     "w": "not",
+     "t": 311.461
+    },
+    {
+     "w": "words.",
+     "t": 311.79
+    }
+   ]
+  },
+  {
+   "id": "s36",
+   "kind": "chapter",
+   "ch": 3,
+   "text": "And if you feel tired for no reason this month, it isn't laziness. It's your soul packing up one chapter, so it can unpack the next.",
+   "start": 313.0,
+   "end": 322.957,
+   "words": [
+    {
+     "w": "And",
+     "t": 313.0
+    },
+    {
+     "w": "if",
+     "t": 313.298
+    },
+    {
+     "w": "you",
+     "t": 313.536
+    },
+    {
+     "w": "feel",
+     "t": 313.834
+    },
+    {
+     "w": "tired",
+     "t": 314.192
+    },
+    {
+     "w": "for",
+     "t": 314.61
+    },
+    {
+     "w": "no",
+     "t": 314.908
+    },
+    {
+     "w": "reason",
+     "t": 315.146
+    },
+    {
+     "w": "this",
+     "t": 315.623
+    },
+    {
+     "w": "month,",
+     "t": 315.981
+    },
+    {
+     "w": "it",
+     "t": 316.577
+    },
+    {
+     "w": "isn't",
+     "t": 316.816
+    },
+    {
+     "w": "laziness.",
+     "t": 317.233
+    },
+    {
+     "w": "It's",
+     "t": 318.008
+    },
+    {
+     "w": "your",
+     "t": 318.366
+    },
+    {
+     "w": "soul",
+     "t": 318.724
+    },
+    {
+     "w": "packing",
+     "t": 319.081
+    },
+    {
+     "w": "up",
+     "t": 319.618
+    },
+    {
+     "w": "one",
+     "t": 319.857
+    },
+    {
+     "w": "chapter,",
+     "t": 320.155
+    },
+    {
+     "w": "so",
+     "t": 320.87
+    },
+    {
+     "w": "it",
+     "t": 321.109
+    },
+    {
+     "w": "can",
+     "t": 321.347
+    },
+    {
+     "w": "unpack",
+     "t": 321.645
+    },
+    {
+     "w": "the",
+     "t": 322.122
+    },
+    {
+     "w": "next.",
+     "t": 322.421
+    }
+   ]
+  },
+  {
+   "id": "s37",
+   "kind": "chapter",
+   "ch": 3,
+   "text": "Close the year inside you, before you open the one outside.",
+   "start": 323.507,
+   "end": 327.586,
+   "words": [
+    {
+     "w": "Close",
+     "t": 323.507
+    },
+    {
+     "w": "the",
+     "t": 323.888
+    },
+    {
+     "w": "year",
+     "t": 324.16
+    },
+    {
+     "w": "inside",
+     "t": 324.486
+    },
+    {
+     "w": "you,",
+     "t": 324.921
+    },
+    {
+     "w": "before",
+     "t": 325.356
+    },
+    {
+     "w": "you",
+     "t": 325.791
+    },
+    {
+     "w": "open",
+     "t": 326.063
+    },
+    {
+     "w": "the",
+     "t": 326.389
+    },
+    {
+     "w": "one",
+     "t": 326.661
+    },
+    {
+     "w": "outside.",
+     "t": 326.933
+    }
+   ]
+  },
+  {
+   "id": "s38",
+   "kind": "chapter",
+   "ch": 3,
+   "text": "Your card is the Hermit. Your lantern. Your pace.",
+   "start": 328.136,
+   "end": 331.955,
+   "words": [
+    {
+     "w": "Your",
+     "t": 328.136
+    },
+    {
+     "w": "card",
+     "t": 328.488
+    },
+    {
+     "w": "is",
+     "t": 328.841
+    },
+    {
+     "w": "the",
+     "t": 329.076
+    },
+    {
+     "w": "Hermit.",
+     "t": 329.37
+    },
+    {
+     "w": "Your",
+     "t": 330.016
+    },
+    {
+     "w": "lantern.",
+     "t": 330.368
+    },
+    {
+     "w": "Your",
+     "t": 331.074
+    },
+    {
+     "w": "pace.",
+     "t": 331.426
+    }
+   ]
+  },
+  {
+   "id": "s39",
+   "kind": "chapter",
+   "ch": 4,
+   "text": "On January 22nd, the Full Moon rises in Leo, in your house of daily rhythm. Jupiter is there too, all month, turned inward.",
+   "start": 332.505,
+   "end": 344.191,
+   "words": [
+    {
+     "w": "On",
+     "t": 332.505
+    },
+    {
+     "w": "January",
+     "t": 332.799
+    },
+    {
+     "w": "22nd,",
+     "t": 333.46
+    },
+    {
+     "w": "the",
+     "t": 334.122
+    },
+    {
+     "w": "Full",
+     "t": 334.489
+    },
+    {
+     "w": "Moon",
+     "t": 334.93
+    },
+    {
+     "w": "rises",
+     "t": 335.371
+    },
+    {
+     "w": "in",
+     "t": 335.886
+    },
+    {
+     "w": "Leo,",
+     "t": 336.18
+    },
+    {
+     "w": "in",
+     "t": 336.768
+    },
+    {
+     "w": "your",
+     "t": 337.062
+    },
+    {
+     "w": "house",
+     "t": 337.503
+    },
+    {
+     "w": "of",
+     "t": 338.017
+    },
+    {
+     "w": "daily",
+     "t": 338.311
+    },
+    {
+     "w": "rhythm.",
+     "t": 338.825
+    },
+    {
+     "w": "Jupiter",
+     "t": 339.634
+    },
+    {
+     "w": "is",
+     "t": 340.295
+    },
+    {
+     "w": "there",
+     "t": 340.589
+    },
+    {
+     "w": "too,",
+     "t": 341.104
+    },
+    {
+     "w": "all",
+     "t": 341.692
+    },
+    {
+     "w": "month,",
+     "t": 342.059
+    },
+    {
+     "w": "turned",
+     "t": 342.794
+    },
+    {
+     "w": "inward.",
+     "t": 343.382
+    }
+   ]
+  },
+  {
+   "id": "s40",
+   "kind": "chapter",
+   "ch": 4,
+   "text": "Something about your routine comes into the light. The habit that drains you. The yes you say too often.",
+   "start": 344.741,
+   "end": 352.325,
+   "words": [
+    {
+     "w": "Something",
+     "t": 344.741
+    },
+    {
+     "w": "about",
+     "t": 345.382
+    },
+    {
+     "w": "your",
+     "t": 345.791
+    },
+    {
+     "w": "routine",
+     "t": 346.141
+    },
+    {
+     "w": "comes",
+     "t": 346.666
+    },
+    {
+     "w": "into",
+     "t": 347.074
+    },
+    {
+     "w": "the",
+     "t": 347.424
+    },
+    {
+     "w": "light.",
+     "t": 347.716
+    },
+    {
+     "w": "The",
+     "t": 348.299
+    },
+    {
+     "w": "habit",
+     "t": 348.591
+    },
+    {
+     "w": "that",
+     "t": 348.999
+    },
+    {
+     "w": "drains",
+     "t": 349.349
+    },
+    {
+     "w": "you.",
+     "t": 349.816
+    },
+    {
+     "w": "The",
+     "t": 350.283
+    },
+    {
+     "w": "yes",
+     "t": 350.574
+    },
+    {
+     "w": "you",
+     "t": 350.866
+    },
+    {
+     "w": "say",
+     "t": 351.158
+    },
+    {
+     "w": "too",
+     "t": 351.449
+    },
+    {
+     "w": "often.",
+     "t": 351.741
+    }
+   ]
+  },
+  {
+   "id": "s41",
+   "kind": "chapter",
+   "ch": 4,
+   "text": "You carry everyone's moods through your day like water in your hands. That week, notice how much of it was never yours.",
+   "start": 352.875,
+   "end": 361.589,
+   "words": [
+    {
+     "w": "You",
+     "t": 352.875
+    },
+    {
+     "w": "carry",
+     "t": 353.169
+    },
+    {
+     "w": "everyone's",
+     "t": 353.581
+    },
+    {
+     "w": "moods",
+     "t": 354.288
+    },
+    {
+     "w": "through",
+     "t": 354.7
+    },
+    {
+     "w": "your",
+     "t": 355.23
+    },
+    {
+     "w": "day",
+     "t": 355.583
+    },
+    {
+     "w": "like",
+     "t": 355.878
+    },
+    {
+     "w": "water",
+     "t": 356.231
+    },
+    {
+     "w": "in",
+     "t": 356.643
+    },
+    {
+     "w": "your",
+     "t": 356.879
+    },
+    {
+     "w": "hands.",
+     "t": 357.232
+    },
+    {
+     "w": "That",
+     "t": 357.821
+    },
+    {
+     "w": "week,",
+     "t": 358.174
+    },
+    {
+     "w": "notice",
+     "t": 358.704
+    },
+    {
+     "w": "how",
+     "t": 359.175
+    },
+    {
+     "w": "much",
+     "t": 359.469
+    },
+    {
+     "w": "of",
+     "t": 359.823
+    },
+    {
+     "w": "it",
+     "t": 360.058
+    },
+    {
+     "w": "was",
+     "t": 360.294
+    },
+    {
+     "w": "never",
+     "t": 360.588
+    },
+    {
+     "w": "yours.",
+     "t": 361.0
+    }
+   ]
+  },
+  {
+   "id": "s42",
+   "kind": "chapter",
+   "ch": 4,
+   "text": "Change one small thing. Protect it like it's sacred. Because it is.",
+   "start": 362.139,
+   "end": 367.548,
+   "words": [
+    {
+     "w": "Change",
+     "t": 362.139
+    },
+    {
+     "w": "one",
+     "t": 362.642
+    },
+    {
+     "w": "small",
+     "t": 362.957
+    },
+    {
+     "w": "thing.",
+     "t": 363.397
+    },
+    {
+     "w": "Protect",
+     "t": 364.026
+    },
+    {
+     "w": "it",
+     "t": 364.592
+    },
+    {
+     "w": "like",
+     "t": 364.844
+    },
+    {
+     "w": "it's",
+     "t": 365.221
+    },
+    {
+     "w": "sacred.",
+     "t": 365.599
+    },
+    {
+     "w": "Because",
+     "t": 366.291
+    },
+    {
+     "w": "it",
+     "t": 366.857
+    },
+    {
+     "w": "is.",
+     "t": 367.108
+    }
+   ]
+  },
+  {
+   "id": "s43",
+   "kind": "chapter",
+   "ch": 4,
+   "text": "Maybe it's the phone you check before your eyes are fully open. Maybe it's the friend you answer at midnight, every single time.",
+   "start": 368.098,
+   "end": 377.69,
+   "words": [
+    {
+     "w": "Maybe",
+     "t": 368.098
+    },
+    {
+     "w": "it's",
+     "t": 368.523
+    },
+    {
+     "w": "the",
+     "t": 368.888
+    },
+    {
+     "w": "phone",
+     "t": 369.191
+    },
+    {
+     "w": "you",
+     "t": 369.616
+    },
+    {
+     "w": "check",
+     "t": 369.92
+    },
+    {
+     "w": "before",
+     "t": 370.345
+    },
+    {
+     "w": "your",
+     "t": 370.83
+    },
+    {
+     "w": "eyes",
+     "t": 371.194
+    },
+    {
+     "w": "are",
+     "t": 371.559
+    },
+    {
+     "w": "fully",
+     "t": 371.862
+    },
+    {
+     "w": "open.",
+     "t": 372.287
+    },
+    {
+     "w": "Maybe",
+     "t": 372.833
+    },
+    {
+     "w": "it's",
+     "t": 373.258
+    },
+    {
+     "w": "the",
+     "t": 373.623
+    },
+    {
+     "w": "friend",
+     "t": 373.926
+    },
+    {
+     "w": "you",
+     "t": 374.412
+    },
+    {
+     "w": "answer",
+     "t": 374.715
+    },
+    {
+     "w": "at",
+     "t": 375.201
+    },
+    {
+     "w": "midnight,",
+     "t": 375.444
+    },
+    {
+     "w": "every",
+     "t": 376.233
+    },
+    {
+     "w": "single",
+     "t": 376.658
+    },
+    {
+     "w": "time.",
+     "t": 377.144
+    }
+   ]
+  },
+  {
+   "id": "s44",
+   "kind": "chapter",
+   "ch": 4,
+   "text": "Choose one, and give yourself one gentle rule for the rest of winter. Not a punishment. A shelter.",
+   "start": 378.24,
+   "end": 385.87,
+   "words": [
+    {
+     "w": "Choose",
+     "t": 378.24
+    },
+    {
+     "w": "one,",
+     "t": 378.728
+    },
+    {
+     "w": "and",
+     "t": 379.217
+    },
+    {
+     "w": "give",
+     "t": 379.522
+    },
+    {
+     "w": "yourself",
+     "t": 379.888
+    },
+    {
+     "w": "one",
+     "t": 380.498
+    },
+    {
+     "w": "gentle",
+     "t": 380.804
+    },
+    {
+     "w": "rule",
+     "t": 381.292
+    },
+    {
+     "w": "for",
+     "t": 381.658
+    },
+    {
+     "w": "the",
+     "t": 381.963
+    },
+    {
+     "w": "rest",
+     "t": 382.269
+    },
+    {
+     "w": "of",
+     "t": 382.635
+    },
+    {
+     "w": "winter.",
+     "t": 382.879
+    },
+    {
+     "w": "Not",
+     "t": 383.55
+    },
+    {
+     "w": "a",
+     "t": 383.856
+    },
+    {
+     "w": "punishment.",
+     "t": 384.039
+    },
+    {
+     "w": "A",
+     "t": 384.954
+    },
+    {
+     "w": "shelter.",
+     "t": 385.137
+    }
+   ]
+  },
+  {
+   "id": "s45",
+   "kind": "chapter",
+   "ch": 4,
+   "text": "Your card is Temperance. Less, but every day.",
+   "start": 386.42,
+   "end": 389.957,
+   "words": [
+    {
+     "w": "Your",
+     "t": 386.42
+    },
+    {
+     "w": "card",
+     "t": 386.774
+    },
+    {
+     "w": "is",
+     "t": 387.127
+    },
+    {
+     "w": "Temperance.",
+     "t": 387.363
+    },
+    {
+     "w": "Less,",
+     "t": 388.248
+    },
+    {
+     "w": "but",
+     "t": 388.778
+    },
+    {
+     "w": "every",
+     "t": 389.073
+    },
+    {
+     "w": "day.",
+     "t": 389.486
+    }
+   ]
+  },
+  {
+   "id": "s46",
+   "kind": "chapter",
+   "ch": 5,
+   "text": "Under everything, Saturn and Neptune sit in Aries, your house of self-worth.",
+   "start": 390.507,
+   "end": 396.489,
+   "words": [
+    {
+     "w": "Under",
+     "t": 390.507
+    },
+    {
+     "w": "everything,",
+     "t": 390.953
+    },
+    {
+     "w": "Saturn",
+     "t": 391.907
+    },
+    {
+     "w": "and",
+     "t": 392.417
+    },
+    {
+     "w": "Neptune",
+     "t": 392.735
+    },
+    {
+     "w": "sit",
+     "t": 393.307
+    },
+    {
+     "w": "in",
+     "t": 393.626
+    },
+    {
+     "w": "Aries,",
+     "t": 393.88
+    },
+    {
+     "w": "your",
+     "t": 394.517
+    },
+    {
+     "w": "house",
+     "t": 394.898
+    },
+    {
+     "w": "of",
+     "t": 395.344
+    },
+    {
+     "w": "self-worth.",
+     "t": 395.599
+    }
+   ]
+  },
+  {
+   "id": "s47",
+   "kind": "chapter",
+   "ch": 5,
+   "text": "You're learning that being kind and having boundaries aren't opposites.",
+   "start": 397.039,
+   "end": 401.902,
+   "words": [
+    {
+     "w": "You're",
+     "t": 397.039
+    },
+    {
+     "w": "learning",
+     "t": 397.503
+    },
+    {
+     "w": "that",
+     "t": 398.081
+    },
+    {
+     "w": "being",
+     "t": 398.429
+    },
+    {
+     "w": "kind",
+     "t": 398.834
+    },
+    {
+     "w": "and",
+     "t": 399.181
+    },
+    {
+     "w": "having",
+     "t": 399.471
+    },
+    {
+     "w": "boundaries",
+     "t": 399.934
+    },
+    {
+     "w": "aren't",
+     "t": 400.628
+    },
+    {
+     "w": "opposites.",
+     "t": 401.091
+    }
+   ]
+  },
+  {
+   "id": "s48",
+   "kind": "chapter",
+   "ch": 5,
+   "text": "You can love people deeply, and still keep something for yourself.",
+   "start": 402.452,
+   "end": 406.847,
+   "words": [
+    {
+     "w": "You",
+     "t": 402.452
+    },
+    {
+     "w": "can",
+     "t": 402.72
+    },
+    {
+     "w": "love",
+     "t": 402.988
+    },
+    {
+     "w": "people",
+     "t": 403.309
+    },
+    {
+     "w": "deeply,",
+     "t": 403.738
+    },
+    {
+     "w": "and",
+     "t": 404.328
+    },
+    {
+     "w": "still",
+     "t": 404.596
+    },
+    {
+     "w": "keep",
+     "t": 404.971
+    },
+    {
+     "w": "something",
+     "t": 405.293
+    },
+    {
+     "w": "for",
+     "t": 405.882
+    },
+    {
+     "w": "yourself.",
+     "t": 406.15
+    }
+   ]
+  },
+  {
+   "id": "s49",
+   "kind": "chapter",
+   "ch": 5,
+   "text": "Notice where you say sorry when nothing is wrong. Notice where you give the last of your energy, and then apologize for being tired.",
+   "start": 407.397,
+   "end": 417.454,
+   "words": [
+    {
+     "w": "Notice",
+     "t": 407.397
+    },
+    {
+     "w": "where",
+     "t": 407.891
+    },
+    {
+     "w": "you",
+     "t": 408.323
+    },
+    {
+     "w": "say",
+     "t": 408.631
+    },
+    {
+     "w": "sorry",
+     "t": 408.94
+    },
+    {
+     "w": "when",
+     "t": 409.371
+    },
+    {
+     "w": "nothing",
+     "t": 409.742
+    },
+    {
+     "w": "is",
+     "t": 410.297
+    },
+    {
+     "w": "wrong.",
+     "t": 410.544
+    },
+    {
+     "w": "Notice",
+     "t": 411.161
+    },
+    {
+     "w": "where",
+     "t": 411.654
+    },
+    {
+     "w": "you",
+     "t": 412.086
+    },
+    {
+     "w": "give",
+     "t": 412.395
+    },
+    {
+     "w": "the",
+     "t": 412.765
+    },
+    {
+     "w": "last",
+     "t": 413.073
+    },
+    {
+     "w": "of",
+     "t": 413.444
+    },
+    {
+     "w": "your",
+     "t": 413.69
+    },
+    {
+     "w": "energy,",
+     "t": 414.061
+    },
+    {
+     "w": "and",
+     "t": 414.739
+    },
+    {
+     "w": "then",
+     "t": 415.048
+    },
+    {
+     "w": "apologize",
+     "t": 415.418
+    },
+    {
+     "w": "for",
+     "t": 416.097
+    },
+    {
+     "w": "being",
+     "t": 416.405
+    },
+    {
+     "w": "tired.",
+     "t": 416.837
+    }
+   ]
+  },
+  {
+   "id": "s50",
+   "kind": "chapter",
+   "ch": 5,
+   "text": "This year, your worth doesn't come from how much you can carry for others. It comes from the simple fact that you're here, and you feel things deeply, and the world is softer because of it.",
+   "start": 418.004,
+   "end": 431.49,
+   "words": [
+    {
+     "w": "This",
+     "t": 418.004
+    },
+    {
+     "w": "year,",
+     "t": 418.347
+    },
+    {
+     "w": "your",
+     "t": 418.861
+    },
+    {
+     "w": "worth",
+     "t": 419.204
+    },
+    {
+     "w": "doesn't",
+     "t": 419.604
+    },
+    {
+     "w": "come",
+     "t": 420.118
+    },
+    {
+     "w": "from",
+     "t": 420.461
+    },
+    {
+     "w": "how",
+     "t": 420.804
+    },
+    {
+     "w": "much",
+     "t": 421.09
+    },
+    {
+     "w": "you",
+     "t": 421.433
+    },
+    {
+     "w": "can",
+     "t": 421.718
+    },
+    {
+     "w": "carry",
+     "t": 422.004
+    },
+    {
+     "w": "for",
+     "t": 422.404
+    },
+    {
+     "w": "others.",
+     "t": 422.69
+    },
+    {
+     "w": "It",
+     "t": 423.318
+    },
+    {
+     "w": "comes",
+     "t": 423.547
+    },
+    {
+     "w": "from",
+     "t": 423.947
+    },
+    {
+     "w": "the",
+     "t": 424.29
+    },
+    {
+     "w": "simple",
+     "t": 424.576
+    },
+    {
+     "w": "fact",
+     "t": 425.033
+    },
+    {
+     "w": "that",
+     "t": 425.376
+    },
+    {
+     "w": "you're",
+     "t": 425.719
+    },
+    {
+     "w": "here,",
+     "t": 426.176
+    },
+    {
+     "w": "and",
+     "t": 426.69
+    },
+    {
+     "w": "you",
+     "t": 426.976
+    },
+    {
+     "w": "feel",
+     "t": 427.262
+    },
+    {
+     "w": "things",
+     "t": 427.604
+    },
+    {
+     "w": "deeply,",
+     "t": 428.062
+    },
+    {
+     "w": "and",
+     "t": 428.69
+    },
+    {
+     "w": "the",
+     "t": 428.976
+    },
+    {
+     "w": "world",
+     "t": 429.262
+    },
+    {
+     "w": "is",
+     "t": 429.662
+    },
+    {
+     "w": "softer",
+     "t": 429.89
+    },
+    {
+     "w": "because",
+     "t": 430.347
+    },
+    {
+     "w": "of",
+     "t": 430.862
+    },
+    {
+     "w": "it.",
+     "t": 431.09
+    }
+   ]
+  },
+  {
+   "id": "s51",
+   "kind": "chapter",
+   "ch": 5,
+   "text": "Your card is the Star. Your light doesn't run out when you keep a little of it.",
+   "start": 432.04,
+   "end": 437.583,
+   "words": [
+    {
+     "w": "Your",
+     "t": 432.04
+    },
+    {
+     "w": "card",
+     "t": 432.37
+    },
+    {
+     "w": "is",
+     "t": 432.699
+    },
+    {
+     "w": "the",
+     "t": 432.918
+    },
+    {
+     "w": "Star.",
+     "t": 433.193
+    },
+    {
+     "w": "Your",
+     "t": 433.687
+    },
+    {
+     "w": "light",
+     "t": 434.016
+    },
+    {
+     "w": "doesn't",
+     "t": 434.4
+    },
+    {
+     "w": "run",
+     "t": 434.894
+    },
+    {
+     "w": "out",
+     "t": 435.169
+    },
+    {
+     "w": "when",
+     "t": 435.443
+    },
+    {
+     "w": "you",
+     "t": 435.772
+    },
+    {
+     "w": "keep",
+     "t": 436.047
+    },
+    {
+     "w": "a",
+     "t": 436.376
+    },
+    {
+     "w": "little",
+     "t": 436.541
+    },
+    {
+     "w": "of",
+     "t": 436.98
+    },
+    {
+     "w": "it.",
+     "t": 437.199
+    }
+   ]
+  },
+  {
+   "id": "s52",
+   "kind": "answer",
+   "ch": 6,
+   "text": "So, which date is which?",
+   "start": 438.133,
+   "end": 439.668,
+   "words": [
+    {
+     "w": "So,",
+     "t": 438.133
+    },
+    {
+     "w": "which",
+     "t": 438.449
+    },
+    {
+     "w": "date",
+     "t": 438.765
+    },
+    {
+     "w": "is",
+     "t": 439.036
+    },
+    {
+     "w": "which?",
+     "t": 439.217
+    }
+   ]
+  },
+  {
+   "id": "s53",
+   "kind": "answer",
+   "ch": 6,
+   "text": "When does the past knock? January 12th, when Mars turns back in your house of love.",
+   "reveal": [
+    [
+     "JAN 12",
+     "the past knocks"
+    ]
+   ],
+   "start": 440.218,
+   "end": 446.386,
+   "words": [
+    {
+     "w": "When",
+     "t": 440.218
+    },
+    {
+     "w": "does",
+     "t": 440.568
+    },
+    {
+     "w": "the",
+     "t": 440.917
+    },
+    {
+     "w": "past",
+     "t": 441.208
+    },
+    {
+     "w": "knock?",
+     "t": 441.557
+    },
+    {
+     "w": "January",
+     "t": 442.139
+    },
+    {
+     "w": "12th,",
+     "t": 442.662
+    },
+    {
+     "w": "when",
+     "t": 443.186
+    },
+    {
+     "w": "Mars",
+     "t": 443.535
+    },
+    {
+     "w": "turns",
+     "t": 443.884
+    },
+    {
+     "w": "back",
+     "t": 444.291
+    },
+    {
+     "w": "in",
+     "t": 444.64
+    },
+    {
+     "w": "your",
+     "t": 444.873
+    },
+    {
+     "w": "house",
+     "t": 445.222
+    },
+    {
+     "w": "of",
+     "t": 445.63
+    },
+    {
+     "w": "love.",
+     "t": 445.862
+    }
+   ]
+  },
+  {
+   "id": "s54",
+   "kind": "answer",
+   "ch": 6,
+   "text": "And when do you decide? January 22nd, the Full Moon, when you see clearly what you can carry, and what you can't.",
+   "reveal": [
+    [
+     "JAN 12",
+     "the past knocks"
+    ],
+    [
+     "JAN 22",
+     "you decide"
+    ]
+   ],
+   "start": 446.936,
+   "end": 455.864,
+   "words": [
+    {
+     "w": "And",
+     "t": 446.936
+    },
+    {
+     "w": "when",
+     "t": 447.242
+    },
+    {
+     "w": "do",
+     "t": 447.609
+    },
+    {
+     "w": "you",
+     "t": 447.853
+    },
+    {
+     "w": "decide?",
+     "t": 448.159
+    },
+    {
+     "w": "January",
+     "t": 448.832
+    },
+    {
+     "w": "22nd,",
+     "t": 449.382
+    },
+    {
+     "w": "the",
+     "t": 449.932
+    },
+    {
+     "w": "Full",
+     "t": 450.238
+    },
+    {
+     "w": "Moon,",
+     "t": 450.605
+    },
+    {
+     "w": "when",
+     "t": 451.155
+    },
+    {
+     "w": "you",
+     "t": 451.522
+    },
+    {
+     "w": "see",
+     "t": 451.828
+    },
+    {
+     "w": "clearly",
+     "t": 452.134
+    },
+    {
+     "w": "what",
+     "t": 452.684
+    },
+    {
+     "w": "you",
+     "t": 453.051
+    },
+    {
+     "w": "can",
+     "t": 453.357
+    },
+    {
+     "w": "carry,",
+     "t": 453.663
+    },
+    {
+     "w": "and",
+     "t": 454.274
+    },
+    {
+     "w": "what",
+     "t": 454.58
+    },
+    {
+     "w": "you",
+     "t": 454.947
+    },
+    {
+     "w": "can't.",
+     "t": 455.253
+    }
+   ]
+  },
+  {
+   "id": "s55",
+   "kind": "answer",
+   "ch": 6,
+   "text": "But one of these dates made your heart jump. January 7, 8, 12, 20, or 22. Write it in the comments. I read them.",
+   "start": 456.414,
+   "end": 467.689,
+   "words": [
+    {
+     "w": "But",
+     "t": 456.414
+    },
+    {
+     "w": "one",
+     "t": 456.783
+    },
+    {
+     "w": "of",
+     "t": 457.151
+    },
+    {
+     "w": "these",
+     "t": 457.446
+    },
+    {
+     "w": "dates",
+     "t": 457.962
+    },
+    {
+     "w": "made",
+     "t": 458.478
+    },
+    {
+     "w": "your",
+     "t": 458.92
+    },
+    {
+     "w": "heart",
+     "t": 459.362
+    },
+    {
+     "w": "jump.",
+     "t": 459.878
+    },
+    {
+     "w": "January",
+     "t": 460.541
+    },
+    {
+     "w": "7,",
+     "t": 461.204
+    },
+    {
+     "w": "8,",
+     "t": 461.646
+    },
+    {
+     "w": "12,",
+     "t": 462.089
+    },
+    {
+     "w": "20,",
+     "t": 462.605
+    },
+    {
+     "w": "or",
+     "t": 463.12
+    },
+    {
+     "w": "22.",
+     "t": 463.415
+    },
+    {
+     "w": "Write",
+     "t": 463.931
+    },
+    {
+     "w": "it",
+     "t": 464.447
+    },
+    {
+     "w": "in",
+     "t": 464.742
+    },
+    {
+     "w": "the",
+     "t": 465.036
+    },
+    {
+     "w": "comments.",
+     "t": 465.405
+    },
+    {
+     "w": "I",
+     "t": 466.363
+    },
+    {
+     "w": "read",
+     "t": 466.584
+    },
+    {
+     "w": "them.",
+     "t": 467.026
+    }
+   ]
+  },
+  {
+   "id": "s56",
+   "kind": "seal",
+   "ch": 6,
+   "text": "Before you go, seal this reading. Subscribe, and comment, sealed, Pisces, with your date.",
+   "start": 468.239,
+   "end": 475.273,
+   "words": [
+    {
+     "w": "Before",
+     "t": 468.239
+    },
+    {
+     "w": "you",
+     "t": 468.716
+    },
+    {
+     "w": "go,",
+     "t": 469.014
+    },
+    {
+     "w": "seal",
+     "t": 469.432
+    },
+    {
+     "w": "this",
+     "t": 469.789
+    },
+    {
+     "w": "reading.",
+     "t": 470.147
+    },
+    {
+     "w": "Subscribe,",
+     "t": 470.862
+    },
+    {
+     "w": "and",
+     "t": 471.697
+    },
+    {
+     "w": "comment,",
+     "t": 471.995
+    },
+    {
+     "w": "sealed,",
+     "t": 472.71
+    },
+    {
+     "w": "Pisces,",
+     "t": 473.366
+    },
+    {
+     "w": "with",
+     "t": 474.021
+    },
+    {
+     "w": "your",
+     "t": 474.379
+    },
+    {
+     "w": "date.",
+     "t": 474.737
+    }
+   ]
+  },
+  {
+   "id": "s57",
+   "kind": "seal",
+   "ch": 6,
+   "text": "Next is Capricorn's January, with the New Moon in their sign. If you love a Capricorn, send this to them.",
+   "start": 475.823,
+   "end": 484.157,
+   "words": [
+    {
+     "w": "Next",
+     "t": 475.823
+    },
+    {
+     "w": "is",
+     "t": 476.196
+    },
+    {
+     "w": "Capricorn's",
+     "t": 476.445
+    },
+    {
+     "w": "January,",
+     "t": 477.253
+    },
+    {
+     "w": "with",
+     "t": 478.0
+    },
+    {
+     "w": "the",
+     "t": 478.373
+    },
+    {
+     "w": "New",
+     "t": 478.684
+    },
+    {
+     "w": "Moon",
+     "t": 478.995
+    },
+    {
+     "w": "in",
+     "t": 479.368
+    },
+    {
+     "w": "their",
+     "t": 479.617
+    },
+    {
+     "w": "sign.",
+     "t": 480.052
+    },
+    {
+     "w": "If",
+     "t": 480.612
+    },
+    {
+     "w": "you",
+     "t": 480.86
+    },
+    {
+     "w": "love",
+     "t": 481.171
+    },
+    {
+     "w": "a",
+     "t": 481.545
+    },
+    {
+     "w": "Capricorn,",
+     "t": 481.731
+    },
+    {
+     "w": "send",
+     "t": 482.602
+    },
+    {
+     "w": "this",
+     "t": 482.975
+    },
+    {
+     "w": "to",
+     "t": 483.348
+    },
+    {
+     "w": "them.",
+     "t": 483.597
+    }
+   ]
+  },
+  {
+   "id": "s58",
+   "kind": "seal",
+   "ch": 6,
+   "text": "Pisces, you don't have to drown to prove you care. You're allowed to float.",
+   "start": 484.707,
+   "end": 489.732,
+   "words": [
+    {
+     "w": "Pisces,",
+     "t": 484.707
+    },
+    {
+     "w": "you",
+     "t": 485.282
+    },
+    {
+     "w": "don't",
+     "t": 485.544
+    },
+    {
+     "w": "have",
+     "t": 485.911
+    },
+    {
+     "w": "to",
+     "t": 486.225
+    },
+    {
+     "w": "drown",
+     "t": 486.434
+    },
+    {
+     "w": "to",
+     "t": 486.8
+    },
+    {
+     "w": "prove",
+     "t": 487.01
+    },
+    {
+     "w": "you",
+     "t": 487.376
+    },
+    {
+     "w": "care.",
+     "t": 487.638
+    },
+    {
+     "w": "You're",
+     "t": 488.109
+    },
+    {
+     "w": "allowed",
+     "t": 488.528
+    },
+    {
+     "w": "to",
+     "t": 488.999
+    },
+    {
+     "w": "float.",
+     "t": 489.208
+    }
+   ]
+  }
+ ],
+ "look": {
+  "style": "moonlight"
+ },
+ "style": "moonlight",
+ "format": "month",
+ "hookline": "the day the past knocks: JAN \u00b7\u00b7",
+ "palette": "royal"
+}

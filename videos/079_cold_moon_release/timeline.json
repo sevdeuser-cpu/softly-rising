@@ -1,0 +1,130 @@
+{
+ "duration": 10.737,
+ "segments": [
+  {
+   "id": "hook",
+   "text": "Find your sign. This is what the last full moon of the year asks you to let go of.",
+   "start": 0.12,
+   "end": 5.932,
+   "words": [
+    {
+     "w": "Find",
+     "t": 0.12
+    },
+    {
+     "w": "your",
+     "t": 0.449
+    },
+    {
+     "w": "sign.",
+     "t": 0.778
+    },
+    {
+     "w": "This",
+     "t": 1.271
+    },
+    {
+     "w": "is",
+     "t": 1.6
+    },
+    {
+     "w": "what",
+     "t": 1.82
+    },
+    {
+     "w": "the",
+     "t": 2.149
+    },
+    {
+     "w": "last",
+     "t": 2.423
+    },
+    {
+     "w": "full",
+     "t": 2.752
+    },
+    {
+     "w": "moon",
+     "t": 3.081
+    },
+    {
+     "w": "of",
+     "t": 3.41
+    },
+    {
+     "w": "the",
+     "t": 3.629
+    },
+    {
+     "w": "year",
+     "t": 3.903
+    },
+    {
+     "w": "asks",
+     "t": 4.232
+    },
+    {
+     "w": "you",
+     "t": 4.561
+    },
+    {
+     "w": "to",
+     "t": 4.836
+    },
+    {
+     "w": "let",
+     "t": 5.055
+    },
+    {
+     "w": "go",
+     "t": 5.329
+    },
+    {
+     "w": "of.",
+     "t": 5.548
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "pre": 2.4,
+   "text": "Which one hit you? Tell me.",
+   "start": 8.552,
+   "end": 10.167,
+   "words": [
+    {
+     "w": "Which",
+     "t": 8.552
+    },
+    {
+     "w": "one",
+     "t": 8.85
+    },
+    {
+     "w": "hit",
+     "t": 9.062
+    },
+    {
+     "w": "you?",
+     "t": 9.275
+    },
+    {
+     "w": "Tell",
+     "t": 9.614
+    },
+    {
+     "w": "me.",
+     "t": 9.869
+    }
+   ]
+  }
+ ],
+ "look": {
+  "style": "frost"
+ },
+ "style": "frost",
+ "format": "layouts",
+ "layout": "grid",
+ "ending": "loop",
+ "palette": "royal"
+}

@@ -1,0 +1,12 @@
+{
+ "title": "What Each Zodiac Sign Should Release Under the Cold Moon",
+ "format": "layouts", "layout": "grid", "skin": "moons", "fx": "snow", "accent": "#e8e2f6",
+ "technique": "3x4 moon-arch tiles, a moon phase on each, snow", "palette": "royal", "ending": "loop", "style": "frost", "look": {"style": "frost"},
+ "voice": "af_nicole:0.7,af_heart:0.3", "speed": 1.1,
+ "lead": "EACH ZODIAC SIGN", "title_box": "RELEASE UNDER THE COLD MOON<em>Dec 24 · the last full moon of 2026</em>", "foot": "what's yours to let go?",
+ "rows": [["♈","Aries","The need to win"],["♉","Taurus","The job that drains you"],["♊","Gemini","Fights in your head"],["♋","Cancer","Guilt that isn't yours"],["♌","Leo","Waiting for applause"],["♍","Virgo","The perfect version"],["♎","Libra","Saying yes to everyone"],["♏","Scorpio","The grudge. Finally."],["♐","Sagittarius","Running before it hurts"],["♑","Capricorn","Doing it all alone"],["♒","Aquarius","Hiding what you feel"],["♓","Pisces","Loving who won't stay"]],
+ "segments": [
+  {"id": "hook", "text": "Find your sign. This is what the last full moon of the year asks you to let go of."},
+  {"id": "cta", "pre": 2.4, "text": "Which one hit you? Tell me."}
+ ]
+}

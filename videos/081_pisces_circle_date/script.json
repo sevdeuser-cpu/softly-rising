@@ -1,0 +1,66 @@
+{
+ "title": "Pisces, Circle One Date in January",
+ "format": "circle",
+ "technique": "paper wall calendar + gold pen",
+ "palette": "royal",
+ "style": "healing",
+ "ending": "loop",
+ "voice": "af_nicole:0.7,af_heart:0.3",
+ "speed": 1.1,
+ "gap": 0.3,
+ "sign": "PISCES",
+ "glyph": "♓",
+ "month": "JANUARY",
+ "year": "2027",
+ "first": 4,
+ "days": 31,
+ "hooklines": [
+  "Which date",
+  "is yours?"
+ ],
+ "ctalines": [
+  "Which one did you circle?",
+  "Pisces · January 2027 ↗"
+ ],
+ "segments": [
+  {
+   "id": "hook",
+   "text": "Pisces, January has five dates for you. Which one will you circle?"
+  },
+  {
+   "id": "d7",
+   "day": 7,
+   "note": "a new circle finds you",
+   "text": "January 7th. A new circle finds you."
+  },
+  {
+   "id": "d8",
+   "day": 8,
+   "note": "your gift gets seen",
+   "text": "The 8th. Your gift gets seen."
+  },
+  {
+   "id": "d12",
+   "day": 12,
+   "note": "the past knocks",
+   "text": "The 12th. Mars turns back in your house of love. Someone from your past comes back into view."
+  },
+  {
+   "id": "d20",
+   "day": 20,
+   "note": "your dreams get loud",
+   "text": "The 20th. Your dreams get loud."
+  },
+  {
+   "id": "d22",
+   "day": 22,
+   "note": "you decide",
+   "text": "And the 22nd. The Full Moon. This is when you decide."
+  },
+  {
+   "id": "cta",
+   "pre": 0.8,
+   "text": "Comment the date you circled. The full reading is on my channel. Follow, so you don't miss it."
+  }
+ ]
+}

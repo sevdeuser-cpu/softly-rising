@@ -1,3 +1,4 @@
+// env VW/VH: viewport (16:9 long videos: VW=1920 VH=1080), FPS: frame rate (default 30)
 // usage: node engine/render_video.js <scene.html relative to project> <videoDir> <out.mp4> [--stills t1,t2,...]
 const { chromium } = require('playwright'); const http = require('http'); const fs = require('fs');
 const path = require('path'); const { spawn } = require('child_process');
@@ -14,7 +15,7 @@ const MIME = { '.html': 'text/html', '.js': 'text/javascript', '.json': 'applica
   // (re)open the browser on the scene. setFrame(t) depends only on t, so a fresh page can continue from any frame.
   const open = async () => {
     b = await chromium.launch(fs.existsSync('/opt/pw-browsers/chromium') ? { executablePath: '/opt/pw-browsers/chromium' } : {});
-    p = await b.newPage({ viewport: { width: 1080, height: 1920 }, deviceScaleFactor: 1 });
+    p = await b.newPage({ viewport: { width: +(process.env.VW || 1080), height: +(process.env.VH || 1920) }, deviceScaleFactor: 1 });
     p.on('console', m => m.type() === 'error' && console.error('page:', m.text()));
     await p.goto(`http://localhost:${port}/${scene}${scene.includes('?')?'&':'?'}v=${vdir.replace(/\/$/,'')}`, { timeout: 120000 });
     await p.evaluate(() => window.init()); await p.evaluate(() => document.fonts.ready); await p.waitForTimeout(300);
@@ -28,7 +29,7 @@ const MIME = { '.html': 'text/html', '.js': 'text/javascript', '.json': 'applica
     for (const t of list.split(',').map(Number)) { await p.evaluate(t => window.setFrame(t), t); await p.waitForTimeout(60);
       await p.screenshot({ path: `${out}_${t}.jpg`, type: 'jpeg', quality: 85 }); }
   } else {
-    const fps = 30, N = Math.round(tl.duration * fps);
+    const fps = +(process.env.FPS || 30), N = Math.round(tl.duration * fps);
     const ff = spawn('ffmpeg', ['-y', '-v', 'error', '-f', 'image2pipe', '-c:v', 'mjpeg', '-framerate', String(fps), '-i', '-',
       '-i', path.join(vdir, 'mix.wav'), '-af', 'loudnorm=I=-14:TP=-1.5:LRA=11', '-c:v', 'libx264', '-preset', 'medium', '-crf', '18',
       '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '256k', '-ar', '48000', '-shortest', '-movflags', '+faststart', out], { stdio: ['pipe', 'inherit', 'inherit'] });

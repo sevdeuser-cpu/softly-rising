@@ -1,0 +1,428 @@
+{
+ "title": "Pisces January 2027",
+ "format": "month",
+ "palette": "royal",
+ "style": "moonlight",
+ "look": {
+  "style": "moonlight"
+ },
+ "voice": "af_nicole:0.7,af_heart:0.3",
+ "speed": 1.0,
+ "gap": 0.55,
+ "tail": 4.0,
+ "sign": "PISCES",
+ "glyph": "♓",
+ "month": "JANUARY 2027",
+ "next": "Capricorn",
+ "hookline": "the day the past knocks: JAN ··",
+ "chapters": [
+  {
+   "date": "JAN 7",
+   "title": "The New Moon among your people",
+   "sky": "New Moon in Capricorn · your 11th house",
+   "card": "three_cups"
+  },
+  {
+   "date": "JAN 8",
+   "title": "Venus makes you visible",
+   "sky": "Venus enters Sagittarius · your 10th house",
+   "card": "page_cups"
+  },
+  {
+   "date": "JAN 12",
+   "title": "The past turns around",
+   "sky": "Mars retrograde in Virgo · your 7th house, until April 3",
+   "card": "six_cups"
+  },
+  {
+   "date": "JAN 14 · 20",
+   "title": "The quiet before your season",
+   "sky": "Mercury, then the Sun, enter Aquarius · your 12th house",
+   "card": "hermit"
+  },
+  {
+   "date": "JAN 22",
+   "title": "The Full Moon in your everyday life",
+   "sky": "Full Moon in Leo · your 6th house, Jupiter beside it",
+   "card": "temperance"
+  },
+  {
+   "date": "ALL MONTH",
+   "title": "Your worth, rebuilt",
+   "sky": "Saturn and Neptune in Aries · your 2nd house",
+   "card": "star"
+  }
+ ],
+ "segments": [
+  {
+   "id": "s0",
+   "kind": "hook",
+   "ch": -1,
+   "text": "Pisces, if someone has been on your mind lately, someone you thought you'd let go of, this reading found you on purpose."
+  },
+  {
+   "id": "s1",
+   "kind": "hook",
+   "ch": -1,
+   "text": "In January 2027, Mars turns backwards in your house of relationships. And it stays there until spring."
+  },
+  {
+   "id": "s2",
+   "kind": "hook",
+   "ch": -1,
+   "text": "There are five dates this month. One of them is when the past knocks. One of them is when you decide whether to open."
+  },
+  {
+   "id": "s3",
+   "kind": "hook",
+   "ch": -1,
+   "text": "Stay with me. I'll tell you which is which at the end."
+  },
+  {
+   "id": "s4",
+   "kind": "hook",
+   "ch": -1,
+   "text": "Before we start, take one breath. Put your hand on your chest, and think of the one question you're carrying into the new year. Hold it while we read."
+  },
+  {
+   "id": "s5",
+   "kind": "hook",
+   "ch": -1,
+   "text": "Each date comes with one card. The cards don't decide anything for you. They just hold up a mirror, so you can see what you already feel."
+  },
+  {
+   "id": "s6",
+   "kind": "chapter",
+   "ch": 0,
+   "text": "On January 7th, the New Moon rises in Capricorn, your house of friends and hopes."
+  },
+  {
+   "id": "s7",
+   "kind": "chapter",
+   "ch": 0,
+   "text": "Look at who's around you. Who lifts you, and who only drinks your light."
+  },
+  {
+   "id": "s8",
+   "kind": "chapter",
+   "ch": 0,
+   "text": "A new circle, a group, a shared dream can begin here."
+  },
+  {
+   "id": "s9",
+   "kind": "chapter",
+   "ch": 0,
+   "text": "Say your wish out loud, to one person you trust. Wishes grow faster when someone else holds them too."
+  },
+  {
+   "id": "s10",
+   "kind": "chapter",
+   "ch": 0,
+   "text": "And notice who stays quiet when you share good news. That silence is information. You don't have to fight it. You just have to stop pouring into it."
+  },
+  {
+   "id": "s11",
+   "kind": "chapter",
+   "ch": 0,
+   "text": "For a Pisces, friendship is never small. You feel your friends' storms like they're your own. This month asks you to feel your own weather first."
+  },
+  {
+   "id": "s12",
+   "kind": "chapter",
+   "ch": 0,
+   "text": "Your card is the Three of Cups. The people who celebrate you are the medicine. Let them."
+  },
+  {
+   "id": "s13",
+   "kind": "chapter",
+   "ch": 1,
+   "text": "On January 8th, Venus moves into Sagittarius, the highest point of your chart."
+  },
+  {
+   "id": "s14",
+   "kind": "chapter",
+   "ch": 1,
+   "text": "For the rest of the month, people notice your gift. Your kindness, your art, your way of seeing."
+  },
+  {
+   "id": "s15",
+   "kind": "chapter",
+   "ch": 1,
+   "text": "You've spent so long being the quiet one in the room. The one who notices everyone, and hopes no one notices back."
+  },
+  {
+   "id": "s16",
+   "kind": "chapter",
+   "ch": 1,
+   "text": "You don't have to perform it. You just have to stop hiding it."
+  },
+  {
+   "id": "s17",
+   "kind": "chapter",
+   "ch": 1,
+   "text": "Someone may offer you a chance, a role, a little stage. Your first instinct will be to say, oh, I'm not ready."
+  },
+  {
+   "id": "s18",
+   "kind": "chapter",
+   "ch": 1,
+   "text": "Say yes before your fear finishes the sentence. Ready is something you become on the way."
+  },
+  {
+   "id": "s19",
+   "kind": "chapter",
+   "ch": 1,
+   "text": "Your card is the Page of Cups. A soft idea that wants to be shown. Post the thing. Send the drawing. Say the sentence."
+  },
+  {
+   "id": "s20",
+   "kind": "chapter",
+   "ch": 2,
+   "text": "And now, the date that matters most for your heart."
+  },
+  {
+   "id": "s21",
+   "kind": "chapter",
+   "ch": 2,
+   "text": "On January 12th, Mars, the planet of desire and conflict, turns backwards in Virgo, your opposite sign. Your house of love and commitment."
+  },
+  {
+   "id": "s22",
+   "kind": "chapter",
+   "ch": 2,
+   "text": "Until April 3rd, relationships move in reverse. Old conversations return. An unfinished we asks to be finished, one way or another."
+  },
+  {
+   "id": "s23",
+   "kind": "chapter",
+   "ch": 2,
+   "text": "Someone from your past may come back into view. A message. A memory. A song in a shop that stops you in the middle of the aisle."
+  },
+  {
+   "id": "s24",
+   "kind": "chapter",
+   "ch": 2,
+   "text": "But here's what nobody tells you, Pisces."
+  },
+  {
+   "id": "s25",
+   "kind": "chapter",
+   "ch": 2,
+   "text": "Mars backwards isn't asking you to go back. It's asking you to go back to yourself. To the moment you gave too much, and take that part of you home."
+  },
+  {
+   "id": "s26",
+   "kind": "chapter",
+   "ch": 2,
+   "text": "If they return, you can listen without leaving yourself behind."
+  },
+  {
+   "id": "s27",
+   "kind": "chapter",
+   "ch": 2,
+   "text": "Ask yourself three questions before you answer any message from the past."
+  },
+  {
+   "id": "s28",
+   "kind": "chapter",
+   "ch": 2,
+   "text": "Do I miss them, or do I miss who I was back then? Would I choose this today, if I met them for the first time? And what did I promise myself when it ended?"
+  },
+  {
+   "id": "s29",
+   "kind": "chapter",
+   "ch": 2,
+   "text": "Whatever you decide, decide it slowly. Mars backwards rewards the slow answer, not the fast one. You have until spring. Nobody gets to rush your heart."
+  },
+  {
+   "id": "s30",
+   "kind": "chapter",
+   "ch": 2,
+   "text": "Your card is the Six of Cups. The past, held gently. Not moved into."
+  },
+  {
+   "id": "s31",
+   "kind": "chapter",
+   "ch": 3,
+   "text": "On January 14th, Mercury slips into Aquarius, the most hidden part of your chart. On January 20th, the Sun follows."
+  },
+  {
+   "id": "s32",
+   "kind": "chapter",
+   "ch": 3,
+   "text": "This is the month before your birthday season. Your dreams get louder. Your sleep has messages."
+  },
+  {
+   "id": "s33",
+   "kind": "chapter",
+   "ch": 3,
+   "text": "You need more alone time than usual. And that's not something to fix."
+  },
+  {
+   "id": "s34",
+   "kind": "chapter",
+   "ch": 3,
+   "text": "Write down the dreams. Light a candle and sit with nothing for ten minutes. You'll be surprised what comes up when the world goes quiet."
+  },
+  {
+   "id": "s35",
+   "kind": "chapter",
+   "ch": 3,
+   "text": "Pay attention to the symbols. Water, doors, old houses, people you haven't seen in years. Your 12th house speaks in pictures, not words."
+  },
+  {
+   "id": "s36",
+   "kind": "chapter",
+   "ch": 3,
+   "text": "And if you feel tired for no reason this month, it isn't laziness. It's your soul packing up one chapter, so it can unpack the next."
+  },
+  {
+   "id": "s37",
+   "kind": "chapter",
+   "ch": 3,
+   "text": "Close the year inside you, before you open the one outside."
+  },
+  {
+   "id": "s38",
+   "kind": "chapter",
+   "ch": 3,
+   "text": "Your card is the Hermit. Your lantern. Your pace."
+  },
+  {
+   "id": "s39",
+   "kind": "chapter",
+   "ch": 4,
+   "text": "On January 22nd, the Full Moon rises in Leo, in your house of daily rhythm. Jupiter is there too, all month, turned inward."
+  },
+  {
+   "id": "s40",
+   "kind": "chapter",
+   "ch": 4,
+   "text": "Something about your routine comes into the light. The habit that drains you. The yes you say too often."
+  },
+  {
+   "id": "s41",
+   "kind": "chapter",
+   "ch": 4,
+   "text": "You carry everyone's moods through your day like water in your hands. That week, notice how much of it was never yours."
+  },
+  {
+   "id": "s42",
+   "kind": "chapter",
+   "ch": 4,
+   "text": "Change one small thing. Protect it like it's sacred. Because it is."
+  },
+  {
+   "id": "s43",
+   "kind": "chapter",
+   "ch": 4,
+   "text": "Maybe it's the phone you check before your eyes are fully open. Maybe it's the friend you answer at midnight, every single time."
+  },
+  {
+   "id": "s44",
+   "kind": "chapter",
+   "ch": 4,
+   "text": "Choose one, and give yourself one gentle rule for the rest of winter. Not a punishment. A shelter."
+  },
+  {
+   "id": "s45",
+   "kind": "chapter",
+   "ch": 4,
+   "text": "Your card is Temperance. Less, but every day."
+  },
+  {
+   "id": "s46",
+   "kind": "chapter",
+   "ch": 5,
+   "text": "Under everything, Saturn and Neptune sit in Aries, your house of self-worth."
+  },
+  {
+   "id": "s47",
+   "kind": "chapter",
+   "ch": 5,
+   "text": "You're learning that being kind and having boundaries aren't opposites."
+  },
+  {
+   "id": "s48",
+   "kind": "chapter",
+   "ch": 5,
+   "text": "You can love people deeply, and still keep something for yourself."
+  },
+  {
+   "id": "s49",
+   "kind": "chapter",
+   "ch": 5,
+   "text": "Notice where you say sorry when nothing is wrong. Notice where you give the last of your energy, and then apologize for being tired."
+  },
+  {
+   "id": "s50",
+   "kind": "chapter",
+   "ch": 5,
+   "text": "This year, your worth doesn't come from how much you can carry for others. It comes from the simple fact that you're here, and you feel things deeply, and the world is softer because of it."
+  },
+  {
+   "id": "s51",
+   "kind": "chapter",
+   "ch": 5,
+   "text": "Your card is the Star. Your light doesn't run out when you keep a little of it."
+  },
+  {
+   "id": "s52",
+   "kind": "answer",
+   "ch": 6,
+   "text": "So, which date is which?"
+  },
+  {
+   "id": "s53",
+   "kind": "answer",
+   "ch": 6,
+   "text": "When does the past knock? January 12th, when Mars turns back in your house of love.",
+   "reveal": [
+    [
+     "JAN 12",
+     "the past knocks"
+    ]
+   ]
+  },
+  {
+   "id": "s54",
+   "kind": "answer",
+   "ch": 6,
+   "text": "And when do you decide? January 22nd, the Full Moon, when you see clearly what you can carry, and what you can't.",
+   "reveal": [
+    [
+     "JAN 12",
+     "the past knocks"
+    ],
+    [
+     "JAN 22",
+     "you decide"
+    ]
+   ]
+  },
+  {
+   "id": "s55",
+   "kind": "answer",
+   "ch": 6,
+   "text": "But one of these dates made your heart jump. January 7, 8, 12, 20, or 22. Write it in the comments. I read them."
+  },
+  {
+   "id": "s56",
+   "kind": "seal",
+   "ch": 6,
+   "text": "Before you go, seal this reading. Subscribe, and comment, sealed, Pisces, with your date."
+  },
+  {
+   "id": "s57",
+   "kind": "seal",
+   "ch": 6,
+   "text": "Next is Capricorn's January, with the New Moon in their sign. If you love a Capricorn, send this to them."
+  },
+  {
+   "id": "s58",
+   "kind": "seal",
+   "ch": 6,
+   "text": "Pisces, you don't have to drown to prove you care. You're allowed to float."
+  }
+ ]
+}

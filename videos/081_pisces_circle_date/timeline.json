@@ -1,0 +1,388 @@
+{
+ "duration": 33.092,
+ "segments": [
+  {
+   "id": "hook",
+   "text": "Pisces, January has five dates for you. Which one will you circle?",
+   "start": 0.12,
+   "end": 4.868,
+   "words": [
+    {
+     "w": "Pisces,",
+     "t": 0.12
+    },
+    {
+     "w": "January",
+     "t": 0.734
+    },
+    {
+     "w": "has",
+     "t": 1.237
+    },
+    {
+     "w": "five",
+     "t": 1.516
+    },
+    {
+     "w": "dates",
+     "t": 1.852
+    },
+    {
+     "w": "for",
+     "t": 2.243
+    },
+    {
+     "w": "you.",
+     "t": 2.522
+    },
+    {
+     "w": "Which",
+     "t": 2.969
+    },
+    {
+     "w": "one",
+     "t": 3.36
+    },
+    {
+     "w": "will",
+     "t": 3.639
+    },
+    {
+     "w": "you",
+     "t": 3.974
+    },
+    {
+     "w": "circle?",
+     "t": 4.254
+    }
+   ]
+  },
+  {
+   "id": "d7",
+   "day": 7,
+   "note": "a new circle finds you",
+   "text": "January 7th. A new circle finds you.",
+   "start": 5.168,
+   "end": 8.165,
+   "words": [
+    {
+     "w": "January",
+     "t": 5.168
+    },
+    {
+     "w": "7th.",
+     "t": 5.73
+    },
+    {
+     "w": "A",
+     "t": 6.23
+    },
+    {
+     "w": "new",
+     "t": 6.417
+    },
+    {
+     "w": "circle",
+     "t": 6.729
+    },
+    {
+     "w": "finds",
+     "t": 7.229
+    },
+    {
+     "w": "you.",
+     "t": 7.666
+    }
+   ]
+  },
+  {
+   "id": "d8",
+   "day": 8,
+   "note": "your gift gets seen",
+   "text": "The 8th. Your gift gets seen.",
+   "start": 8.465,
+   "end": 10.521,
+   "words": [
+    {
+     "w": "The",
+     "t": 8.465
+    },
+    {
+     "w": "8th.",
+     "t": 8.722
+    },
+    {
+     "w": "Your",
+     "t": 9.134
+    },
+    {
+     "w": "gift",
+     "t": 9.442
+    },
+    {
+     "w": "gets",
+     "t": 9.75
+    },
+    {
+     "w": "seen.",
+     "t": 10.059
+    }
+   ]
+  },
+  {
+   "id": "d12",
+   "day": 12,
+   "note": "the past knocks",
+   "text": "The 12th. Mars turns back in your house of love. Someone from your past comes back into view.",
+   "start": 10.821,
+   "end": 17.727,
+   "words": [
+    {
+     "w": "The",
+     "t": 10.821
+    },
+    {
+     "w": "12th.",
+     "t": 11.114
+    },
+    {
+     "w": "Mars",
+     "t": 11.641
+    },
+    {
+     "w": "turns",
+     "t": 11.992
+    },
+    {
+     "w": "back",
+     "t": 12.401
+    },
+    {
+     "w": "in",
+     "t": 12.753
+    },
+    {
+     "w": "your",
+     "t": 12.987
+    },
+    {
+     "w": "house",
+     "t": 13.338
+    },
+    {
+     "w": "of",
+     "t": 13.747
+    },
+    {
+     "w": "love.",
+     "t": 13.982
+    },
+    {
+     "w": "Someone",
+     "t": 14.508
+    },
+    {
+     "w": "from",
+     "t": 15.035
+    },
+    {
+     "w": "your",
+     "t": 15.386
+    },
+    {
+     "w": "past",
+     "t": 15.737
+    },
+    {
+     "w": "comes",
+     "t": 16.089
+    },
+    {
+     "w": "back",
+     "t": 16.498
+    },
+    {
+     "w": "into",
+     "t": 16.849
+    },
+    {
+     "w": "view.",
+     "t": 17.2
+    }
+   ]
+  },
+  {
+   "id": "d20",
+   "day": 20,
+   "note": "your dreams get loud",
+   "text": "The 20th. Your dreams get loud.",
+   "start": 18.027,
+   "end": 20.404,
+   "words": [
+    {
+     "w": "The",
+     "t": 18.027
+    },
+    {
+     "w": "20th.",
+     "t": 18.31
+    },
+    {
+     "w": "Your",
+     "t": 18.82
+    },
+    {
+     "w": "dreams",
+     "t": 19.159
+    },
+    {
+     "w": "get",
+     "t": 19.612
+    },
+    {
+     "w": "loud.",
+     "t": 19.895
+    }
+   ]
+  },
+  {
+   "id": "d22",
+   "day": 22,
+   "note": "you decide",
+   "text": "And the 22nd. The Full Moon. This is when you decide.",
+   "start": 20.704,
+   "end": 24.792,
+   "words": [
+    {
+     "w": "And",
+     "t": 20.704
+    },
+    {
+     "w": "the",
+     "t": 20.992
+    },
+    {
+     "w": "22nd.",
+     "t": 21.28
+    },
+    {
+     "w": "The",
+     "t": 21.798
+    },
+    {
+     "w": "Full",
+     "t": 22.086
+    },
+    {
+     "w": "Moon.",
+     "t": 22.431
+    },
+    {
+     "w": "This",
+     "t": 22.95
+    },
+    {
+     "w": "is",
+     "t": 23.295
+    },
+    {
+     "w": "when",
+     "t": 23.525
+    },
+    {
+     "w": "you",
+     "t": 23.871
+    },
+    {
+     "w": "decide.",
+     "t": 24.159
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "pre": 0.8,
+   "text": "Comment the date you circled. The full reading is on my channel. Follow, so you don't miss it.",
+   "start": 25.892,
+   "end": 32.442,
+   "words": [
+    {
+     "w": "Comment",
+     "t": 25.892
+    },
+    {
+     "w": "the",
+     "t": 26.379
+    },
+    {
+     "w": "date",
+     "t": 26.65
+    },
+    {
+     "w": "you",
+     "t": 26.974
+    },
+    {
+     "w": "circled.",
+     "t": 27.245
+    },
+    {
+     "w": "The",
+     "t": 27.895
+    },
+    {
+     "w": "full",
+     "t": 28.165
+    },
+    {
+     "w": "reading",
+     "t": 28.49
+    },
+    {
+     "w": "is",
+     "t": 28.977
+    },
+    {
+     "w": "on",
+     "t": 29.194
+    },
+    {
+     "w": "my",
+     "t": 29.41
+    },
+    {
+     "w": "channel.",
+     "t": 29.627
+    },
+    {
+     "w": "Follow,",
+     "t": 30.276
+    },
+    {
+     "w": "so",
+     "t": 30.872
+    },
+    {
+     "w": "you",
+     "t": 31.088
+    },
+    {
+     "w": "don't",
+     "t": 31.359
+    },
+    {
+     "w": "miss",
+     "t": 31.738
+    },
+    {
+     "w": "it.",
+     "t": 32.063
+    }
+   ]
+  }
+ ],
+ "style": "healing",
+ "format": "circle",
+ "ending": "loop",
+ "palette": "royal"
+}

@@ -84,7 +84,7 @@ window.init=async()=>{const v='../'+new URLSearchParams(location.search).get('v'
   if(L==='tiers')B.innerHTML='<div class="tiers">'+S.tiers.map((t,k)=>`<div class="tier"><h4 style="background:${TC[k%TC.length]}">${t[0]}<small>${t[1]}</small></h4><div>${t[2].map(x=>`<p><i>${x[0]}</i>${x[1]}</p>`).join('')}</div></div>`).join('')+'</div>';
   if(L==='versus')B.innerHTML=`<div class="vs">${['l','r'].map(s=>{const c=s==='l'?S.left:S.right;return `<div class="col ${s}"><h4>${c.title}</h4>${c.rows.map((x,k)=>`<p><em>${ord(k+1)}</em><i>${x[0]}</i>${x[1]}</p>`).join('')}</div>`}).join('')}</div>`;
   await document.fonts.ready;
-  const T=document.getElementById('ttl');let f=96;while(T.offsetWidth>980&&f>60){T.style.fontSize=(--f)+'px'}
+  const T=document.getElementById('ttl');let f=96;while(T.scrollWidth>T.clientWidth&&f>56){T.style.fontSize=(--f)+"px"}if(f<96)T.style.fontSize=(f-6)+"px";
   H=[...document.querySelectorAll('.tile,.msg,.tier,.col p')];
   document.querySelectorAll('.tile span').forEach(s=>{let fs=parseFloat(getComputedStyle(s).fontSize);const box=s.closest('.tile')||s.parentElement;while(s.scrollWidth>box.clientWidth-24&&fs>20)s.style.fontSize=(--fs)+'px'});
   // tiers/phone: shrink the whole body if it overflows

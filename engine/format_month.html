@@ -1,0 +1,106 @@
+<!doctype html><html><head><meta charset="utf-8">
+<!-- "month" (2026-12-22, CLAUDE.md §3b): LONG 16:9 monthly reading (one sign, one month, ~8 min). Render with VW=1920 VH=1080 (FPS=24 optional).
+     Purple velvet table, a candle, gold-ink date that writes itself, one gold-line tarot card turns over per chapter, a date strip along the bottom, karaoke subtitles.
+     script.json: sign, glyph, month ("JANUARY 2027"), next (next sign name), chapters [{date, title, sky, card}] (card = key in CARDS below or "back"),
+     segments [{id, ch (chapter index; -1 = hook), kind: "hook"|"chapter"|"answer"|"seal", text}]; answer segments may carry "reveal": ["JAN 12","JAN 22"]. -->
+<style>
+@font-face{font-family:Cinzel;font-weight:600;src:url("../node_modules/@fontsource/cinzel/files/cinzel-latin-600-normal.woff2")}
+@font-face{font-family:Cormorant;font-weight:500;font-style:italic;src:url("../node_modules/@fontsource/cormorant-garamond/files/cormorant-garamond-latin-500-italic.woff2")}
+@font-face{font-family:Grotesk;font-weight:500;src:url("../node_modules/@fontsource/space-grotesk/files/space-grotesk-latin-500-normal.woff2")}
+@font-face{font-family:Fell;src:url("../node_modules/@fontsource/im-fell-english/files/im-fell-english-latin-400-normal.woff2")}
+@font-face{font-family:DejaVu;src:url("../node_modules/dejavu-fonts-ttf/ttf/DejaVuSans.ttf")}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1920px;height:1080px;overflow:hidden;background:#14081f}
+#cloth{position:absolute;inset:0;background:radial-gradient(70% 90% at 62% 55%,#4a2270 0%,#2d1150 45%,#14081f 100%)}
+canvas{position:absolute;inset:0}
+#top{position:absolute;left:80px;top:54px;font:600 30px Cinzel;letter-spacing:.22em;color:#f6d49a;opacity:.85}
+#top span{color:#ffc79a;font-family:DejaVu;margin-right:12px}
+#left{position:absolute;left:150px;top:190px;width:860px}
+#date{height:230px}
+#ctitle{font:600 58px/1.1 Cinzel;color:#fff3dc;margin-top:10px;text-shadow:0 4px 20px rgba(10,2,24,.8)}
+#csky{font:500 italic 42px/1.25 Cormorant;color:#ffc79a;margin-top:18px}
+#card{position:absolute;left:1240px;top:150px;width:390px;height:650px;perspective:2200px}
+#card .in{position:absolute;inset:0;transform-style:preserve-3d}
+#card .f,#card .b{position:absolute;inset:0;backface-visibility:hidden;border-radius:22px;overflow:hidden;box-shadow:0 30px 70px rgba(5,0,15,.7)}
+#card .f{transform:rotateY(180deg)}
+#card svg{width:100%;height:100%}
+#cap{position:absolute;left:180px;right:180px;bottom:118px;text-align:center;font:500 44px/1.3 Grotesk;color:#fff6ea;text-shadow:0 3px 14px rgba(10,2,24,.95)}
+#cap b{color:#f6d49a;font-weight:500}
+#strip{position:absolute;left:0;right:0;bottom:34px;height:56px;display:flex;justify-content:center;gap:22px}
+#strip div{padding:8px 26px;border-radius:40px;border:2px solid rgba(246,212,154,.35);font:600 24px Cinzel;letter-spacing:.08em;color:rgba(246,212,154,.6)}
+#strip div.on{background:#f6d49a;color:#2d1150;border-color:#f6d49a;box-shadow:0 0 30px rgba(246,212,154,.5)}
+#strip div.done{color:#f6d49a;border-color:rgba(246,212,154,.7)}
+#big{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;pointer-events:none}
+#big h1{font:600 150px/1 Cinzel;letter-spacing:.08em;color:#f6d49a;text-shadow:0 0 60px rgba(246,212,154,.35)}
+#big h2{font:600 52px Cinzel;letter-spacing:.3em;color:#fff3dc;margin-top:18px}
+#big p{font:500 italic 50px Cormorant;color:#ffc79a;margin-top:28px}
+#sub{position:absolute;left:50%;top:640px;transform:translateX(-50%);padding:18px 56px;border-radius:60px;background:linear-gradient(180deg,#ff8f7a,#e9617a);color:#fff6ea;font:600 40px Cinzel;letter-spacing:.1em;opacity:0;white-space:nowrap;box-shadow:0 0 40px rgba(233,120,106,.5)}
+</style></head><body>
+<div id="cloth"></div><canvas id="fx" width="1920" height="1080"></canvas>
+<div id="top"></div><div id="left"><svg id="date" width="860" height="230" viewBox="0 0 860 230"></svg><div id="ctitle"></div><div id="csky"></div></div>
+<div id="card"><div class="in"><div class="b"></div><div class="f"></div></div></div>
+<div id="big"></div><div id="sub"><span style="font-family:DejaVu">🔔</span> SUBSCRIBE</div>
+<div id="cap"></div><div id="strip"></div>
+<script>
+const cl=x=>Math.min(1,Math.max(0,x)),eio=x=>{x=cl(x);return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2},rnd=i=>{const x=Math.sin(i*127.1+311.7)*43758.5453;return x-Math.floor(x)};
+const G='#f6d49a',G2='#c9a35f',A='#9fd4e6';
+const L=(d,w,c)=>`<path d="${d}" fill="none" stroke="${c||G}" stroke-width="${w||2}" stroke-linecap="round" stroke-linejoin="round"/>`;
+const cup=(x,y,s=1)=>L(`M${x-30*s} ${y} Q${x-30*s} ${y+52*s} ${x} ${y+58*s} Q${x+30*s} ${y+52*s} ${x+30*s} ${y}Z`,2)+`<ellipse cx="${x}" cy="${y}" rx="${30*s}" ry="${7*s}" fill="none" stroke="${G}" stroke-width="1.6"/>`+L(`M${x} ${y+58*s} L${x} ${y+92*s} M${x-20*s} ${y+98*s} Q${x} ${y+88*s} ${x+20*s} ${y+98*s}Z`,2);
+const fig=(x,y,s=1,arms)=>`<circle cx="${x}" cy="${y}" r="${12*s}" fill="none" stroke="${G}" stroke-width="2"/>`+L(`M${x} ${y+12*s} L${x} ${y+74*s} M${x} ${y+74*s} L${x-16*s} ${y+120*s} M${x} ${y+74*s} L${x+16*s} ${y+120*s}`+(arms||` M${x} ${y+30*s} L${x-26*s} ${y+58*s} M${x} ${y+30*s} L${x+26*s} ${y+58*s}`),2);
+const waves=y=>L(`M24 ${y} Q62 ${y-14} 100 ${y} T176 ${y} T252 ${y} T290 ${y}`,1.5,A)+L(`M24 ${y+22} Q62 ${y+8} 100 ${y+22} T176 ${y+22} T252 ${y+22} T290 ${y+22}`,1.2,A);
+const star=(x,y,R,r)=>{let p='';for(let i=0;i<16;i++){const a=i*Math.PI/8-Math.PI/2,q=i%2?r:R;p+=(i?'L':'M')+(x+Math.cos(a)*q).toFixed(1)+' '+(y+Math.sin(a)*q).toFixed(1)}return `<path d="${p}Z" fill="rgba(246,212,154,.25)" stroke="${G}" stroke-width="1.6"/>`};
+const CARDS={
+ three_cups:['III · THREE OF CUPS',`${[90,150,210].map((x,i)=>cup(x,150-(i==1?24:0),.9)+L(`M${x} ${150-(i==1?24:0)} l0 -28`,1.4,A)).join('')}${fig(90,250,.8,' M90 274 L70 236 M90 274 L110 236')}${fig(150,240,.8,' M150 264 L130 226 M150 264 L170 226')}${fig(210,250,.8,' M210 274 L190 236 M210 274 L230 236')}${[60,110,190,240].map(x=>L(`M${x} 400 q6 -24 0 -40 M${x} 372 q12 -6 14 -18`,1.4,A)).join('')}`],
+ page_cups:['PAGE OF CUPS',`${waves(380)}${fig(140,150,1.2,' M140 186 L196 212 M140 186 L110 240')}${cup(210,170,.8)}${L('M200 166 q12 -22 26 -6 q-10 6 -6 14',1.8,A)}<circle cx="214" cy="160" r="3" fill="${G}"/>`],
+ six_cups:['VI · SIX OF CUPS',`${[70,130,190,250].map(x=>cup(x,250,.55)).join('')}${[100,200].map(x=>cup(x,140,.55)).join('')}${[70,130,190,250,100,200].map((x,i)=>L(`M${x} ${i<4?246:136} l-6 -18 M${x} ${i<4?246:136} l6 -20`,1.3,A)+`<circle cx="${x-6}" cy="${(i<4?246:136)-22}" r="5" fill="none" stroke="${A}"/>`).join('')}${L('M40 400 L40 350 L80 320 L120 350 L120 400 Z M70 400 L70 372 L90 372 L90 400',1.6,G2)}`],
+ hermit:['IX · THE HERMIT',`${L('M40 410 L120 300 L170 340 L260 230',1.6,G2)}${L('M150 120 Q120 140 118 260 L118 330 L196 330 L192 250 Q186 140 150 120Z',2.2)}${L('M150 120 Q168 150 160 190',1.6)}${L('M196 230 L230 230 L230 380',2)}<rect x="216" y="236" width="28" height="36" rx="4" fill="rgba(246,212,154,.25)" stroke="${G}" stroke-width="1.8"/>${star(230,254,12,4)}`],
+ temperance:['XIV · TEMPERANCE',`${[-1,1].map(d=>L(`M150 170 Q${150+d*90} 90 ${150+d*120} 150 Q${150+d*80} 160 ${150+d*30} 200`,1.6)).join('')}<circle cx="150" cy="130" r="16" fill="none" stroke="${G}" stroke-width="2"/>${L('M150 146 L150 300 M120 300 L180 300',2)}${cup(104,220,.55)}${cup(196,250,.55)}${L('M110 220 Q150 200 190 250',2.4,A)}${L('M80 380 Q150 340 220 380',1.4,G2)}${L('M40 420 Q150 400 260 420',1.4,A)}`],
+ star:['XVII · THE STAR',`${star(150,110,48,14)}${[[60,80],[240,80],[70,170],[230,170],[150,200],[100,40],[200,40]].map(([x,y])=>star(x,y,12,4)).join('')}${fig(150,250,.8,' M150 274 L110 300 M150 274 L190 300')}${L('M110 300 Q100 340 120 380 M190 300 Q200 340 180 380',1.8,A)}${waves(400)}`],
+};
+const frame=(inner,title)=>`<svg viewBox="0 0 300 500"><defs><linearGradient id="cb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a1450"/><stop offset="1" stop-color="#140828"/></linearGradient></defs><rect width="300" height="500" fill="url(#cb)"/><rect x="12" y="12" width="276" height="476" rx="12" fill="none" stroke="${G}" stroke-width="2"/><rect x="20" y="20" width="260" height="460" rx="8" fill="none" stroke="${G2}" stroke-width="1"/>${inner||''}${title?`<line x1="40" y1="430" x2="260" y2="430" stroke="${G2}"/><text x="150" y="462" text-anchor="middle" fill="${G}" font-family="Cinzel" font-size="${title.length>18?15:17}" letter-spacing="2">${title}</text>`:''}</svg>`;
+const BACK=()=>frame([...Array(17)].map((_,i)=>{const a=Math.PI*i/16;return `<line x1="150" y1="250" x2="${150+Math.cos(a)*120}" y2="${250-Math.sin(a)*120}" stroke="${G2}" stroke-width="1.1"/>`}).join('')+`<circle cx="150" cy="250" r="60" fill="#140828" stroke="${G}" stroke-width="2"/><text x="150" y="272" text-anchor="middle" font-family="DejaVu" font-size="60" fill="${G}">${S.glyph}</text>`+`<circle cx="150" cy="250" r="140" fill="none" stroke="${G2}" stroke-width="1"/>`);
+let TL,S,CH=[],cur=-2;
+window.init=async()=>{const v='../'+new URLSearchParams(location.search).get('v')+'/';TL=await (await fetch(v+'timeline.json')).json();S=await (await fetch(v+'script.json')).json();
+  document.getElementById('top').innerHTML=`<span>${S.glyph}</span>${S.sign} · ${S.month}`;
+  document.querySelector('#card .b').innerHTML=BACK();
+  document.getElementById('strip').innerHTML=S.chapters.map(c=>`<div>${c.date}</div>`).join('');
+  await document.fonts.ready;};
+function caption(s,t){if(!s||!s.words)return '';const W=s.words;let k=0;for(let i=0;i<W.length;i++)if(t>=W[i].t-.05)k=i;
+  // chunks end at sentence marks or 9 words
+  let st=0,chunks=[];for(let i=0;i<W.length;i++){if(i-st>=8||/[.?!,:]$/.test(W[i].w)&&i-st>=3||i===W.length-1){chunks.push([st,i]);st=i+1}}
+  const c=chunks.find(c=>k>=c[0]&&k<=c[1])||chunks[0];
+  return W.slice(c[0],c[1]+1).map((w,i)=>c[0]+i<=k?(c[0]+i===k?`<b>${w.w}</b>`:w.w):`<span style="opacity:.35">${w.w}</span>`).join(' ');}
+function dateInk(txt,p){ // gold ink: letters appear left to right with a soft blur front
+  const n=txt.length;return `<defs><linearGradient id="ink" x1="0" x2="1"><stop offset="${cl(p*1.1-.08)}" stop-color="${G}"/><stop offset="${cl(p*1.1)}" stop-color="${G}" stop-opacity="0"/></linearGradient></defs>
+   <text x="0" y="190" font-family="Fell" font-size="${Math.min(200,1080/n).toFixed(0)}" fill="url(#ink)" letter-spacing="6">${txt}</text>`+`<path d="M4,214 L${(4+840*cl(p*1.2)).toFixed(0)},214" stroke="${G2}" stroke-width="3"/>`;}
+function fx(t){const c=document.getElementById('fx').getContext('2d');c.clearRect(0,0,1920,1080);
+  // velvet folds
+  for(let i=0;i<7;i++){c.strokeStyle='rgba(10,2,24,.18)';c.lineWidth=40;c.beginPath();c.moveTo(-100,200+i*150);c.bezierCurveTo(500,140+i*150+40*Math.sin(i),1300,260+i*150,2050,180+i*150);c.stroke();}
+  // candle on the left, bottom
+  const f=1+.06*Math.sin(t*9)+.04*Math.sin(t*5.3+1),x=90,y=880;
+  const g=c.createRadialGradient(x,y-150,0,x,y-150,520*f);g.addColorStop(0,'rgba(255,190,120,.32)');g.addColorStop(1,'rgba(255,150,80,0)');c.fillStyle=g;c.fillRect(0,0,1920,1080);
+  c.fillStyle='#f4e6cf';c.fillRect(x-30,y-120,60,200);c.fillStyle='#d49a5a';c.beginPath();c.ellipse(x,y+80,70,16,0,0,7);c.fill();
+  c.fillStyle='#ffd27a';c.beginPath();c.ellipse(x+2*Math.sin(t*7),y-152,12,30*f,0,0,7);c.fill();c.fillStyle='#fff3dc';c.beginPath();c.ellipse(x+1.5*Math.sin(t*7),y-144,5,13*f,0,0,7);c.fill();
+  // floating gold dust
+  for(let i=0;i<70;i++){const r=rnd(i),r2=rnd(i+40),X=(r*1920+t*(4+r2*8))%1920,Y=(r2*1080-t*(6+r*10)%1080+1080)%1080;c.fillStyle=`rgba(246,212,154,${.15+.35*Math.abs(Math.sin(t*.7+i))})`;c.beginPath();c.arc(X,Y,1+r*2,0,7);c.fill();}}
+window.setFrame=t=>{fx(t);const G_=TL.segments,T=TL.duration;let k=0;for(let i=0;i<G_.length;i++)if(t>=G_[i].start-.2)k=i;
+  const s=G_[k],sc=S.segments[k]||{},kind=sc.kind||'chapter',ch=sc.ch??-1;
+  // chapter start = first segment with this ch
+  const cs=G_.find((g,i)=>(S.segments[i]||{}).ch===ch&&(S.segments[i]||{}).kind==='chapter'),u=cs?t-cs.start:0;
+  const C=S.chapters[ch]||null,big=document.getElementById('big'),left=document.getElementById('left'),card=document.querySelector('#card .in'),cardBox=document.getElementById('card'),sub=document.getElementById('sub');
+  if(ch!==cur){cur=ch;if(C&&C.card&&CARDS[C.card])document.querySelector('#card .f').innerHTML=frame(CARDS[C.card][1],CARDS[C.card][0]);}
+  [...document.getElementById('strip').children].forEach((d,i)=>{d.className=i===ch&&kind==='chapter'?'on':i<ch||kind!=='chapter'&&ch>=S.chapters.length-1?'done':'';});
+  sub.style.opacity=0;
+  if(kind==='chapter'&&C){big.innerHTML='';left.style.opacity=cl(u/.6);cardBox.style.opacity=1;
+    document.getElementById('date').innerHTML=dateInk(C.date,cl(u/2.2));document.getElementById('ctitle').textContent=C.title;document.getElementById('csky').textContent=C.sky;
+    const flip=eio((u-1.2)/1.2);card.style.transform=`rotateY(${180*flip}deg) translateY(${8*Math.sin(t*.8)}px) rotateZ(${1.2*Math.sin(t*.5)}deg)`;}
+  else{left.style.opacity=0;const hs=G_.findIndex((g,i)=>(S.segments[i]||{}).kind===kind),u2=t-G_[hs].start;
+    card.style.transform=`rotateY(0deg) translateY(${8*Math.sin(t*.8)}px)`;cardBox.style.opacity=kind==='hook'?.0:.0;
+    if(kind==='hook')big.innerHTML=`<h1 style="opacity:${cl(u2/.8)}"><span style="font-family:DejaVu;font-size:.8em">${S.glyph}</span> ${S.sign}</h1><h2 style="opacity:${cl((u2-.6)/.8)}">${S.month}</h2><p style="opacity:${cl((u2-1.4)/.8)}">${S.hookline}</p><div style="display:flex;gap:26px;margin-top:50px">${S.chapters.map((c,i)=>{const q=eio((u2-4-i*5)/1.2);return `<div style="width:120px;height:200px;opacity:${q};transform:translateY(${(1-q)*40+6*Math.sin(t*.9+i)}px) rotate(${(i-2.5)*3}deg)">${BACK()}</div>`}).join('')}</div>`;
+    if(kind==='answer'){const R=sc.reveal||[];big.innerHTML=`<h2 style="letter-spacing:.2em">${S.answer_title||'SO WHICH DATE IS YOURS?'}</h2>`+(R.length?`<div style="display:flex;gap:60px;margin-top:40px">${R.map((r,i)=>`<div style="opacity:${cl((u2-.8-i*1.6)/.6)};text-align:center"><div style="font:400 120px Fell;color:#f6d49a">${r[0]}</div><div style="font:500 italic 44px Cormorant;color:#ffc79a">${r[1]}</div></div>`).join('')}</div>`:'');}
+    if(kind==='seal'){const q=eio(u2/1.2);big.innerHTML=`<svg width="260" height="260" viewBox="0 0 260 260" style="transform:scale(${.6+.4*q}) rotate(${-10*(1-q)}deg)"><path d="M30,130 C20,50 80,20 130,26 C200,18 240,70 234,130 C240,200 190,238 130,232 C60,240 24,196 30,130Z" fill="#c9503f"/><circle cx="130" cy="130" r="86" fill="#e9786a"/><circle cx="130" cy="130" r="70" fill="none" stroke="#fff3dc" stroke-width="3" opacity=".6"/><text x="130" y="160" text-anchor="middle" font-family="DejaVu" font-size="90" fill="#fff3dc">${S.glyph}</text></svg><p style="margin-top:10px">comment “sealed, ${S.sign.charAt(0)+S.sign.slice(1).toLowerCase()}”</p><p style="font-size:36px;margin-top:8px;color:#fff3dc;opacity:.85">next: ${S.next}’s January</p>`;
+      sub.style.opacity=cl((u2-1.5)/.4);sub.style.transform=`translateX(-50%) translateY(170px) scale(${1+.03*Math.sin(t*5)})`;}
+  }
+  document.getElementById('cap').innerHTML=caption(s,t);
+};
+</script></body></html>

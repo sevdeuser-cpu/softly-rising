@@ -1,0 +1,17 @@
+{
+ "title": "Letters You Never Got: Aries",
+ "format": "letter", "technique": "ink letter on a night train (2nd)", "palette": "dusk", "ending": "loop", "style": "dawn", "look": {"style": "dawn"}, "desk": "train",
+ "voice": "af_nicole:0.7,af_heart:0.3", "speed": 1.05, "gap": 0.42,
+ "letters": "aries.js", "series": "LETTERS YOU NEVER GOT", "seal": "♈", "name": "Aries", "nextseal": "♊", "nextname": "Gemini",
+ "hooklines": ["Aries, read this", "before you rush off."], "ctalines": ["Tomorrow: Gemini.", "Don’t miss yours."],
+ "keys": ["first", "loudly", "alone", "worth", "brave"],
+ "segments": [
+  {"id": "hook", "text": "Aries, read this before you rush off to the next fight."},
+  {"id": "p1", "title": "1", "sketch": "door", "text": "You're the first one through every door. The first to stand up for the people you love."},
+  {"id": "p2", "title": "2", "sketch": "fire", "text": "People think your fire is anger. It never was. You just care loudly."},
+  {"id": "p3", "title": "3", "sketch": "alone", "text": "And when the fight is over, everyone goes home. And you stand there alone, still shaking."},
+  {"id": "p4", "title": "4", "sketch": "summit", "text": "But here's what nobody told you. You don't have to win to be worth staying for."},
+  {"id": "p5", "title": "5", "sketch": "rest", "text": "So tonight, put the sword down. Let someone else be brave for you."},
+  {"id": "cta", "text": "Tomorrow, the letter is for Gemini. Follow, so yours finds you."}
+ ]
+}

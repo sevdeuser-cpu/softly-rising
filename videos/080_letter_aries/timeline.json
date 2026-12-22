@@ -1,0 +1,473 @@
+{
+ "duration": 38.331,
+ "segments": [
+  {
+   "id": "hook",
+   "text": "Aries, read this before you rush off to the next fight.",
+   "start": 0.12,
+   "end": 3.552,
+   "words": [
+    {
+     "w": "Aries,",
+     "t": 0.12
+    },
+    {
+     "w": "read",
+     "t": 0.603
+    },
+    {
+     "w": "this",
+     "t": 0.893
+    },
+    {
+     "w": "before",
+     "t": 1.183
+    },
+    {
+     "w": "you",
+     "t": 1.57
+    },
+    {
+     "w": "rush",
+     "t": 1.812
+    },
+    {
+     "w": "off",
+     "t": 2.102
+    },
+    {
+     "w": "to",
+     "t": 2.343
+    },
+    {
+     "w": "the",
+     "t": 2.537
+    },
+    {
+     "w": "next",
+     "t": 2.779
+    },
+    {
+     "w": "fight.",
+     "t": 3.069
+    }
+   ]
+  },
+  {
+   "id": "p1",
+   "title": "1",
+   "sketch": "door",
+   "text": "You're the first one through every door. The first to stand up for the people you love.",
+   "start": 3.972,
+   "end": 9.668,
+   "words": [
+    {
+     "w": "You're",
+     "t": 3.972
+    },
+    {
+     "w": "the",
+     "t": 4.39
+    },
+    {
+     "w": "first",
+     "t": 4.651
+    },
+    {
+     "w": "one",
+     "t": 5.017
+    },
+    {
+     "w": "through",
+     "t": 5.278
+    },
+    {
+     "w": "every",
+     "t": 5.749
+    },
+    {
+     "w": "door.",
+     "t": 6.115
+    },
+    {
+     "w": "The",
+     "t": 6.585
+    },
+    {
+     "w": "first",
+     "t": 6.846
+    },
+    {
+     "w": "to",
+     "t": 7.212
+    },
+    {
+     "w": "stand",
+     "t": 7.421
+    },
+    {
+     "w": "up",
+     "t": 7.787
+    },
+    {
+     "w": "for",
+     "t": 7.996
+    },
+    {
+     "w": "the",
+     "t": 8.257
+    },
+    {
+     "w": "people",
+     "t": 8.519
+    },
+    {
+     "w": "you",
+     "t": 8.937
+    },
+    {
+     "w": "love.",
+     "t": 9.198
+    }
+   ]
+  },
+  {
+   "id": "p2",
+   "title": "2",
+   "sketch": "fire",
+   "text": "People think your fire is anger. It never was. You just care loudly.",
+   "start": 10.088,
+   "end": 15.266,
+   "words": [
+    {
+     "w": "People",
+     "t": 10.088
+    },
+    {
+     "w": "think",
+     "t": 10.559
+    },
+    {
+     "w": "your",
+     "t": 10.971
+    },
+    {
+     "w": "fire",
+     "t": 11.324
+    },
+    {
+     "w": "is",
+     "t": 11.677
+    },
+    {
+     "w": "anger.",
+     "t": 11.912
+    },
+    {
+     "w": "It",
+     "t": 12.501
+    },
+    {
+     "w": "never",
+     "t": 12.736
+    },
+    {
+     "w": "was.",
+     "t": 13.148
+    },
+    {
+     "w": "You",
+     "t": 13.619
+    },
+    {
+     "w": "just",
+     "t": 13.913
+    },
+    {
+     "w": "care",
+     "t": 14.266
+    },
+    {
+     "w": "loudly.",
+     "t": 14.619
+    }
+   ]
+  },
+  {
+   "id": "p3",
+   "title": "3",
+   "sketch": "alone",
+   "text": "And when the fight is over, everyone goes home. And you stand there alone, still shaking.",
+   "start": 15.686,
+   "end": 22.011,
+   "words": [
+    {
+     "w": "And",
+     "t": 15.686
+    },
+    {
+     "w": "when",
+     "t": 15.963
+    },
+    {
+     "w": "the",
+     "t": 16.296
+    },
+    {
+     "w": "fight",
+     "t": 16.574
+    },
+    {
+     "w": "is",
+     "t": 16.962
+    },
+    {
+     "w": "over,",
+     "t": 17.184
+    },
+    {
+     "w": "everyone",
+     "t": 17.683
+    },
+    {
+     "w": "goes",
+     "t": 18.238
+    },
+    {
+     "w": "home.",
+     "t": 18.571
+    },
+    {
+     "w": "And",
+     "t": 19.07
+    },
+    {
+     "w": "you",
+     "t": 19.348
+    },
+    {
+     "w": "stand",
+     "t": 19.625
+    },
+    {
+     "w": "there",
+     "t": 20.013
+    },
+    {
+     "w": "alone,",
+     "t": 20.402
+    },
+    {
+     "w": "still",
+     "t": 20.957
+    },
+    {
+     "w": "shaking.",
+     "t": 21.345
+    }
+   ]
+  },
+  {
+   "id": "p4",
+   "title": "4",
+   "sketch": "summit",
+   "text": "But here's what nobody told you. You don't have to win to be worth staying for.",
+   "start": 22.431,
+   "end": 27.295,
+   "words": [
+    {
+     "w": "But",
+     "t": 22.431
+    },
+    {
+     "w": "here's",
+     "t": 22.674
+    },
+    {
+     "w": "what",
+     "t": 23.063
+    },
+    {
+     "w": "nobody",
+     "t": 23.355
+    },
+    {
+     "w": "told",
+     "t": 23.744
+    },
+    {
+     "w": "you.",
+     "t": 24.036
+    },
+    {
+     "w": "You",
+     "t": 24.425
+    },
+    {
+     "w": "don't",
+     "t": 24.669
+    },
+    {
+     "w": "have",
+     "t": 25.009
+    },
+    {
+     "w": "to",
+     "t": 25.301
+    },
+    {
+     "w": "win",
+     "t": 25.495
+    },
+    {
+     "w": "to",
+     "t": 25.739
+    },
+    {
+     "w": "be",
+     "t": 25.933
+    },
+    {
+     "w": "worth",
+     "t": 26.128
+    },
+    {
+     "w": "staying",
+     "t": 26.468
+    },
+    {
+     "w": "for.",
+     "t": 26.906
+    }
+   ]
+  },
+  {
+   "id": "p5",
+   "title": "5",
+   "sketch": "rest",
+   "text": "So tonight, put the sword down. Let someone else be brave for you.",
+   "start": 27.715,
+   "end": 32.312,
+   "words": [
+    {
+     "w": "So",
+     "t": 27.715
+    },
+    {
+     "w": "tonight,",
+     "t": 27.929
+    },
+    {
+     "w": "put",
+     "t": 28.571
+    },
+    {
+     "w": "the",
+     "t": 28.838
+    },
+    {
+     "w": "sword",
+     "t": 29.105
+    },
+    {
+     "w": "down.",
+     "t": 29.479
+    },
+    {
+     "w": "Let",
+     "t": 29.96
+    },
+    {
+     "w": "someone",
+     "t": 30.227
+    },
+    {
+     "w": "else",
+     "t": 30.709
+    },
+    {
+     "w": "be",
+     "t": 31.029
+    },
+    {
+     "w": "brave",
+     "t": 31.243
+    },
+    {
+     "w": "for",
+     "t": 31.617
+    },
+    {
+     "w": "you.",
+     "t": 31.884
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "text": "Tomorrow, the letter is for Gemini. Follow, so yours finds you.",
+   "start": 32.732,
+   "end": 37.561,
+   "words": [
+    {
+     "w": "Tomorrow,",
+     "t": 32.732
+    },
+    {
+     "w": "the",
+     "t": 33.488
+    },
+    {
+     "w": "letter",
+     "t": 33.779
+    },
+    {
+     "w": "is",
+     "t": 34.245
+    },
+    {
+     "w": "for",
+     "t": 34.477
+    },
+    {
+     "w": "Gemini.",
+     "t": 34.768
+    },
+    {
+     "w": "Follow,",
+     "t": 35.408
+    },
+    {
+     "w": "so",
+     "t": 36.048
+    },
+    {
+     "w": "yours",
+     "t": 36.281
+    },
+    {
+     "w": "finds",
+     "t": 36.688
+    },
+    {
+     "w": "you.",
+     "t": 37.095
+    }
+   ]
+  }
+ ],
+ "keys": [
+  "first",
+  "loudly",
+  "alone",
+  "worth",
+  "brave"
+ ],
+ "look": {
+  "style": "dawn"
+ },
+ "style": "dawn",
+ "format": "letter",
+ "ending": "loop",
+ "palette": "dusk"
+}
