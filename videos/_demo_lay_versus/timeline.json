@@ -1,0 +1,121 @@
+{
+ "duration": 11.333,
+ "segments": [
+  {
+   "id": "hook",
+   "text": "The signs who love the deepest, and say it the least. And no, number one isn't Cancer.",
+   "start": 0.12,
+   "end": 6.557,
+   "words": [
+    {
+     "w": "The",
+     "t": 0.12
+    },
+    {
+     "w": "signs",
+     "t": 0.407
+    },
+    {
+     "w": "who",
+     "t": 0.81
+    },
+    {
+     "w": "love",
+     "t": 1.097
+    },
+    {
+     "w": "the",
+     "t": 1.442
+    },
+    {
+     "w": "deepest,",
+     "t": 1.729
+    },
+    {
+     "w": "and",
+     "t": 2.419
+    },
+    {
+     "w": "say",
+     "t": 2.706
+    },
+    {
+     "w": "it",
+     "t": 2.994
+    },
+    {
+     "w": "the",
+     "t": 3.223
+    },
+    {
+     "w": "least.",
+     "t": 3.511
+    },
+    {
+     "w": "And",
+     "t": 4.085
+    },
+    {
+     "w": "no,",
+     "t": 4.373
+    },
+    {
+     "w": "number",
+     "t": 4.775
+    },
+    {
+     "w": "one",
+     "t": 5.235
+    },
+    {
+     "w": "isn't",
+     "t": 5.522
+    },
+    {
+     "w": "Cancer.",
+     "t": 5.925
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "pre": 2.4,
+   "text": "Is your sign right? Tell me.",
+   "start": 9.177,
+   "end": 10.763,
+   "words": [
+    {
+     "w": "Is",
+     "t": 9.177
+    },
+    {
+     "w": "your",
+     "t": 9.339
+    },
+    {
+     "w": "sign",
+     "t": 9.584
+    },
+    {
+     "w": "right?",
+     "t": 9.828
+    },
+    {
+     "w": "Tell",
+     "t": 10.234
+    },
+    {
+     "w": "me.",
+     "t": 10.479
+    }
+   ]
+  }
+ ],
+ "look": {
+  "style": "moonlight"
+ },
+ "style": "moonlight",
+ "format": "onescreen",
+ "ending": "loop",
+ "palette": "dusk"
+}

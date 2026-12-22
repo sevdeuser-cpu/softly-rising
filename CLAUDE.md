@@ -151,6 +151,17 @@ açıklamada "Like it if it read you. Follow for a new sign list every day." sat
 `softly-rising-rakip-analizi` her Pazartesi ve Perşembe 10:00'da kendi kanalı + benzer küçük kanalların en çok izlenen Shorts'larını inceler, §3b tablosunun yapılmamış satırlarını
 günceller ve bulguları §3c'ye yazar (son 3 analiz). Ses/palet/güvenlik kuralları değişmez; büyük değişiklikler kullanıcıya soru olarak gider. İlk sonuç: 066 tek ekran liste 1 günde 2.300 izlenme (diğerleri 20–300).
 
+## 3e. ERİŞİM VİDEOSU TASARIM ROTASYONU (22 Ara 2026, kullanıcı: "076 gibi hep aynı tasarım tekrara düşmesin, para kazanmayı riske atmayalım; yüksek etkileşim alan tonu bozmadan tasarımları değiştir")
+Neden: YouTube İş Ortağı Programı "tekrar eden / seri üretim" içeriği para kazanmadan çıkarabilir; 072/074/076 hep aynı iskelet (başlık kartı + 12 satır liste).
+**SABİT kalan (kazanan ton):** ilk karede başlık kutusu · "Ranked" / "(#1 Isn't X)" / "Each Zodiac Sign" başlık kalıbı · 12 burç ilk kareden tek ekranda okunur · satır ≤5 kelime, duyguya dokunur ·
+tek yorum pill'i · 8–11 sn, loop · kanal sesi + mor palet · açıklamada "Like it if it read you…".
+**DEĞİŞEN (her video):** ekranın ŞEKLİ. Aileler: `list` (`format_onescreen.html`, 12 satır, her seferinde yeni `set`) · `grid` (`engine/format_layouts.html`, 3×4 kart; `skin`: tarot / notes / moons) ·
+`phone` (tek telefonda 12 burcun mesajı; `skin`: drafts = gönderilmemiş, group) · `tiers` (S/A/B/C/D kademe listesi) · `versus` (iki sıralama sütunu yan yana). Yeni aile/skin yazmak serbest ve teşvik edilir.
+Kurallar: aynı aile arka arkaya iki erişim videosunda OLMAZ; bir aile son 6 erişim videosunda en fazla 2 kez; skin/fx/başlık kutusu rengi bir öncekinden farklı; kanca cümlesinin kalıbı da değişir
+(soru / "#1 isn't…" / "find your sign" / "stop on your sign"). `published.json`'a `layout` (ör. "grid/notes") yazılır. Demo kareler: `videos/_demo_lay_*` (076 verisiyle).
+Takvim ataması (22–30 Ara): 22 Cold Moon → grid/moons · 23 Misses Their Ex → phone/drafts ("unsent") · 24 Hiding Feelings → list (yeni set) · 25 Christmas → grid/notes ·
+26 Walls vs Heart → versus · 27 Luckiest in Love 2027 → tiers · 28 Changes Most 2027 → grid/tarot · 29 Fresh Start → list (yeni set) · 30 Finally Does in 2027 → phone/group.
+
 ## 3c. Rakip analizi (son bulgular — yalnız son 3 analiz tutulur)
 **21 Ara 2026 (2. analiz; arama "bu ay + Shorts": ranked / each zodiac sign / zodiac signs as / 2027, ~70 video, 19'unun kanal + süre + izlenmesi okundu):**
 - Kendi kanal: **71 abone** (18 Ara: 50). **072 "Ranked: Hardest to Forgive (#1 Isn't Scorpio)" = 24 bin** (20 Ara 5,5 bin → hâlâ büyüyor, en iyi); 066 "I'm Fine" 4,5 bin; 068 1 bin; 070 iki sütun eşleşme 930; mektuplar 80–207 (073 Yengeç 80); 047 dolunay storybook 330; 074 kart düzeni yeni (31 dk'da 2). → "Ranked 12→1 + (#1 Isn't X)" kalıbı doğrulandı.
@@ -192,6 +203,7 @@ günceller ve bulguları §3c'ye yazar (son 3 analiz). Ses/palet/güvenlik kural
 | countdown | `engine/format_countdown.html` | pulse | `hook:[3 SIGNS, alt satır, BÜYÜK]`, `emoji/emoji2`; item: `title, sign, rank(3,2,1), line`; loop destekli |
 | calendar | `engine/format_calendar.html` | ink + mühür | item: `sign, day, title, line`; uzun anlatımda `layout:"split"` (karaoke not kartı) |
 | pick | `engine/format_pick.html` | pick | v2 kart seç; segment `hook, wait, c1..c3 (title,num,icon: star/sun/wheel/moon/lovers/tower), cta`; `kicker, ctatitle` |
+| layouts | `engine/format_layouts.html` | (§3e) | erişim videosu, 12 burç tek ekran ama liste DEĞİL: `layout` grid (skin tarot/notes/moons) · phone (skin drafts/group, `chat`) · tiers (`tiers`) · versus (`left/right`); `title_box`, `lead`, `foot`, `fx` snow/stars/bokeh, `accent`; satırlar onescreen gibi `rows`+`rank` |
 | neonchat | `engine/format_neonchat.html` | beat | §4c mor neon tekniği; TEK kesintisiz grup sohbeti (S13); `group, clock, hook(HTML), kicker`; segment `msgs` ("> metin" = segmentin burcu, "Ad: metin" = gelen; "The Sky" altın) |
 | editorial | `engine/format_editorial.html` | healing (PROFILES) + mühür | §4c editoryal tekniği; S12 timeline: dev Bebas tarih, Mono ay ızgarası, mercan daire + HOME damgası, 3 tarihli yol çizgisi; `hook:[2 satır]`, `kicker`; segment `sign, day, title, planet, line` (<b> altın, <i> mercan) ya da `big` (twist/cta) |
 | howto | `engine/format_howto.html` | mystic (howto dalı) | §4c suluboya tekniği; S8 hesapla: akan boya lekeleri, DM Serif rakamlar; segment `rows [[etiket,değer,sonuç]]` / `sum,result` / `num,title,c[2 renk],line` (<i> mercan) |

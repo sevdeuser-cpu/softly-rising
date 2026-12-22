@@ -1,0 +1,117 @@
+<!doctype html><html><head><meta charset="utf-8">
+<!-- "layouts" (2026-12-22, CLAUDE.md §3e): REACH video, 8-12 s, all 12 signs readable on ONE screen from frame 0 — but NOT the 12-row list.
+     Same winning recipe as 072/076 (title box on frame 0, "Ranked"/"(#1 Isn't X)", <=5-word lines, one pill, loop), different SHAPE every time.
+     script.json "layout":
+       "grid"   : 3x4 tiles. rows [[rank?,glyph,name,phrase]] (rank:true -> number badge, #1 glows). "skin": "tarot" (gold-framed cards) | "notes" (pinned paper slips, handwriting) | "moons" (a moon phase on each tile)
+       "phone"  : one phone, one group chat; every sign sends one message. rows [[rank?,glyph,name,message]]. "chat": chat title, "skin": "drafts" (unsent, ranked) | "group"
+       "tiers"  : tier list. tiers [[letter, label, [[glyph,name],...]]] top to bottom
+       "versus" : two rankings side by side. left/right {title, rows:[[glyph,name]] x12 (1st..12th)}
+     "fx": "snow" | "stars" | "bokeh" (background motion) · "accent": optional colour of the title box. Every motion loops. -->
+<style>
+@font-face{font-family:Cinzel;font-weight:600;src:url("../node_modules/@fontsource/cinzel/files/cinzel-latin-600-normal.woff2")}
+@font-face{font-family:Cormorant;font-weight:500;font-style:italic;src:url("../node_modules/@fontsource/cormorant-garamond/files/cormorant-garamond-latin-500-italic.woff2")}
+@font-face{font-family:Grotesk;font-weight:500;src:url("../node_modules/@fontsource/space-grotesk/files/space-grotesk-latin-500-normal.woff2")}
+@font-face{font-family:Caveat;font-weight:700;src:url("../node_modules/@fontsource/caveat/files/caveat-latin-700-normal.woff2")}
+@font-face{font-family:Bebas;src:url("../node_modules/@fontsource/bebas-neue/files/bebas-neue-latin-400-normal.woff2")}
+@font-face{font-family:DejaVu;src:url("../node_modules/dejavu-fonts-ttf/ttf/DejaVuSans.ttf")}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#1a0a2e}
+#bg{position:absolute;inset:0;background:radial-gradient(120% 70% at 50% 110%,#5a2a8a 0%,#2d1150 45%,#14081f 100%)}
+canvas{position:absolute;inset:0}
+#lead{position:absolute;left:0;right:0;top:92px;text-align:center;font:500 34px Grotesk;letter-spacing:.3em;color:#ffc79a}
+#ttl{position:absolute;left:50%;top:146px;transform:translateX(-50%);max-width:980px;padding:24px 54px 26px;border-radius:18px;background:#f4e6cf;color:#2d1150;text-align:center;font:400 96px/.95 Bebas;letter-spacing:.02em;white-space:nowrap;box-shadow:0 16px 40px rgba(10,2,24,.55)}
+#ttl em{display:block;font:500 italic 50px/1.1 Cormorant;color:#a8463f;letter-spacing:0;margin-top:6px}
+#body{position:absolute;left:66px;right:66px;top:400px;bottom:330px}
+#foot{position:absolute;left:50%;top:1640px;transform:translateX(-50%);padding:14px 54px 18px;border-radius:60px;background:linear-gradient(180deg,#ff8f7a,#e9617a);color:#fff6ea;font:500 46px Grotesk;white-space:nowrap;box-shadow:0 0 40px rgba(233,120,106,.5)}
+/* grid */
+.grid{display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(4,1fr);gap:20px;height:100%}
+.tile{position:relative;border-radius:20px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:14px 12px}
+.tile i{font:normal 54px DejaVu;line-height:1}
+.tile b{font:600 27px Cinzel;margin-top:8px;letter-spacing:.02em}
+.tile span{font:500 31px/1.08 Grotesk;margin-top:8px}
+.tile em{position:absolute;left:12px;top:10px;font:400 44px Bebas;font-style:normal}
+.tarot .tile{background:linear-gradient(180deg,rgba(45,17,80,.92),rgba(26,10,46,.92));border:3px solid #d4a24c;box-shadow:inset 0 0 0 7px rgba(26,10,46,.9),inset 0 0 0 9px rgba(212,162,76,.6)}
+.tarot .tile i,.tarot .tile b{color:#f6d49a}.tarot .tile span{color:#fff6ea}.tarot .tile em{color:#ffc79a}
+.notes .tile{background:#f4e6cf;border-radius:4px;box-shadow:0 12px 22px rgba(10,2,24,.5)}
+.notes .tile:after{content:"";position:absolute;top:-10px;left:50%;width:22px;height:22px;margin-left:-11px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#f08a78,#c4473c)}
+.notes .tile i{color:#5a2a8a}.notes .tile b{color:#3b1462}.notes .tile span{font:700 38px/1 Caveat;color:#2d1150}.notes .tile em{color:#c4473c}
+.moons .tile{background:rgba(20,8,31,.78);border:2px solid rgba(246,212,154,.35);border-radius:50% 50% 22px 22px/36% 36% 22px 22px}
+.moons .tile i{color:#fff3dc}.moons .tile b{color:#f6d49a}.moons .tile span{color:#fff6ea}.moons .tile em{color:#ffc79a}
+.tile.one{box-shadow:0 0 0 5px #f6d49a,0 0 60px rgba(246,212,154,.7)!important}
+/* phone */
+.phone{position:absolute;left:0;right:0;top:-10px;bottom:-14px;border-radius:64px;background:#14081f;border:10px solid #3b1462;box-shadow:0 0 0 3px rgba(246,212,154,.5),0 30px 60px rgba(0,0,0,.6);padding:104px 24px 16px;overflow:hidden;display:flex;flex-direction:column;justify-content:space-between}
+.phone .bar{position:absolute;left:0;right:0;top:0;height:84px;background:#2d1150;display:flex;align-items:center;justify-content:center;font:600 30px Cinzel;color:#f6d49a;letter-spacing:.06em}
+.phone .bar:before{content:"";position:absolute;top:12px;left:50%;width:120px;height:10px;margin-left:-60px;border-radius:6px;background:#14081f}
+.msg{display:flex;align-items:center;gap:12px}
+.msg i{flex:none;width:58px;height:58px;border-radius:50%;background:#5a2a8a;color:#fff3dc;font:normal 32px DejaVu;display:flex;align-items:center;justify-content:center}
+.msg div{background:#2d1150;border-radius:30px 30px 30px 8px;padding:12px 24px 13px;max-width:800px;white-space:nowrap}
+.msg div b{font:600 26px Cinzel;color:#ffc79a;letter-spacing:.02em;margin-right:12px}
+.msg div span{font:500 35px/1.1 Grotesk;color:#fff6ea;white-space:nowrap}
+.msg div em{font:400 30px Bebas;font-style:normal;color:#e9786a;margin-right:10px}
+.phone .msg.one div{border:none;background:linear-gradient(180deg,#ffc79a,#e9786a)}.phone .msg.one div span,.phone .msg.one div em{color:#2d1150}.phone .msg.one div b{color:#3b1462}
+.drafts .msg div{border:2px dashed rgba(255,199,154,.55);background:rgba(45,17,80,.6)}
+/* tiers */
+.tiers{display:flex;flex-direction:column;gap:18px;height:100%}.tier{flex:1;display:flex;align-items:stretch;border-radius:16px;overflow:hidden;background:rgba(20,8,31,.7);border:2px solid rgba(246,212,154,.3)}
+.tier h4{flex:none;width:170px;display:flex;flex-direction:column;align-items:center;justify-content:center;font:400 104px/1 Bebas;color:#2d1150}
+.tier h4 small{font:500 23px Grotesk;text-align:center;letter-spacing:.06em;margin-top:2px}
+.tier div{flex:1;display:flex;flex-wrap:wrap;align-content:center;gap:12px;padding:14px 16px}
+.tier p{display:flex;align-items:center;gap:10px;padding:12px 24px 12px 14px;border-radius:40px;background:rgba(246,212,154,.12);font:600 36px Cinzel;color:#fff6ea}
+.tier p i{font:normal 42px DejaVu;color:#f6d49a}
+/* versus */
+.vs{display:grid;grid-template-columns:1fr 1fr;gap:22px;height:100%}
+.col{border-radius:24px;padding:18px 14px 10px;display:flex;flex-direction:column;background:rgba(20,8,31,.72);border:2.5px solid}
+.col h4{text-align:center;font:400 56px/1 Bebas;letter-spacing:.03em;margin-bottom:10px}
+.col p{flex:1;display:flex;align-items:center;gap:10px;border-radius:14px;padding:0 8px;font:600 31px Cinzel;color:#fff6ea}
+.col p em{width:58px;font:400 34px Bebas;font-style:normal;text-align:right}
+.col p i{font:normal 38px DejaVu;width:44px}
+.col.l{border-color:#8fb8c9}.col.l h4,.col.l em,.col.l i{color:#bfe0ea}
+.col.r{border-color:#e9786a}.col.r h4,.col.r em,.col.r i{color:#ffc79a}
+</style></head><body>
+<div id="bg"></div><canvas id="fx" width="1080" height="1920"></canvas>
+<svg id="fr" width="1080" height="1920" viewBox="0 0 1080 1920" style="position:absolute;inset:0"></svg>
+<div id="lead"></div><div id="ttl"></div><div id="body"></div><div id="foot"></div>
+<script>
+const cl=x=>Math.min(1,Math.max(0,x)),rnd=i=>{const x=Math.sin(i*127.1+311.7)*43758.5453;return x-Math.floor(x)};
+const TC=['#f6d49a','#ffc79a','#e9a08a','#c9a0dc','#9a86b0','#7c6a96'];
+let TL,S,H=[];
+const ord=n=>n+(n%10==1&&n!=11?'st':n%10==2&&n!=12?'nd':n%10==3&&n!=13?'rd':'th');
+window.init=async()=>{const v='../'+new URLSearchParams(location.search).get('v')+'/';TL=await (await fetch(v+'timeline.json')).json();S=await (await fetch(v+'script.json')).json();
+  document.getElementById('lead').textContent=S.lead||'';document.getElementById('ttl').innerHTML=S.title_box||S.bubble;document.getElementById('foot').textContent=S.foot;
+  if(S.accent)document.getElementById('ttl').style.background=S.accent;
+  const B=document.getElementById('body'),L=S.layout,row=r=>S.rank?r:['',...r];
+  if(L==='grid')B.innerHTML=`<div class="grid ${S.skin||'tarot'}">${S.rows.map(r=>{const[n,g,nm,ph]=row(r);return `<div class="tile${n=='1'?' one':''}">${n?`<em>${n}</em>`:''}<i>${g}</i><b>${nm}</b><span>${ph}</span></div>`}).join('')}</div>`;
+  if(L==='phone')B.innerHTML=`<div class="phone ${S.skin||'group'}"><div class="bar">${S.chat||'12 SIGNS'}</div>${S.rows.map(r=>{const[n,g,nm,ph]=row(r);return `<div class="msg${n=='1'?' one':''}"><i>${g}</i><div><span>${n?`<em>#${n}</em>`:''}</span><b>${nm}</b><span>${ph}</span></div></div>`}).join('')}</div>`;
+  if(L==='tiers')B.innerHTML='<div class="tiers">'+S.tiers.map((t,k)=>`<div class="tier"><h4 style="background:${TC[k%TC.length]}">${t[0]}<small>${t[1]}</small></h4><div>${t[2].map(x=>`<p><i>${x[0]}</i>${x[1]}</p>`).join('')}</div></div>`).join('')+'</div>';
+  if(L==='versus')B.innerHTML=`<div class="vs">${['l','r'].map(s=>{const c=s==='l'?S.left:S.right;return `<div class="col ${s}"><h4>${c.title}</h4>${c.rows.map((x,k)=>`<p><em>${ord(k+1)}</em><i>${x[0]}</i>${x[1]}</p>`).join('')}</div>`}).join('')}</div>`;
+  await document.fonts.ready;
+  const T=document.getElementById('ttl');let f=96;while(T.offsetWidth>980&&f>60){T.style.fontSize=(--f)+'px'}
+  H=[...document.querySelectorAll('.tile,.msg,.tier,.col p')];
+  document.querySelectorAll('.tile span').forEach(s=>{let fs=parseFloat(getComputedStyle(s).fontSize);const box=s.closest('.tile')||s.parentElement;while(s.scrollWidth>box.clientWidth-24&&fs>20)s.style.fontSize=(--fs)+'px'});
+  // tiers/phone: shrink the whole body if it overflows
+  document.querySelectorAll('.msg div').forEach(d=>{const sp=d.lastElementChild;let fs=35;while(d.offsetWidth>d.parentElement.clientWidth-74&&fs>24)sp.style.fontSize=(--fs)+'px'});
+  document.querySelectorAll('.tier div').forEach(d=>{let fs=36;while(d.scrollHeight>d.clientHeight+2&&fs>24)d.querySelectorAll('p').forEach(p=>p.style.fontSize=fs+'px'),fs--});
+};
+const cyc=(t,n,ph=0)=>((t/TL.duration*n+ph)%1+1)%1;
+function fx(t){const c=document.getElementById('fx').getContext('2d');c.clearRect(0,0,1080,1920);const k=S.fx||'stars';
+  for(let i=0;i<(k==='bokeh'?26:120);i++){const r=rnd(i),r2=rnd(i+50);
+    if(k==='snow'){const p=cyc(t,1,r2),x=r*1080+30*Math.sin(2*Math.PI*(p*2+r)),y=p*1980-30;c.fillStyle=`rgba(255,246,234,${.25+.45*r2})`;c.beginPath();c.arc(x,y,1.5+r*3.5,0,7);c.fill();}
+    else if(k==='bokeh'){const p=cyc(t,1,r2),x=r*1080,y=1980-p*2100,R=30+r2*70;const g=c.createRadialGradient(x,y,0,x,y,R);g.addColorStop(0,`rgba(255,199,154,${.12+.1*r})`);g.addColorStop(1,'rgba(255,199,154,0)');c.fillStyle=g;c.beginPath();c.arc(x,y,R,0,7);c.fill();}
+    else{const a=.2+.6*Math.abs(Math.sin(2*Math.PI*cyc(t,2,r))),x=r*1080,y=r2*1920;c.fillStyle=`rgba(255,240,220,${a})`;c.beginPath();c.arc(x,y,1+r2*2.2,0,7);c.fill();}}
+  if(S.skin==='moons')document.querySelectorAll('.tile').forEach((e,i)=>{});
+}
+function moonIcons(){ // draw a small moon phase behind each moon tile glyph (static, set once)
+  document.querySelectorAll('.moons .tile').forEach((e,i)=>{if(e.dataset.m)return;e.dataset.m=1;const f=i/11,s=document.createElementNS('http://www.w3.org/2000/svg','svg');s.setAttribute('width','90');s.setAttribute('height','90');s.style.cssText='position:absolute;top:10px;right:10px;opacity:.55';
+    const x=45+60*(f-.5)*2;s.innerHTML=`<defs><clipPath id="mc${i}"><circle cx="45" cy="45" r="30"/></clipPath></defs><circle cx="45" cy="45" r="30" fill="#fff3dc"/><circle cx="${x}" cy="45" r="30" fill="#14081f" clip-path="url(#mc${i})"/>`;e.appendChild(s)});}
+window.setFrame=t=>{fx(t);if(S.skin==='moons')moonIcons();
+  document.getElementById('fr').innerHTML=`<rect x="22" y="22" width="1036" height="1876" rx="26" fill="none" stroke="#3b1462" stroke-width="30"/><rect x="38" y="38" width="1004" height="1844" rx="18" fill="none" stroke="#f6d49a" stroke-width="2.5" opacity=".6"/>`;
+  document.getElementById('ttl').style.transform=`translateX(-50%) scale(${1+.015*Math.sin(2*Math.PI*cyc(t,4))})`;
+  document.getElementById('foot').style.transform=`translateX(-50%) scale(${1+.03*Math.sin(2*Math.PI*cyc(t,6))})`;
+  // a warm light visits each item once; everything stays readable
+  const N=H.length,pos=cyc(t,1)*N-.5;
+  H.forEach((e,i)=>{let d=Math.abs(i-pos);d=Math.min(d,N-d);const g=cl(1-d/1.4);
+    if(S.layout==='versus'){e.style.background=`rgba(246,212,154,${.04*(i%2)+.2*g})`;return}
+    if(S.layout==='tiers'){e.style.borderColor=`rgba(246,212,154,${.3+.6*g})`;e.style.boxShadow=`0 0 ${40*g}px rgba(255,199,154,${.4*g})`;return}
+    if(S.layout==='grid'&&S.skin==='notes'){e.style.transform=`rotate(${(rnd(i)-.5)*5}deg) scale(${1+.04*g})`;return}
+    e.style.transform=`scale(${1+.035*g})`;if(!e.classList.contains('one'))e.style.filter=`brightness(${1+.25*g})`;});
+};
+</script></body></html>
