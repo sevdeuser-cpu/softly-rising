@@ -1,0 +1,50 @@
+{
+ "title": "Pick a Candle: Your Love Message Before the Year Ends",
+ "format": "candles",
+ "technique": "frosted window + three lit candles",
+ "palette": "dusk",
+ "style": "rising",
+ "ending": "loop",
+ "voice": "af_nicole:0.7,af_heart:0.3",
+ "speed": 1.1,
+ "gap": 0.3,
+ "kicker": "WEEKLY LOVE READING · #3",
+ "hooklines": [
+  "One of these is",
+  "already lit for you."
+ ],
+ "ctalines": [
+  "Which candle",
+  "was yours?"
+ ],
+ "segments": [
+  {
+   "id": "hook",
+   "text": "One of these candles is already burning for you. Pick one before it goes out."
+  },
+  {
+   "id": "wait",
+   "text": "Pick one now. Three. Two. One."
+  },
+  {
+   "id": "c1",
+   "title": "the soft conversation",
+   "text": "Candle one. A conversation you've been avoiding turns soft. Say the first sentence. The rest will follow."
+  },
+  {
+   "id": "c2",
+   "title": "you choose you",
+   "text": "Candle two. You stop waiting for them, and start waiting for you. Choosing yourself will feel like love."
+  },
+  {
+   "id": "c3",
+   "title": "it comes back",
+   "text": "Candle three. The love you gave away comes back. Just not from where you gave it."
+  },
+  {
+   "id": "cta",
+   "pre": 0.6,
+   "text": "Comment your candle. Follow for next week's love reading."
+  }
+ ]
+}

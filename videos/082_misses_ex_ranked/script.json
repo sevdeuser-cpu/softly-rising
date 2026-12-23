@@ -1,0 +1,16 @@
+{
+ "title": "Zodiac Signs Ranked: Misses Their Ex Most on the Holidays",
+ "format": "layouts", "layout": "phone", "skin": "drafts", "fx": "bokeh", "accent": "#ffd9c2",
+ "palette": "dusk", "style": "cosmic", "ending": "loop",
+ "voice": "af_nicole:0.7,af_heart:0.3", "speed": 1.1,
+ "lead": "ZODIAC SIGNS RANKED",
+ "title_box": "MISSES THEIR EX MOST<em>on the holidays · #1 isn't Scorpio</em>",
+ "chat": "UNSENT · TO MY EX",
+ "foot": "where's your sign?",
+ "rank": true,
+ "rows": [["12","♐","Sagittarius","Already booked a trip"],["11","♒","Aquarius","Forgot it was Christmas"],["10","♈","Aries","Blocked. Unblocked. Blocked."],["9","♊","Gemini","Liked a 2019 photo"],["8","♌","Leo","Posted a glow-up story"],["7","♎","Libra","“Merry Christmas :)” · deleted"],["6","♑","Capricorn","Works late. Still thinks."],["5","♍","Virgo","Rewrote it 14 times"],["4","♉","Taurus","Still wears their hoodie"],["3","♏","Scorpio","Checks their profile daily"],["2","♓","Pisces","Your song. On repeat."],["1","♋","Cancer","Still hangs your ornament"]],
+ "segments": [
+  {"id": "hook", "text": "Which sign misses their ex the most this Christmas? Read the texts they never sent."},
+  {"id": "cta", "pre": 2.4, "text": "Where's your sign? Tell me."}
+ ]
+}

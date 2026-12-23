@@ -1,0 +1,69 @@
+<!doctype html><html><head><meta charset="utf-8">
+<!-- "candles" (2026-12-23): S3 pick, new look. A frosted night window, three different candles on the sill, numbered tags.
+     The viewer picks one during a 3-2-1; each reveal lights that candle and a small paper tag rises from its smoke with the message title.
+     Loop: at the very end the flames go out and the hook frame returns.
+     script.json: kicker, hooklines [2], ctalines [2], candles [{tag}], segments: hook | wait | c1 c2 c3 {title} | cta -->
+<style>
+@font-face{font-family:Cinzel;font-weight:600;src:url("../node_modules/@fontsource/cinzel/files/cinzel-latin-600-normal.woff2")}
+@font-face{font-family:Caveat;font-weight:700;src:url("../node_modules/@fontsource/caveat/files/caveat-latin-700-normal.woff2")}
+@font-face{font-family:Grotesk;font-weight:500;src:url("../node_modules/@fontsource/space-grotesk/files/space-grotesk-latin-500-normal.woff2")}
+@font-face{font-family:DejaVu;src:url("../node_modules/dejavu-fonts-ttf/ttf/DejaVuSans.ttf")}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#1a0a2e}
+svg#bg{position:absolute;inset:0}
+#kick{position:absolute;left:0;right:0;top:96px;text-align:center;font:600 34px Cinzel;letter-spacing:.24em;color:#f6d49a}
+#hk{position:absolute;left:60px;right:60px;top:150px;text-align:center;font:700 96px/1 Caveat;color:#fff3dc;text-shadow:0 4px 18px #1a0a2e}
+#big{position:absolute;left:0;right:0;top:420px;text-align:center;font:600 300px Cinzel;color:#f6d49a;text-shadow:0 0 60px rgba(246,212,154,.5)}
+#tag{position:absolute;left:50%;top:430px;width:780px;margin-left:-390px;padding:34px 46px 40px;background:#fbf2e0;border-radius:10px;text-align:center;box-shadow:0 24px 60px rgba(5,0,15,.6)}
+#tag b{display:block;font:600 32px Cinzel;letter-spacing:.16em;color:#a8463f;margin-bottom:10px}
+#tag div{font:700 64px/1.05 Caveat;color:#2d1150}
+#tag:before{content:"";position:absolute;left:50%;top:-60px;width:3px;height:60px;background:#c9a35f}
+#cap{position:absolute;left:60px;right:60px;top:1745px;text-align:center;font:500 54px/1.15 Grotesk;color:#fff6ea;text-shadow:0 3px 12px #1a0a2e}
+#cap b{color:#f6d49a;font-weight:500}
+#sub{position:absolute;left:50%;top:1615px;padding:20px 50px;border-radius:60px;background:linear-gradient(180deg,#ff8f7a,#e9617a);color:#fff6ea;font:600 46px Cinzel;letter-spacing:.08em;white-space:nowrap;opacity:0;box-shadow:0 0 40px rgba(233,120,106,.5)}
+</style></head><body>
+<svg id="bg" width="1080" height="1920" viewBox="0 0 1080 1920"></svg>
+<div id="kick"></div><div id="hk"></div><div id="big"></div><div id="tag"><b></b><div></div></div><div id="sub"><span style="font-family:DejaVu">🔔</span> FOLLOW</div><div id="cap"></div>
+<script>
+const cl=x=>Math.min(1,Math.max(0,x)),eo=x=>1-Math.pow(1-cl(x),3),eb=x=>{x=cl(x);const c=1.70158;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)},rnd=i=>{const x=Math.sin(i*127.1+311.7)*43758.5453;return x-Math.floor(x)};
+let TL,S;
+window.init=async()=>{const v='../'+new URLSearchParams(location.search).get('v')+'/';TL=await (await fetch(v+'timeline.json')).json();S=await (await fetch(v+'script.json')).json();document.getElementById('kick').textContent=S.kicker;await document.fonts.ready;};
+const X=[310,540,770];
+function flame(x,y,l,t,i){if(l<=0)return '';const k=Math.sin(t*9+i)*5+Math.sin(t*5.3+i*2)*4,h=(70+10*Math.sin(t*7+i))*l;
+  return `<circle cx="${x}" cy="${y-40}" r="${260*l}" fill="url(#glow)"/><path d="M${x},${y} C${x-26*l},${y-30*l} ${x-8+k},${y-h*.7} ${x+k},${y-h} C${x+12+k},${y-h*.7} ${x+26*l},${y-30*l} ${x},${y}Z" fill="#ffc79a"/><path d="M${x},${y-4} C${x-12*l},${y-20*l} ${x+k*.5},${y-h*.5} ${x+k*.6},${y-h*.62} C${x+6+k*.4},${y-h*.45} ${x+12*l},${y-20*l} ${x},${y-4}Z" fill="#fff6e2"/>`;}
+function smoke(x,y,t,a){if(a<=0)return '';let s='';for(let k=0;k<3;k++){const p=(t*.4+k/3)%1;s+=`<path d="M${x},${y-p*260} q${24*Math.sin(p*6+k)},-30 0,-60" stroke="#e8e2f6" stroke-width="6" fill="none" opacity="${.35*a*(1-p)}" stroke-linecap="round"/>`}return s;}
+function scene(t,L){let s=`<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a0a2e"/><stop offset=".7" stop-color="#2d1150"/><stop offset="1" stop-color="#5a2a8a"/></linearGradient><radialGradient id="glow"><stop offset="0" stop-color="#ffc79a" stop-opacity=".55"/><stop offset="1" stop-color="#ffc79a" stop-opacity="0"/></radialGradient><radialGradient id="frost"><stop offset=".55" stop-color="#e8e2f6" stop-opacity="0"/><stop offset="1" stop-color="#e8e2f6" stop-opacity=".22"/></radialGradient></defs>`;
+  s+=`<rect width="1080" height="1920" fill="#2d1150"/>`;
+  // window: night sky, moon, pines, snow; frosted corners
+  s+=`<rect x="90" y="60" width="900" height="1260" rx="30" fill="url(#sky)"/>`;
+  s+=`<circle cx="820" cy="560" r="64" fill="#fff3dc" opacity=".9"/>`;
+  for(let i=0;i<9;i++){const x=110+i*110,h=180+rnd(i+4)*140;s+=`<path d="M${x},1320 L${x+50},${1320-h} L${x+100},1320Z" fill="#321a55"/>`}
+  s+=`<path d="M90,1250 Q400,1200 700,1240 T990,1220 L990,1320 L90,1320Z" fill="#cbb9d8" opacity=".8"/>`;
+  for(let i=0;i<70;i++){const r=rnd(i),y=(r*1300+t*(30+rnd(i+9)*50))%1260;s+=`<circle cx="${100+rnd(i+30)*880}" cy="${70+y}" r="${2+r*3.5}" fill="#fff" opacity="${.3+.5*rnd(i+3)}"/>`}
+  s+=`<rect x="90" y="60" width="900" height="1260" rx="30" fill="url(#frost)"/>`;
+  s+=`<path d="M540,60 L540,1320 M90,660 L990,660" stroke="#1a0a2e" stroke-width="26"/><rect x="90" y="60" width="900" height="1260" rx="30" fill="none" stroke="#1a0a2e" stroke-width="40"/>`;
+  // sill
+  s+=`<rect x="20" y="1320" width="1040" height="70" rx="10" fill="#5e3a8e"/><rect x="0" y="1390" width="1080" height="530" fill="#3b1462"/>`;
+  // three candles: glass jar, brass holder taper, stub on saucer (drawn at 1x, scaled up around the sill)
+  const tops=[1190,1040,1230];s+=`<g transform="translate(540,1320) scale(1.5) translate(-540,-1320)">`;
+  s+=`<rect x="230" y="1180" width="160" height="150" rx="18" fill="#e8e2f6" opacity=".35" stroke="#e8e2f6" stroke-width="4"/><rect x="246" y="1210" width="128" height="116" rx="10" fill="#fff3dc"/><rect x="230" y="1250" width="160" height="34" fill="#e9786a" opacity=".7"/>`;
+  s+=`<rect x="518" y="1050" width="44" height="240" rx="6" fill="#fff3dc"/><path d="M480,1290 L600,1290 L585,1316 L495,1316Z" fill="#d49a5a"/><ellipse cx="540" cy="1322" rx="80" ry="12" fill="#c9a35f"/>`;
+  s+=`<ellipse cx="770" cy="1316" rx="110" ry="20" fill="#e9786a"/><rect x="730" y="1240" width="80" height="76" rx="8" fill="#fff3dc"/><path d="M730,1250 q14,30 24,4 q12,36 30,-2 q12,22 26,0" fill="#f3dfbd"/>`;
+  X.forEach((x,i)=>{s+=`<path d="M${x},${tops[i]+6} L${x},${tops[i]-14}" stroke="#1a0a2e" stroke-width="5"/>`+flame(x,tops[i]-12,L[i],t,i)+smoke(x,tops[i]-20,t,0);});s+='</g>';X.forEach((x0,i)=>{const x=540+(x0-540)*1.5;
+    s+=`<g transform="translate(${x},1520) scale(1.3)"><path d="M-70,-40 L70,-40 L90,0 L70,40 L-70,40Z" fill="#f6d49a"/><circle cx="66" cy="0" r="8" fill="#3b1462"/><text x="-6" y="16" text-anchor="middle" font-family="Cinzel" font-weight="600" font-size="46" fill="#3b1462">${i+1}</text></g>`;});
+  return s;}
+function caption(s,t){if(!s||!s.words)return '';const W=s.words;let k=0;for(let i=0;i<W.length;i++)if(t>=W[i].t-.05)k=i;const c0=Math.floor(k/5)*5;
+  return W.slice(c0,c0+5).map((w,i)=>c0+i>k?`<span style="opacity:.3">${w.w}</span>`:c0+i===k?`<b>${w.w}</b>`:w.w).join(' ');}
+window.setFrame=t=>{const G=TL.segments,T=TL.duration;let k=0;for(let i=0;i<G.length;i++)if(t>=G[i].start-.15)k=i;
+  const s=G[k],sc=S.segments[k],u=t-s.start,id=sc.id,end=cl((t-(T-.6))/.5);
+  const idx=id.match(/^c(\d)$/)?+id[1]-1:-1;
+  const L=[0,1,2].map(i=>{const ci=S.segments.findIndex(x=>x.id==='c'+(i+1));if(ci<0||t<G[ci].start-.1)return 0;const on=eo((t-G[ci].start+.1)/.6);return (i===idx?on:id==='cta'?.75:.55)*(1-end)});
+  document.getElementById('bg').innerHTML=scene(t,L);
+  const H=document.getElementById('hk'),B=document.getElementById('big'),TG=document.getElementById('tag'),SB=document.getElementById('sub');
+  H.innerHTML=(id==='cta'&&end<.5?S.ctalines:S.hooklines).join('<br>');B.textContent='';TG.style.opacity=0;SB.style.opacity=0;
+  if(id==='wait'){const n=3-Math.floor(u/(s.end-s.start)*3);B.textContent=Math.max(1,n);B.style.transform=`scale(${1.2-.2*eo((u%((s.end-s.start)/3))*3)})`;}
+  if(idx>=0){const q=eb((u-.3)/.6);TG.style.opacity=cl((u-.3)/.3);TG.style.transform=`translateY(${(1-q)*120}px) rotate(${(idx-1)*1.6}deg)`;TG.querySelector('b').textContent=`CANDLE ${idx+1}`;TG.querySelector('div').textContent=sc.title;}
+  if(id==='cta'&&end<.5){const q=eb((u-.4)/.4);SB.style.opacity=cl((u-.4)/.2);SB.style.transform=`translateX(-50%) scale(${(.6+.4*q)*(1+.04*Math.sin(u*7))})`;}
+  document.getElementById('cap').innerHTML=caption(s,t);
+};
+</script></body></html>

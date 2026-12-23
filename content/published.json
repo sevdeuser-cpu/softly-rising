@@ -1268,5 +1268,51 @@
   "duration": 494.3,
   "title": "Pisces January 2027 ♓ Someone From Your Past Comes Back Into View (Jan 12)",
   "note": "16:9 long; next long: Capricorn (25 Dec)"
+ },
+ {
+  "id": "082_misses_ex_ranked",
+  "pillar": 1,
+  "format": "layouts",
+  "layout": "phone/drafts",
+  "structure": "S2 countdown",
+  "opening": "question",
+  "style": "cosmic",
+  "palette": "dusk",
+  "technique": "phone screen of unsent drafts",
+  "version": "v3 reach",
+  "date": "2026-12-23",
+  "duration": 9.8,
+  "title": "Zodiac Signs Ranked: Misses Their Ex Most This Christmas (#1 Isn't Scorpio) 📱"
+ },
+ {
+  "id": "083_letter_gemini",
+  "pillar": 1,
+  "format": "letter",
+  "structure": "S9 letter",
+  "opening": "direct address",
+  "style": "ember",
+  "palette": "royal",
+  "technique": "ink letter on a snowy park bench",
+  "version": "v3 subscribe",
+  "series": "Letters You Never Got",
+  "date": "2026-12-23",
+  "duration": 36.0,
+  "title": "Gemini, You Don't Have to Be Interesting to Be Loved 💌 ♊",
+  "note": "new desk 'snow'; promised next: Leo"
+ },
+ {
+  "id": "084_love_candles",
+  "pillar": 2,
+  "format": "candles",
+  "structure": "S3 pick",
+  "opening": "bold claim",
+  "style": "rising",
+  "palette": "dusk",
+  "technique": "frosted window + three candles",
+  "version": "v3 engage",
+  "series": "weekly love reading #3",
+  "date": "2026-12-23",
+  "duration": 35.1,
+  "title": "Pick a Candle 🕯️ Your Love Message Before the Year Ends · 1, 2 or 3?"
  }
 ]

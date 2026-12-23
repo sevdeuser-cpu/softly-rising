@@ -1,0 +1,386 @@
+{
+ "duration": 35.058,
+ "segments": [
+  {
+   "id": "hook",
+   "text": "One of these candles is already burning for you. Pick one before it goes out.",
+   "start": 0.12,
+   "end": 5.456,
+   "words": [
+    {
+     "w": "One",
+     "t": 0.12
+    },
+    {
+     "w": "of",
+     "t": 0.395
+    },
+    {
+     "w": "these",
+     "t": 0.615
+    },
+    {
+     "w": "candles",
+     "t": 1.0
+    },
+    {
+     "w": "is",
+     "t": 1.495
+    },
+    {
+     "w": "already",
+     "t": 1.715
+    },
+    {
+     "w": "burning",
+     "t": 2.21
+    },
+    {
+     "w": "for",
+     "t": 2.706
+    },
+    {
+     "w": "you.",
+     "t": 2.981
+    },
+    {
+     "w": "Pick",
+     "t": 3.421
+    },
+    {
+     "w": "one",
+     "t": 3.751
+    },
+    {
+     "w": "before",
+     "t": 4.026
+    },
+    {
+     "w": "it",
+     "t": 4.466
+    },
+    {
+     "w": "goes",
+     "t": 4.686
+    },
+    {
+     "w": "out.",
+     "t": 5.016
+    }
+   ]
+  },
+  {
+   "id": "wait",
+   "text": "Pick one now. Three. Two. One.",
+   "start": 5.756,
+   "end": 7.821,
+   "words": [
+    {
+     "w": "Pick",
+     "t": 5.756
+    },
+    {
+     "w": "one",
+     "t": 6.031
+    },
+    {
+     "w": "now.",
+     "t": 6.261
+    },
+    {
+     "w": "Three.",
+     "t": 6.628
+    },
+    {
+     "w": "Two.",
+     "t": 7.087
+    },
+    {
+     "w": "One.",
+     "t": 7.454
+    }
+   ]
+  },
+  {
+   "id": "c1",
+   "title": "the soft conversation",
+   "text": "Candle one. A conversation you've been avoiding turns soft. Say the first sentence. The rest will follow.",
+   "start": 8.121,
+   "end": 16.227,
+   "words": [
+    {
+     "w": "Candle",
+     "t": 8.121
+    },
+    {
+     "w": "one.",
+     "t": 8.616
+    },
+    {
+     "w": "A",
+     "t": 9.111
+    },
+    {
+     "w": "conversation",
+     "t": 9.297
+    },
+    {
+     "w": "you've",
+     "t": 10.163
+    },
+    {
+     "w": "been",
+     "t": 10.658
+    },
+    {
+     "w": "avoiding",
+     "t": 11.029
+    },
+    {
+     "w": "turns",
+     "t": 11.648
+    },
+    {
+     "w": "soft.",
+     "t": 12.081
+    },
+    {
+     "w": "Say",
+     "t": 12.638
+    },
+    {
+     "w": "the",
+     "t": 12.947
+    },
+    {
+     "w": "first",
+     "t": 13.257
+    },
+    {
+     "w": "sentence.",
+     "t": 13.69
+    },
+    {
+     "w": "The",
+     "t": 14.494
+    },
+    {
+     "w": "rest",
+     "t": 14.804
+    },
+    {
+     "w": "will",
+     "t": 15.175
+    },
+    {
+     "w": "follow.",
+     "t": 15.546
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "title": "you choose you",
+   "text": "Candle two. You stop waiting for them, and start waiting for you. Choosing yourself will feel like love.",
+   "start": 16.527,
+   "end": 23.918,
+   "words": [
+    {
+     "w": "Candle",
+     "t": 16.527
+    },
+    {
+     "w": "two.",
+     "t": 16.978
+    },
+    {
+     "w": "You",
+     "t": 17.43
+    },
+    {
+     "w": "stop",
+     "t": 17.712
+    },
+    {
+     "w": "waiting",
+     "t": 18.05
+    },
+    {
+     "w": "for",
+     "t": 18.558
+    },
+    {
+     "w": "them,",
+     "t": 18.84
+    },
+    {
+     "w": "and",
+     "t": 19.348
+    },
+    {
+     "w": "start",
+     "t": 19.63
+    },
+    {
+     "w": "waiting",
+     "t": 20.025
+    },
+    {
+     "w": "for",
+     "t": 20.533
+    },
+    {
+     "w": "you.",
+     "t": 20.815
+    },
+    {
+     "w": "Choosing",
+     "t": 21.266
+    },
+    {
+     "w": "yourself",
+     "t": 21.83
+    },
+    {
+     "w": "will",
+     "t": 22.395
+    },
+    {
+     "w": "feel",
+     "t": 22.733
+    },
+    {
+     "w": "like",
+     "t": 23.072
+    },
+    {
+     "w": "love.",
+     "t": 23.41
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "title": "it comes back",
+   "text": "Candle three. The love you gave away comes back. Just not from where you gave it.",
+   "start": 24.218,
+   "end": 29.789,
+   "words": [
+    {
+     "w": "Candle",
+     "t": 24.218
+    },
+    {
+     "w": "three.",
+     "t": 24.647
+    },
+    {
+     "w": "The",
+     "t": 25.182
+    },
+    {
+     "w": "love",
+     "t": 25.45
+    },
+    {
+     "w": "you",
+     "t": 25.771
+    },
+    {
+     "w": "gave",
+     "t": 26.039
+    },
+    {
+     "w": "away",
+     "t": 26.361
+    },
+    {
+     "w": "comes",
+     "t": 26.682
+    },
+    {
+     "w": "back.",
+     "t": 27.057
+    },
+    {
+     "w": "Just",
+     "t": 27.539
+    },
+    {
+     "w": "not",
+     "t": 27.861
+    },
+    {
+     "w": "from",
+     "t": 28.128
+    },
+    {
+     "w": "where",
+     "t": 28.45
+    },
+    {
+     "w": "you",
+     "t": 28.825
+    },
+    {
+     "w": "gave",
+     "t": 29.093
+    },
+    {
+     "w": "it.",
+     "t": 29.414
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "pre": 0.6,
+   "text": "Comment your candle. Follow for next week's love reading.",
+   "start": 30.689,
+   "end": 34.408,
+   "words": [
+    {
+     "w": "Comment",
+     "t": 30.689
+    },
+    {
+     "w": "your",
+     "t": 31.16
+    },
+    {
+     "w": "candle.",
+     "t": 31.475
+    },
+    {
+     "w": "Follow",
+     "t": 32.051
+    },
+    {
+     "w": "for",
+     "t": 32.47
+    },
+    {
+     "w": "next",
+     "t": 32.732
+    },
+    {
+     "w": "week's",
+     "t": 33.046
+    },
+    {
+     "w": "love",
+     "t": 33.465
+    },
+    {
+     "w": "reading.",
+     "t": 33.779
+    }
+   ]
+  }
+ ],
+ "style": "rising",
+ "format": "candles",
+ "kicker": "WEEKLY LOVE READING \u00b7 #3",
+ "ending": "loop",
+ "palette": "dusk"
+}

@@ -1,0 +1,107 @@
+{
+ "duration": 10.321,
+ "segments": [
+  {
+   "id": "hook",
+   "text": "Which sign misses their ex the most this Christmas? Read the texts they never sent.",
+   "start": 0.12,
+   "end": 5.746,
+   "words": [
+    {
+     "w": "Which",
+     "t": 0.12
+    },
+    {
+     "w": "sign",
+     "t": 0.502
+    },
+    {
+     "w": "misses",
+     "t": 0.83
+    },
+    {
+     "w": "their",
+     "t": 1.267
+    },
+    {
+     "w": "ex",
+     "t": 1.649
+    },
+    {
+     "w": "the",
+     "t": 1.868
+    },
+    {
+     "w": "most",
+     "t": 2.141
+    },
+    {
+     "w": "this",
+     "t": 2.469
+    },
+    {
+     "w": "Christmas?",
+     "t": 2.796
+    },
+    {
+     "w": "Read",
+     "t": 3.561
+    },
+    {
+     "w": "the",
+     "t": 3.889
+    },
+    {
+     "w": "texts",
+     "t": 4.162
+    },
+    {
+     "w": "they",
+     "t": 4.544
+    },
+    {
+     "w": "never",
+     "t": 4.872
+    },
+    {
+     "w": "sent.",
+     "t": 5.254
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "pre": 2.4,
+   "text": "Where's your sign? Tell me.",
+   "start": 8.366,
+   "end": 9.751,
+   "words": [
+    {
+     "w": "Where's",
+     "t": 8.366
+    },
+    {
+     "w": "your",
+     "t": 8.703
+    },
+    {
+     "w": "sign?",
+     "t": 8.927
+    },
+    {
+     "w": "Tell",
+     "t": 9.264
+    },
+    {
+     "w": "me.",
+     "t": 9.489
+    }
+   ]
+  }
+ ],
+ "style": "cosmic",
+ "format": "layouts",
+ "layout": "phone",
+ "ending": "loop",
+ "palette": "dusk"
+}

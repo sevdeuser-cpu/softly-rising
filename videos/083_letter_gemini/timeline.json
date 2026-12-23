@@ -1,0 +1,441 @@
+{
+ "duration": 36.73,
+ "segments": [
+  {
+   "id": "hook",
+   "text": "Gemini, read this before you change the subject.",
+   "start": 0.12,
+   "end": 3.343,
+   "words": [
+    {
+     "w": "Gemini,",
+     "t": 0.12
+    },
+    {
+     "w": "read",
+     "t": 0.701
+    },
+    {
+     "w": "this",
+     "t": 1.018
+    },
+    {
+     "w": "before",
+     "t": 1.335
+    },
+    {
+     "w": "you",
+     "t": 1.758
+    },
+    {
+     "w": "change",
+     "t": 2.022
+    },
+    {
+     "w": "the",
+     "t": 2.444
+    },
+    {
+     "w": "subject.",
+     "t": 2.709
+    }
+   ]
+  },
+  {
+   "id": "p1",
+   "title": "1",
+   "sketch": "room",
+   "text": "You're the one who keeps every room alive. The jokes, the questions, the stories.",
+   "start": 3.763,
+   "end": 9.456,
+   "words": [
+    {
+     "w": "You're",
+     "t": 3.763
+    },
+    {
+     "w": "the",
+     "t": 4.2
+    },
+    {
+     "w": "one",
+     "t": 4.474
+    },
+    {
+     "w": "who",
+     "t": 4.748
+    },
+    {
+     "w": "keeps",
+     "t": 5.022
+    },
+    {
+     "w": "every",
+     "t": 5.405
+    },
+    {
+     "w": "room",
+     "t": 5.788
+    },
+    {
+     "w": "alive.",
+     "t": 6.116
+    },
+    {
+     "w": "The",
+     "t": 6.664
+    },
+    {
+     "w": "jokes,",
+     "t": 6.938
+    },
+    {
+     "w": "the",
+     "t": 7.485
+    },
+    {
+     "w": "questions,",
+     "t": 7.759
+    },
+    {
+     "w": "the",
+     "t": 8.525
+    },
+    {
+     "w": "stories.",
+     "t": 8.799
+    }
+   ]
+  },
+  {
+   "id": "p2",
+   "title": "2",
+   "sketch": "masks",
+   "text": "People call you two-faced. You just have more than one way to love.",
+   "start": 9.876,
+   "end": 14.377,
+   "words": [
+    {
+     "w": "People",
+     "t": 9.876
+    },
+    {
+     "w": "call",
+     "t": 10.304
+    },
+    {
+     "w": "you",
+     "t": 10.626
+    },
+    {
+     "w": "two-faced.",
+     "t": 10.894
+    },
+    {
+     "w": "You",
+     "t": 11.591
+    },
+    {
+     "w": "just",
+     "t": 11.858
+    },
+    {
+     "w": "have",
+     "t": 12.18
+    },
+    {
+     "w": "more",
+     "t": 12.501
+    },
+    {
+     "w": "than",
+     "t": 12.823
+    },
+    {
+     "w": "one",
+     "t": 13.144
+    },
+    {
+     "w": "way",
+     "t": 13.412
+    },
+    {
+     "w": "to",
+     "t": 13.68
+    },
+    {
+     "w": "love.",
+     "t": 13.895
+    }
+   ]
+  },
+  {
+   "id": "p3",
+   "title": "3",
+   "sketch": "night",
+   "text": "But at three in the morning, when everyone's asleep, nobody asks what you're thinking.",
+   "start": 14.797,
+   "end": 20.093,
+   "words": [
+    {
+     "w": "But",
+     "t": 14.797
+    },
+    {
+     "w": "at",
+     "t": 15.044
+    },
+    {
+     "w": "three",
+     "t": 15.242
+    },
+    {
+     "w": "in",
+     "t": 15.589
+    },
+    {
+     "w": "the",
+     "t": 15.787
+    },
+    {
+     "w": "morning,",
+     "t": 16.034
+    },
+    {
+     "w": "when",
+     "t": 16.628
+    },
+    {
+     "w": "everyone's",
+     "t": 16.925
+    },
+    {
+     "w": "asleep,",
+     "t": 17.519
+    },
+    {
+     "w": "nobody",
+     "t": 18.064
+    },
+    {
+     "w": "asks",
+     "t": 18.46
+    },
+    {
+     "w": "what",
+     "t": 18.757
+    },
+    {
+     "w": "you're",
+     "t": 19.054
+    },
+    {
+     "w": "thinking.",
+     "t": 19.45
+    }
+   ]
+  },
+  {
+   "id": "p4",
+   "title": "4",
+   "sketch": "quiet",
+   "text": "And here's what nobody told you. You don't have to be interesting to be loved.",
+   "start": 20.513,
+   "end": 25.266,
+   "words": [
+    {
+     "w": "And",
+     "t": 20.513
+    },
+    {
+     "w": "here's",
+     "t": 20.756
+    },
+    {
+     "w": "what",
+     "t": 21.144
+    },
+    {
+     "w": "nobody",
+     "t": 21.435
+    },
+    {
+     "w": "told",
+     "t": 21.823
+    },
+    {
+     "w": "you.",
+     "t": 22.114
+    },
+    {
+     "w": "You",
+     "t": 22.502
+    },
+    {
+     "w": "don't",
+     "t": 22.744
+    },
+    {
+     "w": "have",
+     "t": 23.084
+    },
+    {
+     "w": "to",
+     "t": 23.375
+    },
+    {
+     "w": "be",
+     "t": 23.569
+    },
+    {
+     "w": "interesting",
+     "t": 23.763
+    },
+    {
+     "w": "to",
+     "t": 24.393
+    },
+    {
+     "w": "be",
+     "t": 24.587
+    },
+    {
+     "w": "loved.",
+     "t": 24.781
+    }
+   ]
+  },
+  {
+   "id": "p5",
+   "title": "5",
+   "sketch": "angel",
+   "text": "So tonight, let someone else do the talking. And just listen to the snow.",
+   "start": 25.686,
+   "end": 30.964,
+   "words": [
+    {
+     "w": "So",
+     "t": 25.686
+    },
+    {
+     "w": "tonight,",
+     "t": 25.911
+    },
+    {
+     "w": "let",
+     "t": 26.585
+    },
+    {
+     "w": "someone",
+     "t": 26.865
+    },
+    {
+     "w": "else",
+     "t": 27.371
+    },
+    {
+     "w": "do",
+     "t": 27.707
+    },
+    {
+     "w": "the",
+     "t": 27.932
+    },
+    {
+     "w": "talking.",
+     "t": 28.213
+    },
+    {
+     "w": "And",
+     "t": 28.886
+    },
+    {
+     "w": "just",
+     "t": 29.167
+    },
+    {
+     "w": "listen",
+     "t": 29.504
+    },
+    {
+     "w": "to",
+     "t": 29.953
+    },
+    {
+     "w": "the",
+     "t": 30.178
+    },
+    {
+     "w": "snow.",
+     "t": 30.458
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "text": "Tomorrow, the letter is for Leo. Follow, so yours finds you.",
+   "start": 31.384,
+   "end": 35.96,
+   "words": [
+    {
+     "w": "Tomorrow,",
+     "t": 31.384
+    },
+    {
+     "w": "the",
+     "t": 32.127
+    },
+    {
+     "w": "letter",
+     "t": 32.413
+    },
+    {
+     "w": "is",
+     "t": 32.871
+    },
+    {
+     "w": "for",
+     "t": 33.1
+    },
+    {
+     "w": "Leo.",
+     "t": 33.386
+    },
+    {
+     "w": "Follow,",
+     "t": 33.844
+    },
+    {
+     "w": "so",
+     "t": 34.473
+    },
+    {
+     "w": "yours",
+     "t": 34.702
+    },
+    {
+     "w": "finds",
+     "t": 35.102
+    },
+    {
+     "w": "you.",
+     "t": 35.503
+    }
+   ]
+  }
+ ],
+ "keys": [
+  "alive",
+  "love",
+  "nobody",
+  "loved",
+  "listen"
+ ],
+ "look": {
+  "style": "ember"
+ },
+ "style": "ember",
+ "format": "letter",
+ "ending": "loop",
+ "palette": "royal"
+}

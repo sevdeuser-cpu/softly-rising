@@ -1,0 +1,17 @@
+{
+ "title": "Letters You Never Got: Gemini",
+ "format": "letter", "technique": "ink letter on a snowy park bench", "palette": "royal", "ending": "loop", "style": "ember", "look": {"style": "ember"}, "desk": "snow",
+ "voice": "af_nicole:0.7,af_heart:0.3", "speed": 1.05, "gap": 0.42,
+ "letters": "gemini.js", "series": "LETTERS YOU NEVER GOT", "seal": "♊", "name": "Gemini", "nextseal": "♌", "nextname": "Leo",
+ "hooklines": ["Gemini, read this", "before you change the subject."], "ctalines": ["Tomorrow: Leo.", "Don’t miss yours."],
+ "keys": ["alive", "love", "nobody", "loved", "listen"],
+ "segments": [
+  {"id": "hook", "text": "Gemini, read this before you change the subject."},
+  {"id": "p1", "title": "1", "sketch": "room", "text": "You're the one who keeps every room alive. The jokes, the questions, the stories."},
+  {"id": "p2", "title": "2", "sketch": "masks", "text": "People call you two-faced. You just have more than one way to love."},
+  {"id": "p3", "title": "3", "sketch": "night", "text": "But at three in the morning, when everyone's asleep, nobody asks what you're thinking."},
+  {"id": "p4", "title": "4", "sketch": "quiet", "text": "And here's what nobody told you. You don't have to be interesting to be loved."},
+  {"id": "p5", "title": "5", "sketch": "angel", "text": "So tonight, let someone else do the talking. And just listen to the snow."},
+  {"id": "cta", "text": "Tomorrow, the letter is for Leo. Follow, so yours finds you."}
+ ]
+}
