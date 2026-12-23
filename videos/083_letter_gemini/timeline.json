@@ -1,5 +1,5 @@
 {
- "duration": 36.73,
+ "duration": 36.883,
  "segments": [
   {
    "id": "hook",
@@ -373,53 +373,53 @@
   },
   {
    "id": "cta",
-   "text": "Tomorrow, the letter is for Leo. Follow, so yours finds you.",
+   "text": "Tomorrow, a letter for every sign. Follow, so yours finds you.",
    "start": 31.384,
-   "end": 35.96,
+   "end": 36.113,
    "words": [
     {
      "w": "Tomorrow,",
      "t": 31.384
     },
     {
-     "w": "the",
-     "t": 32.127
+     "w": "a",
+     "t": 32.133
     },
     {
      "w": "letter",
-     "t": 32.413
-    },
-    {
-     "w": "is",
-     "t": 32.871
+     "t": 32.306
     },
     {
      "w": "for",
-     "t": 33.1
+     "t": 32.768
     },
     {
-     "w": "Leo.",
-     "t": 33.386
+     "w": "every",
+     "t": 33.056
+    },
+    {
+     "w": "sign.",
+     "t": 33.46
     },
     {
      "w": "Follow,",
-     "t": 33.844
+     "t": 33.979
     },
     {
      "w": "so",
-     "t": 34.473
+     "t": 34.613
     },
     {
      "w": "yours",
-     "t": 34.702
+     "t": 34.844
     },
     {
      "w": "finds",
-     "t": 35.102
+     "t": 35.247
     },
     {
      "w": "you.",
-     "t": 35.503
+     "t": 35.651
     }
    ]
   }
