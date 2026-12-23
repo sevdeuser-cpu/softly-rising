@@ -177,7 +177,7 @@ Araştırma (23 Ara, herkese açık YouTube araması, Shorts): isim harfi konusu
 **Bizim versiyon (farklılık):** rakipler pembe/estetik kolaj + müzik, çoğu uydurma "crush'ının harfi". Biz GERÇEK Pisagor numerolojisini kullanırız: A J S=1 · B K T=2 · C L U=3 · D M V=4 · E N W=5 · F O X=6 · G P Y=7 · H Q Z=8 · I R=9
 → 26 harf 9 grupta TEK ekranda okunur (12 burç gibi "kendini bul"). Mor palet, el çizimi obje (mühür harfler, daktilo, kazınmış taş, nakış…), fısıltılı ses, duygusal satır (§2b armağan + gölge).
 **Yasak (sahte vaat):** "crush'ının/ruh eşinin adı şu harfle başlar", "bu harf zengin olur", şans/para tahmini YOK. "Senin harfin nasıl sever / neyi saklar / neye kırılır" türü kişilik + duygu VAR.
-**Konu havuzu (sırayla, her biri farklı düzen):** ~~The First Letter of Your Name Shows How You Love~~ (29 Ara) · First Letter + Their First Letter = Your Love Number (S8; iki harfin değerini topla, 1–9 anlamı; 27 Ara) ·
+**Konu havuzu (sırayla, her biri farklı düzen):** The First Letter of Your Name Shows How You Love (29 Ara) · First Letter + Their First Letter = Your Love Number (S8; iki harfin değerini topla, 1–9 anlamı; 27 Ara) ·
 What the First Letter of Your Name Hides When It's Hurt · The Letter Your Name Starts With Is Your 2027 Word · Your Birth Day Number: The Wound You Already Healed (1–9) ·
 Seeing 11:11, 12:12, 2:22? What Each Repeating Time Is Telling You (12 saat, tek ekran) · Your Name Number vs Your Birth Number (versus) · Stop on Your Letter: the sentence you needed today (S7, A–Z akar).
 Takvim (§3b) bittikten sonra her gün 3 Short'tan EN AZ BİRİ bu havuzdan gelir; başlık kalıbı "The First Letter of Your Name…" / "If Your Name Starts With…" + pill "comment your first letter".
