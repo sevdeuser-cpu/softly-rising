@@ -60,7 +60,7 @@ aynı #3-#2-#1. YouTube bunu şablon/tekrarlanan içerik gibi görür, izleyici 
 | S6 quiz | test/illüzyon | "ilk gördüğün…", "durdur ve say", cevap sonda |
 | S7 stop | durdur-oku | 12 kısa yazı hızlı akar, izleyici kendi burcunda durdurur |
 | S8 howto | hesapla/bul | adım adım kendi sayını/yükselenini bul |
-| S9 letter | gökyüzünden mektup/sesli not | tek burca kişisel mesaj ("if you're a Scorpio, this is for you") |
+| S9 letter | gökyüzünden mektup/sesli not | kişisel mesaj tonu; Shorts'ta 12 burca birden (§3f), tek burç yalnız uzun videoda |
 | S10 mythfact | mit vs gerçek | "sana X dendi, aslında Y" düellosu |
 | S11 duel | this or that | iki burç/iki seçenek kapışır, "kazananı yorumla" |
 | S12 timeline | takvim yolculuğu | tarih tarih ilerleyen tek yol |
@@ -106,28 +106,16 @@ Kaynak: kullanıcının astroloji referansları (astrohanetr: 7 gün, doğduğun
 Araştırma (16 Ara, herkese açık sayfalar): kanal 47 abone / 8.942 izlenme (1000 izlenmede ~5 abone) → sorun erişim. Küçük kanallarda patlayan biçim:
 5–12 sn, TEK ekran, 12 burç kısa metin (584 aboneli kanalda 130–195 bin izlenme; abonesi az, 1000'de ~0,3). Abone getiren biçim: "bu mesaj sana" duygusal konuşma
 (Universal Law: 25 videoda 2.070 abone, 1000'de ~23). Sahte vaatleri kopyalanmaz.
-**Her gün 2 video:**
+**Her gün 3 Short (§3b takvimi):**
 1. **Erişim videosu (8–12 sn):** 12 burç (ya da 12 doğum ayı / sıralama 12→1) ilk kareden itibaren tek ekranda okunur; izleyici durdurup okur. Motor `engine/format_onescreen.html`
    (script: `lead, bubble, foot, rows [[sembol, ad, cümle]]`, `set`: "rain" (066) | "embers" (068) | "lake" (070; `cols` + 4 elemanlı satır = iki sütun) | "bridge" (072; `rank:true`, satır [no, sembol, ad, ifade]) | "lanterns" (074; `groups` [[kategori,[[sembol,ad],[sembol,ad]]]×6] = 2×3 kart); CTA segmentinde `"pre": 3.2` = okuma sessizliği, `build_voice.py` destekler). **Her videoda FARKLI mekân + başlık objesi + yerleşim** (066 = yağmurlu cam + konuşma balonu; tekrar yok). Satır ≤ 30 harf, bir duyguya dokunur.
-2. **Abone videosu (~35–45 sn): "Letters You Never Got" (Hiç Almadığın Mektuplar)** — her gün TEK burca mektup; armağan + gölge, ortada ters köşe ("But here's what nobody told you…"),
-   izin cümlesi, son: "Tomorrow, the letter is for <burç>. Follow, so yours finds you." Motor `engine/format_letter.html`; her mektup YENİ mürekkep çizimleri alır
-   (`engine/letters/<burç>.js`, 5 sayfa = 5 yeni çizim; `ln/wash/man` yardımcıları). Masa: `desk` yok = mum masası (067–071), `"window"` = şafakta pencere önü (073); 2–3 mektupta bir yeni `desk` yaz (tren, kar…). Mekân/kağıt/ışık da 2–3 mektupta bir değişsin (mum → pencere önü → tren → kar…), yoksa şablon görünür.
-   Vaat edilen burç ertesi gün MUTLAKA gelir; kullanıcı mektupları tablo sırasıyla paylaşır.
-Sıra (bulut: üstü çizili olmayan ilk satırı yapar; gün değil sıra önemli):
-| # | Erişim videosu | Mektup |
-|---|---|---|
-| ~~1~~ | ~~"I'm fine" derken her burç ne demek ister~~ (066, PC) | ~~Yay: herkesi güldürürsün, kimse iyi misin demez~~ (067, PC; sonraki = Akrep) |
-| ~~2~~ | ~~Kalbi vazgeçince her burç ne yapar~~ (068, set "embers": mum + yırtık kâğıt not) | ~~Akrep: "You're not cold. You just forget nothing."~~ (069; sonraki = Balık) |
-| ~~3~~ | ~~*(18 Ara §3c)* "Your Soulmate Sign vs the Sign That Breaks You"~~ (070, set "lake": ay ışıklı iskele + altın başlık plaketi, iki sütun ♥/✕, pill) | ~~Balık: "You felt it before they said it."~~ (071; sonraki = Yengeç) |
-| ~~4~~ | ~~*(18 Ara)* "Zodiac Signs Ranked: Hardest to Forgive" 12→1 (K10)~~ (072, set "bridge": kış köprüsü + krem başlık kartı + "RANKED" şeridi, #1 Oğlak parlıyor) | ~~Yengeç: "You take care of everyone. Who takes care of you?"~~ (073, `desk:"window"` şafakta pencere önü; sonraki = Oğlak) |
-| ~~5~~ | ~~*(18 Ara)* "What 2027 Gives Back to Your Sign" — kategori grupları~~ (074, set "lanterns": gece çatıları + uçan fenerler, asılı krem hediye etiketi başlık, 2×3 kategori kartı `groups`) | ~~Oğlak: "You had to be strong too early."~~ (075, `desk:"window"` 2. kez; sonraki = Boğa — Boğa mektubunda YENİ masa yaz) |
-| 6–15 | aşağıdaki **10 GÜNLÜK TAKVİM** (21–30 Ara) | |
+2. **Abone videosu = 12 burçlu duygusal Short (15–25 sn, §3f).** "Letters You Never Got" tek burç mektup serisi 067–083 ile BİTTİ (tek burç izlenmedi); motor `engine/format_letter.html` + `engine/letters/*.js` arşivde, tek burç için tekrar kullanılmaz.
 
 **10 GÜNLÜK TAKVİM (20 Ara, kullanıcı düzeltmesi: "en az 3 video" UZUN video içindi; "etkileşim ve abone getirecek şekilde yap ama günde 3 Shorts devam")**
-Her gün 3 SHORT: erişim (8–10 sn) + mektup (35–45 sn) + **etkileşim Short'u** (20–35 sn; izleyiciye seçim/yorum görevi verir: kart seç, ilk gördüğün, tarih işaretle, durdur;
-sonda "comment your number/sign" + follow çağrısı; uzun video günlerinde o uzun videonun tanıtımı olur ve uzun videoyu işaret eder). 10 günde **3 UZUN video** (Ocak 2027 burç yorumları, `videos/L10_jan2027_series/`).
+Her gün 3 SHORT: erişim (8–10 sn) + 12 burçlu duygusal Short (15–25 sn, §3f) + **etkileşim Short'u** (20–35 sn; izleyiciye seçim/yorum görevi verir: kart seç, ilk gördüğün, tarih işaretle, durdur;
+sonda "comment your number/sign" + follow çağrısı; uzun video günlerinde 12 burçlu tanıtım olur, uzun videosu olan burç vurgulanır). 10 günde **3 UZUN video** (Ocak 2027 burç yorumları, `videos/L10_jan2027_series/`).
 Erişim: §3d'ye göre çoğunlukla "Ranked 12→1" tek sütun + "(#1 Isn't …)"; her biri YENİ mekân/obje. **23 Ara kararı (§3f): tek burçlu Short YOK; mektup serisi 083 İkizler'de bitti** (083 sonu "Tomorrow, a letter for every sign"); orta sütun artık 12 burçlu duygusal Short.
-| Gün | Erişim Short'u | Mektup Short'u | Etkileşim Short'u | Uzun |
+| Gün | Erişim Short'u | Duygusal Short (12 burç; 21–23 Ara = eski tek burç mektup) | Etkileşim Short'u | Uzun |
 |---|---|---|---|---|
 | ~~21 Ara~~ | ~~Zodiac Signs Ranked: Loves the Deepest, Says It the Least (#1 Isn't Cancer)~~ (076, set "postbox") | ~~Taurus: "You stayed longer than you should have."~~ (077, `desk:"train"`) | ~~Pick a Card: The Last Message 2026 Leaves You~~ (078, pick `set:"yearend"`) | |
 | ~~22 Ara~~ | ~~What Each Zodiac Sign Should Release Under the Cold Moon~~ (079, grid/moons) | ~~Aries~~ (080, `desk:"train"` 2. kez) | ~~"Pisces, Circle One Date in January"~~ (081, `format_circle.html` duvar takvimi) | ~~**Balık Ocak 2027**~~ (L10_pisces_jan2027, 8:14, `format_month.html`) |
@@ -145,7 +133,7 @@ açıklamada bölüm (chapter) zaman damgaları + "Subscribe — next sign's Jan
 (YAZILDI 22 Ara: `engine/format_month.html` 16:9, `VW=1920 VH=1080 FPS=24 node engine/render_video.js engine/format_month.html videos/<L10_x> out/<x>.mp4`; script: `sign, glyph, month, next, hookline, chapters [{date,title,sky,card}]`, segment `kind: hook|chapter|answer|seal`, `ch`, answer `reveal`; kartlar dosyanın içindeki `CARDS` (three_cups, page_cups, six_cups, hermit, temperance, star — her uzun videoda yenilerini ekle, tekrar etme); eski not: mor kadife masa + mum + altın mürekkep tarih şeridi + her bölümde açılan kart `engine/tarot_cards.js`, karaoke altyazı; `render_video.js`'e `VW/VH` env), render eder (~25 dk). Uzun videodan önceki gün sıradaki senaryoyu yaz (Aslan).
 Takvim kayarsa sıra korunur; Cold Moon erişim videosu 24 Ara'dan sonra yapılmaz (atlanır).
 **Erişim videosu ayarı (18 Ara, §3c):** 8–10 sn; başlık ekranda kutu içinde ilk karede; satırlar ≤ 5 kelime (uzun cümle değil); listenin altında tek pill (yorum çağrısı);
-açıklamada "Like it if it read you. Follow for a new sign list every day." satırı. Başlıkta "Ranked" / "vs" / "Each Zodiac Sign" kalıpları. Mektup sırası DEĞİŞMEDİ.
+açıklamada "Like it if it read you. Follow for a new sign list every day." satırı. Başlıkta "Ranked" / "vs" / "Each Zodiac Sign" kalıpları.
 §2'nin palet sırası, §2b duygu kalıpları, ses kuralı ve sahte vaat yasağı aynen geçerli. ~7 gün sonra Studio'dan "videoya göre kazanılan abone" ile değerlendirilir; kullanıcıya abone garantisi verilmez.
 **Rakip analizi (18 Ara, kullanıcı: "sürekli belli aralıklarla benim gibi kanalların en çok izlenenlerini analiz et, bana uygula"):** PC'de zamanlanmış görev
 `softly-rising-rakip-analizi` her Pazartesi ve Perşembe 10:00'da kendi kanalı + benzer küçük kanalların en çok izlenen Shorts'larını inceler, §3b tablosunun yapılmamış satırlarını
@@ -205,7 +193,7 @@ Seeing 11:11, 12:12, 2:22? What Each Repeating Time Is Telling You (12 saat, tek
 - **Her günlük görevde (§6 adım 2b)** `python3 tools/channel_views.py` çalıştırılır: herkese açık @thesoftlyrising/shorts sayfasından (vidIQ kredisi YOK, API anahtarı yok)
   her Short'un izlenmesi + abone sayısı alınır, `content/views_log.json`'a günlük kayıt düşülür (son 30 gün), önceki güne göre artış gösterilir. "?" = başlık eşleşmedi.
 - Karar kuralı: son 7 günün en çok izlenen 2 erişim videosunun **yerleşimi + başlık kalıbı** sıradaki erişim videosunda korunur (mekân/obje yine YENİ);
-  3 günde 300'ün altında kalan yerleşim/kalıp bir hafta kullanılmaz. Mektuplar abone aracı: izlenme düşük olsa da seri sırası bozulmaz.
+  3 günde 300'ün altında kalan yerleşim/kalıp bir hafta kullanılmaz. (Tek burç mektup serisi 23 Ara'da bitti, §3f.)
   Bulgu + uygulanan değişiklik aşağıya tek satır yazılır (yalnız son 5 satır tutulur); büyük değişiklik (günlük video sayısı, seri iptali) kullanıcıya sorulur.
 - **20 Ara:** 62 abone (18 Ara: 50). Tek ekran erişim videoları açık ara önde: 072 "Ranked: Hardest to Forgive (#1 Isn't Scorpio)" 4,7 bin (1 günde) · 066 "I'm Fine" 4,4 bin ·
   068 "I'm Done" 1 bin · 070 iki sütun "Soulmate vs Breaks You" 921. Mektuplar 130–200 (073 yeni). Storybook/eski formatlar 18–500.
@@ -359,7 +347,7 @@ yerine bu model geçerlidir; §4b'nin SES profilleri ve yumuşak geçişleri kul
 1. `cd /home/user/softly-rising && git pull`; `models/` veya `node_modules/` yoksa `./setup.sh`.
 2. Bu dosyanın tamamını ve `content/published.json`'u oku (son 12 videonun structure/opening/format/style'ı).
    2b. `python3 tools/channel_views.py` → izlenmelere bak, §3d karar kuralını uygula, §3d'ye tek satır bulgu yaz; `content/views_log.json` commit'e girer.
-3. **16 Ara'dan beri konular §3b tablosundan sırayla alınır (erişim videosu + mektup);** tablo bitince §3b biçimleriyle yeni satırlar yazılır. Eski düzen (tablo dışında gerekirse): 2 konu seç: ÖNCE §7 "KULLANICI İSTEKLERİ" listesinden sıradaki (yapılanı ~~çiz~~); ikinci video ayak oranı 40/25/20/15'e göre, iki video **farklı ayaktan**, yayınlanmış konu tekrar etmez (§9 listesi).
+3. **16 Ara'dan beri konular §3b tablosundan sırayla alınır (erişim + 12 burçlu duygusal + etkileşim; §3f tek burç YOK, §3g numeroloji her gün);** tablo bitince §3b biçimleriyle yeni satırlar yazılır. Eski düzen (tablo dışında gerekirse): 2 konu seç: ÖNCE §7 "KULLANICI İSTEKLERİ" listesinden sıradaki (yapılanı ~~çiz~~); ikinci video ayak oranı 40/25/20/15'e göre, iki video **farklı ayaktan**, yayınlanmış konu tekrar etmez (§9 listesi).
    Aralık 2026'da videolardan biri §8 planının sıradaki satırı.
 4. Her video için §2 kurallarına göre **structure + opening + format + style** seç (son videolarla çakışmasın).
    **§4d zorunlu:** her video YENİ `engine/scenes_<slug>.js` + yeni SETS (önceki videolarda geçmeyen mekânlar), her cümle ayrı segment =
