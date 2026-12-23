@@ -135,9 +135,9 @@ Erişim: §3d'ye göre çoğunlukla "Ranked 12→1" tek sütun + "(#1 Isn't …)
 | 24 Ara | Zodiac Signs Ranked: Best at Hiding Their Feelings (#1 Isn't Capricorn) — list, yeni set | The Letter Each Zodiac Sign Needed in 2026 | What Do You See First? Your Christmas Message (S6 quiz, herkese) | |
 | 25 Ara | What Each Zodiac Sign Secretly Wants This Christmas (Not a Gift) — grid/notes | What Each Zodiac Sign Needs to Hear on Christmas Night | Your Most Important Date in January 2027 — Each Zodiac Sign (12 tarih; Oğlak vurgulu, sabit yorumda Oğlak uzun linki) | **Oğlak Ocak 2027** |
 | 26 Ara | Zodiac Signs Ranked: Strongest Walls vs Softest Heart — versus (iki sıralama sütunu) | Who Each Zodiac Sign Was Before They Got Hurt | Add Your Birth Day Digits: Your 2027 Number (S8, "comment your number") | |
-| 27 Ara | Zodiac Signs Ranked: Luckiest in Love in 2027 (#1 Isn't Libra) — tiers; ephem 2027 Venüs/Jüpiter; para vaadi yok | What Each Zodiac Sign's Silence Really Means | This or That: Which Door Do You Walk Through in 2027? (S11, "comment left or right") | |
+| 27 Ara | Zodiac Signs Ranked: Luckiest in Love in 2027 (#1 Isn't Libra) — tiers; ephem 2027 Venüs/Jüpiter; para vaadi yok | What Each Zodiac Sign's Silence Really Means | **(§3g)** Your First Letter + Their First Letter = Your Love Number (S8 hesapla, "comment your two letters") | |
 | 28 Ara | Zodiac Signs Ranked: Who Changes the Most in 2027 (#1 Isn't Aries) — grid/tarot | How Each Zodiac Sign Protects the People They Love | The Full Moon of January 22 — What It Brings Each Zodiac Sign (12 burç; Aslan vurgulu, sabit yorumda Aslan uzun linki) | **Aslan Ocak 2027** |
-| 29 Ara | Zodiac Signs Ranked: Most Ready for a Fresh Start — list, yeni set | What Each Zodiac Sign Is Secretly Afraid of Losing | Pick a Card: Who Is Thinking of You Before the Year Ends (S3) | |
+| 29 Ara | **(§3g)** The First Letter of Your Name Shows How You Love — YENİ aile `letters` (9 grup: A J S · B K T · … · I R) | What Each Zodiac Sign Is Secretly Afraid of Losing | Pick a Card: Who Is Thinking of You Before the Year Ends (S3) | |
 | 30 Ara | What Your Zodiac Sign Finally Does in 2027 — phone/group | The One Sentence Each Zodiac Sign Should Carry Into 2027 | Stop on Your Number: Your 2027 Message 1–9 (S7) | |
 Etkileşim Short'ları için §2 eksenleri geçerli (structure/opening farklı; her biri YENİ sahne kütüphanesi `engine/scenes_<slug>.js` ya da format motoru + yeni çizim). Sahte vaat yok ("kartta isim var" deme).
 **Uzun videolar (abone odaklı):** her biri tek burç, tarihli, ~8–9 dk; kanca tarih sözü verir, cevap sonda; ortada ters köşe; "hangi tarih senin? yorum yaz"; sonda mühürleme ("subscribe + comment *sealed, <sign>*") ve sıradaki burç sözü;
@@ -168,6 +168,19 @@ Veri (23 Ara): 12 burçlu Short'lar 488–31 bin; tek burçlu mektuplar 115–21
 **Orta sütun = 12 burçlu duygusal Short (abone aracı, 15–25 sn):** mektup tonu (§2b armağan + gölge), fısıltılı anlatıcı kanca + ortada ters köşe + izin cümlesi + "follow" söyler; 12 burç ekranda tek tek ya da birlikte okunur.
 **Farklılık (rakiplerden ayrışma):** rakipler siyah zemin + düz yazı. Biz kalıbı (12 burç, başlık kutusu, ≤5 kelime satır, pill) koruruz ama HER videoda: elle çizilmiş küçük bir dünya/obje (yeni mekân),
 kanal sesi (rakiplerde ses yok), kraliyet moru/mürdüm palet, duygusal cümle (bilgi değil). Aynı düzen ailesi arka arkaya gelmez (§3e); orta sütunda her gün YENİ obje/taşıyıcı (zarflar, şişede notlar, kar küresi, pencere buğusu, fener ipleri…).
+
+## 3g. NUMEROLOJİ / İSİM HARFİ (23 Ara 2026, kullanıcı: "numeroloji de yapalım, ismin bu harfle başlıyorsa… en çok izlenenleri bul")
+Araştırma (23 Ara, herkese açık YouTube araması, Shorts): isim harfi konusu en geniş kitle → "add the first letter of your name" 9 Mn · "comment your love name first letter" 7,4 Mn ·
+"first letter of your crush" 4,3 Mn · "your first love by name letter" 4,2 Mn · "first letter lucky day" 2,7 Mn · "if your crush name starts with…" 2 Mn · "which power do you have" 1,3 Mn ·
+"first letter → soulmate" 923 bin · "first letter → darkside" 246 bin · "first letter → aura" 43 bin. Numeroloji: melek sayıları 2,4 Mn (11:11/777 18 Mn ama dövme), "birth date reveals your aura" 517 bin,
+"best combinations for birth date 7" 365 bin, "divine number for 2027" (yıl sonu). Ortak nokta: izleyici kendi harfini/sayısını bulur ve YORUMA yazar ("comment your first letter").
+**Bizim versiyon (farklılık):** rakipler pembe/estetik kolaj + müzik, çoğu uydurma "crush'ının harfi". Biz GERÇEK Pisagor numerolojisini kullanırız: A J S=1 · B K T=2 · C L U=3 · D M V=4 · E N W=5 · F O X=6 · G P Y=7 · H Q Z=8 · I R=9
+→ 26 harf 9 grupta TEK ekranda okunur (12 burç gibi "kendini bul"). Mor palet, el çizimi obje (mühür harfler, daktilo, kazınmış taş, nakış…), fısıltılı ses, duygusal satır (§2b armağan + gölge).
+**Yasak (sahte vaat):** "crush'ının/ruh eşinin adı şu harfle başlar", "bu harf zengin olur", şans/para tahmini YOK. "Senin harfin nasıl sever / neyi saklar / neye kırılır" türü kişilik + duygu VAR.
+**Konu havuzu (sırayla, her biri farklı düzen):** ~~The First Letter of Your Name Shows How You Love~~ (29 Ara) · First Letter + Their First Letter = Your Love Number (S8; iki harfin değerini topla, 1–9 anlamı; 27 Ara) ·
+What the First Letter of Your Name Hides When It's Hurt · The Letter Your Name Starts With Is Your 2027 Word · Your Birth Day Number: The Wound You Already Healed (1–9) ·
+Seeing 11:11, 12:12, 2:22? What Each Repeating Time Is Telling You (12 saat, tek ekran) · Your Name Number vs Your Birth Number (versus) · Stop on Your Letter: the sentence you needed today (S7, A–Z akar).
+Takvim (§3b) bittikten sonra her gün 3 Short'tan EN AZ BİRİ bu havuzdan gelir; başlık kalıbı "The First Letter of Your Name…" / "If Your Name Starts With…" + pill "comment your first letter".
 
 ## 3c. Rakip analizi (son bulgular — yalnız son 3 analiz tutulur)
 **21 Ara 2026 (2. analiz; arama "bu ay + Shorts": ranked / each zodiac sign / zodiac signs as / 2027, ~70 video, 19'unun kanal + süre + izlenmesi okundu):**
