@@ -985,26 +985,31 @@
  },
  {
   "date": "2026-12-24",
-  "subscribers": "103",
+  "subscribers": "107",
   "shorts": [
    {
+    "id": "082_misses_ex_ranked",
+    "views": 8,
+    "title": "Zodiac Signs Ranked: Misses Their Ex Most This Christmas (#1 Isn't Scorpio) 📱"
+   },
+   {
     "id": "081_pisces_circle_date",
-    "views": 54,
+    "views": 65,
     "title": "Pisces, Circle One Date in January 2027 ♓ Which One Is Yours?"
    },
    {
     "id": "080_letter_aries",
-    "views": 175,
+    "views": 180,
     "title": "Aries, You Don't Have to Win to Be Worth Staying For 💌 ♈"
    },
    {
     "id": "079_cold_moon_release",
-    "views": 1300,
+    "views": 1700,
     "title": "What Each Zodiac Sign Should Release Under the Cold Moon 🌕 Find Yours"
    },
    {
     "id": "?",
-    "views": 276,
+    "views": 281,
     "title": "Stop the Video on Your Sign — That's Your Red Flag in Love 🚩"
    },
    {
@@ -1014,7 +1019,7 @@
    },
    {
     "id": "076_loves_deepest_ranked",
-    "views": 762,
+    "views": 798,
     "title": "Zodiac Signs Ranked: Loves the Deepest, Says It the Least (#1 Isn't Cancer) 💌"
    },
    {
@@ -1039,7 +1044,7 @@
    },
    {
     "id": "047_cold_moon_three",
-    "views": 501,
+    "views": 509,
     "title": "The Last Full Moon of 2026 Changes These 3 Signs Most 🌕"
    },
    {
@@ -1221,11 +1226,6 @@
     "id": "023_dec_aquarius",
     "views": 313,
     "title": "Aquarius in December 2026 ♒ Your Month Ahead #astrology #birthchart #zodiac"
-   },
-   {
-    "id": "022_dec_capricorn",
-    "views": 407,
-    "title": "Capricorn in December 2026 ♑ Your Month Ahead #astrology #birthchart #zodiac"
    }
   ]
  }

@@ -1,0 +1,106 @@
+{
+ "duration": 10.141,
+ "segments": [
+  {
+   "id": "hook",
+   "text": "What does each sign secretly want? It's not a gift. Find yours.",
+   "start": 0.12,
+   "end": 4.651,
+   "words": [
+    {
+     "w": "What",
+     "t": 0.12
+    },
+    {
+     "w": "does",
+     "t": 0.452
+    },
+    {
+     "w": "each",
+     "t": 0.783
+    },
+    {
+     "w": "sign",
+     "t": 1.115
+    },
+    {
+     "w": "secretly",
+     "t": 1.446
+    },
+    {
+     "w": "want?",
+     "t": 1.999
+    },
+    {
+     "w": "It's",
+     "t": 2.496
+    },
+    {
+     "w": "not",
+     "t": 2.827
+    },
+    {
+     "w": "a",
+     "t": 3.104
+    },
+    {
+     "w": "gift.",
+     "t": 3.269
+    },
+    {
+     "w": "Find",
+     "t": 3.767
+    },
+    {
+     "w": "yours.",
+     "t": 4.098
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "pre": 2.6,
+   "text": "Did I read yours right? Tell me.",
+   "start": 7.471,
+   "end": 9.571,
+   "words": [
+    {
+     "w": "Did",
+     "t": 7.471
+    },
+    {
+     "w": "I",
+     "t": 7.709
+    },
+    {
+     "w": "read",
+     "t": 7.853
+    },
+    {
+     "w": "yours",
+     "t": 8.139
+    },
+    {
+     "w": "right?",
+     "t": 8.473
+    },
+    {
+     "w": "Tell",
+     "t": 8.95
+    },
+    {
+     "w": "me.",
+     "t": 9.237
+    }
+   ]
+  }
+ ],
+ "look": {
+  "style": "healing"
+ },
+ "style": "healing",
+ "format": "layouts",
+ "layout": "grid",
+ "ending": "loop",
+ "palette": "dusk"
+}

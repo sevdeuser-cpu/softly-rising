@@ -1,0 +1,71 @@
+<!doctype html><html><head><meta charset="utf-8">
+<!-- "polaroid" (089, 24 Dec 2026): 12-sign emotional Short (§3f). Twelve instant photos clipped with wooden pegs on three sagging
+     strings of twine across an attic wall at night; round window with moon + snow, one candle on the ledge. All 12 are readable from
+     the first frame; a warm "developing" glow walks across them in order while the narrator speaks, then all breathe in the CTA.
+     script.json: kicker, hook (HTML, <em> = second line), foot (pill), photos [[glyph, name, line]] ×12 (row-major, 3 per row);
+     segments {id,text[,pre]}; id "cta" pulses all. Karaoke caption at the bottom (<b> in "line" field of segments = gold). Loop. -->
+<style>
+@font-face{font-family:Playfair;font-style:italic;src:url("../node_modules/@fontsource/playfair-display/files/playfair-display-latin-400-italic.woff2")}
+@font-face{font-family:Jost;font-weight:500;src:url("../node_modules/@fontsource/jost/files/jost-latin-500-normal.woff2")}
+@font-face{font-family:Cinzel;font-weight:600;src:url("../node_modules/@fontsource/cinzel/files/cinzel-latin-600-normal.woff2")}
+@font-face{font-family:Caveat;font-weight:600;src:url("../node_modules/@fontsource/caveat/files/caveat-latin-600-normal.woff2")}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#1a0a2e}
+#sc{position:absolute;inset:0}
+.ph{position:absolute;width:300px;height:286px;background:#f7efe2;border-radius:6px;box-shadow:0 14px 26px rgba(8,2,16,.6);transform-origin:150px -14px}
+.ph .im{position:absolute;left:14px;top:14px;right:14px;height:146px;border-radius:3px;overflow:hidden;background:radial-gradient(circle at 50% 35%,#5a2a8a,#2d1150 70%,#1a0a2e)}
+.ph .gl{position:absolute;left:0;right:0;top:12px;text-align:center;font:400 70px/1 serif;color:#f6d49a;text-shadow:0 0 18px rgba(246,212,154,.6)}
+.ph .nm{position:absolute;left:0;right:0;top:100px;text-align:center;font:600 28px Cinzel;letter-spacing:.12em;color:#ffe6c2}
+.ph .ln{position:absolute;left:14px;right:14px;top:166px;height:110px;display:flex;align-items:center;justify-content:center;text-align:center;font:600 40px/1.02 Caveat;color:#3b1462}
+.peg{position:absolute;left:138px;top:-26px;width:24px;height:52px;border-radius:4px;background:linear-gradient(90deg,#b98656,#d9a774,#a8754a)}
+#head{position:absolute;left:0;right:0;top:112px;text-align:center}
+#cap{position:absolute;left:70px;right:70px;top:1676px;text-align:center;font:italic 400 54px/1.18 Playfair;color:#fff3dc;text-shadow:0 3px 14px rgba(13,4,24,.95)}
+#cap .g{color:#f6d49a}#cap .o{opacity:.3}
+#pill{position:absolute;left:50%;top:1810px;transform:translateX(-50%);padding:14px 50px;border-radius:60px;background:linear-gradient(180deg,#ffc79a,#e9786a);color:#2d1150;font:500 40px Jost;letter-spacing:.06em;white-space:nowrap}
+</style></head><body>
+<svg id="sc" width="1080" height="1920" viewBox="0 0 1080 1920"></svg>
+<div id="head"></div><div id="ph"></div><div id="cap"></div><div id="pill"></div>
+<script>
+const cl=x=>Math.min(1,Math.max(0,x)),eo=x=>1-Math.pow(1-cl(x),3);
+const rnd=i=>{const x=Math.sin(i*127.1+311.7)*43758.5453;return x-Math.floor(x)},norm=w=>w.toLowerCase().replace(/[^a-z']/g,'');
+let TL,S;const COLX=[46,390,734],ROWY=[436,742,1048,1354];
+window.init=async()=>{const v='../'+new URLSearchParams(location.search).get('v')+'/';TL=await (await fetch(v+'timeline.json')).json();S=await (await fetch(v+'script.json')).json();
+  TL.segments.forEach(s=>{const src=(S.segments.find(x=>x.id===s.id)||{});s.g=new Set();(String(src.gold||'').split(/\s+/)).forEach(w=>w&&s.g.add(norm(w)))});
+  document.getElementById('head').innerHTML=`<div style="display:inline-block;padding:10px 34px;background:#f7efe2;color:#3b1462;font:500 34px Jost;letter-spacing:.3em;transform:rotate(-1.5deg);box-shadow:0 8px 18px rgba(8,2,16,.5)">${S.kicker}</div>
+   <div style="margin-top:22px;font:italic 400 84px/1.02 Playfair;color:#fff3dc;text-shadow:0 4px 18px rgba(13,4,24,.9)">${S.hook.replace(/<em>(.*)<\/em>/,'<br><span style="color:#f6d49a">$1</span>')}</div>`;
+  document.getElementById('pill').textContent=S.foot;
+  document.getElementById('ph').innerHTML=S.photos.map((p,i)=>`<div class="ph" id="p${i}" style="left:${COLX[i%3]}px;top:${ROWY[Math.floor(i/3)]}px"><div class="peg"></div><div class="im"><div class="gl">${p[0]}\uFE0E</div><div class="nm">${p[1]}</div></div><div class="ln">${p[2]}</div></div>`).join('');
+  await document.fonts.ready;};
+function scene(t){let s=`<defs><radialGradient id="bg" cx=".5" cy=".3" r="1"><stop offset="0" stop-color="#2d1150"/><stop offset="1" stop-color="#0d0418"/></radialGradient>
+ <radialGradient id="mn"><stop offset="0" stop-color="#fff3dc" stop-opacity=".5"/><stop offset="1" stop-color="#fff3dc" stop-opacity="0"/></radialGradient>
+ <radialGradient id="cd"><stop offset="0" stop-color="#ffc79a" stop-opacity=".55"/><stop offset="1" stop-color="#ffc79a" stop-opacity="0"/></radialGradient>
+ <clipPath id="win"><circle cx="540" cy="250" r="250"/></clipPath></defs><rect width="1080" height="1920" fill="url(#bg)"/>`;
+  // slanted attic ceiling beams
+  s+=`<path d="M0,0 L300,0 L0,380Z" fill="#14081f" opacity=".8"/><path d="M1080,0 L780,0 L1080,380Z" fill="#14081f" opacity=".8"/>`;
+  // round window behind the title: moon + falling snow
+  s+=`<g clip-path="url(#win)" opacity=".55"><rect x="290" y="0" width="500" height="500" fill="#3b1462"/><circle cx="660" cy="150" r="120" fill="url(#mn)"/><circle cx="660" cy="150" r="52" fill="#fff3dc" opacity=".85"/>`;
+  for(let i=0;i<40;i++){const y=((t*40*(1+rnd(i))+rnd(i+3)*500)%520)-10;s+=`<circle cx="${300+rnd(i+7)*480+10*Math.sin(t+i)}" cy="${y}" r="${2+rnd(i)*3}" fill="#fff" opacity=".7"/>`}
+  s+=`<path d="M290,250 L790,250 M540,0 L540,500" stroke="#14081f" stroke-width="14"/></g><circle cx="540" cy="250" r="250" fill="none" stroke="#14081f" stroke-width="22"/>`;
+  // three strings of twine, sagging
+  ROWY.forEach((y,r)=>{s+=`<path d="M-10,${y-30} Q540,${y+6} 1090,${y-30}" stroke="#c9a77c" stroke-width="4" fill="none" opacity=".9"/>`});
+  // ledge + candle at the bottom
+  s+=`<rect x="0" y="1660" width="1080" height="260" fill="#14081f"/><rect x="0" y="1648" width="1080" height="22" fill="#321a55"/>`;
+  const f=1+.08*Math.sin(t*9)+.05*Math.sin(t*13);
+  s+=`<circle cx="960" cy="1600" r="${150*f}" fill="url(#cd)"/><rect x="940" y="1600" width="40" height="52" rx="4" fill="#f4e6cf"/><path d="M960,${1600-38*f} Q974,1584 960,1572 Q946,1584 960,${1600-38*f}Z" transform="translate(0,${-14})" fill="#ffc79a"/>`;
+  for(let i=0;i<24;i++){const y=1650-((t*22*(1+rnd(i))+rnd(i+5)*1300)%1300);s+=`<circle cx="${rnd(i+9)*1080+16*Math.sin(t*.7+i)}" cy="${y}" r="${1.5+rnd(i+2)*2}" fill="#ffc79a" opacity="${.15+.25*rnd(i+4)}"/>`}
+  return s;}
+window.setFrame=t=>{const segs=TL.segments,LOOP=TL.ending==='loop',T=LOOP&&t>TL.duration-.45?0.05:t;
+  let k=0;for(let i=0;i<segs.length;i++)if(T>=segs[i].start-.12)k=i;const s=segs[k];
+  document.getElementById('sc').innerHTML=scene(t);
+  // the developing glow walks across the 12 photos from the first word until the CTA starts
+  const cta=segs.find(x=>x.id==='cta'),g0=.6,g1=cta?cta.start:TL.duration,pos=(T-g0)/(g1-g0)*12;
+  for(let i=0;i<12;i++){const el=document.getElementById('p'+i),sw=1.6*Math.sin(t*1.3+i*.9);
+    let on=T>g0&&T<g1?Math.max(0,1-Math.abs(pos-i-.5)/1.1):0;if(s.id==='cta')on=.5+.5*Math.sin(t*2.2-i*.55);
+    el.style.transform=`rotate(${sw}deg) scale(${1+.07*on})`;el.style.zIndex=on>.5?5:1;
+    el.style.boxShadow=`0 14px 26px rgba(8,2,16,.6), 0 0 ${60*on}px rgba(246,212,154,${.75*on})`;}
+  document.getElementById('pill').style.transform=`translateX(-50%) scale(${1+.04*Math.sin(t*5)})`;
+  const W=s.words||[];let wi=0;for(let i=0;i<W.length;i++)if(T>=W[i].t-.05)wi=i;
+  const c0=Math.floor(wi/5)*5,Cp=document.getElementById('cap');Cp.style.opacity=W.length&&T<(W[W.length-1].t+1.2)?1:0;
+  Cp.innerHTML=W.slice(c0,c0+5).map((w,i)=>`<span class="${s.g&&s.g.has(norm(w.w))?'g':''} ${c0+i>wi?'o':''}">${w.w}</span> `).join('');
+};
+</script></body></html>

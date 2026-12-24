@@ -1,0 +1,11 @@
+{
+ "title": "What Each Zodiac Sign Secretly Wants (It's Not a Gift)",
+ "format": "layouts", "layout": "grid", "skin": "notes", "technique": "pinned paper notes in snowfall, handwriting", "palette": "dusk", "ending": "loop", "style": "healing", "look": {"style": "healing"},
+ "voice": "af_nicole:0.7,af_heart:0.3", "speed": 1.1, "fx": "snow", "accent": "#ffd6c4",
+ "lead": "EACH ZODIAC SIGN", "title_box": "SECRETLY WANTS<em>and it's not a gift</em>", "foot": "which one is yours? ↓",
+ "rows": [["♈","Aries","A hug that lasts"],["♉","Taurus","One slow, quiet day"],["♊","Gemini","Someone who listens back"],["♋","Cancer","To be taken care of"],["♌","Leo","To be chosen, privately"],["♍","Virgo","To hear: you did enough"],["♎","Libra","A peaceful dinner table"],["♏","Scorpio","One honest conversation"],["♐","Sagittarius","Freedom, but not alone"],["♑","Capricorn","Permission to stop"],["♒","Aquarius","To be understood"],["♓","Pisces","A text that says home"]],
+ "segments": [
+  {"id": "hook", "text": "What does each sign secretly want? It's not a gift. Find yours."},
+  {"id": "cta", "pre": 2.6, "text": "Did I read yours right? Tell me."}
+ ]
+}

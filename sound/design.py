@@ -413,7 +413,7 @@ def build_styled(d, tl, voice, style):
         fx = place(fx, pen_scratch(2.0, .9), .2)
         for s_ in segs[1:]:
             fx = place(fx, whoosh(.45) * .5, max(0, s_["start"] - .35))
-            if tl.get("format") == "calendar" and s_.get("sign"):   # wax-seal stamp lands 0.45 s in
+            if (tl.get("format") == "calendar" and s_.get("sign")) or (tl.get("format") == "stamps" and s_.get("date")):   # wax-seal / postmark lands 0.45 s in
                 fx = place(fx, pen_scratch(.5, .8), s_["start"] + .3)
                 fx = place(fx, kick(.75) + clap(.25)[:int(.4 * SR)] if False else kick(.75), s_["start"] + .45)
                 fx = place(fx, ink_drop(.6), s_["start"] + .47)

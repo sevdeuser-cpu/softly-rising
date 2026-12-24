@@ -1,0 +1,288 @@
+{
+ "duration": 24.075,
+ "segments": [
+  {
+   "id": "hook",
+   "text": "Before this year ends, there's one sentence your sign needs to hear. Find yours.",
+   "gold": "one sentence",
+   "start": 0.12,
+   "end": 5.914,
+   "words": [
+    {
+     "w": "Before",
+     "t": 0.12
+    },
+    {
+     "w": "this",
+     "t": 0.579
+    },
+    {
+     "w": "year",
+     "t": 0.923
+    },
+    {
+     "w": "ends,",
+     "t": 1.267
+    },
+    {
+     "w": "there's",
+     "t": 1.784
+    },
+    {
+     "w": "one",
+     "t": 2.3
+    },
+    {
+     "w": "sentence",
+     "t": 2.587
+    },
+    {
+     "w": "your",
+     "t": 3.16
+    },
+    {
+     "w": "sign",
+     "t": 3.505
+    },
+    {
+     "w": "needs",
+     "t": 3.849
+    },
+    {
+     "w": "to",
+     "t": 4.25
+    },
+    {
+     "w": "hear.",
+     "t": 4.48
+    },
+    {
+     "w": "Find",
+     "t": 4.996
+    },
+    {
+     "w": "yours.",
+     "t": 5.34
+    }
+   ]
+  },
+  {
+   "id": "twist",
+   "pre": 1.4,
+   "text": "But here's what nobody tells you. You already knew it. You were just waiting for someone to say it out loud.",
+   "gold": "already knew",
+   "start": 7.534,
+   "end": 14.203,
+   "words": [
+    {
+     "w": "But",
+     "t": 7.534
+    },
+    {
+     "w": "here's",
+     "t": 7.779
+    },
+    {
+     "w": "what",
+     "t": 8.171
+    },
+    {
+     "w": "nobody",
+     "t": 8.466
+    },
+    {
+     "w": "tells",
+     "t": 8.858
+    },
+    {
+     "w": "you.",
+     "t": 9.201
+    },
+    {
+     "w": "You",
+     "t": 9.593
+    },
+    {
+     "w": "already",
+     "t": 9.839
+    },
+    {
+     "w": "knew",
+     "t": 10.28
+    },
+    {
+     "w": "it.",
+     "t": 10.574
+    },
+    {
+     "w": "You",
+     "t": 10.917
+    },
+    {
+     "w": "were",
+     "t": 11.163
+    },
+    {
+     "w": "just",
+     "t": 11.457
+    },
+    {
+     "w": "waiting",
+     "t": 11.751
+    },
+    {
+     "w": "for",
+     "t": 12.192
+    },
+    {
+     "w": "someone",
+     "t": 12.437
+    },
+    {
+     "w": "to",
+     "t": 12.879
+    },
+    {
+     "w": "say",
+     "t": 13.075
+    },
+    {
+     "w": "it",
+     "t": 13.32
+    },
+    {
+     "w": "out",
+     "t": 13.516
+    },
+    {
+     "w": "loud.",
+     "t": 13.761
+    }
+   ]
+  },
+  {
+   "id": "allow",
+   "text": "So this is me, saying it. You're allowed to walk into next year softly.",
+   "gold": "softly",
+   "start": 14.423,
+   "end": 19.294,
+   "words": [
+    {
+     "w": "So",
+     "t": 14.423
+    },
+    {
+     "w": "this",
+     "t": 14.635
+    },
+    {
+     "w": "is",
+     "t": 14.952
+    },
+    {
+     "w": "me,",
+     "t": 15.164
+    },
+    {
+     "w": "saying",
+     "t": 15.535
+    },
+    {
+     "w": "it.",
+     "t": 15.958
+    },
+    {
+     "w": "You're",
+     "t": 16.329
+    },
+    {
+     "w": "allowed",
+     "t": 16.753
+    },
+    {
+     "w": "to",
+     "t": 17.229
+    },
+    {
+     "w": "walk",
+     "t": 17.441
+    },
+    {
+     "w": "into",
+     "t": 17.759
+    },
+    {
+     "w": "next",
+     "t": 18.076
+    },
+    {
+     "w": "year",
+     "t": 18.394
+    },
+    {
+     "w": "softly.",
+     "t": 18.712
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "text": "Comment your sign. And follow, so next year finds you here.",
+   "gold": "follow",
+   "start": 19.514,
+   "end": 23.505,
+   "words": [
+    {
+     "w": "Comment",
+     "t": 19.514
+    },
+    {
+     "w": "your",
+     "t": 19.981
+    },
+    {
+     "w": "sign.",
+     "t": 20.292
+    },
+    {
+     "w": "And",
+     "t": 20.758
+    },
+    {
+     "w": "follow,",
+     "t": 21.017
+    },
+    {
+     "w": "so",
+     "t": 21.587
+    },
+    {
+     "w": "next",
+     "t": 21.795
+    },
+    {
+     "w": "year",
+     "t": 22.106
+    },
+    {
+     "w": "finds",
+     "t": 22.417
+    },
+    {
+     "w": "you",
+     "t": 22.779
+    },
+    {
+     "w": "here.",
+     "t": 23.039
+    }
+   ]
+  }
+ ],
+ "hook": "what each sign<em>needs to hear</em>",
+ "style": "moonlight",
+ "format": "polaroid",
+ "kicker": "BEFORE 2026 ENDS",
+ "ending": "loop",
+ "palette": "royal"
+}

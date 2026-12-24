@@ -1,0 +1,79 @@
+<!doctype html><html><head><meta charset="utf-8">
+<!-- "stamps" (090, 24 Dec 2026): engagement Short, S12 timeline. A stamp-album page: 12 perforated postage stamps (one per sign).
+     The narrator walks through the month date by date; on each date segment a round POSTMARK ("JAN 7 · 2027") is stamped onto the
+     stamps of the signs it belongs to, and their short line appears under the art. Viewer finds their stamp and comments their date.
+     script.json: kicker, hook (HTML <em> 2nd line), foot (pill), stamps [[glyph, name, day, line]] ×12 (row-major, 3 per row);
+     segments {id,text,[date],[gold]}; a segment with "date": N postmarks every stamp whose day == N. Sound: style "ink" + format "stamps"
+     = postmark thud 0.45 s in (sound/design.py). Loop: the last frames go back to the unstamped first frame. -->
+<style>
+@font-face{font-family:Playfair;font-style:italic;src:url("../node_modules/@fontsource/playfair-display/files/playfair-display-latin-400-italic.woff2")}
+@font-face{font-family:Jost;font-weight:500;src:url("../node_modules/@fontsource/jost/files/jost-latin-500-normal.woff2")}
+@font-face{font-family:Cinzel;font-weight:600;src:url("../node_modules/@fontsource/cinzel/files/cinzel-latin-600-normal.woff2")}
+@font-face{font-family:Caveat;font-weight:600;src:url("../node_modules/@fontsource/caveat/files/caveat-latin-600-normal.woff2")}
+@font-face{font-family:Bebas;src:url("../node_modules/@fontsource/bebas-neue/files/bebas-neue-latin-400-normal.woff2")}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#1a0a2e}
+#cap{position:absolute;left:60px;right:60px;top:1668px;text-align:center;font:italic 400 54px/1.18 Playfair;color:#fff3dc;text-shadow:0 3px 14px rgba(13,4,24,.95)}
+#cap .g{color:#f6d49a}#cap .o{opacity:.3}
+</style></head><body>
+<svg id="sc" width="1080" height="1920" viewBox="0 0 1080 1920" style="position:absolute;inset:0"></svg>
+<div id="cap"></div>
+<script>
+const cl=x=>Math.min(1,Math.max(0,x)),eo=x=>1-Math.pow(1-cl(x),3);
+const rnd=i=>{const x=Math.sin(i*127.1+311.7)*43758.5453;return x-Math.floor(x)},norm=w=>w.toLowerCase().replace(/[^a-z']/g,'');
+let TL,S;const COLX=[54,394,734],ROWY=[400,712,1024,1336],SW=292,SH=292;
+window.init=async()=>{const v='../'+new URLSearchParams(location.search).get('v')+'/';TL=await (await fetch(v+'timeline.json')).json();S=await (await fetch(v+'script.json')).json();
+  TL.segments.forEach(s=>{const src=(S.segments.find(x=>x.id===s.id)||{});s.date=src.date;s.g=new Set();String(src.gold||'').split(/\s+/).forEach(w=>w&&s.g.add(norm(w)))});
+  await document.fonts.ready;};
+// perforated stamp outline: rectangle with semicircle bites along each edge
+function perf(x,y,w,h,r){const n=Math.round(w/26),m=Math.round(h/26);let d=`M${x},${y}`;
+  for(let i=0;i<n;i++){const a=x+w*i/n,b=x+w*(i+1)/n,c=(a+b)/2;d+=` L${c-r},${y} A${r},${r} 0 0,0 ${c+r},${y} L${b},${y}`}
+  for(let i=0;i<m;i++){const a=y+h*i/m,b=y+h*(i+1)/m,c=(a+b)/2;d+=` L${x+w},${c-r} A${r},${r} 0 0,0 ${x+w},${c+r} L${x+w},${b}`}
+  for(let i=n;i>0;i--){const a=x+w*i/n,b=x+w*(i-1)/n,c=(a+b)/2;d+=` L${c+r},${y+h} A${r},${r} 0 0,0 ${c-r},${y+h} L${b},${y+h}`}
+  for(let i=m;i>0;i--){const a=y+h*i/m,b=y+h*(i-1)/m,c=(a+b)/2;d+=` L${x},${c+r} A${r},${r} 0 0,0 ${x},${c-r} L${x},${b}`}
+  return d+'Z';}
+function wrap(txt,max){const w=txt.split(' '),L=[];let l='';w.forEach(x=>{if((l+' '+x).trim().length>max&&l){L.push(l);l=x}else l=(l+' '+x).trim()});L.push(l);return L;}
+function frame(t,T){const segs=TL.segments;
+  let s=`<defs><radialGradient id="bg" cx=".5" cy=".3" r="1"><stop offset="0" stop-color="#2d1150"/><stop offset="1" stop-color="#0d0418"/></radialGradient>
+  <radialGradient id="art" cx=".5" cy=".3" r=".9"><stop offset="0" stop-color="#5a2a8a"/><stop offset="1" stop-color="#1a0a2e"/></radialGradient>
+  <filter id="sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#08020f" flood-opacity=".6"/></filter>
+  <filter id="ink"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="4"/><feDisplacementMap in="SourceGraphic" scale="5"/></filter></defs>
+  <rect width="1080" height="1920" fill="url(#bg)"/>`;
+  // album page: a faint gold grid line pattern + corner mounts
+  for(let y=360;y<1660;y+=52)s+=`<line x1="30" y1="${y}" x2="1050" y2="${y}" stroke="#5e3a8e" stroke-width="1" opacity=".35"/>`;
+  // header: an envelope with a gold wax dot + title
+  s+=`<g transform="translate(540,120)"><rect x="-120" y="-62" width="240" height="140" rx="10" fill="#f4e6cf"/><path d="M-120,-56 L0,20 L120,-56" stroke="#d4a24c" stroke-width="5" fill="none"/><circle cx="0" cy="20" r="20" fill="#e9786a"/></g>`;
+  s+=`<text x="540" y="262" text-anchor="middle" font-family="Cinzel" font-weight="600" font-size="34" letter-spacing="9" fill="#ffc79a">${S.kicker}</text>`;
+  const hk=S.hook.split(/<em>|<\/em>/);s+=`<text x="540" y="338" text-anchor="middle" font-family="Playfair" font-style="italic" font-size="66" fill="#fff3dc">${hk[0]}<tspan fill="#f6d49a"> ${hk[1]||''}</tspan></text>`;
+  // which dates have been stamped by now
+  const stamped={};segs.forEach(g=>{if(g.date&&T>=g.start+.45)stamped[g.date]=T-(g.start+.45)});
+  const cur=segs.find(g=>g.date&&T>=g.start-.1&&T<g.end+.25);
+  S.stamps.forEach((p,i)=>{const x=COLX[i%3],y=ROWY[Math.floor(i/3)],rot=(rnd(i)-.5)*3,cx=x+SW/2,cy=y+SH/2;
+    const st=stamped[p[2]],isCur=cur&&cur.date===p[2],dim=cur&&!isCur?(st!==undefined?.7:.5):1,sc=isCur?1.05:1;
+    s+=`<g opacity="${dim}" transform="translate(${cx},${cy}) rotate(${rot}) scale(${sc}) translate(${-cx},${-cy})">`;
+    if(isCur)s+=`<rect x="${x-14}" y="${y-14}" width="${SW+28}" height="${SH+28}" rx="20" fill="#f6d49a" opacity=".28"/>`;
+    s+=`<path d="${perf(x,y,SW,SH,7)}" fill="#f4e6cf" filter="url(#sh)"/><rect x="${x+16}" y="${y+16}" width="${SW-32}" height="${SH-32}" fill="url(#art)"/>`;
+    // art: small night hill + stars + the glyph
+    for(let k=0;k<6;k++)s+=`<circle cx="${x+30+rnd(i*7+k)*(SW-60)}" cy="${y+30+rnd(i*5+k+2)*70}" r="${1.5+rnd(k+i)*2}" fill="#fff3dc" opacity="${.4+.5*Math.abs(Math.sin(t*1.5+k+i))}"/>`;
+    s+=`<path d="M${x+16},${y+SH-60} Q${x+SW*.4},${y+SH-100} ${x+SW-16},${y+SH-70} L${x+SW-16},${y+SH-16} L${x+16},${y+SH-16}Z" fill="#321a55"/>`;
+    s+=`<text x="${cx}" y="${y+112}" text-anchor="middle" font-family="serif" font-size="74" fill="#f6d49a">${p[0]}\uFE0E</text>`;
+    s+=`<text x="${cx}" y="${y+152}" text-anchor="middle" font-family="Cinzel" font-weight="600" font-size="26" letter-spacing="3" fill="#ffe6c2">${p[1].toUpperCase()}</text>`;
+    if(st!==undefined){const a=eo(st/.5);wrap(p[3],17).forEach((l,j,L)=>{s+=`<text x="${cx}" y="${y+204+j*40-(L.length-1)*14}" opacity="${a}" text-anchor="middle" font-family="Caveat" font-weight="600" font-size="40" fill="#fff3dc">${l}</text>`});
+      // postmark: drops in big, lands with a tiny bounce
+      const k2=st<.18?1.6-.6*(st/.18):1+.06*Math.sin(Math.min(st,.6)*16)*Math.exp(-st*6),px=x+SW-62,py=y+58;
+      s+=`<g opacity="${cl(st/.08)*.95}" transform="translate(${px},${py}) rotate(-14) scale(${k2})" filter="url(#ink)"><circle r="62" fill="none" stroke="#e9786a" stroke-width="6"/><circle r="50" fill="#1a0a2e" fill-opacity=".35" stroke="#e9786a" stroke-width="2"/>
+        <text y="-24" text-anchor="middle" font-family="Jost" font-weight="500" font-size="19" letter-spacing="3" fill="#ffb7a8">JAN</text><text y="24" text-anchor="middle" font-family="Bebas" font-size="62" fill="#ffd3c8">${p[2]}</text><text y="44" text-anchor="middle" font-family="Jost" font-weight="500" font-size="14" letter-spacing="2" fill="#ffb7a8">2027</text>
+        <path d="M66,-18 q14,-10 28,0 t28,0 t28,0 M66,0 q14,-10 28,0 t28,0 t28,0 M66,18 q14,-10 28,0 t28,0 t28,0" stroke="#e9786a" stroke-width="4" fill="none" opacity=".8"/></g>`;}
+    s+=`</g>`;});
+  // pill
+  const sg=segs.find(g=>g.id==='cta'),pa=sg&&T>sg.start?1+.05*Math.sin(t*6):1;
+  s+=`<g transform="translate(540,1830) scale(${pa})"><rect x="-230" y="-40" width="460" height="80" rx="40" fill="#e9786a"/><text y="13" text-anchor="middle" font-family="Jost" font-weight="500" font-size="38" letter-spacing="2" fill="#2d1150">${S.foot}</text></g>`;
+  return s;}
+window.setFrame=t=>{const segs=TL.segments,LOOP=TL.ending==='loop',T=LOOP&&t>TL.duration-.45?0.05:t;
+  let k=0;for(let i=0;i<segs.length;i++)if(T>=segs[i].start-.12)k=i;const s=segs[k];
+  document.getElementById('sc').innerHTML=frame(t,T);
+  const W=s.words||[];let wi=0;for(let i=0;i<W.length;i++)if(T>=W[i].t-.05)wi=i;
+  const c0=Math.floor(wi/5)*5,Cp=document.getElementById('cap');Cp.style.opacity=W.length&&T<(W[W.length-1].t+1.2)?1:0;
+  Cp.innerHTML=W.slice(c0,c0+5).map((w,i)=>`<span class="${s.g&&s.g.has(norm(w.w))?'g':''} ${c0+i>wi?'o':''}">${w.w}</span> `).join('');
+};
+</script></body></html>

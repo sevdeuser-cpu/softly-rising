@@ -1,0 +1,16 @@
+{
+ "title": "What Each Zodiac Sign Needs to Hear Before 2026 Ends",
+ "format": "polaroid", "technique": "instant photos on twine, handwriting", "palette": "royal", "ending": "loop", "style": "moonlight",
+ "voice": "af_nicole:0.7,af_heart:0.3", "speed": 1.1,
+ "kicker": "BEFORE 2026 ENDS", "hook": "what each sign<em>needs to hear</em>", "foot": "comment your sign ↓",
+ "photos": [["♈","Aries","You don't have to fight for it"],["♉","Taurus","It's safe to want more"],["♊","Gemini","You were never too much"],
+   ["♋","Cancer","Someone holds you, too"],["♌","Leo","You're loved on quiet days"],["♍","Virgo","You're not behind"],
+   ["♎","Libra","Your peace counts too"],["♏","Scorpio","Not everyone will leave"],["♐","Sagittarius","You can stay. It's okay."],
+   ["♑","Capricorn","Rest isn't falling behind"],["♒","Aquarius","You belong here"],["♓","Pisces","Your softness saved you"]],
+ "segments": [
+  {"id": "hook", "text": "Before this year ends, there's one sentence your sign needs to hear. Find yours.", "gold": "one sentence"},
+  {"id": "twist", "pre": 1.4, "text": "But here's what nobody tells you. You already knew it. You were just waiting for someone to say it out loud.", "gold": "already knew"},
+  {"id": "allow", "text": "So this is me, saying it. You're allowed to walk into next year softly.", "gold": "softly"},
+  {"id": "cta", "text": "Comment your sign. And follow, so next year finds you here.", "gold": "follow"}
+ ]
+}

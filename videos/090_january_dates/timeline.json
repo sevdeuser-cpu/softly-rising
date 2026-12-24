@@ -1,0 +1,347 @@
+{
+ "duration": 34.312,
+ "segments": [
+  {
+   "id": "hook",
+   "text": "Every sign gets one date in January. Find your stamp.",
+   "gold": "one date",
+   "start": 0.12,
+   "end": 4.288,
+   "words": [
+    {
+     "w": "Every",
+     "t": 0.12
+    },
+    {
+     "w": "sign",
+     "t": 0.549
+    },
+    {
+     "w": "gets",
+     "t": 0.917
+    },
+    {
+     "w": "one",
+     "t": 1.284
+    },
+    {
+     "w": "date",
+     "t": 1.591
+    },
+    {
+     "w": "in",
+     "t": 1.959
+    },
+    {
+     "w": "January.",
+     "t": 2.204
+    },
+    {
+     "w": "Find",
+     "t": 2.939
+    },
+    {
+     "w": "your",
+     "t": 3.307
+    },
+    {
+     "w": "stamp.",
+     "t": 3.675
+    }
+   ]
+  },
+  {
+   "id": "d7",
+   "date": 7,
+   "text": "January seventh, a new moon. Cancer, Sagittarius, Capricorn: something begins.",
+   "gold": "something begins",
+   "start": 4.508,
+   "end": 10.827,
+   "words": [
+    {
+     "w": "January",
+     "t": 4.508
+    },
+    {
+     "w": "seventh,",
+     "t": 5.088
+    },
+    {
+     "w": "a",
+     "t": 5.862
+    },
+    {
+     "w": "new",
+     "t": 6.055
+    },
+    {
+     "w": "moon.",
+     "t": 6.378
+    },
+    {
+     "w": "Cancer,",
+     "t": 6.958
+    },
+    {
+     "w": "Sagittarius,",
+     "t": 7.667
+    },
+    {
+     "w": "Capricorn:",
+     "t": 8.699
+    },
+    {
+     "w": "something",
+     "t": 9.409
+    },
+    {
+     "w": "begins.",
+     "t": 10.118
+    }
+   ]
+  },
+  {
+   "id": "d10",
+   "date": 10,
+   "text": "The tenth, Mars turns back. Taurus, Virgo: slow is your superpower.",
+   "gold": "slow superpower",
+   "start": 11.047,
+   "end": 16.413,
+   "words": [
+    {
+     "w": "The",
+     "t": 11.047
+    },
+    {
+     "w": "tenth,",
+     "t": 11.359
+    },
+    {
+     "w": "Mars",
+     "t": 11.983
+    },
+    {
+     "w": "turns",
+     "t": 12.358
+    },
+    {
+     "w": "back.",
+     "t": 12.794
+    },
+    {
+     "w": "Taurus,",
+     "t": 13.356
+    },
+    {
+     "w": "Virgo:",
+     "t": 14.042
+    },
+    {
+     "w": "slow",
+     "t": 14.479
+    },
+    {
+     "w": "is",
+     "t": 14.853
+    },
+    {
+     "w": "your",
+     "t": 15.103
+    },
+    {
+     "w": "superpower.",
+     "t": 15.477
+    }
+   ]
+  },
+  {
+   "id": "d13",
+   "date": 13,
+   "text": "The thirteenth. Libra, Scorpio, Pisces: listen to what you really want.",
+   "gold": "really want",
+   "start": 16.633,
+   "end": 22.156,
+   "words": [
+    {
+     "w": "The",
+     "t": 16.633
+    },
+    {
+     "w": "thirteenth.",
+     "t": 16.94
+    },
+    {
+     "w": "Libra,",
+     "t": 17.861
+    },
+    {
+     "w": "Scorpio,",
+     "t": 18.474
+    },
+    {
+     "w": "Pisces:",
+     "t": 19.211
+    },
+    {
+     "w": "listen",
+     "t": 19.702
+    },
+    {
+     "w": "to",
+     "t": 20.193
+    },
+    {
+     "w": "what",
+     "t": 20.438
+    },
+    {
+     "w": "you",
+     "t": 20.806
+    },
+    {
+     "w": "really",
+     "t": 21.113
+    },
+    {
+     "w": "want.",
+     "t": 21.604
+    }
+   ]
+  },
+  {
+   "id": "d20",
+   "date": 20,
+   "text": "The twentieth. Aquarius, it's your season.",
+   "gold": "your season",
+   "start": 22.376,
+   "end": 25.085,
+   "words": [
+    {
+     "w": "The",
+     "t": 22.376
+    },
+    {
+     "w": "twentieth.",
+     "t": 22.623
+    },
+    {
+     "w": "Aquarius,",
+     "t": 23.312
+    },
+    {
+     "w": "it's",
+     "t": 23.953
+    },
+    {
+     "w": "your",
+     "t": 24.248
+    },
+    {
+     "w": "season.",
+     "t": 24.544
+    }
+   ]
+  },
+  {
+   "id": "d22",
+   "date": 22,
+   "text": "The twenty-second, a full moon in Leo. Aries, Gemini, Leo: this one is loud.",
+   "gold": "loud",
+   "start": 25.305,
+   "end": 31.843,
+   "words": [
+    {
+     "w": "The",
+     "t": 25.305
+    },
+    {
+     "w": "twenty-second,",
+     "t": 25.636
+    },
+    {
+     "w": "a",
+     "t": 26.758
+    },
+    {
+     "w": "full",
+     "t": 26.956
+    },
+    {
+     "w": "moon",
+     "t": 27.353
+    },
+    {
+     "w": "in",
+     "t": 27.749
+    },
+    {
+     "w": "Leo.",
+     "t": 28.013
+    },
+    {
+     "w": "Aries,",
+     "t": 28.541
+    },
+    {
+     "w": "Gemini,",
+     "t": 29.202
+    },
+    {
+     "w": "Leo:",
+     "t": 29.928
+    },
+    {
+     "w": "this",
+     "t": 30.258
+    },
+    {
+     "w": "one",
+     "t": 30.654
+    },
+    {
+     "w": "is",
+     "t": 30.985
+    },
+    {
+     "w": "loud.",
+     "t": 31.249
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "text": "Comment your date, and follow.",
+   "gold": "follow",
+   "start": 32.063,
+   "end": 33.742,
+   "words": [
+    {
+     "w": "Comment",
+     "t": 32.063
+    },
+    {
+     "w": "your",
+     "t": 32.441
+    },
+    {
+     "w": "date,",
+     "t": 32.693
+    },
+    {
+     "w": "and",
+     "t": 33.07
+    },
+    {
+     "w": "follow.",
+     "t": 33.28
+    }
+   ]
+  }
+ ],
+ "hook": "one date for <em>every sign</em>",
+ "style": "ink",
+ "format": "stamps",
+ "kicker": "JANUARY 2027",
+ "ending": "loop",
+ "palette": "dusk"
+}

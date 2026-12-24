@@ -1359,5 +1359,48 @@
   "palette": "royal",
   "version": "v2",
   "date": "2026-12-24"
+ },
+ {
+  "id": "088_secretly_wants",
+  "pillar": 1,
+  "format": "layouts",
+  "layout": "grid/notes",
+  "template": "T2",
+  "structure": "S7 stop",
+  "opening": "question",
+  "technique": "pinned paper notes, handwriting",
+  "style": "healing",
+  "palette": "dusk",
+  "version": "v2",
+  "date": "2026-12-25",
+  "title": "What Each Zodiac Sign Secretly Wants This Christmas (Not a Gift) 🎁"
+ },
+ {
+  "id": "089_needs_to_hear_2026",
+  "pillar": 1,
+  "format": "polaroid",
+  "template": "§3f letter tone",
+  "structure": "S9 letter",
+  "opening": "bold claim",
+  "technique": "instant photos on twine",
+  "style": "moonlight",
+  "palette": "royal",
+  "version": "v2",
+  "date": "2026-12-25",
+  "title": "What Each Zodiac Sign Needs to Hear Before 2026 Ends 📸"
+ },
+ {
+  "id": "090_january_dates",
+  "pillar": 3,
+  "format": "stamps",
+  "template": "T11-like dated",
+  "structure": "S12 timeline",
+  "opening": "number",
+  "technique": "postage stamps + postmarks",
+  "style": "ink",
+  "palette": "dusk",
+  "version": "v2",
+  "date": "2026-12-25",
+  "title": "Your Most Important Date in January 2027 — Each Zodiac Sign 📮"
  }
 ]

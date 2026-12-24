@@ -1,0 +1,129 @@
+{
+ "title": "Your Most Important Date in January 2027 — Each Zodiac Sign",
+ "format": "stamps",
+ "technique": "postage stamps + postmarks, album page",
+ "palette": "dusk",
+ "ending": "loop",
+ "style": "ink",
+ "voice": "af_nicole:0.7,af_heart:0.3",
+ "speed": 1.12,
+ "kicker": "JANUARY 2027",
+ "hook": "one date for <em>every sign</em>",
+ "foot": "comment your date ↓",
+ "stamps": [
+  [
+   "♈",
+   "Aries",
+   22,
+   "Joy comes back loud"
+  ],
+  [
+   "♉",
+   "Taurus",
+   10,
+   "An old spark returns"
+  ],
+  [
+   "♊",
+   "Gemini",
+   22,
+   "Say what you meant"
+  ],
+  [
+   "♋",
+   "Cancer",
+   7,
+   "Love starts over, gently"
+  ],
+  [
+   "♌",
+   "Leo",
+   22,
+   "Your moon. You're seen."
+  ],
+  [
+   "♍",
+   "Virgo",
+   10,
+   "Slow down on purpose"
+  ],
+  [
+   "♎",
+   "Libra",
+   13,
+   "Flirt with life again"
+  ],
+  [
+   "♏",
+   "Scorpio",
+   13,
+   "Home feels like home"
+  ],
+  [
+   "♐",
+   "Sagittarius",
+   7,
+   "Venus comes to you"
+  ],
+  [
+   "♑",
+   "Capricorn",
+   7,
+   "Your new moon. Begin."
+  ],
+  [
+   "♒",
+   "Aquarius",
+   20,
+   "Your season begins"
+  ],
+  [
+   "♓",
+   "Pisces",
+   13,
+   "Rest. Listen inward."
+  ]
+ ],
+ "segments": [
+  {
+   "id": "hook",
+   "text": "Every sign gets one date in January. Find your stamp.",
+   "gold": "one date"
+  },
+  {
+   "id": "d7",
+   "date": 7,
+   "text": "January seventh, a new moon. Cancer, Sagittarius, Capricorn: something begins.",
+   "gold": "something begins"
+  },
+  {
+   "id": "d10",
+   "date": 10,
+   "text": "The tenth, Mars turns back. Taurus, Virgo: slow is your superpower.",
+   "gold": "slow superpower"
+  },
+  {
+   "id": "d13",
+   "date": 13,
+   "text": "The thirteenth. Libra, Scorpio, Pisces: listen to what you really want.",
+   "gold": "really want"
+  },
+  {
+   "id": "d20",
+   "date": 20,
+   "text": "The twentieth. Aquarius, it's your season.",
+   "gold": "your season"
+  },
+  {
+   "id": "d22",
+   "date": 22,
+   "text": "The twenty-second, a full moon in Leo. Aries, Gemini, Leo: this one is loud.",
+   "gold": "loud"
+  },
+  {
+   "id": "cta",
+   "text": "Comment your date, and follow.",
+   "gold": "follow"
+  }
+ ]
+}
