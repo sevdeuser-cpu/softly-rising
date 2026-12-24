@@ -10,6 +10,26 @@
 
 ---
 
+## 0. HEDEF: 1 ŞUBAT 2027'YE KADAR 1000 ABONE + 4000 SAAT (24 Ara 2026, kullanıcı: "önceliği viral uzun videoya veriyorum… günde 2 tane sadece abone/izlenme/etkileşim kasan viral Shorts… 1 ay içinde 1 Şubat'a kadar 1000 abone 4000 saat")
+**Bu bölüm aşağıdaki her kuralın önündedir (§3b günde 3 Short → günde 2; uzun video artık 1. öncelik).** Ses, palet, sahte vaat yasağı, §2 tekrar etmeme, §3e/§3f/§3g aynen geçerli.
+- **Matematik:** 4000 saat = 240.000 dk, YALNIZ herkese açık UZUN videolardan (ve arşivlenmiş canlı yayınlardan) sayılır; **Shorts izlenmesi 4000 saate SAYILMAZ** (Shorts yolu ayrı: 90 günde 10 Mn Shorts izlenmesi).
+  24 Ara–1 Şub ≈ 38 gün → günde ~105 saat uzun video izlenmesi ≈ günde ~1.600 izlenme × ~4 dk. Başlangıç (24 Ara): 107 abone, uzun videolar 17–234 izlenme. → Hedef çok iddialı; kullanıcıya garanti verilmez, her hafta ilerleme ölçülür.
+  1000 abone: 107'den ~25/gün gerekir (son 3 gün ~10–15/gün) → Shorts'tan abone + uzun videodan abone.
+- **SHORTS (bulut, günde 2, yalnız viral potansiyel):** ikisi de kazanan DNA'dan (§3h: gizli duygu + kendini bul + TEK ekran + başlıkta ters köşe), **8–12 sn**, ilk kare = başlık kutusu + 12 burç/9 grup okunur, tek yorum pill'i, loop.
+  (A) Erişim: T1 sıralama "(#1 Isn't X)" / T2 kategori grupları / T4 eylem kartı / iki sütun versus — §3e düzen rotasyonu, her gün YENİ obje.
+  (B) İsim harfi / doğum günü / numeroloji (§3g) ya da 2027 konusu ("by the day you were born", hazır yazılı günler). 20–35 sn duygusal/etkileşim Short'ları ve sesli uzun anlatım YAPILMAZ (zaman uzun videoya).
+  Her Short'ta: pill yorum çağrısı ("comment your sign/letter/day") · açıklamada "Full reading for every sign on my channel 👉" + takip çağrısı · sabit yorumda en yeni uzun videonun adı.
+  **Kullanıcı Studio'da her Short'a "İlgili video" olarak en yeni uzun videoyu bağlar** (Shorts → uzun video hunisi; bu olmadan Shorts saate katkı vermez).
+- **UZUN VİDEO (PC oturumu üretir; 1. öncelik):** haftada en az 2 uzun video, her biri izlenme süresi için tasarlanır:
+  1. **L13 "January 2027 Horoscope — Every Zodiac Sign"** (~35 dk, bölümlü) → 1 Ocak'tan ÖNCE yayınlanmalı (arama zirvesi 28 Ara–5 Oca).
+  2. **"2027 Horoscope for Every Zodiac Sign"** yıllık (30–45 dk, bölümlü; ephem 2027: 6 Şub halkalı tutulma, 2 Ağu tam tutulma, Jüpiter/Satürn) → 31 Ara'dan önce ideal.
+  3. **Uyku / fısıltı videoları (izlenme saati makinesi):** "Fall Asleep to the Story of the Stars — Zodiac Bedtime Stories" 45–60 dk, kanal sesi (zaten fısıltılı), yavaş görseller, müzik yumuşak; izleyici sonuna kadar açık bırakır. Seri: mitler (Orion, Castor & Pollux, Persephone…), 12 burç masalı.
+  4. **"February 2027 Horoscope — Every Zodiac Sign"** ~25 Oca'da yayın (6 Şub tutulması kancası).
+  5. Zamansız uzun tarot (L05–L08 türü) yalnız aralarda; tek burçlu uzun video YOK (§3f).
+  Her uzun video: başlıkta aranan kelime önce ("January 2027 Horoscope"), ilk 30 sn'de söz + bölüm listesi, bölümler (chapter), ortada ve sonda sesli abone çağrısı, bitiş ekranı → bir sonraki uzun video, oynatma listesi ("2027 Horoscopes", "Sleep Stories").
+  Öneri (kullanıcı kararı): herkese açık, arşivlenen canlı yayın/premiere (ör. 2 saatlik "whisper tarot / sleep" yayını) da saate sayılır.
+- **Ölçüm:** her günlük görevde §3d satırına abone sayısı + "hedefe kalan" yazılır; kullanıcıdan haftada bir Studio "izlenme süresi (saat)" rakamı istenir.
+
 ## 1. Kanal ve kimlik (kesin)
 - Kanal: **The Softly Rising** (eski kadın kanalı, ~22 abone, isim korunuyor) · slogan **Heal. Glow. Rise.**
 - Dil: **English** · kategori Entertainment · çocuklara özel değil · ikamet ülkesi **Türkiye**.
@@ -106,7 +126,7 @@ Kaynak: kullanıcının astroloji referansları (astrohanetr: 7 gün, doğduğun
 Araştırma (16 Ara, herkese açık sayfalar): kanal 47 abone / 8.942 izlenme (1000 izlenmede ~5 abone) → sorun erişim. Küçük kanallarda patlayan biçim:
 5–12 sn, TEK ekran, 12 burç kısa metin (584 aboneli kanalda 130–195 bin izlenme; abonesi az, 1000'de ~0,3). Abone getiren biçim: "bu mesaj sana" duygusal konuşma
 (Universal Law: 25 videoda 2.070 abone, 1000'de ~23). Sahte vaatleri kopyalanmaz.
-**Her gün 3 Short (§3b takvimi):**
+**Her gün 3 Short (§3b takvimi) — 24 Ara'dan itibaren GEÇERSİZ: günde 2 viral Short, §0.**
 1. **Erişim videosu (8–12 sn):** 12 burç (ya da 12 doğum ayı / sıralama 12→1) ilk kareden itibaren tek ekranda okunur; izleyici durdurup okur. Motor `engine/format_onescreen.html`
    (script: `lead, bubble, foot, rows [[sembol, ad, cümle]]`, `set`: "rain" (066) | "embers" (068) | "lake" (070; `cols` + 4 elemanlı satır = iki sütun) | "bridge" (072; `rank:true`, satır [no, sembol, ad, ifade]) | "lanterns" (074; `groups` [[kategori,[[sembol,ad],[sembol,ad]]]×6] = 2×3 kart); CTA segmentinde `"pre": 3.2` = okuma sessizliği, `build_voice.py` destekler). **Her videoda FARKLI mekân + başlık objesi + yerleşim** (066 = yağmurlu cam + konuşma balonu; tekrar yok). Satır ≤ 30 harf, bir duyguya dokunur.
 2. **Abone videosu = 12 burçlu duygusal Short (15–25 sn, §3f).** "Letters You Never Got" tek burç mektup serisi 067–083 ile BİTTİ (tek burç izlenmedi); motor `engine/format_letter.html` + `engine/letters/*.js` arşivde, tek burç için tekrar kullanılmaz.
@@ -115,19 +135,19 @@ Araştırma (16 Ara, herkese açık sayfalar): kanal 47 abone / 8.942 izlenme (1
 Her gün 3 SHORT: erişim (8–10 sn) + 12 burçlu duygusal Short (15–25 sn, §3f) + **etkileşim Short'u** (20–35 sn; izleyiciye seçim/yorum görevi verir: kart seç, ilk gördüğün, tarih işaretle, durdur;
 sonda "comment your number/sign" + follow çağrısı; uzun video günlerinde 12 burçlu tanıtım olur, 12 burç eşit). **Uzun video: tek burçlu Ocak serisi 24 Ara'da İPTAL; yerine 12 burçlu TEK Ocak videosu (`videos/L13_january_2027/`), PC oturumu üretir, bulut uzun video YAPMAZ.**
 Erişim: §3d'ye göre çoğunlukla "Ranked 12→1" tek sütun + "(#1 Isn't …)"; her biri YENİ mekân/obje. **23 Ara kararı (§3f): tek burçlu Short YOK; mektup serisi 083 İkizler'de bitti** (083 sonu "Tomorrow, a letter for every sign"); orta sütun artık 12 burçlu duygusal Short.
-| Gün | Erişim Short'u | Duygusal Short (12 burç; 21–23 Ara = eski tek burç mektup) | Etkileşim Short'u | Uzun |
+| Gün | Erişim Short'u (26 Ara+: A) | Duygusal Short (26 Ara+: B viral) | Etkileşim Short'u (26 Ara+: yok, §0) | Uzun (PC) |
 |---|---|---|---|---|
 | ~~21 Ara~~ | ~~Zodiac Signs Ranked: Loves the Deepest, Says It the Least (#1 Isn't Cancer)~~ (076, set "postbox") | ~~Taurus: "You stayed longer than you should have."~~ (077, `desk:"train"`) | ~~Pick a Card: The Last Message 2026 Leaves You~~ (078, pick `set:"yearend"`) | |
 | ~~22 Ara~~ | ~~What Each Zodiac Sign Should Release Under the Cold Moon~~ (079, grid/moons) | ~~Aries~~ (080, `desk:"train"` 2. kez) | ~~"Pisces, Circle One Date in January"~~ (081, `format_circle.html` duvar takvimi) | ~~**Balık Ocak 2027**~~ (L10_pisces_jan2027, 8:14, `format_month.html`) |
 | ~~23 Ara~~ | ~~Zodiac Signs Ranked: Misses Their Ex Most on the Holidays (#1 Isn't Scorpio)~~ (082, phone/drafts) | ~~Gemini~~ (083, YENİ `desk:"snow"`) | ~~Haftalık aşk açılımı #3~~ (084, YENİ `format_candles.html`) | |
 | ~~24 Ara~~ | ~~Zodiac Signs Ranked: Best at Hiding Their Feelings (#1 Isn't Capricorn)~~ (085, YENİ set "mirror": buğulu banyo aynası) | ~~(§3g) The First Letter of Your Name Shows How You Love~~ (086, layouts/letters daktilo) | ~~What Do You See First? Your Christmas Message~~ (087, YENİ `format_globe.html` kar küresi) | |
 | ~~25 Ara~~ | ~~What Each Zodiac Sign Secretly Wants This Christmas (Not a Gift)~~ (088, grid/notes) | ~~What Each Zodiac Sign Needs to Hear Before 2026 Ends~~ (089, YENİ `format_polaroid.html` ipte polaroidler) | ~~Your Most Important Date in January 2027~~ (090, YENİ `format_stamps.html` pul + posta damgası) | |
-| 26 Ara | Zodiac Signs Ranked: Strongest Walls vs Softest Heart — versus (iki sıralama sütunu) | Who Each Zodiac Sign Was Before They Got Hurt | *(24 Ara §3c)* What 2027 Gives Back to You, by the Day You Were Born (S7; TEK ekran, 9 satır, 9–12 sn; her satırda doğum günleri HAZIR yazılı: "2 · 11 · 20 · 29", izleyici hesap yapmaz; duygusal armağan ≤5 kelime, şans yüzdesi/para YOK; pill "comment your birth day") | |
-| 27 Ara | Zodiac Signs Ranked: Luckiest in Love in 2027 (#1 Isn't Libra) — tiers; ephem 2027 Venüs/Jüpiter; para vaadi yok | What Each Zodiac Sign's Silence Really Means | **(§3g)** Your First Letter + Their First Letter = Your Love Number (S8 hesapla, "comment your two letters") | |
-| 28 Ara | Zodiac Signs Ranked: Who Changes the Most in 2027 (#1 Isn't Aries) — grid/tarot | **(§3g)** What the First Letter of Your Name Hides When It's Hurt (9 grup, 24 Ara'dan FARKLI obje/düzen) | The Full Moon of January 22 — What It Brings Each Zodiac Sign (12 burç eşit; uzun video linki yalnız L13 yayınlandıysa) | **12 burç Ocak 2027 (L13, PC üretir)** |
-| 29 Ara | Zodiac Signs Ranked: Most Ready for a Fresh Start — list, yeni set | The Letter Each Zodiac Sign Needed in 2026 | Pick a Card: Who Is Thinking of You Before the Year Ends (S3; haftalık aşk açılımı #4 sözü bununla tutulur) | |
-| 30 Ara | *(24 Ara §3c)* What Your Zodiac Sign Finally Does in 2027 — Find Yours 2 Times: kategori grupları (074 düzeni, YENİ set/obje; 8 kategori × 3 burç, her burç tam 2 kez) | The One Sentence Each Zodiac Sign Should Carry Into 2027 | *(24 Ara §3c)* Your Personal Year in 2027: Birth Month + Birth Day + 11 (S8 hesapla, 25–35 sn; bir örnek hesap + 1–9 anlamları tek ekranda; "comment your number") | |
-| 31 Ara | *(24 Ara §3c)* What Each Zodiac Sign Should Leave Behind at Midnight (T4; 079 kalıbı, YENİ obje/skin) | *(24 Ara §3c)* Your Zodiac Sign's 2026 Receipt (T6: ödediğin / geri aldığın, 12 burç) | **(§3g)** What Time Do You Keep Seeing? 11:11, 12:12, 2:22 (S6, "comment your time") | |
+| 26 Ara | **A** Zodiac Signs Ranked: Strongest Walls vs Softest Heart — versus (iki sıralama sütunu) | **B** What 2027 Gives Back to You, by the Day You Were Born (TEK ekran, 9 satır, günler hazır yazılı "2 · 11 · 20 · 29", 9–12 sn, pill "comment your birth day") | — | |
+| 27 Ara | **A** Zodiac Signs Ranked: Luckiest in Love in 2027 (#1 Isn't Libra) — tiers; para vaadi yok | **B (§3g)** Your First Letter + Their First Letter = Your Love Number (tek ekran: harf tablosu + 1–9 anlam, 10–12 sn, "comment your two letters") | — | |
+| 28 Ara | **A** Zodiac Signs Ranked: Who Changes the Most in 2027 (#1 Isn't Aries) — grid/tarot | **B (§3g)** What the First Letter of Your Name Hides When It's Hurt (9 grup, 086'dan FARKLI obje/düzen) | — | **L13 January 2027 (PC)** |
+| 29 Ara | **A** Zodiac Signs Ranked: Most Ready for a Fresh Start — list, yeni set | **B** What Each Zodiac Sign Hides Behind Their Smile (T5, 12 maske) | — | |
+| 30 Ara | **A** What Your Zodiac Sign Finally Does in 2027 — Find Yours 2 Times (kategori grupları, yeni obje) | **B** Your Personal Year in 2027 by Birth Month + Day (tek ekran, 12 ay × hazır sonuç ya da 1–9 anlam; "comment your number") | — | **2027 yıllık (PC)** |
+| 31 Ara | **A** What Each Zodiac Sign Should Leave Behind at Midnight (T4, yeni obje) | **B (§3g)** What Time Do You Keep Seeing? 11:11, 12:12, 2:22 (tek ekran 12 saat, "comment your time") | — | |
 Etkileşim Short'ları için §2 eksenleri geçerli (structure/opening farklı; her biri YENİ sahne kütüphanesi `engine/scenes_<slug>.js` ya da format motoru + yeni çizim). Sahte vaat yok ("kartta isim var" deme).
 **(24 Ara: aşağıdaki tek burçlu uzun video düzeni ARŞİV; Oğlak ve Aslan uzun videoları iptal, yeni senaryo yazılmaz.)** **Uzun videolar (abone odaklı):** her biri tek burç, tarihli, ~8–9 dk; kanca tarih sözü verir, cevap sonda; ortada ters köşe; "hangi tarih senin? yorum yaz"; sonda mühürleme ("subscribe + comment *sealed, <sign>*") ve sıradaki burç sözü;
 açıklamada bölüm (chapter) zaman damgaları + "Subscribe — next sign's January reading tomorrow". Uzun motorlar (`format_element`, `render_long`, `design_cinema`) repoda YOK (yalnız PC'de) → bulut 22 Ara'da kendi 16:9 motorunu yazar
@@ -381,7 +401,7 @@ yerine bu model geçerlidir; §4b'nin SES profilleri ve yumuşak geçişleri kul
 - **Uzun tarotların tanıtım Short'ları (13 Ara, kullanıcı: "uzun videoya bağlayacağım"):** `L05s_fire_pick` (S3 kart seç, 42 sn, royal) ve `L06s_earth_count` (S6 çubukları say,
   46 sn, dusk). Motor `engine/format_tarot_short.html` + `engine/tarot_cards.js` (uzun videonun kartları); son kart Short'ta ASLA açılmaz, izleyici uzun videoya gider.
 
-## 6. GÜNLÜK GÖREV (her gün 3 Shorts (21 Ara'dan itibaren; §3b takvimi); uzun videoyu bulut YAPMAZ, PC üretir (§3f) — zamanlanmış görev bu bölümü uygular)
+## 6. GÜNLÜK GÖREV (25 Ara'dan itibaren her gün 2 VİRAL Short, §0 + §3b takviminin A/B sütunları; uzun videoyu bulut YAPMAZ, PC üretir (§3f) — zamanlanmış görev bu bölümü uygular)
 1. `cd /home/user/softly-rising && git pull`; `models/` veya `node_modules/` yoksa `./setup.sh`.
 2. Bu dosyanın tamamını ve `content/published.json`'u oku (son 12 videonun structure/opening/format/style'ı).
    2b. `python3 tools/channel_views.py` → izlenmelere bak, §3d karar kuralını uygula, §3d'ye tek satır bulgu yaz; `content/views_log.json` commit'e girer.
@@ -564,5 +584,6 @@ yerine bu model geçerlidir; §4b'nin SES profilleri ve yumuşak geçişleri kul
 ## 10. Bekleyenler
 - Google Cloud API anahtarı (TTS / YouTube Data API / Gemini) — gelmedi.
 - Kullanıcıdan YouTube Studio verisi: Shorts "Görüntülendi / Kaydırıldı" yüzdesi (v2'nin etkisini ölçmek için).
-- Verilen sözler: aura part 2 (030) · haftalık aşk açılımı (051 → #2 = 064 16 Ara; #3 = 084 23 Ara; #4 ~30 Ara). (master numbers 040'ta yapıldı)
+- Verilen sözler: aura part 2 (030) · haftalık aşk açılımı (051 → #2 = 064 16 Ara; #3 = 084 23 Ara; #4 §0 nedeniyle ertelendi, 30 sn'lik kart seç Short'u yapılmıyor).
+- §0 hedef: kullanıcı her Short'a ilgili video olarak en yeni uzun videoyu bağlamalı; haftalık Studio izlenme saati rakamı. (master numbers 040'ta yapıldı)
 - Banner alt sloganı, banner ≥2048×1152.
