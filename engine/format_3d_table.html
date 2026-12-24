@@ -1,0 +1,76 @@
+<!doctype html><html><head><meta charset="utf-8">
+<!-- "3d_table" (style test, 24 Dec 2026): REAL 3D (three.js, vendored in engine/vendor/three) Shorts look — no flat vector, no character.
+     A candlelit velvet table seen from above at a slight tilt; 12 gilded cards (one per sign) lie on it with real shadows,
+     candle flames flicker (point lights), dust drifts through the light, bloom on gold. Slow camera drift.
+     script.json: kicker, hook (HTML, <em> second line), foot, rows [[glyph, name, line]] ×12; segments as usual. -->
+<style>
+@font-face{font-family:Cinzel;font-weight:600;src:url("../node_modules/@fontsource/cinzel/files/cinzel-latin-600-normal.woff2")}
+@font-face{font-family:Cormorant;font-style:italic;font-weight:500;src:url("../node_modules/@fontsource/cormorant-garamond/files/cormorant-garamond-latin-500-italic.woff2")}
+@font-face{font-family:Jost;font-weight:500;src:url("../node_modules/@fontsource/jost/files/jost-latin-500-normal.woff2")}
+*{margin:0;padding:0}html,body{width:1080px;height:1920px;overflow:hidden;background:#0d0418}
+canvas{position:absolute;inset:0}
+#hd{position:absolute;left:0;right:0;top:96px;text-align:center;text-shadow:0 4px 24px rgba(0,0,0,.9)}
+#ft{position:absolute;left:50%;top:1790px;transform:translateX(-50%);padding:14px 48px;border-radius:50px;border:2px solid #f6d49a;color:#f6d49a;font:500 38px Jost;letter-spacing:.08em;background:rgba(20,8,31,.75);white-space:nowrap}
+</style>
+<script type="importmap">{"imports":{"three":"./vendor/three/build/three.module.js","three/addons/":"./vendor/three/examples/jsm/"}}</script>
+</head><body><div id="hd"></div><div id="ft"></div>
+<script type="module">
+import * as THREE from 'three';
+import {EffectComposer} from 'three/addons/postprocessing/EffectComposer.js';
+import {RenderPass} from 'three/addons/postprocessing/RenderPass.js';
+import {UnrealBloomPass} from 'three/addons/postprocessing/UnrealBloomPass.js';
+import {OutputPass} from 'three/addons/postprocessing/OutputPass.js';
+import {RoundedBoxGeometry} from 'three/addons/geometries/RoundedBoxGeometry.js';
+const W=1080,H=1920,rnd=i=>{const x=Math.sin(i*127.1+311.7)*43758.5453;return x-Math.floor(x)};
+let S,TL,R,scene,cam,comp,cards=[],flames=[],lights=[],dust;
+function velvet(){const c=document.createElement('canvas');c.width=c.height=1024;const g=c.getContext('2d');
+  const gr=g.createRadialGradient(512,512,80,512,512,720);gr.addColorStop(0,'#5a2a8a');gr.addColorStop(1,'#1a0a2e');g.fillStyle=gr;g.fillRect(0,0,1024,1024);
+  for(let i=0;i<60000;i++){g.fillStyle=`rgba(${rnd(i)>.5?255:0},${rnd(i)>.5?220:0},255,${.035*rnd(i+3)})`;g.fillRect(rnd(i+1)*1024,rnd(i+2)*1024,2,2)}
+  const t=new THREE.CanvasTexture(c);t.colorSpace=THREE.SRGBColorSpace;return t;}
+function face(r){const c=document.createElement('canvas');c.width=600;c.height=860;const g=c.getContext('2d');
+  const gr=g.createLinearGradient(0,0,0,860);gr.addColorStop(0,'#2d1150');gr.addColorStop(1,'#14081f');g.fillStyle=gr;g.fillRect(0,0,600,860);
+  g.strokeStyle='#d4a24c';g.lineWidth=14;g.strokeRect(22,22,556,816);g.lineWidth=3;g.strokeRect(46,46,508,768);
+  for(let k=0;k<40;k++){g.fillStyle=`rgba(255,243,220,${.3+.5*rnd(k+r[1].length)})`;g.beginPath();g.arc(70+rnd(k*3+r[1].length)*460,70+rnd(k*5)*300,1.5+rnd(k)*2.5,0,7);g.fill()}
+  g.fillStyle='#f6d49a';g.textAlign='center';g.font='230px serif';g.fillText(r[0]+'\uFE0E',300,330);
+  g.font='600 58px Cinzel';g.fillStyle='#ffe6c2';g.fillText(r[1].toUpperCase(),300,452);
+  g.fillStyle='#d4a24c';g.fillRect(200,490,200,4);
+  g.fillStyle='#fff3dc';g.font=`italic 500 ${r[2].length>16?62:72}px Cormorant`;
+  const w=r[2].split(' '),L=[];let l='';w.forEach(x=>{const n=(l+' '+x).trim();if(g.measureText('“'+n+'”').width>480&&l){L.push(l);l=x}else l=n});L.push(l);
+  L.forEach((x,i)=>g.fillText((i==0?'“':'')+x+(i==L.length-1?'”':''),300,600+i*84-(L.length-1)*30));
+  const t=new THREE.CanvasTexture(c);t.colorSpace=THREE.SRGBColorSpace;t.anisotropy=8;return t;}
+window.init=async()=>{const v='../'+new URLSearchParams(location.search).get('v')+'/';TL=await (await fetch(v+'timeline.json')).json();S=await (await fetch(v+'script.json')).json();
+  await document.fonts.ready;
+  document.getElementById('hd').innerHTML=`<div style="font:500 32px Jost;letter-spacing:.34em;color:#ffc79a">${S.kicker}</div><div style="margin-top:14px;font:600 64px/1.08 Cinzel;color:#f6d49a">${S.hook.replace(/<em>(.*)<\/em>/,'<br><span style="font:italic 500 84px Cormorant;color:#fff3dc">$1</span>')}</div>`;
+  document.getElementById('ft').textContent=S.foot;
+  R=new THREE.WebGLRenderer({antialias:true,preserveDrawingBuffer:true});R.setSize(W,H);R.setPixelRatio(1);R.shadowMap.enabled=true;R.shadowMap.type=THREE.PCFSoftShadowMap;
+  R.toneMapping=THREE.ACESFilmicToneMapping;R.toneMappingExposure=1.15;document.body.prepend(R.domElement);
+  scene=new THREE.Scene();scene.background=new THREE.Color('#0d0418');scene.fog=new THREE.Fog('#0d0418',16,30);
+  cam=new THREE.PerspectiveCamera(40,W/H,.1,100);
+  const table=new THREE.Mesh(new THREE.PlaneGeometry(30,30),new THREE.MeshStandardMaterial({map:velvet(),roughness:.95,color:'#c9a8f0'}));table.rotation.x=-Math.PI/2;table.receiveShadow=true;scene.add(table);
+  scene.add(new THREE.AmbientLight('#8a5fc0',.9));
+  const key=new THREE.SpotLight('#ffe2c0',420,40,.6,.7,1.6);key.position.set(0,16,3);key.target.position.set(0,0,0);key.castShadow=true;key.shadow.mapSize.set(2048,2048);scene.add(key,key.target);
+  // cards 3 x 4
+  const geo=new RoundedBoxGeometry(1.95,.06,2.8,3,.06),edge=new THREE.MeshStandardMaterial({color:'#d4a24c',metalness:.9,roughness:.3});
+  S.rows.forEach((r,i)=>{const tx=face(r),fm=new THREE.MeshStandardMaterial({map:tx,emissiveMap:tx,emissive:'#ffffff',emissiveIntensity:.32,roughness:.55,metalness:.1});
+    const m=new THREE.Mesh(geo,[edge,edge,fm,edge,edge,edge]);const cx=(i%3-1)*2.2,cz=(Math.floor(i/3)-1.5)*3.05+2.3;
+    m.position.set(cx,.04,cz);m.rotation.y=(rnd(i)-.5)*.09;m.castShadow=true;m.receiveShadow=true;m.userData={cx,cz,ph:rnd(i+4)*6};scene.add(m);cards.push(m)});
+  // candles at the table edge, with flickering lights
+  [[-3.9,-4.6],[4.0,-4.1],[-4.1,7.4],[4.2,7.9]].forEach(([x,z],k)=>{const h=1+rnd(k)*.9;
+    const wax=new THREE.Mesh(new THREE.CylinderGeometry(.34,.36,h,24),new THREE.MeshStandardMaterial({color:'#f4e6cf',roughness:.7}));wax.position.set(x,h/2,z);wax.castShadow=true;scene.add(wax);
+    const fl=new THREE.Mesh(new THREE.SphereGeometry(.13,16,16),new THREE.MeshBasicMaterial({color:'#ffd9a0'}));fl.scale.set(1,2.2,1);fl.position.set(x,h+.3,z);scene.add(fl);flames.push(fl);
+    const pl=new THREE.PointLight('#ffb36b',14,12,1.6);pl.position.set(x,h+.6,z);scene.add(pl);lights.push(pl)});
+  // dust motes in the light
+  const N=500,pos=new Float32Array(N*3);for(let i=0;i<N;i++){pos[i*3]=(rnd(i)-.5)*12;pos[i*3+1]=rnd(i+9)*9;pos[i*3+2]=(rnd(i+5)-.5)*16}
+  const dg=new THREE.BufferGeometry();dg.setAttribute('position',new THREE.BufferAttribute(pos,3));dust=new THREE.Points(dg,new THREE.PointsMaterial({color:'#ffd9a8',size:.05,transparent:true,opacity:.7}));dust.userData.base=pos.slice();scene.add(dust);
+  comp=new EffectComposer(R);comp.addPass(new RenderPass(scene,cam));comp.addPass(new UnrealBloomPass(new THREE.Vector2(W,H),.55,.5,.82));comp.addPass(new OutputPass());
+};
+window.setFrame=t=>{const segs=TL.segments,T=TL.ending==='loop'&&t>TL.duration-.45?.05:t;
+  // slow drift: camera high above, tilted a little, easing in
+  cam.position.set(Math.sin(T*.18)*.6,19.5-.2*T,10.5+.4*Math.sin(T*.13));cam.lookAt(0,0,2.2);
+  cards.forEach((m,i)=>{m.position.y=.04+.03*Math.max(0,Math.sin(T*1.6+m.userData.ph))});
+  flames.forEach((f,k)=>{const fl=1+.18*Math.sin(t*11+k*2)+.1*Math.sin(t*17+k);f.scale.set(1,2.2*fl,1);lights[k].intensity=14*fl});
+  const p=dust.geometry.attributes.position,b=dust.userData.base;for(let i=0;i<p.count;i++){p.array[i*3+1]=(b[i*3+1]+t*.25*(.5+rnd(i)))%9;p.array[i*3]=b[i*3]+.3*Math.sin(t*.5+i)}p.needsUpdate=true;
+  comp.render();
+  document.getElementById('ft').style.transform=`translateX(-50%) scale(${1+.03*Math.sin(t*5)})`;
+};
+</script></body></html>
