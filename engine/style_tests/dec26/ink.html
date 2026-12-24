@@ -1,0 +1,35 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Caveat;font-weight:700;src:url("../../../node_modules/@fontsource/caveat/files/caveat-latin-700-normal.woff2")}
+@font-face{font-family:Caveat;font-weight:500;src:url("../../../node_modules/@fontsource/caveat/files/caveat-latin-500-normal.woff2")}
+@font-face{font-family:Jost;font-weight:500;src:url("../../../node_modules/@fontsource/jost/files/jost-latin-500-normal.woff2")}
+*{margin:0;padding:0}html,body{width:1080px;height:1920px;overflow:hidden;background:#f3ead9}
+</style></head><body><svg id="s" width="1080" height="1920"></svg><script src="common.js"></script><script>
+// sketchbook page: cream paper, purple ink drawn with a wobbly pen, watercolor washes, signs scattered like journal doodles
+let s='<defs><filter id="w"><feTurbulence baseFrequency=".02" numOctaves="3" seed="3"/><feDisplacementMap in="SourceGraphic" scale="9"/></filter>'+
+'<filter id="wc"><feTurbulence baseFrequency=".012" numOctaves="4" seed="8"/><feDisplacementMap in="SourceGraphic" scale="60"/><feGaussianBlur stdDeviation="3"/></filter>'+
+'<filter id="pp"><feTurbulence baseFrequency=".8" numOctaves="2" seed="2" result="n"/><feColorMatrix in="n" values="0 0 0 0 .55  0 0 0 0 .45  0 0 0 0 .35  0 0 0 .09 0"/></filter></defs>';
+s+='<rect width="1080" height="1920" fill="#f3ead9"/><rect width="1080" height="1920" filter="url(#pp)"/>';
+// spiral binding on the left
+for(let y=60;y<1900;y+=64)s+='<circle cx="34" cy="'+y+'" r="11" fill="none" stroke="#3b1462" stroke-width="5" opacity=".7"/>';
+// title, handwritten with a wash behind
+s+='<ellipse cx="560" cy="250" rx="430" ry="150" fill="#b58fd6" opacity=".35" filter="url(#wc)"/>';
+s+='<text x="560" y="196" text-anchor="middle" font-family="Caveat" font-weight="700" font-size="74" fill="#3b1462">what each sign says</text>';
+s+='<text x="560" y="300" text-anchor="middle" font-family="Caveat" font-weight="700" font-size="104" fill="#a8324a">instead of "I\'m hurt"</text>';
+s+='<path d="M250,326 Q560,350 880,318" stroke="#a8324a" stroke-width="7" fill="none" stroke-linecap="round" filter="url(#w)"/>';
+// 12 doodles: a little sketched speech bubble each, slightly scattered
+const pos=[[290,520],[790,500],[300,770],[780,760],[290,1020],[790,1010],[300,1270],[780,1270],[290,1520],[790,1520],[300,1760],[780,1760]];
+const wash=['#e9a3b4','#b58fd6','#f2c18d','#9fc4d9'];
+ROWS.forEach((r,i)=>{const [x,y]=pos[i],rot=(rnd(i)-.5)*7;
+ s+='<g transform="rotate('+rot+' '+x+' '+y+')">';
+ s+='<circle cx="'+(x-150)+'" cy="'+(y-10)+'" r="62" fill="'+wash[i%4]+'" opacity=".55" filter="url(#wc)"/>';
+ s+='<text x="'+(x-150)+'" y="'+(y+14)+'" text-anchor="middle" font-family="serif" font-size="70" fill="#3b1462">'+r[0]+'\uFE0E</text>';
+ s+='<text x="'+(x-90)+'" y="'+(y-30)+'" font-family="Jost" font-weight="500" font-size="30" letter-spacing="4" fill="#3b1462">'+r[1].toUpperCase()+'</text>';
+ s+='<path d="M'+(x-100)+','+(y-8)+' L'+(x+200)+','+(y-12)+' Q'+(x+218)+','+(y+40)+' '+(x+196)+','+(y+80)+' L'+(x-60)+','+(y+86)+' L'+(x-96)+','+(y+110)+' L'+(x-84)+','+(y+80)+' Q'+(x-110)+','+(y+40)+' '+(x-100)+','+(y-8)+'Z" fill="#fffaf0" stroke="#3b1462" stroke-width="4" filter="url(#w)"/>';
+ s+='<text x="'+(x+50)+'" y="'+(y+52)+'" text-anchor="middle" font-family="Caveat" font-weight="700" font-size="'+(r[2].length>16?38:46)+'" fill="#3b1462">"'+r[2]+'"</text></g>';});
+// doodles: stars, a crescent, a heart with a crack
+s+='<path d="M960,120 l10,26 26,4 -20,16 6,26 -22,-14 -22,14 6,-26 -20,-16 26,-4z" fill="none" stroke="#3b1462" stroke-width="4" filter="url(#w)"/>';
+s+='<path d="M150,150 a50,50 0 1,0 40,80 a40,40 0 1,1 -40,-80z" fill="#f2c18d" opacity=".8" stroke="#3b1462" stroke-width="4" filter="url(#w)"/>';
+// comment pill drawn as a tape strip
+s+='<rect x="340" y="1850" width="400" height="60" fill="#e9a3b4" opacity=".8" transform="rotate(-2 540 1880)"/><text x="540" y="1892" text-anchor="middle" font-family="Caveat" font-weight="700" font-size="48" fill="#3b1462" transform="rotate(-2 540 1880)">which one is you? ↓</text>';
+document.getElementById('s').innerHTML=s;
+</script></body></html>

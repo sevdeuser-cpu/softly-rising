@@ -1,0 +1,2 @@
+const ROWS=[["♈","Aries","I'm not tired"],["♉","Taurus","It's fine, really"],["♊","Gemini","Haha, anyway"],["♋","Cancer","Don't worry about me"],["♌","Leo","I'm good, you?"],["♍","Virgo","Just busy lately"],["♎","Libra","Whatever you want"],["♏","Scorpio","Nothing's wrong"],["♐","Sagittarius","Let's go out"],["♑","Capricorn","I'll handle it"],["♒","Aquarius","Just thinking"],["♓","Pisces","I'm okay now"]];
+const rnd=i=>{const x=Math.sin(i*127.1+311.7)*43758.5453;return x-Math.floor(x)};

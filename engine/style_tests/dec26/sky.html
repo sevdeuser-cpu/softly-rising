@@ -1,0 +1,25 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Cormorant;font-style:italic;font-weight:500;src:url("../../../node_modules/@fontsource/cormorant-garamond/files/cormorant-garamond-latin-500-italic.woff2")}
+@font-face{font-family:Cinzel;font-weight:600;src:url("../../../node_modules/@fontsource/cinzel/files/cinzel-latin-600-normal.woff2")}
+*{margin:0;padding:0}html,body{width:1080px;height:1920px;overflow:hidden;background:#0d0418}
+</style></head><body><svg id="s" width="1080" height="1920"></svg><script src="common.js"></script><script>
+// a hand-engraved star chart: a big zodiac wheel, each sign's constellation in fine gold lines with its sentence written along the rim
+let s='<defs><radialGradient id="bg" cx=".5" cy=".55" r=".7"><stop offset="0" stop-color="#3b1462"/><stop offset="1" stop-color="#0d0418"/></radialGradient><radialGradient id="mg"><stop offset="0" stop-color="#fff3dc" stop-opacity=".5"/><stop offset="1" stop-color="#fff3dc" stop-opacity="0"/></radialGradient></defs>';
+s+='<rect width="1080" height="1920" fill="url(#bg)"/>';
+for(let i=0;i<220;i++)s+='<circle cx="'+rnd(i)*1080+'" cy="'+rnd(i+7)*1920+'" r="'+(.6+rnd(i+3)*1.6)+'" fill="#fff3dc" opacity="'+(.2+.6*rnd(i+1))+'"/>';
+s+='<text x="540" y="200" text-anchor="middle" font-family="Cinzel" font-weight="600" font-size="40" letter-spacing="10" fill="#ffc79a">WHAT EACH SIGN SAYS</text>';
+s+='<text x="540" y="290" text-anchor="middle" font-family="Cormorant" font-style="italic" font-weight="500" font-size="96" fill="#f6d49a">instead of "I\'m hurt"</text>';
+const C=[540,1060],R1=400,R2=300;
+s+='<circle cx="'+C[0]+'" cy="'+C[1]+'" r="'+(R1+60)+'" fill="none" stroke="#f6d49a" stroke-width="2" opacity=".6"/><circle cx="'+C[0]+'" cy="'+C[1]+'" r="'+R2+'" fill="none" stroke="#f6d49a" stroke-width="2" opacity=".5"/>';
+s+='<circle cx="'+C[0]+'" cy="'+C[1]+'" r="150" fill="url(#mg)"/><circle cx="'+C[0]+'" cy="'+C[1]+'" r="70" fill="#fff3dc" opacity=".9"/><circle cx="'+(C[0]+26)+'" cy="'+(C[1]-14)+'" r="62" fill="#2d1150"/>';
+ROWS.forEach((r,i)=>{const a=-Math.PI/2+i*Math.PI/6,cx=C[0]+Math.cos(a)*(R2+95),cy=C[1]+Math.sin(a)*(R2+95);
+ s+='<line x1="'+(C[0]+Math.cos(a+Math.PI/12)*R2)+'" y1="'+(C[1]+Math.sin(a+Math.PI/12)*R2)+'" x2="'+(C[0]+Math.cos(a+Math.PI/12)*(R1+60))+'" y2="'+(C[1]+Math.sin(a+Math.PI/12)*(R1+60))+'" stroke="#f6d49a" stroke-width="1.5" opacity=".4"/>';
+ // little constellation: 4-5 linked stars around the cell
+ let pts=[];for(let k=0;k<5;k++)pts.push([cx+(rnd(i*9+k)-.5)*120,cy-60+(rnd(i*7+k+3))*50]);
+ s+='<polyline points="'+pts.map(p=>p.join(',')).join(' ')+'" fill="none" stroke="#f6d49a" stroke-width="1.6" opacity=".55"/>';
+ pts.forEach(p=>s+='<circle cx="'+p[0]+'" cy="'+p[1]+'" r="4" fill="#fff3dc"/>');
+ s+='<text x="'+cx+'" y="'+(cy+22)+'" text-anchor="middle" font-family="Cinzel" font-weight="600" font-size="30" letter-spacing="2" fill="#ffc79a">'+r[0]+'\uFE0E '+r[1].toUpperCase()+'</text>';
+ s+='<text x="'+cx+'" y="'+(cy+62)+'" text-anchor="middle" font-family="Cormorant" font-style="italic" font-weight="500" font-size="'+(r[2].length>15?32:40)+'" fill="#fff3dc">"'+r[2]+'"</text>';});
+s+='<text x="540" y="1790" text-anchor="middle" font-family="Cormorant" font-style="italic" font-weight="500" font-size="56" fill="#ffc79a">find your star · tell me ↓</text>';
+document.getElementById('s').innerHTML=s;
+</script></body></html>
