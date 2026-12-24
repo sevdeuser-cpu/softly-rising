@@ -1,4 +1,5 @@
 # Ocak 2027 burç yorumları — uzun video serisi (20 Ara 2026)
+> **24 Ara 2026: seri İPTAL (kullanıcı kararı). Yerine 12 burçlu tek video: `videos/L13_january_2027/`. Doğru tarihler: Venüs→Yay 7 Oca, Mars geri 10 Oca, Merkür→Kova 13 Oca.**
 Kullanıcı: "tek tek ay yorumu belki hazırlayabiliriz, ocak ayı için".
 Neden: rakip analizi (L09 plan.md) → izlenmeyi getiren şey burç adı + tarih ("Capricorn January 2027"). Aralık sonu – Ocak başı bu arama en yüksek.
 
