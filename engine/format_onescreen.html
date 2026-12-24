@@ -98,6 +98,20 @@ body.postbox .r span{font:500 38px Grotesk}
 body.postbox .r.one{background:rgba(246,212,154,.24)!important;box-shadow:0 0 0 3px #f6d49a,0 0 44px rgba(246,212,154,.5)}
 body.postbox .r.one em{background:radial-gradient(circle at 40% 35%,#fff3dc,#f6d49a 70%);color:#3b1462}
 body.postbox #foot{top:1464px;left:50%;right:auto;transform:translateX(-50%);padding:12px 50px 16px;border-radius:60px;background:#c4473c;color:#fff3dc;font:500 44px Grotesk;white-space:nowrap;text-shadow:none;box-shadow:0 8px 24px rgba(0,0,0,.4)}
+/* set "mirror" (085): steamed bathroom mirror; everything is finger-written in the fog; sticky note + lipstick pill */
+body.mirror #bg{background:#2d1150}
+body.mirror #shade{display:none}
+body.mirror #lead{top:118px;left:auto;right:96px;width:auto;transform:rotate(4deg);padding:18px 26px 20px;background:#ffc79a;color:#3b1462;font:700 44px/1 Caveat;letter-spacing:0;text-shadow:none;box-shadow:0 10px 18px rgba(0,0,0,.35);z-index:3}
+body.mirror #bub{top:214px;padding:0;background:none;box-shadow:none;border-radius:0;color:rgba(45,17,80,.92);font:700 118px/.92 Caveat;letter-spacing:0;text-align:center;white-space:nowrap}
+body.mirror #bub em{display:block;font:700 66px/1 Caveat;color:rgba(168,70,63,.9);margin-top:8px}
+body.mirror #rows{top:458px;left:110px;right:110px}
+body.mirror .r{height:82px;gap:12px;border-radius:40px;padding:0 14px 0 4px}
+body.mirror .r em{font:700 54px Caveat;color:rgba(168,70,63,.95);width:58px;text-align:right;flex:none;font-style:normal}
+body.mirror .r i{border:none;width:46px;height:46px;font-size:36px;color:rgba(45,17,80,.9)}
+body.mirror .r b{font:600 29px Cinzel;color:rgba(59,20,98,.95);width:196px}
+body.mirror .r span{font:700 47px/1 Caveat;color:rgba(26,10,46,.92);letter-spacing:0}
+body.mirror .r.one{background:rgba(246,212,154,.55)!important;box-shadow:0 0 0 3px rgba(168,70,63,.8)}
+body.mirror #foot{top:1440px;font:700 70px Caveat;color:#c4473c;text-shadow:none;transform:rotate(-3deg)}
 </style></head><body>
 <div id="bg"></div><svg id="st" width="1080" height="1920" viewBox="0 0 1080 1920"></svg><div id="shade"></div>
 <svg id="fr" width="1080" height="1920" viewBox="0 0 1080 1920"></svg>
@@ -204,7 +218,29 @@ function postbox(t){let s='<defs><radialGradient id="pl"><stop offset="0" stop-c
   for(let i=0;i<26;i++){const p=cyc(t,1,rnd(i+31)),x=rnd(i+131)*1080+40*Math.sin(2*Math.PI*p*1.5+i),y=1700-p*1900,r=18*Math.sin(2*Math.PI*p+i),w=22+rnd(i+9)*18,o=Math.min(1,(1-p)*2.5)*(.18+.3*rnd(i+3));
     s+=`<g transform="translate(${x},${y}) rotate(${r})" opacity="${o}"><rect x="${-w/2}" y="${-w*.33}" width="${w}" height="${w*.66}" rx="2" fill="#f4e6cf"/><path d="M${-w/2},${-w*.33} L0,${w*.08} L${w/2},${-w*.33}" stroke="#c4473c" stroke-width="2" fill="none"/></g>`}
   return s;}
+// ---- set "mirror": a steamed bathroom mirror over a sink; fog breathes, drops run down, steam rises from the basin
+function mirror(t){let s='<defs><radialGradient id="mf" cx=".5" cy=".45" r=".7"><stop offset="0" stop-color="#efe3f7" stop-opacity=".93"/><stop offset=".8" stop-color="#d9c6ea" stop-opacity=".9"/><stop offset="1" stop-color="#b79bd0" stop-opacity=".85"/></radialGradient>'+
+  '<filter id="fn"><feTurbulence type="fractalNoise" baseFrequency=".012" numOctaves="3" seed="5"/><feColorMatrix values="0 0 0 0 1 0 0 0 0 .95 0 0 0 0 1 0 0 0 .35 0"/></filter></defs>';
+  // tiled wall
+  for(let y=0;y<1920;y+=90)for(let x=(y/90%2)*45-45;x<1080;x+=90)s+=`<rect x="${x+2}" y="${y+2}" width="86" height="86" rx="6" fill="${rnd(x*.1+y)>.85?'#3b1462':'#321a55'}"/>`;
+  // mirror: wooden-gold frame + fog
+  s+=`<rect x="66" y="74" width="948" height="1560" rx="40" fill="#14081f"/><rect x="66" y="74" width="948" height="1560" rx="40" fill="none" stroke="#d4a24c" stroke-width="14"/>`;
+  const br=.04*Math.sin(2*Math.PI*cyc(t,2));s+=`<rect x="80" y="88" width="920" height="1532" rx="30" fill="url(#mf)" opacity="${.92+br}"/><rect x="80" y="88" width="920" height="1532" rx="30" filter="url(#fn)" opacity=".7"/>`;
+  // a dark reflection of the room shows where the fog is thin (edges)
+  s+=`<rect x="80" y="88" width="920" height="1532" rx="30" fill="none" stroke="#5a2a8a" stroke-width="40" opacity=".25"/>`;
+  // drops running down through the fog, each leaving a clear trail
+  for(let i=0;i<9;i++){const p=cyc(t,1,rnd(i+3)),x=110+rnd(i+20)*860,y0=110+rnd(i+40)*300,y=y0+p*(1450-y0);s+=`<path d="M${x},${Math.max(y0,y-140)} L${x+3*Math.sin(i)},${y}" stroke="#5a2a8a" stroke-width="6" stroke-linecap="round" opacity=".16"/><circle cx="${x+3*Math.sin(i)}" cy="${y}" r="8" fill="#f8f2ff" opacity=".8"/><circle cx="${x+3*Math.sin(i)-2}" cy="${y-2}" r="3" fill="#fff"/>`}
+  // a finger-drawn heart near the corner
+  s+=`<path d="M170,1520 c-20,-30 -64,-10 -40,26 l40,40 l40,-40 c24,-36 -20,-56 -40,-26Z" fill="none" stroke="#5a2a8a" stroke-width="9" stroke-linecap="round" opacity=".45"/>`;
+  // sink + cup + plant below
+  s+=`<path d="M150,1690 L930,1690 Q920,1800 540,1810 Q160,1800 150,1690Z" fill="#f4e6cf"/><rect x="120" y="1672" width="840" height="26" rx="12" fill="#efe0f5"/><rect x="520" y="1640" width="40" height="40" rx="6" fill="#d4a24c"/><path d="M540,1640 v-30 h50" stroke="#d4a24c" stroke-width="12" fill="none" stroke-linecap="round"/>`;
+  s+=`<rect x="240" y="1610" width="56" height="64" rx="10" fill="#8fb8c9" opacity=".9"/><rect x="256" y="1560" width="8" height="60" rx="4" fill="#e9786a"/><rect x="272" y="1570" width="8" height="52" rx="4" fill="#f6d49a"/>`;
+  s+=`<path d="M870,1676 L850,1626 L930,1626 L910,1676Z" fill="#c4473c"/>`;for(let k=0;k<5;k++)s+=`<path d="M890,1628 q${-30+k*15},-40 ${-24+k*12},-70" stroke="#5e8a5a" stroke-width="10" fill="none" stroke-linecap="round"/>`;
+  // steam from the basin
+  for(let i=0;i<10;i++){const p=cyc(t,1,rnd(i+60)),x=380+rnd(i+70)*320+40*Math.sin(2*Math.PI*p+i),y=1700-p*420,o=Math.sin(Math.PI*p)*.22;s+=`<circle cx="${x}" cy="${y}" r="${40+p*70}" fill="#f3e9ff" opacity="${o}"/>`}
+  return s;}
 window.setFrame=t=>{const T=TL.duration;
+  if(S.set==='mirror')document.getElementById('st').innerHTML=mirror(t);else
   if(S.set==='postbox')document.getElementById('st').innerHTML=postbox(t);else
   if(S.set==='lanterns')document.getElementById('st').innerHTML=lanterns(t);else
   if(S.set==='bridge')document.getElementById('st').innerHTML=bridge(t);else
@@ -217,6 +253,6 @@ window.setFrame=t=>{const T=TL.duration;
   const b=1+.018*Math.sin(2*Math.PI*cyc(t,4));document.getElementById('bub').style.transform=`translateX(-50%) scale(${b})`+(S.set==='embers'?' rotate(-2deg)':'');
   // a warm light visits each sign once; every row stays readable all the time
   const N=R.length,pos=cyc(t,1)*N-.5;
-  R.forEach((r,i)=>{let d=Math.abs(i-pos);d=Math.min(d,N-d);const g=cl(1-d/1.15);if(S.groups){r.style.boxShadow=`0 0 ${50*g}px rgba(255,199,154,${.5*g})`;r.style.borderColor=`rgba(246,212,154,${.55+.45*g})`;r.style.transform=`scale(${1+.03*g})`;return}r.style.background=S.set==='lake'?`rgba(246,212,154,${.05*(i%2)+.2*g})`:S.set==='embers'?`linear-gradient(90deg,rgba(233,120,106,${.32*g}),rgba(233,120,106,0))`:`rgba(246,212,154,${.06*(i%2)+.24*g})`;r.style.transform=`translateX(${8*g}px)`;});
+  R.forEach((r,i)=>{let d=Math.abs(i-pos);d=Math.min(d,N-d);const g=cl(1-d/1.15);if(S.groups){r.style.boxShadow=`0 0 ${50*g}px rgba(255,199,154,${.5*g})`;r.style.borderColor=`rgba(246,212,154,${.55+.45*g})`;r.style.transform=`scale(${1+.03*g})`;return}r.style.background=S.set==='lake'?`rgba(246,212,154,${.05*(i%2)+.2*g})`:S.set==='mirror'?`rgba(255,255,255,${.22*g})`:S.set==='embers'?`linear-gradient(90deg,rgba(233,120,106,${.32*g}),rgba(233,120,106,0))`:`rgba(246,212,154,${.06*(i%2)+.24*g})`;r.style.transform=`translateX(${8*g}px)`;});
 };
 </script></body></html>

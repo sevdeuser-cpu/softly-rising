@@ -66,6 +66,18 @@ canvas{position:absolute;inset:0}
 .col p i{font:normal 38px DejaVu;width:44px}
 .col.l{border-color:#8fb8c9}.col.l h4,.col.l em,.col.l i{color:#bfe0ea}
 .col.r{border-color:#e9786a}.col.r h4,.col.r em,.col.r i{color:#ffc79a}
+/* letters (086, §3g): 3x3 name-letter groups (Pythagorean 1-9) as typewriter keys; paper title sheet; a typewriter at the bottom */
+@font-face{font-family:Mono;font-weight:700;src:url("../node_modules/@fontsource/space-mono/files/space-mono-latin-700-normal.woff2")}
+.lt{display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(3,1fr);gap:20px;height:100%}
+.lt .tile{background:#f4e6cf;border-radius:10px;box-shadow:0 12px 24px rgba(10,2,24,.5);justify-content:center;padding:30px 14px 18px}
+.lt .tile:before{content:"";position:absolute;left:0;right:0;top:0;height:10px;border-radius:10px 10px 0 0;background:repeating-linear-gradient(90deg,#c4473c 0 18px,transparent 18px 26px);opacity:.5}
+.lt .tile em{left:14px;top:14px;font:400 54px Bebas;color:#c4473c}
+.lt .keys{display:flex;gap:8px;margin:6px 0 26px}
+.lt .keys u{text-decoration:none;width:86px;height:86px;border-radius:50%;background:radial-gradient(circle at 40% 35%,#4a2a6e,#1a0a2e 75%);border:5px solid #d4a24c;color:#fff3dc;font:700 46px Mono;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 0 #0d0418}
+.lt .tile span{font:700 54px/1 Caveat;color:#2d1150;margin:0;white-space:normal}
+body.tw #ttl{background:#fbf6ec;color:#2d1150;font:700 64px/1.05 Mono;letter-spacing:-.01em;border-radius:4px;padding:30px 46px 30px;box-shadow:0 18px 40px rgba(10,2,24,.55)}
+body.tw #ttl em{font:700 50px/1.1 Caveat;color:#a8463f;margin-top:10px}
+body.tw #foot{top:1622px;background:#c4473c;color:#fff3dc}
 </style></head><body>
 <div id="bg"></div><canvas id="fx" width="1080" height="1920"></canvas>
 <svg id="fr" width="1080" height="1920" viewBox="0 0 1080 1920" style="position:absolute;inset:0"></svg>
@@ -82,11 +94,12 @@ window.init=async()=>{const v='../'+new URLSearchParams(location.search).get('v'
   if(L==='grid')B.innerHTML=`<div class="grid ${S.skin||'tarot'}">${S.rows.map(r=>{const[n,g,nm,ph]=row(r);return `<div class="tile${n=='1'?' one':''}">${n?`<em>${n}</em>`:''}<i>${g}</i><b>${nm}</b><span>${ph}</span></div>`}).join('')}</div>`;
   if(L==='phone')B.innerHTML=`<div class="phone ${S.skin||'group'}"><div class="bar">${S.chat||'12 SIGNS'}</div>${S.rows.map(r=>{const[n,g,nm,ph]=row(r);return `<div class="msg${n=='1'?' one':''}"><i>${g}</i><div><span>${n?`<em>#${n}</em>`:''}</span><b>${nm}</b><span>${ph}</span></div></div>`}).join('')}</div>`;
   if(L==='tiers')B.innerHTML='<div class="tiers">'+S.tiers.map((t,k)=>`<div class="tier"><h4 style="background:${TC[k%TC.length]}">${t[0]}<small>${t[1]}</small></h4><div>${t[2].map(x=>`<p><i>${x[0]}</i>${x[1]}</p>`).join('')}</div></div>`).join('')+'</div>';
+  if(L==='letters'){document.body.classList.add('tw');B.innerHTML=`<div class="lt">${S.groups.map(g=>`<div class="tile"><em>${g[0]}</em><div class="keys">${g[1].split(' ').map(c=>`<u>${c}</u>`).join('')}</div><span>${g[2]}</span></div>`).join('')}</div>`;}
   if(L==='versus')B.innerHTML=`<div class="vs">${['l','r'].map(s=>{const c=s==='l'?S.left:S.right;return `<div class="col ${s}"><h4>${c.title}</h4>${c.rows.map((x,k)=>`<p><em>${ord(k+1)}</em><i>${x[0]}</i>${x[1]}</p>`).join('')}</div>`}).join('')}</div>`;
   await document.fonts.ready;
   const T=document.getElementById('ttl');let f=96;while(T.scrollWidth>T.clientWidth&&f>56){T.style.fontSize=(--f)+"px"}if(f<96)T.style.fontSize=(f-6)+"px";
   H=[...document.querySelectorAll('.tile,.msg,.tier,.col p')];
-  document.querySelectorAll('.tile span').forEach(s=>{let fs=parseFloat(getComputedStyle(s).fontSize);const box=s.closest('.tile')||s.parentElement;while(s.scrollWidth>box.clientWidth-24&&fs>20)s.style.fontSize=(--fs)+'px'});
+  document.querySelectorAll('.grid .tile span').forEach(s=>{let fs=parseFloat(getComputedStyle(s).fontSize);const box=s.closest('.tile')||s.parentElement;while(s.scrollWidth>box.clientWidth-24&&fs>20)s.style.fontSize=(--fs)+'px'});
   // tiers/phone: shrink the whole body if it overflows
   document.querySelectorAll('.msg div').forEach(d=>{const sp=d.lastElementChild;let fs=35;while(d.offsetWidth>d.parentElement.clientWidth-74&&fs>24)sp.style.fontSize=(--fs)+'px'});
   document.querySelectorAll('.tier div').forEach(d=>{let fs=36;while(d.scrollHeight>d.clientHeight+2&&fs>24)d.querySelectorAll('p').forEach(p=>p.style.fontSize=fs+'px'),fs--});
@@ -102,8 +115,11 @@ function fx(t){const c=document.getElementById('fx').getContext('2d');c.clearRec
 function moonIcons(){ // draw a small moon phase behind each moon tile glyph (static, set once)
   document.querySelectorAll('.moons .tile').forEach((e,i)=>{if(e.dataset.m)return;e.dataset.m=1;const f=i/11,s=document.createElementNS('http://www.w3.org/2000/svg','svg');s.setAttribute('width','90');s.setAttribute('height','90');s.style.cssText='position:absolute;top:10px;right:10px;opacity:.55';
     const x=45+60*(f-.5)*2;s.innerHTML=`<defs><clipPath id="mc${i}"><circle cx="45" cy="45" r="30"/></clipPath></defs><circle cx="45" cy="45" r="30" fill="#fff3dc"/><circle cx="${x}" cy="45" r="30" fill="#14081f" clip-path="url(#mc${i})"/>`;e.appendChild(s)});}
+function typewriter(t){const k=Math.floor(t*6)%9,y=1730;let s=`<rect x="130" y="${y}" width="820" height="200" rx="40" fill="#14081f" stroke="#d4a24c" stroke-width="5"/><rect x="90" y="${y-40}" width="900" height="56" rx="28" fill="#2d1150" stroke="#d4a24c" stroke-width="4"/><circle cx="90" cy="${y-12}" r="34" fill="#3b1462" stroke="#d4a24c" stroke-width="4"/><circle cx="990" cy="${y-12}" r="34" fill="#3b1462" stroke="#d4a24c" stroke-width="4"/>`;
+  for(let r=0;r<2;r++)for(let i=0;i<10;i++){const x=200+i*76+r*36,yy=y+50+r*66,dn=(i+r*10)%9===k?6:0;s+=`<circle cx="${x}" cy="${yy+dn}" r="26" fill="#2d1150" stroke="#d4a24c" stroke-width="3"/>`}
+  return s;}
 window.setFrame=t=>{fx(t);if(S.skin==='moons')moonIcons();
-  document.getElementById('fr').innerHTML=`<rect x="22" y="22" width="1036" height="1876" rx="26" fill="none" stroke="#3b1462" stroke-width="30"/><rect x="38" y="38" width="1004" height="1844" rx="18" fill="none" stroke="#f6d49a" stroke-width="2.5" opacity=".6"/>`;
+  document.getElementById('fr').innerHTML=(S.layout==='letters'?typewriter(t):'')+`<rect x="22" y="22" width="1036" height="1876" rx="26" fill="none" stroke="#3b1462" stroke-width="30"/><rect x="38" y="38" width="1004" height="1844" rx="18" fill="none" stroke="#f6d49a" stroke-width="2.5" opacity=".6"/>`;
   document.getElementById('ttl').style.transform=`translateX(-50%) scale(${1+.015*Math.sin(2*Math.PI*cyc(t,4))})`;
   document.getElementById('foot').style.transform=`translateX(-50%) scale(${1+.03*Math.sin(2*Math.PI*cyc(t,6))})`;
   // a warm light visits each item once; everything stays readable

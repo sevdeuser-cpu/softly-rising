@@ -1314,5 +1314,50 @@
   "date": "2026-12-23",
   "duration": 35.1,
   "title": "Pick a Candle 🕯️ Your Love Message Before the Year Ends · 1, 2 or 3?"
+ },
+ {
+  "id": "085_hiding_feelings_ranked",
+  "title": "Zodiac Signs Ranked: Best at Hiding Their Feelings (#1 Isn't Capricorn) 🪞",
+  "pillar": 1,
+  "format": "onescreen",
+  "layout": "list/mirror",
+  "template": "T1",
+  "structure": "S2",
+  "opening": "challenge",
+  "technique": "fogged mirror",
+  "style": "frost",
+  "palette": "royal",
+  "version": "v2",
+  "date": "2026-12-24"
+ },
+ {
+  "id": "086_first_letter_love",
+  "title": "The First Letter of Your Name Shows How You Love ⌨️",
+  "pillar": 2,
+  "format": "layouts",
+  "layout": "letters/typewriter",
+  "template": "N1",
+  "structure": "S7",
+  "opening": "direct",
+  "technique": "typewriter keys",
+  "style": "dawn",
+  "palette": "dusk",
+  "version": "v2",
+  "date": "2026-12-24",
+  "series": "name numerology"
+ },
+ {
+  "id": "087_snow_globe_message",
+  "title": "What Do You See First? Your Christmas Message 🔮❄️",
+  "pillar": 2,
+  "format": "globe",
+  "template": "E1",
+  "structure": "S6",
+  "opening": "visual mystery",
+  "technique": "snow globe",
+  "style": "cosmic",
+  "palette": "royal",
+  "version": "v2",
+  "date": "2026-12-24"
  }
 ]

@@ -1,0 +1,211 @@
+{
+ "duration": 18.821,
+ "segments": [
+  {
+   "id": "hook",
+   "text": "The first letter of your name shows how you love. Find yours.",
+   "start": 0.12,
+   "end": 4.474,
+   "words": [
+    {
+     "w": "The",
+     "t": 0.12
+    },
+    {
+     "w": "first",
+     "t": 0.399
+    },
+    {
+     "w": "letter",
+     "t": 0.79
+    },
+    {
+     "w": "of",
+     "t": 1.236
+    },
+    {
+     "w": "your",
+     "t": 1.46
+    },
+    {
+     "w": "name",
+     "t": 1.794
+    },
+    {
+     "w": "shows",
+     "t": 2.129
+    },
+    {
+     "w": "how",
+     "t": 2.52
+    },
+    {
+     "w": "you",
+     "t": 2.799
+    },
+    {
+     "w": "love.",
+     "t": 3.078
+    },
+    {
+     "w": "Find",
+     "t": 3.581
+    },
+    {
+     "w": "yours.",
+     "t": 3.915
+    }
+   ]
+  },
+  {
+   "id": "twist",
+   "pre": 1.6,
+   "text": "But here's what nobody tells you. The way you love\u2026 is the way you always wanted to be loved.",
+   "start": 6.294,
+   "end": 12.546,
+   "words": [
+    {
+     "w": "But",
+     "t": 6.294
+    },
+    {
+     "w": "here's",
+     "t": 6.563
+    },
+    {
+     "w": "what",
+     "t": 6.994
+    },
+    {
+     "w": "nobody",
+     "t": 7.318
+    },
+    {
+     "w": "tells",
+     "t": 7.749
+    },
+    {
+     "w": "you.",
+     "t": 8.126
+    },
+    {
+     "w": "The",
+     "t": 8.558
+    },
+    {
+     "w": "way",
+     "t": 8.827
+    },
+    {
+     "w": "you",
+     "t": 9.097
+    },
+    {
+     "w": "love\u2026",
+     "t": 9.366
+    },
+    {
+     "w": "is",
+     "t": 9.69
+    },
+    {
+     "w": "the",
+     "t": 9.905
+    },
+    {
+     "w": "way",
+     "t": 10.175
+    },
+    {
+     "w": "you",
+     "t": 10.444
+    },
+    {
+     "w": "always",
+     "t": 10.714
+    },
+    {
+     "w": "wanted",
+     "t": 11.145
+    },
+    {
+     "w": "to",
+     "t": 11.576
+    },
+    {
+     "w": "be",
+     "t": 11.792
+    },
+    {
+     "w": "loved.",
+     "t": 12.007
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "pre": 0.8,
+   "text": "Comment your first letter. And follow, there's more where this came from.",
+   "start": 13.566,
+   "end": 18.251,
+   "words": [
+    {
+     "w": "Comment",
+     "t": 13.566
+    },
+    {
+     "w": "your",
+     "t": 14.025
+    },
+    {
+     "w": "first",
+     "t": 14.33
+    },
+    {
+     "w": "letter.",
+     "t": 14.687
+    },
+    {
+     "w": "And",
+     "t": 15.247
+    },
+    {
+     "w": "follow,",
+     "t": 15.501
+    },
+    {
+     "w": "there's",
+     "t": 16.061
+    },
+    {
+     "w": "more",
+     "t": 16.52
+    },
+    {
+     "w": "where",
+     "t": 16.825
+    },
+    {
+     "w": "this",
+     "t": 17.181
+    },
+    {
+     "w": "came",
+     "t": 17.487
+    },
+    {
+     "w": "from.",
+     "t": 17.792
+    }
+   ]
+  }
+ ],
+ "look": {
+  "style": "dawn"
+ },
+ "style": "dawn",
+ "format": "layouts",
+ "layout": "letters",
+ "ending": "loop",
+ "palette": "dusk"
+}

@@ -1,0 +1,12 @@
+{
+ "title": "The First Letter of Your Name Shows How You Love",
+ "format": "layouts", "layout": "letters", "technique": "typewriter keys + paper title sheet, Pythagorean letter groups 1-9", "palette": "dusk", "ending": "loop", "style": "dawn", "look": {"style": "dawn"},
+ "voice": "af_nicole:0.7,af_heart:0.3", "speed": 1.08, "fx": "bokeh",
+ "lead": "NAME NUMEROLOGY", "title_box": "THE FIRST LETTER<em>of your name shows how you love</em>", "foot": "comment your first letter ↓",
+ "groups": [["1","A J S","Loves first, asks later"],["2","B K T","Feels everything twice"],["3","C L U","Loves out loud"],["4","D M V","Shows up. Every time."],["5","E N W","Needs room to stay"],["6","F O X","Takes care of everyone"],["7","G P Y","Lets only a few in"],["8","H Q Z","Protects like a wall"],["9","I R","Gives until it hurts"]],
+ "segments": [
+  {"id": "hook", "text": "The first letter of your name shows how you love. Find yours."},
+  {"id": "twist", "pre": 1.6, "text": "But here's what nobody tells you. The way you love… is the way you always wanted to be loved."},
+  {"id": "cta", "pre": 0.8, "text": "Comment your first letter. And follow, there's more where this came from."}
+ ]
+}

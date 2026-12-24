@@ -1,0 +1,411 @@
+{
+ "duration": 36.223,
+ "segments": [
+  {
+   "id": "hook",
+   "text": "What do you see first in this snow globe? That's your Christmas message. Three\u2026 two\u2026 one.",
+   "start": 0.12,
+   "end": 6.257,
+   "words": [
+    {
+     "w": "What",
+     "t": 0.12
+    },
+    {
+     "w": "do",
+     "t": 0.455
+    },
+    {
+     "w": "you",
+     "t": 0.678
+    },
+    {
+     "w": "see",
+     "t": 0.957
+    },
+    {
+     "w": "first",
+     "t": 1.236
+    },
+    {
+     "w": "in",
+     "t": 1.626
+    },
+    {
+     "w": "this",
+     "t": 1.85
+    },
+    {
+     "w": "snow",
+     "t": 2.184
+    },
+    {
+     "w": "globe?",
+     "t": 2.519
+    },
+    {
+     "w": "That's",
+     "t": 3.077
+    },
+    {
+     "w": "your",
+     "t": 3.523
+    },
+    {
+     "w": "Christmas",
+     "t": 3.858
+    },
+    {
+     "w": "message.",
+     "t": 4.472
+    },
+    {
+     "w": "Three\u2026",
+     "t": 5.142
+    },
+    {
+     "w": "two\u2026",
+     "t": 5.532
+    },
+    {
+     "w": "one.",
+     "t": 5.811
+    }
+   ]
+  },
+  {
+   "id": "house",
+   "part": "house",
+   "title": "the little house",
+   "line": "You don't have to be strong everywhere. <b>Go home to yourself.</b>",
+   "text": "The little house? You've been strong in every room. This Christmas, you're allowed to rest. Go home to yourself.",
+   "start": 6.477,
+   "end": 14.147,
+   "words": [
+    {
+     "w": "The",
+     "t": 6.477
+    },
+    {
+     "w": "little",
+     "t": 6.747
+    },
+    {
+     "w": "house?",
+     "t": 7.18
+    },
+    {
+     "w": "You've",
+     "t": 7.72
+    },
+    {
+     "w": "been",
+     "t": 8.152
+    },
+    {
+     "w": "strong",
+     "t": 8.476
+    },
+    {
+     "w": "in",
+     "t": 8.908
+    },
+    {
+     "w": "every",
+     "t": 9.124
+    },
+    {
+     "w": "room.",
+     "t": 9.502
+    },
+    {
+     "w": "This",
+     "t": 9.988
+    },
+    {
+     "w": "Christmas,",
+     "t": 10.312
+    },
+    {
+     "w": "you're",
+     "t": 11.068
+    },
+    {
+     "w": "allowed",
+     "t": 11.5
+    },
+    {
+     "w": "to",
+     "t": 11.986
+    },
+    {
+     "w": "rest.",
+     "t": 12.202
+    },
+    {
+     "w": "Go",
+     "t": 12.688
+    },
+    {
+     "w": "home",
+     "t": 12.904
+    },
+    {
+     "w": "to",
+     "t": 13.228
+    },
+    {
+     "w": "yourself.",
+     "t": 13.444
+    }
+   ]
+  },
+  {
+   "id": "star",
+   "part": "star",
+   "title": "the star",
+   "line": "The wish you stopped saying <b>still counts.</b>",
+   "text": "The star? You stopped saying one wish out loud. It still counts. Say it once more tonight.",
+   "start": 14.367,
+   "end": 21.09,
+   "words": [
+    {
+     "w": "The",
+     "t": 14.367
+    },
+    {
+     "w": "star?",
+     "t": 14.656
+    },
+    {
+     "w": "You",
+     "t": 15.178
+    },
+    {
+     "w": "stopped",
+     "t": 15.468
+    },
+    {
+     "w": "saying",
+     "t": 15.989
+    },
+    {
+     "w": "one",
+     "t": 16.453
+    },
+    {
+     "w": "wish",
+     "t": 16.743
+    },
+    {
+     "w": "out",
+     "t": 17.091
+    },
+    {
+     "w": "loud.",
+     "t": 17.38
+    },
+    {
+     "w": "It",
+     "t": 17.902
+    },
+    {
+     "w": "still",
+     "t": 18.134
+    },
+    {
+     "w": "counts.",
+     "t": 18.539
+    },
+    {
+     "w": "Say",
+     "t": 19.177
+    },
+    {
+     "w": "it",
+     "t": 19.467
+    },
+    {
+     "w": "once",
+     "t": 19.699
+    },
+    {
+     "w": "more",
+     "t": 20.046
+    },
+    {
+     "w": "tonight.",
+     "t": 20.394
+    }
+   ]
+  },
+  {
+   "id": "pair",
+   "part": "pair",
+   "title": "the two people",
+   "line": "You don't need a reason. <b>One small message is enough.</b>",
+   "text": "The two people? There's someone you still want to talk to. You don't need a reason. One small message is enough.",
+   "start": 21.31,
+   "end": 29.139,
+   "words": [
+    {
+     "w": "The",
+     "t": 21.31
+    },
+    {
+     "w": "two",
+     "t": 21.585
+    },
+    {
+     "w": "people?",
+     "t": 21.861
+    },
+    {
+     "w": "There's",
+     "t": 22.467
+    },
+    {
+     "w": "someone",
+     "t": 22.964
+    },
+    {
+     "w": "you",
+     "t": 23.46
+    },
+    {
+     "w": "still",
+     "t": 23.736
+    },
+    {
+     "w": "want",
+     "t": 24.122
+    },
+    {
+     "w": "to",
+     "t": 24.452
+    },
+    {
+     "w": "talk",
+     "t": 24.673
+    },
+    {
+     "w": "to.",
+     "t": 25.004
+    },
+    {
+     "w": "You",
+     "t": 25.39
+    },
+    {
+     "w": "don't",
+     "t": 25.665
+    },
+    {
+     "w": "need",
+     "t": 26.051
+    },
+    {
+     "w": "a",
+     "t": 26.382
+    },
+    {
+     "w": "reason.",
+     "t": 26.548
+    },
+    {
+     "w": "One",
+     "t": 27.154
+    },
+    {
+     "w": "small",
+     "t": 27.43
+    },
+    {
+     "w": "message",
+     "t": 27.816
+    },
+    {
+     "w": "is",
+     "t": 28.312
+    },
+    {
+     "w": "enough.",
+     "t": 28.533
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "text": "Comment what you saw first. And follow, tomorrow's message is waiting. Or look again.",
+   "start": 29.359,
+   "end": 35.653,
+   "words": [
+    {
+     "w": "Comment",
+     "t": 29.359
+    },
+    {
+     "w": "what",
+     "t": 29.884
+    },
+    {
+     "w": "you",
+     "t": 30.233
+    },
+    {
+     "w": "saw",
+     "t": 30.525
+    },
+    {
+     "w": "first.",
+     "t": 30.816
+    },
+    {
+     "w": "And",
+     "t": 31.399
+    },
+    {
+     "w": "follow,",
+     "t": 31.69
+    },
+    {
+     "w": "tomorrow's",
+     "t": 32.331
+    },
+    {
+     "w": "message",
+     "t": 33.031
+    },
+    {
+     "w": "is",
+     "t": 33.555
+    },
+    {
+     "w": "waiting.",
+     "t": 33.788
+    },
+    {
+     "w": "Or",
+     "t": 34.488
+    },
+    {
+     "w": "look",
+     "t": 34.721
+    },
+    {
+     "w": "again.",
+     "t": 35.07
+    }
+   ]
+  }
+ ],
+ "hook": "What do you see first?",
+ "look": {
+  "style": "cosmic"
+ },
+ "style": "cosmic",
+ "format": "globe",
+ "kicker": "look for 3 seconds",
+ "ending": "loop",
+ "palette": "royal"
+}

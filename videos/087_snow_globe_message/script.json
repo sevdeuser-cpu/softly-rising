@@ -1,0 +1,13 @@
+{
+ "title": "What Do You See First? Your Christmas Message",
+ "format": "globe", "technique": "snow globe on a windowsill, fairy lights, glowing part reveal", "palette": "royal", "ending": "loop", "style": "cosmic", "look": {"style": "cosmic"},
+ "voice": "af_nicole:0.7,af_heart:0.3", "speed": 1.08,
+ "hook": "What do you see first?", "kicker": "look for 3 seconds", "plaque": "YOUR MESSAGE", "answers": "HOUSE · STAR · TWO PEOPLE",
+ "segments": [
+  {"id": "hook", "text": "What do you see first in this snow globe? That's your Christmas message. Three… two… one."},
+  {"id": "house", "part": "house", "title": "the little house", "line": "You don't have to be strong everywhere. <b>Go home to yourself.</b>", "text": "The little house? You've been strong in every room. This Christmas, you're allowed to rest. Go home to yourself."},
+  {"id": "star", "part": "star", "title": "the star", "line": "The wish you stopped saying <b>still counts.</b>", "text": "The star? You stopped saying one wish out loud. It still counts. Say it once more tonight."},
+  {"id": "pair", "part": "pair", "title": "the two people", "line": "You don't need a reason. <b>One small message is enough.</b>", "text": "The two people? There's someone you still want to talk to. You don't need a reason. One small message is enough."},
+  {"id": "cta", "text": "Comment what you saw first. And follow, tomorrow's message is waiting. Or look again."}
+ ]
+}

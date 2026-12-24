@@ -1,0 +1,105 @@
+{
+ "duration": 10.44,
+ "segments": [
+  {
+   "id": "hook",
+   "text": "Who hides their feelings the best? It's not Capricorn. Find your sign.",
+   "start": 0.12,
+   "end": 5.153,
+   "words": [
+    {
+     "w": "Who",
+     "t": 0.12
+    },
+    {
+     "w": "hides",
+     "t": 0.403
+    },
+    {
+     "w": "their",
+     "t": 0.799
+    },
+    {
+     "w": "feelings",
+     "t": 1.194
+    },
+    {
+     "w": "the",
+     "t": 1.76
+    },
+    {
+     "w": "best?",
+     "t": 2.043
+    },
+    {
+     "w": "It's",
+     "t": 2.552
+    },
+    {
+     "w": "not",
+     "t": 2.891
+    },
+    {
+     "w": "Capricorn.",
+     "t": 3.174
+    },
+    {
+     "w": "Find",
+     "t": 3.965
+    },
+    {
+     "w": "your",
+     "t": 4.304
+    },
+    {
+     "w": "sign.",
+     "t": 4.644
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "pre": 2.6,
+   "text": "Did I get yours right? Tell me.",
+   "start": 7.973,
+   "end": 9.87,
+   "words": [
+    {
+     "w": "Did",
+     "t": 7.973
+    },
+    {
+     "w": "I",
+     "t": 8.193
+    },
+    {
+     "w": "get",
+     "t": 8.326
+    },
+    {
+     "w": "yours",
+     "t": 8.546
+    },
+    {
+     "w": "right?",
+     "t": 8.855
+    },
+    {
+     "w": "Tell",
+     "t": 9.297
+    },
+    {
+     "w": "me.",
+     "t": 9.561
+    }
+   ]
+  }
+ ],
+ "look": {
+  "style": "frost"
+ },
+ "style": "frost",
+ "format": "onescreen",
+ "ending": "loop",
+ "palette": "royal"
+}

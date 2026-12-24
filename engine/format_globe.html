@@ -1,0 +1,74 @@
+<!doctype html><html><head><meta charset="utf-8">
+<!-- "globe" (087, 24 Dec 2026): S6 "what do you see first?" inside a SNOW GLOBE on a windowsill. Three things live in the globe
+     (part: house | star | pair); each answer segment lights its thing and dims the others; snow keeps swirling. Universal (no signs, §3f).
+     script.json: hook (top line), kicker, plaque (text on the globe base), answers (pill text in the CTA); segments: hook, house|star|pair {part,title,line}, cta.
+     Karaoke caption like format_quiz (<b> gold). Loop: the last frames return to the hook picture. -->
+<style>
+@font-face{font-family:Playfair;font-style:italic;src:url("../node_modules/@fontsource/playfair-display/files/playfair-display-latin-400-italic.woff2")}
+@font-face{font-family:Jost;font-weight:500;src:url("../node_modules/@fontsource/jost/files/jost-latin-500-normal.woff2")}
+@font-face{font-family:Cinzel;font-weight:600;src:url("../node_modules/@fontsource/cinzel/files/cinzel-latin-600-normal.woff2")}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#1a0a2e}
+.t{position:absolute;left:0;right:0;text-align:center;white-space:nowrap}
+#cap{position:absolute;left:70px;right:70px;top:1560px;text-align:center;font:italic 400 58px/1.2 Playfair;color:#fff3dc;text-shadow:0 3px 14px rgba(13,4,24,.9)}
+#cap .g{color:#f6d49a}#cap .o{opacity:.3}
+</style></head><body>
+<svg id="sc" width="1080" height="1920" viewBox="0 0 1080 1920" style="position:absolute;inset:0"></svg>
+<div id="stage" style="position:absolute;inset:0"></div><div id="cap"></div>
+<script>
+const cl=x=>Math.min(1,Math.max(0,x)),eo=x=>1-Math.pow(1-cl(x),3),eio=x=>{x=cl(x);return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2};
+const rnd=i=>{const x=Math.sin(i*127.1+311.7)*43758.5453;return x-Math.floor(x)},norm=w=>w.toLowerCase().replace(/[^a-z']/g,'');
+let TL,S;
+window.init=async()=>{const v='../'+new URLSearchParams(location.search).get('v')+'/';TL=await (await fetch(v+'timeline.json')).json();S=await (await fetch(v+'script.json')).json();
+  TL.segments.forEach(s=>{const src=(S.segments.find(x=>x.id===s.id)||{});s.part=src.part;s.title=src.title;s.g=new Set();(String(src.line||'').match(/<b>(.*?)<\/b>/g)||[]).forEach(m=>m.replace(/<\/?b>/g,'').split(/\s+/).forEach(w=>s.g.add(norm(w))))});
+  await document.fonts.ready;};
+const C={x:540,y:900,r:372};
+// the three things inside the globe, each drawn around its own centre so it can glow + grow
+const THING={
+ house:{x:400,y:1000,d:(t)=>`<path d="M330,1060 L330,990 L400,940 L470,990 L470,1060Z" fill="#5e3a8e"/><path d="M318,994 L400,932 L482,994" stroke="#f3e9ff" stroke-width="14" fill="none" stroke-linecap="round"/><rect x="380" y="1000" width="40" height="44" rx="4" fill="#ffc79a" opacity="${.8+.2*Math.sin(t*5)}"/><rect x="438" y="944" width="16" height="34" fill="#44266e"/>`},
+ star:{x:640,y:690,d:(t)=>{let p='';for(let k=0;k<10;k++){const a=-Math.PI/2+k*Math.PI/5,r=k%2?26:64;p+=(k?'L':'M')+(640+r*Math.cos(a)).toFixed(1)+','+(690+r*Math.sin(a)).toFixed(1)}return `<circle cx="640" cy="690" r="${110+8*Math.sin(t*3)}" fill="url(#sg)"/><path d="${p}Z" fill="#f6d49a"/>`}},
+ pair:{x:650,y:1040,d:(t)=>{const s=2*Math.sin(t*2);return `<g fill="#14081f"><circle cx="622" cy="${996+s}" r="15"/><path d="M606,1074 Q604,1016 622,1010 Q640,1016 638,1074Z"/><circle cx="676" cy="${1000-s}" r="14"/><path d="M662,1074 Q660,1020 676,1014 Q692,1020 690,1074Z"/></g><path d="M636,1040 Q649,1050 662,1040" stroke="#14081f" stroke-width="8" fill="none" stroke-linecap="round"/><path d="M649,${978+s} c-5,-8 -16,-3 -10,6 l10,10 l10,-10 c6,-9 -5,-14 -10,-6Z" fill="#e9786a" opacity="${.6+.4*Math.sin(t*4)}"/>`}}
+};
+function scene(t,lit,cta){let s=`<defs><radialGradient id="bg" cx=".5" cy=".35" r=".9"><stop offset="0" stop-color="#2d1150"/><stop offset="1" stop-color="#0d0418"/></radialGradient>
+ <radialGradient id="gl" cx=".5" cy=".42" r=".6"><stop offset="0" stop-color="#5a2a8a"/><stop offset="1" stop-color="#1a0a2e"/></radialGradient>
+ <radialGradient id="sg"><stop offset="0" stop-color="#f6d49a" stop-opacity=".55"/><stop offset="1" stop-color="#f6d49a" stop-opacity="0"/></radialGradient>
+ <radialGradient id="lb"><stop offset="0" stop-color="#ffc79a" stop-opacity=".8"/><stop offset="1" stop-color="#ffc79a" stop-opacity="0"/></radialGradient>
+ <clipPath id="gc"><circle cx="${C.x}" cy="${C.y}" r="${C.r}"/></clipPath></defs><rect width="1080" height="1920" fill="url(#bg)"/>`;
+  // a string of warm lights across the top of the window
+  s+=`<path d="M-20,90 Q270,230 540,120 Q810,10 1100,150" stroke="#3b1462" stroke-width="4" fill="none"/>`;
+  for(let i=0;i<14;i++){const x=-10+i*82,y=90+Math.sin(i*.75)*60+40,o=.5+.5*Math.sin(t*2+i*1.3);s+=`<circle cx="${x}" cy="${y}" r="38" fill="url(#lb)" opacity="${o*.7}"/><circle cx="${x}" cy="${y}" r="9" fill="#ffc79a" opacity="${.6+.4*o}"/>`}
+  // windowsill
+  s+=`<rect x="0" y="1360" width="1080" height="560" fill="#14081f"/><rect x="0" y="1340" width="1080" height="34" fill="#321a55"/>`;
+  // globe: inner night + snowy hill + pine + the three things
+  s+=`<g clip-path="url(#gc)"><rect x="140" y="500" width="800" height="800" fill="url(#gl)"/>`;
+  for(let i=0;i<40;i++)s+=`<circle cx="${200+rnd(i)*680}" cy="${560+rnd(i+9)*300}" r="${1+rnd(i+3)*2}" fill="#fff3dc" opacity="${.3+.5*Math.abs(Math.sin(t+i))}"/>`;
+  s+=`<path d="M160,1110 Q360,1030 560,1080 Q760,1020 920,1100 L920,1300 L160,1300Z" fill="#efe3f7"/><path d="M160,1150 Q400,1100 920,1150 L920,1300 L160,1300Z" fill="#d9c6ea"/>`;
+  s+=`<path d="M800,1100 L760,1100 L800,1010 L770,1010 L808,930 L846,1010 L816,1010 L856,1100 L816,1100Z" fill="#44266e"/><rect x="802" y="1100" width="12" height="20" fill="#321a55"/>`;
+  for(const k of ['house','star','pair']){const T=THING[k],on=lit===k,dim=lit&&!on,sc=on?1.5:1.25,op=dim?.28:cta?.55+.45*Math.max(0,Math.sin(t*2.4-['house','star','pair'].indexOf(k)*2.1)):1;
+    s+=`<g opacity="${op}" transform="translate(${T.x},${T.y}) scale(${sc}) translate(${-T.x},${-T.y})">${on?`<circle cx="${T.x}" cy="${T.y}" r="120" fill="url(#sg)"/>`:''}${T.d(t)}</g>`}
+  // swirling snow inside
+  for(let i=0;i<90;i++){const p=((t*.09*(1+rnd(i)))+rnd(i+40))%1,a=2*Math.PI*(rnd(i+80)+p*.6),r=C.r*(.2+.75*rnd(i+5)),x=C.x+r*Math.cos(a)*.9,y=C.y-C.r+((p*1.2+rnd(i+7))%1)*2*C.r;
+    s+=`<circle cx="${x+18*Math.sin(t+i)}" cy="${y}" r="${2+rnd(i+11)*4}" fill="#fff" opacity="${.35+.5*rnd(i+2)}"/>`}
+  s+=`</g>`;
+  // glass: rim + highlight
+  s+=`<circle cx="${C.x}" cy="${C.y}" r="${C.r}" fill="none" stroke="#f3e9ff" stroke-width="5" opacity=".55"/><path d="M${C.x-250},${C.y-230} A330,330 0 0,1 ${C.x+40},${C.y-330}" stroke="#fff" stroke-width="22" fill="none" stroke-linecap="round" opacity=".18"/><path d="M${C.x-300},${C.y-60} A330,330 0 0,1 ${C.x-262},${C.y-180}" stroke="#fff" stroke-width="12" fill="none" stroke-linecap="round" opacity=".14"/>`;
+  // base with plaque
+  s+=`<path d="M290,1232 L790,1232 L850,1356 L230,1356Z" fill="#3b1462" stroke="#d4a24c" stroke-width="6"/><rect x="250" y="1340" width="580" height="30" rx="8" fill="#d4a24c"/><rect x="380" y="1262" width="320" height="64" rx="8" fill="#f4e6cf"/>`;
+  s+=`<text x="540" y="1306" text-anchor="middle" font-family="Cinzel" font-weight="600" font-size="30" fill="#3b1462" letter-spacing="2">${S.plaque||''}</text>`;
+  return s;}
+window.setFrame=t=>{const segs=TL.segments,LOOP=TL.ending==='loop',T=LOOP&&t>TL.duration-.45?0.05:t;
+  let k=0;for(let i=0;i<segs.length;i++)if(T>=segs[i].start-.12)k=i;const s=segs[k],u=T-s.start;
+  const nx=segs[k+1],fo=nx?cl((nx.start-.12-T)/.22):1,fi=k===0&&T<.5?1:eo((u+.12)/.4),A=Math.min(fo,fi);
+  const cta=s.id==='cta';document.getElementById('sc').innerHTML=scene(t,s.part&&u>.1?s.part:null,cta);
+  let h='';
+  if(k===0){h+=`<div class="t" style="top:236px;font:italic 400 92px/1.05 Playfair;color:#fff3dc">${S.hook}</div><div class="t" style="top:372px;font:500 34px Jost;letter-spacing:.32em;color:#ffc79a">${(S.kicker||'').toUpperCase()}</div>`;}
+  else if(s.part){h+=`<div class="t" style="top:${250+20*(1-eo(u/.5))}px;opacity:${eo(u/.4)};font:italic 400 104px/1 Playfair;color:#fff3dc">${s.title}?</div>`;}
+  else{h+=`<div class="t" style="top:236px;opacity:${eo(u/.4)};font:italic 400 92px/1.05 Playfair;color:#fff3dc">what did you<br>see first?</div>`;
+    h+=`<div class="t" style="top:1420px;opacity:${eo((u-.3)/.4)};font:500 38px Jost;letter-spacing:.18em;color:#ffc79a">${S.answers} 👇</div>`;
+    h+=`<div style="position:absolute;left:50%;top:1770px;transform:translateX(-50%) scale(${1+.04*Math.sin(t*6)});opacity:${eo((u-.6)/.4)};padding:16px 56px;border-radius:60px;background:linear-gradient(180deg,#ffc79a,#e9786a);color:#2d1150;font:500 44px Jost;letter-spacing:.12em;white-space:nowrap">🔔 FOLLOW</div>`;}
+  const st=document.getElementById('stage');st.innerHTML=h;st.style.opacity=A;
+  const W=s.words||[];let wi=0;for(let i=0;i<W.length;i++)if(T>=W[i].t-.05)wi=i;
+  const c0=Math.floor(wi/5)*5,Cp=document.getElementById('cap');Cp.style.opacity=A;
+  Cp.innerHTML=W.slice(c0,c0+5).map((w,i)=>`<span class="${s.g&&s.g.has(norm(w.w))?'g':''} ${c0+i>wi?'o':''}">${w.w}</span> `).join('');
+};
+</script></body></html>

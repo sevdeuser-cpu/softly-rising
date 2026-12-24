@@ -1,0 +1,11 @@
+{
+ "title": "Zodiac Signs Ranked: Best at Hiding Their Feelings",
+ "format": "onescreen", "technique": "steamed bathroom mirror, finger-written ranking in the fog, sticky note + lipstick pill", "palette": "royal", "ending": "loop", "style": "frost", "look": {"style": "frost"}, "set": "mirror", "rank": true,
+ "voice": "af_nicole:0.7,af_heart:0.3", "speed": 1.1,
+ "lead": "zodiac signs ranked", "bubble": "BEST AT HIDING<em>their feelings · #1 isn't Capricorn</em>", "foot": "where's yours? ↓ tell me",
+ "rows": [["12","♈","Aries","Face says everything"],["11","♋","Cancer","Cries at every ad"],["10","♓","Pisces","Writes it into songs"],["9","♎","Libra","Says fine, sighs loudly"],["8","♐","Sagittarius","Hides it in jokes"],["7","♉","Taurus","Goes very, very quiet"],["6","♊","Gemini","Changes the subject fast"],["5","♍","Virgo","Cleans the whole house"],["4","♒","Aquarius","Explains it like science"],["3","♏","Scorpio","You'll never see it"],["2","♑","Capricorn","Works until it's gone"],["1","♌","Leo","Laughs loudest when hurting"]],
+ "segments": [
+  {"id": "hook", "text": "Who hides their feelings the best? It's not Capricorn. Find your sign."},
+  {"id": "cta", "pre": 2.6, "text": "Did I get yours right? Tell me."}
+ ]
+}
