@@ -15,7 +15,7 @@
 - **Matematik:** 4000 saat = 240.000 dk, YALNIZ herkese açık UZUN videolardan (ve arşivlenmiş canlı yayınlardan) sayılır; **Shorts izlenmesi 4000 saate SAYILMAZ** (Shorts yolu ayrı: 90 günde 10 Mn Shorts izlenmesi).
   24 Ara–1 Şub ≈ 38 gün → günde ~105 saat uzun video izlenmesi ≈ günde ~1.600 izlenme × ~4 dk. Başlangıç (24 Ara): 107 abone, uzun videolar 17–234 izlenme. → Hedef çok iddialı; kullanıcıya garanti verilmez, her hafta ilerleme ölçülür.
   1000 abone: 107'den ~25/gün gerekir (son 3 gün ~10–15/gün) → Shorts'tan abone + uzun videodan abone.
-- **SHORTS (bulut, günde 2, yalnız viral potansiyel):** ikisi de kazanan DNA'dan (§3h: gizli duygu + kendini bul + TEK ekran + başlıkta ters köşe), **8–12 sn**, ilk kare = başlık kutusu + 12 burç/9 grup okunur, tek yorum pill'i, loop.
+- **SHORTS (bulut, günde 2, yalnız viral potansiyel):** **(§0b önce: günde en fazla 1 tek ekranlı liste)** kazanan DNA'dan (§3h: gizli duygu + kendini bul + TEK ekran + başlıkta ters köşe), **8–12 sn**, ilk kare = başlık kutusu + 12 burç/9 grup okunur, tek yorum pill'i, loop.
   (A) Erişim: T1 sıralama "(#1 Isn't X)" / T2 kategori grupları / T4 eylem kartı / iki sütun versus — §3e düzen rotasyonu, her gün YENİ obje.
   (B) İsim harfi / doğum günü / numeroloji (§3g) ya da 2027 konusu ("by the day you were born", hazır yazılı günler). 20–35 sn duygusal/etkileşim Short'ları ve sesli uzun anlatım YAPILMAZ (zaman uzun videoya).
   Her Short'ta: pill yorum çağrısı ("comment your sign/letter/day") · açıklamada "Full reading for every sign on my channel 👉" + takip çağrısı · sabit yorumda en yeni uzun videonun adı.
@@ -29,6 +29,28 @@
   Her uzun video: başlıkta aranan kelime önce ("January 2027 Horoscope"), ilk 30 sn'de söz + bölüm listesi, bölümler (chapter), ortada ve sonda sesli abone çağrısı, bitiş ekranı → bir sonraki uzun video, oynatma listesi ("2027 Horoscopes", "Sleep Stories").
   Öneri (kullanıcı kararı): herkese açık, arşivlenen canlı yayın/premiere (ör. 2 saatlik "whisper tarot / sleep" yayını) da saate sayılır.
 - **Ölçüm:** her günlük görevde §3d satırına abone sayısı + "hedefe kalan" yazılır; kullanıcıdan haftada bir Studio "izlenme süresi (saat)" rakamı istenir.
+
+## 0b. PARA KAZANMA GÜVENLİĞİ — HER KURALIN ÖNÜNDE, §0 DAHİL (25 Ara 2026, kullanıcı: "para kazanmayı riske atmasın çok önemli, para kazanma koşullarını riske atma")
+İzlenme hedefi ile bu bölüm çelişirse BU BÖLÜM kazanır. Kaynak: YouTube resmî yardım sayfaları 1311392, 72851, 14328491, 12843009 (25 Ara'da okundu).
+- **EŞİK DEĞİŞİYOR:** bugün 1000 abone + 4000 saat (12 ay) ya da 10 Mn Shorts izlenmesi (90 gün). **1 Şubat 2027'den itibaren yeni kanallar için 8000 saat ya da 20 Mn Shorts izlenmesi** (1000 abone aynı). Programda olan kanal etkilenmez.
+  Başvurunun mu yoksa onayın mı 1 Şubat'tan önce olması gerektiği sayfada yazmıyor; inceleme ~1 ay sürebilir. Eşiğe ulaşılırsa aynı gün başvurulur.
+- **YouTube'un para kazandırmadığı içerik ("inauthentic content"):** çok az farklı benzer videolar · şablon hikâye · az anlatımlı kayan yazı ya da görsel slayt · aynı karakterlerin hep aynı durumu ve sonucu yaşaması · özgün şablonu olmayan, seri üretim izlenimi veren yapay zekâ içeriği.
+  İzinli: aynı giriş/kapanış, videonun büyük bölümü farklıysa; aynı karakterli seri, her bölümün ayrı hikâyesi varsa; yapay zekâ ve şablon, özgün yaratıcı katkı görünüyorsa. Karar KANALIN TAMAMINA verilir; en çok izlenen, en yeni ve en çok süre getiren videolara bakılır.
+- **Bizim en büyük riskimiz:** tek ekranlı 12 burç listeleri (kanalın en çok izlenenleri ve iskeletleri aynı). Kural: **günde en fazla 1 tek ekranlı liste, son 10 Short'ta en fazla 4**; diğer Short'ta gelişen küçük bir olay/sahne ve baştan sona anlatım olur (12–25 sn; §0'daki "yalnız 8–12 sn tek ekran" kuralını geçersiz kılar). Listede de yazı ekranda tek başına durmaz: anlatıcı özgün bir yorum söyler, sahnede bir şey olur.
+- Başkasının videosu, görseli, metni kullanılmaz. Fotoğraf/video yalnız lisansı uygun kaynaktan, üstünde kendi çizim + anlatımımızla.
+- **Yapay zekâ beyanı:** gerçekçi görünen yapay sahne, gerçek kişi ya da gerçek olay görüntüsü varsa Studio'da "AI use" işaretlenir; açıkça çizgi/animasyon olan içerikte zorunlu değil. Beyan etmek para kazanmayı etkilemez; sürekli saklamak kanalı riske atar. Arka planı gerçekçi fotoğraf/yapay görsel olan uzun videoda emin değilsen işaretle.
+- Sahte izlenme/abone, karşılıklı abone, sahte vaat, sağlık/hukuk/para uzmanlığı taslayan yapay karakter YOK. İnceleme sürerken toplu video silme ya da başlık değiştirme YOK.
+- Kullanıcıya para kazanma onayı GARANTİ EDİLMEZ; bu kurallar riski azaltır.
+
+### 5 SORULUK KONTROL LİSTESİ (25 Ara, kullanıcı isteği; geçmeyen video teslim edilmez)
+`python3 tools/video_check.py <id> out/<id>.mp4` (senaryo yazılınca mp4'süz, render'dan sonra mp4 ile). Sayılar bizim sınırımız, YouTube'un açıkladığı sayılar değil.
+1. **Hareketsiz an** 10 sn'yi geçmez.
+2. **Görüntü ritmi:** 15 sn'den uzun Short'ta en az 5 farklı ana görüntü, süreleri eşit değil. Uzun videoda sahneler 2–8 sn, sapma ortalamanın en az %25'i.
+3. **Başlık:** son 10 başlıkta aynı kelimeyle ("What…", "Zodiac…") başlayan en fazla 3.
+4. **Metin:** son 10 videoda geçen cümle kalıbı kullanılmaz. Emekli kalıplar: "here's what nobody told/tells you", "someone should have sent you this letter", "follow, so yours finds you", "#1 isn't who you think", açıklamada her gün aynı "Like it if it read you" / "Tell me in the comments". Ters köşe ve çağrı her seferinde yeni cümleyle kurulur (§2b/§3b'deki örnekler kopyalanmaz).
+5. **İskelet:** bölüm sırası + zamanları son 10 videodan en fazla 1'iyle aynı. Yorum çağrısı hep %75–80'de değil: başta, ortada, sonda ya da yalnız ekranda, dönüşümlü.
+   Uzun videolar: L05–L08 iskeleti (son kart %80, mühür %92) tekrar kullanılmaz. Aylık videoda her burç farklı yerden başlar (olay / soru / diyalog / tarih); Yeni Ay → Mars → dolunay → "Your sentence" sırası her burçta aynı olmaz.
+Ölçüm 25 Ara: 12 tek ekran Short'un hepsinde çağrı %74–81'de; 8 mektup ve 4 element tarotu aynı iskelet; L13 madde 1–2'den geçti, burç içi sırası benzer.
 
 ## 1. Kanal ve kimlik (kesin)
 - Kanal: **The Softly Rising** (eski kadın kanalı, ~22 abone, isim korunuyor) · slogan **Heal. Glow. Rise.**
@@ -143,11 +165,12 @@ Erişim: §3d'ye göre çoğunlukla "Ranked 12→1" tek sütun + "(#1 Isn't …)
 | ~~24 Ara~~ | ~~Zodiac Signs Ranked: Best at Hiding Their Feelings (#1 Isn't Capricorn)~~ (085, YENİ set "mirror": buğulu banyo aynası) | ~~(§3g) The First Letter of Your Name Shows How You Love~~ (086, layouts/letters daktilo) | ~~What Do You See First? Your Christmas Message~~ (087, YENİ `format_globe.html` kar küresi) | |
 | ~~25 Ara~~ | ~~What Each Zodiac Sign Secretly Wants This Christmas (Not a Gift)~~ (088, grid/notes) | ~~What Each Zodiac Sign Needs to Hear Before 2026 Ends~~ (089, YENİ `format_polaroid.html` ipte polaroidler) | ~~Your Most Important Date in January 2027~~ (090, YENİ `format_stamps.html` pul + posta damgası) | |
 | ~~26 Ara~~ | ~~**A** Zodiac Signs Ranked: Strongest Walls vs Softest Heart~~ (091, YENİ 3D `format_3d_walls.html`: taş bloklar vs pembe cam) | ~~**B** What 2027 Gives Back to You, by the Day You Were Born~~ (092, YENİ 3D `format_3d_drawers.html`: 9 çekmeceli dolap) | — | |
-| 27 Ara | **A** Zodiac Signs Ranked: Luckiest in Love in 2027 (#1 Isn't Libra) — tiers; para vaadi yok | **B (§3g)** Your First Letter + Their First Letter = Your Love Number (tek ekran: harf tablosu + 1–9 anlam, 10–12 sn, "comment your two letters") | — | |
-| 28 Ara | **A** Zodiac Signs Ranked: Who Changes the Most in 2027 (#1 Isn't Aries) — grid/tarot | **B (§3g)** What the First Letter of Your Name Hides When It's Hurt (9 grup, 086'dan FARKLI obje/düzen) | — | **L13 January 2027 (PC)** |
-| 29 Ara | **A** Zodiac Signs Ranked: Most Ready for a Fresh Start — list, yeni set | **B** What Each Zodiac Sign Hides Behind Their Smile (T5, 12 maske) | — | |
-| 30 Ara | **A** What Your Zodiac Sign Finally Does in 2027 — Find Yours 2 Times (kategori grupları, yeni obje) | **B** Your Personal Year in 2027 by Birth Month + Day (tek ekran, 12 ay × hazır sonuç ya da 1–9 anlam; "comment your number") | — | **2027 yıllık (PC)** |
-| 31 Ara | **A** What Each Zodiac Sign Should Leave Behind at Midnight (T4, yeni obje) | **B (§3g)** What Time Do You Keep Seeing? 11:11, 12:12, 2:22 (tek ekran 12 saat, "comment your time") | — | |
+| 27 Ara | **A (liste)** Luckiest in Love in 2027? One Zodiac Sign Won't See It Coming — tiers, kademeler alttan üste açılır; çağrı BAŞTA; para vaadi yok | **B (§3g, sahne)** Your First Letter + Their First Letter = Your Love Number — iki karakter kendi harflerini toplar, sonra tablo; çağrı ORTADA | — | |
+| 28 Ara | **A (sahne)** Hurt? The First Letter of Your Name Shows What You Hide (§3g, 9 grup üç üç açılır, 086'dan farklı obje) | **B (liste)** Zodiac Signs Ranked: Who Changes the Most in 2027 (#1 Isn't Aries) — #1'den başlar, çağrı yalnız ekranda | — | |
+| 29 Ara | **A (sahne)** 12 Smiles, 12 Secrets: Find Your Zodiac Sign's (T5, maskeler sırayla iner, karakterli) | **B (liste)** Is Your Zodiac Sign Ready for a Fresh Start? Top 3 Revealed Last — yeni set, çağrı SONDA | — | |
+| 30 Ara | **A (liste)** Find Your Sign Twice: What You Finally Do in 2027 (kategori grupları, yeni obje) | **B (§3g, sahne)** Your Personal Year in 2027: Add Two Numbers — hesap ekranda adım adım, 1–9 anlam; çağrı ORTADA | — | **2027 yıllık (PC)** |
+| 31 Ara | **A (sahne)** Before Midnight, Every Zodiac Sign Should Leave This Behind (T4, geri sayım boyunca 12 eşya bırakılır) | **B (§3g, liste)** Still Seeing 11:11? Every Repeating Time Has a Message (12 saat) — çağrı BAŞTA | — | |
+**27–31 Ara satırları 25 Ara'da §0b'ye göre düzeltildi: 10 başlığın hiçbiri aynı başlamıyor, günde 1 liste + 1 sahne, çağrının yeri değişiyor.** Bu günlerde §3e takvim ataması yerine bu tablo geçerli.
 Etkileşim Short'ları için §2 eksenleri geçerli (structure/opening farklı; her biri YENİ sahne kütüphanesi `engine/scenes_<slug>.js` ya da format motoru + yeni çizim). Sahte vaat yok ("kartta isim var" deme).
 **(24 Ara: aşağıdaki tek burçlu uzun video düzeni ARŞİV; Oğlak ve Aslan uzun videoları iptal, yeni senaryo yazılmaz.)** **Uzun videolar (abone odaklı):** her biri tek burç, tarihli, ~8–9 dk; kanca tarih sözü verir, cevap sonda; ortada ters köşe; "hangi tarih senin? yorum yaz"; sonda mühürleme ("subscribe + comment *sealed, <sign>*") ve sıradaki burç sözü;
 açıklamada bölüm (chapter) zaman damgaları + "Subscribe — next sign's January reading tomorrow". Uzun motorlar (`format_element`, `render_long`, `design_cinema`) repoda YOK (yalnız PC'de) → bulut 22 Ara'da kendi 16:9 motorunu yazar
@@ -424,7 +447,7 @@ yerine bu model geçerlidir; §4b'nin SES profilleri ve yumuşak geçişleri kul
    ayrı kare (~3–4 sn'de bir yeni resim, 15–25 sahne). Kareleri `--stills` ile segment başına bir tane çıkarıp tek tek incele.
 5. `videos/<NNN_slug>/script.json`: English, "you" hitabı, §3 v2 kuralları (ortalama ~60 sn; tarot/kart-seç daha kısa, `ending:"loop"`, etkileşim,
    ≤3 sn CTA + follow çağrısı), ses `af_nicole:0.7,af_heart:0.3` speed 1.1.
-6. `./make_video.sh …`; 6–8 kare çıkar ve BAK (çakışma, boş kare, okunmayan yazı, ilk kare = kanca mı, son kare = ilk kare mi). Hata varsa düzelt, yeniden render.
+6. **§0b kontrol listesi:** render'dan önce `python3 tools/video_check.py <id>`, sonra mp4 ile tekrar; DİKKAT çıkan madde düzeltilir. `./make_video.sh …`; 6–8 kare çıkar ve BAK (çakışma, boş kare, okunmayan yazı, ilk kare = kanca mı, son kare = ilk kare mi). Hata varsa düzelt, yeniden render.
 7. `videos/<id>/metadata.md`: başlık (≤70 karakter, sonda emoji), açıklama (içerik + CTA + 🔔 + "Heal. Glow. Rise." + 5 hashtag), etiketler, sabit yorum.
 8. `content/published.json`'a ekle (`id, pillar, format, structure, opening, style, version:"v2", date`, varsa `plan/series`);
    §8/§9'u güncelle (yapılanı işaretle, verilen "part 2" sözünü ekle); commit + push.
