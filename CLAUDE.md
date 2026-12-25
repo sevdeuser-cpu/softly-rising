@@ -312,11 +312,16 @@ S7 durdur-oku: storybook'ta split-flap kalkış panosu + STOP düğmesi (`scenes
 - Motorlar: `format_3d_table.html` (örnek: mum ışığında kadife masa + 12 yaldızlı kart, `videos/_demo_3d_table`) · `format_3d_walls.html` (091: taş blok sütunu vs pembe cam paneller, iki sıralama) · `format_3d_drawers.html` (092: lake + pirinç 9 çekmeceli dolap, numeroloji 1–9).
 - Kural: karakter YOK; her Short YENİ 3D obje/mekân (sıradaki fikirler: dönen pirinç usturlap, rafta 12 cam şişe, suda 12 fener, buz kristali pencere, müze vitrini, mum + mühür masası, kristal küre rafı). Başlık + pill HTML katmanında (okunurluk), satırlar kanvas dokusunda; ışık abartılırsa yazı yanar → karede kontrol et. Kullanıcı 3D örneğe henüz "evet" demedi (25 Ara); beğenmezse geri dönülür.
 
-## 4f. TASARIM + ANLATIM + KARAKTER ROTASYONU (25 Ara 2026, kullanıcı: 4 tarz örneğinden "3 (kâğıt diorama) olmasın, anlatım tarzını da değiştirelim, arada karakterler, farklı görseller olsun")
-- **Görsel tarz her gün döner:** neon tabela · buzlu cam · hologram/sedef · gerçek 3D obje (§4e). Kâğıt diorama YOK. Aynı tarz arka arkaya iki Short'ta olmaz. Örnek kareler `engine/style_tests/dec27/` (neon/glass/holo).
-- **Anlatım tarzı her Short'ta değişir** (§3h a–e + yeniler): sessiz okuma · fısıltılı itiraf · ortada ters köşe · doğrudan hitap · görev ("stop on yours") · iki karakterin kısa diyaloğu · POV. Aynı tarz arka arkaya gelmez.
-- **Arada karakter:** yaklaşık her 2–3 Short'tan birinde sahnede küçük bir karakter/figür olur, HER SEFERİNDE FARKLI (farklı kişi, yaş, siluet, el, kedi vb.; hep aynı kız değil); 12 burç yine tek ekranda okunur, karakter yazıyı kapatmaz. Aynı videoda ikinci genç kadın yok.
-- `published.json`'a `look` (neon/glass/holo/3d), `narration`, `character` alanları yazılır.
+## 4f. SHORTS GÖRSEL DİLİ = NEON ÇİZGİ-SANAT DÖNÜŞÜM (25 Ara 2026, kullanıcı: Manifestra kanalının 4 videosunu gönderdi → 3 örnek → "böyle devam edelim, etkileşim şartlarını koru")
+Bu bölüm §4e (3D) ve önceki neon/cam/hologram rotasyonunun ÖNÜNDEDİR. Örnek kareler: `engine/style_tests/dec27c/` (a lantern, b door, c hand; `_0` gece, `_1` şafak). Referans: kullanıcının Manifestra videoları (2027-starts-on-a-friday, four-zeros-at-midnight, press-both-feet-into-the-floor, put-one-hand-on-your-chest).
+- **Görünüm:** her şey parlayan NEON ÇİZGİ (SVG stroke + glow filtresi), içi boş/koyu; zeminde perspektif ızgara + neon tepe çizgisi; yıldızlar. Pembe #ff8be6 / turkuaz #7ff3ff / altın #ffd38a çizgiler mor gece üstünde.
+- **Ortada TEK sembol video boyunca DÖNÜŞÜR** (her Short'ta YENİ sembol: fenerler yükselir, kapı açılır, yıldızlar kalbe birleşir, saat halkaya döner, tohum filizlenir, mektup kuşa döner, köprü ışıklanır…). Aynı sembol tekrar edilmez.
+- **Işık geceden şafağa geçer** (koyu mor/mavi → sıcak gün doğumu), son karelerde altın tonlar; loop için son kare kancaya bağlanır.
+- **İzleyiciye küçük beden/eylem görevi:** "put one hand on your chest", "breathe out", "say it out loud", "find your key/lantern/star".
+- **Sonda büyük altın olumlama cümlesi** (Syne kalın, sarı #ffd166): "I can begin on any ordinary day." Altyazı karaoke Syne beyaz, vurgu sarı.
+- İnsan karakter yok; el, ayak izi gibi parçalar olabilir.
+- **ETKİLEŞİM ŞARTLARI DEĞİŞMEZ (§0/§3b/§3e):** 8–12 sn; ilk karede başlık kutusu (Cinzel neon, ikinci satır altın) ve 12 burç / 9 grup okunur; satır ≤5 kelime; tek yorum pill'i ("what are you letting go?", "comment your birth day"); loop; açıklama + sabit yorum kuralları; sahte vaat yok. Dönüşüm bu süreye sığacak şekilde hızlı (gece ~0–6 sn, şafak ~6–11 sn).
+- Yeni motor bu dille yazılır (ör. `engine/format_neonline.html`; SVG self-closing etiketlerinde `/>` öncesi boşluk bırak, yoksa HTML ayrıştırıcı SVG'yi bozar). `published.json`'a `look:"neonline"` + `symbol` yazılır.
 
 ## 4b. Storybook stil sistemi (`look.style`, 1 Ara 2026 — her stil kendi renk + parçacık + yumuşak geçiş + ses dünyası)
 `script.json`: `"look": {"style": "<ad>"}` (ses de buna göre: `sound/design.py` PROFILES + `sound/instruments.py`).
