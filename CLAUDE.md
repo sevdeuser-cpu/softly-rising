@@ -591,5 +591,6 @@ yerine bu model geçerlidir; §4b'nin SES profilleri ve yumuşak geçişleri kul
 - Google Cloud API anahtarı (TTS / YouTube Data API / Gemini) — gelmedi.
 - Kullanıcıdan YouTube Studio verisi: Shorts "Görüntülendi / Kaydırıldı" yüzdesi (v2'nin etkisini ölçmek için).
 - Verilen sözler: aura part 2 (030) · haftalık aşk açılımı (051 → #2 = 064 16 Ara; #3 = 084 23 Ara; #4 §0 nedeniyle ertelendi, 30 sn'lik kart seç Short'u yapılmıyor).
+- **L13 January 2027 (12 burç) YAYINDA (25 Ara, kullanıcı).** Bundan sonra her Short'un sabit yorumu + "İlgili video" = L13 (yeni uzun video çıkana kadar). Eski Short'lar (074, 079, 090, 091, 092) de L13'e bağlanır.
 - §0 hedef: kullanıcı her Short'a ilgili video olarak en yeni uzun videoyu bağlamalı; haftalık Studio izlenme saati rakamı. (master numbers 040'ta yapıldı)
 - Banner alt sloganı, banner ≥2048×1152.
