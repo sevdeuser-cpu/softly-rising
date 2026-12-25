@@ -1,0 +1,63 @@
+{
+ "title": "What 2027 Gives Back to You, by the Day You Were Born",
+ "format": "3d_drawers",
+ "technique": "real 3D: lacquered apothecary cabinet, 9 drawers",
+ "palette": "dusk",
+ "ending": "loop",
+ "style": "dawn",
+ "voice": "af_nicole:0.7,af_heart:0.3",
+ "speed": 1.1,
+ "kicker": "BY THE DAY YOU WERE BORN",
+ "hook": "WHAT 2027<em>gives back to you</em>",
+ "foot": "comment your birth day ↓",
+ "label": "BORN ON",
+ "drawers": [
+  [
+   "1 · 10 · 19 · 28",
+   "A brave new beginning"
+  ],
+  [
+   "2 · 11 · 20 · 29",
+   "Someone who truly stays"
+  ],
+  [
+   "3 · 12 · 21 · 30",
+   "Your voice, louder"
+  ],
+  [
+   "4 · 13 · 22 · 31",
+   "A place that feels safe"
+  ],
+  [
+   "5 · 14 · 23",
+   "Freedom without the guilt"
+  ],
+  [
+   "6 · 15 · 24",
+   "Love that feels easy"
+  ],
+  [
+   "7 · 16 · 25",
+   "The answer you waited for"
+  ],
+  [
+   "8 · 17 · 26",
+   "Strength people finally see"
+  ],
+  [
+   "9 · 18 · 27",
+   "Peace with your past"
+  ]
+ ],
+ "segments": [
+  {
+   "id": "hook",
+   "text": "Find the day you were born. This is what twenty twenty-seven gives back to you."
+  },
+  {
+   "id": "cta",
+   "pre": 3.0,
+   "text": "Comment your birth day. And follow."
+  }
+ ]
+}

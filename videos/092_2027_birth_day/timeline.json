@@ -1,0 +1,112 @@
+{
+ "duration": 11.486,
+ "segments": [
+  {
+   "id": "hook",
+   "text": "Find the day you were born. This is what twenty twenty-seven gives back to you.",
+   "start": 0.12,
+   "end": 5.341,
+   "words": [
+    {
+     "w": "Find",
+     "t": 0.12
+    },
+    {
+     "w": "the",
+     "t": 0.44
+    },
+    {
+     "w": "day",
+     "t": 0.706
+    },
+    {
+     "w": "you",
+     "t": 0.972
+    },
+    {
+     "w": "were",
+     "t": 1.239
+    },
+    {
+     "w": "born.",
+     "t": 1.558
+    },
+    {
+     "w": "This",
+     "t": 2.038
+    },
+    {
+     "w": "is",
+     "t": 2.358
+    },
+    {
+     "w": "what",
+     "t": 2.571
+    },
+    {
+     "w": "twenty",
+     "t": 2.89
+    },
+    {
+     "w": "twenty-seven",
+     "t": 3.316
+    },
+    {
+     "w": "gives",
+     "t": 4.009
+    },
+    {
+     "w": "back",
+     "t": 4.382
+    },
+    {
+     "w": "to",
+     "t": 4.702
+    },
+    {
+     "w": "you.",
+     "t": 4.915
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "pre": 3.0,
+   "text": "Comment your birth day. And follow.",
+   "start": 8.561,
+   "end": 10.916,
+   "words": [
+    {
+     "w": "Comment",
+     "t": 8.561
+    },
+    {
+     "w": "your",
+     "t": 9.022
+    },
+    {
+     "w": "birth",
+     "t": 9.329
+    },
+    {
+     "w": "day.",
+     "t": 9.687
+    },
+    {
+     "w": "And",
+     "t": 10.097
+    },
+    {
+     "w": "follow.",
+     "t": 10.353
+    }
+   ]
+  }
+ ],
+ "hook": "WHAT 2027<em>gives back to you</em>",
+ "style": "dawn",
+ "format": "3d_drawers",
+ "kicker": "BY THE DAY YOU WERE BORN",
+ "ending": "loop",
+ "palette": "dusk"
+}

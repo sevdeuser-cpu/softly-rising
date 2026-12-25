@@ -1,0 +1,61 @@
+<!doctype html><html><head><meta charset="utf-8">
+<!-- "3d_drawers" (092, 25 Dec 2026): real-3D apothecary cabinet with 9 drawers (numerology 1–9). Each lacquered drawer front shows the
+     birth days that belong to it ("1 · 10 · 19 · 28") and what the year gives back; drawers slide out one by one with warm light spilling out,
+     then all glow in the CTA. script.json: kicker, hook(<em>), foot, label (small line above the days, e.g. "BORN ON"), drawers [[days, gift]] ×9. -->
+<style>
+@font-face{font-family:Cinzel;font-weight:600;src:url("../node_modules/@fontsource/cinzel/files/cinzel-latin-600-normal.woff2")}
+@font-face{font-family:Cormorant;font-style:italic;font-weight:500;src:url("../node_modules/@fontsource/cormorant-garamond/files/cormorant-garamond-latin-500-italic.woff2")}
+@font-face{font-family:Jost;font-weight:500;src:url("../node_modules/@fontsource/jost/files/jost-latin-500-normal.woff2")}
+@font-face{font-family:Bebas;src:url("../node_modules/@fontsource/bebas-neue/files/bebas-neue-latin-400-normal.woff2")}
+*{margin:0;padding:0}html,body{width:1080px;height:1920px;overflow:hidden;background:#0d0418}
+</style>
+<script type="importmap">{"imports":{"three":"./vendor/three/build/three.module.js","three/addons/":"./vendor/three/examples/jsm/"}}</script>
+</head><body>
+<script type="module">
+import {THREE,load,stage,tex,motes,overlay,rnd,eo,cl,fitText} from './lib3d.js';
+let S,TL,st,D=[],dust,ui;const DW=2.12,DH=2.78,GX=2.27,GY=2.93,CY=-1.15;
+function wrap(g,txt,maxW){const w=txt.split(' '),L=[];let l='';w.forEach(x=>{const n=(l+' '+x).trim();if(g.measureText(n).width>maxW&&l){L.push(l);l=x}else l=n});L.push(l);return L;}
+window.init=async()=>{({S,TL}=await load());ui=overlay(S);
+  st=stage({fog:[20,44],bloom:[.5,.6,.8],exposure:1.0});const {scene}=st;
+  scene.add(new THREE.AmbientLight('#8a6ab8',1.0));
+  const key=new THREE.SpotLight('#ffe2c0',140,60,.5,.6,1.5);key.position.set(-5,9,16);key.target.position.set(0,CY,0);key.castShadow=true;key.shadow.mapSize.set(2048,2048);scene.add(key,key.target);
+  // wall with a faint damask pattern + floor
+  const wall=tex(512,512,(g,w,h)=>{g.fillStyle='#2d1150';g.fillRect(0,0,w,h);g.strokeStyle='rgba(246,212,154,.07)';g.lineWidth=3;
+    for(let y=0;y<h;y+=128)for(let x=0;x<w;x+=128){g.beginPath();g.ellipse(x+64,y+64,30,48,0,0,7);g.stroke();g.beginPath();g.moveTo(x+64,y+10);g.lineTo(x+64,y+118);g.stroke()}});
+  wall.wrapS=wall.wrapT=THREE.RepeatWrapping;wall.repeat.set(6,6);
+  const wm=new THREE.Mesh(new THREE.PlaneGeometry(60,40),new THREE.MeshStandardMaterial({map:wall,roughness:1}));wm.position.set(0,6,-2.4);wm.receiveShadow=true;scene.add(wm);
+  const fl=new THREE.Mesh(new THREE.PlaneGeometry(60,30),new THREE.MeshStandardMaterial({color:'#1a0a2e',roughness:.8}));fl.rotation.x=-Math.PI/2;fl.position.y=CY-4.9;fl.receiveShadow=true;scene.add(fl);
+  // cabinet body
+  const wood=new THREE.MeshStandardMaterial({color:'#3b1462',roughness:.45,metalness:.1}),brass=new THREE.MeshStandardMaterial({color:'#d4a24c',metalness:1,roughness:.28});
+  const body=new THREE.Mesh(new THREE.BoxGeometry(3*GX+.5,3*GY+.5,2.2),wood);body.position.set(0,CY,-1.05);body.castShadow=body.receiveShadow=true;scene.add(body);
+  const top=new THREE.Mesh(new THREE.BoxGeometry(3*GX+.9,.28,2.6),wood);top.position.set(0,CY+1.5*GY+.38,-.9);top.castShadow=true;scene.add(top);
+  const trim=new THREE.Mesh(new THREE.BoxGeometry(3*GX+.94,.07,2.64),brass);trim.position.set(0,CY+1.5*GY+.24,-.9);scene.add(trim);
+  // feet
+  for(const x of [-1,1]){const f=new THREE.Mesh(new THREE.CylinderGeometry(.18,.12,.45,16),brass);f.position.set(x*(1.5*GX),CY-1.5*GY-.45,0);scene.add(f)}
+  S.drawers.forEach((d,i)=>{const n=i+1;
+    const front=tex(600,800,(g,w,h)=>{const gr=g.createLinearGradient(0,0,0,h);gr.addColorStop(0,'#4a1d7a');gr.addColorStop(1,'#2d1150');g.fillStyle=gr;g.fillRect(0,0,w,h);
+      g.strokeStyle='#d4a24c';g.lineWidth=10;g.strokeRect(24,24,w-48,h-48);g.lineWidth=2;g.strokeRect(44,44,w-88,h-88);
+      // brass label plate
+      g.fillStyle='#e9c98a';g.beginPath();g.roundRect(70,70,w-140,300,18);g.fill();g.strokeStyle='#8a6424';g.lineWidth=4;g.stroke();
+      g.textAlign='center';g.fillStyle='#5a3a14';g.font='500 34px Jost';g.fillText((S.label||'BORN ON').split('').join(String.fromCharCode(8202)),w/2,130);
+      g.fillStyle='#2d1150';const dd=d[0].split(' · ').join('   ');fitText(g,dd,'#px Bebas',150,w-230);g.fillText(dd,w/2,305);
+      // gift line
+      g.fillStyle='#fff3dc';g.font='italic 500 76px Cormorant';const L=wrap(g,d[1],w-100);L.forEach((x,k)=>g.fillText(x,w/2,490+k*80-(L.length-1)*26));
+      });
+    const fm=new THREE.MeshStandardMaterial({map:front,emissiveMap:front,emissive:'#ffffff',emissiveIntensity:.12,roughness:.4});
+    const grp=new THREE.Group();const box=new THREE.Mesh(new THREE.BoxGeometry(DW,DH,1.8),[wood,wood,wood,wood,fm,wood]);box.castShadow=box.receiveShadow=true;grp.add(box);
+    const knob=new THREE.Mesh(new THREE.TorusGeometry(.16,.045,12,32),brass);knob.position.set(0,-DH/2+.52,.95);grp.add(knob);
+    const c=i%3,r=Math.floor(i/3);grp.position.set((c-1)*GX,CY+(1-r)*GY,0);scene.add(grp);
+    const glow=new THREE.PointLight('#ffc27a',0,6,1.6);glow.position.set((c-1)*GX,CY+(1-r)*GY+DH/2-.1,1.1);scene.add(glow);
+    // inner light sheet seen when the drawer slides out
+    const sheet=new THREE.Mesh(new THREE.PlaneGeometry(DW-.1,.5),new THREE.MeshBasicMaterial({color:'#ffd9a0',transparent:true,opacity:0}));sheet.rotation.x=-Math.PI/2;sheet.position.set((c-1)*GX,CY+(1-r)*GY+DH/2+.02,.3);scene.add(sheet);
+    D.push({grp,fm,glow,sheet,z0:0})});
+  dust=motes(scene,{n:420,box:[14,14,8],y0:-7,color:'#ffd9a8',size:.045,speed:.2,opacity:.6});
+};
+window.setFrame=t=>{const T=TL.ending==='loop'&&t>TL.duration-.45?.05:t,{cam}=st,segs=TL.segments,cta=segs.find(s=>s.id==='cta');
+  cam.position.set(Math.sin(T*.22)*.8,.2,19.2-.1*T);cam.lookAt(0,CY+.15,0);
+  const a0=.8,a1=cta?cta.start:TL.duration,pos=(T-a0)/(a1-a0)*9;
+  D.forEach((d,i)=>{let o=T>a0&&T<a1?Math.max(0,1-Math.abs(pos-i-.5)/1.0):0;if(cta&&T>=cta.start)o=.55+.45*Math.sin(t*2.2-i*.6);o=eo(o);
+    d.grp.position.z=.55*o;d.fm.emissiveIntensity=.12+.3*o;d.glow.intensity=18*o;d.sheet.material.opacity=.85*o;d.sheet.scale.y=.2+o});
+  dust.tick(t);st.render();ui.ft.style.transform=`translateX(-50%) scale(${1+.03*Math.sin(t*5)})`;};
+</script></body></html>

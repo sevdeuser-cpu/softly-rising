@@ -1,0 +1,131 @@
+{
+ "title": "Zodiac Signs Ranked: Strongest Walls vs Softest Heart",
+ "format": "3d_walls",
+ "technique": "real 3D: carved stone blocks vs rose glass panes",
+ "palette": "royal",
+ "ending": "loop",
+ "style": "frost",
+ "voice": "af_nicole:0.7,af_heart:0.3",
+ "speed": 1.1,
+ "kicker": "ZODIAC SIGNS RANKED",
+ "hook": "STRONGEST WALLS<em>vs softest heart</em>",
+ "foot": "look at #1 on both ↓",
+ "gold": "Capricorn",
+ "left": {
+  "title": "STRONGEST WALLS",
+  "rows": [
+   [
+    "♑",
+    "Capricorn"
+   ],
+   [
+    "♏",
+    "Scorpio"
+   ],
+   [
+    "♒",
+    "Aquarius"
+   ],
+   [
+    "♍",
+    "Virgo"
+   ],
+   [
+    "♌",
+    "Leo"
+   ],
+   [
+    "♈",
+    "Aries"
+   ],
+   [
+    "♐",
+    "Sagittarius"
+   ],
+   [
+    "♉",
+    "Taurus"
+   ],
+   [
+    "♊",
+    "Gemini"
+   ],
+   [
+    "♎",
+    "Libra"
+   ],
+   [
+    "♋",
+    "Cancer"
+   ],
+   [
+    "♓",
+    "Pisces"
+   ]
+  ]
+ },
+ "right": {
+  "title": "SOFTEST HEART ♡",
+  "rows": [
+   [
+    "♑",
+    "Capricorn"
+   ],
+   [
+    "♋",
+    "Cancer"
+   ],
+   [
+    "♓",
+    "Pisces"
+   ],
+   [
+    "♏",
+    "Scorpio"
+   ],
+   [
+    "♉",
+    "Taurus"
+   ],
+   [
+    "♎",
+    "Libra"
+   ],
+   [
+    "♍",
+    "Virgo"
+   ],
+   [
+    "♌",
+    "Leo"
+   ],
+   [
+    "♒",
+    "Aquarius"
+   ],
+   [
+    "♊",
+    "Gemini"
+   ],
+   [
+    "♈",
+    "Aries"
+   ],
+   [
+    "♐",
+    "Sagittarius"
+   ]
+  ]
+ },
+ "segments": [
+  {
+   "id": "hook",
+   "text": "Strongest walls. Softest heart. Now look who's number one on both."
+  },
+  {
+   "id": "cta",
+   "pre": 3.0,
+   "text": "Makes sense, right? Tell me yours."
+  }
+ ]
+}

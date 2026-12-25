@@ -1,0 +1,202 @@
+{
+ "duration": 11.274,
+ "segments": [
+  {
+   "id": "hook",
+   "text": "Strongest walls. Softest heart. Now look who's number one on both.",
+   "start": 0.12,
+   "end": 5.293,
+   "words": [
+    {
+     "w": "Strongest",
+     "t": 0.12
+    },
+    {
+     "w": "walls.",
+     "t": 0.797
+    },
+    {
+     "w": "Softest",
+     "t": 1.413
+    },
+    {
+     "w": "heart.",
+     "t": 1.967
+    },
+    {
+     "w": "Now",
+     "t": 2.583
+    },
+    {
+     "w": "look",
+     "t": 2.891
+    },
+    {
+     "w": "who's",
+     "t": 3.261
+    },
+    {
+     "w": "number",
+     "t": 3.692
+    },
+    {
+     "w": "one",
+     "t": 4.184
+    },
+    {
+     "w": "on",
+     "t": 4.492
+    },
+    {
+     "w": "both.",
+     "t": 4.739
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "pre": 3.0,
+   "text": "Makes sense, right? Tell me yours.",
+   "start": 8.513,
+   "end": 10.704,
+   "words": [
+    {
+     "w": "Makes",
+     "t": 8.513
+    },
+    {
+     "w": "sense,",
+     "t": 8.839
+    },
+    {
+     "w": "right?",
+     "t": 9.305
+    },
+    {
+     "w": "Tell",
+     "t": 9.771
+    },
+    {
+     "w": "me",
+     "t": 10.051
+    },
+    {
+     "w": "yours.",
+     "t": 10.238
+    }
+   ]
+  }
+ ],
+ "hook": "STRONGEST WALLS<em>vs softest heart</em>",
+ "style": "frost",
+ "format": "3d_walls",
+ "kicker": "ZODIAC SIGNS RANKED",
+ "ending": "loop",
+ "palette": "royal",
+ "left": {
+  "title": "STRONGEST WALLS",
+  "rows": [
+   [
+    "\u2651",
+    "Capricorn"
+   ],
+   [
+    "\u264f",
+    "Scorpio"
+   ],
+   [
+    "\u2652",
+    "Aquarius"
+   ],
+   [
+    "\u264d",
+    "Virgo"
+   ],
+   [
+    "\u264c",
+    "Leo"
+   ],
+   [
+    "\u2648",
+    "Aries"
+   ],
+   [
+    "\u2650",
+    "Sagittarius"
+   ],
+   [
+    "\u2649",
+    "Taurus"
+   ],
+   [
+    "\u264a",
+    "Gemini"
+   ],
+   [
+    "\u264e",
+    "Libra"
+   ],
+   [
+    "\u264b",
+    "Cancer"
+   ],
+   [
+    "\u2653",
+    "Pisces"
+   ]
+  ]
+ },
+ "right": {
+  "title": "SOFTEST HEART \u2661",
+  "rows": [
+   [
+    "\u2651",
+    "Capricorn"
+   ],
+   [
+    "\u264b",
+    "Cancer"
+   ],
+   [
+    "\u2653",
+    "Pisces"
+   ],
+   [
+    "\u264f",
+    "Scorpio"
+   ],
+   [
+    "\u2649",
+    "Taurus"
+   ],
+   [
+    "\u264e",
+    "Libra"
+   ],
+   [
+    "\u264d",
+    "Virgo"
+   ],
+   [
+    "\u264c",
+    "Leo"
+   ],
+   [
+    "\u2652",
+    "Aquarius"
+   ],
+   [
+    "\u264a",
+    "Gemini"
+   ],
+   [
+    "\u2648",
+    "Aries"
+   ],
+   [
+    "\u2650",
+    "Sagittarius"
+   ]
+  ]
+ }
+}

@@ -1402,5 +1402,34 @@
   "version": "v2",
   "date": "2026-12-25",
   "title": "Your Most Important Date in January 2027 — Each Zodiac Sign 📮"
+ },
+ {
+  "id": "091_walls_vs_heart",
+  "title": "Zodiac Signs Ranked: Strongest Walls vs Softest Heart (Look at #1) 🧱💗",
+  "pillar": 1,
+  "format": "3d_walls",
+  "layout": "versus/3d",
+  "template": "T9",
+  "structure": "S2",
+  "opening": "bold claim",
+  "technique": "real 3D: stone blocks vs glass panes",
+  "style": "frost",
+  "palette": "royal",
+  "version": "v2",
+  "date": "2026-12-26"
+ },
+ {
+  "id": "092_2027_birth_day",
+  "title": "What 2027 Gives Back to You, by the Day You Were Born 🗝️",
+  "pillar": 2,
+  "format": "3d_drawers",
+  "template": "N (birth day)",
+  "structure": "S7",
+  "opening": "direct address",
+  "technique": "real 3D: apothecary cabinet drawers",
+  "style": "dawn",
+  "palette": "dusk",
+  "version": "v2",
+  "date": "2026-12-26"
  }
 ]
