@@ -289,6 +289,12 @@ S7 durdur-oku: storybook'ta split-flap kalkış panosu + STOP düğmesi (`scenes
 - Motorlar: `format_3d_table.html` (örnek: mum ışığında kadife masa + 12 yaldızlı kart, `videos/_demo_3d_table`) · `format_3d_walls.html` (091: taş blok sütunu vs pembe cam paneller, iki sıralama) · `format_3d_drawers.html` (092: lake + pirinç 9 çekmeceli dolap, numeroloji 1–9).
 - Kural: karakter YOK; her Short YENİ 3D obje/mekân (sıradaki fikirler: dönen pirinç usturlap, rafta 12 cam şişe, suda 12 fener, buz kristali pencere, müze vitrini, mum + mühür masası, kristal küre rafı). Başlık + pill HTML katmanında (okunurluk), satırlar kanvas dokusunda; ışık abartılırsa yazı yanar → karede kontrol et. Kullanıcı 3D örneğe henüz "evet" demedi (25 Ara); beğenmezse geri dönülür.
 
+## 4f. TASARIM + ANLATIM + KARAKTER ROTASYONU (25 Ara 2026, kullanıcı: 4 tarz örneğinden "3 (kâğıt diorama) olmasın, anlatım tarzını da değiştirelim, arada karakterler, farklı görseller olsun")
+- **Görsel tarz her gün döner:** neon tabela · buzlu cam · hologram/sedef · gerçek 3D obje (§4e). Kâğıt diorama YOK. Aynı tarz arka arkaya iki Short'ta olmaz. Örnek kareler `engine/style_tests/dec27/` (neon/glass/holo).
+- **Anlatım tarzı her Short'ta değişir** (§3h a–e + yeniler): sessiz okuma · fısıltılı itiraf · ortada ters köşe · doğrudan hitap · görev ("stop on yours") · iki karakterin kısa diyaloğu · POV. Aynı tarz arka arkaya gelmez.
+- **Arada karakter:** yaklaşık her 2–3 Short'tan birinde sahnede küçük bir karakter/figür olur, HER SEFERİNDE FARKLI (farklı kişi, yaş, siluet, el, kedi vb.; hep aynı kız değil); 12 burç yine tek ekranda okunur, karakter yazıyı kapatmaz. Aynı videoda ikinci genç kadın yok.
+- `published.json`'a `look` (neon/glass/holo/3d), `narration`, `character` alanları yazılır.
+
 ## 4b. Storybook stil sistemi (`look.style`, 1 Ara 2026 — her stil kendi renk + parçacık + yumuşak geçiş + ses dünyası)
 `script.json`: `"look": {"style": "<ad>"}` (ses de buna göre: `sound/design.py` PROFILES + `sound/instruments.py`).
 | style | renk / mekân / parçacık | altyazı | geçiş (hepsi yumuşak) | müzik + SFX |
