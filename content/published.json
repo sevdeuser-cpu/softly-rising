@@ -1286,6 +1286,7 @@
  },
  {
   "id": "083_letter_gemini",
+  "upload": "skip (single sign; user 26 Dec: delete)",
   "pillar": 1,
   "format": "letter",
   "structure": "S9 letter",
@@ -1348,6 +1349,7 @@
  },
  {
   "id": "087_snow_globe_message",
+  "upload": "skip (Christmas passed; user 26 Dec: delete)",
   "title": "What Do You See First? Your Christmas Message 🔮❄️",
   "pillar": 2,
   "format": "globe",
