@@ -5,14 +5,14 @@ from tts_local import tts
 from scipy.signal import resample_poly
 SR = 48000
 d = sys.argv[1]
-S = json.load(open(f"{d}/script.json"))
+S = json.load(open(f"{d}/script.json", encoding="utf-8"))
 LEAD, GAP, TAIL = 0.12, 0.22, 5.2          # tight pacing; TAIL 5.2 s leaves room for the end card + subscribe button
 GAP = S.get("gap", GAP)   # stories breathe: longer pause between sentences
 TAIL = S.get("tail", TAIL)   # short demos can end sooner
-pieces, t, tl = [np.zeros(int(LEAD * SR))], LEAD, []
+pieces, t, tl = [np.zeros(int(LEAD * SR), np.float32)], LEAD, []
 for seg in S["segments"]:
     if seg.get("pre"):   # onescreen reach videos: silent reading time before this segment
-        pieces.append(np.zeros(int(seg["pre"] * SR))); t += seg["pre"]
+        pieces.append(np.zeros(int(seg["pre"] * SR), np.float32)); t += seg["pre"]
     a, sr = tts(seg["text"], S["voice"], S["speed"])
     a = resample_poly(a, SR, sr).astype(np.float32)
     # trim leading/trailing near-silence
@@ -24,9 +24,9 @@ for seg in S["segments"]:
     starts = t + np.concatenate([[0], np.cumsum(w)[:-1]]) / w.sum() * dur
     tl.append({**seg, "start": round(t, 3), "end": round(t + dur, 3),
                "words": [{"w": x, "t": round(float(s), 3)} for x, s in zip(words, starts)]})
-    pieces += [a, np.zeros(int(GAP * SR))]; t += dur + GAP
+    pieces += [a, np.zeros(int(GAP * SR), np.float32)]; t += dur + GAP
 if S.get("ending") == "loop": TAIL = 0.35   # v2: no end card, the video loops straight back to the hook
-pieces.append(np.zeros(int(TAIL * SR)))
+pieces.append(np.zeros(int(TAIL * SR), np.float32))
 voice = np.concatenate(pieces)
 sf.write(f"{d}/voice.wav", voice, SR)
 json.dump({"duration": round(len(voice) / SR, 3), "segments": tl, **{k: S[k] for k in ("hook", "keys", "look", "style", "format", "layout", "hookline", "ctatitle", "clock", "datestr", "kicker", "ending", "kickers", "emoji", "emoji2", "group", "palette", "left", "right", "word") if k in S}}, open(f"{d}/timeline.json", "w"), indent=1)

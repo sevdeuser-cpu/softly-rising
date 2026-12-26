@@ -1,0 +1,7201 @@
+{
+ "duration": 748.546,
+ "segments": [
+  {
+   "id": "hook",
+   "text": "Someone at this table is lying.",
+   "pre": 0.3,
+   "start": 0.42,
+   "end": 2.553,
+   "words": [
+    {
+     "w": "Someone",
+     "t": 0.42
+    },
+    {
+     "w": "at",
+     "t": 0.9
+    },
+    {
+     "w": "this",
+     "t": 1.113
+    },
+    {
+     "w": "table",
+     "t": 1.433
+    },
+    {
+     "w": "is",
+     "t": 1.806
+    },
+    {
+     "w": "lying.",
+     "t": 2.019
+    }
+   ]
+  },
+  {
+   "id": "twelve",
+   "text": "Twelve zodiac signs, one dinner, and one missing letter.",
+   "start": 2.853,
+   "end": 7.202,
+   "words": [
+    {
+     "w": "Twelve",
+     "t": 2.853
+    },
+    {
+     "w": "zodiac",
+     "t": 3.336
+    },
+    {
+     "w": "signs,",
+     "t": 3.819
+    },
+    {
+     "w": "one",
+     "t": 4.423
+    },
+    {
+     "w": "dinner,",
+     "t": 4.725
+    },
+    {
+     "w": "and",
+     "t": 5.39
+    },
+    {
+     "w": "one",
+     "t": 5.692
+    },
+    {
+     "w": "missing",
+     "t": 5.994
+    },
+    {
+     "w": "letter.",
+     "t": 6.538
+    }
+   ]
+  },
+  {
+   "id": "promise",
+   "text": "By the end, you'll know who took it. And I'll rank the five signs who catch a lie before you finish the sentence.",
+   "start": 7.502,
+   "end": 15.311,
+   "words": [
+    {
+     "w": "By",
+     "t": 7.502
+    },
+    {
+     "w": "the",
+     "t": 7.721
+    },
+    {
+     "w": "end,",
+     "t": 7.994
+    },
+    {
+     "w": "you'll",
+     "t": 8.431
+    },
+    {
+     "w": "know",
+     "t": 8.867
+    },
+    {
+     "w": "who",
+     "t": 9.195
+    },
+    {
+     "w": "took",
+     "t": 9.468
+    },
+    {
+     "w": "it.",
+     "t": 9.796
+    },
+    {
+     "w": "And",
+     "t": 10.178
+    },
+    {
+     "w": "I'll",
+     "t": 10.451
+    },
+    {
+     "w": "rank",
+     "t": 10.779
+    },
+    {
+     "w": "the",
+     "t": 11.106
+    },
+    {
+     "w": "five",
+     "t": 11.379
+    },
+    {
+     "w": "signs",
+     "t": 11.707
+    },
+    {
+     "w": "who",
+     "t": 12.089
+    },
+    {
+     "w": "catch",
+     "t": 12.362
+    },
+    {
+     "w": "a",
+     "t": 12.744
+    },
+    {
+     "w": "lie",
+     "t": 12.908
+    },
+    {
+     "w": "before",
+     "t": 13.181
+    },
+    {
+     "w": "you",
+     "t": 13.618
+    },
+    {
+     "w": "finish",
+     "t": 13.891
+    },
+    {
+     "w": "the",
+     "t": 14.328
+    },
+    {
+     "w": "sentence.",
+     "t": 14.601
+    }
+   ]
+  },
+  {
+   "id": "cancer",
+   "text": "It started with Cancer, who put a sealed letter on the table and said, please, not tonight.",
+   "pre": 0.25,
+   "start": 15.861,
+   "end": 22.751,
+   "words": [
+    {
+     "w": "It",
+     "t": 15.861
+    },
+    {
+     "w": "started",
+     "t": 16.096
+    },
+    {
+     "w": "with",
+     "t": 16.626
+    },
+    {
+     "w": "Cancer,",
+     "t": 16.98
+    },
+    {
+     "w": "who",
+     "t": 17.627
+    },
+    {
+     "w": "put",
+     "t": 17.922
+    },
+    {
+     "w": "a",
+     "t": 18.216
+    },
+    {
+     "w": "sealed",
+     "t": 18.393
+    },
+    {
+     "w": "letter",
+     "t": 18.864
+    },
+    {
+     "w": "on",
+     "t": 19.335
+    },
+    {
+     "w": "the",
+     "t": 19.571
+    },
+    {
+     "w": "table",
+     "t": 19.865
+    },
+    {
+     "w": "and",
+     "t": 20.277
+    },
+    {
+     "w": "said,",
+     "t": 20.572
+    },
+    {
+     "w": "please,",
+     "t": 21.102
+    },
+    {
+     "w": "not",
+     "t": 21.75
+    },
+    {
+     "w": "tonight.",
+     "t": 22.044
+    }
+   ]
+  },
+  {
+   "id": "dark",
+   "text": "Then the lights went out.",
+   "pre": 0.1,
+   "start": 23.151,
+   "end": 24.491,
+   "words": [
+    {
+     "w": "Then",
+     "t": 23.151
+    },
+    {
+     "w": "the",
+     "t": 23.394
+    },
+    {
+     "w": "lights",
+     "t": 23.597
+    },
+    {
+     "w": "went",
+     "t": 23.922
+    },
+    {
+     "w": "out.",
+     "t": 24.166
+    }
+   ]
+  },
+  {
+   "id": "gone",
+   "text": "And when they came back, the letter was gone.",
+   "pre": 1.5,
+   "start": 26.291,
+   "end": 28.971,
+   "words": [
+    {
+     "w": "And",
+     "t": 26.291
+    },
+    {
+     "w": "when",
+     "t": 26.518
+    },
+    {
+     "w": "they",
+     "t": 26.791
+    },
+    {
+     "w": "came",
+     "t": 27.063
+    },
+    {
+     "w": "back,",
+     "t": 27.336
+    },
+    {
+     "w": "the",
+     "t": 27.745
+    },
+    {
+     "w": "letter",
+     "t": 27.972
+    },
+    {
+     "w": "was",
+     "t": 28.335
+    },
+    {
+     "w": "gone.",
+     "t": 28.562
+    }
+   ]
+  },
+  {
+   "id": "aries",
+   "text": "Aries was already pointing at Scorpio.",
+   "pre": 0.3,
+   "start": 29.571,
+   "end": 32.115,
+   "words": [
+    {
+     "w": "Aries",
+     "t": 29.571
+    },
+    {
+     "w": "was",
+     "t": 29.95
+    },
+    {
+     "w": "already",
+     "t": 30.221
+    },
+    {
+     "w": "pointing",
+     "t": 30.708
+    },
+    {
+     "w": "at",
+     "t": 31.249
+    },
+    {
+     "w": "Scorpio.",
+     "t": 31.465
+    }
+   ]
+  },
+  {
+   "id": "leo",
+   "text": "Leo was offended before anyone said Leo.",
+   "start": 32.415,
+   "end": 35.621,
+   "words": [
+    {
+     "w": "Leo",
+     "t": 32.415
+    },
+    {
+     "w": "was",
+     "t": 32.735
+    },
+    {
+     "w": "offended",
+     "t": 33.056
+    },
+    {
+     "w": "before",
+     "t": 33.697
+    },
+    {
+     "w": "anyone",
+     "t": 34.21
+    },
+    {
+     "w": "said",
+     "t": 34.723
+    },
+    {
+     "w": "Leo.",
+     "t": 35.108
+    }
+   ]
+  },
+  {
+   "id": "virgo",
+   "text": "Virgo started a list.",
+   "start": 35.921,
+   "end": 37.43,
+   "words": [
+    {
+     "w": "Virgo",
+     "t": 35.921
+    },
+    {
+     "w": "started",
+     "t": 36.298
+    },
+    {
+     "w": "a",
+     "t": 36.783
+    },
+    {
+     "w": "list.",
+     "t": 36.945
+    }
+   ]
+  },
+  {
+   "id": "gemini",
+   "text": "Gemini asked the same question twice, in a different order.",
+   "start": 37.73,
+   "end": 42.004,
+   "words": [
+    {
+     "w": "Gemini",
+     "t": 37.73
+    },
+    {
+     "w": "asked",
+     "t": 38.192
+    },
+    {
+     "w": "the",
+     "t": 38.596
+    },
+    {
+     "w": "same",
+     "t": 38.885
+    },
+    {
+     "w": "question",
+     "t": 39.231
+    },
+    {
+     "w": "twice,",
+     "t": 39.809
+    },
+    {
+     "w": "in",
+     "t": 40.387
+    },
+    {
+     "w": "a",
+     "t": 40.618
+    },
+    {
+     "w": "different",
+     "t": 40.791
+    },
+    {
+     "w": "order.",
+     "t": 41.426
+    }
+   ]
+  },
+  {
+   "id": "scorpio",
+   "text": "Scorpio asked nothing at all.",
+   "start": 42.304,
+   "end": 44.509,
+   "words": [
+    {
+     "w": "Scorpio",
+     "t": 42.304
+    },
+    {
+     "w": "asked",
+     "t": 42.84
+    },
+    {
+     "w": "nothing",
+     "t": 43.257
+    },
+    {
+     "w": "at",
+     "t": 43.794
+    },
+    {
+     "w": "all.",
+     "t": 44.032
+    }
+   ]
+  },
+  {
+   "id": "fell",
+   "text": "Libra said, maybe it just fell.",
+   "pre": 0.3,
+   "start": 45.109,
+   "end": 47.298,
+   "words": [
+    {
+     "w": "Libra",
+     "t": 45.109
+    },
+    {
+     "w": "said,",
+     "t": 45.474
+    },
+    {
+     "w": "maybe",
+     "t": 45.943
+    },
+    {
+     "w": "it",
+     "t": 46.308
+    },
+    {
+     "w": "just",
+     "t": 46.516
+    },
+    {
+     "w": "fell.",
+     "t": 46.829
+    }
+   ]
+  },
+  {
+   "id": "fine",
+   "text": "Cancer said, it's okay, really, I'm fine.",
+   "pre": 0.2,
+   "start": 47.798,
+   "end": 50.856,
+   "words": [
+    {
+     "w": "Cancer",
+     "t": 47.798
+    },
+    {
+     "w": "said,",
+     "t": 48.228
+    },
+    {
+     "w": "it's",
+     "t": 48.71
+    },
+    {
+     "w": "okay,",
+     "t": 49.032
+    },
+    {
+     "w": "really,",
+     "t": 49.515
+    },
+    {
+     "w": "I'm",
+     "t": 50.105
+    },
+    {
+     "w": "fine.",
+     "t": 50.373
+    }
+   ]
+  },
+  {
+   "id": "taurus",
+   "text": "And Taurus just said, okay.",
+   "pre": 0.5,
+   "start": 51.656,
+   "end": 53.434,
+   "words": [
+    {
+     "w": "And",
+     "t": 51.656
+    },
+    {
+     "w": "Taurus",
+     "t": 51.896
+    },
+    {
+     "w": "just",
+     "t": 52.28
+    },
+    {
+     "w": "said,",
+     "t": 52.569
+    },
+    {
+     "w": "okay.",
+     "t": 53.001
+    }
+   ]
+  },
+  {
+   "id": "remember",
+   "text": "Remember that okay. It's the most honest clue you'll get tonight.",
+   "pre": 0.7,
+   "start": 54.434,
+   "end": 59.056,
+   "words": [
+    {
+     "w": "Remember",
+     "t": 54.434
+    },
+    {
+     "w": "that",
+     "t": 55.004
+    },
+    {
+     "w": "okay.",
+     "t": 55.347
+    },
+    {
+     "w": "It's",
+     "t": 55.86
+    },
+    {
+     "w": "the",
+     "t": 56.203
+    },
+    {
+     "w": "most",
+     "t": 56.488
+    },
+    {
+     "w": "honest",
+     "t": 56.83
+    },
+    {
+     "w": "clue",
+     "t": 57.287
+    },
+    {
+     "w": "you'll",
+     "t": 57.629
+    },
+    {
+     "w": "get",
+     "t": 58.086
+    },
+    {
+     "w": "tonight.",
+     "t": 58.371
+    }
+   ]
+  },
+  {
+   "id": "vote",
+   "text": "So, before anyone leaves this room, who has the letter? One sign. One guess. Write it down, and don't change it.",
+   "pre": 0.2,
+   "start": 59.556,
+   "end": 68.544,
+   "words": [
+    {
+     "w": "So,",
+     "t": 59.556
+    },
+    {
+     "w": "before",
+     "t": 59.981
+    },
+    {
+     "w": "anyone",
+     "t": 60.467
+    },
+    {
+     "w": "leaves",
+     "t": 60.953
+    },
+    {
+     "w": "this",
+     "t": 61.438
+    },
+    {
+     "w": "room,",
+     "t": 61.803
+    },
+    {
+     "w": "who",
+     "t": 62.349
+    },
+    {
+     "w": "has",
+     "t": 62.653
+    },
+    {
+     "w": "the",
+     "t": 62.957
+    },
+    {
+     "w": "letter?",
+     "t": 63.261
+    },
+    {
+     "w": "One",
+     "t": 63.929
+    },
+    {
+     "w": "sign.",
+     "t": 64.232
+    },
+    {
+     "w": "One",
+     "t": 64.779
+    },
+    {
+     "w": "guess.",
+     "t": 65.083
+    },
+    {
+     "w": "Write",
+     "t": 65.69
+    },
+    {
+     "w": "it",
+     "t": 66.115
+    },
+    {
+     "w": "down,",
+     "t": 66.358
+    },
+    {
+     "w": "and",
+     "t": 66.905
+    },
+    {
+     "w": "don't",
+     "t": 67.208
+    },
+    {
+     "w": "change",
+     "t": 67.633
+    },
+    {
+     "w": "it.",
+     "t": 68.119
+    }
+   ]
+  },
+  {
+   "id": "a1",
+   "text": "Gemini went first.",
+   "pre": 1.6,
+   "start": 70.444,
+   "end": 71.911,
+   "words": [
+    {
+     "w": "Gemini",
+     "t": 70.444
+    },
+    {
+     "w": "went",
+     "t": 70.933
+    },
+    {
+     "w": "first.",
+     "t": 71.3
+    }
+   ]
+  },
+  {
+   "id": "a2",
+   "text": "Gemini never looks for the lie in your answer. Gemini waits for your second answer.",
+   "start": 72.211,
+   "end": 78.62,
+   "words": [
+    {
+     "w": "Gemini",
+     "t": 72.211
+    },
+    {
+     "w": "never",
+     "t": 72.708
+    },
+    {
+     "w": "looks",
+     "t": 73.144
+    },
+    {
+     "w": "for",
+     "t": 73.58
+    },
+    {
+     "w": "the",
+     "t": 73.891
+    },
+    {
+     "w": "lie",
+     "t": 74.202
+    },
+    {
+     "w": "in",
+     "t": 74.513
+    },
+    {
+     "w": "your",
+     "t": 74.762
+    },
+    {
+     "w": "answer.",
+     "t": 75.135
+    },
+    {
+     "w": "Gemini",
+     "t": 75.82
+    },
+    {
+     "w": "waits",
+     "t": 76.318
+    },
+    {
+     "w": "for",
+     "t": 76.753
+    },
+    {
+     "w": "your",
+     "t": 77.065
+    },
+    {
+     "w": "second",
+     "t": 77.438
+    },
+    {
+     "w": "answer.",
+     "t": 77.936
+    }
+   ]
+  },
+  {
+   "id": "a3",
+   "text": "The same question, ten minutes later, dressed up as a joke. And if your story has changed, Gemini smiles. Be afraid of that smile.",
+   "start": 78.92,
+   "end": 89.996,
+   "words": [
+    {
+     "w": "The",
+     "t": 78.92
+    },
+    {
+     "w": "same",
+     "t": 79.252
+    },
+    {
+     "w": "question,",
+     "t": 79.65
+    },
+    {
+     "w": "ten",
+     "t": 80.512
+    },
+    {
+     "w": "minutes",
+     "t": 80.844
+    },
+    {
+     "w": "later,",
+     "t": 81.441
+    },
+    {
+     "w": "dressed",
+     "t": 82.104
+    },
+    {
+     "w": "up",
+     "t": 82.701
+    },
+    {
+     "w": "as",
+     "t": 82.966
+    },
+    {
+     "w": "a",
+     "t": 83.231
+    },
+    {
+     "w": "joke.",
+     "t": 83.43
+    },
+    {
+     "w": "And",
+     "t": 84.027
+    },
+    {
+     "w": "if",
+     "t": 84.359
+    },
+    {
+     "w": "your",
+     "t": 84.624
+    },
+    {
+     "w": "story",
+     "t": 85.022
+    },
+    {
+     "w": "has",
+     "t": 85.486
+    },
+    {
+     "w": "changed,",
+     "t": 85.818
+    },
+    {
+     "w": "Gemini",
+     "t": 86.614
+    },
+    {
+     "w": "smiles.",
+     "t": 87.144
+    },
+    {
+     "w": "Be",
+     "t": 87.874
+    },
+    {
+     "w": "afraid",
+     "t": 88.139
+    },
+    {
+     "w": "of",
+     "t": 88.67
+    },
+    {
+     "w": "that",
+     "t": 88.935
+    },
+    {
+     "w": "smile.",
+     "t": 89.333
+    }
+   ]
+  },
+  {
+   "id": "a4",
+   "text": "So, Sagittarius. Where were you when the lights went out?",
+   "pre": 0.3,
+   "start": 90.596,
+   "end": 94.676,
+   "words": [
+    {
+     "w": "So,",
+     "t": 90.596
+    },
+    {
+     "w": "Sagittarius.",
+     "t": 90.982
+    },
+    {
+     "w": "Where",
+     "t": 91.864
+    },
+    {
+     "w": "were",
+     "t": 92.25
+    },
+    {
+     "w": "you",
+     "t": 92.581
+    },
+    {
+     "w": "when",
+     "t": 92.857
+    },
+    {
+     "w": "the",
+     "t": 93.188
+    },
+    {
+     "w": "lights",
+     "t": 93.463
+    },
+    {
+     "w": "went",
+     "t": 93.904
+    },
+    {
+     "w": "out?",
+     "t": 94.235
+    }
+   ]
+  },
+  {
+   "id": "a5",
+   "text": "In my chair, said Sagittarius.",
+   "pre": 0.1,
+   "start": 95.076,
+   "end": 97.321,
+   "words": [
+    {
+     "w": "In",
+     "t": 95.076
+    },
+    {
+     "w": "my",
+     "t": 95.301
+    },
+    {
+     "w": "chair,",
+     "t": 95.525
+    },
+    {
+     "w": "said",
+     "t": 96.086
+    },
+    {
+     "w": "Sagittarius.",
+     "t": 96.423
+    }
+   ]
+  },
+  {
+   "id": "a6",
+   "text": "Gemini nodded. Took a sip of water. And when you stood up, what did you see?",
+   "pre": 0.1,
+   "start": 97.721,
+   "end": 103.511,
+   "words": [
+    {
+     "w": "Gemini",
+     "t": 97.721
+    },
+    {
+     "w": "nodded.",
+     "t": 98.18
+    },
+    {
+     "w": "Took",
+     "t": 98.81
+    },
+    {
+     "w": "a",
+     "t": 99.154
+    },
+    {
+     "w": "sip",
+     "t": 99.326
+    },
+    {
+     "w": "of",
+     "t": 99.613
+    },
+    {
+     "w": "water.",
+     "t": 99.842
+    },
+    {
+     "w": "And",
+     "t": 100.415
+    },
+    {
+     "w": "when",
+     "t": 100.702
+    },
+    {
+     "w": "you",
+     "t": 101.046
+    },
+    {
+     "w": "stood",
+     "t": 101.333
+    },
+    {
+     "w": "up,",
+     "t": 101.734
+    },
+    {
+     "w": "what",
+     "t": 102.135
+    },
+    {
+     "w": "did",
+     "t": 102.479
+    },
+    {
+     "w": "you",
+     "t": 102.766
+    },
+    {
+     "w": "see?",
+     "t": 103.052
+    }
+   ]
+  },
+  {
+   "id": "a7",
+   "text": "The bread basket.",
+   "pre": 0.1,
+   "start": 103.911,
+   "end": 105.004,
+   "words": [
+    {
+     "w": "The",
+     "t": 103.911
+    },
+    {
+     "w": "bread",
+     "t": 104.149
+    },
+    {
+     "w": "basket.",
+     "t": 104.482
+    }
+   ]
+  },
+  {
+   "id": "a8",
+   "text": "The whole table went quiet.",
+   "pre": 1.2,
+   "start": 106.504,
+   "end": 108.395,
+   "words": [
+    {
+     "w": "The",
+     "t": 106.504
+    },
+    {
+     "w": "whole",
+     "t": 106.775
+    },
+    {
+     "w": "table",
+     "t": 107.153
+    },
+    {
+     "w": "went",
+     "t": 107.531
+    },
+    {
+     "w": "quiet.",
+     "t": 107.855
+    }
+   ]
+  },
+  {
+   "id": "a9",
+   "text": "Sagittarius lasted exactly one second. Fine! I took bread. I took bread in the dark.",
+   "pre": 0.1,
+   "start": 108.795,
+   "end": 116.46,
+   "words": [
+    {
+     "w": "Sagittarius",
+     "t": 108.795
+    },
+    {
+     "w": "lasted",
+     "t": 109.717
+    },
+    {
+     "w": "exactly",
+     "t": 110.285
+    },
+    {
+     "w": "one",
+     "t": 110.924
+    },
+    {
+     "w": "second.",
+     "t": 111.279
+    },
+    {
+     "w": "Fine!",
+     "t": 112.059
+    },
+    {
+     "w": "I",
+     "t": 112.698
+    },
+    {
+     "w": "took",
+     "t": 112.911
+    },
+    {
+     "w": "bread.",
+     "t": 113.337
+    },
+    {
+     "w": "I",
+     "t": 114.047
+    },
+    {
+     "w": "took",
+     "t": 114.26
+    },
+    {
+     "w": "bread",
+     "t": 114.686
+    },
+    {
+     "w": "in",
+     "t": 115.182
+    },
+    {
+     "w": "the",
+     "t": 115.466
+    },
+    {
+     "w": "dark.",
+     "t": 115.821
+    }
+   ]
+  },
+  {
+   "id": "a10",
+   "text": "Sagittarius cannot lie. The face confesses first, and the mouth just follows.",
+   "pre": 0.3,
+   "start": 117.06,
+   "end": 123.514,
+   "words": [
+    {
+     "w": "Sagittarius",
+     "t": 117.06
+    },
+    {
+     "w": "cannot",
+     "t": 117.934
+    },
+    {
+     "w": "lie.",
+     "t": 118.472
+    },
+    {
+     "w": "The",
+     "t": 119.01
+    },
+    {
+     "w": "face",
+     "t": 119.346
+    },
+    {
+     "w": "confesses",
+     "t": 119.749
+    },
+    {
+     "w": "first,",
+     "t": 120.489
+    },
+    {
+     "w": "and",
+     "t": 121.161
+    },
+    {
+     "w": "the",
+     "t": 121.497
+    },
+    {
+     "w": "mouth",
+     "t": 121.833
+    },
+    {
+     "w": "just",
+     "t": 122.304
+    },
+    {
+     "w": "follows.",
+     "t": 122.707
+    }
+   ]
+  },
+  {
+   "id": "a11",
+   "text": "One name off the list.",
+   "start": 123.814,
+   "end": 125.262,
+   "words": [
+    {
+     "w": "One",
+     "t": 123.814
+    },
+    {
+     "w": "name",
+     "t": 124.056
+    },
+    {
+     "w": "off",
+     "t": 124.345
+    },
+    {
+     "w": "the",
+     "t": 124.586
+    },
+    {
+     "w": "list.",
+     "t": 124.828
+    }
+   ]
+  },
+  {
+   "id": "b1",
+   "text": "Then came Virgo. To Virgo, a lie isn't something big. It's something small, in the wrong place.",
+   "pre": 0.7,
+   "start": 126.262,
+   "end": 133.876,
+   "words": [
+    {
+     "w": "Then",
+     "t": 126.262
+    },
+    {
+     "w": "came",
+     "t": 126.633
+    },
+    {
+     "w": "Virgo.",
+     "t": 127.005
+    },
+    {
+     "w": "To",
+     "t": 127.624
+    },
+    {
+     "w": "Virgo,",
+     "t": 127.872
+    },
+    {
+     "w": "a",
+     "t": 128.491
+    },
+    {
+     "w": "lie",
+     "t": 128.676
+    },
+    {
+     "w": "isn't",
+     "t": 128.986
+    },
+    {
+     "w": "something",
+     "t": 129.419
+    },
+    {
+     "w": "big.",
+     "t": 130.1
+    },
+    {
+     "w": "It's",
+     "t": 130.595
+    },
+    {
+     "w": "something",
+     "t": 130.967
+    },
+    {
+     "w": "small,",
+     "t": 131.648
+    },
+    {
+     "w": "in",
+     "t": 132.267
+    },
+    {
+     "w": "the",
+     "t": 132.514
+    },
+    {
+     "w": "wrong",
+     "t": 132.824
+    },
+    {
+     "w": "place.",
+     "t": 133.257
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "text": "A napkin folded backwards. A glass two inches to the right.",
+   "start": 134.176,
+   "end": 138.8,
+   "words": [
+    {
+     "w": "A",
+     "t": 134.176
+    },
+    {
+     "w": "napkin",
+     "t": 134.361
+    },
+    {
+     "w": "folded",
+     "t": 134.855
+    },
+    {
+     "w": "backwards.",
+     "t": 135.348
+    },
+    {
+     "w": "A",
+     "t": 136.211
+    },
+    {
+     "w": "glass",
+     "t": 136.396
+    },
+    {
+     "w": "two",
+     "t": 136.827
+    },
+    {
+     "w": "inches",
+     "t": 137.136
+    },
+    {
+     "w": "to",
+     "t": 137.629
+    },
+    {
+     "w": "the",
+     "t": 137.875
+    },
+    {
+     "w": "right.",
+     "t": 138.184
+    }
+   ]
+  },
+  {
+   "id": "b3",
+   "text": "You say, sorry I'm late, it was pouring outside. And Virgo has already noticed that your shoes are dry.",
+   "start": 139.1,
+   "end": 146.816,
+   "words": [
+    {
+     "w": "You",
+     "t": 139.1
+    },
+    {
+     "w": "say,",
+     "t": 139.395
+    },
+    {
+     "w": "sorry",
+     "t": 139.866
+    },
+    {
+     "w": "I'm",
+     "t": 140.278
+    },
+    {
+     "w": "late,",
+     "t": 140.573
+    },
+    {
+     "w": "it",
+     "t": 141.103
+    },
+    {
+     "w": "was",
+     "t": 141.338
+    },
+    {
+     "w": "pouring",
+     "t": 141.633
+    },
+    {
+     "w": "outside.",
+     "t": 142.163
+    },
+    {
+     "w": "And",
+     "t": 142.87
+    },
+    {
+     "w": "Virgo",
+     "t": 143.164
+    },
+    {
+     "w": "has",
+     "t": 143.577
+    },
+    {
+     "w": "already",
+     "t": 143.871
+    },
+    {
+     "w": "noticed",
+     "t": 144.401
+    },
+    {
+     "w": "that",
+     "t": 144.932
+    },
+    {
+     "w": "your",
+     "t": 145.285
+    },
+    {
+     "w": "shoes",
+     "t": 145.638
+    },
+    {
+     "w": "are",
+     "t": 146.051
+    },
+    {
+     "w": "dry.",
+     "t": 146.345
+    }
+   ]
+  },
+  {
+   "id": "b4",
+   "text": "Virgo leaned over the table and found a tiny red crumb. Not candle wax. Sealing wax.",
+   "pre": 0.3,
+   "start": 147.416,
+   "end": 155.063,
+   "words": [
+    {
+     "w": "Virgo",
+     "t": 147.416
+    },
+    {
+     "w": "leaned",
+     "t": 147.917
+    },
+    {
+     "w": "over",
+     "t": 148.488
+    },
+    {
+     "w": "the",
+     "t": 148.917
+    },
+    {
+     "w": "table",
+     "t": 149.275
+    },
+    {
+     "w": "and",
+     "t": 149.775
+    },
+    {
+     "w": "found",
+     "t": 150.132
+    },
+    {
+     "w": "a",
+     "t": 150.632
+    },
+    {
+     "w": "tiny",
+     "t": 150.847
+    },
+    {
+     "w": "red",
+     "t": 151.275
+    },
+    {
+     "w": "crumb.",
+     "t": 151.633
+    },
+    {
+     "w": "Not",
+     "t": 152.347
+    },
+    {
+     "w": "candle",
+     "t": 152.705
+    },
+    {
+     "w": "wax.",
+     "t": 153.276
+    },
+    {
+     "w": "Sealing",
+     "t": 153.848
+    },
+    {
+     "w": "wax.",
+     "t": 154.491
+    }
+   ]
+  },
+  {
+   "id": "b5",
+   "text": "So the seal had cracked. Someone had grabbed that letter in a hurry, and maybe it left a mark on their hands.",
+   "pre": 0.2,
+   "start": 155.563,
+   "end": 163.173,
+   "words": [
+    {
+     "w": "So",
+     "t": 155.563
+    },
+    {
+     "w": "the",
+     "t": 155.784
+    },
+    {
+     "w": "seal",
+     "t": 156.059
+    },
+    {
+     "w": "had",
+     "t": 156.39
+    },
+    {
+     "w": "cracked.",
+     "t": 156.666
+    },
+    {
+     "w": "Someone",
+     "t": 157.328
+    },
+    {
+     "w": "had",
+     "t": 157.824
+    },
+    {
+     "w": "grabbed",
+     "t": 158.1
+    },
+    {
+     "w": "that",
+     "t": 158.596
+    },
+    {
+     "w": "letter",
+     "t": 158.927
+    },
+    {
+     "w": "in",
+     "t": 159.368
+    },
+    {
+     "w": "a",
+     "t": 159.588
+    },
+    {
+     "w": "hurry,",
+     "t": 159.754
+    },
+    {
+     "w": "and",
+     "t": 160.305
+    },
+    {
+     "w": "maybe",
+     "t": 160.581
+    },
+    {
+     "w": "it",
+     "t": 160.967
+    },
+    {
+     "w": "left",
+     "t": 161.188
+    },
+    {
+     "w": "a",
+     "t": 161.518
+    },
+    {
+     "w": "mark",
+     "t": 161.684
+    },
+    {
+     "w": "on",
+     "t": 162.015
+    },
+    {
+     "w": "their",
+     "t": 162.235
+    },
+    {
+     "w": "hands.",
+     "t": 162.621
+    }
+   ]
+  },
+  {
+   "id": "b6",
+   "text": "And right then, three people quietly moved their hands under the table. Leo. Pisces. And Libra.",
+   "pre": 0.4,
+   "start": 163.873,
+   "end": 171.569,
+   "words": [
+    {
+     "w": "And",
+     "t": 163.873
+    },
+    {
+     "w": "right",
+     "t": 164.188
+    },
+    {
+     "w": "then,",
+     "t": 164.63
+    },
+    {
+     "w": "three",
+     "t": 165.198
+    },
+    {
+     "w": "people",
+     "t": 165.639
+    },
+    {
+     "w": "quietly",
+     "t": 166.144
+    },
+    {
+     "w": "moved",
+     "t": 166.712
+    },
+    {
+     "w": "their",
+     "t": 167.153
+    },
+    {
+     "w": "hands",
+     "t": 167.595
+    },
+    {
+     "w": "under",
+     "t": 168.036
+    },
+    {
+     "w": "the",
+     "t": 168.478
+    },
+    {
+     "w": "table.",
+     "t": 168.793
+    },
+    {
+     "w": "Leo.",
+     "t": 169.424
+    },
+    {
+     "w": "Pisces.",
+     "t": 169.929
+    },
+    {
+     "w": "And",
+     "t": 170.623
+    },
+    {
+     "w": "Libra.",
+     "t": 170.938
+    }
+   ]
+  },
+  {
+   "id": "b7",
+   "text": "Leo's hands came straight back up. I was admiring my ring.",
+   "pre": 0.5,
+   "start": 172.369,
+   "end": 177.108,
+   "words": [
+    {
+     "w": "Leo's",
+     "t": 172.369
+    },
+    {
+     "w": "hands",
+     "t": 172.817
+    },
+    {
+     "w": "came",
+     "t": 173.266
+    },
+    {
+     "w": "straight",
+     "t": 173.65
+    },
+    {
+     "w": "back",
+     "t": 174.29
+    },
+    {
+     "w": "up.",
+     "t": 174.675
+    },
+    {
+     "w": "I",
+     "t": 175.123
+    },
+    {
+     "w": "was",
+     "t": 175.315
+    },
+    {
+     "w": "admiring",
+     "t": 175.635
+    },
+    {
+     "w": "my",
+     "t": 176.276
+    },
+    {
+     "w": "ring.",
+     "t": 176.532
+    }
+   ]
+  },
+  {
+   "id": "b8",
+   "text": "Which was true. A little sad, but true.",
+   "pre": 0.1,
+   "start": 177.508,
+   "end": 180.181,
+   "words": [
+    {
+     "w": "Which",
+     "t": 177.508
+    },
+    {
+     "w": "was",
+     "t": 177.855
+    },
+    {
+     "w": "true.",
+     "t": 178.102
+    },
+    {
+     "w": "A",
+     "t": 178.548
+    },
+    {
+     "w": "little",
+     "t": 178.696
+    },
+    {
+     "w": "sad,",
+     "t": 179.092
+    },
+    {
+     "w": "but",
+     "t": 179.488
+    },
+    {
+     "w": "true.",
+     "t": 179.735
+    }
+   ]
+  },
+  {
+   "id": "b9",
+   "text": "Leo doesn't listen to the words. Leo watches the performance. A good actor always spots a bad one.",
+   "pre": 0.2,
+   "start": 180.681,
+   "end": 188.621,
+   "words": [
+    {
+     "w": "Leo",
+     "t": 180.681
+    },
+    {
+     "w": "doesn't",
+     "t": 181.003
+    },
+    {
+     "w": "listen",
+     "t": 181.584
+    },
+    {
+     "w": "to",
+     "t": 182.101
+    },
+    {
+     "w": "the",
+     "t": 182.359
+    },
+    {
+     "w": "words.",
+     "t": 182.682
+    },
+    {
+     "w": "Leo",
+     "t": 183.328
+    },
+    {
+     "w": "watches",
+     "t": 183.65
+    },
+    {
+     "w": "the",
+     "t": 184.231
+    },
+    {
+     "w": "performance.",
+     "t": 184.554
+    },
+    {
+     "w": "A",
+     "t": 185.587
+    },
+    {
+     "w": "good",
+     "t": 185.781
+    },
+    {
+     "w": "actor",
+     "t": 186.168
+    },
+    {
+     "w": "always",
+     "t": 186.62
+    },
+    {
+     "w": "spots",
+     "t": 187.137
+    },
+    {
+     "w": "a",
+     "t": 187.589
+    },
+    {
+     "w": "bad",
+     "t": 187.782
+    },
+    {
+     "w": "one.",
+     "t": 188.105
+    }
+   ]
+  },
+  {
+   "id": "b10",
+   "text": "Leo looked slowly around the room and said, someone here is playing it far too calm.",
+   "start": 188.921,
+   "end": 194.912,
+   "words": [
+    {
+     "w": "Leo",
+     "t": 188.921
+    },
+    {
+     "w": "looked",
+     "t": 189.207
+    },
+    {
+     "w": "slowly",
+     "t": 189.663
+    },
+    {
+     "w": "around",
+     "t": 190.119
+    },
+    {
+     "w": "the",
+     "t": 190.576
+    },
+    {
+     "w": "room",
+     "t": 190.861
+    },
+    {
+     "w": "and",
+     "t": 191.203
+    },
+    {
+     "w": "said,",
+     "t": 191.489
+    },
+    {
+     "w": "someone",
+     "t": 192.002
+    },
+    {
+     "w": "here",
+     "t": 192.516
+    },
+    {
+     "w": "is",
+     "t": 192.858
+    },
+    {
+     "w": "playing",
+     "t": 193.086
+    },
+    {
+     "w": "it",
+     "t": 193.599
+    },
+    {
+     "w": "far",
+     "t": 193.828
+    },
+    {
+     "w": "too",
+     "t": 194.113
+    },
+    {
+     "w": "calm.",
+     "t": 194.398
+    }
+   ]
+  },
+  {
+   "id": "b11",
+   "text": "Then Leo came off the list. And was offended by that, too.",
+   "pre": 0.2,
+   "start": 195.412,
+   "end": 199.632,
+   "words": [
+    {
+     "w": "Then",
+     "t": 195.412
+    },
+    {
+     "w": "Leo",
+     "t": 195.74
+    },
+    {
+     "w": "came",
+     "t": 196.015
+    },
+    {
+     "w": "off",
+     "t": 196.343
+    },
+    {
+     "w": "the",
+     "t": 196.618
+    },
+    {
+     "w": "list.",
+     "t": 196.892
+    },
+    {
+     "w": "And",
+     "t": 197.385
+    },
+    {
+     "w": "was",
+     "t": 197.659
+    },
+    {
+     "w": "offended",
+     "t": 197.933
+    },
+    {
+     "w": "by",
+     "t": 198.481
+    },
+    {
+     "w": "that,",
+     "t": 198.701
+    },
+    {
+     "w": "too.",
+     "t": 199.194
+    }
+   ]
+  },
+  {
+   "id": "s1",
+   "text": "And then, there was Scorpio, who still hadn't said a word.",
+   "pre": 0.8,
+   "start": 200.733,
+   "end": 204.651,
+   "words": [
+    {
+     "w": "And",
+     "t": 200.733
+    },
+    {
+     "w": "then,",
+     "t": 200.99
+    },
+    {
+     "w": "there",
+     "t": 201.454
+    },
+    {
+     "w": "was",
+     "t": 201.815
+    },
+    {
+     "w": "Scorpio,",
+     "t": 202.073
+    },
+    {
+     "w": "who",
+     "t": 202.692
+    },
+    {
+     "w": "still",
+     "t": 202.949
+    },
+    {
+     "w": "hadn't",
+     "t": 203.31
+    },
+    {
+     "w": "said",
+     "t": 203.723
+    },
+    {
+     "w": "a",
+     "t": 204.032
+    },
+    {
+     "w": "word.",
+     "t": 204.187
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "text": "Most people rush to fill a silence. Liars rush the most. Scorpio knows that. So Scorpio puts the silence on the table, and waits.",
+   "pre": 0.1,
+   "start": 205.051,
+   "end": 216.32,
+   "words": [
+    {
+     "w": "Most",
+     "t": 205.051
+    },
+    {
+     "w": "people",
+     "t": 205.463
+    },
+    {
+     "w": "rush",
+     "t": 206.013
+    },
+    {
+     "w": "to",
+     "t": 206.425
+    },
+    {
+     "w": "fill",
+     "t": 206.7
+    },
+    {
+     "w": "a",
+     "t": 207.112
+    },
+    {
+     "w": "silence.",
+     "t": 207.318
+    },
+    {
+     "w": "Liars",
+     "t": 208.143
+    },
+    {
+     "w": "rush",
+     "t": 208.624
+    },
+    {
+     "w": "the",
+     "t": 209.036
+    },
+    {
+     "w": "most.",
+     "t": 209.38
+    },
+    {
+     "w": "Scorpio",
+     "t": 209.998
+    },
+    {
+     "w": "knows",
+     "t": 210.617
+    },
+    {
+     "w": "that.",
+     "t": 211.098
+    },
+    {
+     "w": "So",
+     "t": 211.716
+    },
+    {
+     "w": "Scorpio",
+     "t": 211.991
+    },
+    {
+     "w": "puts",
+     "t": 212.609
+    },
+    {
+     "w": "the",
+     "t": 213.022
+    },
+    {
+     "w": "silence",
+     "t": 213.365
+    },
+    {
+     "w": "on",
+     "t": 213.984
+    },
+    {
+     "w": "the",
+     "t": 214.258
+    },
+    {
+     "w": "table,",
+     "t": 214.602
+    },
+    {
+     "w": "and",
+     "t": 215.289
+    },
+    {
+     "w": "waits.",
+     "t": 215.633
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "text": "Seven seconds.",
+   "pre": 1.6,
+   "start": 218.22,
+   "end": 219.278,
+   "words": [
+    {
+     "w": "Seven",
+     "t": 218.22
+    },
+    {
+     "w": "seconds.",
+     "t": 218.61
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "text": "Ten seconds.",
+   "pre": 1.2,
+   "start": 220.778,
+   "end": 221.779,
+   "words": [
+    {
+     "w": "Ten",
+     "t": 220.778
+    },
+    {
+     "w": "seconds.",
+     "t": 221.072
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "text": "Why is everyone looking at me? said Gemini.",
+   "pre": 1.4,
+   "start": 223.479,
+   "end": 226.682,
+   "words": [
+    {
+     "w": "Why",
+     "t": 223.479
+    },
+    {
+     "w": "is",
+     "t": 223.765
+    },
+    {
+     "w": "everyone",
+     "t": 223.994
+    },
+    {
+     "w": "looking",
+     "t": 224.566
+    },
+    {
+     "w": "at",
+     "t": 225.081
+    },
+    {
+     "w": "me?",
+     "t": 225.309
+    },
+    {
+     "w": "said",
+     "t": 225.71
+    },
+    {
+     "w": "Gemini.",
+     "t": 226.053
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "text": "Nobody was looking at Gemini.",
+   "pre": 0.5,
+   "start": 227.34,
+   "end": 229.537,
+   "words": [
+    {
+     "w": "Nobody",
+     "t": 227.34
+    },
+    {
+     "w": "was",
+     "t": 227.815
+    },
+    {
+     "w": "looking",
+     "t": 228.112
+    },
+    {
+     "w": "at",
+     "t": 228.647
+    },
+    {
+     "w": "Gemini.",
+     "t": 228.884
+    }
+   ]
+  },
+  {
+   "id": "u1",
+   "text": "For me, it's always the eyes. They slip away from you. The whole body changes. And suddenly, someone is defending themselves, when nobody accused them of anything.",
+   "pre": 0.6,
+   "start": 230.278,
+   "end": 243.265,
+   "words": [
+    {
+     "w": "For",
+     "t": 230.278
+    },
+    {
+     "w": "me,",
+     "t": 230.595
+    },
+    {
+     "w": "it's",
+     "t": 231.039
+    },
+    {
+     "w": "always",
+     "t": 231.419
+    },
+    {
+     "w": "the",
+     "t": 231.925
+    },
+    {
+     "w": "eyes.",
+     "t": 232.242
+    },
+    {
+     "w": "They",
+     "t": 232.812
+    },
+    {
+     "w": "slip",
+     "t": 233.192
+    },
+    {
+     "w": "away",
+     "t": 233.572
+    },
+    {
+     "w": "from",
+     "t": 233.952
+    },
+    {
+     "w": "you.",
+     "t": 234.333
+    },
+    {
+     "w": "The",
+     "t": 234.839
+    },
+    {
+     "w": "whole",
+     "t": 235.156
+    },
+    {
+     "w": "body",
+     "t": 235.6
+    },
+    {
+     "w": "changes.",
+     "t": 235.98
+    },
+    {
+     "w": "And",
+     "t": 236.74
+    },
+    {
+     "w": "suddenly,",
+     "t": 237.056
+    },
+    {
+     "w": "someone",
+     "t": 237.88
+    },
+    {
+     "w": "is",
+     "t": 238.45
+    },
+    {
+     "w": "defending",
+     "t": 238.704
+    },
+    {
+     "w": "themselves,",
+     "t": 239.4
+    },
+    {
+     "w": "when",
+     "t": 240.351
+    },
+    {
+     "w": "nobody",
+     "t": 240.731
+    },
+    {
+     "w": "accused",
+     "t": 241.237
+    },
+    {
+     "w": "them",
+     "t": 241.808
+    },
+    {
+     "w": "of",
+     "t": 242.188
+    },
+    {
+     "w": "anything.",
+     "t": 242.441
+    }
+   ]
+  },
+  {
+   "id": "u1b",
+   "text": "What gives a liar away for you? Tell me in one word.",
+   "pre": 0.2,
+   "start": 243.765,
+   "end": 247.202,
+   "words": [
+    {
+     "w": "What",
+     "t": 243.765
+    },
+    {
+     "w": "gives",
+     "t": 244.063
+    },
+    {
+     "w": "a",
+     "t": 244.412
+    },
+    {
+     "w": "liar",
+     "t": 244.562
+    },
+    {
+     "w": "away",
+     "t": 244.86
+    },
+    {
+     "w": "for",
+     "t": 245.159
+    },
+    {
+     "w": "you?",
+     "t": 245.408
+    },
+    {
+     "w": "Tell",
+     "t": 245.807
+    },
+    {
+     "w": "me",
+     "t": 246.106
+    },
+    {
+     "w": "in",
+     "t": 246.305
+    },
+    {
+     "w": "one",
+     "t": 246.504
+    },
+    {
+     "w": "word.",
+     "t": 246.753
+    }
+   ]
+  },
+  {
+   "id": "w1",
+   "text": "Aries couldn't take it anymore.",
+   "pre": 1.1,
+   "start": 248.602,
+   "end": 250.417,
+   "words": [
+    {
+     "w": "Aries",
+     "t": 248.602
+    },
+    {
+     "w": "couldn't",
+     "t": 248.927
+    },
+    {
+     "w": "take",
+     "t": 249.393
+    },
+    {
+     "w": "it",
+     "t": 249.672
+    },
+    {
+     "w": "anymore.",
+     "t": 249.858
+    }
+   ]
+  },
+  {
+   "id": "w2",
+   "text": "Aries doesn't catch a lie. Aries crashes into it. Says it straight to your face, and watches what happens.",
+   "start": 250.717,
+   "end": 259.116,
+   "words": [
+    {
+     "w": "Aries",
+     "t": 250.717
+    },
+    {
+     "w": "doesn't",
+     "t": 251.156
+    },
+    {
+     "w": "catch",
+     "t": 251.72
+    },
+    {
+     "w": "a",
+     "t": 252.158
+    },
+    {
+     "w": "lie.",
+     "t": 252.346
+    },
+    {
+     "w": "Aries",
+     "t": 252.848
+    },
+    {
+     "w": "crashes",
+     "t": 253.287
+    },
+    {
+     "w": "into",
+     "t": 253.851
+    },
+    {
+     "w": "it.",
+     "t": 254.227
+    },
+    {
+     "w": "Says",
+     "t": 254.666
+    },
+    {
+     "w": "it",
+     "t": 255.042
+    },
+    {
+     "w": "straight",
+     "t": 255.292
+    },
+    {
+     "w": "to",
+     "t": 255.919
+    },
+    {
+     "w": "your",
+     "t": 256.17
+    },
+    {
+     "w": "face,",
+     "t": 256.546
+    },
+    {
+     "w": "and",
+     "t": 257.11
+    },
+    {
+     "w": "watches",
+     "t": 257.424
+    },
+    {
+     "w": "what",
+     "t": 257.988
+    },
+    {
+     "w": "happens.",
+     "t": 258.364
+    }
+   ]
+  },
+  {
+   "id": "w3",
+   "text": "It was Scorpio, said Aries. Because Scorpio didn't look surprised.",
+   "pre": 0.2,
+   "start": 259.616,
+   "end": 264.797,
+   "words": [
+    {
+     "w": "It",
+     "t": 259.616
+    },
+    {
+     "w": "was",
+     "t": 259.866
+    },
+    {
+     "w": "Scorpio,",
+     "t": 260.178
+    },
+    {
+     "w": "said",
+     "t": 260.927
+    },
+    {
+     "w": "Aries.",
+     "t": 261.301
+    },
+    {
+     "w": "Because",
+     "t": 261.926
+    },
+    {
+     "w": "Scorpio",
+     "t": 262.488
+    },
+    {
+     "w": "didn't",
+     "t": 263.049
+    },
+    {
+     "w": "look",
+     "t": 263.549
+    },
+    {
+     "w": "surprised.",
+     "t": 263.923
+    }
+   ]
+  },
+  {
+   "id": "w4",
+   "text": "And honestly? Good point. The whole table turned. Be honest. You suspected Scorpio, too.",
+   "pre": 0.3,
+   "start": 265.397,
+   "end": 273.016,
+   "words": [
+    {
+     "w": "And",
+     "t": 265.397
+    },
+    {
+     "w": "honestly?",
+     "t": 265.729
+    },
+    {
+     "w": "Good",
+     "t": 266.59
+    },
+    {
+     "w": "point.",
+     "t": 266.987
+    },
+    {
+     "w": "The",
+     "t": 267.65
+    },
+    {
+     "w": "whole",
+     "t": 267.981
+    },
+    {
+     "w": "table",
+     "t": 268.445
+    },
+    {
+     "w": "turned.",
+     "t": 268.909
+    },
+    {
+     "w": "Be",
+     "t": 269.637
+    },
+    {
+     "w": "honest.",
+     "t": 269.902
+    },
+    {
+     "w": "You",
+     "t": 270.631
+    },
+    {
+     "w": "suspected",
+     "t": 270.962
+    },
+    {
+     "w": "Scorpio,",
+     "t": 271.691
+    },
+    {
+     "w": "too.",
+     "t": 272.486
+    }
+   ]
+  },
+  {
+   "id": "w5",
+   "text": "Slowly, Scorpio emptied one pocket. A key. A button. And a small piece of paper, folded twice.",
+   "pre": 0.4,
+   "start": 273.716,
+   "end": 282.368,
+   "words": [
+    {
+     "w": "Slowly,",
+     "t": 273.716
+    },
+    {
+     "w": "Scorpio",
+     "t": 274.484
+    },
+    {
+     "w": "emptied",
+     "t": 275.112
+    },
+    {
+     "w": "one",
+     "t": 275.739
+    },
+    {
+     "w": "pocket.",
+     "t": 276.088
+    },
+    {
+     "w": "A",
+     "t": 276.856
+    },
+    {
+     "w": "key.",
+     "t": 277.065
+    },
+    {
+     "w": "A",
+     "t": 277.623
+    },
+    {
+     "w": "button.",
+     "t": 277.833
+    },
+    {
+     "w": "And",
+     "t": 278.6
+    },
+    {
+     "w": "a",
+     "t": 278.949
+    },
+    {
+     "w": "small",
+     "t": 279.158
+    },
+    {
+     "w": "piece",
+     "t": 279.647
+    },
+    {
+     "w": "of",
+     "t": 280.135
+    },
+    {
+     "w": "paper,",
+     "t": 280.414
+    },
+    {
+     "w": "folded",
+     "t": 281.112
+    },
+    {
+     "w": "twice.",
+     "t": 281.67
+    }
+   ]
+  },
+  {
+   "id": "w6",
+   "text": "Sagittarius stood up. Leo stopped breathing. I knew it! said Aries.",
+   "pre": 0.2,
+   "start": 282.868,
+   "end": 288.269,
+   "words": [
+    {
+     "w": "Sagittarius",
+     "t": 282.868
+    },
+    {
+     "w": "stood",
+     "t": 283.675
+    },
+    {
+     "w": "up.",
+     "t": 284.109
+    },
+    {
+     "w": "Leo",
+     "t": 284.544
+    },
+    {
+     "w": "stopped",
+     "t": 284.854
+    },
+    {
+     "w": "breathing.",
+     "t": 285.413
+    },
+    {
+     "w": "I",
+     "t": 286.282
+    },
+    {
+     "w": "knew",
+     "t": 286.469
+    },
+    {
+     "w": "it!",
+     "t": 286.841
+    },
+    {
+     "w": "said",
+     "t": 287.276
+    },
+    {
+     "w": "Aries.",
+     "t": 287.648
+    }
+   ]
+  },
+  {
+   "id": "w7",
+   "text": "There was one line on that paper.",
+   "pre": 0.5,
+   "start": 289.069,
+   "end": 290.988,
+   "words": [
+    {
+     "w": "There",
+     "t": 289.069
+    },
+    {
+     "w": "was",
+     "t": 289.381
+    },
+    {
+     "w": "one",
+     "t": 289.604
+    },
+    {
+     "w": "line",
+     "t": 289.828
+    },
+    {
+     "w": "on",
+     "t": 290.095
+    },
+    {
+     "w": "that",
+     "t": 290.274
+    },
+    {
+     "w": "paper.",
+     "t": 290.542
+    }
+   ]
+  },
+  {
+   "id": "w8",
+   "text": "Aries's birthday. It's a surprise. Do not tell.",
+   "pre": 0.3,
+   "start": 291.588,
+   "end": 295.174,
+   "words": [
+    {
+     "w": "Aries's",
+     "t": 291.588
+    },
+    {
+     "w": "birthday.",
+     "t": 292.108
+    },
+    {
+     "w": "It's",
+     "t": 292.86
+    },
+    {
+     "w": "a",
+     "t": 293.207
+    },
+    {
+     "w": "surprise.",
+     "t": 293.381
+    },
+    {
+     "w": "Do",
+     "t": 294.133
+    },
+    {
+     "w": "not",
+     "t": 294.364
+    },
+    {
+     "w": "tell.",
+     "t": 294.653
+    }
+   ]
+  },
+  {
+   "id": "w9",
+   "text": "Aries sat down. Looked at a fork for a very long time. And then, very quietly, asked, is there cake?",
+   "pre": 1.5,
+   "start": 296.974,
+   "end": 305.514,
+   "words": [
+    {
+     "w": "Aries",
+     "t": 296.974
+    },
+    {
+     "w": "sat",
+     "t": 297.424
+    },
+    {
+     "w": "down.",
+     "t": 297.745
+    },
+    {
+     "w": "Looked",
+     "t": 298.323
+    },
+    {
+     "w": "at",
+     "t": 298.836
+    },
+    {
+     "w": "a",
+     "t": 299.093
+    },
+    {
+     "w": "fork",
+     "t": 299.286
+    },
+    {
+     "w": "for",
+     "t": 299.671
+    },
+    {
+     "w": "a",
+     "t": 299.992
+    },
+    {
+     "w": "very",
+     "t": 300.185
+    },
+    {
+     "w": "long",
+     "t": 300.57
+    },
+    {
+     "w": "time.",
+     "t": 300.955
+    },
+    {
+     "w": "And",
+     "t": 301.533
+    },
+    {
+     "w": "then,",
+     "t": 301.854
+    },
+    {
+     "w": "very",
+     "t": 302.432
+    },
+    {
+     "w": "quietly,",
+     "t": 302.817
+    },
+    {
+     "w": "asked,",
+     "t": 303.588
+    },
+    {
+     "w": "is",
+     "t": 304.23
+    },
+    {
+     "w": "there",
+     "t": 304.487
+    },
+    {
+     "w": "cake?",
+     "t": 304.936
+    }
+   ]
+  },
+  {
+   "id": "w10",
+   "text": "That's what everyone gets wrong about Scorpio. Scorpio looks guilty because Scorpio knows things. But most of the time, that secret is yours, and Scorpio is keeping it so you don't have to feel ashamed.",
+   "pre": 0.6,
+   "start": 306.414,
+   "end": 322.405,
+   "words": [
+    {
+     "w": "That's",
+     "t": 306.414
+    },
+    {
+     "w": "what",
+     "t": 306.93
+    },
+    {
+     "w": "everyone",
+     "t": 307.317
+    },
+    {
+     "w": "gets",
+     "t": 307.962
+    },
+    {
+     "w": "wrong",
+     "t": 308.349
+    },
+    {
+     "w": "about",
+     "t": 308.8
+    },
+    {
+     "w": "Scorpio.",
+     "t": 309.251
+    },
+    {
+     "w": "Scorpio",
+     "t": 310.025
+    },
+    {
+     "w": "looks",
+     "t": 310.605
+    },
+    {
+     "w": "guilty",
+     "t": 311.057
+    },
+    {
+     "w": "because",
+     "t": 311.573
+    },
+    {
+     "w": "Scorpio",
+     "t": 312.153
+    },
+    {
+     "w": "knows",
+     "t": 312.733
+    },
+    {
+     "w": "things.",
+     "t": 313.185
+    },
+    {
+     "w": "But",
+     "t": 313.894
+    },
+    {
+     "w": "most",
+     "t": 314.216
+    },
+    {
+     "w": "of",
+     "t": 314.603
+    },
+    {
+     "w": "the",
+     "t": 314.861
+    },
+    {
+     "w": "time,",
+     "t": 315.183
+    },
+    {
+     "w": "that",
+     "t": 315.764
+    },
+    {
+     "w": "secret",
+     "t": 316.151
+    },
+    {
+     "w": "is",
+     "t": 316.666
+    },
+    {
+     "w": "yours,",
+     "t": 316.924
+    },
+    {
+     "w": "and",
+     "t": 317.569
+    },
+    {
+     "w": "Scorpio",
+     "t": 317.892
+    },
+    {
+     "w": "is",
+     "t": 318.472
+    },
+    {
+     "w": "keeping",
+     "t": 318.73
+    },
+    {
+     "w": "it",
+     "t": 319.31
+    },
+    {
+     "w": "so",
+     "t": 319.568
+    },
+    {
+     "w": "you",
+     "t": 319.826
+    },
+    {
+     "w": "don't",
+     "t": 320.148
+    },
+    {
+     "w": "have",
+     "t": 320.6
+    },
+    {
+     "w": "to",
+     "t": 320.986
+    },
+    {
+     "w": "feel",
+     "t": 321.244
+    },
+    {
+     "w": "ashamed.",
+     "t": 321.631
+    }
+   ]
+  },
+  {
+   "id": "w11",
+   "text": "Scorpio, off the list. Aries too, because nobody investigates their own crime that loudly.",
+   "pre": 0.2,
+   "start": 322.905,
+   "end": 330.392,
+   "words": [
+    {
+     "w": "Scorpio,",
+     "t": 322.905
+    },
+    {
+     "w": "off",
+     "t": 323.7
+    },
+    {
+     "w": "the",
+     "t": 324.031
+    },
+    {
+     "w": "list.",
+     "t": 324.363
+    },
+    {
+     "w": "Aries",
+     "t": 324.959
+    },
+    {
+     "w": "too,",
+     "t": 325.423
+    },
+    {
+     "w": "because",
+     "t": 325.953
+    },
+    {
+     "w": "nobody",
+     "t": 326.549
+    },
+    {
+     "w": "investigates",
+     "t": 327.079
+    },
+    {
+     "w": "their",
+     "t": 328.007
+    },
+    {
+     "w": "own",
+     "t": 328.471
+    },
+    {
+     "w": "crime",
+     "t": 328.802
+    },
+    {
+     "w": "that",
+     "t": 329.266
+    },
+    {
+     "w": "loudly.",
+     "t": 329.663
+    }
+   ]
+  },
+  {
+   "id": "w12",
+   "text": "That leaves seven. You can change your guess now, but write both. Your first feeling, and your second. We'll see which one was right.",
+   "pre": 0.3,
+   "start": 330.992,
+   "end": 340.795,
+   "words": [
+    {
+     "w": "That",
+     "t": 330.992
+    },
+    {
+     "w": "leaves",
+     "t": 331.338
+    },
+    {
+     "w": "seven.",
+     "t": 331.799
+    },
+    {
+     "w": "You",
+     "t": 332.376
+    },
+    {
+     "w": "can",
+     "t": 332.664
+    },
+    {
+     "w": "change",
+     "t": 332.953
+    },
+    {
+     "w": "your",
+     "t": 333.414
+    },
+    {
+     "w": "guess",
+     "t": 333.76
+    },
+    {
+     "w": "now,",
+     "t": 334.164
+    },
+    {
+     "w": "but",
+     "t": 334.625
+    },
+    {
+     "w": "write",
+     "t": 334.913
+    },
+    {
+     "w": "both.",
+     "t": 335.317
+    },
+    {
+     "w": "Your",
+     "t": 335.836
+    },
+    {
+     "w": "first",
+     "t": 336.182
+    },
+    {
+     "w": "feeling,",
+     "t": 336.586
+    },
+    {
+     "w": "and",
+     "t": 337.278
+    },
+    {
+     "w": "your",
+     "t": 337.566
+    },
+    {
+     "w": "second.",
+     "t": 337.912
+    },
+    {
+     "w": "We'll",
+     "t": 338.546
+    },
+    {
+     "w": "see",
+     "t": 338.95
+    },
+    {
+     "w": "which",
+     "t": 339.238
+    },
+    {
+     "w": "one",
+     "t": 339.642
+    },
+    {
+     "w": "was",
+     "t": 339.93
+    },
+    {
+     "w": "right.",
+     "t": 340.218
+    }
+   ]
+  },
+  {
+   "id": "u2",
+   "text": "You know what I do when I catch a lie? Nothing. I don't say a word. I look them right in the eyes, and I let my eyes say, I know. And then I wait for the right moment to say it.",
+   "pre": 0.6,
+   "start": 341.695,
+   "end": 355.767,
+   "words": [
+    {
+     "w": "You",
+     "t": 341.695
+    },
+    {
+     "w": "know",
+     "t": 341.996
+    },
+    {
+     "w": "what",
+     "t": 342.357
+    },
+    {
+     "w": "I",
+     "t": 342.717
+    },
+    {
+     "w": "do",
+     "t": 342.898
+    },
+    {
+     "w": "when",
+     "t": 343.138
+    },
+    {
+     "w": "I",
+     "t": 343.499
+    },
+    {
+     "w": "catch",
+     "t": 343.68
+    },
+    {
+     "w": "a",
+     "t": 344.101
+    },
+    {
+     "w": "lie?",
+     "t": 344.281
+    },
+    {
+     "w": "Nothing.",
+     "t": 344.762
+    },
+    {
+     "w": "I",
+     "t": 345.484
+    },
+    {
+     "w": "don't",
+     "t": 345.664
+    },
+    {
+     "w": "say",
+     "t": 346.085
+    },
+    {
+     "w": "a",
+     "t": 346.386
+    },
+    {
+     "w": "word.",
+     "t": 346.566
+    },
+    {
+     "w": "I",
+     "t": 347.108
+    },
+    {
+     "w": "look",
+     "t": 347.288
+    },
+    {
+     "w": "them",
+     "t": 347.649
+    },
+    {
+     "w": "right",
+     "t": 348.01
+    },
+    {
+     "w": "in",
+     "t": 348.431
+    },
+    {
+     "w": "the",
+     "t": 348.671
+    },
+    {
+     "w": "eyes,",
+     "t": 348.972
+    },
+    {
+     "w": "and",
+     "t": 349.513
+    },
+    {
+     "w": "I",
+     "t": 349.814
+    },
+    {
+     "w": "let",
+     "t": 349.994
+    },
+    {
+     "w": "my",
+     "t": 350.295
+    },
+    {
+     "w": "eyes",
+     "t": 350.535
+    },
+    {
+     "w": "say,",
+     "t": 350.896
+    },
+    {
+     "w": "I",
+     "t": 351.377
+    },
+    {
+     "w": "know.",
+     "t": 351.558
+    },
+    {
+     "w": "And",
+     "t": 352.099
+    },
+    {
+     "w": "then",
+     "t": 352.4
+    },
+    {
+     "w": "I",
+     "t": 352.76
+    },
+    {
+     "w": "wait",
+     "t": 352.941
+    },
+    {
+     "w": "for",
+     "t": 353.302
+    },
+    {
+     "w": "the",
+     "t": 353.602
+    },
+    {
+     "w": "right",
+     "t": 353.903
+    },
+    {
+     "w": "moment",
+     "t": 354.324
+    },
+    {
+     "w": "to",
+     "t": 354.805
+    },
+    {
+     "w": "say",
+     "t": 355.046
+    },
+    {
+     "w": "it.",
+     "t": 355.346
+    }
+   ]
+  },
+  {
+   "id": "u2b",
+   "text": "Somebody else at this table does exactly the same thing. You've already met them.",
+   "pre": 0.3,
+   "start": 356.367,
+   "end": 362.381,
+   "words": [
+    {
+     "w": "Somebody",
+     "t": 356.367
+    },
+    {
+     "w": "else",
+     "t": 356.969
+    },
+    {
+     "w": "at",
+     "t": 357.33
+    },
+    {
+     "w": "this",
+     "t": 357.57
+    },
+    {
+     "w": "table",
+     "t": 357.931
+    },
+    {
+     "w": "does",
+     "t": 358.352
+    },
+    {
+     "w": "exactly",
+     "t": 358.713
+    },
+    {
+     "w": "the",
+     "t": 359.254
+    },
+    {
+     "w": "same",
+     "t": 359.555
+    },
+    {
+     "w": "thing.",
+     "t": 359.915
+    },
+    {
+     "w": "You've",
+     "t": 360.517
+    },
+    {
+     "w": "already",
+     "t": 360.998
+    },
+    {
+     "w": "met",
+     "t": 361.539
+    },
+    {
+     "w": "them.",
+     "t": 361.84
+    }
+   ]
+  },
+  {
+   "id": "q1",
+   "text": "Pisces wasn't listening to the questions. Pisces was listening to the air.",
+   "pre": 1.1,
+   "start": 363.781,
+   "end": 369.566,
+   "words": [
+    {
+     "w": "Pisces",
+     "t": 363.781
+    },
+    {
+     "w": "wasn't",
+     "t": 364.289
+    },
+    {
+     "w": "listening",
+     "t": 364.798
+    },
+    {
+     "w": "to",
+     "t": 365.497
+    },
+    {
+     "w": "the",
+     "t": 365.752
+    },
+    {
+     "w": "questions.",
+     "t": 366.069
+    },
+    {
+     "w": "Pisces",
+     "t": 366.959
+    },
+    {
+     "w": "was",
+     "t": 367.468
+    },
+    {
+     "w": "listening",
+     "t": 367.786
+    },
+    {
+     "w": "to",
+     "t": 368.485
+    },
+    {
+     "w": "the",
+     "t": 368.739
+    },
+    {
+     "w": "air.",
+     "t": 369.057
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "text": "Pisces doesn't hear a lie. Pisces feels it, like someone opened a window in the middle of winter. And then says, it's probably just me.",
+   "start": 369.866,
+   "end": 380.943,
+   "words": [
+    {
+     "w": "Pisces",
+     "t": 369.866
+    },
+    {
+     "w": "doesn't",
+     "t": 370.384
+    },
+    {
+     "w": "hear",
+     "t": 370.967
+    },
+    {
+     "w": "a",
+     "t": 371.355
+    },
+    {
+     "w": "lie.",
+     "t": 371.55
+    },
+    {
+     "w": "Pisces",
+     "t": 372.068
+    },
+    {
+     "w": "feels",
+     "t": 372.586
+    },
+    {
+     "w": "it,",
+     "t": 373.04
+    },
+    {
+     "w": "like",
+     "t": 373.493
+    },
+    {
+     "w": "someone",
+     "t": 373.882
+    },
+    {
+     "w": "opened",
+     "t": 374.465
+    },
+    {
+     "w": "a",
+     "t": 374.983
+    },
+    {
+     "w": "window",
+     "t": 375.177
+    },
+    {
+     "w": "in",
+     "t": 375.696
+    },
+    {
+     "w": "the",
+     "t": 375.955
+    },
+    {
+     "w": "middle",
+     "t": 376.279
+    },
+    {
+     "w": "of",
+     "t": 376.797
+    },
+    {
+     "w": "winter.",
+     "t": 377.056
+    },
+    {
+     "w": "And",
+     "t": 377.768
+    },
+    {
+     "w": "then",
+     "t": 378.092
+    },
+    {
+     "w": "says,",
+     "t": 378.481
+    },
+    {
+     "w": "it's",
+     "t": 379.064
+    },
+    {
+     "w": "probably",
+     "t": 379.453
+    },
+    {
+     "w": "just",
+     "t": 380.1
+    },
+    {
+     "w": "me.",
+     "t": 380.489
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "text": "Pisces, it's not just you. Most of the time, you knew first.",
+   "pre": 0.2,
+   "start": 381.443,
+   "end": 385.92,
+   "words": [
+    {
+     "w": "Pisces,",
+     "t": 381.443
+    },
+    {
+     "w": "it's",
+     "t": 382.051
+    },
+    {
+     "w": "not",
+     "t": 382.382
+    },
+    {
+     "w": "just",
+     "t": 382.659
+    },
+    {
+     "w": "you.",
+     "t": 382.99
+    },
+    {
+     "w": "Most",
+     "t": 383.433
+    },
+    {
+     "w": "of",
+     "t": 383.764
+    },
+    {
+     "w": "the",
+     "t": 383.985
+    },
+    {
+     "w": "time,",
+     "t": 384.262
+    },
+    {
+     "w": "you",
+     "t": 384.759
+    },
+    {
+     "w": "knew",
+     "t": 385.036
+    },
+    {
+     "w": "first.",
+     "t": 385.367
+    }
+   ]
+  },
+  {
+   "id": "q4",
+   "text": "Whoever did this isn't happy, said Pisces. It doesn't feel like stealing. It feels like protecting.",
+   "pre": 0.3,
+   "start": 386.52,
+   "end": 394.29,
+   "words": [
+    {
+     "w": "Whoever",
+     "t": 386.52
+    },
+    {
+     "w": "did",
+     "t": 387.084
+    },
+    {
+     "w": "this",
+     "t": 387.397
+    },
+    {
+     "w": "isn't",
+     "t": 387.773
+    },
+    {
+     "w": "happy,",
+     "t": 388.212
+    },
+    {
+     "w": "said",
+     "t": 388.838
+    },
+    {
+     "w": "Pisces.",
+     "t": 389.214
+    },
+    {
+     "w": "It",
+     "t": 389.903
+    },
+    {
+     "w": "doesn't",
+     "t": 390.154
+    },
+    {
+     "w": "feel",
+     "t": 390.718
+    },
+    {
+     "w": "like",
+     "t": 391.094
+    },
+    {
+     "w": "stealing.",
+     "t": 391.47
+    },
+    {
+     "w": "It",
+     "t": 392.284
+    },
+    {
+     "w": "feels",
+     "t": 392.535
+    },
+    {
+     "w": "like",
+     "t": 392.974
+    },
+    {
+     "w": "protecting.",
+     "t": 393.35
+    }
+   ]
+  },
+  {
+   "id": "q5",
+   "text": "Aquarius held up a notebook. Aquarius had a theory. Aquarius always has a theory.",
+   "pre": 0.5,
+   "start": 395.09,
+   "end": 402.063,
+   "words": [
+    {
+     "w": "Aquarius",
+     "t": 395.09
+    },
+    {
+     "w": "held",
+     "t": 395.773
+    },
+    {
+     "w": "up",
+     "t": 396.183
+    },
+    {
+     "w": "a",
+     "t": 396.457
+    },
+    {
+     "w": "notebook.",
+     "t": 396.662
+    },
+    {
+     "w": "Aquarius",
+     "t": 397.551
+    },
+    {
+     "w": "had",
+     "t": 398.235
+    },
+    {
+     "w": "a",
+     "t": 398.576
+    },
+    {
+     "w": "theory.",
+     "t": 398.782
+    },
+    {
+     "w": "Aquarius",
+     "t": 399.534
+    },
+    {
+     "w": "always",
+     "t": 400.217
+    },
+    {
+     "w": "has",
+     "t": 400.764
+    },
+    {
+     "w": "a",
+     "t": 401.106
+    },
+    {
+     "w": "theory.",
+     "t": 401.311
+    }
+   ]
+  },
+  {
+   "id": "q6",
+   "text": "We're asking the wrong question. We keep asking, who wants the letter? The real question is, who's afraid of it being read?",
+   "pre": 0.1,
+   "start": 402.463,
+   "end": 411.673,
+   "words": [
+    {
+     "w": "We're",
+     "t": 402.463
+    },
+    {
+     "w": "asking",
+     "t": 402.877
+    },
+    {
+     "w": "the",
+     "t": 403.349
+    },
+    {
+     "w": "wrong",
+     "t": 403.644
+    },
+    {
+     "w": "question.",
+     "t": 404.057
+    },
+    {
+     "w": "We",
+     "t": 404.825
+    },
+    {
+     "w": "keep",
+     "t": 405.061
+    },
+    {
+     "w": "asking,",
+     "t": 405.415
+    },
+    {
+     "w": "who",
+     "t": 406.064
+    },
+    {
+     "w": "wants",
+     "t": 406.36
+    },
+    {
+     "w": "the",
+     "t": 406.773
+    },
+    {
+     "w": "letter?",
+     "t": 407.068
+    },
+    {
+     "w": "The",
+     "t": 407.717
+    },
+    {
+     "w": "real",
+     "t": 408.013
+    },
+    {
+     "w": "question",
+     "t": 408.367
+    },
+    {
+     "w": "is,",
+     "t": 408.957
+    },
+    {
+     "w": "who's",
+     "t": 409.37
+    },
+    {
+     "w": "afraid",
+     "t": 409.784
+    },
+    {
+     "w": "of",
+     "t": 410.256
+    },
+    {
+     "w": "it",
+     "t": 410.492
+    },
+    {
+     "w": "being",
+     "t": 410.728
+    },
+    {
+     "w": "read?",
+     "t": 411.141
+    }
+   ]
+  },
+  {
+   "id": "q7",
+   "text": "Everyone looked at Aquarius for a moment.",
+   "pre": 0.9,
+   "start": 412.873,
+   "end": 415.499,
+   "words": [
+    {
+     "w": "Everyone",
+     "t": 412.873
+    },
+    {
+     "w": "looked",
+     "t": 413.388
+    },
+    {
+     "w": "at",
+     "t": 413.8
+    },
+    {
+     "w": "Aquarius",
+     "t": 414.006
+    },
+    {
+     "w": "for",
+     "t": 414.521
+    },
+    {
+     "w": "a",
+     "t": 414.778
+    },
+    {
+     "w": "moment.",
+     "t": 414.933
+    }
+   ]
+  },
+  {
+   "id": "q8",
+   "text": "That's what you said about the pigeons, said Sagittarius.",
+   "pre": 0.1,
+   "start": 415.899,
+   "end": 419.644,
+   "words": [
+    {
+     "w": "That's",
+     "t": 415.899
+    },
+    {
+     "w": "what",
+     "t": 416.321
+    },
+    {
+     "w": "you",
+     "t": 416.638
+    },
+    {
+     "w": "said",
+     "t": 416.901
+    },
+    {
+     "w": "about",
+     "t": 417.218
+    },
+    {
+     "w": "the",
+     "t": 417.587
+    },
+    {
+     "w": "pigeons,",
+     "t": 417.851
+    },
+    {
+     "w": "said",
+     "t": 418.484
+    },
+    {
+     "w": "Sagittarius.",
+     "t": 418.8
+    }
+   ]
+  },
+  {
+   "id": "q9",
+   "text": "Aquarius just shrugged. People usually understand Aquarius about one day late. Tonight, it took ten minutes.",
+   "pre": 0.4,
+   "start": 420.344,
+   "end": 429.509,
+   "words": [
+    {
+     "w": "Aquarius",
+     "t": 420.344
+    },
+    {
+     "w": "just",
+     "t": 421.034
+    },
+    {
+     "w": "shrugged.",
+     "t": 421.447
+    },
+    {
+     "w": "People",
+     "t": 422.343
+    },
+    {
+     "w": "usually",
+     "t": 422.894
+    },
+    {
+     "w": "understand",
+     "t": 423.514
+    },
+    {
+     "w": "Aquarius",
+     "t": 424.341
+    },
+    {
+     "w": "about",
+     "t": 425.03
+    },
+    {
+     "w": "one",
+     "t": 425.512
+    },
+    {
+     "w": "day",
+     "t": 425.857
+    },
+    {
+     "w": "late.",
+     "t": 426.201
+    },
+    {
+     "w": "Tonight,",
+     "t": 426.822
+    },
+    {
+     "w": "it",
+     "t": 427.648
+    },
+    {
+     "w": "took",
+     "t": 427.924
+    },
+    {
+     "w": "ten",
+     "t": 428.338
+    },
+    {
+     "w": "minutes.",
+     "t": 428.682
+    }
+   ]
+  },
+  {
+   "id": "q10",
+   "text": "Capricorn checked the time.",
+   "pre": 0.5,
+   "start": 430.309,
+   "end": 431.983,
+   "words": [
+    {
+     "w": "Capricorn",
+     "t": 430.309
+    },
+    {
+     "w": "checked",
+     "t": 430.851
+    },
+    {
+     "w": "the",
+     "t": 431.294
+    },
+    {
+     "w": "time.",
+     "t": 431.54
+    }
+   ]
+  },
+  {
+   "id": "q11",
+   "text": "Capricorn never chases a lie. A lie is heavy, and holding it up is work. Capricorn knows exactly how long people can work without a break.",
+   "start": 432.283,
+   "end": 444.239,
+   "words": [
+    {
+     "w": "Capricorn",
+     "t": 432.283
+    },
+    {
+     "w": "never",
+     "t": 433.044
+    },
+    {
+     "w": "chases",
+     "t": 433.527
+    },
+    {
+     "w": "a",
+     "t": 434.08
+    },
+    {
+     "w": "lie.",
+     "t": 434.288
+    },
+    {
+     "w": "A",
+     "t": 434.84
+    },
+    {
+     "w": "lie",
+     "t": 435.048
+    },
+    {
+     "w": "is",
+     "t": 435.393
+    },
+    {
+     "w": "heavy,",
+     "t": 435.67
+    },
+    {
+     "w": "and",
+     "t": 436.361
+    },
+    {
+     "w": "holding",
+     "t": 436.706
+    },
+    {
+     "w": "it",
+     "t": 437.328
+    },
+    {
+     "w": "up",
+     "t": 437.605
+    },
+    {
+     "w": "is",
+     "t": 437.881
+    },
+    {
+     "w": "work.",
+     "t": 438.157
+    },
+    {
+     "w": "Capricorn",
+     "t": 438.779
+    },
+    {
+     "w": "knows",
+     "t": 439.539
+    },
+    {
+     "w": "exactly",
+     "t": 440.023
+    },
+    {
+     "w": "how",
+     "t": 440.645
+    },
+    {
+     "w": "long",
+     "t": 440.991
+    },
+    {
+     "w": "people",
+     "t": 441.405
+    },
+    {
+     "w": "can",
+     "t": 441.958
+    },
+    {
+     "w": "work",
+     "t": 442.304
+    },
+    {
+     "w": "without",
+     "t": 442.718
+    },
+    {
+     "w": "a",
+     "t": 443.34
+    },
+    {
+     "w": "break.",
+     "t": 443.547
+    }
+   ]
+  },
+  {
+   "id": "q12",
+   "text": "So Capricorn put an empty plate in the middle of the table. I'll turn off the lights for ten seconds. If you have it, leave it here. I won't ask a single question.",
+   "pre": 0.3,
+   "start": 444.839,
+   "end": 457.51,
+   "words": [
+    {
+     "w": "So",
+     "t": 444.839
+    },
+    {
+     "w": "Capricorn",
+     "t": 445.083
+    },
+    {
+     "w": "put",
+     "t": 445.757
+    },
+    {
+     "w": "an",
+     "t": 446.063
+    },
+    {
+     "w": "empty",
+     "t": 446.308
+    },
+    {
+     "w": "plate",
+     "t": 446.736
+    },
+    {
+     "w": "in",
+     "t": 447.165
+    },
+    {
+     "w": "the",
+     "t": 447.409
+    },
+    {
+     "w": "middle",
+     "t": 447.716
+    },
+    {
+     "w": "of",
+     "t": 448.205
+    },
+    {
+     "w": "the",
+     "t": 448.45
+    },
+    {
+     "w": "table.",
+     "t": 448.756
+    },
+    {
+     "w": "I'll",
+     "t": 449.368
+    },
+    {
+     "w": "turn",
+     "t": 449.736
+    },
+    {
+     "w": "off",
+     "t": 450.103
+    },
+    {
+     "w": "the",
+     "t": 450.409
+    },
+    {
+     "w": "lights",
+     "t": 450.715
+    },
+    {
+     "w": "for",
+     "t": 451.205
+    },
+    {
+     "w": "ten",
+     "t": 451.511
+    },
+    {
+     "w": "seconds.",
+     "t": 451.817
+    },
+    {
+     "w": "If",
+     "t": 452.551
+    },
+    {
+     "w": "you",
+     "t": 452.796
+    },
+    {
+     "w": "have",
+     "t": 453.102
+    },
+    {
+     "w": "it,",
+     "t": 453.47
+    },
+    {
+     "w": "leave",
+     "t": 453.898
+    },
+    {
+     "w": "it",
+     "t": 454.327
+    },
+    {
+     "w": "here.",
+     "t": 454.571
+    },
+    {
+     "w": "I",
+     "t": 455.122
+    },
+    {
+     "w": "won't",
+     "t": 455.306
+    },
+    {
+     "w": "ask",
+     "t": 455.734
+    },
+    {
+     "w": "a",
+     "t": 456.04
+    },
+    {
+     "w": "single",
+     "t": 456.224
+    },
+    {
+     "w": "question.",
+     "t": 456.714
+    }
+   ]
+  },
+  {
+   "id": "q13",
+   "text": "Nobody breathed.",
+   "pre": 0.5,
+   "start": 458.31,
+   "end": 459.449,
+   "words": [
+    {
+     "w": "Nobody",
+     "t": 458.31
+    },
+    {
+     "w": "breathed.",
+     "t": 458.744
+    }
+   ]
+  },
+  {
+   "id": "q14",
+   "text": "And the lights went out.",
+   "pre": 0.3,
+   "start": 460.049,
+   "end": 461.249,
+   "words": [
+    {
+     "w": "And",
+     "t": 460.049
+    },
+    {
+     "w": "the",
+     "t": 460.236
+    },
+    {
+     "w": "lights",
+     "t": 460.424
+    },
+    {
+     "w": "went",
+     "t": 460.724
+    },
+    {
+     "w": "out.",
+     "t": 460.949
+    }
+   ]
+  },
+  {
+   "id": "q15",
+   "text": "A chair creaked.",
+   "pre": 1.6,
+   "start": 463.149,
+   "end": 464.111,
+   "words": [
+    {
+     "w": "A",
+     "t": 463.149
+    },
+    {
+     "w": "chair",
+     "t": 463.28
+    },
+    {
+     "w": "creaked.",
+     "t": 463.586
+    }
+   ]
+  },
+  {
+   "id": "q16",
+   "text": "Something soft brushed against the table.",
+   "pre": 1.1,
+   "start": 465.511,
+   "end": 468.039,
+   "words": [
+    {
+     "w": "Something",
+     "t": 465.511
+    },
+    {
+     "w": "soft",
+     "t": 466.067
+    },
+    {
+     "w": "brushed",
+     "t": 466.37
+    },
+    {
+     "w": "against",
+     "t": 466.826
+    },
+    {
+     "w": "the",
+     "t": 467.281
+    },
+    {
+     "w": "table.",
+     "t": 467.533
+    }
+   ]
+  },
+  {
+   "id": "q17",
+   "text": "And someone, very quietly, sighed.",
+   "pre": 1.1,
+   "start": 469.439,
+   "end": 471.696,
+   "words": [
+    {
+     "w": "And",
+     "t": 469.439
+    },
+    {
+     "w": "someone,",
+     "t": 469.684
+    },
+    {
+     "w": "very",
+     "t": 470.273
+    },
+    {
+     "w": "quietly,",
+     "t": 470.567
+    },
+    {
+     "w": "sighed.",
+     "t": 471.156
+    }
+   ]
+  },
+  {
+   "id": "q18",
+   "text": "The letter was on the plate.",
+   "pre": 1.6,
+   "start": 473.596,
+   "end": 475.213,
+   "words": [
+    {
+     "w": "The",
+     "t": 473.596
+    },
+    {
+     "w": "letter",
+     "t": 473.815
+    },
+    {
+     "w": "was",
+     "t": 474.164
+    },
+    {
+     "w": "on",
+     "t": 474.383
+    },
+    {
+     "w": "the",
+     "t": 474.558
+    },
+    {
+     "w": "plate.",
+     "t": 474.776
+    }
+   ]
+  },
+  {
+   "id": "q19",
+   "text": "The seal was cracked, but the letter had never been opened. And caught in the wax, there was one single thread. A rose-colored thread.",
+   "pre": 0.4,
+   "start": 475.913,
+   "end": 486.147,
+   "words": [
+    {
+     "w": "The",
+     "t": 475.913
+    },
+    {
+     "w": "seal",
+     "t": 476.218
+    },
+    {
+     "w": "was",
+     "t": 476.583
+    },
+    {
+     "w": "cracked,",
+     "t": 476.888
+    },
+    {
+     "w": "but",
+     "t": 477.619
+    },
+    {
+     "w": "the",
+     "t": 477.924
+    },
+    {
+     "w": "letter",
+     "t": 478.228
+    },
+    {
+     "w": "had",
+     "t": 478.716
+    },
+    {
+     "w": "never",
+     "t": 479.02
+    },
+    {
+     "w": "been",
+     "t": 479.447
+    },
+    {
+     "w": "opened.",
+     "t": 479.812
+    },
+    {
+     "w": "And",
+     "t": 480.482
+    },
+    {
+     "w": "caught",
+     "t": 480.787
+    },
+    {
+     "w": "in",
+     "t": 481.274
+    },
+    {
+     "w": "the",
+     "t": 481.518
+    },
+    {
+     "w": "wax,",
+     "t": 481.822
+    },
+    {
+     "w": "there",
+     "t": 482.31
+    },
+    {
+     "w": "was",
+     "t": 482.736
+    },
+    {
+     "w": "one",
+     "t": 483.041
+    },
+    {
+     "w": "single",
+     "t": 483.345
+    },
+    {
+     "w": "thread.",
+     "t": 483.833
+    },
+    {
+     "w": "A",
+     "t": 484.503
+    },
+    {
+     "w": "rose-colored",
+     "t": 484.685
+    },
+    {
+     "w": "thread.",
+     "t": 485.477
+    }
+   ]
+  },
+  {
+   "id": "q20",
+   "text": "Pause here. Look at the table. Who is wearing rose?",
+   "pre": 0.5,
+   "start": 486.947,
+   "end": 490.436,
+   "words": [
+    {
+     "w": "Pause",
+     "t": 486.947
+    },
+    {
+     "w": "here.",
+     "t": 487.307
+    },
+    {
+     "w": "Look",
+     "t": 487.768
+    },
+    {
+     "w": "at",
+     "t": 488.076
+    },
+    {
+     "w": "the",
+     "t": 488.281
+    },
+    {
+     "w": "table.",
+     "t": 488.538
+    },
+    {
+     "w": "Who",
+     "t": 489.051
+    },
+    {
+     "w": "is",
+     "t": 489.307
+    },
+    {
+     "w": "wearing",
+     "t": 489.513
+    },
+    {
+     "w": "rose?",
+     "t": 489.974
+    }
+   ]
+  },
+  {
+   "id": "t1",
+   "text": "Libra didn't stand up. Libra just said, I took it.",
+   "pre": 2.4,
+   "start": 493.136,
+   "end": 497.157,
+   "words": [
+    {
+     "w": "Libra",
+     "t": 493.136
+    },
+    {
+     "w": "didn't",
+     "t": 493.556
+    },
+    {
+     "w": "stand",
+     "t": 494.036
+    },
+    {
+     "w": "up.",
+     "t": 494.457
+    },
+    {
+     "w": "Libra",
+     "t": 494.877
+    },
+    {
+     "w": "just",
+     "t": 495.297
+    },
+    {
+     "w": "said,",
+     "t": 495.657
+    },
+    {
+     "w": "I",
+     "t": 496.197
+    },
+    {
+     "w": "took",
+     "t": 496.377
+    },
+    {
+     "w": "it.",
+     "t": 496.737
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "text": "Libra hates fighting. But what Libra hates even more, is the silence after a fight. So sometimes, Libra folds the truth very neatly, and hides it in an inside pocket.",
+   "pre": 0.7,
+   "start": 498.157,
+   "end": 513.074,
+   "words": [
+    {
+     "w": "Libra",
+     "t": 498.157
+    },
+    {
+     "w": "hates",
+     "t": 498.657
+    },
+    {
+     "w": "fighting.",
+     "t": 499.157
+    },
+    {
+     "w": "But",
+     "t": 500.084
+    },
+    {
+     "w": "what",
+     "t": 500.441
+    },
+    {
+     "w": "Libra",
+     "t": 500.869
+    },
+    {
+     "w": "hates",
+     "t": 501.369
+    },
+    {
+     "w": "even",
+     "t": 501.869
+    },
+    {
+     "w": "more,",
+     "t": 502.297
+    },
+    {
+     "w": "is",
+     "t": 502.939
+    },
+    {
+     "w": "the",
+     "t": 503.225
+    },
+    {
+     "w": "silence",
+     "t": 503.582
+    },
+    {
+     "w": "after",
+     "t": 504.224
+    },
+    {
+     "w": "a",
+     "t": 504.724
+    },
+    {
+     "w": "fight.",
+     "t": 504.938
+    },
+    {
+     "w": "So",
+     "t": 505.652
+    },
+    {
+     "w": "sometimes,",
+     "t": 505.937
+    },
+    {
+     "w": "Libra",
+     "t": 506.936
+    },
+    {
+     "w": "folds",
+     "t": 507.436
+    },
+    {
+     "w": "the",
+     "t": 507.936
+    },
+    {
+     "w": "truth",
+     "t": 508.292
+    },
+    {
+     "w": "very",
+     "t": 508.792
+    },
+    {
+     "w": "neatly,",
+     "t": 509.22
+    },
+    {
+     "w": "and",
+     "t": 510.005
+    },
+    {
+     "w": "hides",
+     "t": 510.362
+    },
+    {
+     "w": "it",
+     "t": 510.862
+    },
+    {
+     "w": "in",
+     "t": 511.147
+    },
+    {
+     "w": "an",
+     "t": 511.433
+    },
+    {
+     "w": "inside",
+     "t": 511.718
+    },
+    {
+     "w": "pocket.",
+     "t": 512.289
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "text": "You wrote a letter like that last year, Libra told Cancer. We read it. Everyone cried. And then we didn't speak for three months. I just wanted one good night.",
+   "pre": 0.3,
+   "start": 513.674,
+   "end": 526.281,
+   "words": [
+    {
+     "w": "You",
+     "t": 513.674
+    },
+    {
+     "w": "wrote",
+     "t": 513.986
+    },
+    {
+     "w": "a",
+     "t": 514.423
+    },
+    {
+     "w": "letter",
+     "t": 514.611
+    },
+    {
+     "w": "like",
+     "t": 515.11
+    },
+    {
+     "w": "that",
+     "t": 515.484
+    },
+    {
+     "w": "last",
+     "t": 515.859
+    },
+    {
+     "w": "year,",
+     "t": 516.233
+    },
+    {
+     "w": "Libra",
+     "t": 516.795
+    },
+    {
+     "w": "told",
+     "t": 517.232
+    },
+    {
+     "w": "Cancer.",
+     "t": 517.606
+    },
+    {
+     "w": "We",
+     "t": 518.293
+    },
+    {
+     "w": "read",
+     "t": 518.542
+    },
+    {
+     "w": "it.",
+     "t": 518.917
+    },
+    {
+     "w": "Everyone",
+     "t": 519.354
+    },
+    {
+     "w": "cried.",
+     "t": 519.978
+    },
+    {
+     "w": "And",
+     "t": 520.602
+    },
+    {
+     "w": "then",
+     "t": 520.914
+    },
+    {
+     "w": "we",
+     "t": 521.288
+    },
+    {
+     "w": "didn't",
+     "t": 521.538
+    },
+    {
+     "w": "speak",
+     "t": 522.037
+    },
+    {
+     "w": "for",
+     "t": 522.474
+    },
+    {
+     "w": "three",
+     "t": 522.786
+    },
+    {
+     "w": "months.",
+     "t": 523.223
+    },
+    {
+     "w": "I",
+     "t": 523.909
+    },
+    {
+     "w": "just",
+     "t": 524.097
+    },
+    {
+     "w": "wanted",
+     "t": 524.471
+    },
+    {
+     "w": "one",
+     "t": 524.97
+    },
+    {
+     "w": "good",
+     "t": 525.282
+    },
+    {
+     "w": "night.",
+     "t": 525.657
+    }
+   ]
+  },
+  {
+   "id": "t4",
+   "text": "Now, go back to the beginning.",
+   "pre": 0.6,
+   "start": 527.181,
+   "end": 528.926,
+   "words": [
+    {
+     "w": "Now,",
+     "t": 527.181
+    },
+    {
+     "w": "go",
+     "t": 527.521
+    },
+    {
+     "w": "back",
+     "t": 527.692
+    },
+    {
+     "w": "to",
+     "t": 527.947
+    },
+    {
+     "w": "the",
+     "t": 528.117
+    },
+    {
+     "w": "beginning.",
+     "t": 528.33
+    }
+   ]
+  },
+  {
+   "id": "t5",
+   "text": "Maybe it just fell. Nobody had said anything about falling. Everyone else said, it's gone.",
+   "pre": 0.2,
+   "start": 529.426,
+   "end": 536.606,
+   "words": [
+    {
+     "w": "Maybe",
+     "t": 529.426
+    },
+    {
+     "w": "it",
+     "t": 529.867
+    },
+    {
+     "w": "just",
+     "t": 530.119
+    },
+    {
+     "w": "fell.",
+     "t": 530.497
+    },
+    {
+     "w": "Nobody",
+     "t": 531.064
+    },
+    {
+     "w": "had",
+     "t": 531.568
+    },
+    {
+     "w": "said",
+     "t": 531.883
+    },
+    {
+     "w": "anything",
+     "t": 532.26
+    },
+    {
+     "w": "about",
+     "t": 532.89
+    },
+    {
+     "w": "falling.",
+     "t": 533.331
+    },
+    {
+     "w": "Everyone",
+     "t": 534.087
+    },
+    {
+     "w": "else",
+     "t": 534.717
+    },
+    {
+     "w": "said,",
+     "t": 535.095
+    },
+    {
+     "w": "it's",
+     "t": 535.662
+    },
+    {
+     "w": "gone.",
+     "t": 536.039
+    }
+   ]
+  },
+  {
+   "id": "t6",
+   "text": "And when the lightning struck, one chair was empty. The one right next to Cancer.",
+   "pre": 0.3,
+   "start": 537.206,
+   "end": 543.058,
+   "words": [
+    {
+     "w": "And",
+     "t": 537.206
+    },
+    {
+     "w": "when",
+     "t": 537.49
+    },
+    {
+     "w": "the",
+     "t": 537.831
+    },
+    {
+     "w": "lightning",
+     "t": 538.115
+    },
+    {
+     "w": "struck,",
+     "t": 538.74
+    },
+    {
+     "w": "one",
+     "t": 539.365
+    },
+    {
+     "w": "chair",
+     "t": 539.649
+    },
+    {
+     "w": "was",
+     "t": 540.047
+    },
+    {
+     "w": "empty.",
+     "t": 540.331
+    },
+    {
+     "w": "The",
+     "t": 540.899
+    },
+    {
+     "w": "one",
+     "t": 541.183
+    },
+    {
+     "w": "right",
+     "t": 541.467
+    },
+    {
+     "w": "next",
+     "t": 541.865
+    },
+    {
+     "w": "to",
+     "t": 542.206
+    },
+    {
+     "w": "Cancer.",
+     "t": 542.433
+    }
+   ]
+  },
+  {
+   "id": "t7",
+   "text": "Here's the strange part. Libra notices a lie faster than almost anyone. Libra just doesn't say it. Libra smiles, changes the subject, and carries it alone for the rest of the night.",
+   "pre": 0.5,
+   "start": 543.858,
+   "end": 559.488,
+   "words": [
+    {
+     "w": "Here's",
+     "t": 543.858
+    },
+    {
+     "w": "the",
+     "t": 544.411
+    },
+    {
+     "w": "strange",
+     "t": 544.757
+    },
+    {
+     "w": "part.",
+     "t": 545.38
+    },
+    {
+     "w": "Libra",
+     "t": 546.002
+    },
+    {
+     "w": "notices",
+     "t": 546.486
+    },
+    {
+     "w": "a",
+     "t": 547.109
+    },
+    {
+     "w": "lie",
+     "t": 547.316
+    },
+    {
+     "w": "faster",
+     "t": 547.662
+    },
+    {
+     "w": "than",
+     "t": 548.215
+    },
+    {
+     "w": "almost",
+     "t": 548.63
+    },
+    {
+     "w": "anyone.",
+     "t": 549.183
+    },
+    {
+     "w": "Libra",
+     "t": 549.944
+    },
+    {
+     "w": "just",
+     "t": 550.428
+    },
+    {
+     "w": "doesn't",
+     "t": 550.843
+    },
+    {
+     "w": "say",
+     "t": 551.466
+    },
+    {
+     "w": "it.",
+     "t": 551.811
+    },
+    {
+     "w": "Libra",
+     "t": 552.296
+    },
+    {
+     "w": "smiles,",
+     "t": 552.78
+    },
+    {
+     "w": "changes",
+     "t": 553.54
+    },
+    {
+     "w": "the",
+     "t": 554.163
+    },
+    {
+     "w": "subject,",
+     "t": 554.509
+    },
+    {
+     "w": "and",
+     "t": 555.339
+    },
+    {
+     "w": "carries",
+     "t": 555.684
+    },
+    {
+     "w": "it",
+     "t": 556.307
+    },
+    {
+     "w": "alone",
+     "t": 556.583
+    },
+    {
+     "w": "for",
+     "t": 557.068
+    },
+    {
+     "w": "the",
+     "t": 557.413
+    },
+    {
+     "w": "rest",
+     "t": 557.759
+    },
+    {
+     "w": "of",
+     "t": 558.174
+    },
+    {
+     "w": "the",
+     "t": 558.451
+    },
+    {
+     "w": "night.",
+     "t": 558.797
+    }
+   ]
+  },
+  {
+   "id": "u3",
+   "text": "So, a white lie. Told to protect someone. I think maybe, sometimes, depending on the moment, it can be forgiven. What do you say? Forgive Libra, or not?",
+   "pre": 0.5,
+   "start": 560.288,
+   "end": 573.072,
+   "words": [
+    {
+     "w": "So,",
+     "t": 560.288
+    },
+    {
+     "w": "a",
+     "t": 560.733
+    },
+    {
+     "w": "white",
+     "t": 560.924
+    },
+    {
+     "w": "lie.",
+     "t": 561.369
+    },
+    {
+     "w": "Told",
+     "t": 561.878
+    },
+    {
+     "w": "to",
+     "t": 562.26
+    },
+    {
+     "w": "protect",
+     "t": 562.514
+    },
+    {
+     "w": "someone.",
+     "t": 563.087
+    },
+    {
+     "w": "I",
+     "t": 563.85
+    },
+    {
+     "w": "think",
+     "t": 564.041
+    },
+    {
+     "w": "maybe,",
+     "t": 564.486
+    },
+    {
+     "w": "sometimes,",
+     "t": 565.122
+    },
+    {
+     "w": "depending",
+     "t": 566.012
+    },
+    {
+     "w": "on",
+     "t": 566.712
+    },
+    {
+     "w": "the",
+     "t": 566.966
+    },
+    {
+     "w": "moment,",
+     "t": 567.284
+    },
+    {
+     "w": "it",
+     "t": 567.984
+    },
+    {
+     "w": "can",
+     "t": 568.238
+    },
+    {
+     "w": "be",
+     "t": 568.556
+    },
+    {
+     "w": "forgiven.",
+     "t": 568.811
+    },
+    {
+     "w": "What",
+     "t": 569.638
+    },
+    {
+     "w": "do",
+     "t": 570.019
+    },
+    {
+     "w": "you",
+     "t": 570.274
+    },
+    {
+     "w": "say?",
+     "t": 570.592
+    },
+    {
+     "w": "Forgive",
+     "t": 571.101
+    },
+    {
+     "w": "Libra,",
+     "t": 571.673
+    },
+    {
+     "w": "or",
+     "t": 572.309
+    },
+    {
+     "w": "not?",
+     "t": 572.563
+    }
+   ]
+  },
+  {
+   "id": "r1",
+   "text": "The story could have ended there. But then, Taurus put down the cup.",
+   "pre": 1.2,
+   "start": 574.572,
+   "end": 579.408,
+   "words": [
+    {
+     "w": "The",
+     "t": 574.572
+    },
+    {
+     "w": "story",
+     "t": 574.847
+    },
+    {
+     "w": "could",
+     "t": 575.232
+    },
+    {
+     "w": "have",
+     "t": 575.616
+    },
+    {
+     "w": "ended",
+     "t": 575.946
+    },
+    {
+     "w": "there.",
+     "t": 576.331
+    },
+    {
+     "w": "But",
+     "t": 576.88
+    },
+    {
+     "w": "then,",
+     "t": 577.155
+    },
+    {
+     "w": "Taurus",
+     "t": 577.649
+    },
+    {
+     "w": "put",
+     "t": 578.089
+    },
+    {
+     "w": "down",
+     "t": 578.364
+    },
+    {
+     "w": "the",
+     "t": 578.694
+    },
+    {
+     "w": "cup.",
+     "t": 578.968
+    }
+   ]
+  },
+  {
+   "id": "r2",
+   "text": "I knew about the letter, said Taurus. That's not what I was waiting for.",
+   "pre": 0.3,
+   "start": 580.008,
+   "end": 585.173,
+   "words": [
+    {
+     "w": "I",
+     "t": 580.008
+    },
+    {
+     "w": "knew",
+     "t": 580.175
+    },
+    {
+     "w": "about",
+     "t": 580.508
+    },
+    {
+     "w": "the",
+     "t": 580.897
+    },
+    {
+     "w": "letter,",
+     "t": 581.174
+    },
+    {
+     "w": "said",
+     "t": 581.785
+    },
+    {
+     "w": "Taurus.",
+     "t": 582.119
+    },
+    {
+     "w": "That's",
+     "t": 582.729
+    },
+    {
+     "w": "not",
+     "t": 583.174
+    },
+    {
+     "w": "what",
+     "t": 583.452
+    },
+    {
+     "w": "I",
+     "t": 583.785
+    },
+    {
+     "w": "was",
+     "t": 583.951
+    },
+    {
+     "w": "waiting",
+     "t": 584.229
+    },
+    {
+     "w": "for.",
+     "t": 584.729
+    }
+   ]
+  },
+  {
+   "id": "r3",
+   "text": "And Taurus turned to Cancer. You said, I'm fine.",
+   "pre": 0.5,
+   "start": 585.973,
+   "end": 589.668,
+   "words": [
+    {
+     "w": "And",
+     "t": 585.973
+    },
+    {
+     "w": "Taurus",
+     "t": 586.262
+    },
+    {
+     "w": "turned",
+     "t": 586.724
+    },
+    {
+     "w": "to",
+     "t": 587.186
+    },
+    {
+     "w": "Cancer.",
+     "t": 587.417
+    },
+    {
+     "w": "You",
+     "t": 588.052
+    },
+    {
+     "w": "said,",
+     "t": 588.341
+    },
+    {
+     "w": "I'm",
+     "t": 588.86
+    },
+    {
+     "w": "fine.",
+     "t": 589.149
+    }
+   ]
+  },
+  {
+   "id": "r4",
+   "text": "At the start, I told you someone at this table was lying. It was never just one. One of them hid a letter. The other one hid themselves.",
+   "pre": 1.3,
+   "start": 591.268,
+   "end": 602.056,
+   "words": [
+    {
+     "w": "At",
+     "t": 591.268
+    },
+    {
+     "w": "the",
+     "t": 591.515
+    },
+    {
+     "w": "start,",
+     "t": 591.823
+    },
+    {
+     "w": "I",
+     "t": 592.44
+    },
+    {
+     "w": "told",
+     "t": 592.625
+    },
+    {
+     "w": "you",
+     "t": 592.994
+    },
+    {
+     "w": "someone",
+     "t": 593.303
+    },
+    {
+     "w": "at",
+     "t": 593.857
+    },
+    {
+     "w": "this",
+     "t": 594.104
+    },
+    {
+     "w": "table",
+     "t": 594.474
+    },
+    {
+     "w": "was",
+     "t": 594.905
+    },
+    {
+     "w": "lying.",
+     "t": 595.214
+    },
+    {
+     "w": "It",
+     "t": 595.83
+    },
+    {
+     "w": "was",
+     "t": 596.077
+    },
+    {
+     "w": "never",
+     "t": 596.385
+    },
+    {
+     "w": "just",
+     "t": 596.816
+    },
+    {
+     "w": "one.",
+     "t": 597.186
+    },
+    {
+     "w": "One",
+     "t": 597.679
+    },
+    {
+     "w": "of",
+     "t": 597.987
+    },
+    {
+     "w": "them",
+     "t": 598.234
+    },
+    {
+     "w": "hid",
+     "t": 598.604
+    },
+    {
+     "w": "a",
+     "t": 598.912
+    },
+    {
+     "w": "letter.",
+     "t": 599.097
+    },
+    {
+     "w": "The",
+     "t": 599.775
+    },
+    {
+     "w": "other",
+     "t": 600.083
+    },
+    {
+     "w": "one",
+     "t": 600.515
+    },
+    {
+     "w": "hid",
+     "t": 600.823
+    },
+    {
+     "w": "themselves.",
+     "t": 601.131
+    }
+   ]
+  },
+  {
+   "id": "r5",
+   "text": "Cancer opened it. There was no goodbye inside. No blame. Just one line.",
+   "pre": 0.6,
+   "start": 602.956,
+   "end": 609.057,
+   "words": [
+    {
+     "w": "Cancer",
+     "t": 602.956
+    },
+    {
+     "w": "opened",
+     "t": 603.481
+    },
+    {
+     "w": "it.",
+     "t": 604.006
+    },
+    {
+     "w": "There",
+     "t": 604.465
+    },
+    {
+     "w": "was",
+     "t": 604.924
+    },
+    {
+     "w": "no",
+     "t": 605.252
+    },
+    {
+     "w": "goodbye",
+     "t": 605.515
+    },
+    {
+     "w": "inside.",
+     "t": 606.105
+    },
+    {
+     "w": "No",
+     "t": 606.827
+    },
+    {
+     "w": "blame.",
+     "t": 607.089
+    },
+    {
+     "w": "Just",
+     "t": 607.745
+    },
+    {
+     "w": "one",
+     "t": 608.139
+    },
+    {
+     "w": "line.",
+     "t": 608.467
+    }
+   ]
+  },
+  {
+   "id": "r6",
+   "text": "I told you all I was okay this year. I wasn't. Tonight, I want to say it out loud.",
+   "pre": 0.6,
+   "start": 609.957,
+   "end": 616.8,
+   "words": [
+    {
+     "w": "I",
+     "t": 609.957
+    },
+    {
+     "w": "told",
+     "t": 610.144
+    },
+    {
+     "w": "you",
+     "t": 610.517
+    },
+    {
+     "w": "all",
+     "t": 610.828
+    },
+    {
+     "w": "I",
+     "t": 611.139
+    },
+    {
+     "w": "was",
+     "t": 611.326
+    },
+    {
+     "w": "okay",
+     "t": 611.637
+    },
+    {
+     "w": "this",
+     "t": 612.01
+    },
+    {
+     "w": "year.",
+     "t": 612.383
+    },
+    {
+     "w": "I",
+     "t": 612.943
+    },
+    {
+     "w": "wasn't.",
+     "t": 613.13
+    },
+    {
+     "w": "Tonight,",
+     "t": 613.814
+    },
+    {
+     "w": "I",
+     "t": 614.56
+    },
+    {
+     "w": "want",
+     "t": 614.747
+    },
+    {
+     "w": "to",
+     "t": 615.12
+    },
+    {
+     "w": "say",
+     "t": 615.369
+    },
+    {
+     "w": "it",
+     "t": 615.68
+    },
+    {
+     "w": "out",
+     "t": 615.929
+    },
+    {
+     "w": "loud.",
+     "t": 616.24
+    }
+   ]
+  },
+  {
+   "id": "r7",
+   "text": "Nobody tried to find the perfect answer.",
+   "pre": 1.5,
+   "start": 618.6,
+   "end": 621.183,
+   "words": [
+    {
+     "w": "Nobody",
+     "t": 618.6
+    },
+    {
+     "w": "tried",
+     "t": 619.013
+    },
+    {
+     "w": "to",
+     "t": 619.375
+    },
+    {
+     "w": "find",
+     "t": 619.581
+    },
+    {
+     "w": "the",
+     "t": 619.891
+    },
+    {
+     "w": "perfect",
+     "t": 620.15
+    },
+    {
+     "w": "answer.",
+     "t": 620.615
+    }
+   ]
+  },
+  {
+   "id": "r8",
+   "text": "Sagittarius passed the bread. Aries got up, and sat down closer. Libra said, I'm sorry.",
+   "pre": 0.2,
+   "start": 621.683,
+   "end": 629.423,
+   "words": [
+    {
+     "w": "Sagittarius",
+     "t": 621.683
+    },
+    {
+     "w": "passed",
+     "t": 622.573
+    },
+    {
+     "w": "the",
+     "t": 623.121
+    },
+    {
+     "w": "bread.",
+     "t": 623.464
+    },
+    {
+     "w": "Aries",
+     "t": 624.149
+    },
+    {
+     "w": "got",
+     "t": 624.628
+    },
+    {
+     "w": "up,",
+     "t": 624.971
+    },
+    {
+     "w": "and",
+     "t": 625.45
+    },
+    {
+     "w": "sat",
+     "t": 625.793
+    },
+    {
+     "w": "down",
+     "t": 626.135
+    },
+    {
+     "w": "closer.",
+     "t": 626.546
+    },
+    {
+     "w": "Libra",
+     "t": 627.3
+    },
+    {
+     "w": "said,",
+     "t": 627.779
+    },
+    {
+     "w": "I'm",
+     "t": 628.396
+    },
+    {
+     "w": "sorry.",
+     "t": 628.738
+    }
+   ]
+  },
+  {
+   "id": "r9",
+   "text": "And that okay, from Taurus? It was never about the letter. It meant, I see you. And I'll be here when you're ready.",
+   "pre": 0.5,
+   "start": 630.223,
+   "end": 638.827,
+   "words": [
+    {
+     "w": "And",
+     "t": 630.223
+    },
+    {
+     "w": "that",
+     "t": 630.508
+    },
+    {
+     "w": "okay,",
+     "t": 630.85
+    },
+    {
+     "w": "from",
+     "t": 631.363
+    },
+    {
+     "w": "Taurus?",
+     "t": 631.704
+    },
+    {
+     "w": "It",
+     "t": 632.331
+    },
+    {
+     "w": "was",
+     "t": 632.559
+    },
+    {
+     "w": "never",
+     "t": 632.844
+    },
+    {
+     "w": "about",
+     "t": 633.243
+    },
+    {
+     "w": "the",
+     "t": 633.642
+    },
+    {
+     "w": "letter.",
+     "t": 633.927
+    },
+    {
+     "w": "It",
+     "t": 634.553
+    },
+    {
+     "w": "meant,",
+     "t": 634.781
+    },
+    {
+     "w": "I",
+     "t": 635.351
+    },
+    {
+     "w": "see",
+     "t": 635.522
+    },
+    {
+     "w": "you.",
+     "t": 635.807
+    },
+    {
+     "w": "And",
+     "t": 636.263
+    },
+    {
+     "w": "I'll",
+     "t": 636.548
+    },
+    {
+     "w": "be",
+     "t": 636.89
+    },
+    {
+     "w": "here",
+     "t": 637.118
+    },
+    {
+     "w": "when",
+     "t": 637.459
+    },
+    {
+     "w": "you're",
+     "t": 637.801
+    },
+    {
+     "w": "ready.",
+     "t": 638.257
+    }
+   ]
+  },
+  {
+   "id": "k0",
+   "text": "So, as promised. The five human lie detectors at this table.",
+   "pre": 1.2,
+   "start": 640.327,
+   "end": 645.116,
+   "words": [
+    {
+     "w": "So,",
+     "t": 640.327
+    },
+    {
+     "w": "as",
+     "t": 640.757
+    },
+    {
+     "w": "promised.",
+     "t": 641.002
+    },
+    {
+     "w": "The",
+     "t": 641.801
+    },
+    {
+     "w": "five",
+     "t": 642.108
+    },
+    {
+     "w": "human",
+     "t": 642.476
+    },
+    {
+     "w": "lie",
+     "t": 642.906
+    },
+    {
+     "w": "detectors",
+     "t": 643.213
+    },
+    {
+     "w": "at",
+     "t": 643.888
+    },
+    {
+     "w": "this",
+     "t": 644.134
+    },
+    {
+     "w": "table.",
+     "t": 644.502
+    }
+   ]
+  },
+  {
+   "id": "k5",
+   "text": "Number five. Capricorn. Doesn't catch you. Just waits, until you walk into your own confession.",
+   "pre": 0.4,
+   "start": 645.816,
+   "end": 653.505,
+   "words": [
+    {
+     "w": "Number",
+     "t": 645.816
+    },
+    {
+     "w": "five.",
+     "t": 646.325
+    },
+    {
+     "w": "Capricorn.",
+     "t": 646.896
+    },
+    {
+     "w": "Doesn't",
+     "t": 647.786
+    },
+    {
+     "w": "catch",
+     "t": 648.358
+    },
+    {
+     "w": "you.",
+     "t": 648.803
+    },
+    {
+     "w": "Just",
+     "t": 649.311
+    },
+    {
+     "w": "waits,",
+     "t": 649.692
+    },
+    {
+     "w": "until",
+     "t": 650.328
+    },
+    {
+     "w": "you",
+     "t": 650.772
+    },
+    {
+     "w": "walk",
+     "t": 651.09
+    },
+    {
+     "w": "into",
+     "t": 651.471
+    },
+    {
+     "w": "your",
+     "t": 651.853
+    },
+    {
+     "w": "own",
+     "t": 652.234
+    },
+    {
+     "w": "confession.",
+     "t": 652.552
+    }
+   ]
+  },
+  {
+   "id": "k4",
+   "text": "Number four. Virgo. Doesn't say a word. Just raises one eyebrow, and you know you're caught.",
+   "pre": 0.4,
+   "start": 654.205,
+   "end": 661.337,
+   "words": [
+    {
+     "w": "Number",
+     "t": 654.205
+    },
+    {
+     "w": "four.",
+     "t": 654.684
+    },
+    {
+     "w": "Virgo.",
+     "t": 655.224
+    },
+    {
+     "w": "Doesn't",
+     "t": 655.823
+    },
+    {
+     "w": "say",
+     "t": 656.362
+    },
+    {
+     "w": "a",
+     "t": 656.662
+    },
+    {
+     "w": "word.",
+     "t": 656.842
+    },
+    {
+     "w": "Just",
+     "t": 657.381
+    },
+    {
+     "w": "raises",
+     "t": 657.741
+    },
+    {
+     "w": "one",
+     "t": 658.221
+    },
+    {
+     "w": "eyebrow,",
+     "t": 658.52
+    },
+    {
+     "w": "and",
+     "t": 659.239
+    },
+    {
+     "w": "you",
+     "t": 659.539
+    },
+    {
+     "w": "know",
+     "t": 659.839
+    },
+    {
+     "w": "you're",
+     "t": 660.198
+    },
+    {
+     "w": "caught.",
+     "t": 660.678
+    }
+   ]
+  },
+  {
+   "id": "k3",
+   "text": "Number three. Pisces. Has no proof at all. Is right.",
+   "pre": 0.4,
+   "start": 662.037,
+   "end": 666.044,
+   "words": [
+    {
+     "w": "Number",
+     "t": 662.037
+    },
+    {
+     "w": "three.",
+     "t": 662.489
+    },
+    {
+     "w": "Pisces.",
+     "t": 663.053
+    },
+    {
+     "w": "Has",
+     "t": 663.674
+    },
+    {
+     "w": "no",
+     "t": 663.956
+    },
+    {
+     "w": "proof",
+     "t": 664.182
+    },
+    {
+     "w": "at",
+     "t": 664.577
+    },
+    {
+     "w": "all.",
+     "t": 664.803
+    },
+    {
+     "w": "Is",
+     "t": 665.254
+    },
+    {
+     "w": "right.",
+     "t": 665.48
+    }
+   ]
+  },
+  {
+   "id": "k2",
+   "text": "Number two. Scorpio. Yes, number two. I know. Scorpio always finds the lie, but sometimes, finds a few extra ones, too.",
+   "pre": 0.4,
+   "start": 666.744,
+   "end": 677.463,
+   "words": [
+    {
+     "w": "Number",
+     "t": 666.744
+    },
+    {
+     "w": "two.",
+     "t": 667.284
+    },
+    {
+     "w": "Scorpio.",
+     "t": 667.823
+    },
+    {
+     "w": "Yes,",
+     "t": 668.632
+    },
+    {
+     "w": "number",
+     "t": 669.171
+    },
+    {
+     "w": "two.",
+     "t": 669.71
+    },
+    {
+     "w": "I",
+     "t": 670.25
+    },
+    {
+     "w": "know.",
+     "t": 670.452
+    },
+    {
+     "w": "Scorpio",
+     "t": 671.059
+    },
+    {
+     "w": "always",
+     "t": 671.665
+    },
+    {
+     "w": "finds",
+     "t": 672.205
+    },
+    {
+     "w": "the",
+     "t": 672.677
+    },
+    {
+     "w": "lie,",
+     "t": 673.014
+    },
+    {
+     "w": "but",
+     "t": 673.553
+    },
+    {
+     "w": "sometimes,",
+     "t": 673.89
+    },
+    {
+     "w": "finds",
+     "t": 674.834
+    },
+    {
+     "w": "a",
+     "t": 675.306
+    },
+    {
+     "w": "few",
+     "t": 675.508
+    },
+    {
+     "w": "extra",
+     "t": 675.845
+    },
+    {
+     "w": "ones,",
+     "t": 676.317
+    },
+    {
+     "w": "too.",
+     "t": 676.924
+    }
+   ]
+  },
+  {
+   "id": "k1",
+   "text": "And number one. Taurus. Because Taurus heard what was said, heard what was hidden, and waited, without embarrassing anyone.",
+   "pre": 0.6,
+   "start": 678.363,
+   "end": 687.722,
+   "words": [
+    {
+     "w": "And",
+     "t": 678.363
+    },
+    {
+     "w": "number",
+     "t": 678.665
+    },
+    {
+     "w": "one.",
+     "t": 679.148
+    },
+    {
+     "w": "Taurus.",
+     "t": 679.631
+    },
+    {
+     "w": "Because",
+     "t": 680.295
+    },
+    {
+     "w": "Taurus",
+     "t": 680.839
+    },
+    {
+     "w": "heard",
+     "t": 681.322
+    },
+    {
+     "w": "what",
+     "t": 681.744
+    },
+    {
+     "w": "was",
+     "t": 682.107
+    },
+    {
+     "w": "said,",
+     "t": 682.408
+    },
+    {
+     "w": "heard",
+     "t": 682.952
+    },
+    {
+     "w": "what",
+     "t": 683.374
+    },
+    {
+     "w": "was",
+     "t": 683.737
+    },
+    {
+     "w": "hidden,",
+     "t": 684.039
+    },
+    {
+     "w": "and",
+     "t": 684.703
+    },
+    {
+     "w": "waited,",
+     "t": 685.005
+    },
+    {
+     "w": "without",
+     "t": 685.669
+    },
+    {
+     "w": "embarrassing",
+     "t": 686.212
+    },
+    {
+     "w": "anyone.",
+     "t": 687.058
+    }
+   ]
+  },
+  {
+   "id": "m0",
+   "text": "Not on the list? Don't worry. You have your own way.",
+   "pre": 0.5,
+   "start": 688.522,
+   "end": 691.936,
+   "words": [
+    {
+     "w": "Not",
+     "t": 688.522
+    },
+    {
+     "w": "on",
+     "t": 688.766
+    },
+    {
+     "w": "the",
+     "t": 688.961
+    },
+    {
+     "w": "list?",
+     "t": 689.205
+    },
+    {
+     "w": "Don't",
+     "t": 689.644
+    },
+    {
+     "w": "worry.",
+     "t": 689.985
+    },
+    {
+     "w": "You",
+     "t": 690.473
+    },
+    {
+     "w": "have",
+     "t": 690.717
+    },
+    {
+     "w": "your",
+     "t": 691.009
+    },
+    {
+     "w": "own",
+     "t": 691.302
+    },
+    {
+     "w": "way.",
+     "t": 691.546
+    }
+   ]
+  },
+  {
+   "id": "m1",
+   "text": "Gemini, you hear the second answer.",
+   "pre": 0.1,
+   "start": 692.336,
+   "end": 694.515,
+   "words": [
+    {
+     "w": "Gemini,",
+     "t": 692.336
+    },
+    {
+     "w": "you",
+     "t": 692.857
+    },
+    {
+     "w": "hear",
+     "t": 693.094
+    },
+    {
+     "w": "the",
+     "t": 693.378
+    },
+    {
+     "w": "second",
+     "t": 693.615
+    },
+    {
+     "w": "answer.",
+     "t": 693.994
+    }
+   ]
+  },
+  {
+   "id": "m2",
+   "text": "Leo, you see the acting.",
+   "start": 694.815,
+   "end": 696.4,
+   "words": [
+    {
+     "w": "Leo,",
+     "t": 694.815
+    },
+    {
+     "w": "you",
+     "t": 695.188
+    },
+    {
+     "w": "see",
+     "t": 695.421
+    },
+    {
+     "w": "the",
+     "t": 695.654
+    },
+    {
+     "w": "acting.",
+     "t": 695.887
+    }
+   ]
+  },
+  {
+   "id": "m3",
+   "text": "Aries, you scare the truth out of its chair.",
+   "start": 696.7,
+   "end": 699.331,
+   "words": [
+    {
+     "w": "Aries,",
+     "t": 696.7
+    },
+    {
+     "w": "you",
+     "t": 697.154
+    },
+    {
+     "w": "scare",
+     "t": 697.381
+    },
+    {
+     "w": "the",
+     "t": 697.698
+    },
+    {
+     "w": "truth",
+     "t": 697.925
+    },
+    {
+     "w": "out",
+     "t": 698.242
+    },
+    {
+     "w": "of",
+     "t": 698.469
+    },
+    {
+     "w": "its",
+     "t": 698.651
+    },
+    {
+     "w": "chair.",
+     "t": 698.877
+    }
+   ]
+  },
+  {
+   "id": "m4",
+   "text": "Aquarius, you find the right question.",
+   "start": 699.631,
+   "end": 701.948,
+   "words": [
+    {
+     "w": "Aquarius,",
+     "t": 699.631
+    },
+    {
+     "w": "you",
+     "t": 700.246
+    },
+    {
+     "w": "find",
+     "t": 700.482
+    },
+    {
+     "w": "the",
+     "t": 700.766
+    },
+    {
+     "w": "right",
+     "t": 701.002
+    },
+    {
+     "w": "question.",
+     "t": 701.333
+    }
+   ]
+  },
+  {
+   "id": "m5",
+   "text": "Cancer, you hear it in every voice, except your own.",
+   "start": 702.248,
+   "end": 705.869,
+   "words": [
+    {
+     "w": "Cancer,",
+     "t": 702.248
+    },
+    {
+     "w": "you",
+     "t": 702.825
+    },
+    {
+     "w": "hear",
+     "t": 703.088
+    },
+    {
+     "w": "it",
+     "t": 703.403
+    },
+    {
+     "w": "in",
+     "t": 703.613
+    },
+    {
+     "w": "every",
+     "t": 703.823
+    },
+    {
+     "w": "voice,",
+     "t": 704.19
+    },
+    {
+     "w": "except",
+     "t": 704.715
+    },
+    {
+     "w": "your",
+     "t": 705.135
+    },
+    {
+     "w": "own.",
+     "t": 705.449
+    }
+   ]
+  },
+  {
+   "id": "m6",
+   "text": "Sagittarius, you hear the lie, and unfortunately, you say it out loud.",
+   "start": 706.169,
+   "end": 711.782,
+   "words": [
+    {
+     "w": "Sagittarius,",
+     "t": 706.169
+    },
+    {
+     "w": "you",
+     "t": 707.156
+    },
+    {
+     "w": "hear",
+     "t": 707.464
+    },
+    {
+     "w": "the",
+     "t": 707.834
+    },
+    {
+     "w": "lie,",
+     "t": 708.143
+    },
+    {
+     "w": "and",
+     "t": 708.636
+    },
+    {
+     "w": "unfortunately,",
+     "t": 708.945
+    },
+    {
+     "w": "you",
+     "t": 710.055
+    },
+    {
+     "w": "say",
+     "t": 710.363
+    },
+    {
+     "w": "it",
+     "t": 710.671
+    },
+    {
+     "w": "out",
+     "t": 710.918
+    },
+    {
+     "w": "loud.",
+     "t": 711.226
+    }
+   ]
+  },
+  {
+   "id": "m7",
+   "text": "And Libra, you always know. You're allowed to say it now.",
+   "pre": 0.1,
+   "start": 712.182,
+   "end": 716.134,
+   "words": [
+    {
+     "w": "And",
+     "t": 712.182
+    },
+    {
+     "w": "Libra,",
+     "t": 712.445
+    },
+    {
+     "w": "you",
+     "t": 712.972
+    },
+    {
+     "w": "always",
+     "t": 713.235
+    },
+    {
+     "w": "know.",
+     "t": 713.657
+    },
+    {
+     "w": "You're",
+     "t": 714.131
+    },
+    {
+     "w": "allowed",
+     "t": 714.553
+    },
+    {
+     "w": "to",
+     "t": 715.027
+    },
+    {
+     "w": "say",
+     "t": 715.238
+    },
+    {
+     "w": "it",
+     "t": 715.501
+    },
+    {
+     "w": "now.",
+     "t": 715.712
+    }
+   ]
+  },
+  {
+   "id": "z1",
+   "text": "So, who was your first guess? If you said Libra, I'm never playing cards with you. And if you said Taurus, you already knew.",
+   "pre": 0.8,
+   "start": 717.234,
+   "end": 726.046,
+   "words": [
+    {
+     "w": "So,",
+     "t": 717.234
+    },
+    {
+     "w": "who",
+     "t": 717.617
+    },
+    {
+     "w": "was",
+     "t": 717.89
+    },
+    {
+     "w": "your",
+     "t": 718.164
+    },
+    {
+     "w": "first",
+     "t": 718.493
+    },
+    {
+     "w": "guess?",
+     "t": 718.876
+    },
+    {
+     "w": "If",
+     "t": 719.423
+    },
+    {
+     "w": "you",
+     "t": 719.642
+    },
+    {
+     "w": "said",
+     "t": 719.916
+    },
+    {
+     "w": "Libra,",
+     "t": 720.244
+    },
+    {
+     "w": "I'm",
+     "t": 720.791
+    },
+    {
+     "w": "never",
+     "t": 721.065
+    },
+    {
+     "w": "playing",
+     "t": 721.448
+    },
+    {
+     "w": "cards",
+     "t": 721.941
+    },
+    {
+     "w": "with",
+     "t": 722.324
+    },
+    {
+     "w": "you.",
+     "t": 722.652
+    },
+    {
+     "w": "And",
+     "t": 723.09
+    },
+    {
+     "w": "if",
+     "t": 723.364
+    },
+    {
+     "w": "you",
+     "t": 723.583
+    },
+    {
+     "w": "said",
+     "t": 723.857
+    },
+    {
+     "w": "Taurus,",
+     "t": 724.185
+    },
+    {
+     "w": "you",
+     "t": 724.787
+    },
+    {
+     "w": "already",
+     "t": 725.061
+    },
+    {
+     "w": "knew.",
+     "t": 725.553
+    }
+   ]
+  },
+  {
+   "id": "z2",
+   "text": "If you'd like a chair at the next dinner, subscribe. Next time, it won't be a letter that goes missing.",
+   "pre": 0.4,
+   "start": 726.746,
+   "end": 734.112,
+   "words": [
+    {
+     "w": "If",
+     "t": 726.746
+    },
+    {
+     "w": "you'd",
+     "t": 726.969
+    },
+    {
+     "w": "like",
+     "t": 727.36
+    },
+    {
+     "w": "a",
+     "t": 727.695
+    },
+    {
+     "w": "chair",
+     "t": 727.862
+    },
+    {
+     "w": "at",
+     "t": 728.253
+    },
+    {
+     "w": "the",
+     "t": 728.476
+    },
+    {
+     "w": "next",
+     "t": 728.755
+    },
+    {
+     "w": "dinner,",
+     "t": 729.09
+    },
+    {
+     "w": "subscribe.",
+     "t": 729.703
+    },
+    {
+     "w": "Next",
+     "t": 730.485
+    },
+    {
+     "w": "time,",
+     "t": 730.819
+    },
+    {
+     "w": "it",
+     "t": 731.322
+    },
+    {
+     "w": "won't",
+     "t": 731.545
+    },
+    {
+     "w": "be",
+     "t": 731.935
+    },
+    {
+     "w": "a",
+     "t": 732.159
+    },
+    {
+     "w": "letter",
+     "t": 732.326
+    },
+    {
+     "w": "that",
+     "t": 732.772
+    },
+    {
+     "w": "goes",
+     "t": 733.107
+    },
+    {
+     "w": "missing.",
+     "t": 733.442
+    }
+   ]
+  },
+  {
+   "id": "z3",
+   "text": "And if someone tells you tonight, I'm fine, just say, okay. But don't leave the table.",
+   "pre": 0.6,
+   "start": 735.012,
+   "end": 741.246,
+   "words": [
+    {
+     "w": "And",
+     "t": 735.012
+    },
+    {
+     "w": "if",
+     "t": 735.288
+    },
+    {
+     "w": "someone",
+     "t": 735.508
+    },
+    {
+     "w": "tells",
+     "t": 736.005
+    },
+    {
+     "w": "you",
+     "t": 736.391
+    },
+    {
+     "w": "tonight,",
+     "t": 736.667
+    },
+    {
+     "w": "I'm",
+     "t": 737.329
+    },
+    {
+     "w": "fine,",
+     "t": 737.605
+    },
+    {
+     "w": "just",
+     "t": 738.101
+    },
+    {
+     "w": "say,",
+     "t": 738.432
+    },
+    {
+     "w": "okay.",
+     "t": 738.873
+    },
+    {
+     "w": "But",
+     "t": 739.37
+    },
+    {
+     "w": "don't",
+     "t": 739.646
+    },
+    {
+     "w": "leave",
+     "t": 740.032
+    },
+    {
+     "w": "the",
+     "t": 740.418
+    },
+    {
+     "w": "table.",
+     "t": 740.694
+    }
+   ]
+  }
+ ],
+ "style": "moonlight",
+ "palette": "royal"
+}

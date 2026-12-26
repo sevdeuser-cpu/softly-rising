@@ -1467,5 +1467,7 @@
   "palette": "dusk",
   "version": "v2",
   "date": "2026-12-27"
- }
+ },
+ {"id": "L14_lie_detector", "pillar": 1, "title": "The Zodiac Signs With Human Lie Detector Energy", "format": "dinner", "structure": "mystery", "opening": "bold claim", "technique": "3D dining room + drawn cast B", "style": "cinema", "palette": "royal", "source": "local", "date": "2026-12-26"},
+ {"id": "L14s_who_took_it", "pillar": 1, "title": "Who Took the Letter? One of These 12 Zodiac Signs", "format": "dinner_short", "structure": "mystery", "opening": "visual mystery", "technique": "3D dining room + drawn cast B", "style": "cinema", "palette": "royal", "source": "local", "date": "2026-12-26", "long": "L14_lie_detector"}
 ]

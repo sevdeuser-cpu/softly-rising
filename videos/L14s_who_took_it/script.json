@@ -1,0 +1,8 @@
+{"title":"Who Took the Letter? One of These 12 Zodiac Signs Is Lying","format":"dinner_short","long":"L14_lie_detector","palette":"royal","style":"mystery","voice":"af_nicole:0.7,af_heart:0.3","speed":1.1,"gap":0.2,"tail":1.2,
+"segments":[
+{"id":"hook","text":"One of these twelve signs just took a letter."},
+{"id":"dark","text":"It was right here. Then the lights went out."},
+{"id":"sc","pre":1.6,"text":"Scorpio is way too quiet."},
+{"id":"ge","text":"Gemini has too many questions."},
+{"id":"pi","text":"Pisces already feels guilty."},
+{"id":"vote","pre":0.15,"text":"So, who was it? The full dinner has the answer."}]}

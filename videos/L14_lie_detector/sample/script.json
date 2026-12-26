@@ -1,0 +1,17 @@
+{"voice":"af_nicole:0.7,af_heart:0.3","speed":1.0,"style":"moonlight","palette":"royal","gap":0.3,"tail":2.6,
+"segments":[
+{"id":"hook","text":"Someone at this table is lying.","pre":0.3},
+{"id":"twelve","text":"Twelve zodiac signs, one dinner, and one missing letter."},
+{"id":"promise","text":"By the end, you'll know who took it. And I'll rank the five signs who catch a lie before you finish the sentence."},
+{"id":"cancer","text":"It started with Cancer, who put a sealed letter on the table and said, please, not tonight.","pre":0.25},
+{"id":"dark","text":"Then the lights went out.","pre":0.1},
+{"id":"gone","text":"And when they came back, the letter was gone.","pre":1.5},
+{"id":"aries","text":"Aries was already pointing at Scorpio.","pre":0.3},
+{"id":"leo","text":"Leo was offended before anyone said Leo."},
+{"id":"virgo","text":"Virgo started a list."},
+{"id":"gemini","text":"Gemini asked the same question twice, in a different order."},
+{"id":"scorpio","text":"Scorpio asked nothing at all."},
+{"id":"taurus","text":"And Taurus just said, okay.","pre":1.9},
+{"id":"remember","text":"Remember that okay. It's the most honest clue you'll get tonight.","pre":0.7},
+{"id":"vote","text":"So, before anyone leaves this room, who has the letter? One sign. One guess.","pre":0.2}
+]}

@@ -1,0 +1,560 @@
+{
+ "voice": "af_nicole:0.7,af_heart:0.3",
+ "speed": 1.0,
+ "style": "moonlight",
+ "palette": "royal",
+ "gap": 0.3,
+ "tail": 7,
+ "segments": [
+  {
+   "id": "hook",
+   "text": "Someone at this table is lying.",
+   "pre": 0.3
+  },
+  {
+   "id": "twelve",
+   "text": "Twelve zodiac signs, one dinner, and one missing letter."
+  },
+  {
+   "id": "promise",
+   "text": "By the end, you'll know who took it. And I'll rank the five signs who catch a lie before you finish the sentence."
+  },
+  {
+   "id": "cancer",
+   "text": "It started with Cancer, who put a sealed letter on the table and said, please, not tonight.",
+   "pre": 0.25
+  },
+  {
+   "id": "dark",
+   "text": "Then the lights went out.",
+   "pre": 0.1
+  },
+  {
+   "id": "gone",
+   "text": "And when they came back, the letter was gone.",
+   "pre": 1.5
+  },
+  {
+   "id": "aries",
+   "text": "Aries was already pointing at Scorpio.",
+   "pre": 0.3
+  },
+  {
+   "id": "leo",
+   "text": "Leo was offended before anyone said Leo."
+  },
+  {
+   "id": "virgo",
+   "text": "Virgo started a list."
+  },
+  {
+   "id": "gemini",
+   "text": "Gemini asked the same question twice, in a different order."
+  },
+  {
+   "id": "scorpio",
+   "text": "Scorpio asked nothing at all."
+  },
+  {
+   "id": "fell",
+   "text": "Libra said, maybe it just fell.",
+   "pre": 0.3
+  },
+  {
+   "id": "fine",
+   "text": "Cancer said, it's okay, really, I'm fine.",
+   "pre": 0.2
+  },
+  {
+   "id": "taurus",
+   "text": "And Taurus just said, okay.",
+   "pre": 0.5
+  },
+  {
+   "id": "remember",
+   "text": "Remember that okay. It's the most honest clue you'll get tonight.",
+   "pre": 0.7
+  },
+  {
+   "id": "vote",
+   "text": "So, before anyone leaves this room, who has the letter? One sign. One guess. Write it down, and don't change it.",
+   "pre": 0.2
+  },
+  {
+   "id": "a1",
+   "text": "Gemini went first.",
+   "pre": 1.6
+  },
+  {
+   "id": "a2",
+   "text": "Gemini never looks for the lie in your answer. Gemini waits for your second answer."
+  },
+  {
+   "id": "a3",
+   "text": "The same question, ten minutes later, dressed up as a joke. And if your story has changed, Gemini smiles. Be afraid of that smile."
+  },
+  {
+   "id": "a4",
+   "text": "So, Sagittarius. Where were you when the lights went out?",
+   "pre": 0.3
+  },
+  {
+   "id": "a5",
+   "text": "In my chair, said Sagittarius.",
+   "pre": 0.1
+  },
+  {
+   "id": "a6",
+   "text": "Gemini nodded. Took a sip of water. And when you stood up, what did you see?",
+   "pre": 0.1
+  },
+  {
+   "id": "a7",
+   "text": "The bread basket.",
+   "pre": 0.1
+  },
+  {
+   "id": "a8",
+   "text": "The whole table went quiet.",
+   "pre": 1.2
+  },
+  {
+   "id": "a9",
+   "text": "Sagittarius lasted exactly one second. Fine! I took bread. I took bread in the dark.",
+   "pre": 0.1
+  },
+  {
+   "id": "a10",
+   "text": "Sagittarius cannot lie. The face confesses first, and the mouth just follows.",
+   "pre": 0.3
+  },
+  {
+   "id": "a11",
+   "text": "One name off the list."
+  },
+  {
+   "id": "b1",
+   "text": "Then came Virgo. To Virgo, a lie isn't something big. It's something small, in the wrong place.",
+   "pre": 0.7
+  },
+  {
+   "id": "b2",
+   "text": "A napkin folded backwards. A glass two inches to the right."
+  },
+  {
+   "id": "b3",
+   "text": "You say, sorry I'm late, it was pouring outside. And Virgo has already noticed that your shoes are dry."
+  },
+  {
+   "id": "b4",
+   "text": "Virgo leaned over the table and found a tiny red crumb. Not candle wax. Sealing wax.",
+   "pre": 0.3
+  },
+  {
+   "id": "b5",
+   "text": "So the seal had cracked. Someone had grabbed that letter in a hurry, and maybe it left a mark on their hands.",
+   "pre": 0.2
+  },
+  {
+   "id": "b6",
+   "text": "And right then, three people quietly moved their hands under the table. Leo. Pisces. And Libra.",
+   "pre": 0.4
+  },
+  {
+   "id": "b7",
+   "text": "Leo's hands came straight back up. I was admiring my ring.",
+   "pre": 0.5
+  },
+  {
+   "id": "b8",
+   "text": "Which was true. A little sad, but true.",
+   "pre": 0.1
+  },
+  {
+   "id": "b9",
+   "text": "Leo doesn't listen to the words. Leo watches the performance. A good actor always spots a bad one.",
+   "pre": 0.2
+  },
+  {
+   "id": "b10",
+   "text": "Leo looked slowly around the room and said, someone here is playing it far too calm."
+  },
+  {
+   "id": "b11",
+   "text": "Then Leo came off the list. And was offended by that, too.",
+   "pre": 0.2
+  },
+  {
+   "id": "s1",
+   "text": "And then, there was Scorpio, who still hadn't said a word.",
+   "pre": 0.8
+  },
+  {
+   "id": "s2",
+   "text": "Most people rush to fill a silence. Liars rush the most. Scorpio knows that. So Scorpio puts the silence on the table, and waits.",
+   "pre": 0.1
+  },
+  {
+   "id": "s3",
+   "text": "Seven seconds.",
+   "pre": 1.6
+  },
+  {
+   "id": "s4",
+   "text": "Ten seconds.",
+   "pre": 1.2
+  },
+  {
+   "id": "s5",
+   "text": "Why is everyone looking at me? said Gemini.",
+   "pre": 1.4
+  },
+  {
+   "id": "s6",
+   "text": "Nobody was looking at Gemini.",
+   "pre": 0.5
+  },
+  {
+   "id": "u1",
+   "text": "For me, it's always the eyes. They slip away from you. The whole body changes. And suddenly, someone is defending themselves, when nobody accused them of anything.",
+   "pre": 0.6
+  },
+  {
+   "id": "u1b",
+   "text": "What gives a liar away for you? Tell me in one word.",
+   "pre": 0.2
+  },
+  {
+   "id": "w1",
+   "text": "Aries couldn't take it anymore.",
+   "pre": 1.1
+  },
+  {
+   "id": "w2",
+   "text": "Aries doesn't catch a lie. Aries crashes into it. Says it straight to your face, and watches what happens."
+  },
+  {
+   "id": "w3",
+   "text": "It was Scorpio, said Aries. Because Scorpio didn't look surprised.",
+   "pre": 0.2
+  },
+  {
+   "id": "w4",
+   "text": "And honestly? Good point. The whole table turned. Be honest. You suspected Scorpio, too.",
+   "pre": 0.3
+  },
+  {
+   "id": "w5",
+   "text": "Slowly, Scorpio emptied one pocket. A key. A button. And a small piece of paper, folded twice.",
+   "pre": 0.4
+  },
+  {
+   "id": "w6",
+   "text": "Sagittarius stood up. Leo stopped breathing. I knew it! said Aries.",
+   "pre": 0.2
+  },
+  {
+   "id": "w7",
+   "text": "There was one line on that paper.",
+   "pre": 0.5
+  },
+  {
+   "id": "w8",
+   "text": "Aries's birthday. It's a surprise. Do not tell.",
+   "pre": 0.3
+  },
+  {
+   "id": "w9",
+   "text": "Aries sat down. Looked at a fork for a very long time. And then, very quietly, asked, is there cake?",
+   "pre": 1.5
+  },
+  {
+   "id": "w10",
+   "text": "That's what everyone gets wrong about Scorpio. Scorpio looks guilty because Scorpio knows things. But most of the time, that secret is yours, and Scorpio is keeping it so you don't have to feel ashamed.",
+   "pre": 0.6
+  },
+  {
+   "id": "w11",
+   "text": "Scorpio, off the list. Aries too, because nobody investigates their own crime that loudly.",
+   "pre": 0.2
+  },
+  {
+   "id": "w12",
+   "text": "That leaves seven. You can change your guess now, but write both. Your first feeling, and your second. We'll see which one was right.",
+   "pre": 0.3
+  },
+  {
+   "id": "u2",
+   "text": "You know what I do when I catch a lie? Nothing. I don't say a word. I look them right in the eyes, and I let my eyes say, I know. And then I wait for the right moment to say it.",
+   "pre": 0.6
+  },
+  {
+   "id": "u2b",
+   "text": "Somebody else at this table does exactly the same thing. You've already met them.",
+   "pre": 0.3
+  },
+  {
+   "id": "q1",
+   "text": "Pisces wasn't listening to the questions. Pisces was listening to the air.",
+   "pre": 1.1
+  },
+  {
+   "id": "q2",
+   "text": "Pisces doesn't hear a lie. Pisces feels it, like someone opened a window in the middle of winter. And then says, it's probably just me."
+  },
+  {
+   "id": "q3",
+   "text": "Pisces, it's not just you. Most of the time, you knew first.",
+   "pre": 0.2
+  },
+  {
+   "id": "q4",
+   "text": "Whoever did this isn't happy, said Pisces. It doesn't feel like stealing. It feels like protecting.",
+   "pre": 0.3
+  },
+  {
+   "id": "q5",
+   "text": "Aquarius held up a notebook. Aquarius had a theory. Aquarius always has a theory.",
+   "pre": 0.5
+  },
+  {
+   "id": "q6",
+   "text": "We're asking the wrong question. We keep asking, who wants the letter? The real question is, who's afraid of it being read?",
+   "pre": 0.1
+  },
+  {
+   "id": "q7",
+   "text": "Everyone looked at Aquarius for a moment.",
+   "pre": 0.9
+  },
+  {
+   "id": "q8",
+   "text": "That's what you said about the pigeons, said Sagittarius.",
+   "pre": 0.1
+  },
+  {
+   "id": "q9",
+   "text": "Aquarius just shrugged. People usually understand Aquarius about one day late. Tonight, it took ten minutes.",
+   "pre": 0.4
+  },
+  {
+   "id": "q10",
+   "text": "Capricorn checked the time.",
+   "pre": 0.5
+  },
+  {
+   "id": "q11",
+   "text": "Capricorn never chases a lie. A lie is heavy, and holding it up is work. Capricorn knows exactly how long people can work without a break."
+  },
+  {
+   "id": "q12",
+   "text": "So Capricorn put an empty plate in the middle of the table. I'll turn off the lights for ten seconds. If you have it, leave it here. I won't ask a single question.",
+   "pre": 0.3
+  },
+  {
+   "id": "q13",
+   "text": "Nobody breathed.",
+   "pre": 0.5
+  },
+  {
+   "id": "q14",
+   "text": "And the lights went out.",
+   "pre": 0.3
+  },
+  {
+   "id": "q15",
+   "text": "A chair creaked.",
+   "pre": 1.6
+  },
+  {
+   "id": "q16",
+   "text": "Something soft brushed against the table.",
+   "pre": 1.1
+  },
+  {
+   "id": "q17",
+   "text": "And someone, very quietly, sighed.",
+   "pre": 1.1
+  },
+  {
+   "id": "q18",
+   "text": "The letter was on the plate.",
+   "pre": 1.6
+  },
+  {
+   "id": "q19",
+   "text": "The seal was cracked, but the letter had never been opened. And caught in the wax, there was one single thread. A rose-colored thread.",
+   "pre": 0.4
+  },
+  {
+   "id": "q20",
+   "text": "Pause here. Look at the table. Who is wearing rose?",
+   "pre": 0.5
+  },
+  {
+   "id": "t1",
+   "text": "Libra didn't stand up. Libra just said, I took it.",
+   "pre": 2.4
+  },
+  {
+   "id": "t2",
+   "text": "Libra hates fighting. But what Libra hates even more, is the silence after a fight. So sometimes, Libra folds the truth very neatly, and hides it in an inside pocket.",
+   "pre": 0.7
+  },
+  {
+   "id": "t3",
+   "text": "You wrote a letter like that last year, Libra told Cancer. We read it. Everyone cried. And then we didn't speak for three months. I just wanted one good night.",
+   "pre": 0.3
+  },
+  {
+   "id": "t4",
+   "text": "Now, go back to the beginning.",
+   "pre": 0.6
+  },
+  {
+   "id": "t5",
+   "text": "Maybe it just fell. Nobody had said anything about falling. Everyone else said, it's gone.",
+   "pre": 0.2
+  },
+  {
+   "id": "t6",
+   "text": "And when the lightning struck, one chair was empty. The one right next to Cancer.",
+   "pre": 0.3
+  },
+  {
+   "id": "t7",
+   "text": "Here's the strange part. Libra notices a lie faster than almost anyone. Libra just doesn't say it. Libra smiles, changes the subject, and carries it alone for the rest of the night.",
+   "pre": 0.5
+  },
+  {
+   "id": "u3",
+   "text": "So, a white lie. Told to protect someone. I think maybe, sometimes, depending on the moment, it can be forgiven. What do you say? Forgive Libra, or not?",
+   "pre": 0.5
+  },
+  {
+   "id": "r1",
+   "text": "The story could have ended there. But then, Taurus put down the cup.",
+   "pre": 1.2
+  },
+  {
+   "id": "r2",
+   "text": "I knew about the letter, said Taurus. That's not what I was waiting for.",
+   "pre": 0.3
+  },
+  {
+   "id": "r3",
+   "text": "And Taurus turned to Cancer. You said, I'm fine.",
+   "pre": 0.5
+  },
+  {
+   "id": "r4",
+   "text": "At the start, I told you someone at this table was lying. It was never just one. One of them hid a letter. The other one hid themselves.",
+   "pre": 1.3
+  },
+  {
+   "id": "r5",
+   "text": "Cancer opened it. There was no goodbye inside. No blame. Just one line.",
+   "pre": 0.6
+  },
+  {
+   "id": "r6",
+   "text": "I told you all I was okay this year. I wasn't. Tonight, I want to say it out loud.",
+   "pre": 0.6
+  },
+  {
+   "id": "r7",
+   "text": "Nobody tried to find the perfect answer.",
+   "pre": 1.5
+  },
+  {
+   "id": "r8",
+   "text": "Sagittarius passed the bread. Aries got up, and sat down closer. Libra said, I'm sorry.",
+   "pre": 0.2
+  },
+  {
+   "id": "r9",
+   "text": "And that okay, from Taurus? It was never about the letter. It meant, I see you. And I'll be here when you're ready.",
+   "pre": 0.5
+  },
+  {
+   "id": "k0",
+   "text": "So, as promised. The five human lie detectors at this table.",
+   "pre": 1.2
+  },
+  {
+   "id": "k5",
+   "text": "Number five. Capricorn. Doesn't catch you. Just waits, until you walk into your own confession.",
+   "pre": 0.4
+  },
+  {
+   "id": "k4",
+   "text": "Number four. Virgo. Doesn't say a word. Just raises one eyebrow, and you know you're caught.",
+   "pre": 0.4
+  },
+  {
+   "id": "k3",
+   "text": "Number three. Pisces. Has no proof at all. Is right.",
+   "pre": 0.4
+  },
+  {
+   "id": "k2",
+   "text": "Number two. Scorpio. Yes, number two. I know. Scorpio always finds the lie, but sometimes, finds a few extra ones, too.",
+   "pre": 0.4
+  },
+  {
+   "id": "k1",
+   "text": "And number one. Taurus. Because Taurus heard what was said, heard what was hidden, and waited, without embarrassing anyone.",
+   "pre": 0.6
+  },
+  {
+   "id": "m0",
+   "text": "Not on the list? Don't worry. You have your own way.",
+   "pre": 0.5
+  },
+  {
+   "id": "m1",
+   "text": "Gemini, you hear the second answer.",
+   "pre": 0.1
+  },
+  {
+   "id": "m2",
+   "text": "Leo, you see the acting."
+  },
+  {
+   "id": "m3",
+   "text": "Aries, you scare the truth out of its chair."
+  },
+  {
+   "id": "m4",
+   "text": "Aquarius, you find the right question."
+  },
+  {
+   "id": "m5",
+   "text": "Cancer, you hear it in every voice, except your own."
+  },
+  {
+   "id": "m6",
+   "text": "Sagittarius, you hear the lie, and unfortunately, you say it out loud."
+  },
+  {
+   "id": "m7",
+   "text": "And Libra, you always know. You're allowed to say it now.",
+   "pre": 0.1
+  },
+  {
+   "id": "z1",
+   "text": "So, who was your first guess? If you said Libra, I'm never playing cards with you. And if you said Taurus, you already knew.",
+   "pre": 0.8
+  },
+  {
+   "id": "z2",
+   "text": "If you'd like a chair at the next dinner, subscribe. Next time, it won't be a letter that goes missing.",
+   "pre": 0.4
+  },
+  {
+   "id": "z3",
+   "text": "And if someone tells you tonight, I'm fine, just say, okay. But don't leave the table.",
+   "pre": 0.6
+  }
+ ]
+}

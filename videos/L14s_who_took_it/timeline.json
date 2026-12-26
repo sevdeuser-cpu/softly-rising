@@ -1,0 +1,226 @@
+{
+ "duration": 18.44,
+ "segments": [
+  {
+   "id": "hook",
+   "text": "One of these twelve signs just took a letter.",
+   "start": 0.12,
+   "end": 2.592,
+   "words": [
+    {
+     "w": "One",
+     "t": 0.12
+    },
+    {
+     "w": "of",
+     "t": 0.337
+    },
+    {
+     "w": "these",
+     "t": 0.51
+    },
+    {
+     "w": "twelve",
+     "t": 0.814
+    },
+    {
+     "w": "signs",
+     "t": 1.161
+    },
+    {
+     "w": "just",
+     "t": 1.465
+    },
+    {
+     "w": "took",
+     "t": 1.725
+    },
+    {
+     "w": "a",
+     "t": 1.985
+    },
+    {
+     "w": "letter.",
+     "t": 2.115
+    }
+   ]
+  },
+  {
+   "id": "dark",
+   "text": "It was right here. Then the lights went out.",
+   "start": 2.792,
+   "end": 5.479,
+   "words": [
+    {
+     "w": "It",
+     "t": 2.792
+    },
+    {
+     "w": "was",
+     "t": 2.978
+    },
+    {
+     "w": "right",
+     "t": 3.209
+    },
+    {
+     "w": "here.",
+     "t": 3.533
+    },
+    {
+     "w": "Then",
+     "t": 3.95
+    },
+    {
+     "w": "the",
+     "t": 4.228
+    },
+    {
+     "w": "lights",
+     "t": 4.46
+    },
+    {
+     "w": "went",
+     "t": 4.83
+    },
+    {
+     "w": "out.",
+     "t": 5.108
+    }
+   ]
+  },
+  {
+   "id": "sc",
+   "pre": 1.6,
+   "text": "Scorpio is way too quiet.",
+   "start": 7.279,
+   "end": 9.19,
+   "words": [
+    {
+     "w": "Scorpio",
+     "t": 7.279
+    },
+    {
+     "w": "is",
+     "t": 7.8
+    },
+    {
+     "w": "way",
+     "t": 8.032
+    },
+    {
+     "w": "too",
+     "t": 8.322
+    },
+    {
+     "w": "quiet.",
+     "t": 8.611
+    }
+   ]
+  },
+  {
+   "id": "ge",
+   "text": "Gemini has too many questions.",
+   "start": 9.39,
+   "end": 11.47,
+   "words": [
+    {
+     "w": "Gemini",
+     "t": 9.39
+    },
+    {
+     "w": "has",
+     "t": 9.828
+    },
+    {
+     "w": "too",
+     "t": 10.102
+    },
+    {
+     "w": "many",
+     "t": 10.376
+    },
+    {
+     "w": "questions.",
+     "t": 10.704
+    }
+   ]
+  },
+  {
+   "id": "pi",
+   "text": "Pisces already feels guilty.",
+   "start": 11.67,
+   "end": 13.563,
+   "words": [
+    {
+     "w": "Pisces",
+     "t": 11.67
+    },
+    {
+     "w": "already",
+     "t": 12.103
+    },
+    {
+     "w": "feels",
+     "t": 12.589
+    },
+    {
+     "w": "guilty.",
+     "t": 12.968
+    }
+   ]
+  },
+  {
+   "id": "vote",
+   "pre": 0.15,
+   "text": "So, who was it? The full dinner has the answer.",
+   "start": 13.913,
+   "end": 17.04,
+   "words": [
+    {
+     "w": "So,",
+     "t": 13.913
+    },
+    {
+     "w": "who",
+     "t": 14.255
+    },
+    {
+     "w": "was",
+     "t": 14.499
+    },
+    {
+     "w": "it?",
+     "t": 14.743
+    },
+    {
+     "w": "The",
+     "t": 15.085
+    },
+    {
+     "w": "full",
+     "t": 15.33
+    },
+    {
+     "w": "dinner",
+     "t": 15.623
+    },
+    {
+     "w": "has",
+     "t": 16.014
+    },
+    {
+     "w": "the",
+     "t": 16.258
+    },
+    {
+     "w": "answer.",
+     "t": 16.503
+    }
+   ]
+  }
+ ],
+ "style": "mystery",
+ "format": "dinner_short",
+ "palette": "royal"
+}

@@ -1,0 +1,651 @@
+{
+ "duration": 63.569,
+ "segments": [
+  {
+   "id": "hook",
+   "text": "Someone at this table is lying.",
+   "pre": 0.3,
+   "start": 0.42,
+   "end": 2.553,
+   "words": [
+    {
+     "w": "Someone",
+     "t": 0.42
+    },
+    {
+     "w": "at",
+     "t": 0.9
+    },
+    {
+     "w": "this",
+     "t": 1.113
+    },
+    {
+     "w": "table",
+     "t": 1.433
+    },
+    {
+     "w": "is",
+     "t": 1.806
+    },
+    {
+     "w": "lying.",
+     "t": 2.019
+    }
+   ]
+  },
+  {
+   "id": "twelve",
+   "text": "Twelve zodiac signs, one dinner, and one missing letter.",
+   "start": 2.853,
+   "end": 7.202,
+   "words": [
+    {
+     "w": "Twelve",
+     "t": 2.853
+    },
+    {
+     "w": "zodiac",
+     "t": 3.336
+    },
+    {
+     "w": "signs,",
+     "t": 3.819
+    },
+    {
+     "w": "one",
+     "t": 4.423
+    },
+    {
+     "w": "dinner,",
+     "t": 4.725
+    },
+    {
+     "w": "and",
+     "t": 5.39
+    },
+    {
+     "w": "one",
+     "t": 5.692
+    },
+    {
+     "w": "missing",
+     "t": 5.994
+    },
+    {
+     "w": "letter.",
+     "t": 6.538
+    }
+   ]
+  },
+  {
+   "id": "promise",
+   "text": "By the end, you'll know who took it. And I'll rank the five signs who catch a lie before you finish the sentence.",
+   "start": 7.502,
+   "end": 15.311,
+   "words": [
+    {
+     "w": "By",
+     "t": 7.502
+    },
+    {
+     "w": "the",
+     "t": 7.721
+    },
+    {
+     "w": "end,",
+     "t": 7.994
+    },
+    {
+     "w": "you'll",
+     "t": 8.431
+    },
+    {
+     "w": "know",
+     "t": 8.867
+    },
+    {
+     "w": "who",
+     "t": 9.195
+    },
+    {
+     "w": "took",
+     "t": 9.468
+    },
+    {
+     "w": "it.",
+     "t": 9.796
+    },
+    {
+     "w": "And",
+     "t": 10.178
+    },
+    {
+     "w": "I'll",
+     "t": 10.451
+    },
+    {
+     "w": "rank",
+     "t": 10.779
+    },
+    {
+     "w": "the",
+     "t": 11.106
+    },
+    {
+     "w": "five",
+     "t": 11.379
+    },
+    {
+     "w": "signs",
+     "t": 11.707
+    },
+    {
+     "w": "who",
+     "t": 12.089
+    },
+    {
+     "w": "catch",
+     "t": 12.362
+    },
+    {
+     "w": "a",
+     "t": 12.744
+    },
+    {
+     "w": "lie",
+     "t": 12.908
+    },
+    {
+     "w": "before",
+     "t": 13.181
+    },
+    {
+     "w": "you",
+     "t": 13.618
+    },
+    {
+     "w": "finish",
+     "t": 13.891
+    },
+    {
+     "w": "the",
+     "t": 14.328
+    },
+    {
+     "w": "sentence.",
+     "t": 14.601
+    }
+   ]
+  },
+  {
+   "id": "cancer",
+   "text": "It started with Cancer, who put a sealed letter on the table and said, please, not tonight.",
+   "pre": 0.25,
+   "start": 15.861,
+   "end": 22.751,
+   "words": [
+    {
+     "w": "It",
+     "t": 15.861
+    },
+    {
+     "w": "started",
+     "t": 16.096
+    },
+    {
+     "w": "with",
+     "t": 16.626
+    },
+    {
+     "w": "Cancer,",
+     "t": 16.98
+    },
+    {
+     "w": "who",
+     "t": 17.627
+    },
+    {
+     "w": "put",
+     "t": 17.922
+    },
+    {
+     "w": "a",
+     "t": 18.216
+    },
+    {
+     "w": "sealed",
+     "t": 18.393
+    },
+    {
+     "w": "letter",
+     "t": 18.864
+    },
+    {
+     "w": "on",
+     "t": 19.335
+    },
+    {
+     "w": "the",
+     "t": 19.571
+    },
+    {
+     "w": "table",
+     "t": 19.865
+    },
+    {
+     "w": "and",
+     "t": 20.277
+    },
+    {
+     "w": "said,",
+     "t": 20.572
+    },
+    {
+     "w": "please,",
+     "t": 21.102
+    },
+    {
+     "w": "not",
+     "t": 21.75
+    },
+    {
+     "w": "tonight.",
+     "t": 22.044
+    }
+   ]
+  },
+  {
+   "id": "dark",
+   "text": "Then the lights went out.",
+   "pre": 0.1,
+   "start": 23.151,
+   "end": 24.491,
+   "words": [
+    {
+     "w": "Then",
+     "t": 23.151
+    },
+    {
+     "w": "the",
+     "t": 23.394
+    },
+    {
+     "w": "lights",
+     "t": 23.597
+    },
+    {
+     "w": "went",
+     "t": 23.922
+    },
+    {
+     "w": "out.",
+     "t": 24.166
+    }
+   ]
+  },
+  {
+   "id": "gone",
+   "text": "And when they came back, the letter was gone.",
+   "pre": 1.5,
+   "start": 26.291,
+   "end": 28.971,
+   "words": [
+    {
+     "w": "And",
+     "t": 26.291
+    },
+    {
+     "w": "when",
+     "t": 26.518
+    },
+    {
+     "w": "they",
+     "t": 26.791
+    },
+    {
+     "w": "came",
+     "t": 27.063
+    },
+    {
+     "w": "back,",
+     "t": 27.336
+    },
+    {
+     "w": "the",
+     "t": 27.745
+    },
+    {
+     "w": "letter",
+     "t": 27.972
+    },
+    {
+     "w": "was",
+     "t": 28.335
+    },
+    {
+     "w": "gone.",
+     "t": 28.562
+    }
+   ]
+  },
+  {
+   "id": "aries",
+   "text": "Aries was already pointing at Scorpio.",
+   "pre": 0.3,
+   "start": 29.571,
+   "end": 32.115,
+   "words": [
+    {
+     "w": "Aries",
+     "t": 29.571
+    },
+    {
+     "w": "was",
+     "t": 29.95
+    },
+    {
+     "w": "already",
+     "t": 30.221
+    },
+    {
+     "w": "pointing",
+     "t": 30.708
+    },
+    {
+     "w": "at",
+     "t": 31.249
+    },
+    {
+     "w": "Scorpio.",
+     "t": 31.465
+    }
+   ]
+  },
+  {
+   "id": "leo",
+   "text": "Leo was offended before anyone said Leo.",
+   "start": 32.415,
+   "end": 35.621,
+   "words": [
+    {
+     "w": "Leo",
+     "t": 32.415
+    },
+    {
+     "w": "was",
+     "t": 32.735
+    },
+    {
+     "w": "offended",
+     "t": 33.056
+    },
+    {
+     "w": "before",
+     "t": 33.697
+    },
+    {
+     "w": "anyone",
+     "t": 34.21
+    },
+    {
+     "w": "said",
+     "t": 34.723
+    },
+    {
+     "w": "Leo.",
+     "t": 35.108
+    }
+   ]
+  },
+  {
+   "id": "virgo",
+   "text": "Virgo started a list.",
+   "start": 35.921,
+   "end": 37.43,
+   "words": [
+    {
+     "w": "Virgo",
+     "t": 35.921
+    },
+    {
+     "w": "started",
+     "t": 36.298
+    },
+    {
+     "w": "a",
+     "t": 36.783
+    },
+    {
+     "w": "list.",
+     "t": 36.945
+    }
+   ]
+  },
+  {
+   "id": "gemini",
+   "text": "Gemini asked the same question twice, in a different order.",
+   "start": 37.73,
+   "end": 42.004,
+   "words": [
+    {
+     "w": "Gemini",
+     "t": 37.73
+    },
+    {
+     "w": "asked",
+     "t": 38.192
+    },
+    {
+     "w": "the",
+     "t": 38.596
+    },
+    {
+     "w": "same",
+     "t": 38.885
+    },
+    {
+     "w": "question",
+     "t": 39.231
+    },
+    {
+     "w": "twice,",
+     "t": 39.809
+    },
+    {
+     "w": "in",
+     "t": 40.387
+    },
+    {
+     "w": "a",
+     "t": 40.618
+    },
+    {
+     "w": "different",
+     "t": 40.791
+    },
+    {
+     "w": "order.",
+     "t": 41.426
+    }
+   ]
+  },
+  {
+   "id": "scorpio",
+   "text": "Scorpio asked nothing at all.",
+   "start": 42.304,
+   "end": 44.509,
+   "words": [
+    {
+     "w": "Scorpio",
+     "t": 42.304
+    },
+    {
+     "w": "asked",
+     "t": 42.84
+    },
+    {
+     "w": "nothing",
+     "t": 43.257
+    },
+    {
+     "w": "at",
+     "t": 43.794
+    },
+    {
+     "w": "all.",
+     "t": 44.032
+    }
+   ]
+  },
+  {
+   "id": "taurus",
+   "text": "And Taurus just said, okay.",
+   "pre": 1.9,
+   "start": 46.709,
+   "end": 48.487,
+   "words": [
+    {
+     "w": "And",
+     "t": 46.709
+    },
+    {
+     "w": "Taurus",
+     "t": 46.949
+    },
+    {
+     "w": "just",
+     "t": 47.333
+    },
+    {
+     "w": "said,",
+     "t": 47.622
+    },
+    {
+     "w": "okay.",
+     "t": 48.054
+    }
+   ]
+  },
+  {
+   "id": "remember",
+   "text": "Remember that okay. It's the most honest clue you'll get tonight.",
+   "pre": 0.7,
+   "start": 49.487,
+   "end": 54.109,
+   "words": [
+    {
+     "w": "Remember",
+     "t": 49.487
+    },
+    {
+     "w": "that",
+     "t": 50.057
+    },
+    {
+     "w": "okay.",
+     "t": 50.4
+    },
+    {
+     "w": "It's",
+     "t": 50.913
+    },
+    {
+     "w": "the",
+     "t": 51.256
+    },
+    {
+     "w": "most",
+     "t": 51.541
+    },
+    {
+     "w": "honest",
+     "t": 51.883
+    },
+    {
+     "w": "clue",
+     "t": 52.34
+    },
+    {
+     "w": "you'll",
+     "t": 52.682
+    },
+    {
+     "w": "get",
+     "t": 53.139
+    },
+    {
+     "w": "tonight.",
+     "t": 53.424
+    }
+   ]
+  },
+  {
+   "id": "vote",
+   "text": "So, before anyone leaves this room, who has the letter? One sign. One guess.",
+   "pre": 0.2,
+   "start": 54.609,
+   "end": 60.669,
+   "words": [
+    {
+     "w": "So,",
+     "t": 54.609
+    },
+    {
+     "w": "before",
+     "t": 55.029
+    },
+    {
+     "w": "anyone",
+     "t": 55.509
+    },
+    {
+     "w": "leaves",
+     "t": 55.989
+    },
+    {
+     "w": "this",
+     "t": 56.469
+    },
+    {
+     "w": "room,",
+     "t": 56.829
+    },
+    {
+     "w": "who",
+     "t": 57.369
+    },
+    {
+     "w": "has",
+     "t": 57.669
+    },
+    {
+     "w": "the",
+     "t": 57.969
+    },
+    {
+     "w": "letter?",
+     "t": 58.269
+    },
+    {
+     "w": "One",
+     "t": 58.929
+    },
+    {
+     "w": "sign.",
+     "t": 59.229
+    },
+    {
+     "w": "One",
+     "t": 59.769
+    },
+    {
+     "w": "guess.",
+     "t": 60.069
+    }
+   ]
+  }
+ ],
+ "style": "moonlight",
+ "palette": "royal"
+}
