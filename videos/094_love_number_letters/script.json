@@ -1,0 +1,71 @@
+{
+ "title": "Your First Letter + Their First Letter = Your Love Number",
+ "format": "neonline",
+ "look": "neonline",
+ "symbol": "hands",
+ "layout": "letters",
+ "technique": "neon line-art scene: two hands bring letters, numbers merge, dawn in the middle",
+ "palette": "dusk",
+ "ending": "loop",
+ "style": "healing",
+ "voice": "af_nicole:0.7,af_heart:0.3",
+ "speed": 1.1,
+ "kicker": "YOUR LOVE NUMBER",
+ "title_box": "Your first letter<br><b>+ their first letter</b>",
+ "pill": "comment your two letters 💞",
+ "table": [
+  "AJS",
+  "BKT",
+  "CLU",
+  "DMV",
+  "ENW",
+  "FOX",
+  "GPY",
+  "HQZ",
+  "IR"
+ ],
+ "example": [
+  "S",
+  "M"
+ ],
+ "foot": "two digits? add again: 14 → 1+4 = 5",
+ "meanings": [
+  "two leaders, one spark",
+  "soft, patient, devoted",
+  "laughter keeps you close",
+  "slow-built, unshakable",
+  "never a dull day",
+  "home in each other",
+  "a quiet soul-deep bond",
+  "fierce and loyal",
+  "old souls who heal"
+ ],
+ "segments": [
+  {
+   "id": "hands",
+   "text": "Two first letters. Yours… and theirs."
+  },
+  {
+   "id": "turn",
+   "text": "Every letter hides a number. S is one. M is four."
+  },
+  {
+   "id": "merge",
+   "text": "Put them together: five. Comment your two letters."
+  },
+  {
+   "id": "table",
+   "text": "Find yours, add them, and keep adding until one number's left."
+  },
+  {
+   "id": "end",
+   "affirm": 8,
+   "text": "Five means never a dull day. Now whisper: I'm worth staying for."
+  }
+ ],
+ "nums": [
+  1,
+  4
+ ],
+ "sum": 5
+}

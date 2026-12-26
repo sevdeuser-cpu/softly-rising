@@ -1431,5 +1431,41 @@
   "palette": "dusk",
   "version": "v2",
   "date": "2026-12-26"
+ },
+ {
+  "id": "093_luckiest_love_2027",
+  "title": "Luckiest in Love in 2027? One Zodiac Sign Won't See It Coming 🌹",
+  "pillar": 1,
+  "format": "neonline",
+  "layout": "tiers/neon",
+  "look": "neonline",
+  "symbol": "rose (bud → bloom, tier by tier)",
+  "template": "T1",
+  "structure": "S2 countdown",
+  "opening": "challenge",
+  "narration": "direct address, CTA at start",
+  "technique": "neon line-art night→dawn",
+  "style": "cosmic",
+  "palette": "royal",
+  "version": "v2",
+  "date": "2026-12-27"
+ },
+ {
+  "id": "094_love_number_letters",
+  "title": "Your First Letter + Their First Letter = Your Love Number 💞",
+  "pillar": 2,
+  "format": "neonline",
+  "layout": "scene/neon",
+  "look": "neonline",
+  "symbol": "two hands (letters → numbers → one)",
+  "template": "N2",
+  "structure": "S8 howto",
+  "opening": "visual mystery",
+  "narration": "task, CTA in middle",
+  "technique": "neon line-art night→dawn",
+  "style": "healing",
+  "palette": "dusk",
+  "version": "v2",
+  "date": "2026-12-27"
  }
 ]

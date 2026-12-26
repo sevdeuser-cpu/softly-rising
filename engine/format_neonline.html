@@ -1,0 +1,140 @@
+<!doctype html>
+<!-- §4f neon line-art Short (§0b: the EVENT changes every video, not only the symbol).
+     script.json: layout "tiers" | "letters", symbol (see SYM), kicker, title_box (HTML, <b> = gold line), sub, pill.
+     tiers: [[label, note, [[rank, glyph, name, line], ...]], ...]; a segment with "reveal": k opens tier k (bottom-up order is up to the script);
+            dawn follows the number of opened tiers.
+     letters: table, meanings, example ["S","M"], nums [1,4], sum 5, foot; segments "hands" "turn" "merge" "table" drive the scene;
+            dawn comes with "merge" (middle of the video).
+     any segment: "affirm": index of the first word shown as the big gold line. -->
+<meta charset="utf-8">
+<style>
+@font-face{font-family:'Cin';src:url('../node_modules/@fontsource/cinzel/files/cinzel-latin-700-normal.woff2');font-weight:700}
+@font-face{font-family:'Jost';src:url('../node_modules/@fontsource/jost/files/jost-latin-500-normal.woff2');font-weight:500}
+@font-face{font-family:'Syne';src:url('../node_modules/@fontsource/syne/files/syne-latin-700-normal.woff2');font-weight:700}
+@font-face{font-family:'Syne';src:url('../node_modules/@fontsource/syne/files/syne-latin-800-normal.woff2');font-weight:800}
+@font-face{font-family:'PF';src:url('../node_modules/@fontsource/playfair-display/files/playfair-display-latin-400-italic.woff2');font-style:italic}
+*{margin:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#0d0418;font-variant-emoji:text}
+#sky,#fg{position:absolute;inset:0}
+.box{position:absolute;left:70px;right:70px;top:84px;padding:22px 30px 26px;text-align:center;border:3px solid #ff8be6;border-radius:26px;
+ background:rgba(26,10,46,.62);box-shadow:0 0 22px rgba(255,107,213,.75),inset 0 0 18px rgba(255,107,213,.35)}
+.box .k{font:500 28px Jost;letter-spacing:.42em;color:#ffd9f6}
+.box .t{font:700 66px/1.06 Cin;color:#fff;text-shadow:0 0 16px #ff6ad5,0 0 34px #b33cff;margin-top:6px}
+.box .t b{color:#ffe7a3;text-shadow:0 0 16px #ffb347,0 0 30px #ff8a3c}
+.box .s{font:700 34px Syne;color:#7ff3ff;margin-top:8px;text-shadow:0 0 12px #2de2ff}
+.card{position:absolute;border:2px solid;border-radius:18px;background:rgba(18,6,31,.72);text-align:center;padding:10px 8px}
+.card .n{font:700 30px Syne;color:#fff;white-space:nowrap;margin-top:22px}
+.card .n i{font-style:normal;margin-right:6px}
+.card .l{font:italic 31px/1.06 PF;color:#ffe9fb;margin-top:4px}
+.card .q{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font:800 64px Syne;text-shadow:0 0 14px currentColor}
+.card .r{position:absolute;left:12px;top:6px;font:800 23px Syne;opacity:.9}
+.tier{position:absolute;left:34px;width:84px;height:84px;border-radius:50%;border:3px solid;display:flex;align-items:center;justify-content:center;
+ font:800 46px Syne;background:rgba(18,6,31,.7)}
+.tn{position:absolute;left:14px;width:124px;text-align:center;font:500 19px Jost;letter-spacing:.12em;color:#ffd9f6}
+.col{position:absolute;text-align:center}
+.col .d{width:84px;height:84px;margin:0 auto;border-radius:50%;border:3px solid;display:flex;align-items:center;justify-content:center;font:800 46px Syne;background:rgba(18,6,31,.7)}
+.col .ls{font:700 40px/1.18 Syne;color:#fff;margin-top:8px;letter-spacing:.06em}
+.mean{position:absolute;border:2px solid;border-radius:18px;background:rgba(18,6,31,.72);padding:12px 12px;text-align:center}
+.mean .d{font:800 54px/1 Syne}
+.mean .l{font:italic 32px/1.06 PF;color:#ffe9fb;margin-top:6px}
+.eq{position:absolute;left:0;right:0;text-align:center;font:800 54px Syne;color:#fff;text-shadow:0 0 16px #ff6ad5}
+.eq b{color:#ffd166;text-shadow:0 0 18px #ffb347}
+.foot{position:absolute;left:0;right:0;text-align:center;font:500 31px Jost;color:#ffd9f6;letter-spacing:.04em}
+.cap{position:absolute;left:40px;right:40px;top:1606px;text-align:center;font:700 54px/1.15 Syne;color:#fff;text-shadow:0 3px 12px #000,0 0 4px #000}
+.cap span.on{color:#ffd166}.cap span.off{opacity:.38}
+.aff{position:absolute;left:30px;right:30px;top:1592px;text-align:center;font:800 64px/1.1 Syne;color:#ffd166;text-shadow:0 0 22px rgba(255,170,60,.75),0 3px 10px #000}
+.pill{position:absolute;top:1800px;left:50%;transform:translateX(-50%);padding:18px 46px;border-radius:60px;border:3px solid #ffd9f6;font:500 38px Jost;color:#fff;
+ white-space:nowrap;box-shadow:0 0 18px #ff6ad5;background:rgba(18,6,31,.6)}
+</style>
+<body>
+<svg id="sky" viewBox="0 0 1080 1920"><defs>
+ <filter id="gl" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6" result="b" /><feMerge><feMergeNode in="b" /><feMergeNode in="b" /><feMergeNode in="SourceGraphic" /></feMerge></filter>
+ <filter id="gs" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3" result="b" /><feMerge><feMergeNode in="b" /><feMergeNode in="SourceGraphic" /></feMerge></filter>
+ <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop id="g0" offset="0" /><stop id="g1" offset=".42" /><stop id="g2" offset=".62" /><stop id="g3" offset=".66" /><stop id="g4" offset="1" /></linearGradient>
+</defs><rect width="1080" height="1920" fill="url(#bg)" /><g id="back"></g></svg>
+<div id="ui"></div>
+<svg id="fg" viewBox="0 0 1080 1920" style="pointer-events:none"><g id="sym"></g></svg>
+<div id="cap" class="cap"></div><div id="aff" class="aff"></div>
+<script>
+let TL,S;const $=id=>document.getElementById(id);
+const PINK='#ff8be6',CYAN='#7ff3ff',GOLD='#ffd38a',COLS=[PINK,CYAN,GOLD];
+const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)),ss=x=>{x=cl(x);return x*x*(3-2*x)};
+const hex=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16)),mix=(a,b,p)=>{const A=hex(a),B=hex(b);return'#'+A.map((v,i)=>Math.round(v+(B[i]-v)*p).toString(16).padStart(2,'0')).join('')};
+// night (royal; palette.js swaps for dusk) → dawn (amethyst, coral, peach — no navy)
+const NIGHT=['#0d0418','#1a0a2e','#2d1150','#12061f','#0d0418'],DAWN=['#5a2a8a','#b0587e','#e9786a','#ffc79a','#2d1150'];
+const G=s=>s+'\uFE0E';
+// ---------- symbols: (p = dawn 0..1, t = seconds) → SVG ----------
+const SYM={
+ rose(p,t){ // a closed neon bud opens into a full rose; petals drift at dawn
+  const cx=540,cy=490,col=mix(PINK,GOLD,p),sp=6+p*30,L=62+p*34;let s=`<g transform="translate(540 560) scale(1.3) translate(-540 -560)"><g filter="url(#gl)" fill="none" stroke-linecap="round">`;
+  s+=`<path d="M${cx} ${cy+40} C${cx-6} ${cy+90} ${cx+8} ${cy+120} ${cx} ${cy+150}" stroke="${CYAN}" stroke-width="5" />`;
+  s+=`<path d="M${cx+2} ${cy+100} q46 -30 70 -6 q-30 22 -70 6z" stroke="${CYAN}" stroke-width="4" />`;
+  s+=`<path d="M${cx-2} ${cy+122} q-44 -24 -66 2 q30 18 66 -2z" stroke="${CYAN}" stroke-width="4" />`;
+  for(let i=-2;i<=2;i++){const a=i*sp*(i%2?1:1.25);const w=30+p*14;
+   s+=`<path transform="translate(${cx} ${cy+34}) rotate(${a})" d="M0 0 Q${-w} ${-L*.55} 0 ${-L} Q${w} ${-L*.55} 0 0" stroke="${col}" stroke-width="5" fill="rgba(26,10,46,.35)" />`;}
+  const r=10+p*16;s+=`<path d="M${cx-r} ${cy+2} q${r} ${-r*1.4} ${2*r} 0 q${-r*.6} ${r*.7} ${-r} ${r*.2} q${-r*.3} ${-r*.4} ${r*.4} ${-r*.8}" stroke="${mix(PINK,'#fff6d0',p)}" stroke-width="4" />`;
+  s+=`</g></g>`;
+  if(p>.05)for(let k=0;k<7;k++){const ph=(t*.35+k/7)%1,x=cx-260+k*80+Math.sin(t+k)*30,y=cy+180-ph*240;
+   s+=`<path transform="translate(${x} ${y}) rotate(${k*50+t*40})" d="M0 0 q-9 -12 0 -22 q9 10 0 22z" stroke="${GOLD}" stroke-width="3" fill="none" opacity="${p*(1-ph)}" filter="url(#gs)" />`;}
+  return s;},
+ hands(p,t,U){ // two neon hands bring their letters; the letters flip into numbers, which meet in the middle and become one
+  const y=860,col=mix(CYAN,GOLD,p),q=U.tq||0,z=1+.75*(U.tz||0);
+  let s=`<defs><radialGradient id="spot"><stop offset="0" stop-color="#ff8be6" stop-opacity=".62" /><stop offset=".55" stop-color="#b33cff" stop-opacity=".3" /><stop offset="1" stop-color="#b33cff" stop-opacity="0" /></radialGradient></defs>
+   <circle cx="540" cy="850" r="760" fill="url(#spot)" opacity="${U.tz||0}" />
+   <g transform="translate(540 850) scale(${z}) translate(-540 -850)"><g transform="translate(540 ${1010-210*ss(q)}) scale(${1.45-.45*ss(q)}) translate(-540 -800)">`;
+  const inn=ss((U.hands||0)*1.6),fl=U.turn||0,mg=ss(((U.merge||0)-.05)/.55);
+  const hand=(dir,c,L,N)=>{const x0=540-dir*(210+380*(1-inn));let g=`<g transform="translate(${x0} ${y}) scale(${dir} 1)" filter="url(#gl)" fill="none" stroke="${c}" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">`;
+   g+=`<path d="M-420 -30 L-20 -30 M-420 30 L-14 30" />`;
+   g+=`<path d="M-20 -30 Q10 -44 46 -40 L120 -34 Q134 -30 120 -22 L60 -18 M-14 30 Q30 40 70 30 Q88 24 80 14 Q92 6 82 -4 Q92 -12 70 -18" />`;
+   g+=`<path d="M24 -40 Q30 -78 54 -96 Q66 -102 64 -88 Q52 -70 52 -42" /></g>`;
+   const sx=Math.abs(Math.cos(Math.PI*cl((fl-.3)*2.5))),num=fl>.5;const cx=x0+dir*86,cy=y-170;
+   if(mg<1)g+=`<g opacity="${1-mg}"><g transform="translate(${cx} ${cy}) scale(${sx} 1)"><rect x="-56" y="-72" width="112" height="144" rx="14" fill="rgba(18,6,31,.85)" stroke="${c}" stroke-width="5" filter="url(#gl)" />
+    <text x="0" y="30" text-anchor="middle" font-family="${num?'Syne':'Cin'}" font-weight="800" font-size="${num?96:90}" fill="${num?'#ffd166':'#fff'}">${num?N:L}</text></g></g>`;
+   return [g,cx,cy];};
+  const [gl,lx,ly]=hand(1,PINK,S.example[0],S.nums[0]),[gr,rx,ry]=hand(-1,CYAN,S.example[1],S.nums[1]);s+=gl+gr;
+  if(mg>0){const mx=540,my=720,fly=(x,y,n,c)=>{const X=x+(mx-x)*Math.min(1,mg*1.4),Y=y+(my-y)*Math.min(1,mg*1.4);return mg<.7?`<text x="${X}" y="${Y+34}" text-anchor="middle" font-family="Syne" font-weight="800" font-size="96" fill="${c}" opacity="${1-cl((mg-.55)/.15)}" filter="url(#gs)">${n}</text>`:''};
+   s+=fly(lx,ly,S.nums[0],'#ffb3ef')+fly(rx,ry,S.nums[1],'#a8f7ff');
+   if(mg>.55){const k=cl((mg-.55)/.3);s+=`<g filter="url(#gl)" opacity="${k}"><circle cx="${mx}" cy="${my}" r="${62+36*k}" fill="none" stroke="#ffd166" stroke-width="4" opacity="${1-k*.6}" /><path transform="translate(${mx} ${my+6}) scale(${3.2+k})" d="M0 10 C-18 -4 -14 -20 0 -10 C14 -20 18 -4 0 10Z" fill="rgba(255,209,102,.18)" stroke="#ffd166" stroke-width="1.4" /></g>
+    <text x="${mx}" y="${my+40}" text-anchor="middle" font-family="Syne" font-weight="800" font-size="${100+20*k}" fill="#fff6d0" opacity="${k}" filter="url(#gs)">${S.sum}</text>`;}}
+  for(let k=0;k<8;k++){const ph=(t*.3+k/8)%1;s+=`<circle cx="${300+k*68+Math.sin(t+k)*20}" cy="${y+60-ph*420}" r="4" fill="${GOLD}" opacity="${p*(1-ph)}" />`;}
+  return s+`</g></g>`;}
+};
+// ---------- layouts (static HTML, built once) ----------
+function buildTiers(){let h='';const top=690,H=[150,172,200,200,200];let y=top;
+ S.tiers.forEach((tr,i)=>{const c=i==0?GOLD:COLS[(i+2)%3];h+=`<div class="tier" style="top:${y+(H[i]-84)/2-10}px;border-color:${c};color:${c};box-shadow:0 0 14px ${c}">${tr[0]}</div><div class="tn" style="top:${y+(H[i]+84)/2-4}px">${tr[1]}</div>`;
+  const n=tr[2].length,x0=148,W=1052-x0,gap=14,w=(W-gap*(n-1))/n;
+  tr[2].forEach((it,k)=>{h+=`<div class="card${i==0?' s1':''} t${i}" id="c${it[0]}" style="left:${x0+k*(w+gap)}px;top:${y}px;width:${w}px;height:${H[i]-16}px;border-color:${c};box-shadow:0 0 12px ${c}66">
+   <div class="r" style="color:${c}">#${it[0]}</div><div class="n" style="${i==0?'font-size:38px;margin-top:4px':''}"><i style="color:${c}">${G(it[1])}</i>${it[2]}</div><div class="l" style="${i==0?'font-size:38px':''}">${it[3]}</div><div class="q" style="color:${c}">?</div></div>`});
+  y+=H[i];});return h;}
+function buildLetters(){let h='';const x0=40,w=1000/9;
+ S.table.forEach((ls,i)=>{const c=COLS[i%3];h+=`<div class="col tb" style="left:${x0+i*w}px;top:336px;width:${w}px"><div class="d" style="border-color:${c};color:${c};box-shadow:0 0 12px ${c}">${i+1}</div><div class="ls">${ls.split('').join('<br>')}</div></div>`});
+ h+=`<div class="foot" id="foot" style="top:584px">${S.foot}</div>`;
+ S.meanings.forEach((m,i)=>{const r=Math.floor(i/3),k=i%3,c=COLS[i%3];h+=`<div class="mean tb" id="m${i+1}" style="left:${42+k*338}px;top:${1000+r*196}px;width:320px;height:180px;border-color:${c};box-shadow:0 0 12px ${c}66"><div class="d" style="color:${c}">${i+1}</div><div class="l">${m}</div></div>`});
+ const bm=S.meanings[S.sum-1];h+=`<div id="scrim" style="position:absolute;inset:0;background:rgba(13,4,24,.8);opacity:0"></div><div id="big" class="mean" style="left:150px;top:900px;width:780px;height:330px;border-color:#ffd166;border-width:4px;opacity:0;box-shadow:0 0 40px rgba(255,200,110,.8);background:rgba(45,17,80,.92)"><div class="d" style="color:#ffd166;font-size:130px">${S.sum}</div><div class="l" style="font-size:62px;margin-top:14px">${bm}</div></div>`;
+ return h;}
+window.init=async()=>{const v='../'+new URLSearchParams(location.search).get('v')+'/';TL=await(await fetch(v+'timeline.json')).json();S=await(await fetch(v+'script.json')).json();
+ let h=`<div class="box"><div class="k">${S.kicker}</div><div class="t">${S.title_box}</div>${S.sub?`<div class="s">${S.sub}</div>`:''}</div>`;
+ h+=S.layout=='tiers'?buildTiers():buildLetters();h+=`<div class="pill">${S.pill}</div>`;$('ui').innerHTML=h;
+ let st='';for(let i=0;i<90;i++)st+=`<circle class="st" cx="${(i*397)%1080}" cy="${(i*211)%1240+10}" r="${1+i%3}" fill="#fff" />`;
+ $('back').innerHTML=st+`<g id="land"></g>`;};
+function land(p){const hy=1260,lc=mix('#c87cff','#ffc79a',p),gc=mix('#9d5cff','#ffb38a',p);let s=`<path d="M0 ${hy} Q180 ${hy-90} 360 ${hy-20} T720 ${hy-40} T1080 ${hy-10}" fill="none" stroke="${lc}" stroke-width="4" filter="url(#gs)" />`;
+ for(let i=-10;i<=10;i++)s+=`<line x1="${540+i*40}" y1="${hy+10}" x2="${540+i*260}" y2="1920" stroke="${gc}" stroke-width="2" opacity=".32" />`;
+ for(let k=1;k<9;k++){const y=hy+10+Math.pow(k/8,2)*(1910-hy);s+=`<line x1="0" y1="${y}" x2="1080" y2="${y}" stroke="${gc}" stroke-width="2" opacity=".28" />`;}return s;}
+function words(seg,t,from,to){return seg.words.slice(from,to).map(w=>`<span class="${t>=w.t?'on':'off'}">${w.w}</span>`).join(' ')}
+window.setFrame=t=>{const T=TL.duration,segs=TL.segments,U={};segs.forEach(g=>{U[g.id]=cl((t-g.start)/Math.max(.3,g.end-g.start))});
+ let p;
+ if(S.layout=='tiers'){let r=0;segs.forEach(g=>{if(g.reveal!=null){const k=ss((t-g.start+.1)/.45);r+=k;document.querySelectorAll('.t'+g.reveal).forEach(e=>{e.querySelector('.q').style.opacity=1-k;['.n','.l','.r'].forEach(c=>e.querySelector(c).style.opacity=k);e.style.transform=`scale(${1+.06*Math.sin(Math.PI*cl((t-g.start)/.6))})`})}});
+  p=ss(r/5);document.querySelectorAll('.card.s1').forEach(e=>{e.style.boxShadow=`0 0 ${12+30*p}px rgba(255,200,110,${.4+.5*p})`;e.style.background=`rgba(${Math.round(18+40*p)},${Math.round(6+20*p)},31,.75)`});}
+ else{p=ss((t-(segs.find(g=>g.id=='merge')||{start:1e9}).start-.9)/.8);const q=ss((t-(segs.find(g=>g.id=='table')||{start:1e9}).start)/.6);U.tq=q;document.querySelectorAll('.tb,#foot').forEach(e=>e.style.opacity=q);
+  const ts=(segs.find(g=>g.id=='turn')||{start:1e9}).start,ms=(segs.find(g=>g.id=='merge')||{start:1e9}).start;U.tz=ss((t-ts)/.4)*(1-ss((t-ms)/.4));
+  const k=U.end?ss((t-segs.find(g=>g.id=='end').start)/.45):0;$('scrim').style.opacity=k;$('big').style.opacity=k;$('big').style.transform=`scale(${.8+.2*k})`;$('fg').style.opacity=1-k*.85;}
+ p*=1-ss((t-(T-.35))/.35)*.6;
+ NIGHT.forEach((c,i)=>$('g'+i).setAttribute('stop-color',mix(c,DAWN[i],p)));
+ document.querySelectorAll('.st').forEach((e,i)=>e.setAttribute('opacity',((.35+.5*Math.abs(Math.sin(t*1.3+i)))*(1-p*.7)).toFixed(2)));
+ $('land').innerHTML=land(p);$('sym').innerHTML=SYM[S.symbol](p,t,U);
+ let cap='',aff='';const cur=segs.find(s=>t>=s.start-.05&&t<=s.end+.5)||(t>segs[segs.length-1].end?segs[segs.length-1]:null);
+ if(cur){const A=cur.affirm??99;if(t>=(cur.words[A]||{t:1e9}).t-.05){aff=cur.words.slice(A).map(w=>`<span style="opacity:${t>=w.t?1:.35}">${w.w}</span>`).join(' ')}
+  else if(t<=cur.end+.5){let i=cur.words.findLastIndex(w=>t>=w.t);if(i<0)i=0;const chunk=4,s0=Math.floor(i/chunk)*chunk;cap=words(cur,t,s0,Math.min(s0+chunk,A))}}
+ $('cap').innerHTML=cap;$('aff').innerHTML=aff;};
+</script>
+</body>

@@ -1,0 +1,245 @@
+{
+ "duration": 20.602,
+ "segments": [
+  {
+   "id": "hands",
+   "text": "Two first letters. Yours\u2026 and theirs.",
+   "start": 0.12,
+   "end": 2.856,
+   "words": [
+    {
+     "w": "Two",
+     "t": 0.12
+    },
+    {
+     "w": "first",
+     "t": 0.411
+    },
+    {
+     "w": "letters.",
+     "t": 0.819
+    },
+    {
+     "w": "Yours\u2026",
+     "t": 1.517
+    },
+    {
+     "w": "and",
+     "t": 1.924
+    },
+    {
+     "w": "theirs.",
+     "t": 2.216
+    }
+   ]
+  },
+  {
+   "id": "turn",
+   "text": "Every letter hides a number. S is one. M is four.",
+   "start": 3.076,
+   "end": 6.721,
+   "words": [
+    {
+     "w": "Every",
+     "t": 3.076
+    },
+    {
+     "w": "letter",
+     "t": 3.457
+    },
+    {
+     "w": "hides",
+     "t": 3.892
+    },
+    {
+     "w": "a",
+     "t": 4.273
+    },
+    {
+     "w": "number.",
+     "t": 4.436
+    },
+    {
+     "w": "S",
+     "t": 5.034
+    },
+    {
+     "w": "is",
+     "t": 5.198
+    },
+    {
+     "w": "one.",
+     "t": 5.415
+    },
+    {
+     "w": "M",
+     "t": 5.85
+    },
+    {
+     "w": "is",
+     "t": 6.014
+    },
+    {
+     "w": "four.",
+     "t": 6.231
+    }
+   ]
+  },
+  {
+   "id": "merge",
+   "text": "Put them together: five. Comment your two letters.",
+   "start": 6.941,
+   "end": 10.082,
+   "words": [
+    {
+     "w": "Put",
+     "t": 6.941
+    },
+    {
+     "w": "them",
+     "t": 7.194
+    },
+    {
+     "w": "together:",
+     "t": 7.498
+    },
+    {
+     "w": "five.",
+     "t": 8.005
+    },
+    {
+     "w": "Comment",
+     "t": 8.461
+    },
+    {
+     "w": "your",
+     "t": 8.917
+    },
+    {
+     "w": "two",
+     "t": 9.221
+    },
+    {
+     "w": "letters.",
+     "t": 9.474
+    }
+   ]
+  },
+  {
+   "id": "table",
+   "text": "Find yours, add them, and keep adding until one number's left.",
+   "start": 10.302,
+   "end": 14.895,
+   "words": [
+    {
+     "w": "Find",
+     "t": 10.302
+    },
+    {
+     "w": "yours,",
+     "t": 10.647
+    },
+    {
+     "w": "add",
+     "t": 11.221
+    },
+    {
+     "w": "them,",
+     "t": 11.508
+    },
+    {
+     "w": "and",
+     "t": 12.024
+    },
+    {
+     "w": "keep",
+     "t": 12.311
+    },
+    {
+     "w": "adding",
+     "t": 12.656
+    },
+    {
+     "w": "until",
+     "t": 13.115
+    },
+    {
+     "w": "one",
+     "t": 13.517
+    },
+    {
+     "w": "number's",
+     "t": 13.804
+    },
+    {
+     "w": "left.",
+     "t": 14.378
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "affirm": 8,
+   "text": "Five means never a dull day. Now whisper: I'm worth staying for.",
+   "start": 15.115,
+   "end": 20.032,
+   "words": [
+    {
+     "w": "Five",
+     "t": 15.115
+    },
+    {
+     "w": "means",
+     "t": 15.484
+    },
+    {
+     "w": "never",
+     "t": 15.914
+    },
+    {
+     "w": "a",
+     "t": 16.344
+    },
+    {
+     "w": "dull",
+     "t": 16.529
+    },
+    {
+     "w": "day.",
+     "t": 16.897
+    },
+    {
+     "w": "Now",
+     "t": 17.389
+    },
+    {
+     "w": "whisper:",
+     "t": 17.696
+    },
+    {
+     "w": "I'm",
+     "t": 18.25
+    },
+    {
+     "w": "worth",
+     "t": 18.557
+    },
+    {
+     "w": "staying",
+     "t": 18.987
+    },
+    {
+     "w": "for.",
+     "t": 19.541
+    }
+   ]
+  }
+ ],
+ "look": "neonline",
+ "style": "healing",
+ "format": "neonline",
+ "layout": "letters",
+ "kicker": "YOUR LOVE NUMBER",
+ "ending": "loop",
+ "palette": "dusk"
+}

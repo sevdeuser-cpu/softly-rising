@@ -1,0 +1,193 @@
+{
+ "duration": 15.235,
+ "segments": [
+  {
+   "id": "hook",
+   "text": "Luckiest in love, 2027. Guess first.",
+   "start": 0.12,
+   "end": 4.501,
+   "words": [
+    {
+     "w": "Luckiest",
+     "t": 0.12
+    },
+    {
+     "w": "in",
+     "t": 1.014
+    },
+    {
+     "w": "love,",
+     "t": 1.372
+    },
+    {
+     "w": "2027.",
+     "t": 2.176
+    },
+    {
+     "w": "Guess",
+     "t": 2.981
+    },
+    {
+     "w": "first.",
+     "t": 3.607
+    }
+   ]
+  },
+  {
+   "id": "d",
+   "reveal": 4,
+   "text": "Late bloomers. Worth the wait.",
+   "start": 4.721,
+   "end": 6.682,
+   "words": [
+    {
+     "w": "Late",
+     "t": 4.721
+    },
+    {
+     "w": "bloomers.",
+     "t": 5.015
+    },
+    {
+     "w": "Worth",
+     "t": 5.652
+    },
+    {
+     "w": "the",
+     "t": 5.995
+    },
+    {
+     "w": "wait.",
+     "t": 6.24
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "reveal": 3,
+   "text": "Then, the ones who open up.",
+   "start": 6.902,
+   "end": 8.492,
+   "words": [
+    {
+     "w": "Then,",
+     "t": 6.902
+    },
+    {
+     "w": "the",
+     "t": 7.278
+    },
+    {
+     "w": "ones",
+     "t": 7.487
+    },
+    {
+     "w": "who",
+     "t": 7.738
+    },
+    {
+     "w": "open",
+     "t": 7.948
+    },
+    {
+     "w": "up.",
+     "t": 8.199
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "reveal": 2,
+   "text": "Slow, safe, real.",
+   "start": 8.712,
+   "end": 10.055,
+   "words": [
+    {
+     "w": "Slow,",
+     "t": 8.712
+    },
+    {
+     "w": "safe,",
+     "t": 9.159
+    },
+    {
+     "w": "real.",
+     "t": 9.607
+    }
+   ]
+  },
+  {
+   "id": "a",
+   "reveal": 1,
+   "text": "Libra\u2026 so close.",
+   "start": 10.275,
+   "end": 11.57,
+   "words": [
+    {
+     "w": "Libra\u2026",
+     "t": 10.275
+    },
+    {
+     "w": "so",
+     "t": 10.707
+    },
+    {
+     "w": "close.",
+     "t": 10.954
+    }
+   ]
+  },
+  {
+   "id": "s",
+   "reveal": 0,
+   "text": "And number one? Cancer. You won't see it coming.",
+   "start": 11.79,
+   "end": 14.665,
+   "words": [
+    {
+     "w": "And",
+     "t": 11.79
+    },
+    {
+     "w": "number",
+     "t": 12.015
+    },
+    {
+     "w": "one?",
+     "t": 12.374
+    },
+    {
+     "w": "Cancer.",
+     "t": 12.733
+    },
+    {
+     "w": "You",
+     "t": 13.227
+    },
+    {
+     "w": "won't",
+     "t": 13.452
+    },
+    {
+     "w": "see",
+     "t": 13.766
+    },
+    {
+     "w": "it",
+     "t": 13.991
+    },
+    {
+     "w": "coming.",
+     "t": 14.171
+    }
+   ]
+  }
+ ],
+ "look": "neonline",
+ "style": "cosmic",
+ "format": "neonline",
+ "layout": "tiers",
+ "kicker": "ZODIAC SIGNS RANKED",
+ "ending": "loop",
+ "palette": "royal"
+}
