@@ -96,13 +96,31 @@ function bg(t,z,cam){
   const g=x.createRadialGradient(cx,cy,60,cx,cy,1100);g.addColorStop(0,'rgba(255,240,220,.38)');g.addColorStop(1,'rgba(255,240,220,0)');x.fillStyle=g;x.fillRect(0,0,W,H);
   x.globalAlpha=.16;x.drawImage(HT,0,0);x.globalAlpha=1;
 }
+function talk(t){ // 0..1 pulse on every spoken word (word timings from the voice)
+  const g=segAt(t);if(!g||t<g.start-.05||t>g.end+.05)return {v:0,i:0};let v=0,i=0;
+  g.words.forEach((w,k)=>{const d=t-w.t;if(d>=-.03&&d<.32){const e=Math.sin(cl(d/.3)*Math.PI);if(e>v){v=e;i=k}}});return {v,i};
+}
 function character(z,pose,t,cam){
   if(!z)return;const im=img(z,pose.n);if(!im)return;
-  const h=cam.ch,w=h*1300/898,cx=W*cam.cx+cam.dx,by=H+cam.by+Math.sin(t*1.6)*3,br=1+Math.sin(t*1.7)*.004;
-  const draw=(n,a)=>{const i=img(z,n),o=outline(z,n);if(!i||a<=0)return;const ww=w*br,hh=h*br,X=cx-ww/2,Y=by-hh,f=ww/i.width;
-    x.globalAlpha=a;x.save();x.shadowColor='rgba(15,5,25,.45)';x.shadowOffsetX=16;x.shadowOffsetY=10;x.drawImage(o,X-20*f,Y-20*f,o.width*f,o.height*f);x.restore();x.drawImage(i,X,Y,ww,hh);x.globalAlpha=1};
-  if(pose.p&&pose.k<1)draw(pose.p,1);draw(pose.n,pose.k<1?ss(pose.k):1);
+  const tk=talk(t),first=SEG.find(q=>signOf(q)===z),ent=first?ss((t-(first.start-(first.pre||0)*.6))/.45):1;
+  const sq=pose.k<1.6?Math.exp(-pose.k*.22*6)*Math.sin(pose.k*.22*26):0; // springy settle after a pose change
+  const h=cam.ch,w=h*1300/898,cx=W*cam.cx+cam.dx-(1-back(ent))*700,by=H+cam.by+Math.sin(t*1.6)*3-tk.v*9,
+    sx=1+Math.sin(t*1.7)*.004+tk.v*.012-sq*.05,sy=1+Math.sin(t*1.7)*.004+tk.v*.006+sq*.06,rot=(tk.i%2?1:-1)*tk.v*.012+Math.sin(t*.9)*.006;
+  const draw=(n,a)=>{const i=img(z,n),o=outline(z,n);if(!i||a<=0)return;const ww=w*sx,hh=h*sy,f=ww/i.width;
+    x.save();x.translate(cx,by);x.rotate(rot);x.globalAlpha=a;
+    x.save();x.shadowColor='rgba(15,5,25,.45)';x.shadowOffsetX=16;x.shadowOffsetY=10;x.drawImage(o,-ww/2-20*f,-hh-20*f,o.width*f,o.height*f);x.restore();
+    x.drawImage(i,-ww/2,-hh,ww,hh);x.restore()};
+  draw(pose.n,1);
 }
+// ---------- floating foreground particles, per element ----------
+const PART={f:['#ffb347','#ff5a4e'],e:['#b8e07a','#ffd166'],a:['#ffffff','#c39bff'],w:['#9fe8ff','#ffffff']};
+const ELS={aries:'f',leo:'f',sagittarius:'f',taurus:'e',virgo:'e',capricorn:'e',gemini:'a',libra:'a',aquarius:'a',cancer:'w',scorpio:'w',pisces:'w'};
+function particles(t,z){if(!z)return;const c=PART[ELS[z]],up=ELS[z]=='f';for(let i=0;i<34;i++){const sd=i*97.13,sp=40+(i*37)%70,yy=((up?-1:1)*t*sp+sd*13)%(H+80),y=up?H+40+yy:yy-40,xx=(sd*7.7)%W+Math.sin(t*1.3+i)*30,r=4+(i%4)*3;
+  x.globalAlpha=.35+.35*Math.sin(t*3+i);x.fillStyle=c[i%2];x.beginPath();if(i%5==0){x.save();x.translate(xx,y);x.rotate(t+i);x.fillRect(-r,-r,r*2,r*2);x.restore()}else{x.arc(xx,y,r,0,TAU);x.fill()}}x.globalAlpha=1}
+// kinetic words: a key word slams onto the screen, stacks, then flies off
+function kinetic(list,t,g){list.forEach(([k,txt_,px,py,col],i)=>{const t0=at(g,k),a=t-t0;if(a<-.02||a>2.2)return;const inn=back(ss(a/.2)),out=ss((a-1.8)/.4);
+  x.save();x.translate((px||1450)+out*900,(py||200)+i*0);x.rotate(-.08+(i%2)*.14);x.scale(inn,inn);x.font='120px Arch';x.textAlign='center';x.lineJoin='round';
+  x.lineWidth=22;x.strokeStyle=ink;x.strokeText(txt_,8,10);x.strokeText(txt_,0,0);x.fillStyle=col||paper;x.fillText(txt_,0,0);x.restore()})}
 // ---------- props (right side) ----------
 const PX=1080,PW=760;
 const PROP={
@@ -160,15 +178,17 @@ const SHOT={wide:{ch:900,cx:.3,by:40,s:1,fx:.5,fy:.5},char:{ch:1000,cx:.29,by:60
 window.setFrame=t=>{
   const g=segAt(t),d=D[g.id]||{},z=signOf(g)||d.sign;
   let shot=d.shot||'char',st=g.start-(g.pre||0)*.5;for(const [k,s] of d.cuts||[]){const tt=at(g,k);if(t>=tt){shot=s;st=tt}}
-  const S=SHOT[shot],push=cl((t-st)/6)*.035;let pk=0;for(const q of SEG){const dq=D[q.id];for(const k of (dq&&dq.punch)||[]){const tp=at(q,k);if(t>=tp)pk=Math.max(pk,Math.exp(-(t-tp)/.16))}}const sc=S.s*(1+push)*(1+pk*.09);const cam={ch:S.ch,cx:S.cx,by:S.by,dx:Math.sin(t*.21)*10};
+  const S=SHOT[shot],push=cl((t-st)/6)*.035,wh=1-ss((t-st)/.24),wdir=(Math.round(st*7)%2?1:-1);let pk=0;for(const q of SEG){const dq=D[q.id];for(const k of (dq&&dq.punch)||[]){const tp=at(q,k);if(t>=tp)pk=Math.max(pk,Math.exp(-(t-tp)/.16))}}const sc=S.s*(1+push)*(1+pk*.09);const cam={ch:S.ch,cx:S.cx,by:S.by,dx:Math.sin(t*.21)*10};
   let n=1,p=null,pt=-9;for(const q of SEG){const dq=D[q.id];if(!dq||signOf(q)!==z)continue;for(const [k,pn] of dq.poses||[]){const tt=at(q,k);if(t>=tt){p=n;n=pn;pt=tt}}}
-  x.save();x.translate(W*S.fx,H*S.fy);x.scale(sc,sc);x.translate(-W*S.fx,-H*S.fy);
+  const shk=pk*14;x.save();x.translate(wdir*wh*wh*420+Math.sin(t*61)*shk,Math.cos(t*53)*shk);x.translate(W*S.fx,H*S.fy);x.rotate(wdir*wh*.03);x.scale(sc,sc);x.translate(-W*S.fx,-H*S.fy);
   bg(t,z,cam);character(z,{n,p,k:(t-pt)/.22},t,cam);
   for(const q of SEG){const dq=D[q.id];if(dq&&dq.mark)mark(at(q,dq.mark[0]),at(q,dq.mark[1]),t,W*cam.cx+150,250)}
   for(const q of SEG){const dq=D[q.id];if(!dq||!dq.prop)continue;const t0=at(q,dq.propAt||0),t1=dq.propTo!=null?at(q,dq.propTo):q.end+.25;if(t>=t0-.05&&t<t1+.3){const a=cl((t-t0)/.35)*(1-ss((t-t1)/.3));PROP[dq.prop.t](dq.prop,a,t,t0,q)}}
   for(const q of SEG){const dq=D[q.id];if(dq&&dq.meter){const a=cl((t-q.start+.1)/.35)*(1-ss((t-q.end-.5)/.3));meter(dq.meter,q.start,t,a)}}
   x.restore();
-  speedlines(pk);
+  particles(t,z);
+  speedlines(Math.max(pk,wh*.8));
+  for(const q of SEG){const dq=D[q.id];if(dq&&dq.kin)kinetic(dq.kin,t,q)}
   for(const q of SEG){const dq=D[q.id];for(const [k,txt_,bx,by] of (dq&&dq.burst)||[])burst(txt_,at(q,k),t,bx,by)}
   // overlay UI (not zoomed)
   const first=SEG.find(q=>signOf(q)===z);if(first){const t0=first.start-(first.pre||0)*.6,a=ss((t-t0)/.3),sm=ss((t-t0-1.3)/.4);banner(z,a,sm)}
