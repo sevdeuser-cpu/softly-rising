@@ -2,7 +2,7 @@
 ## SENARYO TASLAĞI v1 (27 Ara 2026) — onay bekliyor
 
 **Türkçe özet:** Hikâyesiz, doğrudan okuma. Koyu mor stüdyo, arkada 12 bayrak direği. Anlatılan burcun karakteri öne gelir; diğerleri arkadan kısa balonlarla (≤3 kelime) tepki verir. 12 → 1 sıralama; her burç ~45–55 sn: red flag + altındaki yara + puan (Red Flag Meter) + iyi tarafı; bu dört parçanın sırası burçtan burca değişir. Ortada (Başak'tan sonra) ters köşe: Venüs'ün en güçlü olduğu Balık listenin üstünde. Final: Akrep üç bayrakla, 10/10. Sonda (isteğe bağlı) 2027 aşk bonusu ~70 sn. Beğen/abone kartı 3 yerde, yorum çağrısı ortada + sonda.
-Tahmini süre: ~1.950 kelime ≈ 12,5–13 dk (anlatıcı hızı 1.0).
+Tahmini süre: ~1.750 kelime ≈ 12–13 dk (duraklamalarla) (anlatıcı hızı 1.0).
 `[poz N]` = `lv_<burç>N.png`. `{balon}` = arka plandaki burcun kısa tepkisi. `[METRE n/10]` = Red Flag Meter dolar.
 
 ---
