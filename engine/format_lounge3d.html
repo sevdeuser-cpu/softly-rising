@@ -62,9 +62,10 @@ function bar(){
   const L=new THREE.RectAreaLight?null:null;const bl=new THREE.PointLight('#ffb36b',2.2,4,2);bl.position.set(-3.3,2.2,-4.2);scene.add(bl);
 }
 function backdrop(){
-  const bk=ctex(2048,768,(g,w,h)=>{const q=g.createLinearGradient(0,0,0,h);q.addColorStop(0,'#1a0a2e');q.addColorStop(.55,'#3b1462');q.addColorStop(1,'#5a2a6a');g.fillStyle=q;g.fillRect(0,0,w,h);
-    g.filter='blur(14px)';for(let i=0;i<140;i++){const X=rnd(i)*w,Y=h*(.25+.65*rnd(i+50)),r=10+38*rnd(i+90),c=['255,190,110','233,120,106','190,150,255','255,220,170','255,160,200'][i%5];g.fillStyle=`rgba(${c},${.18+.32*rnd(i+7)})`;g.beginPath();g.arc(X,Y,r,0,TAU);g.fill()}
-    g.filter='none';g.fillStyle='rgba(15,5,22,.92)';for(let k=0;k<=6;k++){g.fillRect(k*w/6-14,0,28,h)}g.fillRect(0,h*.48,w,18);g.fillRect(0,0,w,40)});
+  const bk=ctex(2048,768,(g,w,h)=>{g.fillStyle='#1a0a2e';g.fillRect(0,0,w,h);
+    for(let k=0;k<64;k++){const x0=k*w/64,gr=g.createLinearGradient(x0,0,x0+w/64,0);gr.addColorStop(0,'#1a0a2e');gr.addColorStop(.45,'#4a1d78');gr.addColorStop(.55,'#5a2a8a');gr.addColorStop(1,'#1a0a2e');g.fillStyle=gr;g.fillRect(x0,0,w/64+1,h)}
+    const v=g.createLinearGradient(0,0,0,h);v.addColorStop(0,'rgba(10,3,18,.85)');v.addColorStop(.35,'rgba(10,3,18,.1)');v.addColorStop(1,'rgba(10,3,18,.35)');g.fillStyle=v;g.fillRect(0,0,w,h);
+    const glow=g.createRadialGradient(w/2,h*.75,40,w/2,h*.75,w*.45);glow.addColorStop(0,'rgba(255,170,100,.22)');glow.addColorStop(1,'rgba(255,170,100,0)');g.fillStyle=glow;g.fillRect(0,0,w,h)});
   const m=new THREE.Mesh(new THREE.PlaneGeometry(22,8.25),new THREE.MeshBasicMaterial({map:bk,fog:false,color:'#a08cb0'}));m.position.set(0,3.6,-5.4);scene.add(m);
   add(new THREE.BoxGeometry(9,.9,.5),std('#160812',{roughness:.4}),[0,.45,-4.6]);add(new THREE.BoxGeometry(9.2,.05,.62),std('#d8a85a',{metalness:.9,roughness:.3}),[0,.92,-4.6]);
   for(let i=0;i<9;i++){const cx=-4+i;add(new THREE.CylinderGeometry(.04,.045,.25+rnd(i)*.35,12),std('#f5e6cf',{roughness:.6}),[cx,1.07+rnd(i)*.17,-4.6]);const f=add(new THREE.SphereGeometry(.025,8,8),new THREE.MeshBasicMaterial({color:'#ffd39a'}),[cx,1.22+rnd(i)*.35,-4.6]);const L=new THREE.PointLight('#ff9a4a',.9,2.4,2);L.position.set(cx,1.4+rnd(i)*.3,-4.4);scene.add(L);candles.push([L,f,candles.length])}
@@ -102,7 +103,7 @@ function build(){
   
   // dust motes in the spotlight
   const n=260,pos=new Float32Array(n*3);for(let i=0;i<n;i++){pos[i*3]=(rnd(i)-.5)*2.4;pos[i*3+1]=rnd(i+9)*3.6;pos[i*3+2]=.6+(rnd(i+5)-.5)*2}
-  const pg=new THREE.BufferGeometry();pg.setAttribute('position',new THREE.BufferAttribute(pos,3));const pts=new THREE.Points(pg,new THREE.PointsMaterial({color:'#ffe6c8',size:.01,transparent:true,opacity:.45,depthWrite:false}));scene.add(pts);pts.base=pos.slice();haze.motes=pts;
+  const pg=new THREE.BufferGeometry();pg.setAttribute('position',new THREE.BufferAttribute(pos,3));const pts=new THREE.Points(pg,new THREE.PointsMaterial({color:'#ffe6c8',size:.01,transparent:true,opacity:.45,depthWrite:false}));pts.base=pos.slice();haze.motes=pts;
 }
 // ---------- characters: billboards with a lean/breath/talk shader ----------
 const VS='uniform float lean,br,hop;varying vec2 u;void main(){u=uv;vec3 p=position;float k=uv.y;p.x+=lean*k*k*.22;p.y+=br*k*.012+hop*.04-abs(lean)*k*k*.02;gl_Position=projectionMatrix*modelViewMatrix*vec4(p,1.);}';
@@ -125,13 +126,13 @@ function placeChars(t,zf){
   for(const z of ORDER){const {o,m}=CH[z],u=m.uniforms,seat=SEAT[z],w=signWindow(z);
     // walk from the seat to the center mark and back
     let k=0;if(w){k=ss((t-w[0])/1.3)*(1-ss((t-w[1])/1.1))}
-    const walk=(k>0&&k<1)?Math.sin(t*9)*.025:0;const p=seat.clone().lerp(CENTER,k);
+    const walk=0;const p=seat.clone().lerp(CENTER,k);
     const standing=k,sc=lerp(.82,1,standing),y0=lerp(.6,.98,standing);o.scale.setScalar(sc);
     o.position.set(p.x,y0+.948*sc/2+Math.abs(walk),p.z);o.lookAt(cam.position.x,o.position.y,cam.position.z);
     // pose: featured from its cues; others: 3 by default, reaction pose for 2.6 s
     let n=3;if(z===zf||k>.5){for(const [tt,pn] of cues(z,'poses'))if(t>=tt)n=pn}
-    let lean=Math.sin(t*.7+ORDER.indexOf(z))*.08,hop=0;for(const r of RX){if(r.z!==z)continue;const d=t-r.t;if(d>=0&&d<2.6){n=r.pose;lean=(ORDER.indexOf(z)%2?1:-1)*.35*Math.sin(cl(d/2.6)*Math.PI);hop=Math.exp(-d*6)*Math.sin(d*26)}}
-    if(z===zf){lean+=(tk.i%2?1:-1)*tk.v*.18;hop+=tk.v*.35}
+    let lean=0,hop=0;for(const r of RX){if(r.z!==z)continue;const d=t-r.t;if(d>=0&&d<2.6){n=r.pose}}
+    
     u.A.value=TEX[z+n]||TEX[z+1];u.lean.value=lean;u.hop.value=hop+walk*4;u.br.value=Math.sin(t*1.6+ORDER.indexOf(z));
     u.dim.value=zf?(z===zf?0:.55):.15;u.rim.value=z===zf?1:.2;}
 }

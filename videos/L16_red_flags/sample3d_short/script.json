@@ -1,0 +1,43 @@
+{
+ "voice": "af_nicole:0.7,af_heart:0.3",
+ "speed": 1.0,
+ "style": "ember",
+ "palette": "royal",
+ "gap": 0.3,
+ "tail": 7,
+ "segments": [
+  {
+   "id": "ar1",
+   "text": "I'm not mad. I'm just, done talking about it.",
+   "pre": 1.2
+  },
+  {
+   "id": "ar2",
+   "text": "Aries is the sign that starts a fire and walks out before the smoke.",
+   "pre": 0.4
+  },
+  {
+   "id": "ar3",
+   "text": "The red flag is speed. Speed to anger, speed to decide, and sometimes, speed to lose interest once the chase is over."
+  },
+  {
+   "id": "ar4",
+   "text": "Astrologers will tell you Venus, the planet of love, is uncomfortable in Aries. Love wants to wait. Aries wants to win.",
+   "pre": 0.3
+  },
+  {
+   "id": "ar5",
+   "text": "Five out of ten. The temper is quick, but so is the forgiveness. They don't keep a list.",
+   "pre": 0.5
+  },
+  {
+   "id": "ar6",
+   "text": "What's under it? Aries learned early that if you hesitate, you get left behind.",
+   "pre": 0.3
+  },
+  {
+   "id": "ar7",
+   "text": "Slow down with them, and they'll slow down with you."
+  }
+ ]
+}

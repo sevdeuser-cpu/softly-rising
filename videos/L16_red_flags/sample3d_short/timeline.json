@@ -1,0 +1,213 @@
+{
+ "duration": 14.0,
+ "style": "ember",
+ "palette": "royal",
+ "segments": [
+  {
+   "id": "ar1",
+   "text": "I'm not mad. I'm just, done talking about it.",
+   "pre": 1.2,
+   "start": 1.48,
+   "end": 5.02,
+   "words": [
+    {
+     "w": "I'm",
+     "t": 1.48
+    },
+    {
+     "w": "not",
+     "t": 1.771
+    },
+    {
+     "w": "mad.",
+     "t": 2.061
+    },
+    {
+     "w": "I'm",
+     "t": 2.525
+    },
+    {
+     "w": "just,",
+     "t": 2.815
+    },
+    {
+     "w": "done",
+     "t": 3.337
+    },
+    {
+     "w": "talking",
+     "t": 3.685
+    },
+    {
+     "w": "about",
+     "t": 4.208
+    },
+    {
+     "w": "it.",
+     "t": 4.614
+    }
+   ]
+  },
+  {
+   "id": "ar2",
+   "text": "Aries is the sign that starts a fire and walks out before the smoke.",
+   "pre": 0.4,
+   "start": 5.72,
+   "end": 10.947,
+   "words": [
+    {
+     "w": "Aries",
+     "t": 5.72
+    },
+    {
+     "w": "is",
+     "t": 6.151
+    },
+    {
+     "w": "the",
+     "t": 6.397
+    },
+    {
+     "w": "sign",
+     "t": 6.704
+    },
+    {
+     "w": "that",
+     "t": 7.073
+    },
+    {
+     "w": "starts",
+     "t": 7.442
+    },
+    {
+     "w": "a",
+     "t": 7.934
+    },
+    {
+     "w": "fire",
+     "t": 8.118
+    },
+    {
+     "w": "and",
+     "t": 8.487
+    },
+    {
+     "w": "walks",
+     "t": 8.795
+    },
+    {
+     "w": "out",
+     "t": 9.225
+    },
+    {
+     "w": "before",
+     "t": 9.533
+    },
+    {
+     "w": "the",
+     "t": 10.025
+    },
+    {
+     "w": "smoke.",
+     "t": 10.332
+    }
+   ]
+  },
+  {
+   "id": "ar3",
+   "text": "The red flag is speed. Speed to anger, speed to decide, and sometimes, speed to lose interest once the chase is over.",
+   "start": 11.247,
+   "end": 21.589,
+   "words": [
+    {
+     "w": "The",
+     "t": 11.247
+    },
+    {
+     "w": "red",
+     "t": 11.592
+    },
+    {
+     "w": "flag",
+     "t": 11.937
+    },
+    {
+     "w": "is",
+     "t": 12.35
+    },
+    {
+     "w": "speed.",
+     "t": 12.626
+    },
+    {
+     "w": "Speed",
+     "t": 13.316
+    },
+    {
+     "w": "to",
+     "t": 13.798
+    },
+    {
+     "w": "anger,",
+     "t": 14.074
+    },
+    {
+     "w": "speed",
+     "t": 14.764
+    },
+    {
+     "w": "to",
+     "t": 15.246
+    },
+    {
+     "w": "decide,",
+     "t": 15.522
+    },
+    {
+     "w": "and",
+     "t": 16.28
+    },
+    {
+     "w": "sometimes,",
+     "t": 16.625
+    },
+    {
+     "w": "speed",
+     "t": 17.59
+    },
+    {
+     "w": "to",
+     "t": 18.073
+    },
+    {
+     "w": "lose",
+     "t": 18.349
+    },
+    {
+     "w": "interest",
+     "t": 18.763
+    },
+    {
+     "w": "once",
+     "t": 19.452
+    },
+    {
+     "w": "the",
+     "t": 19.866
+    },
+    {
+     "w": "chase",
+     "t": 20.21
+    },
+    {
+     "w": "is",
+     "t": 20.693
+    },
+    {
+     "w": "over.",
+     "t": 20.969
+    }
+   ]
+  }
+ ]
+}
