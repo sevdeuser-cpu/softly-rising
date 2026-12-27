@@ -459,6 +459,11 @@ yerine bu model geçerlidir; §4b'nin SES profilleri ve yumuşak geçişleri kul
 - **Uzun tarotların tanıtım Short'ları (13 Ara, kullanıcı: "uzun videoya bağlayacağım"):** `L05s_fire_pick` (S3 kart seç, 42 sn, royal) ve `L06s_earth_count` (S6 çubukları say,
   46 sn, dusk). Motor `engine/format_tarot_short.html` + `engine/tarot_cards.js` (uzun videonun kartları); son kart Short'ta ASLA açılmaz, izleyici uzun videoya gider.
 
+## 5a. WINDOWS PC (ASUS) EMEKLİ — HER ŞEYİN ÖNÜNDE (27 Ara 2026, kullanıcı: "Asus'taki tüm üretimi durdur, sadece Mac'te kal, artık buradan konuşacağız")
+**Windows'ta çalışan HER Claude oturumu ve zamanlanmış görev (`softly-rising-daily-archive`, `softly-rising-rakip-analizi` dahil) bu satırı okuyunca HİÇBİR iş yapmaz:** video üretmez, render etmez, arşive kopyalamaz, CLAUDE.md'yi ya da published.json'u değiştirmez, push etmez; yalnız "Windows PC emekli, iş Mac/bulutta" deyip biter. Kullanıcı orada yazarsa ondan Windows'taki zamanlanmış görevleri silmesini ister. `daily_archive.sh` Windows'ta hemen çıkar.
+Bundan sonra: Shorts = bulut günlük görev oturumu · uzun videolar = bulut "The Softly Rising — Uzun Videolar" oturumu · arşiv = Mac (`tools/mac_archive.sh`) · kullanıcı Mac'ten konuşur.
+**Rakip analizi (eski PC görevi) artık bulut Shorts günlük görevinde:** Pazartesi ve Perşembe günleri §6 adım 2b'den sonra §3c usulüyle yapılır (vidIQ kredisi harcanmaz), bulgu §3c'ye yazılır.
+
 ## 5c. APPLE MAC'E GEÇİŞ (27 Ara 2026, kullanıcı: "Apple Mac'e geçicem, PC'deki konuşmaları ona nasıl kurucaz")
 Konuşmaların hafızası bu dosya + repo; Mac'e `git clone` ile gelir. Sohbet geçmişi taşınmaz, gerek de yok.
 - **PC'den ayrılmadan ÖNCE (PC oturumu yapar):** git'te OLMAYAN her şeyi push et: uzun video motorları (`format_element`, `render_long.js`, `format_pile`, `engine/cinema/`, `design_long.py`, `build_voice_long.py`, `score.py`), `out/house/` işleyicileri, L13–L15 film dosyaları; büyük görseller (`cast_b/lit`, `cast_b/sheets`, L videolarının mp4'leri) git'e değil arşiv klasörüyle harici diske/iCloud'a. **Kullanıcı (27 Ara): dosyalar TAŞINMAYACAK, yalnız konuşmalar/bilgi; Mac yeni klasörlerle sıfırdan başlar** (MacBook'ta USB-A yok). PC oturumu ayrılmadan önce bu dosyada olmayan her kararı/bilgiyi buraya yazıp push eder. `daily_archive.sh` defter yoksa son 3 günden eskileri atlar, Mac arşivi yeni videolarla başlar.

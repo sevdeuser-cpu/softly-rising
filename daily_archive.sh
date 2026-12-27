@@ -3,6 +3,8 @@
 # `archive-media` branch; this script DOWNLOADS it from there (seconds). Rendering locally (~40 min/video) is only a fallback. Each id is rendered ONCE: out/archived_ids.txt remembers what was already archived, so videos
 # the user deleted from the archive after uploading are never rendered again.
 cd "$(dirname "$0")"; export PYTHONUTF8=1
+# 27 Ara 2026, kullanıcı: "Asus'taki (Windows PC) tüm üretimi durdur, yalnız Mac". Windows'ta hiçbir şey yapma.
+case "$(uname -s)" in MINGW*|MSYS*|CYGWIN*|Windows*) echo "Windows PC emekli (CLAUDE.md 5c): arşiv Mac'te."; exit 0;; esac
 # Mac: ~/Desktop/The Softly Rising Arşiv · Windows: OneDrive/Masaüstü (override with ARC_ROOT=...)
 if [ "$(uname)" = Darwin ]; then ARC_ROOT="${ARC_ROOT:-$HOME/Desktop/The Softly Rising Arşiv}"
 else ARC_ROOT="${ARC_ROOT:-$HOME/OneDrive/Masaüstü/The Softly Rising Arşiv}"; fi
