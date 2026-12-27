@@ -1,0 +1,515 @@
+{
+ "duration": 48.826,
+ "segments": [
+  {
+   "id": "clock",
+   "text": "Eleven fifty-nine. The last train of the year leaves at midnight.",
+   "start": 0.12,
+   "end": 4.892,
+   "words": [
+    {
+     "w": "Eleven",
+     "t": 0.12
+    },
+    {
+     "w": "fifty-nine.",
+     "t": 0.597
+    },
+    {
+     "w": "The",
+     "t": 1.432
+    },
+    {
+     "w": "last",
+     "t": 1.73
+    },
+    {
+     "w": "train",
+     "t": 2.088
+    },
+    {
+     "w": "of",
+     "t": 2.506
+    },
+    {
+     "w": "the",
+     "t": 2.744
+    },
+    {
+     "w": "year",
+     "t": 3.043
+    },
+    {
+     "w": "leaves",
+     "t": 3.4
+    },
+    {
+     "w": "at",
+     "t": 3.878
+    },
+    {
+     "w": "midnight.",
+     "t": 4.116
+    }
+   ]
+  },
+  {
+   "id": "aries",
+   "text": "Aries is first on the platform, already annoyed.",
+   "start": 5.112,
+   "end": 8.363,
+   "words": [
+    {
+     "w": "Aries",
+     "t": 5.112
+    },
+    {
+     "w": "is",
+     "t": 5.485
+    },
+    {
+     "w": "first",
+     "t": 5.698
+    },
+    {
+     "w": "on",
+     "t": 6.071
+    },
+    {
+     "w": "the",
+     "t": 6.284
+    },
+    {
+     "w": "platform,",
+     "t": 6.551
+    },
+    {
+     "w": "already",
+     "t": 7.243
+    },
+    {
+     "w": "annoyed.",
+     "t": 7.723
+    }
+   ]
+  },
+  {
+   "id": "stairs",
+   "text": "Taurus finishes the sandwich. Gemini is still on the phone. Cancer carries everyone's bags.",
+   "start": 8.583,
+   "end": 15.857,
+   "words": [
+    {
+     "w": "Taurus",
+     "t": 8.583
+    },
+    {
+     "w": "finishes",
+     "t": 9.102
+    },
+    {
+     "w": "the",
+     "t": 9.752
+    },
+    {
+     "w": "sandwich.",
+     "t": 10.076
+    },
+    {
+     "w": "Gemini",
+     "t": 10.921
+    },
+    {
+     "w": "is",
+     "t": 11.44
+    },
+    {
+     "w": "still",
+     "t": 11.7
+    },
+    {
+     "w": "on",
+     "t": 12.155
+    },
+    {
+     "w": "the",
+     "t": 12.414
+    },
+    {
+     "w": "phone.",
+     "t": 12.739
+    },
+    {
+     "w": "Cancer",
+     "t": 13.389
+    },
+    {
+     "w": "carries",
+     "t": 13.908
+    },
+    {
+     "w": "everyone's",
+     "t": 14.493
+    },
+    {
+     "w": "bags.",
+     "t": 15.272
+    }
+   ]
+  },
+  {
+   "id": "mid",
+   "text": "Leo stops for one photo. Virgo checks the ticket, twice. Libra can't pick a door.",
+   "start": 16.077,
+   "end": 22.489,
+   "words": [
+    {
+     "w": "Leo",
+     "t": 16.077
+    },
+    {
+     "w": "stops",
+     "t": 16.382
+    },
+    {
+     "w": "for",
+     "t": 16.809
+    },
+    {
+     "w": "one",
+     "t": 17.115
+    },
+    {
+     "w": "photo.",
+     "t": 17.42
+    },
+    {
+     "w": "Virgo",
+     "t": 18.031
+    },
+    {
+     "w": "checks",
+     "t": 18.458
+    },
+    {
+     "w": "the",
+     "t": 18.947
+    },
+    {
+     "w": "ticket,",
+     "t": 19.252
+    },
+    {
+     "w": "twice.",
+     "t": 19.924
+    },
+    {
+     "w": "Libra",
+     "t": 20.535
+    },
+    {
+     "w": "can't",
+     "t": 20.962
+    },
+    {
+     "w": "pick",
+     "t": 21.39
+    },
+    {
+     "w": "a",
+     "t": 21.756
+    },
+    {
+     "w": "door.",
+     "t": 21.939
+    }
+   ]
+  },
+  {
+   "id": "scorpio",
+   "text": "Scorpio? Already on board. Nobody saw them get in.",
+   "start": 22.709,
+   "end": 26.362,
+   "words": [
+    {
+     "w": "Scorpio?",
+     "t": 22.709
+    },
+    {
+     "w": "Already",
+     "t": 23.373
+    },
+    {
+     "w": "on",
+     "t": 23.871
+    },
+    {
+     "w": "board.",
+     "t": 24.093
+    },
+    {
+     "w": "Nobody",
+     "t": 24.646
+    },
+    {
+     "w": "saw",
+     "t": 25.089
+    },
+    {
+     "w": "them",
+     "t": 25.366
+    },
+    {
+     "w": "get",
+     "t": 25.698
+    },
+    {
+     "w": "in.",
+     "t": 25.974
+    }
+   ]
+  },
+  {
+   "id": "gate",
+   "text": "Sagittarius jumps the gate. Capricorn has been here since eleven. Aquarius takes another train, on purpose.",
+   "start": 26.582,
+   "end": 35.454,
+   "words": [
+    {
+     "w": "Sagittarius",
+     "t": 26.582
+    },
+    {
+     "w": "jumps",
+     "t": 27.456
+    },
+    {
+     "w": "the",
+     "t": 27.926
+    },
+    {
+     "w": "gate.",
+     "t": 28.262
+    },
+    {
+     "w": "Capricorn",
+     "t": 28.867
+    },
+    {
+     "w": "has",
+     "t": 29.606
+    },
+    {
+     "w": "been",
+     "t": 29.943
+    },
+    {
+     "w": "here",
+     "t": 30.346
+    },
+    {
+     "w": "since",
+     "t": 30.749
+    },
+    {
+     "w": "eleven.",
+     "t": 31.22
+    },
+    {
+     "w": "Aquarius",
+     "t": 31.959
+    },
+    {
+     "w": "takes",
+     "t": 32.631
+    },
+    {
+     "w": "another",
+     "t": 33.102
+    },
+    {
+     "w": "train,",
+     "t": 33.707
+    },
+    {
+     "w": "on",
+     "t": 34.379
+    },
+    {
+     "w": "purpose.",
+     "t": 34.648
+    }
+   ]
+  },
+  {
+   "id": "pisces",
+   "text": "And Pisces is asleep on the bench.",
+   "start": 35.674,
+   "end": 37.997,
+   "words": [
+    {
+     "w": "And",
+     "t": 35.674
+    },
+    {
+     "w": "Pisces",
+     "t": 35.938
+    },
+    {
+     "w": "is",
+     "t": 36.361
+    },
+    {
+     "w": "asleep",
+     "t": 36.572
+    },
+    {
+     "w": "on",
+     "t": 36.994
+    },
+    {
+     "w": "the",
+     "t": 37.205
+    },
+    {
+     "w": "bench.",
+     "t": 37.469
+    }
+   ]
+  },
+  {
+   "id": "doors",
+   "text": "The doors close. Then one sign steps back out.",
+   "start": 38.217,
+   "end": 41.511,
+   "words": [
+    {
+     "w": "The",
+     "t": 38.217
+    },
+    {
+     "w": "doors",
+     "t": 38.491
+    },
+    {
+     "w": "close.",
+     "t": 38.876
+    },
+    {
+     "w": "Then",
+     "t": 39.425
+    },
+    {
+     "w": "one",
+     "t": 39.754
+    },
+    {
+     "w": "sign",
+     "t": 40.029
+    },
+    {
+     "w": "steps",
+     "t": 40.358
+    },
+    {
+     "w": "back",
+     "t": 40.742
+    },
+    {
+     "w": "out.",
+     "t": 41.072
+    }
+   ]
+  },
+  {
+   "id": "twist",
+   "text": "Cancer stays, so Pisces won't wake up alone.",
+   "start": 41.731,
+   "end": 44.912,
+   "words": [
+    {
+     "w": "Cancer",
+     "t": 41.731
+    },
+    {
+     "w": "stays,",
+     "t": 42.177
+    },
+    {
+     "w": "so",
+     "t": 42.735
+    },
+    {
+     "w": "Pisces",
+     "t": 42.959
+    },
+    {
+     "w": "won't",
+     "t": 43.405
+    },
+    {
+     "w": "wake",
+     "t": 43.796
+    },
+    {
+     "w": "up",
+     "t": 44.131
+    },
+    {
+     "w": "alone.",
+     "t": 44.354
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "text": "Midnight. Did your sign make it? Write it below.",
+   "start": 45.132,
+   "end": 48.256,
+   "words": [
+    {
+     "w": "Midnight.",
+     "t": 45.132
+    },
+    {
+     "w": "Did",
+     "t": 45.767
+    },
+    {
+     "w": "your",
+     "t": 46.011
+    },
+    {
+     "w": "sign",
+     "t": 46.304
+    },
+    {
+     "w": "make",
+     "t": 46.597
+    },
+    {
+     "w": "it?",
+     "t": 46.889
+    },
+    {
+     "w": "Write",
+     "t": 47.231
+    },
+    {
+     "w": "it",
+     "t": 47.573
+    },
+    {
+     "w": "below.",
+     "t": 47.768
+    }
+   ]
+  }
+ ],
+ "look": "storybook-station",
+ "style": "beat",
+ "format": "train",
+ "kicker": "THE LAST TRAIN OF 2026",
+ "ending": "loop",
+ "palette": "royal"
+}

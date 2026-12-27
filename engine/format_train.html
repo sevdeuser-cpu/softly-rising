@@ -1,0 +1,155 @@
+<!doctype html>
+<!-- STORY SHORT "the last train" (§4g, 27 Ara: kullanıcı "bir hikâye yok" → hikâye Short'u). Each segment is its own shot;
+     shots change with the story (clock close-up, platform, stairs, gate, bench, doors…). 12 signs are small star-folk
+     (round body, element colour, glyph on the belly, name tag when named) — no human characters.
+     A sign's moment is keyed to the word where its name is spoken (at(seg,"Taurus")). -->
+<meta charset="utf-8">
+<style>
+@font-face{font-family:'Fr';src:url('../node_modules/@fontsource/fraunces/files/fraunces-latin-700-normal.woff2');font-weight:700}
+@font-face{font-family:'Fr';src:url('../node_modules/@fontsource/fraunces/files/fraunces-latin-700-italic.woff2');font-weight:700;font-style:italic}
+@font-face{font-family:'Jost';src:url('../node_modules/@fontsource/jost/files/jost-latin-500-normal.woff2');font-weight:500}
+@font-face{font-family:'Bebas';src:url('../node_modules/@fontsource/bebas-neue/files/bebas-neue-latin-400-normal.woff2')}
+*{margin:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#12061f;font-variant-emoji:text}
+svg{position:absolute;inset:0}
+.box{position:absolute;left:110px;right:110px;top:90px;padding:18px 26px 22px;text-align:center;border-radius:22px;background:#f6e7c8;box-shadow:0 12px 0 #5a2a8a}
+.box .k{font:500 28px Jost;letter-spacing:.34em;color:#5a2a8a}
+.box .t{font:700 74px/1.02 Fr;color:#2d1150;margin-top:4px}.box .t b{color:#c0506e;font-style:italic}
+.cap{position:absolute;left:50px;right:50px;top:1590px;text-align:center;font:700 60px/1.12 Fr;color:#fff;text-shadow:0 4px 14px #000,0 0 4px #000}
+.cap span.off{opacity:.4}.cap span.on{color:#ffd59a}
+.pill{position:absolute;top:1800px;left:50%;transform:translateX(-50%);padding:16px 44px;border-radius:60px;background:#f6e7c8;font:500 38px Jost;color:#2d1150;white-space:nowrap;box-shadow:0 8px 0 #5a2a8a}
+</style>
+<body>
+<svg id="v" viewBox="0 0 1080 1920"><defs>
+ <radialGradient id="lamp"><stop offset="0" stop-color="#ffe2a8" stop-opacity=".95" /><stop offset=".35" stop-color="#ffc79a" stop-opacity=".45" /><stop offset="1" stop-color="#e9786a" stop-opacity="0" /></radialGradient>
+ <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a0a2e" /><stop offset=".7" stop-color="#2d1150" /><stop offset="1" stop-color="#3b1462" /></linearGradient>
+ <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5a2a8a" /><stop offset="1" stop-color="#2d1150" /></linearGradient>
+ <linearGradient id="win" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe7b8" /><stop offset="1" stop-color="#f3a77c" /></linearGradient>
+ <linearGradient id="trainG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9786a" /><stop offset="1" stop-color="#b0587e" /></linearGradient>
+ <filter id="soft"><feGaussianBlur stdDeviation="2" /></filter>
+</defs><g id="w"></g></svg>
+<div id="ui"></div><div id="cap" class="cap"></div>
+<script>
+let TL,S;const $=id=>document.getElementById(id);
+const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)),ss=x=>{x=cl(x);return x*x*(3-2*x)},lerp=(a,b,k)=>a+(b-a)*k;
+const SIGNS={Aries:['♈','fire'],Taurus:['♉','earth'],Gemini:['♊','air'],Cancer:['♋','water'],Leo:['♌','fire'],Virgo:['♍','earth'],Libra:['♎','air'],
+ Scorpio:['♏','water'],Sagittarius:['♐','fire'],Capricorn:['♑','earth'],Aquarius:['♒','air'],Pisces:['♓','water']};
+const EL={fire:['#ff9a7a','#e9786a'],earth:['#f1d08a','#d9a95e'],air:['#d6c8ff','#a98ee8'],water:['#8fe6dc','#4fb7b0']};
+const G=s=>s+'\uFE0E';let T=0;
+// ---------- the star-folk ----------
+// o: {run, tag, sleep, glow, arm:'up'|'phone'|'bags'|'cam'|'ticket'|'sandwich', face:'grin'|'cross'|'calm'|'o'}
+function folk(name,x,y,sc,o={}){const [g,el]=SIGNS[name],[c1,c2]=EL[el],ph=T*9+x*.01;let s=`<g transform="translate(${x} ${y}) scale(${sc})">`;
+ const leg=o.run?Math.sin(ph)*22:0;
+ s+=`<ellipse cx="0" cy="4" rx="52" ry="12" fill="#000" opacity=".25" />`;
+ if(!o.sleep)s+=`<path d="M-18 -30 L${-18-leg} 0 M18 -30 L${18+leg} 0" stroke="#2d1150" stroke-width="12" stroke-linecap="round" />`;
+ const by=o.sleep?-40:-90+(o.run?Math.abs(Math.sin(ph))*-8:0);
+ s+=`<g transform="translate(0 ${by}) ${o.sleep?'rotate(-80)':''}">`;
+ s+=`<path d="M0 -62 C40 -62 56 -20 54 12 C52 52 -52 52 -54 12 C-56 -20 -40 -62 0 -62Z" fill="${c1}" stroke="#2d1150" stroke-width="6" />`;
+ s+=`<path d="M-30 -40 C-20 -54 6 -58 18 -52" stroke="#fff" stroke-width="6" stroke-linecap="round" fill="none" opacity=".55" />`;
+ // face
+ const f=o.face||'calm';
+ if(o.sleep||f=='closed')s+=`<path d="M-24 -18 q8 6 16 0 M8 -18 q8 6 16 0" stroke="#2d1150" stroke-width="5" fill="none" stroke-linecap="round" />`;
+ else if(o.glow)s+=`<ellipse cx="-16" cy="-18" rx="9" ry="5" fill="#ffe7a3" /><ellipse cx="16" cy="-18" rx="9" ry="5" fill="#ffe7a3" />`;
+ else s+=`<circle cx="-16" cy="-18" r="7" fill="#2d1150" /><circle cx="16" cy="-18" r="7" fill="#2d1150" /><circle cx="-14" cy="-21" r="2.4" fill="#fff" /><circle cx="18" cy="-21" r="2.4" fill="#fff" />`;
+ if(f=='grin')s+=`<path d="M-14 0 q14 14 28 0" stroke="#2d1150" stroke-width="5" fill="none" stroke-linecap="round" />`;
+ else if(f=='cross')s+=`<path d="M-30 -34 l14 6 M30 -34 l-14 6 M-12 4 h24" stroke="#2d1150" stroke-width="5" stroke-linecap="round" />`;
+ else if(f=='o')s+=`<ellipse cx="0" cy="4" rx="7" ry="9" fill="#2d1150" />`;
+ else if(!o.sleep)s+=`<path d="M-9 2 q9 7 18 0" stroke="#2d1150" stroke-width="5" fill="none" stroke-linecap="round" />`;
+ s+=`<text x="0" y="40" text-anchor="middle" font-size="40" font-family="Jost" fill="#2d1150" opacity=".85">${G(g)}</text>`;
+ // arms + props
+ const A=(d)=>`<path d="${d}" stroke="#2d1150" stroke-width="11" stroke-linecap="round" fill="none" />`;
+ if(o.arm=='up')s+=A(`M-50 0 L-86 ${-40+Math.sin(T*12)*10}`)+A('M50 0 L84 -44');
+ else if(o.arm=='phone')s+=A('M50 0 L58 -30')+`<rect x="44" y="-66" width="28" height="46" rx="6" fill="#2d1150" /><rect x="48" y="-61" width="20" height="34" rx="3" fill="#8fe6dc" />`+A('M-50 0 L-70 28');
+ else if(o.arm=='bags')s+=A('M-50 0 L-74 30')+A('M50 0 L74 30')+`<rect x="-112" y="22" width="52" height="58" rx="10" fill="#c0506e" stroke="#2d1150" stroke-width="5" /><rect x="60" y="24" width="56" height="50" rx="10" fill="#f1d08a" stroke="#2d1150" stroke-width="5" /><rect x="-40" y="-118" width="80" height="54" rx="10" fill="#a98ee8" stroke="#2d1150" stroke-width="5" />`;
+ else if(o.arm=='cam'){s+=A('M50 0 L46 -40')+A('M-50 0 L-40 -40')+`<rect x="-34" y="-74" width="68" height="44" rx="8" fill="#2d1150" /><circle cx="0" cy="-52" r="13" fill="#d6c8ff" />`;
+  if(o.flash>0)s+=`<circle cx="0" cy="-60" r="${60+200*o.flash}" fill="#fff8e0" opacity="${(1-o.flash)*.8}" />`;}
+ else if(o.arm=='ticket')s+=A('M50 0 L66 -26')+`<g transform="translate(78 -40) rotate(${-14+Math.sin(T*6)*10})"><rect x="-26" y="-18" width="62" height="36" rx="5" fill="#f6e7c8" stroke="#2d1150" stroke-width="4" /><path d="M-14 -4 h36 M-14 6 h22" stroke="#c0506e" stroke-width="4" /></g>`+A('M-50 0 L-70 28');
+ else if(o.arm=='sandwich')s+=A('M50 0 L40 -20')+`<g transform="translate(30 -30)"><path d="M-26 0 h52 l-6 -12 h-40z" fill="#f1d08a" stroke="#2d1150" stroke-width="4" /><path d="M-26 0 h52" stroke="#8fd36a" stroke-width="6" /><path d="M-26 6 h52 l-6 10 h-40z" fill="#f1d08a" stroke="#2d1150" stroke-width="4" /></g>`+A('M-50 0 L-70 28');
+ else if(!o.sleep)s+=A(`M-50 0 L-72 ${o.run?-10+Math.sin(ph)*24:28}`)+A(`M50 0 L72 ${o.run?-10-Math.sin(ph)*24:28}`);
+ s+=`</g>`;
+ if(o.sleep)for(let k=0;k<3;k++){const q=(T*.5+k/3)%1;s+=`<text x="${50+q*50}" y="${-80-q*90}" font-family="Fr" font-weight="700" font-size="${30+q*20}" fill="#f6e7c8" opacity="${1-q}">z</text>`;}
+ if(o.tag){const w=name.length*22+44;s+=`<g transform="translate(0 ${o.sleep?-140:-200})" opacity="${o.tag}"><rect x="${-w/2}" y="-30" width="${w}" height="50" rx="25" fill="#f6e7c8" stroke="#2d1150" stroke-width="4" /><text x="0" y="6" text-anchor="middle" font-family="Jost" font-size="32" fill="#2d1150">${G(g)} ${name}</text></g>`;}
+ return s+`</g>`;}
+// ---------- sets ----------
+function snow(n=40,dim=1){let s='';for(let k=0;k<n;k++){const x=(k*137+Math.sin(T*.7+k)*40)%1080,y=((k*211)+T*(60+k%5*14))%1920;s+=`<circle cx="${x}" cy="${y}" r="${2+k%3}" fill="#fff" opacity="${.5*dim}" />`;}return s;}
+function lampAt(x,y,r=260){return `<circle cx="${x}" cy="${y+40}" r="${r}" fill="url(#lamp)" opacity="${.75+.08*Math.sin(T*3+x)}" /><path d="M${x} 0 V${y-30}" stroke="#12061f" stroke-width="6" /><path d="M${x-34} ${y} L${x-22} ${y-34} H${x+22} L${x+34} ${y}Z" fill="#2d1150" /><ellipse cx="${x}" cy="${y+4}" rx="26" ry="12" fill="#ffe2a8" />`;}
+function clockFace(cx,cy,r,mins){const m=(mins%60)/60*Math.PI*2,h=((23+mins/60)%12)/12*Math.PI*2;let s=`<circle cx="${cx}" cy="${cy}" r="${r+18}" fill="#2d1150" /><circle cx="${cx}" cy="${cy}" r="${r}" fill="#f6e7c8" stroke="#d9a95e" stroke-width="${r*.06}" />`;
+ for(let i=0;i<12;i++){const a=i/12*Math.PI*2;s+=`<line x1="${cx+Math.sin(a)*r*.8}" y1="${cy-Math.cos(a)*r*.8}" x2="${cx+Math.sin(a)*r*.92}" y2="${cy-Math.cos(a)*r*.92}" stroke="#2d1150" stroke-width="${i%3?r*.025:r*.05}" />`;}
+ s+=`<line x1="${cx}" y1="${cy}" x2="${cx+Math.sin(h)*r*.5}" y2="${cy-Math.cos(h)*r*.5}" stroke="#2d1150" stroke-width="${r*.06}" stroke-linecap="round" /><line x1="${cx}" y1="${cy}" x2="${cx+Math.sin(m)*r*.78}" y2="${cy-Math.cos(m)*r*.78}" stroke="#c0506e" stroke-width="${r*.035}" stroke-linecap="round" /><circle cx="${cx}" cy="${cy}" r="${r*.05}" fill="#2d1150" />`;return s;}
+function train(x,y,len=1700,open=0,inside=''){let s=`<g transform="translate(${x} ${y})"><rect x="0" y="0" width="${len}" height="330" rx="40" fill="url(#trainG)" stroke="#2d1150" stroke-width="6" /><rect x="0" y="250" width="${len}" height="26" fill="#f6e7c8" opacity=".85" />`;
+ for(let k=0;k<len/210;k++){const wx=30+k*210;if(k%3==1){s+=`<rect x="${wx}" y="40" width="150" height="250" rx="10" fill="#ffe7b8" />`;const d=open*70;s+=`<rect x="${wx-d}" y="40" width="75" height="250" rx="8" fill="#b0587e" stroke="#2d1150" stroke-width="4" /><rect x="${wx+75+d}" y="40" width="75" height="250" rx="8" fill="#b0587e" stroke="#2d1150" stroke-width="4" /><rect x="${wx+12-d}" y="70" width="50" height="90" rx="6" fill="url(#win)" /><rect x="${wx+88+d}" y="70" width="50" height="90" rx="6" fill="url(#win)" />`;}
+  else s+=`<rect x="${wx}" y="50" width="160" height="120" rx="14" fill="url(#win)" stroke="#2d1150" stroke-width="4" />`;}
+ for(let k=0;k<len/300;k++)s+=`<circle cx="${120+k*300}" cy="334" r="34" fill="#2d1150" />`;return s+inside+`</g>`;}
+function station(){let s=`<rect width="1080" height="1920" fill="url(#wall)" />`;
+ for(let k=0;k<4;k++){const x=-60+k*340;s+=`<path d="M${x} 1100 V520 Q${x+150} 360 ${x+300} 520 V1100" fill="#12061f" stroke="#5a2a8a" stroke-width="10" /><path d="M${x+20} 1100 V540 Q${x+150} 400 ${x+280} 540 V1100" fill="none" stroke="#3b1462" stroke-width="4" />`;}
+ s+=`<path d="M0 1100 H1080 V1920 H0Z" fill="url(#floor)" />`;for(let k=0;k<9;k++)s+=`<line x1="${540+(k-4)*60}" y1="1100" x2="${540+(k-4)*420}" y2="1920" stroke="#3b1462" stroke-width="3" />`;
+ for(let k=1;k<7;k++)s+=`<line x1="0" y1="${1100+k*k*22}" x2="1080" y2="${1100+k*k*22}" stroke="#3b1462" stroke-width="3" />`;
+ return s;}
+// ---------- shots (u = progress 0..1 inside the shot, g = segment) ----------
+const at=(g,w)=>{const x=g.words.find(z=>z.w.replace(/[^A-Za-z]/g,'').startsWith(w));return x?x.t:g.start};
+const SHOT={
+ clock(u,g){const mins=59+ss((T-g.start)/(g.end-g.start))*.9;let s=`<rect width="1080" height="1920" fill="url(#wall)" />`+snow(30,.6);
+  const z=1.2-.15*u;s+=`<g transform="translate(540 980) scale(${z}) translate(-540 -980)">`+clockFace(540,980,300,mins)+`<text x="540" y="1400" text-anchor="middle" font-family="Bebas" font-size="120" fill="#ffd59a" letter-spacing="8">23:59</text></g>`;
+  s+=`<g transform="translate(${1080-900*u} 1500) scale(.7)">${train(0,0,1400)}</g>`;return s;},
+ aries(u,g){let s=station()+lampAt(270,620)+lampAt(810,620)+train(-40,1000,1200);const t0=at(g,'Aries'),k=ss((T-t0)/.6);
+  s+=folk('Aries',lerp(1200,640,k),1500,1.6,{run:k<1,face:'cross',tag:k,arm:k>=1?'up':null});
+  s+=clockFace(540,330,90,59.2);return s;},
+ stairs(u,g){let s=`<rect width="1080" height="1920" fill="url(#wall)" /><path d="M0 1500 H1080 V1920 H0Z" fill="url(#floor)" />`;
+  for(let k=0;k<10;k++){const y=560+k*95,x0=140+k*30;s+=`<rect x="${x0}" y="${y}" width="${800-k*60+k*30}" height="95" fill="${k%2?'#3b1462':'#44266e'}" stroke="#2d1150" stroke-width="4" />`;}
+  s+=lampAt(160,420,220)+lampAt(920,420,220);
+  const who=[['Taurus','sandwich','grin'],['Gemini','phone','o'],['Cancer','bags','calm']];
+  who.forEach(([n,a,f],i)=>{const t0=at(g,n),k=ss((T-t0+.2)/1.4);if(T<t0-.4)return;const y=lerp(700,1500,k)-i*10,x=[300,540,790][i];s+=folk(n,x,y,1.25,{run:k<1,arm:a,face:f,tag:ss((T-t0)/.3)});});
+  return s;},
+ mid(u,g){let s=station()+lampAt(540,560,300)+train(-200,1000,1500,0);
+  const L=at(g,'Leo'),V=at(g,'Virgo'),B=at(g,'Libra');
+  s+=folk('Leo',230,1540,1.35,{arm:'cam',face:'grin',tag:ss((T-L)/.3),flash:cl((T-L-.4)/.5)*(T>L+.4&&T<L+.9?1:0)});
+  if(T>V-.3)s+=folk('Virgo',540,1560,1.35,{arm:'ticket',face:'calm',tag:ss((T-V)/.3)});
+  if(T>B-.3){const sw=Math.sin(T*5)*90;s+=folk('Libra',840+sw*.4,1540,1.35,{face:'o',tag:ss((T-B)/.3)})+`<path d="M760 1300 l-40 -30 M920 1300 l40 -30" stroke="#f6e7c8" stroke-width="8" stroke-linecap="round" opacity=".8" />`;}
+  return s;},
+ scorpio(u,g){let s=`<rect width="1080" height="1920" fill="#b0587e" />`;const z=1+.08*u;
+  s+=`<g transform="translate(540 900) scale(${z}) translate(-540 -900)"><rect x="90" y="420" width="900" height="900" rx="60" fill="#2d1150" stroke="#f6e7c8" stroke-width="14" /><rect x="130" y="460" width="820" height="820" rx="40" fill="#3b1462" />`;
+  s+=`<rect x="130" y="460" width="820" height="820" rx="40" fill="url(#lamp)" opacity=".35" />`;
+  s+=folk('Scorpio',560,1260,2.6,{glow:true,face:'calm',tag:ss((T-g.start-.2)/.3)});
+  s+=`<path d="M170 520 L380 1240 M260 500 L470 1240" stroke="#fff" stroke-width="18" opacity=".08" /></g>`;return s;},
+ gate(u,g){let s=station()+lampAt(540,520,260);
+  // the other train on the far track (Aquarius)
+  const Q=at(g,'Aquarius'),qk=ss((T-Q)/2.2);s+=`<g opacity=".95">${train(lerp(-200,700,qk),860,1100,0)}</g>`;
+  if(T>Q-.3)s+=`<g transform="translate(${lerp(-200,700,qk)+250} 860)">${folk('Aquarius',0,260,1,{face:'grin',tag:ss((T-Q)/.3),arm:'up'})}</g>`;
+  for(let k=0;k<3;k++){const x=180+k*300;s+=`<rect x="${x}" y="1240" width="60" height="220" rx="10" fill="#2d1150" stroke="#d9a95e" stroke-width="5" /><path d="M${x+60} 1320 h110" stroke="#d9a95e" stroke-width="12" stroke-linecap="round" />`;}
+  const Sg=at(g,'Sagittarius'),k=cl((T-Sg)/1.1);s+=folk('Sagittarius',lerp(80,640,k),1500-Math.sin(Math.PI*k)*300,1.3,{run:true,face:'grin',arm:'up',tag:ss((T-Sg)/.3)});
+  const C=at(g,'Capricorn');if(T>C-.3)s+=folk('Capricorn',900,1500,1.3,{face:'cross',tag:ss((T-C)/.3)*(T<Q-.2?1:0)})+`<g transform="translate(990 1290)">${clockFace(0,0,40,0)}</g>`;
+  return s;},
+ pisces(u,g){let s=`<rect width="1080" height="1920" fill="url(#wall)" /><rect x="140" y="300" width="800" height="620" rx="30" fill="#5a2a8a" stroke="#2d1150" stroke-width="14" /><rect x="160" y="320" width="760" height="580" rx="20" fill="#1a0a2e" />`;
+  s+=`<g clip-path="inset(0)">`+snow(36,1)+`</g><circle cx="760" cy="460" r="60" fill="#f6e7c8" opacity=".9" />`+lampAt(880,700,300);
+  s+=`<path d="M0 1500 H1080 V1920 H0Z" fill="url(#floor)" /><rect x="160" y="1280" width="760" height="40" rx="14" fill="#d9a95e" stroke="#2d1150" stroke-width="6" /><rect x="160" y="1340" width="760" height="40" rx="14" fill="#d9a95e" stroke="#2d1150" stroke-width="6" /><path d="M210 1380 V1520 M870 1380 V1520" stroke="#2d1150" stroke-width="16" />`;
+  s+=folk('Pisces',540,1340,1.7,{sleep:true,tag:ss((T-g.start-.3)/.4)});return s;},
+ doors(u,g){const k=ss((T-g.start)/1.3);let s=`<rect width="1080" height="1920" fill="#3b1462" /><rect x="60" y="300" width="960" height="1260" rx="40" fill="#ffe7b8" />`;
+  const d=(1-k)*300;s+=`<rect x="${60-d}" y="300" width="480" height="1260" rx="30" fill="#b0587e" stroke="#2d1150" stroke-width="10" /><rect x="${540+d}" y="300" width="480" height="1260" rx="30" fill="#b0587e" stroke="#2d1150" stroke-width="10" />`;
+  s+=`<rect x="${130-d}" y="420" width="340" height="460" rx="20" fill="url(#win)" /><rect x="${610+d}" y="420" width="340" height="460" rx="20" fill="url(#win)" />`;
+  const out=at(g,'Then'),o=ss((T-out)/.8);if(T>out-.2){s+=`<g opacity="${o}">`+`<rect x="490" y="300" width="100" height="1260" fill="#ffe7b8" />`+folk('Cancer',540,1560,1.3,{face:'calm',arm:'bags'})+`</g>`;}
+  return s;},
+ twist(u,g){let s=station()+lampAt(540,560,320);const k=ss(u*1.2);s+=train(lerp(-40,-1900,k),1000,1800);
+  s+=`<rect x="300" y="1440" width="480" height="30" rx="12" fill="#d9a95e" stroke="#2d1150" stroke-width="5" /><path d="M330 1470 V1560 M750 1470 V1560" stroke="#2d1150" stroke-width="12" />`;
+  s+=folk('Pisces',460,1470,1.2,{sleep:true});s+=folk('Cancer',690,1560,1.3,{face:'grin'})+`<path transform="translate(600 1330) scale(1.4)" d="M0 10 C-18 -4 -14 -20 0 -10 C14 -20 18 -4 0 10Z" fill="#ff9a7a" opacity="${ss((T-at(g,'Pisces'))/.5)}" />`;
+  return s+snow(30,.8);},
+ end(u,g){const mins=60;let s=`<rect width="1080" height="1920" fill="url(#wall)" />`;
+  for(let k=0;k<5;k++){const q=((T-g.start)*.6+k*.2)%1,x=180+k*180,y=600-q*300;s+=`<g opacity="${1-q}">`;for(let r=0;r<10;r++){const a=r/10*Math.PI*2;s+=`<line x1="${x}" y1="${y}" x2="${x+Math.cos(a)*q*120}" y2="${y+Math.sin(a)*q*120}" stroke="${['#ffd59a','#ff9a7a','#d6c8ff','#8fe6dc','#f1d08a'][k]}" stroke-width="5" stroke-linecap="round" />`;}s+=`</g>`;}
+  s+=clockFace(540,1000,300,mins)+`<text x="540" y="1440" text-anchor="middle" font-family="Bebas" font-size="120" fill="#ffd59a" letter-spacing="8">00:00</text>`;return s+snow(30,.6);}
+};
+window.init=async()=>{const v='../'+new URLSearchParams(location.search).get('v')+'/';TL=await(await fetch(v+'timeline.json')).json();S=await(await fetch(v+'script.json')).json();
+ $('ui').innerHTML=`<div class="box" id="box"><div class="k">${S.kicker}</div><div class="t">${S.title_box}</div></div><div class="pill">${S.pill}</div>`;};
+function words(seg,t,from,to){return seg.words.slice(from,to).map(w=>`<span class="${t>=w.t?'on':'off'}">${w.w}</span>`).join(' ')}
+window.setFrame=t=>{T=t;const segs=TL.segments,D=TL.duration;
+ // shot k runs from its segment start to the next one; .25 s cross-fade
+ let i=segs.findLastIndex(g=>t>=g.start-.12);if(i<0)i=0;
+ const draw=j=>{const g=segs[j],e=(segs[j+1]||{start:D}).start;return SHOT[g.id](cl((t-g.start)/(e-g.start)),g)};
+ let s=draw(i);const fade=cl((t-(segs[i].start-.12))/.25);if(i>0&&fade<1)s=draw(i-1)+`<g opacity="${fade}">${s}</g>`;
+ // loop: the end clock dissolves back into the opening clock
+ const lk=ss((t-(D-.4))/.4);if(lk>0)s+=`<g opacity="${lk}">${SHOT.clock(0,segs[0])}</g>`;
+ $('w').innerHTML=s;
+ $('box').style.opacity=Math.max(1-ss((t-segs[1].start)/.4),lk);
+ let cap='';const cur=segs.find(g=>t>=g.start-.05&&t<=g.end+.4);
+ if(cur){let k=cur.words.findLastIndex(w=>t>=w.t);if(k<0)k=0;const s0=Math.floor(k/4)*4;cap=words(cur,t,s0,s0+4)}
+ $('cap').innerHTML=cap;};
+</script>
+</body>
