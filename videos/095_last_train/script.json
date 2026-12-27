@@ -1,7 +1,7 @@
 {
  "title": "The Last Train of 2026 Leaves at Midnight. Did Your Zodiac Sign Make It?",
- "format": "train",
- "look": "storybook-station",
+ "format": "train_glow",
+ "look": "glowline-station",
  "world": "midnight station",
  "symbol": "last train",
  "technique": "flat vector story, warm station lamps on royal night, 12 star-folk with glyph bellies, shot changes with the story",
