@@ -1286,6 +1286,7 @@
  },
  {
   "id": "083_letter_gemini",
+  "upload": "skip (single sign; user 26 Dec: delete)",
   "pillar": 1,
   "format": "letter",
   "structure": "S9 letter",
@@ -1348,6 +1349,7 @@
  },
  {
   "id": "087_snow_globe_message",
+  "upload": "skip (Christmas passed; user 26 Dec: delete)",
   "title": "What Do You See First? Your Christmas Message 🔮❄️",
   "pillar": 2,
   "format": "globe",
@@ -1470,5 +1472,6 @@
  },
  {"id": "L14_lie_detector", "pillar": 1, "title": "The Zodiac Signs With Human Lie Detector Energy", "format": "dinner", "structure": "mystery", "opening": "bold claim", "technique": "3D dining room + drawn cast B", "style": "cinema", "palette": "royal", "source": "local", "date": "2026-12-26"},
  {"id": "L14s_who_took_it", "pillar": 1, "title": "Who Took the Letter? One of These 12 Zodiac Signs", "format": "dinner_short", "structure": "mystery", "opening": "visual mystery", "technique": "3D dining room + drawn cast B", "style": "cinema", "palette": "royal", "source": "local", "date": "2026-12-26", "long": "L14_lie_detector"},
- {"id": "L15_last_train", "pillar": 1, "title": "5 Zodiac Signs Whose Lives Change Completely in 2027 (#1 Isn't Leo)", "format": "night_train", "structure": "journey", "opening": "number shock", "technique": "3D night train + drawn cast A", "style": "cinema", "palette": "dusk", "source": "local", "date": "2026-12-27"}
+ {"id": "L15_last_train", "pillar": 1, "title": "5 Zodiac Signs Whose Lives Change Completely in 2027 (#1 Isn't Leo)", "format": "night_train", "structure": "journey", "opening": "number shock", "technique": "3D night train + drawn cast A", "style": "cinema", "palette": "dusk", "source": "local", "date": "2026-12-27"},
+ {"id": "095_last_train", "pillar": 1, "title": "The Last Train of 2026 Leaves at Midnight. Did Your Zodiac Sign Make It?", "format": "train", "look": "storybook-station", "world": "midnight station", "symbol": "last train", "structure": "S5 story", "opening": "visual mystery (clock 23:59)", "technique": "flat vector story, star-folk characters, 10 shots", "style": "beat", "palette": "royal", "layer": "story", "version": "v2", "date": "2026-12-28"}
 ]

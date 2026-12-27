@@ -1,0 +1,28 @@
+{
+ "title": "The Last Train of 2026 Leaves at Midnight. Did Your Zodiac Sign Make It?",
+ "format": "train",
+ "look": "storybook-station",
+ "world": "midnight station",
+ "symbol": "last train",
+ "technique": "flat vector story, warm station lamps on royal night, 12 star-folk with glyph bellies, shot changes with the story",
+ "palette": "royal",
+ "ending": "loop",
+ "style": "beat",
+ "voice": "af_nicole:0.7,af_heart:0.3",
+ "speed": 1.1,
+ "kicker": "THE LAST TRAIN OF 2026",
+ "title_box": "Did your sign<br><b>make it?</b>",
+ "pill": "did your sign make it? 🚆",
+ "segments": [
+  {"id":"clock","text":"Eleven fifty-nine. The last train of the year leaves at midnight."},
+  {"id":"aries","text":"Aries is first on the platform, already annoyed."},
+  {"id":"stairs","text":"Taurus finishes the sandwich. Gemini is still on the phone. Cancer carries everyone's bags."},
+  {"id":"mid","text":"Leo stops for one photo. Virgo checks the ticket, twice. Libra can't pick a door."},
+  {"id":"scorpio","text":"Scorpio? Already on board. Nobody saw them get in."},
+  {"id":"gate","text":"Sagittarius jumps the gate. Capricorn has been here since eleven. Aquarius takes another train, on purpose."},
+  {"id":"pisces","text":"And Pisces is asleep on the bench."},
+  {"id":"doors","text":"The doors close. Then one sign steps back out."},
+  {"id":"twist","text":"Cancer stays, so Pisces won't wake up alone."},
+  {"id":"end","text":"Midnight. Did your sign make it? Write it below."}
+ ]
+}
