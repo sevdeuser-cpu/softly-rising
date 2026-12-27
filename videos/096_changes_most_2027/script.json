@@ -1,0 +1,16 @@
+{
+ "title": "Zodiac Signs Ranked: Who Changes the Most in 2027 (#1 Isn't Aries)",
+ "format": "vitrail", "look": "stained-glass", "skin": "chapel window", "world": "stone chapel at sunrise", "symbol": "stained glass window",
+ "technique": "stained glass: 12 leaded glass panes, sun rises behind and lights them #1 → #12, coloured light on the stone floor",
+ "palette": "dusk", "ending": "loop", "style": "moonlight", "look_style": "moonlight", "rank": true,
+ "voice": "af_nicole:0.7,af_heart:0.3", "speed": 1.1,
+ "kicker": "ZODIAC SIGNS RANKED", "title_box": "Who changes the most<br><b>in 2027</b>", "sub": "#1 isn't Aries",
+ "pill": "too high or too low? 🪟",
+ "rows": [["1","♌","Leo","Becomes someone new"],["2","♒","Aquarius","Stops playing small"],["3","♊","Gemini","Finally picks one path"],["4","♈","Aries","Learns to go softly"],["5","♍","Virgo","Lets good luck in"],["6","♉","Taurus","Moves the heavy stone"],
+          ["7","♏","Scorpio","Trusts again, slowly"],["8","♑","Capricorn","Rests without guilt"],["9","♐","Sagittarius","Comes home to itself"],["10","♓","Pisces","Says no, kindly"],["11","♎","Libra","Chooses itself once"],["12","♋","Cancer","Keeps the soft heart"]],
+ "segments": [
+  {"id": "hook", "text": "In twenty twenty-seven, one sign changes more than all the others."},
+  {"id": "turn", "text": "And it isn't the loud one."},
+  {"id": "light", "pre": 1.0, "text": "The light reaches every window. Even yours."}
+ ]
+}

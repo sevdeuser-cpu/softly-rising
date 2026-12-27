@@ -1,0 +1,99 @@
+<!doctype html>
+<!-- LIST SHORT, STAINED GLASS look (28 Ara, "her gün farklı tarz"): a chapel window made of 12 glass panes, one per sign,
+     ranked #1 → #12 from the top. All 12 are readable (dim) from the first frame; then the sun rises behind the window
+     and lights the panes in rank order, throwing coloured light on the stone floor. Lead lines, glass grain, dust in the beams.
+     script: kicker, title_box, sub, pill, rows [[rank, glyph, name, phrase]]; segments hook / turn / (cta = silence). -->
+<meta charset="utf-8">
+<style>
+@font-face{font-family:'Cin';src:url('../node_modules/@fontsource/cinzel/files/cinzel-latin-600-normal.woff2');font-weight:600}
+@font-face{font-family:'Cin';src:url('../node_modules/@fontsource/cinzel/files/cinzel-latin-700-normal.woff2');font-weight:700}
+@font-face{font-family:'Cor';src:url('../node_modules/@fontsource/cormorant-garamond/files/cormorant-garamond-latin-600-italic.woff2');font-weight:600;font-style:italic}
+@font-face{font-family:'Jost';src:url('../node_modules/@fontsource/jost/files/jost-latin-500-normal.woff2');font-weight:500}
+*{margin:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#12061f;font-variant-emoji:text}
+svg{position:absolute;inset:0}
+.box{position:absolute;left:100px;right:100px;top:60px;padding:16px 20px 18px;text-align:center;border-radius:14px;
+ background:linear-gradient(#f3e4c4,#e2cda2);border:6px solid #3b1462;box-shadow:0 0 0 3px #d9a95e,0 14px 30px #0009}
+.box .k{font:700 30px Cin;letter-spacing:.26em;color:#5a2a8a}
+.box .t{font:700 56px/1.04 Cin;color:#2d1150;margin-top:6px}.box .t b{color:#a8324f}
+.box .s{font:600 italic 38px Cor;color:#5a2a8a;margin-top:4px}
+.cap{position:absolute;left:60px;right:60px;top:1612px;text-align:center;font:600 italic 64px/1.08 Cor;color:#fff4dc;text-shadow:0 0 18px #000,0 4px 10px #000}
+.cap span.off{opacity:.35}.cap span.on{color:#ffd88a}
+.pill{position:absolute;top:1790px;left:50%;transform:translateX(-50%);padding:14px 40px;border-radius:60px;background:#f3e4c4;border:4px solid #3b1462;
+ font:500 38px Jost;color:#2d1150;white-space:nowrap;box-shadow:0 8px 0 #5a2a8a}
+</style>
+<body>
+<svg id="v" viewBox="0 0 1080 1920"><defs>
+ <linearGradient id="stone" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a0a2e" /><stop offset=".6" stop-color="#2d1150" /><stop offset="1" stop-color="#1a0a2e" /></linearGradient>
+ <radialGradient id="sun"><stop offset="0" stop-color="#fff6dc" /><stop offset=".3" stop-color="#ffd38a" stop-opacity=".9" /><stop offset="1" stop-color="#ff9a5a" stop-opacity="0" /></radialGradient>
+ <radialGradient id="sheen" cx=".3" cy=".25" r=".9"><stop offset="0" stop-color="#fff" stop-opacity=".55" /><stop offset=".5" stop-color="#fff" stop-opacity=".08" /><stop offset="1" stop-color="#000" stop-opacity=".25" /></radialGradient>
+ <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="4" /><feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .14 0" /><feComposite in2="SourceGraphic" operator="in" /></filter>
+ <filter id="ripple"><feTurbulence type="turbulence" baseFrequency=".012 .05" numOctaves="2" seed="9" /><feDisplacementMap in="SourceGraphic" scale="10" /></filter>
+ <filter id="blur"><feGaussianBlur stdDeviation="18" /></filter>
+ <filter id="glow"><feGaussianBlur stdDeviation="10" result="b" /><feMerge><feMergeNode in="b" /><feMergeNode in="SourceGraphic" /></feMerge></filter>
+ <clipPath id="win"><path id="winP" d="M80 1500 V560 Q80 460 540 410 Q1000 460 1000 560 V1500Z" /></clipPath>
+</defs><g id="w"></g></svg>
+<div id="ui"></div><div id="cap" class="cap"></div>
+<script>
+let TL,S,T=0;const $=id=>document.getElementById(id);
+const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)),ss=x=>{x=cl(x);return x*x*(3-2*x)},lerp=(a,b,k)=>a+(b-a)*k;
+const G=s=>s+'\uFE0E';
+const GLASS=['#c2366a','#7a3fc4','#e7a24a','#2fa39a','#e46a9a','#9b5de5','#d9534f','#5fb0a8','#c98a2e','#b04a9a','#e98a6a','#6f4fd8'];
+const LEAD='#12061f';
+// pane geometry: two columns, six rows; #1–#6 left, #7–#12 right
+const PX=[96,552],PW=432,PY0=560,PH=156;
+function pane(i,row,lit){const c=i<6?0:1,r=i%6,x=PX[c],y=PY0+r*PH,w=PW,h=PH-16,col=GLASS[i];
+ const b=lerp(.38,1,lit);let s=`<g>`;
+ s+=`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="10" fill="${col}" opacity="${b}" />`;
+ s+=`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="10" fill="url(#sheen)" opacity="${.35+.4*lit}" />`;
+ // little leaded facets inside each pane (different every pane)
+ const k=i*37%7;s+=`<path d="M${x+60+k*9} ${y} L${x+20} ${y+h} M${x+w-50-k*6} ${y} L${x+w-90+k*4} ${y+h} M${x} ${y+h*.55+k*3} L${x+70} ${y+h*.42}" stroke="${LEAD}" stroke-width="3" opacity=".55" />`;
+ s+=`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="10" fill="#fff" filter="url(#grain)" opacity=".9" />`;
+ s+=`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="10" fill="#12061f" opacity="${.42*(1-lit)}" />`;
+ if(lit>0)s+=`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="10" fill="#fff4dc" opacity="${.22*lit*(1-lit)*4}" />`;
+ s+=`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="10" fill="none" stroke="${LEAD}" stroke-width="9" />`;
+ // medallion with rank
+ const mx=x+52,my=y+h/2;s+=`<circle cx="${mx}" cy="${my}" r="36" fill="#f3e4c4" stroke="${LEAD}" stroke-width="6" /><circle cx="${mx}" cy="${my}" r="28" fill="none" stroke="#d9a95e" stroke-width="3" />`;
+ s+=`<text x="${mx}" y="${my+13}" text-anchor="middle" font-family="Cin" font-weight="700" font-size="${row[0].length>1?32:38}" fill="#2d1150">${row[0]}</text>`;
+ const tx=x+104;s+=`<text x="${tx}" y="${y+58}" font-family="Cin" font-weight="700" font-size="36" fill="#fff4dc" stroke="${LEAD}" stroke-width="7" paint-order="stroke" stroke-linejoin="round">${G(row[1])} ${row[2]}</text>`;
+ s+=`<text x="${tx}" y="${y+110}" font-family="Cor" font-style="italic" font-weight="600" font-size="38" fill="#fff4dc" stroke="${LEAD}" stroke-width="6" paint-order="stroke" stroke-linejoin="round">${row[3]}</text>`;
+ return s+`</g>`;}
+function frame(rows,litAt){let s=`<rect width="1080" height="1920" fill="url(#stone)" />`;
+ // stone blocks
+ for(let r=0;r<26;r++){const y=r*76,off=(r%2)*90;for(let c=-1;c<7;c++){const x=c*180+off;s+=`<rect x="${x+3}" y="${y+3}" width="174" height="70" rx="6" fill="#3b1462" opacity="${.18+((r*7+c*3)%5)*.03}" />`;}}
+ // window: sky behind the glass, the sun rising
+ const sunY=lerp(1600,520,ss((T-.3)/6.5)),dawn=ss((T-.5)/6);
+ s+=`<g clip-path="url(#win)"><rect x="0" y="300" width="1080" height="1300" fill="#2d1150" /><rect x="0" y="300" width="1080" height="1300" fill="#ffb27a" opacity="${.55*dawn}" />`;
+ s+=`<circle cx="540" cy="${sunY}" r="520" fill="url(#sun)" opacity="${.3+.7*dawn}" />`;
+ // tracery in the arch: rose window
+ const rx=540,ry=478;s+=`<circle cx="${rx}" cy="${ry}" r="62" fill="#5a2a8a" opacity="${.5+.5*dawn}" />`;
+ for(let k=0;k<12;k++){const a=k/12*Math.PI*2+T*.05;s+=`<ellipse cx="${rx+Math.cos(a)*40}" cy="${ry+Math.sin(a)*40}" rx="18" ry="10" transform="rotate(${a*180/Math.PI} ${rx+Math.cos(a)*40} ${ry+Math.sin(a)*40})" fill="${GLASS[k]}" opacity="${.45+.55*dawn}" stroke="${LEAD}" stroke-width="4" />`;}
+ s+=`<circle cx="${rx}" cy="${ry}" r="18" fill="#ffd38a" opacity="${.5+.5*dawn}" stroke="${LEAD}" stroke-width="5" />`;
+ s+=`<path d="M80 540 H1000" stroke="${LEAD}" stroke-width="14" /><path d="M540 540 V1500" stroke="${LEAD}" stroke-width="18" />`;
+ s+=`<path d="M120 540 Q140 470 400 432 M960 540 Q940 470 680 432" stroke="${LEAD}" stroke-width="8" fill="none" />`;
+ rows.forEach((row,i)=>s+=pane(i,row,litAt(i)));s+=`</g>`;
+ // stone frame of the window
+ s+=`<path d="M80 1500 V560 Q80 460 540 410 Q1000 460 1000 560 V1500" fill="none" stroke="#5a2a8a" stroke-width="30" /><path d="M80 1500 V560 Q80 460 540 410 Q1000 460 1000 560 V1500" fill="none" stroke="#1a0a2e" stroke-width="6" />`;
+ s+=`<rect x="50" y="1500" width="980" height="44" rx="8" fill="#5e3a8e" stroke="#1a0a2e" stroke-width="5" />`;
+ // floor + coloured light patches cast by the lit panes
+ s+=`<path d="M0 1544 H1080 V1920 H0Z" fill="#1a0a2e" />`;
+ let fl='';rows.forEach((row,i)=>{const L=litAt(i);if(L<=0)return;const c=i<6?0:1,r=i%6,x=PX[c]+PW/2+(c?1:-1)*40,y=1600+r*48;fl+=`<ellipse cx="${x+(c?1:-1)*r*30}" cy="${y}" rx="${180-r*10}" ry="${26+r*4}" fill="${GLASS[i]}" opacity="${.5*L}" />`;});
+ s+=`<g filter="url(#blur)">${fl}</g>`;
+ // beams + dust
+ const bm=ss((T-1)/3);s+=`<path d="M300 560 L120 1920 H620 L700 560Z" fill="#ffe7b8" opacity="${.07*bm}" /><path d="M640 560 L760 1920 H1080 L940 560Z" fill="#ffe7b8" opacity="${.05*bm}" />`;
+ for(let k=0;k<34;k++){const x=(k*131+Math.sin(T*.5+k)*30)%1080,y=600+((k*97+T*(14+k%4*6))%1300);s+=`<circle cx="${x}" cy="${y}" r="${1.6+k%3}" fill="#fff1cc" opacity="${(.25+.5*bm)*Math.abs(Math.sin(T+k))}" />`;}
+ return s;}
+window.init=async()=>{const v='../'+new URLSearchParams(location.search).get('v')+'/';TL=await(await fetch(v+'timeline.json')).json();S=await(await fetch(v+'script.json')).json();
+ $('ui').innerHTML=`<div class="box"><div class="k">${S.kicker}</div><div class="t">${S.title_box}</div><div class="s">${S.sub}</div></div><div class="pill">${S.pill}</div>`;};
+function words(seg,t,from,to){return seg.words.slice(from,to).map(w=>`<span class="${t>=w.t?'on':'off'}">${w.w}</span>`).join(' ')}
+window.setFrame=t=>{T=t;const D=TL.duration;
+ // panes light #1 → #12; in the last .45 s everything dims back to the first frame (loop)
+ const back=ss((t-(D-.45))/.45);
+ const litAt=i=>cl(ss((t-(.7+i*.42))/.5)*(1-back));
+ const tt=t;if(back>0)T=lerp(t,0,back);
+ $('w').innerHTML=frame(S.rows,litAt);T=tt;
+ let cap='';const cur=TL.segments.find(g=>t>=g.start-.05&&t<=g.end+.3&&g.words&&g.words.length);
+ if(cur){let k=cur.words.findLastIndex(w=>t>=w.t);if(k<0)k=0;const s0=Math.floor(k/5)*5;cap=words(cur,t,s0,s0+5)}
+ $('cap').innerHTML=cap;};
+</script>
+</body>

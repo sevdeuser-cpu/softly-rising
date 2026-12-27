@@ -1,0 +1,132 @@
+{
+ "duration": 11.691,
+ "segments": [
+  {
+   "id": "hook",
+   "text": "In twenty twenty-seven, one sign changes more than all the others.",
+   "start": 0.12,
+   "end": 4.724,
+   "words": [
+    {
+     "w": "In",
+     "t": 0.12
+    },
+    {
+     "w": "twenty",
+     "t": 0.347
+    },
+    {
+     "w": "twenty-seven,",
+     "t": 0.802
+    },
+    {
+     "w": "one",
+     "t": 1.712
+    },
+    {
+     "w": "sign",
+     "t": 1.996
+    },
+    {
+     "w": "changes",
+     "t": 2.337
+    },
+    {
+     "w": "more",
+     "t": 2.848
+    },
+    {
+     "w": "than",
+     "t": 3.189
+    },
+    {
+     "w": "all",
+     "t": 3.531
+    },
+    {
+     "w": "the",
+     "t": 3.815
+    },
+    {
+     "w": "others.",
+     "t": 4.099
+    }
+   ]
+  },
+  {
+   "id": "turn",
+   "text": "And it isn't the loud one.",
+   "start": 4.944,
+   "end": 6.584,
+   "words": [
+    {
+     "w": "And",
+     "t": 4.944
+    },
+    {
+     "w": "it",
+     "t": 5.178
+    },
+    {
+     "w": "isn't",
+     "t": 5.366
+    },
+    {
+     "w": "the",
+     "t": 5.694
+    },
+    {
+     "w": "loud",
+     "t": 5.928
+    },
+    {
+     "w": "one.",
+     "t": 6.209
+    }
+   ]
+  },
+  {
+   "id": "light",
+   "pre": 1.0,
+   "text": "The light reaches every window. Even yours.",
+   "start": 7.804,
+   "end": 11.121,
+   "words": [
+    {
+     "w": "The",
+     "t": 7.804
+    },
+    {
+     "w": "light",
+     "t": 8.106
+    },
+    {
+     "w": "reaches",
+     "t": 8.528
+    },
+    {
+     "w": "every",
+     "t": 9.071
+    },
+    {
+     "w": "window.",
+     "t": 9.493
+    },
+    {
+     "w": "Even",
+     "t": 10.156
+    },
+    {
+     "w": "yours.",
+     "t": 10.518
+    }
+   ]
+  }
+ ],
+ "look": "stained-glass",
+ "style": "moonlight",
+ "format": "vitrail",
+ "kicker": "ZODIAC SIGNS RANKED",
+ "ending": "loop",
+ "palette": "dusk"
+}
