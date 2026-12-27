@@ -9,7 +9,16 @@ else ARC_ROOT="${ARC_ROOT:-$HOME/OneDrive/Masaüstü/The Softly Rising Arşiv}";
 ARC="$ARC_ROOT/Bulut Shorts"
 python() { if command -v python3 >/dev/null 2>&1; then python3 "$@"; else command python "$@"; fi; }
 MEDIA="https://raw.githubusercontent.com/sevdeuser-cpu/softly-rising/archive-media"
-LEDGER=out/archived_ids.txt; touch "$LEDGER"
+LEDGER=out/archived_ids.txt
+# New machine (no ledger yet, e.g. the Mac): start a fresh archive. Everything older than 3 days counts as done,
+# so only the latest videos are downloaded instead of the whole history.
+if [ ! -f "$LEDGER" ]; then mkdir -p out; python - > "$LEDGER" <<'EOF2'
+import json, datetime
+cut = (datetime.date.today() - datetime.timedelta(days=3)).isoformat()
+for x in json.load(open('content/published.json', encoding='utf-8')):
+    if x.get('source', 'cloud') == 'cloud' and str(x.get('date', '')) < cut: print(x['id'])
+EOF2
+  echo "fresh archive: $(wc -l < "$LEDGER") older videos skipped"; fi
 git pull -q origin main || echo "WARN git pull failed"
 IDS=$(python - <<'EOF'
 import json
