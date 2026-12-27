@@ -1,0 +1,125 @@
+{
+ "title": "Your Zodiac Sign Lives in One Part of Your Body. Put Your Hand There",
+ "format": "ritual",
+ "look": "ritual/chalk",
+ "world": "lake",
+ "symbol": "spine",
+ "technique": "pastel chalk on plum paper (rough displaced lines, grain, Caveat handwriting): ritual over a night lake, 12 stars head-to-feet, hand + breath, 3 icons, light climbs, dawn",
+ "palette": "royal",
+ "ending": "loop",
+ "style": "dawn",
+ "voice": "af_nicole:0.7,af_heart:0.3",
+ "speed": 1.1,
+ "kicker": "WHERE YOUR SIGN LIVES",
+ "title_box": "Find your sign<br><b>in your body</b>",
+ "pill": "comment your sign + one word ✋",
+ "sub_line": "Subscribe.<br>Your body was listening.",
+ "task_count": 3,
+ "rows": [
+  [
+   "♈",
+   "Aries",
+   "head"
+  ],
+  [
+   "♉",
+   "Taurus",
+   "throat"
+  ],
+  [
+   "♊",
+   "Gemini",
+   "hands"
+  ],
+  [
+   "♋",
+   "Cancer",
+   "chest"
+  ],
+  [
+   "♌",
+   "Leo",
+   "heart"
+  ],
+  [
+   "♍",
+   "Virgo",
+   "belly"
+  ],
+  [
+   "♎",
+   "Libra",
+   "lower back"
+  ],
+  [
+   "♏",
+   "Scorpio",
+   "deep core"
+  ],
+  [
+   "♐",
+   "Sagittarius",
+   "thighs"
+  ],
+  [
+   "♑",
+   "Capricorn",
+   "knees"
+  ],
+  [
+   "♒",
+   "Aquarius",
+   "ankles"
+  ],
+  [
+   "♓",
+   "Pisces",
+   "feet"
+  ]
+ ],
+ "icons": {
+  "q1": "stone",
+  "q2": "arch",
+  "q3": "door"
+ },
+ "segments": [
+  {
+   "id": "task",
+   "text": "Put one hand on your chest, and breathe. One… two… three."
+  },
+  {
+   "id": "hook",
+   "text": "Now look. In old astrology, every sign lives somewhere in your body. Find yours.",
+   "pre": 0.6
+  },
+  {
+   "id": "q1",
+   "text": "What did that place carry for you this year?",
+   "pre": 0.4
+  },
+  {
+   "id": "q2",
+   "text": "When did it keep you going, on the hard days?"
+  },
+  {
+   "id": "q3",
+   "text": "And if it could speak, what would it ask for?"
+  },
+  {
+   "id": "turn",
+   "text": "Feel the light climb, from your feet… all the way up."
+  },
+  {
+   "id": "affirm",
+   "text": "Say it with me. This body carried me here.",
+   "affirm": 4,
+   "pre": 0.6
+  },
+  {
+   "id": "cta",
+   "text": "Write your sign below, with one word for that place. Subscribe, if your body was listening."
+  }
+ ],
+ "sub_at": 10,
+ "skin": "chalk"
+}

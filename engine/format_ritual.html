@@ -1,0 +1,160 @@
+<!doctype html>
+<!-- KATMAN 2 — RİTÜEL SHORT (CLAUDE.md §4g; kullanıcının Manifestra videolarından türetilen ANLATIM biçimi, görüntüleri kopyalanmaz).
+     Akış (sıra ve süreler her videoda değişir): hook (12 burç ilk karede okunur) → task (beden görevi + nefes sayacı)
+     → q1..qN (her soru ortada bir neon ikon çizer, ikon üstteki rafa uçar) → turn (dönüşüm; şafak bu segmentte başlar,
+     script "dawn": segment id ile başka yere alınabilir) → affirm (büyük altın cümle) → cta (yorum + abone satırı).
+     script.json: world (WORLD), symbol (SYM), kicker, title_box (<b> = altın satır), pill, rows [[glyph,name,word], x12],
+     icons {q1:"stone",...}, task_count (nefes sayısı), sub_line (altın abone satırı; cta segmentinin sub_at. kelimesinde belirir, altyazının yerini alır).
+     Segment alanları: affirm (altın cümlenin başladığı kelime indeksi). -->
+<meta charset="utf-8">
+<style>
+@font-face{font-family:'Cin';src:url('../node_modules/@fontsource/cinzel/files/cinzel-latin-700-normal.woff2');font-weight:700}
+@font-face{font-family:'Jost';src:url('../node_modules/@fontsource/jost/files/jost-latin-500-normal.woff2');font-weight:500}
+@font-face{font-family:'Syne';src:url('../node_modules/@fontsource/syne/files/syne-latin-700-normal.woff2');font-weight:700}
+@font-face{font-family:'Syne';src:url('../node_modules/@fontsource/syne/files/syne-latin-800-normal.woff2');font-weight:800}
+@font-face{font-family:'PF';src:url('../node_modules/@fontsource/playfair-display/files/playfair-display-latin-400-italic.woff2');font-style:italic}
+*{margin:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#0d0418;font-variant-emoji:text}
+#sky,#fg{position:absolute;inset:0}
+@font-face{font-family:'Cav';src:url('../node_modules/@fontsource/caveat/files/caveat-latin-700-normal.woff2');font-weight:700}
+/* skin "chalk": pastel chalk on dark plum paper, no neon glow (§4g: the look rotates, never the same twice in a row) */
+body.chalk .box{top:56px;padding:12px 24px 16px;border:none;border-radius:6px;background:rgba(246,231,200,.93);box-shadow:0 10px 0 rgba(0,0,0,.35);transform:rotate(-1.2deg)}
+body.chalk .box .k{color:#5a2a8a;font-family:Cav;font-size:40px;letter-spacing:.12em}
+body.chalk .box .t{color:#2d1150;text-shadow:none;font-family:Cav;font-size:80px;line-height:.92}
+body.chalk .box .t b{color:#b0587e;text-shadow:none}
+body.chalk .cap{font:700 72px/1.05 Cav;color:#f6e7c8}body.chalk .cap span.on{color:#ffc79a}
+body.chalk .aff{font:700 88px/1 Cav;color:#ffc79a;text-shadow:0 3px 10px #000}
+body.chalk .subl{font:700 66px/1.05 Cav;color:#ffc79a;text-shadow:0 3px 10px #000}
+body.chalk .pill{font:700 46px Cav;border:3px dashed #f6e7c8;box-shadow:none;background:rgba(45,17,80,.75);border-radius:14px}
+.box{position:absolute;left:90px;right:90px;top:84px;padding:20px 30px 24px;text-align:center;border:3px solid #7ff3ff;border-radius:26px;
+ background:rgba(26,10,46,.66);box-shadow:0 0 22px rgba(45,226,255,.6),inset 0 0 18px rgba(45,226,255,.28)}
+.box .k{font:500 28px Jost;letter-spacing:.42em;color:#d6fbff}
+.box .t{font:700 64px/1.06 Cin;color:#fff;text-shadow:0 0 16px #2de2ff,0 0 34px #b33cff;margin-top:6px}
+.box .t b{color:#ffe7a3;text-shadow:0 0 16px #ffb347,0 0 30px #ff8a3c}
+.cap{position:absolute;left:40px;right:40px;top:1606px;text-align:center;font:700 54px/1.15 Syne;color:#fff;text-shadow:0 3px 12px #000,0 0 4px #000}
+.cap span.on{color:#ffd166}.cap span.off{opacity:.38}
+.aff{position:absolute;left:30px;right:30px;top:1592px;text-align:center;font:800 66px/1.1 Syne;color:#ffd166;text-shadow:0 0 22px rgba(255,170,60,.75),0 3px 10px #000}
+.subl{position:absolute;left:30px;right:30px;top:1606px;text-align:center;font:800 46px/1.2 Syne;color:#ffd166;text-shadow:0 0 16px rgba(255,170,60,.7),0 3px 10px #000;opacity:0}
+.pill{position:absolute;top:1800px;left:50%;transform:translateX(-50%);padding:18px 46px;border-radius:60px;border:3px solid #d6fbff;font:500 38px Jost;color:#fff;
+ white-space:nowrap;box-shadow:0 0 18px #2de2ff;background:rgba(18,6,31,.6)}
+</style>
+<body>
+<svg id="sky" viewBox="0 0 1080 1920"><defs>
+ <filter id="gl" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6" result="b" /><feMerge><feMergeNode in="b" /><feMergeNode in="b" /><feMergeNode in="SourceGraphic" /></feMerge></filter>
+ <filter id="gs" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3" result="b" /><feMerge><feMergeNode in="b" /><feMergeNode in="SourceGraphic" /></feMerge></filter>
+ <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop id="g0" offset="0" /><stop id="g1" offset=".38" /><stop id="g2" offset=".56" /><stop id="g3" offset=".64" /><stop id="g4" offset="1" /></linearGradient>
+ <radialGradient id="sunG"><stop offset="0" stop-color="#fff3c4" /><stop offset=".55" stop-color="#ffc79a" stop-opacity=".55" /><stop offset="1" stop-color="#e9786a" stop-opacity="0" /></radialGradient>
+</defs><rect width="1080" height="1920" fill="url(#bg)" /><g id="back"></g></svg>
+<svg id="fg" viewBox="0 0 1080 1920" style="pointer-events:none"><g id="sym"></g></svg>
+<div id="ui"></div>
+<div id="cap" class="cap"></div><div id="aff" class="aff"></div><div id="subl" class="subl"></div>
+<script>
+let TL,S;const $=id=>document.getElementById(id);
+let PINK='#ff8be6',CYAN='#7ff3ff',GOLD='#ffd38a',SUN='#ffd166',COLS=[PINK,CYAN,GOLD];
+const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)),ss=x=>{x=cl(x);return x*x*(3-2*x)};
+const hex=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16)),mix=(a,b,p)=>{const A=hex(a),B=hex(b);return'#'+A.map((v,i)=>Math.round(v+(B[i]-v)*p).toString(16).padStart(2,'0')).join('')};
+const NIGHT=['#0d0418','#1a0a2e','#2d1150','#12061f','#0d0418'],DAWN=['#5a2a8a','#b0587e','#e9786a','#ffc79a','#3b1462'];
+const G=s=>s+'\uFE0E';
+// ---------- icons (centred on 0,0, ~120 px box); drawn on with pathLength ----------
+const ICON={
+ stone:['M-58 52 C-62 30 -40 18 0 18 C40 18 62 30 58 52Z','M-38 16 C-42 -2 -24 -12 2 -12 C28 -12 42 -2 36 16','M-20 -14 C-24 -30 -10 -40 4 -40 C18 -40 26 -30 20 -14','M-6 -42 C-8 -54 0 -60 6 -60 C12 -60 16 -54 12 -42'],
+ arch:['M-60 46 L-60 -6 C-60 -44 60 -44 60 -6 L60 46','M-36 46 L-36 -2 C-36 -24 36 -24 36 -2 L36 46','M-72 46 L72 46','M-60 -6 L-36 -2 M60 -6 L36 -2'],
+ door:['M-40 54 L-40 -56 L40 -56 L40 54','M-40 54 L10 40 L10 -44 L-40 -56','M18 -30 l30 -18 M22 0 l34 0 M18 30 l30 18','M2 0 a4 4 0 1 0 0.1 0'],
+ seed:['M0 50 C-30 30 -30 -10 0 -30 C30 -10 30 30 0 50Z','M0 -30 C-4 -50 6 -62 18 -66','M18 -66 C30 -60 34 -50 26 -42 C16 -44 14 -56 18 -66Z'],
+ key:['M-40 0 a24 24 0 1 0 48 0 a24 24 0 1 0 -48 0','M8 0 L62 0 M44 0 L44 18 M56 0 L56 14'],
+ feather:['M-40 50 C-30 0 0 -40 50 -56 C40 -10 10 30 -40 50Z','M-40 50 L30 -30','M-10 22 l-14 -10 M6 4 l-14 -12'],
+};
+// ---------- worlds (p = dawn 0..1) → back-layer SVG ----------
+const WORLD={
+ lake(p,t){const hy=1250,c1=mix('#c87cff','#ffc79a',p),c2=mix('#7ff3ff','#ffd38a',p);let s='';
+  // moon fades, sun rises behind the hills
+  s+=`<g opacity="${1-p}" filter="url(#gl)"><path d="M880 470 a64 64 0 1 0 40 110 a52 52 0 1 1 -40 -110z" fill="none" stroke="${CYAN}" stroke-width="4" /></g>`;
+  if(p>0){const sy=hy-200-300*p,r=100+40*p;s+=`<circle cx="540" cy="${sy}" r="${r*2.4}" fill="url(#sunG)" opacity="${p}" /><g filter="url(#gl)" opacity="${p}"><circle cx="540" cy="${sy}" r="${r}" fill="rgba(255,209,102,.16)" stroke="${SUN}" stroke-width="5" />`;
+   for(let k=1;k<5;k++)s+=`<line x1="${540-r*Math.sqrt(1-Math.pow(k/5,2))}" y1="${sy+r*k/5}" x2="${540+r*Math.sqrt(1-Math.pow(k/5,2))}" y2="${sy+r*k/5}" stroke="${SUN}" stroke-width="3" />`;s+=`</g>`;}
+  // far peaks (both sides of the column), mist
+  s+=`<path d="M0 ${hy-260} L120 ${hy-520} L210 ${hy-400} L300 ${hy-610} L420 ${hy-330} L660 ${hy-330} L780 ${hy-640} L880 ${hy-430} L960 ${hy-560} L1080 ${hy-300} L1080 ${hy} L0 ${hy}Z" fill="${mix('#1a0a2e','#8a4a8a',p)}" stroke="${mix('#9d5cff','#ffc79a',p)}" stroke-width="3" opacity=".75" filter="url(#gs)" />`;
+  for(const[x,y]of[[300,hy-610],[780,hy-640],[120,hy-520]])s+=`<path d="M${x-36} ${y+60} L${x} ${y} L${x+36} ${y+60}" fill="none" stroke="${mix('#ffffff','#fff3c4',p)}" stroke-width="3" opacity=".7" />`;
+  for(let k=0;k<3;k++){const y=hy-300+k*90,x=((t*20*(k%2?1:-1)+k*300)%1400)-300;s+=`<path d="M${x} ${y} q120 -18 240 0 t240 0 t240 0" fill="none" stroke="${mix('#c87cff','#ffe7c4',p)}" stroke-width="2" opacity="${.25+.1*k}" />`;}
+  // two hill lines with pines
+  const far=`M0 ${hy-120} Q160 ${hy-230} 330 ${hy-140} T700 ${hy-170} T1080 ${hy-110} L1080 ${hy} L0 ${hy}Z`,near=`M0 ${hy-30} Q200 ${hy-120} 420 ${hy-50} T820 ${hy-70} T1080 ${hy-20} L1080 ${hy} L0 ${hy}Z`;
+  s+=`<path d="${far}" fill="${mix('#1a0a2e','#7a3a7e',p)}" stroke="${c1}" stroke-width="3" filter="url(#gs)" opacity=".9" />`;
+  for(let i=0;i<9;i++){const x=40+i*122+(i%2)*30,y=hy-60-((i*37)%40),h=60+(i*23)%50;s+=`<path d="M${x} ${y} l-${h*.32} ${h*.5} h${h*.18} l-${h*.24} ${h*.42} h${h*.76} l-${h*.24} ${-h*.42} h${h*.18}z" fill="${mix('#12061f','#5a2a6e',p)}" stroke="${c2}" stroke-width="2.5" opacity=".85" />`;}
+  s+=`<path d="${near}" fill="${mix('#12061f','#5a2a6e',p)}" stroke="${c1}" stroke-width="4" filter="url(#gs)" />`;
+  // lake: shimmer lines + reflection of the light column
+  s+=`<rect x="0" y="${hy}" width="1080" height="${1920-hy}" fill="${mix('#0d0418','#3b1462',p)}" />`;
+  for(let k=0;k<16;k++){const y=hy+14+k*k*1.6,w=180+k*44,x=((k*173+t*30*(k%2?1:-1))%1300)-200;s+=`<line x1="${x}" y1="${y}" x2="${x+w}" y2="${y}" stroke="${k%3?c2:c1}" stroke-width="${2+k*.12}" opacity="${.35+.25*Math.sin(t*2+k)}" />`;}
+  for(let k=0;k<12;k++){const y=hy+24+k*24,w=34+k*3+10*Math.sin(t*3+k);s+=`<line x1="${540-w}" y1="${y}" x2="${540+w}" y2="${y}" stroke="${mix(PINK,SUN,p)}" stroke-width="5" opacity="${.75-k*.05}" filter="url(#gs)" />`;}
+  // reeds both sides
+  const rc=mix('#9d5cff',SUN,p);for(let i=0;i<14;i++){const side=i<7?0:1,x=side?1000-(i-7)*26:80+i*26,b=1560,h=180+((i*41)%110),sw=Math.sin(t*1.4+i)*14;
+   s+=`<path d="M${x} ${b} Q${x+sw*.4} ${b-h*.5} ${x+sw} ${b-h}" fill="none" stroke="${rc}" stroke-width="4" filter="url(#gs)" />`;if(i%3==0)s+=`<ellipse cx="${x+sw}" cy="${b-h+18}" rx="7" ry="22" fill="none" stroke="${rc}" stroke-width="3" />`;}
+  // fireflies
+  for(let k=0;k<14;k++){const ph=(t*.18+k/14)%1;s+=`<circle cx="${(k*151)%1080+Math.sin(t+k)*24}" cy="${hy-20-ph*300}" r="3.5" fill="${GOLD}" opacity="${(.4+.6*Math.sin(t*3+k)**2)*(1-ph)}" />`;}
+  return s;}
+};
+// ---------- symbols (drawn over the world) ----------
+function hand(k,t){const sc=1.15+.04*Math.sin(t*2.2);return `<g transform="translate(540 820) scale(${sc})" opacity="${k}" filter="url(#gl)" fill="rgba(26,10,46,.35)" stroke="${PINK}" stroke-width="4.5" stroke-linejoin="round">
+ <path d="M-70 130 C-82 70 -90 20 -88 -20 L-88 -70 Q-88 -92 -72 -92 Q-56 -92 -56 -70 L-56 -40 L-50 -110 Q-50 -132 -32 -132 Q-14 -132 -14 -110 L-14 -46 L-8 -128 Q-8 -150 10 -150 Q28 -150 28 -128 L28 -46 L34 -116 Q34 -138 52 -138 Q70 -138 70 -116 L70 -30 L82 -10 Q104 -40 120 -30 Q134 -20 120 4 L84 70 C74 100 60 120 52 130Z" /></g>`;}
+const SYM={
+ spine(p,t,U){ // 12 stars from head (top) to feet (bottom); the light climbs from the feet to the head at the turn
+  const x=540,y0=372,dy=72,rows=S.rows,lab=U.lab,climb=U.climb;let s='';
+  // the climbing gold line (feet → head)
+  const yTop=y0+dy*11-climb*dy*11;s+=`<line x1="${x}" y1="${y0+dy*11}" x2="${x}" y2="${y0}" stroke="${mix(CYAN,'#9d5cff',.5)}" stroke-width="3" opacity=".35" />`;
+  if(climb>0)s+=`<line x1="${x}" y1="${y0+dy*11}" x2="${x}" y2="${yTop}" stroke="${SUN}" stroke-width="7" filter="url(#gl)" />`;
+  rows.forEach((r,i)=>{const rv=U.rev(i);if(rv<=0)return;s+=`<g opacity="${rv}">`;const y=y0+i*dy,lit=climb>0&&yTop<=y+4,c=lit?SUN:COLS[i%3],tw=.55+.45*Math.abs(Math.sin(t*1.7+i*.9)),rr=(lit?17:12)*(.9+.2*tw);
+   s+=`<circle cx="${x}" cy="${y}" r="${rr}" fill="${lit?'rgba(255,209,102,.5)':'rgba(26,10,46,.6)'}" stroke="${c}" stroke-width="4" filter="url(#gl)" />`;
+   s+=`<g opacity="${lab}" paint-order="stroke" stroke="rgba(18,6,31,.8)" stroke-width="7" stroke-linejoin="round"><text x="${x-44}" y="${y+12}" text-anchor="end" font-family="${S.skin=='chalk'?'Cav':'Syne'}" font-weight="700" font-size="${S.skin=='chalk'?46:36}" fill="#fff"><tspan fill="${c}">${G(r[0])}</tspan> ${r[1]}</text>
+    <text x="${x+44}" y="${y+12}" font-family="${S.skin=='chalk'?'Cav':'PF'}" font-style="${S.skin=='chalk'?'normal':'italic'}" font-size="${S.skin=='chalk'?46:38}" fill="${lit?'#ffe7a3':'#ffe9fb'}">${r[2]}</text></g></g>`;});
+  const sd=cl(U.seed);if(sd>0){const r=16+5*Math.sin(t*2.4);s+=`<g opacity="${sd}" filter="url(#gl)"><circle cx="${x}" cy="760" r="${r}" fill="rgba(255,209,102,.5)" stroke="${SUN}" stroke-width="4" /><path d="M${x-44} 760 L${x+44} 760 M${x} 716 L${x} 804" stroke="${SUN}" stroke-width="3" opacity=".7" /></g>`;}
+  return s;}
+};
+window.init=async()=>{const v='../'+new URLSearchParams(location.search).get('v')+'/';TL=await(await fetch(v+'timeline.json')).json();S=await(await fetch(v+'script.json')).json();
+ if(S.skin=='chalk'){document.body.className='chalk';PINK='#f2b8d8';CYAN='#c9b8ff';GOLD='#f6e7c8';SUN='#ffc79a';COLS=[PINK,CYAN,GOLD];
+  const rough=(sc,id)=>`<filter id="${id}" x="-20%" y="-20%" width="140%" height="140%"><feTurbulence type="fractalNoise" baseFrequency="${id=='gl'?.045:.06}" numOctaves="2" seed="${id=='gl'?3:7}" result="n" /><feDisplacementMap in="SourceGraphic" in2="n" scale="${sc}" xChannelSelector="R" yChannelSelector="G" result="d" /><feTurbulence type="fractalNoise" baseFrequency="1.6" numOctaves="1" seed="2" result="g" /><feColorMatrix in="g" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -1.1 1.4" result="m" /><feComposite in="d" in2="m" operator="in" /></filter>`;
+  $('gl').outerHTML=rough(7,'gl');$('gs').outerHTML=rough(4,'gs');}
+ $('ui').innerHTML=`<div class="box" id="box"><div class="k">${S.kicker}</div><div class="t">${S.title_box}</div></div><div class="pill">${S.pill}</div>`;
+ $('subl').innerHTML=S.sub_line||'';
+ let st='';for(let i=0;i<110;i++)st+=`<circle class="st" cx="${(i*397)%1080}" cy="${(i*211)%1150+10}" r="${1+i%3}" fill="#fff" />`;
+ $('back').innerHTML=st+`<g id="land"></g>`+(S.skin=='chalk'?`<filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".75" numOctaves="3" seed="9" /><feColorMatrix values="0 0 0 0 .96  0 0 0 0 .9  0 0 0 0 .8  0 0 0 .09 0" /></filter><rect width="1080" height="1920" filter="url(#grain)" />`:'');};
+function words(seg,t,from,to){return seg.words.slice(from,to).map(w=>`<span class="${t>=w.t?'on':'off'}">${w.w}</span>`).join(' ')}
+const seg=id=>TL.segments.find(g=>g.id==id);
+window.setFrame=t=>{const T=TL.duration,segs=TL.segments,U={};segs.forEach(g=>{U[g.id]=cl((t-g.start)/Math.max(.3,g.end-g.start))});
+ const dawnSeg=seg(S.dawn||'turn'),turn=seg('turn'),task=seg('task'),qs=segs.filter(g=>/^q\d$/.test(g.id));
+ let p=dawnSeg?ss((t-dawnSeg.start)/Math.max(1.2,(dawnSeg.end-dawnSeg.start)*.9)):0;
+ const loopK=ss((t-(T-.5))/.5);p*=1-loopK*.65;
+ // labels: full in the hook, dim through the ritual, back gold after the turn, full again at the loop point
+ // opening (§4g): empty world + one star; the body task comes first, the 12 signs and the title box arrive with the hook, star by star
+ const hook=seg('hook'),hs=hook?hook.start:0,hd=hook?Math.max(1,(hook.end-hook.start)*.7):1,q0=(qs[0]||turn||{start:1e9}).start;
+ let lab=t<q0?1:1-ss((t-q0)/.5)*.82;if(turn)lab=Math.max(lab,ss((t-turn.start-.4)/.8));lab*=1-loopK;U.lab=lab;
+ U.rev=i=>t>=q0?1:ss(((t-hs)/hd)*12-i+1);U.seed=(1-ss((t-hs)/.5))+loopK;
+ U.climb=turn?ss((t-turn.start)/Math.max(1,(turn.end-turn.start)*.85)):0;U.climb*=1-loopK;
+ NIGHT.forEach((c,i)=>$('g'+i).setAttribute('stop-color',mix(c,DAWN[i],p)));
+ document.querySelectorAll('.st').forEach((e,i)=>e.setAttribute('opacity',((.35+.5*Math.abs(Math.sin(t*1.3+i)))*(1-p*.75)).toFixed(2)));
+ $('land').innerHTML=WORLD[S.world](p,t);
+ let s=SYM[S.symbol](p,t,U);
+ // body task: the hand + breath counter
+ const hk=task?ss((t-task.start)/.4)*(1-ss((t-task.end+.1)/.4)):0;
+ if(hk>0){s+=`<rect x="0" y="0" width="1080" height="1250" fill="rgba(13,4,24,${.45*hk})" />`+hand(hk,t);
+  const n=S.task_count||3,i=Math.min(n,Math.floor(U.task*n*1.02)+1),ph=(U.task*n)%1;
+  for(let r=0;r<2;r++){const q=(ph+r*.5)%1;s+=`<circle cx="540" cy="820" r="${150+q*260}" fill="none" stroke="${CYAN}" stroke-width="3" opacity="${hk*(1-q)*.7}" filter="url(#gs)" />`;}
+  s+=`<text x="540" y="520" text-anchor="middle" font-family="Syne" font-weight="800" font-size="140" fill="none" stroke="${PINK}" stroke-width="4" opacity="${hk*(.4+.6*Math.sin(Math.PI*ph))}" filter="url(#gl)">${i}</text>`;}
+ // questions: icon draws in the middle, then flies to its shelf slot
+ const slots=qs.length,sx=k=>540+(k-(slots-1)/2)*170;
+ if(qs.length){const shelf=ss((t-qs[0].start)/.5);
+  qs.forEach((g,k)=>{const nm=S.icons[g.id],paths=ICON[nm]||[],c=COLS[k%3],d=ss((t-g.start)/.9),fly=ss((t-g.end+.6)/.6);if(t<g.start)return;
+   const X=540+(sx(k)-540)*fly,Y=820+(240-820)*fly,sc=2.6-1.9*fly;
+   if(fly<1)s+=`<rect x="0" y="0" width="1080" height="1250" fill="rgba(13,4,24,${.4*(1-fly)})" />`;
+   s+=`<g transform="translate(${X} ${Y}) scale(${sc})" filter="url(#gl)"><circle r="${fly>0?62:0}" fill="rgba(26,10,46,.55)" stroke="${c}" stroke-width="${3/sc*1.6}" opacity="${fly}" />`+paths.map(P=>`<path d="${P}" pathLength="1" stroke-dasharray="1" stroke-dashoffset="${1-d}" fill="none" stroke="${fly>.9&&U.climb>0?mix(c,SUN,U.climb):c}" stroke-width="${4/sc*1.8}" stroke-linecap="round" stroke-linejoin="round" />`).join('')+`</g>`;});
+  // empty slots waiting on the shelf
+  for(let k=0;k<slots;k++){const g=qs[k];if(t<g.end-.05)s+=`<circle cx="${sx(k)}" cy="240" r="62" fill="none" stroke="${COLS[k%3]}" stroke-width="3" stroke-dasharray="8 10" opacity="${shelf*.6*(1-loopK)}" />`;}
+  if(t>qs[qs.length-1].end)s=s;}
+ $('sym').innerHTML=s;
+ // title box: shown in the hook and again at the loop point; the shelf takes its place in between
+ const bk=ss((t-hs)/.5)*(1-ss((t-q0+.2)/.5))*(1-loopK);$('box').style.opacity=bk;
+ // captions / affirmation / subscribe line
+ let cap='',aff='';const cur=segs.find(g=>t>=g.start-.05&&t<=g.end+.5)||(t>segs[segs.length-1].end?segs[segs.length-1]:null);
+ const cta=seg('cta'),sw=cta&&cta.words[S.sub_at??1e3],sk=sw?ss((t-sw.t+.05)/.35)*(1-loopK):0;$('subl').style.opacity=sk;
+ if(cur&&sk<.5){const A=cur.affirm??99;if(t>=(cur.words[A]||{t:1e9}).t-.05){aff=cur.words.slice(A).map(w=>`<span style="opacity:${t>=w.t?1:.35}">${w.w}</span>`).join(' ')}
+  else if(t<=cur.end+.5){let i=cur.words.findLastIndex(w=>t>=w.t);if(i<0)i=0;const chunk=4,s0=Math.floor(i/chunk)*chunk;cap=words(cur,t,s0,Math.min(s0+chunk,A))}}
+ $('cap').innerHTML=cap;$('aff').innerHTML=aff;};
+</script>
+</body>

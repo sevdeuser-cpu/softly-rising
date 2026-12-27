@@ -57,3 +57,17 @@ if me:
         q = np.linspace(0, 1, len(m)); b = np.interp(q, np.linspace(0, 1, len(o["segments"])), marks(o))
         if np.abs(b - m).max() < .06: twin.append(i)
     say(len(twin) <= 1, 5, f"aynı sırada, aynı dakikada ilerleyen önceki video: {len(twin)} {twin}")
+
+# 6 (§4g, 27 Ara, kullanıcı: "her seferinde farklı bir video çıksın"): görünüm son 2 videodan, dünya/sembol son 10 videodan farklı
+def meta(i):
+    m = next((v for v in json.loads(rd("content", "published.json")) if v["id"] == i), {})
+    try: m = {**json.loads(rd("videos", i, "script.json")), **m}
+    except OSError: pass
+    return m
+if not vid.startswith("L"):
+    look = lambda m: str(m.get("look") or m.get("format") or "") + ("/" + m["skin"] if m.get("skin") and m["skin"] not in str(m.get("look", "")) else "")
+    obj = lambda m: {str(m[k]) for k in ("world", "symbol", "set", "skin_object") if m.get(k)}
+    me6 = meta(vid); P = [meta(i) for i in prev]
+    bad = [i for i, m in zip(prev[-2:], P[-2:]) if look(m) and look(m) == look(me6)]
+    rep = sorted(obj(me6) & set().union(*[obj(m) for m in P])) if P else []
+    say(not bad and not rep, 6, f"görünüm '{look(me6)}' son 2 videoda {'yok' if not bad else 'VAR: ' + ', '.join(bad)}; tekrar eden dünya/sembol: {rep or 'yok'}")
