@@ -1723,41 +1723,46 @@
  },
  {
   "date": "2026-12-27",
-  "subscribers": "159",
+  "subscribers": "165",
   "shorts": [
    {
+    "id": "095_last_train",
+    "views": 37,
+    "title": "The Last Train of 2026 Leaves at Midnight. Did Your Zodiac Sign Make It? 🚆"
+   },
+   {
     "id": "093_luckiest_love_2027",
-    "views": 28,
+    "views": 101,
     "title": "Luckiest in Love in 2027? One Zodiac Sign Won't See It Coming 🌹"
    },
    {
     "id": "089_needs_to_hear_2026",
-    "views": 171,
+    "views": 236,
     "title": "What Each Zodiac Sign Needs to Hear Before 2026 Ends 📸"
    },
    {
     "id": "?",
-    "views": 389,
+    "views": 432,
     "title": "How Each Zodiac Sign Takes the First Step ✨"
    },
    {
     "id": "L14s_who_took_it",
-    "views": 98,
+    "views": 111,
     "title": "Who Took the Letter? One of These 12 Zodiac Signs 👁️"
    },
    {
     "id": "090_january_dates",
-    "views": 458,
+    "views": 496,
     "title": "Your Most Important Date in January 2027 — Each Zodiac Sign 📮"
    },
    {
     "id": "?",
-    "views": 3600,
+    "views": 3700,
     "title": "Strongest Walls vs Softest Heart (Look at #1) 🧱💗"
    },
    {
     "id": "088_secretly_wants",
-    "views": 990,
+    "views": 1000,
     "title": "What Each Zodiac Sign Secretly Wants This Christmas (Not a Gift) 🎁"
    },
    {
@@ -1767,7 +1772,7 @@
    },
    {
     "id": "082_misses_ex_ranked",
-    "views": 1100,
+    "views": 1200,
     "title": "Zodiac Signs Ranked: Misses Their Ex Most This Christmas (#1 Isn't Scorpio) 📱"
    },
    {
@@ -1777,7 +1782,7 @@
    },
    {
     "id": "080_letter_aries",
-    "views": 269,
+    "views": 272,
     "title": "Aries, You Don't Have to Win to Be Worth Staying For 💌 ♈"
    },
    {
@@ -1797,7 +1802,7 @@
    },
    {
     "id": "076_loves_deepest_ranked",
-    "views": 937,
+    "views": 941,
     "title": "Zodiac Signs Ranked: Loves the Deepest, Says It the Least (#1 Isn't Cancer) 💌"
    },
    {
@@ -1957,13 +1962,8 @@
    },
    {
     "id": "032_life_path_tarot",
-    "views": 122,
+    "views": 125,
     "title": "Your Life Path Number Has a Tarot Card. Here's Yours 🔮"
-   },
-   {
-    "id": "011_birthstones",
-    "views": 220,
-    "title": "What Your Birthstone Says About You 💎 #astrology #birthchart #zodiac"
    }
   ]
  }
