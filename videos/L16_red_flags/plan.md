@@ -55,13 +55,14 @@
 | — | **Akrep** | **yok: "uyarı etiketi"** | ilk gece söylüyor, kimse inanmıyor |
 Sıra ve satırlar senaryoda kesinleşir; hiçbir burç alay edilmez, her birinin green flag'i söylenir.
 
-## 4. Görüntü (hikâye dünyası değil; her burç için yeni "dosya", §0b: slayt/kayan yazı değil)
-- Yeni motor `engine/format_redflag.html` (16:9, kod çizimi, karakter yok): koyu kraliyet moru zemin, altın ince çizgi.
-- Her burçta: takımyıldızı altın çizgiyle kendini çizer → çizgiler o burcun red flag'ine dönüşen küçük bir **obje animasyonu** olur (okundu bırakılan mesaj balonu, kapı, puan tahtası, takvim, mektup kutusu, telefon…) → mercan bayrak direğe çıkar → yara için obje kırılır/aralanır → green flag için altın ışık.
-- Her burcun objesi ve kamera hareketi FARKLI (12 obje, hiçbiri tekrar etmez); sahneler 2–8 sn, süreler eşit değil (§0b madde 2). Ekranda kısa yazı (≤6 kelime), uzun metin yok.
-- Ortada skor duvarı: 12 direk, sıralandıkça bayraklar dikilir; Akrep'in direği boş kalır (final + kapak).
-- Bonus bölüm: Venüs'ün 2027 yolu (12 burç halkası), 5 burç sırayla yanar.
-- Palet: **royal** (L15'ten farklı). Müzik koyu-sıcak sentez (ember profili), sesin ~8 dB altında.
+## 4. Görüntü: L14'ün 12 burç karakteri (B takımı, `cast-assets` dalı), hikâyesiz
+- Karakterler: Koç kızıl deri ceket · Boğa yeşil gömlek · İkizler sarı bluz · Yengeç gri hırka + mektup · Aslan turuncu saten · Başak gözlük + not defteri · Terazi gül kurusu ceket · Akrep siyah balıkçı yaka · Yay mor gömlek · Oğlak takım + saat · Kova kulaklık + kot ceket · Balık lila kazak. Her birinin 6 pozu var (işaret eden, kollar kavuşuk, eli kalbinde, iki el açık, yüz ifadeleri).
+- Mekân hikâye değil, bir "sorgu/itiraf" ortamı: koyu kraliyet moru stüdyo, arkada 12 bayrak direği; anlatılan burcun karakteri öne gelir, pozu cümleye göre değişir (red flag'de suçlu/kaçamak poz, yarada kırılgan poz, green flag'de sıcak poz). Diğer burçlar arka planda tepki verir (L14'teki "EXCUSE me?!" balonları gibi kısa yorumlar, ≤3 kelime).
+- Her burçta kamera açısı, ışık rengi ve bir küçük obje farklı (okundu mesajı, takvim, puan tablosu…); sahneler 2–8 sn (§0b madde 2).
+- Final: 11 bayrak dikili, Akrep'in direği boş; Akrep kameraya döner, eli çenesinde. Kapak: Akrep ortada + boş direk + "?".
+- Motor: `format_dinner.html` temel alınır ama sofra/gizem yok; yeni motor `engine/format_redflag.html` (L14'le aynı karakter işleyicisi `out/house/dinner.js`, artık Linux'ta da çalışıyor).
+- **Render süresi (deneme 27 Ara):** bulutta kare başına ~3,4 sn → 12 dk video tek işlemle ~16 saat; 3 paralel işlemle ~5–6 saat. Teslim aynı gün olmayabilir.
+- Palet royal. Müzik ember profili.
 
 ## 5. Bonus için doğrulanmış gökyüzü (ephem, UTC)
 Venüs: Balık 26 Mar · Boğa 14 May · Yengeç 3 Tem · Terazi 14 Eyl · Akrep 8 Eki · 2027'de Venüs hiç geri gitmiyor · Jüpiter → Başak 26 Tem · Venüs + Jüpiter 26 Ağu (Başak) · Mars Akrep'te 2 Eyl–15 Eki.
@@ -77,3 +78,4 @@ Venüs: Balık 26 Mar · Boğa 14 May · Yengeç 3 Tem · Terazi 14 Eyl · Akrep
 - Red flag'i olmayan burç: **Akrep** (öneri) mi, başka biri mi?
 - Sonda 90 sn'lik "2027 aşkta kazananlar" bonusu kalsın mı (L15 sözü), yoksa ayrı video mu?
 - Senin 2–3 cümlen (nereye girsin?)
+- Render ~5–6 saat sürer; bu kabul mü?
