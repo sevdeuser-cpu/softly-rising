@@ -466,6 +466,9 @@ yerine bu model geçerlidir; §4b'nin SES profilleri ve yumuşak geçişleri kul
 11. Cümleler §2b kalıplarıyla; storybook ise §4b'den son videoda kullanılmamış bir `look.style` seç.
 
 ## 7. Konu havuzu (backlog) — kullanılanlar §9'da
+- **SIRADAKİ UZUN VİDEOLAR (26 Ara, kullanıcı: "aşkta kazanacaklar, parada kazanacaklar beklesin, video geliyor"; L15'in içinde izleyiciye SÖZ VERİLDİ, PC üretir):**
+  1. **2027'de aşkta kazanan burçlar** · 2. **2027'nin bollukla doldurduğu burçlar** ("para" sözü verilmez, "abundance" denir, §1).
+  Zorunlu: L15'te durağı olmayan 7 burcun (Boğa, Yengeç, Terazi, Akrep, Yay, Oğlak, Balık) HER BİRİ bu iki videodan en az birinde yer alır; ephem ile doğrulanır; her biri başka dünya/iskelet.
 - **KULLANICI İSTEKLERİ (8 Ara, ÖNCELİKLİ — günlük görev önce buradan sırayla alır; kullanıcı: "öyle kurgula ki tüm video izlensin"):**
   | # | Konu | Ayak | Plan | İzletme kurgusu |
   |---|---|---|---|---|
@@ -625,6 +628,9 @@ yerine bu model geçerlidir; §4b'nin SES profilleri ve yumuşak geçişleri kul
 - **24 Ara (PC, kullanıcı kararı):** tek burçlu uzun Ocak videoları (Oğlak 25 Ara, Aslan 28 Ara) takvimden çıkarıldı → **L13 "January 2027"**: 12 burç tek videoda, ~35 dk, PC'de üretilir. Doğru tarihler (ephem): Venüs→Yay **7 Oca**, Mars geri **10 Oca**, Merkür→Kova **13 Oca** (L10 plan ve Balık videosundaki 8/12/14 yanlış; Shorts'ta da bunları kullan).
 - **26 Ara (PC):** **L14 "The Zodiac Signs With Human Lie Detector Energy"** (12:29; akşam yemeği gizemi, 8 bölüm; mektubu Terazi aldı, #1 yalan dedektörü Boğa) + tanıtım Short'u **L14s_who_took_it** "Who Took the Letter?" (18 sn, cevap verilmez). Motor `engine/format_dinner.html` + `videos/L14_lie_detector/film/film.js` (çekim senaryosu, saniye değil kelimeye bağlı), dikey sürüm `format_dinner_short.html`; işleyici `out/house/dinner.js` (`CASTB=all`, Short'ta `MOTOR=format_dinner_short`), parça parça render `film/render.sh`. Karakter görselleri (B takımı) yalnız PC'de: `cast_b/lit`, `cast_b/sheets`.
   Kullanıcı kararları: gizemde suçlu görüntüyle belli edilmez, karanlık sahne tamamen siyah · beğen + abone ol kartı yalnız sonda değil, 2–3 dakikada bir sakin anlarda çıkar (`likeCard`) · uzun videoya altyazı görüntüye gömülmez, İngilizce .srt dosyası verilir (`tools/make_srt.py`) · uzun videolarda kullanıcının kendi 2–3 cümlesi eklenir. L14 yayınlanınca Short'ların "İlgili video"su L14 olabilir.
+- **27 Ara (PC):** **L15 "5 Zodiac Signs Whose Lives Change Completely in 2027 (#1 Isn't Leo)"** (15:54; 2026'nın son treni, 5 durak: Başak → İkizler → Koç → Aslan → Kova; A takımı). Motor `engine/format_night_train.html` + `videos/L15_last_train/film/film.js`; gökyüzü `out/house/l15/verify.py` ile doğrulandı.
+  Kullanıcı kararları: hiçbir burca olumsuz cümle yok (kalan 7 burç dahil), deprem/felaket imgesi yok · izleyiciye söz: "aşkta kazananlar" + "bolluk" videoları (§7) · **çizimdeki gökyüzü de doğrulanır:** 31 Ara 2026 gecesi ay %39 aydınlık, gece yarısından sonra doğar → gökte ay çizilmez; 20 Şub ve 17 Ağu 2027 Ay tutulmaları yarı gölge (kızıl ay çizilmez).
+  RAM notu: müzik karışımı ile render aynı anda çalışınca bellek yetmeyebilir; kısmi düzeltme için `out/house/l15/fix.sh` + `splice.py` yalnız değişen saniyeleri yeniden çizer.
 
 ## 10. Bekleyenler
 - Google Cloud API anahtarı (TTS / YouTube Data API / Gemini) — gelmedi.

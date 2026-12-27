@@ -1,0 +1,1 @@
+F=$1/fix; for i in 1 2 3 4 5 6; do MOTOR=format_night_train node out/house/l15_fix.js videos/L15_last_train/film "$F" "$1/ranges.txt" 2>&1 | cut -c1-200 | grep -v '^\[\[' ; [ $(ls "$F"/ok_* | wc -l) -ge $(grep -o "-" "$1/ranges.txt" | wc -l) ] && echo ALL && break; done

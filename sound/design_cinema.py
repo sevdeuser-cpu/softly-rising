@@ -47,6 +47,10 @@ def part(A, B, tail):
             x = sum(signal.sosfilt(signal.butter(2, [f / (SR / 2), 1.9 * f / (SR / 2)], 'band', output='sos'), w * R.uniform(.5, 1), axis=0) * (np.clip(np.sin(2 * np.pi * r * t + 4 * np.sin(.7 * t + f) + f), 0, 1) ** 1.5)[:, None] for f, r in ((230, 2.1), (380, 2.9), (520, 1.7), (760, 3.6)))
         elif k == 'hum': x = lp(w, 260) * .12 + (.05 * np.sin(2 * np.pi * 100 * t) + .025 * np.sin(2 * np.pi * 200 * t))[:, None]      # kitchen fridge
         elif k == 'road': x = lp(w, 330) * (.8 + .2 * np.sin(1.3 * t))[:, None] * .8 + hp(lp(w, 1800), 700) * (np.clip(np.sin(2 * np.pi * t / 1.9), 0, 1) ** 4)[:, None] * .3      # car interior, passing cars
+        elif k == 'rail':      # night train from inside: soft rumble + the double knock of the rail joints
+            u = np.arange(int(.22 * SR)) / SR; kn = (np.sin(2 * np.pi * 88 * u) * np.exp(-u * 26) + .22 * R.standard_normal(len(u)) * np.exp(-u * 90))[:, None]; x = lp(w, 170) * .9
+            for j in np.arange(.4, b - a - .8, 1.42):
+                for d, h in ((0, .5), (.17, .38)): i0 = int((j + d + .012 * R.standard_normal()) * SR); x[i0:i0 + len(kn)] += kn * h
         else: x = hp(lp(w, 600), 120) * (.6 + .4 * np.sin(t * .5))[:, None] * .4
         x *= (np.minimum(1, t / 1.2) * np.minimum(1, (b - a - t) / 1.2))[:, None]; s = int((a - A) * SR); x = x[:L - s]; m[s:s + len(x)] += x * g
     v = vo(int(A * SR), n).astype(float); sg = [dict(s, start=s['start'] - A, end=s['end'] - A, words=[dict(w, t=w['t'] - A) for w in s['words']]) for s in TL['segments'] if inn(s['start'])]

@@ -1,0 +1,9603 @@
+{
+ "duration": 954.067,
+ "segments": [
+  {
+   "id": "hook",
+   "pre": 0.3,
+   "text": "Five of these twelve tickets are one way.",
+   "chapter": "The platform",
+   "start": 0.42,
+   "end": 3.351,
+   "words": [
+    {
+     "w": "Five",
+     "t": 0.42
+    },
+    {
+     "w": "of",
+     "t": 0.758
+    },
+    {
+     "w": "these",
+     "t": 0.984
+    },
+    {
+     "w": "twelve",
+     "t": 1.378
+    },
+    {
+     "w": "tickets",
+     "t": 1.829
+    },
+    {
+     "w": "are",
+     "t": 2.337
+    },
+    {
+     "w": "one",
+     "t": 2.619
+    },
+    {
+     "w": "way.",
+     "t": 2.9
+    }
+   ]
+  },
+  {
+   "id": "h2",
+   "pre": 0.0,
+   "text": "It's the last night of 2026, and all twelve zodiac signs are boarding the same train.",
+   "chapter": "The platform",
+   "start": 3.651,
+   "end": 11.495,
+   "words": [
+    {
+     "w": "It's",
+     "t": 3.651
+    },
+    {
+     "w": "the",
+     "t": 4.095
+    },
+    {
+     "w": "last",
+     "t": 4.465
+    },
+    {
+     "w": "night",
+     "t": 4.909
+    },
+    {
+     "w": "of",
+     "t": 5.427
+    },
+    {
+     "w": "2026,",
+     "t": 5.723
+    },
+    {
+     "w": "and",
+     "t": 6.389
+    },
+    {
+     "w": "all",
+     "t": 6.759
+    },
+    {
+     "w": "twelve",
+     "t": 7.129
+    },
+    {
+     "w": "zodiac",
+     "t": 7.721
+    },
+    {
+     "w": "signs",
+     "t": 8.313
+    },
+    {
+     "w": "are",
+     "t": 8.831
+    },
+    {
+     "w": "boarding",
+     "t": 9.201
+    },
+    {
+     "w": "the",
+     "t": 9.941
+    },
+    {
+     "w": "same",
+     "t": 10.311
+    },
+    {
+     "w": "train.",
+     "t": 10.755
+    }
+   ]
+  },
+  {
+   "id": "h3",
+   "pre": 0.0,
+   "text": "Seven of them will have a good year, and come home more or less the same.",
+   "chapter": "The platform",
+   "start": 11.795,
+   "end": 16.812,
+   "words": [
+    {
+     "w": "Seven",
+     "t": 11.795
+    },
+    {
+     "w": "of",
+     "t": 12.168
+    },
+    {
+     "w": "them",
+     "t": 12.382
+    },
+    {
+     "w": "will",
+     "t": 12.702
+    },
+    {
+     "w": "have",
+     "t": 13.023
+    },
+    {
+     "w": "a",
+     "t": 13.343
+    },
+    {
+     "w": "good",
+     "t": 13.503
+    },
+    {
+     "w": "year,",
+     "t": 13.823
+    },
+    {
+     "w": "and",
+     "t": 14.304
+    },
+    {
+     "w": "come",
+     "t": 14.571
+    },
+    {
+     "w": "home",
+     "t": 14.891
+    },
+    {
+     "w": "more",
+     "t": 15.211
+    },
+    {
+     "w": "or",
+     "t": 15.531
+    },
+    {
+     "w": "less",
+     "t": 15.745
+    },
+    {
+     "w": "the",
+     "t": 16.065
+    },
+    {
+     "w": "same.",
+     "t": 16.332
+    }
+   ]
+  },
+  {
+   "id": "h4",
+   "pre": 0.2,
+   "text": "Five won't come back as the person who got on.",
+   "chapter": "The platform",
+   "start": 17.312,
+   "end": 20.708,
+   "words": [
+    {
+     "w": "Five",
+     "t": 17.312
+    },
+    {
+     "w": "won't",
+     "t": 17.658
+    },
+    {
+     "w": "come",
+     "t": 18.061
+    },
+    {
+     "w": "back",
+     "t": 18.406
+    },
+    {
+     "w": "as",
+     "t": 18.751
+    },
+    {
+     "w": "the",
+     "t": 18.981
+    },
+    {
+     "w": "person",
+     "t": 19.269
+    },
+    {
+     "w": "who",
+     "t": 19.729
+    },
+    {
+     "w": "got",
+     "t": 20.017
+    },
+    {
+     "w": "on.",
+     "t": 20.305
+    }
+   ]
+  },
+  {
+   "id": "h5",
+   "pre": 0.3,
+   "text": "I'll take you through all five stops, and show you what's waiting at each one. Because sometimes a life opens a door you didn't even knock on.",
+   "chapter": "The platform",
+   "start": 21.308,
+   "end": 31.922,
+   "words": [
+    {
+     "w": "I'll",
+     "t": 21.308
+    },
+    {
+     "w": "take",
+     "t": 21.669
+    },
+    {
+     "w": "you",
+     "t": 22.031
+    },
+    {
+     "w": "through",
+     "t": 22.333
+    },
+    {
+     "w": "all",
+     "t": 22.876
+    },
+    {
+     "w": "five",
+     "t": 23.177
+    },
+    {
+     "w": "stops,",
+     "t": 23.539
+    },
+    {
+     "w": "and",
+     "t": 24.142
+    },
+    {
+     "w": "show",
+     "t": 24.444
+    },
+    {
+     "w": "you",
+     "t": 24.806
+    },
+    {
+     "w": "what's",
+     "t": 25.107
+    },
+    {
+     "w": "waiting",
+     "t": 25.59
+    },
+    {
+     "w": "at",
+     "t": 26.132
+    },
+    {
+     "w": "each",
+     "t": 26.374
+    },
+    {
+     "w": "one.",
+     "t": 26.736
+    },
+    {
+     "w": "Because",
+     "t": 27.218
+    },
+    {
+     "w": "sometimes",
+     "t": 27.761
+    },
+    {
+     "w": "a",
+     "t": 28.424
+    },
+    {
+     "w": "life",
+     "t": 28.605
+    },
+    {
+     "w": "opens",
+     "t": 28.967
+    },
+    {
+     "w": "a",
+     "t": 29.389
+    },
+    {
+     "w": "door",
+     "t": 29.57
+    },
+    {
+     "w": "you",
+     "t": 29.932
+    },
+    {
+     "w": "didn't",
+     "t": 30.234
+    },
+    {
+     "w": "even",
+     "t": 30.716
+    },
+    {
+     "w": "knock",
+     "t": 31.078
+    },
+    {
+     "w": "on.",
+     "t": 31.5
+    }
+   ]
+  },
+  {
+   "id": "h6",
+   "pre": 0.2,
+   "text": "And the sign at the last stop has no idea. That one bought a return ticket.",
+   "chapter": "The platform",
+   "start": 32.422,
+   "end": 38.213,
+   "words": [
+    {
+     "w": "And",
+     "t": 32.422
+    },
+    {
+     "w": "the",
+     "t": 32.724
+    },
+    {
+     "w": "sign",
+     "t": 33.026
+    },
+    {
+     "w": "at",
+     "t": 33.387
+    },
+    {
+     "w": "the",
+     "t": 33.629
+    },
+    {
+     "w": "last",
+     "t": 33.93
+    },
+    {
+     "w": "stop",
+     "t": 34.292
+    },
+    {
+     "w": "has",
+     "t": 34.654
+    },
+    {
+     "w": "no",
+     "t": 34.956
+    },
+    {
+     "w": "idea.",
+     "t": 35.197
+    },
+    {
+     "w": "That",
+     "t": 35.74
+    },
+    {
+     "w": "one",
+     "t": 36.102
+    },
+    {
+     "w": "bought",
+     "t": 36.403
+    },
+    {
+     "w": "a",
+     "t": 36.886
+    },
+    {
+     "w": "return",
+     "t": 37.067
+    },
+    {
+     "w": "ticket.",
+     "t": 37.549
+    }
+   ]
+  },
+  {
+   "id": "h7",
+   "pre": 0.5,
+   "text": "Look around the carriage and pick someone, quietly. We'll come back to your choice at the very end.",
+   "chapter": "The platform",
+   "start": 39.013,
+   "end": 45.833,
+   "words": [
+    {
+     "w": "Look",
+     "t": 39.013
+    },
+    {
+     "w": "around",
+     "t": 39.343
+    },
+    {
+     "w": "the",
+     "t": 39.783
+    },
+    {
+     "w": "carriage",
+     "t": 40.058
+    },
+    {
+     "w": "and",
+     "t": 40.608
+    },
+    {
+     "w": "pick",
+     "t": 40.883
+    },
+    {
+     "w": "someone,",
+     "t": 41.213
+    },
+    {
+     "w": "quietly.",
+     "t": 41.873
+    },
+    {
+     "w": "We'll",
+     "t": 42.533
+    },
+    {
+     "w": "come",
+     "t": 42.918
+    },
+    {
+     "w": "back",
+     "t": 43.248
+    },
+    {
+     "w": "to",
+     "t": 43.578
+    },
+    {
+     "w": "your",
+     "t": 43.798
+    },
+    {
+     "w": "choice",
+     "t": 44.128
+    },
+    {
+     "w": "at",
+     "t": 44.568
+    },
+    {
+     "w": "the",
+     "t": 44.788
+    },
+    {
+     "w": "very",
+     "t": 45.063
+    },
+    {
+     "w": "end.",
+     "t": 45.393
+    }
+   ]
+  },
+  {
+   "id": "p1",
+   "pre": 1.2,
+   "text": "Aries was first on, naturally, and is standing, although there are seats.",
+   "chapter": "The platform",
+   "start": 47.333,
+   "end": 52.792,
+   "words": [
+    {
+     "w": "Aries",
+     "t": 47.333
+    },
+    {
+     "w": "was",
+     "t": 47.739
+    },
+    {
+     "w": "first",
+     "t": 48.03
+    },
+    {
+     "w": "on,",
+     "t": 48.436
+    },
+    {
+     "w": "naturally,",
+     "t": 48.843
+    },
+    {
+     "w": "and",
+     "t": 49.656
+    },
+    {
+     "w": "is",
+     "t": 49.946
+    },
+    {
+     "w": "standing,",
+     "t": 50.179
+    },
+    {
+     "w": "although",
+     "t": 50.934
+    },
+    {
+     "w": "there",
+     "t": 51.514
+    },
+    {
+     "w": "are",
+     "t": 51.921
+    },
+    {
+     "w": "seats.",
+     "t": 52.211
+    }
+   ]
+  },
+  {
+   "id": "p2",
+   "pre": 0.0,
+   "text": "Leo waved to the platform. Nobody on the platform knew Leo. They waved back anyway.",
+   "chapter": "The platform",
+   "start": 53.092,
+   "end": 60.204,
+   "words": [
+    {
+     "w": "Leo",
+     "t": 53.092
+    },
+    {
+     "w": "waved",
+     "t": 53.431
+    },
+    {
+     "w": "to",
+     "t": 53.905
+    },
+    {
+     "w": "the",
+     "t": 54.176
+    },
+    {
+     "w": "platform.",
+     "t": 54.515
+    },
+    {
+     "w": "Nobody",
+     "t": 55.395
+    },
+    {
+     "w": "on",
+     "t": 55.937
+    },
+    {
+     "w": "the",
+     "t": 56.208
+    },
+    {
+     "w": "platform",
+     "t": 56.546
+    },
+    {
+     "w": "knew",
+     "t": 57.224
+    },
+    {
+     "w": "Leo.",
+     "t": 57.63
+    },
+    {
+     "w": "They",
+     "t": 58.172
+    },
+    {
+     "w": "waved",
+     "t": 58.578
+    },
+    {
+     "w": "back",
+     "t": 59.052
+    },
+    {
+     "w": "anyway.",
+     "t": 59.459
+    }
+   ]
+  },
+  {
+   "id": "p3",
+   "pre": 0.0,
+   "text": "Virgo is carrying three bags, and only one of them is Virgo's.",
+   "chapter": "The platform",
+   "start": 60.504,
+   "end": 65.093,
+   "words": [
+    {
+     "w": "Virgo",
+     "t": 60.504
+    },
+    {
+     "w": "is",
+     "t": 60.91
+    },
+    {
+     "w": "carrying",
+     "t": 61.143
+    },
+    {
+     "w": "three",
+     "t": 61.724
+    },
+    {
+     "w": "bags,",
+     "t": 62.13
+    },
+    {
+     "w": "and",
+     "t": 62.653
+    },
+    {
+     "w": "only",
+     "t": 62.944
+    },
+    {
+     "w": "one",
+     "t": 63.292
+    },
+    {
+     "w": "of",
+     "t": 63.583
+    },
+    {
+     "w": "them",
+     "t": 63.815
+    },
+    {
+     "w": "is",
+     "t": 64.164
+    },
+    {
+     "w": "Virgo's.",
+     "t": 64.396
+    }
+   ]
+  },
+  {
+   "id": "p4",
+   "pre": 0.0,
+   "text": "Gemini has already changed seats twice.",
+   "chapter": "The platform",
+   "start": 65.393,
+   "end": 68.148,
+   "words": [
+    {
+     "w": "Gemini",
+     "t": 65.393
+    },
+    {
+     "w": "has",
+     "t": 65.852
+    },
+    {
+     "w": "already",
+     "t": 66.139
+    },
+    {
+     "w": "changed",
+     "t": 66.656
+    },
+    {
+     "w": "seats",
+     "t": 67.173
+    },
+    {
+     "w": "twice.",
+     "t": 67.574
+    }
+   ]
+  },
+  {
+   "id": "p5",
+   "pre": 0.0,
+   "text": "And Aquarius took the window at the very back, and said, don't mind me, I'm just here to watch.",
+   "chapter": "The platform",
+   "start": 68.448,
+   "end": 75.652,
+   "words": [
+    {
+     "w": "And",
+     "t": 68.448
+    },
+    {
+     "w": "Aquarius",
+     "t": 68.741
+    },
+    {
+     "w": "took",
+     "t": 69.327
+    },
+    {
+     "w": "the",
+     "t": 69.678
+    },
+    {
+     "w": "window",
+     "t": 69.971
+    },
+    {
+     "w": "at",
+     "t": 70.439
+    },
+    {
+     "w": "the",
+     "t": 70.674
+    },
+    {
+     "w": "very",
+     "t": 70.966
+    },
+    {
+     "w": "back,",
+     "t": 71.318
+    },
+    {
+     "w": "and",
+     "t": 71.845
+    },
+    {
+     "w": "said,",
+     "t": 72.138
+    },
+    {
+     "w": "don't",
+     "t": 72.665
+    },
+    {
+     "w": "mind",
+     "t": 73.075
+    },
+    {
+     "w": "me,",
+     "t": 73.426
+    },
+    {
+     "w": "I'm",
+     "t": 73.836
+    },
+    {
+     "w": "just",
+     "t": 74.129
+    },
+    {
+     "w": "here",
+     "t": 74.48
+    },
+    {
+     "w": "to",
+     "t": 74.832
+    },
+    {
+     "w": "watch.",
+     "t": 75.066
+    }
+   ]
+  },
+  {
+   "id": "p6",
+   "pre": 0.4,
+   "text": "One small thing. If you know your rising sign, listen for that one too. It often knows the road better than your Sun does.",
+   "chapter": "The platform",
+   "start": 76.352,
+   "end": 85.737,
+   "words": [
+    {
+     "w": "One",
+     "t": 76.352
+    },
+    {
+     "w": "small",
+     "t": 76.654
+    },
+    {
+     "w": "thing.",
+     "t": 77.078
+    },
+    {
+     "w": "If",
+     "t": 77.684
+    },
+    {
+     "w": "you",
+     "t": 77.926
+    },
+    {
+     "w": "know",
+     "t": 78.229
+    },
+    {
+     "w": "your",
+     "t": 78.592
+    },
+    {
+     "w": "rising",
+     "t": 78.955
+    },
+    {
+     "w": "sign,",
+     "t": 79.439
+    },
+    {
+     "w": "listen",
+     "t": 79.984
+    },
+    {
+     "w": "for",
+     "t": 80.469
+    },
+    {
+     "w": "that",
+     "t": 80.772
+    },
+    {
+     "w": "one",
+     "t": 81.135
+    },
+    {
+     "w": "too.",
+     "t": 81.438
+    },
+    {
+     "w": "It",
+     "t": 81.922
+    },
+    {
+     "w": "often",
+     "t": 82.164
+    },
+    {
+     "w": "knows",
+     "t": 82.588
+    },
+    {
+     "w": "the",
+     "t": 83.012
+    },
+    {
+     "w": "road",
+     "t": 83.315
+    },
+    {
+     "w": "better",
+     "t": 83.678
+    },
+    {
+     "w": "than",
+     "t": 84.162
+    },
+    {
+     "w": "your",
+     "t": 84.526
+    },
+    {
+     "w": "Sun",
+     "t": 84.889
+    },
+    {
+     "w": "does.",
+     "t": 85.192
+    }
+   ]
+  },
+  {
+   "id": "p7",
+   "pre": 0.3,
+   "text": "The whistle blows. And the lights of 2026 get smaller, and smaller, until you could cover them with your thumb.",
+   "chapter": "The platform",
+   "start": 86.337,
+   "end": 95.521,
+   "words": [
+    {
+     "w": "The",
+     "t": 86.337
+    },
+    {
+     "w": "whistle",
+     "t": 86.665
+    },
+    {
+     "w": "blows.",
+     "t": 87.255
+    },
+    {
+     "w": "And",
+     "t": 87.911
+    },
+    {
+     "w": "the",
+     "t": 88.239
+    },
+    {
+     "w": "lights",
+     "t": 88.567
+    },
+    {
+     "w": "of",
+     "t": 89.092
+    },
+    {
+     "w": "2026",
+     "t": 89.354
+    },
+    {
+     "w": "get",
+     "t": 89.748
+    },
+    {
+     "w": "smaller,",
+     "t": 90.076
+    },
+    {
+     "w": "and",
+     "t": 90.863
+    },
+    {
+     "w": "smaller,",
+     "t": 91.191
+    },
+    {
+     "w": "until",
+     "t": 91.979
+    },
+    {
+     "w": "you",
+     "t": 92.438
+    },
+    {
+     "w": "could",
+     "t": 92.766
+    },
+    {
+     "w": "cover",
+     "t": 93.225
+    },
+    {
+     "w": "them",
+     "t": 93.684
+    },
+    {
+     "w": "with",
+     "t": 94.078
+    },
+    {
+     "w": "your",
+     "t": 94.472
+    },
+    {
+     "w": "thumb.",
+     "t": 94.865
+    }
+   ]
+  },
+  {
+   "id": "v1",
+   "pre": 1.4,
+   "text": "The first stop is a small station with one lamp, and a sign that says, Lost Property.",
+   "chapter": "Stop five: Virgo",
+   "start": 97.221,
+   "end": 103.985,
+   "words": [
+    {
+     "w": "The",
+     "t": 97.221
+    },
+    {
+     "w": "first",
+     "t": 97.531
+    },
+    {
+     "w": "stop",
+     "t": 97.966
+    },
+    {
+     "w": "is",
+     "t": 98.338
+    },
+    {
+     "w": "a",
+     "t": 98.586
+    },
+    {
+     "w": "small",
+     "t": 98.773
+    },
+    {
+     "w": "station",
+     "t": 99.207
+    },
+    {
+     "w": "with",
+     "t": 99.765
+    },
+    {
+     "w": "one",
+     "t": 100.138
+    },
+    {
+     "w": "lamp,",
+     "t": 100.448
+    },
+    {
+     "w": "and",
+     "t": 101.006
+    },
+    {
+     "w": "a",
+     "t": 101.317
+    },
+    {
+     "w": "sign",
+     "t": 101.503
+    },
+    {
+     "w": "that",
+     "t": 101.875
+    },
+    {
+     "w": "says,",
+     "t": 102.248
+    },
+    {
+     "w": "Lost",
+     "t": 102.806
+    },
+    {
+     "w": "Property.",
+     "t": 103.178
+    }
+   ]
+  },
+  {
+   "id": "v2",
+   "pre": 0.2,
+   "text": "Virgo stands up. Not to leave. To help someone with a suitcase.",
+   "chapter": "Stop five: Virgo",
+   "start": 104.485,
+   "end": 109.4,
+   "words": [
+    {
+     "w": "Virgo",
+     "t": 104.485
+    },
+    {
+     "w": "stands",
+     "t": 104.905
+    },
+    {
+     "w": "up.",
+     "t": 105.384
+    },
+    {
+     "w": "Not",
+     "t": 105.804
+    },
+    {
+     "w": "to",
+     "t": 106.103
+    },
+    {
+     "w": "leave.",
+     "t": 106.343
+    },
+    {
+     "w": "To",
+     "t": 106.942
+    },
+    {
+     "w": "help",
+     "t": 107.182
+    },
+    {
+     "w": "someone",
+     "t": 107.542
+    },
+    {
+     "w": "with",
+     "t": 108.081
+    },
+    {
+     "w": "a",
+     "t": 108.441
+    },
+    {
+     "w": "suitcase.",
+     "t": 108.621
+    }
+   ]
+  },
+  {
+   "id": "v3",
+   "pre": 0.4,
+   "text": "That's the whole story, really. Virgo's life has been full for years. It just hasn't been full of Virgo.",
+   "chapter": "Stop five: Virgo",
+   "start": 110.1,
+   "end": 118.089,
+   "words": [
+    {
+     "w": "That's",
+     "t": 110.1
+    },
+    {
+     "w": "the",
+     "t": 110.584
+    },
+    {
+     "w": "whole",
+     "t": 110.887
+    },
+    {
+     "w": "story,",
+     "t": 111.31
+    },
+    {
+     "w": "really.",
+     "t": 111.916
+    },
+    {
+     "w": "Virgo's",
+     "t": 112.581
+    },
+    {
+     "w": "life",
+     "t": 113.126
+    },
+    {
+     "w": "has",
+     "t": 113.489
+    },
+    {
+     "w": "been",
+     "t": 113.792
+    },
+    {
+     "w": "full",
+     "t": 114.155
+    },
+    {
+     "w": "for",
+     "t": 114.518
+    },
+    {
+     "w": "years.",
+     "t": 114.821
+    },
+    {
+     "w": "It",
+     "t": 115.426
+    },
+    {
+     "w": "just",
+     "t": 115.668
+    },
+    {
+     "w": "hasn't",
+     "t": 116.031
+    },
+    {
+     "w": "been",
+     "t": 116.515
+    },
+    {
+     "w": "full",
+     "t": 116.879
+    },
+    {
+     "w": "of",
+     "t": 117.242
+    },
+    {
+     "w": "Virgo.",
+     "t": 117.484
+    }
+   ]
+  },
+  {
+   "id": "v4",
+   "pre": 0.2,
+   "text": "So the clerk at the counter opens the three bags.",
+   "chapter": "Stop five: Virgo",
+   "start": 118.589,
+   "end": 121.989,
+   "words": [
+    {
+     "w": "So",
+     "t": 118.589
+    },
+    {
+     "w": "the",
+     "t": 118.809
+    },
+    {
+     "w": "clerk",
+     "t": 119.083
+    },
+    {
+     "w": "at",
+     "t": 119.467
+    },
+    {
+     "w": "the",
+     "t": 119.686
+    },
+    {
+     "w": "counter",
+     "t": 119.96
+    },
+    {
+     "w": "opens",
+     "t": 120.454
+    },
+    {
+     "w": "the",
+     "t": 120.838
+    },
+    {
+     "w": "three",
+     "t": 121.112
+    },
+    {
+     "w": "bags.",
+     "t": 121.496
+    }
+   ]
+  },
+  {
+   "id": "v5",
+   "pre": 0.2,
+   "text": "In the first one, a friend's divorce. Every phone call, neatly folded.",
+   "chapter": "Stop five: Virgo",
+   "start": 122.489,
+   "end": 127.895,
+   "words": [
+    {
+     "w": "In",
+     "t": 122.489
+    },
+    {
+     "w": "the",
+     "t": 122.727
+    },
+    {
+     "w": "first",
+     "t": 123.024
+    },
+    {
+     "w": "one,",
+     "t": 123.44
+    },
+    {
+     "w": "a",
+     "t": 123.915
+    },
+    {
+     "w": "friend's",
+     "t": 124.093
+    },
+    {
+     "w": "divorce.",
+     "t": 124.687
+    },
+    {
+     "w": "Every",
+     "t": 125.4
+    },
+    {
+     "w": "phone",
+     "t": 125.816
+    },
+    {
+     "w": "call,",
+     "t": 126.232
+    },
+    {
+     "w": "neatly",
+     "t": 126.766
+    },
+    {
+     "w": "folded.",
+     "t": 127.241
+    }
+   ]
+  },
+  {
+   "id": "v6",
+   "pre": 0.1,
+   "text": "In the second, a job that belonged to two people, and somehow became one person's.",
+   "chapter": "Stop five: Virgo",
+   "start": 128.295,
+   "end": 134.777,
+   "words": [
+    {
+     "w": "In",
+     "t": 128.295
+    },
+    {
+     "w": "the",
+     "t": 128.544
+    },
+    {
+     "w": "second,",
+     "t": 128.856
+    },
+    {
+     "w": "a",
+     "t": 129.541
+    },
+    {
+     "w": "job",
+     "t": 129.728
+    },
+    {
+     "w": "that",
+     "t": 130.04
+    },
+    {
+     "w": "belonged",
+     "t": 130.414
+    },
+    {
+     "w": "to",
+     "t": 131.037
+    },
+    {
+     "w": "two",
+     "t": 131.286
+    },
+    {
+     "w": "people,",
+     "t": 131.598
+    },
+    {
+     "w": "and",
+     "t": 132.284
+    },
+    {
+     "w": "somehow",
+     "t": 132.595
+    },
+    {
+     "w": "became",
+     "t": 133.156
+    },
+    {
+     "w": "one",
+     "t": 133.655
+    },
+    {
+     "w": "person's.",
+     "t": 133.967
+    }
+   ]
+  },
+  {
+   "id": "v7",
+   "pre": 0.1,
+   "text": "In the third one there's almost nothing. A swimsuit. A language book, open at page nine. A photo of a kitchen by the sea.",
+   "chapter": "Stop five: Virgo",
+   "start": 135.177,
+   "end": 145.231,
+   "words": [
+    {
+     "w": "In",
+     "t": 135.177
+    },
+    {
+     "w": "the",
+     "t": 135.435
+    },
+    {
+     "w": "third",
+     "t": 135.757
+    },
+    {
+     "w": "one",
+     "t": 136.208
+    },
+    {
+     "w": "there's",
+     "t": 136.53
+    },
+    {
+     "w": "almost",
+     "t": 137.11
+    },
+    {
+     "w": "nothing.",
+     "t": 137.626
+    },
+    {
+     "w": "A",
+     "t": 138.4
+    },
+    {
+     "w": "swimsuit.",
+     "t": 138.593
+    },
+    {
+     "w": "A",
+     "t": 139.431
+    },
+    {
+     "w": "language",
+     "t": 139.624
+    },
+    {
+     "w": "book,",
+     "t": 140.269
+    },
+    {
+     "w": "open",
+     "t": 140.849
+    },
+    {
+     "w": "at",
+     "t": 141.235
+    },
+    {
+     "w": "page",
+     "t": 141.493
+    },
+    {
+     "w": "nine.",
+     "t": 141.88
+    },
+    {
+     "w": "A",
+     "t": 142.46
+    },
+    {
+     "w": "photo",
+     "t": 142.653
+    },
+    {
+     "w": "of",
+     "t": 143.105
+    },
+    {
+     "w": "a",
+     "t": 143.362
+    },
+    {
+     "w": "kitchen",
+     "t": 143.556
+    },
+    {
+     "w": "by",
+     "t": 144.136
+    },
+    {
+     "w": "the",
+     "t": 144.394
+    },
+    {
+     "w": "sea.",
+     "t": 144.716
+    }
+   ]
+  },
+  {
+   "id": "v8",
+   "pre": 0.5,
+   "text": "And the clerk asks, which one is yours?",
+   "chapter": "Stop five: Virgo",
+   "start": 146.031,
+   "end": 148.695,
+   "words": [
+    {
+     "w": "And",
+     "t": 146.031
+    },
+    {
+     "w": "the",
+     "t": 146.288
+    },
+    {
+     "w": "clerk",
+     "t": 146.544
+    },
+    {
+     "w": "asks,",
+     "t": 146.902
+    },
+    {
+     "w": "which",
+     "t": 147.363
+    },
+    {
+     "w": "one",
+     "t": 147.722
+    },
+    {
+     "w": "is",
+     "t": 147.978
+    },
+    {
+     "w": "yours?",
+     "t": 148.183
+    }
+   ]
+  },
+  {
+   "id": "v9",
+   "pre": 0.8,
+   "text": "You know the feeling, if you're a Virgo. You can answer any question in the room, except that one.",
+   "chapter": "Stop five: Virgo",
+   "start": 149.795,
+   "end": 156.563,
+   "words": [
+    {
+     "w": "You",
+     "t": 149.795
+    },
+    {
+     "w": "know",
+     "t": 150.064
+    },
+    {
+     "w": "the",
+     "t": 150.386
+    },
+    {
+     "w": "feeling,",
+     "t": 150.655
+    },
+    {
+     "w": "if",
+     "t": 151.299
+    },
+    {
+     "w": "you're",
+     "t": 151.514
+    },
+    {
+     "w": "a",
+     "t": 151.944
+    },
+    {
+     "w": "Virgo.",
+     "t": 152.105
+    },
+    {
+     "w": "You",
+     "t": 152.642
+    },
+    {
+     "w": "can",
+     "t": 152.911
+    },
+    {
+     "w": "answer",
+     "t": 153.179
+    },
+    {
+     "w": "any",
+     "t": 153.609
+    },
+    {
+     "w": "question",
+     "t": 153.878
+    },
+    {
+     "w": "in",
+     "t": 154.415
+    },
+    {
+     "w": "the",
+     "t": 154.63
+    },
+    {
+     "w": "room,",
+     "t": 154.898
+    },
+    {
+     "w": "except",
+     "t": 155.382
+    },
+    {
+     "w": "that",
+     "t": 155.811
+    },
+    {
+     "w": "one.",
+     "t": 156.134
+    }
+   ]
+  },
+  {
+   "id": "v10",
+   "pre": 0.3,
+   "text": "In February there's an eclipse of the Moon in your sign. Think of it as the night you finally put the list down. And you notice that the world keeps turning, and that your shoulders have dropped about two inches.",
+   "chapter": "Stop five: Virgo",
+   "start": 157.163,
+   "end": 172.52,
+   "words": [
+    {
+     "w": "In",
+     "t": 157.163
+    },
+    {
+     "w": "February",
+     "t": 157.399
+    },
+    {
+     "w": "there's",
+     "t": 157.987
+    },
+    {
+     "w": "an",
+     "t": 158.517
+    },
+    {
+     "w": "eclipse",
+     "t": 158.752
+    },
+    {
+     "w": "of",
+     "t": 159.282
+    },
+    {
+     "w": "the",
+     "t": 159.517
+    },
+    {
+     "w": "Moon",
+     "t": 159.811
+    },
+    {
+     "w": "in",
+     "t": 160.164
+    },
+    {
+     "w": "your",
+     "t": 160.399
+    },
+    {
+     "w": "sign.",
+     "t": 160.752
+    },
+    {
+     "w": "Think",
+     "t": 161.282
+    },
+    {
+     "w": "of",
+     "t": 161.694
+    },
+    {
+     "w": "it",
+     "t": 161.929
+    },
+    {
+     "w": "as",
+     "t": 162.165
+    },
+    {
+     "w": "the",
+     "t": 162.4
+    },
+    {
+     "w": "night",
+     "t": 162.694
+    },
+    {
+     "w": "you",
+     "t": 163.106
+    },
+    {
+     "w": "finally",
+     "t": 163.4
+    },
+    {
+     "w": "put",
+     "t": 163.93
+    },
+    {
+     "w": "the",
+     "t": 164.224
+    },
+    {
+     "w": "list",
+     "t": 164.518
+    },
+    {
+     "w": "down.",
+     "t": 164.871
+    },
+    {
+     "w": "And",
+     "t": 165.401
+    },
+    {
+     "w": "you",
+     "t": 165.695
+    },
+    {
+     "w": "notice",
+     "t": 165.989
+    },
+    {
+     "w": "that",
+     "t": 166.46
+    },
+    {
+     "w": "the",
+     "t": 166.813
+    },
+    {
+     "w": "world",
+     "t": 167.107
+    },
+    {
+     "w": "keeps",
+     "t": 167.519
+    },
+    {
+     "w": "turning,",
+     "t": 167.931
+    },
+    {
+     "w": "and",
+     "t": 168.637
+    },
+    {
+     "w": "that",
+     "t": 168.931
+    },
+    {
+     "w": "your",
+     "t": 169.284
+    },
+    {
+     "w": "shoulders",
+     "t": 169.637
+    },
+    {
+     "w": "have",
+     "t": 170.284
+    },
+    {
+     "w": "dropped",
+     "t": 170.637
+    },
+    {
+     "w": "about",
+     "t": 171.167
+    },
+    {
+     "w": "two",
+     "t": 171.579
+    },
+    {
+     "w": "inches.",
+     "t": 171.873
+    }
+   ]
+  },
+  {
+   "id": "v11",
+   "pre": 0.2,
+   "text": "It might surprise people a little. And then they'll get used to it, and so will you.",
+   "chapter": "Stop five: Virgo",
+   "start": 173.02,
+   "end": 178.755,
+   "words": [
+    {
+     "w": "It",
+     "t": 173.02
+    },
+    {
+     "w": "might",
+     "t": 173.232
+    },
+    {
+     "w": "surprise",
+     "t": 173.604
+    },
+    {
+     "w": "people",
+     "t": 174.135
+    },
+    {
+     "w": "a",
+     "t": 174.56
+    },
+    {
+     "w": "little.",
+     "t": 174.719
+    },
+    {
+     "w": "And",
+     "t": 175.303
+    },
+    {
+     "w": "then",
+     "t": 175.569
+    },
+    {
+     "w": "they'll",
+     "t": 175.888
+    },
+    {
+     "w": "get",
+     "t": 176.366
+    },
+    {
+     "w": "used",
+     "t": 176.631
+    },
+    {
+     "w": "to",
+     "t": 176.95
+    },
+    {
+     "w": "it,",
+     "t": 177.162
+    },
+    {
+     "w": "and",
+     "t": 177.534
+    },
+    {
+     "w": "so",
+     "t": 177.799
+    },
+    {
+     "w": "will",
+     "t": 178.012
+    },
+    {
+     "w": "you.",
+     "t": 178.33
+    }
+   ]
+  },
+  {
+   "id": "v12",
+   "pre": 0.4,
+   "text": "Then at the end of July, Jupiter walks into Virgo, and stays for about a year. It hasn't been there since 2016.",
+   "chapter": "Stop five: Virgo",
+   "start": 179.455,
+   "end": 189.308,
+   "words": [
+    {
+     "w": "Then",
+     "t": 179.455
+    },
+    {
+     "w": "at",
+     "t": 179.872
+    },
+    {
+     "w": "the",
+     "t": 180.149
+    },
+    {
+     "w": "end",
+     "t": 180.496
+    },
+    {
+     "w": "of",
+     "t": 180.843
+    },
+    {
+     "w": "July,",
+     "t": 181.121
+    },
+    {
+     "w": "Jupiter",
+     "t": 181.745
+    },
+    {
+     "w": "walks",
+     "t": 182.369
+    },
+    {
+     "w": "into",
+     "t": 182.855
+    },
+    {
+     "w": "Virgo,",
+     "t": 183.272
+    },
+    {
+     "w": "and",
+     "t": 183.965
+    },
+    {
+     "w": "stays",
+     "t": 184.312
+    },
+    {
+     "w": "for",
+     "t": 184.798
+    },
+    {
+     "w": "about",
+     "t": 185.145
+    },
+    {
+     "w": "a",
+     "t": 185.631
+    },
+    {
+     "w": "year.",
+     "t": 185.839
+    },
+    {
+     "w": "It",
+     "t": 186.463
+    },
+    {
+     "w": "hasn't",
+     "t": 186.741
+    },
+    {
+     "w": "been",
+     "t": 187.296
+    },
+    {
+     "w": "there",
+     "t": 187.712
+    },
+    {
+     "w": "since",
+     "t": 188.198
+    },
+    {
+     "w": "2016.",
+     "t": 188.684
+    }
+   ]
+  },
+  {
+   "id": "v13",
+   "pre": 0.1,
+   "text": "Jupiter makes things bigger. That's all it does. It doesn't check whether they're yours.",
+   "chapter": "Stop five: Virgo",
+   "start": 189.708,
+   "end": 195.516,
+   "words": [
+    {
+     "w": "Jupiter",
+     "t": 189.708
+    },
+    {
+     "w": "makes",
+     "t": 190.188
+    },
+    {
+     "w": "things",
+     "t": 190.561
+    },
+    {
+     "w": "bigger.",
+     "t": 190.987
+    },
+    {
+     "w": "That's",
+     "t": 191.573
+    },
+    {
+     "w": "all",
+     "t": 191.999
+    },
+    {
+     "w": "it",
+     "t": 192.266
+    },
+    {
+     "w": "does.",
+     "t": 192.479
+    },
+    {
+     "w": "It",
+     "t": 192.958
+    },
+    {
+     "w": "doesn't",
+     "t": 193.171
+    },
+    {
+     "w": "check",
+     "t": 193.651
+    },
+    {
+     "w": "whether",
+     "t": 194.024
+    },
+    {
+     "w": "they're",
+     "t": 194.503
+    },
+    {
+     "w": "yours.",
+     "t": 194.983
+    }
+   ]
+  },
+  {
+   "id": "v14",
+   "pre": 0.4,
+   "text": "So come to July with your hands free. Give the other two bags back, kindly.",
+   "chapter": "Stop five: Virgo",
+   "start": 196.216,
+   "end": 202.093,
+   "words": [
+    {
+     "w": "So",
+     "t": 196.216
+    },
+    {
+     "w": "come",
+     "t": 196.458
+    },
+    {
+     "w": "to",
+     "t": 196.821
+    },
+    {
+     "w": "July",
+     "t": 197.064
+    },
+    {
+     "w": "with",
+     "t": 197.427
+    },
+    {
+     "w": "your",
+     "t": 197.791
+    },
+    {
+     "w": "hands",
+     "t": 198.155
+    },
+    {
+     "w": "free.",
+     "t": 198.579
+    },
+    {
+     "w": "Give",
+     "t": 199.124
+    },
+    {
+     "w": "the",
+     "t": 199.488
+    },
+    {
+     "w": "other",
+     "t": 199.791
+    },
+    {
+     "w": "two",
+     "t": 200.215
+    },
+    {
+     "w": "bags",
+     "t": 200.518
+    },
+    {
+     "w": "back,",
+     "t": 200.881
+    },
+    {
+     "w": "kindly.",
+     "t": 201.427
+    }
+   ]
+  },
+  {
+   "id": "v15",
+   "pre": 0.2,
+   "text": "And arrive with the third one. Then page nine becomes page ninety, and that kitchen gets an address.",
+   "chapter": "Stop five: Virgo",
+   "start": 202.593,
+   "end": 210.894,
+   "words": [
+    {
+     "w": "And",
+     "t": 202.593
+    },
+    {
+     "w": "arrive",
+     "t": 202.925
+    },
+    {
+     "w": "with",
+     "t": 203.457
+    },
+    {
+     "w": "the",
+     "t": 203.855
+    },
+    {
+     "w": "third",
+     "t": 204.187
+    },
+    {
+     "w": "one.",
+     "t": 204.652
+    },
+    {
+     "w": "Then",
+     "t": 205.183
+    },
+    {
+     "w": "page",
+     "t": 205.581
+    },
+    {
+     "w": "nine",
+     "t": 205.98
+    },
+    {
+     "w": "becomes",
+     "t": 206.378
+    },
+    {
+     "w": "page",
+     "t": 206.976
+    },
+    {
+     "w": "ninety,",
+     "t": 207.374
+    },
+    {
+     "w": "and",
+     "t": 208.105
+    },
+    {
+     "w": "that",
+     "t": 208.437
+    },
+    {
+     "w": "kitchen",
+     "t": 208.835
+    },
+    {
+     "w": "gets",
+     "t": 209.433
+    },
+    {
+     "w": "an",
+     "t": 209.831
+    },
+    {
+     "w": "address.",
+     "t": 210.097
+    }
+   ]
+  },
+  {
+   "id": "v16",
+   "pre": 0.6,
+   "text": "Virgo leaves two bags on the counter. Walks to the door. Comes back, and straightens them.",
+   "chapter": "Stop five: Virgo",
+   "start": 211.794,
+   "end": 218.703,
+   "words": [
+    {
+     "w": "Virgo",
+     "t": 211.794
+    },
+    {
+     "w": "leaves",
+     "t": 212.214
+    },
+    {
+     "w": "two",
+     "t": 212.695
+    },
+    {
+     "w": "bags",
+     "t": 212.995
+    },
+    {
+     "w": "on",
+     "t": 213.356
+    },
+    {
+     "w": "the",
+     "t": 213.596
+    },
+    {
+     "w": "counter.",
+     "t": 213.897
+    },
+    {
+     "w": "Walks",
+     "t": 214.618
+    },
+    {
+     "w": "to",
+     "t": 215.038
+    },
+    {
+     "w": "the",
+     "t": 215.278
+    },
+    {
+     "w": "door.",
+     "t": 215.579
+    },
+    {
+     "w": "Comes",
+     "t": 216.12
+    },
+    {
+     "w": "back,",
+     "t": 216.54
+    },
+    {
+     "w": "and",
+     "t": 217.081
+    },
+    {
+     "w": "straightens",
+     "t": 217.381
+    },
+    {
+     "w": "them.",
+     "t": 218.162
+    }
+   ]
+  },
+  {
+   "id": "v17",
+   "pre": 0.3,
+   "text": "And then really goes.",
+   "chapter": "Stop five: Virgo",
+   "start": 219.303,
+   "end": 220.692,
+   "words": [
+    {
+     "w": "And",
+     "t": 219.303
+    },
+    {
+     "w": "then",
+     "t": 219.551
+    },
+    {
+     "w": "really",
+     "t": 219.849
+    },
+    {
+     "w": "goes.",
+     "t": 220.246
+    }
+   ]
+  },
+  {
+   "id": "g1",
+   "pre": 1.4,
+   "text": "Between stations, somebody laughs in the dining car.",
+   "chapter": "Stop four: Gemini",
+   "start": 222.392,
+   "end": 226.108,
+   "words": [
+    {
+     "w": "Between",
+     "t": 222.392
+    },
+    {
+     "w": "stations,",
+     "t": 222.907
+    },
+    {
+     "w": "somebody",
+     "t": 223.65
+    },
+    {
+     "w": "laughs",
+     "t": 224.221
+    },
+    {
+     "w": "in",
+     "t": 224.679
+    },
+    {
+     "w": "the",
+     "t": 224.907
+    },
+    {
+     "w": "dining",
+     "t": 225.193
+    },
+    {
+     "w": "car.",
+     "t": 225.65
+    }
+   ]
+  },
+  {
+   "id": "g2",
+   "pre": 0.1,
+   "text": "Who are you going to be this year, asks Libra.",
+   "chapter": "Stop four: Gemini",
+   "start": 226.508,
+   "end": 229.594,
+   "words": [
+    {
+     "w": "Who",
+     "t": 226.508
+    },
+    {
+     "w": "are",
+     "t": 226.76
+    },
+    {
+     "w": "you",
+     "t": 227.013
+    },
+    {
+     "w": "going",
+     "t": 227.266
+    },
+    {
+     "w": "to",
+     "t": 227.62
+    },
+    {
+     "w": "be",
+     "t": 227.823
+    },
+    {
+     "w": "this",
+     "t": 228.025
+    },
+    {
+     "w": "year,",
+     "t": 228.329
+    },
+    {
+     "w": "asks",
+     "t": 228.784
+    },
+    {
+     "w": "Libra.",
+     "t": 229.088
+    }
+   ]
+  },
+  {
+   "id": "g3",
+   "pre": 0.1,
+   "text": "Depends who's asking, says Gemini.",
+   "chapter": "Stop four: Gemini",
+   "start": 229.994,
+   "end": 232.402,
+   "words": [
+    {
+     "w": "Depends",
+     "t": 229.994
+    },
+    {
+     "w": "who's",
+     "t": 230.486
+    },
+    {
+     "w": "asking,",
+     "t": 230.869
+    },
+    {
+     "w": "says",
+     "t": 231.471
+    },
+    {
+     "w": "Gemini.",
+     "t": 231.8
+    }
+   ]
+  },
+  {
+   "id": "g4",
+   "pre": 0.4,
+   "text": "Everyone laughs. Except Gemini, who heard it.",
+   "chapter": "Stop four: Gemini",
+   "start": 233.102,
+   "end": 236.669,
+   "words": [
+    {
+     "w": "Everyone",
+     "t": 233.102
+    },
+    {
+     "w": "laughs.",
+     "t": 233.706
+    },
+    {
+     "w": "Except",
+     "t": 234.371
+    },
+    {
+     "w": "Gemini,",
+     "t": 234.855
+    },
+    {
+     "w": "who",
+     "t": 235.52
+    },
+    {
+     "w": "heard",
+     "t": 235.822
+    },
+    {
+     "w": "it.",
+     "t": 236.245
+    }
+   ]
+  },
+  {
+   "id": "g5",
+   "pre": 0.5,
+   "text": "Because it's true, isn't it? There's the you that your family gets. The you from work, who is funnier. And the one that only comes out at two in the morning, with one particular person.",
+   "chapter": "Stop four: Gemini",
+   "start": 237.469,
+   "end": 251.263,
+   "words": [
+    {
+     "w": "Because",
+     "t": 237.469
+    },
+    {
+     "w": "it's",
+     "t": 237.997
+    },
+    {
+     "w": "true,",
+     "t": 238.349
+    },
+    {
+     "w": "isn't",
+     "t": 238.877
+    },
+    {
+     "w": "it?",
+     "t": 239.288
+    },
+    {
+     "w": "There's",
+     "t": 239.699
+    },
+    {
+     "w": "the",
+     "t": 240.227
+    },
+    {
+     "w": "you",
+     "t": 240.521
+    },
+    {
+     "w": "that",
+     "t": 240.815
+    },
+    {
+     "w": "your",
+     "t": 241.167
+    },
+    {
+     "w": "family",
+     "t": 241.519
+    },
+    {
+     "w": "gets.",
+     "t": 241.989
+    },
+    {
+     "w": "The",
+     "t": 242.517
+    },
+    {
+     "w": "you",
+     "t": 242.81
+    },
+    {
+     "w": "from",
+     "t": 243.104
+    },
+    {
+     "w": "work,",
+     "t": 243.456
+    },
+    {
+     "w": "who",
+     "t": 243.984
+    },
+    {
+     "w": "is",
+     "t": 244.278
+    },
+    {
+     "w": "funnier.",
+     "t": 244.513
+    },
+    {
+     "w": "And",
+     "t": 245.217
+    },
+    {
+     "w": "the",
+     "t": 245.511
+    },
+    {
+     "w": "one",
+     "t": 245.804
+    },
+    {
+     "w": "that",
+     "t": 246.098
+    },
+    {
+     "w": "only",
+     "t": 246.45
+    },
+    {
+     "w": "comes",
+     "t": 246.802
+    },
+    {
+     "w": "out",
+     "t": 247.213
+    },
+    {
+     "w": "at",
+     "t": 247.506
+    },
+    {
+     "w": "two",
+     "t": 247.741
+    },
+    {
+     "w": "in",
+     "t": 248.035
+    },
+    {
+     "w": "the",
+     "t": 248.27
+    },
+    {
+     "w": "morning,",
+     "t": 248.563
+    },
+    {
+     "w": "with",
+     "t": 249.268
+    },
+    {
+     "w": "one",
+     "t": 249.62
+    },
+    {
+     "w": "particular",
+     "t": 249.913
+    },
+    {
+     "w": "person.",
+     "t": 250.618
+    }
+   ]
+  },
+  {
+   "id": "g6",
+   "pre": 0.2,
+   "text": "None of them is fake. But they've never all been in the same room.",
+   "chapter": "Stop four: Gemini",
+   "start": 251.763,
+   "end": 256.322,
+   "words": [
+    {
+     "w": "None",
+     "t": 251.763
+    },
+    {
+     "w": "of",
+     "t": 252.085
+    },
+    {
+     "w": "them",
+     "t": 252.3
+    },
+    {
+     "w": "is",
+     "t": 252.621
+    },
+    {
+     "w": "fake.",
+     "t": 252.836
+    },
+    {
+     "w": "But",
+     "t": 253.319
+    },
+    {
+     "w": "they've",
+     "t": 253.587
+    },
+    {
+     "w": "never",
+     "t": 254.069
+    },
+    {
+     "w": "all",
+     "t": 254.445
+    },
+    {
+     "w": "been",
+     "t": 254.713
+    },
+    {
+     "w": "in",
+     "t": 255.035
+    },
+    {
+     "w": "the",
+     "t": 255.249
+    },
+    {
+     "w": "same",
+     "t": 255.517
+    },
+    {
+     "w": "room.",
+     "t": 255.839
+    }
+   ]
+  },
+  {
+   "id": "g7",
+   "pre": 0.4,
+   "text": "Uranus is in Gemini for the whole of 2027. The last time it lived there was the nineteen forties.",
+   "chapter": "Stop four: Gemini",
+   "start": 257.022,
+   "end": 266.458,
+   "words": [
+    {
+     "w": "Uranus",
+     "t": 257.022
+    },
+    {
+     "w": "is",
+     "t": 257.646
+    },
+    {
+     "w": "in",
+     "t": 257.958
+    },
+    {
+     "w": "Gemini",
+     "t": 258.27
+    },
+    {
+     "w": "for",
+     "t": 258.893
+    },
+    {
+     "w": "the",
+     "t": 259.283
+    },
+    {
+     "w": "whole",
+     "t": 259.673
+    },
+    {
+     "w": "of",
+     "t": 260.219
+    },
+    {
+     "w": "2027.",
+     "t": 260.531
+    },
+    {
+     "w": "The",
+     "t": 261.233
+    },
+    {
+     "w": "last",
+     "t": 261.623
+    },
+    {
+     "w": "time",
+     "t": 262.091
+    },
+    {
+     "w": "it",
+     "t": 262.559
+    },
+    {
+     "w": "lived",
+     "t": 262.871
+    },
+    {
+     "w": "there",
+     "t": 263.417
+    },
+    {
+     "w": "was",
+     "t": 263.963
+    },
+    {
+     "w": "the",
+     "t": 264.353
+    },
+    {
+     "w": "nineteen",
+     "t": 264.743
+    },
+    {
+     "w": "forties.",
+     "t": 265.522
+    }
+   ]
+  },
+  {
+   "id": "g8",
+   "pre": 0.2,
+   "text": "It's the planet of the thing you didn't see coming. And it isn't passing by your job, or your house. It's passing through you.",
+   "chapter": "Stop four: Gemini",
+   "start": 266.958,
+   "end": 275.845,
+   "words": [
+    {
+     "w": "It's",
+     "t": 266.958
+    },
+    {
+     "w": "the",
+     "t": 267.294
+    },
+    {
+     "w": "planet",
+     "t": 267.573
+    },
+    {
+     "w": "of",
+     "t": 268.02
+    },
+    {
+     "w": "the",
+     "t": 268.244
+    },
+    {
+     "w": "thing",
+     "t": 268.523
+    },
+    {
+     "w": "you",
+     "t": 268.914
+    },
+    {
+     "w": "didn't",
+     "t": 269.194
+    },
+    {
+     "w": "see",
+     "t": 269.641
+    },
+    {
+     "w": "coming.",
+     "t": 269.92
+    },
+    {
+     "w": "And",
+     "t": 270.535
+    },
+    {
+     "w": "it",
+     "t": 270.815
+    },
+    {
+     "w": "isn't",
+     "t": 271.038
+    },
+    {
+     "w": "passing",
+     "t": 271.43
+    },
+    {
+     "w": "by",
+     "t": 271.933
+    },
+    {
+     "w": "your",
+     "t": 272.156
+    },
+    {
+     "w": "job,",
+     "t": 272.491
+    },
+    {
+     "w": "or",
+     "t": 272.939
+    },
+    {
+     "w": "your",
+     "t": 273.162
+    },
+    {
+     "w": "house.",
+     "t": 273.497
+    },
+    {
+     "w": "It's",
+     "t": 274.056
+    },
+    {
+     "w": "passing",
+     "t": 274.392
+    },
+    {
+     "w": "through",
+     "t": 274.895
+    },
+    {
+     "w": "you.",
+     "t": 275.398
+    }
+   ]
+  },
+  {
+   "id": "g9",
+   "pre": 0.4,
+   "text": "Here's how that can look on an ordinary Thursday. You're telling your favourite story, the one that always works. And halfway through, a better one arrives. A truer one.",
+   "chapter": "Stop four: Gemini",
+   "start": 276.545,
+   "end": 289.135,
+   "words": [
+    {
+     "w": "Here's",
+     "t": 276.545
+    },
+    {
+     "w": "how",
+     "t": 277.022
+    },
+    {
+     "w": "that",
+     "t": 277.321
+    },
+    {
+     "w": "can",
+     "t": 277.679
+    },
+    {
+     "w": "look",
+     "t": 277.977
+    },
+    {
+     "w": "on",
+     "t": 278.335
+    },
+    {
+     "w": "an",
+     "t": 278.574
+    },
+    {
+     "w": "ordinary",
+     "t": 278.812
+    },
+    {
+     "w": "Thursday.",
+     "t": 279.409
+    },
+    {
+     "w": "You're",
+     "t": 280.185
+    },
+    {
+     "w": "telling",
+     "t": 280.662
+    },
+    {
+     "w": "your",
+     "t": 281.199
+    },
+    {
+     "w": "favourite",
+     "t": 281.557
+    },
+    {
+     "w": "story,",
+     "t": 282.214
+    },
+    {
+     "w": "the",
+     "t": 282.81
+    },
+    {
+     "w": "one",
+     "t": 283.109
+    },
+    {
+     "w": "that",
+     "t": 283.407
+    },
+    {
+     "w": "always",
+     "t": 283.765
+    },
+    {
+     "w": "works.",
+     "t": 284.242
+    },
+    {
+     "w": "And",
+     "t": 284.839
+    },
+    {
+     "w": "halfway",
+     "t": 285.137
+    },
+    {
+     "w": "through,",
+     "t": 285.674
+    },
+    {
+     "w": "a",
+     "t": 286.39
+    },
+    {
+     "w": "better",
+     "t": 286.569
+    },
+    {
+     "w": "one",
+     "t": 287.047
+    },
+    {
+     "w": "arrives.",
+     "t": 287.345
+    },
+    {
+     "w": "A",
+     "t": 288.061
+    },
+    {
+     "w": "truer",
+     "t": 288.24
+    },
+    {
+     "w": "one.",
+     "t": 288.658
+    }
+   ]
+  },
+  {
+   "id": "g10",
+   "pre": 0.3,
+   "text": "You don't know it yet, but that's the moment. You've grown, and your stories are growing with you.",
+   "chapter": "Stop four: Gemini",
+   "start": 289.735,
+   "end": 296.245,
+   "words": [
+    {
+     "w": "You",
+     "t": 289.735
+    },
+    {
+     "w": "don't",
+     "t": 289.996
+    },
+    {
+     "w": "know",
+     "t": 290.36
+    },
+    {
+     "w": "it",
+     "t": 290.673
+    },
+    {
+     "w": "yet,",
+     "t": 290.881
+    },
+    {
+     "w": "but",
+     "t": 291.298
+    },
+    {
+     "w": "that's",
+     "t": 291.558
+    },
+    {
+     "w": "the",
+     "t": 291.975
+    },
+    {
+     "w": "moment.",
+     "t": 292.235
+    },
+    {
+     "w": "You've",
+     "t": 292.808
+    },
+    {
+     "w": "grown,",
+     "t": 293.225
+    },
+    {
+     "w": "and",
+     "t": 293.745
+    },
+    {
+     "w": "your",
+     "t": 294.006
+    },
+    {
+     "w": "stories",
+     "t": 294.318
+    },
+    {
+     "w": "are",
+     "t": 294.787
+    },
+    {
+     "w": "growing",
+     "t": 295.047
+    },
+    {
+     "w": "with",
+     "t": 295.516
+    },
+    {
+     "w": "you.",
+     "t": 295.828
+    }
+   ]
+  },
+  {
+   "id": "g11",
+   "pre": 0.2,
+   "text": "After that, it goes quickly. A name you stop answering to. A group chat you leave without a speech. A subject you pick up for fun, that quietly turns into a door.",
+   "chapter": "Stop four: Gemini",
+   "start": 296.745,
+   "end": 309.841,
+   "words": [
+    {
+     "w": "After",
+     "t": 296.745
+    },
+    {
+     "w": "that,",
+     "t": 297.188
+    },
+    {
+     "w": "it",
+     "t": 297.757
+    },
+    {
+     "w": "goes",
+     "t": 298.01
+    },
+    {
+     "w": "quickly.",
+     "t": 298.39
+    },
+    {
+     "w": "A",
+     "t": 299.149
+    },
+    {
+     "w": "name",
+     "t": 299.339
+    },
+    {
+     "w": "you",
+     "t": 299.719
+    },
+    {
+     "w": "stop",
+     "t": 300.035
+    },
+    {
+     "w": "answering",
+     "t": 300.414
+    },
+    {
+     "w": "to.",
+     "t": 301.11
+    },
+    {
+     "w": "A",
+     "t": 301.553
+    },
+    {
+     "w": "group",
+     "t": 301.743
+    },
+    {
+     "w": "chat",
+     "t": 302.186
+    },
+    {
+     "w": "you",
+     "t": 302.565
+    },
+    {
+     "w": "leave",
+     "t": 302.882
+    },
+    {
+     "w": "without",
+     "t": 303.325
+    },
+    {
+     "w": "a",
+     "t": 303.894
+    },
+    {
+     "w": "speech.",
+     "t": 304.084
+    },
+    {
+     "w": "A",
+     "t": 304.78
+    },
+    {
+     "w": "subject",
+     "t": 304.969
+    },
+    {
+     "w": "you",
+     "t": 305.539
+    },
+    {
+     "w": "pick",
+     "t": 305.855
+    },
+    {
+     "w": "up",
+     "t": 306.235
+    },
+    {
+     "w": "for",
+     "t": 306.488
+    },
+    {
+     "w": "fun,",
+     "t": 306.804
+    },
+    {
+     "w": "that",
+     "t": 307.31
+    },
+    {
+     "w": "quietly",
+     "t": 307.69
+    },
+    {
+     "w": "turns",
+     "t": 308.259
+    },
+    {
+     "w": "into",
+     "t": 308.702
+    },
+    {
+     "w": "a",
+     "t": 309.082
+    },
+    {
+     "w": "door.",
+     "t": 309.271
+    }
+   ]
+  },
+  {
+   "id": "g12",
+   "pre": 0.4,
+   "text": "And what do you get for it? Rest. When you're one person everywhere, you never have to remember who you were last time. And somebody, somewhere, will say, you've changed.",
+   "chapter": "Stop four: Gemini",
+   "start": 310.541,
+   "end": 322.977,
+   "words": [
+    {
+     "w": "And",
+     "t": 310.541
+    },
+    {
+     "w": "what",
+     "t": 310.827
+    },
+    {
+     "w": "do",
+     "t": 311.171
+    },
+    {
+     "w": "you",
+     "t": 311.401
+    },
+    {
+     "w": "get",
+     "t": 311.687
+    },
+    {
+     "w": "for",
+     "t": 311.974
+    },
+    {
+     "w": "it?",
+     "t": 312.26
+    },
+    {
+     "w": "Rest.",
+     "t": 312.661
+    },
+    {
+     "w": "When",
+     "t": 313.177
+    },
+    {
+     "w": "you're",
+     "t": 313.521
+    },
+    {
+     "w": "one",
+     "t": 313.979
+    },
+    {
+     "w": "person",
+     "t": 314.266
+    },
+    {
+     "w": "everywhere,",
+     "t": 314.725
+    },
+    {
+     "w": "you",
+     "t": 315.584
+    },
+    {
+     "w": "never",
+     "t": 315.871
+    },
+    {
+     "w": "have",
+     "t": 316.272
+    },
+    {
+     "w": "to",
+     "t": 316.616
+    },
+    {
+     "w": "remember",
+     "t": 316.845
+    },
+    {
+     "w": "who",
+     "t": 317.418
+    },
+    {
+     "w": "you",
+     "t": 317.705
+    },
+    {
+     "w": "were",
+     "t": 317.991
+    },
+    {
+     "w": "last",
+     "t": 318.335
+    },
+    {
+     "w": "time.",
+     "t": 318.679
+    },
+    {
+     "w": "And",
+     "t": 319.195
+    },
+    {
+     "w": "somebody,",
+     "t": 319.481
+    },
+    {
+     "w": "somewhere,",
+     "t": 320.226
+    },
+    {
+     "w": "will",
+     "t": 321.029
+    },
+    {
+     "w": "say,",
+     "t": 321.372
+    },
+    {
+     "w": "you've",
+     "t": 321.831
+    },
+    {
+     "w": "changed.",
+     "t": 322.289
+    }
+   ]
+  },
+  {
+   "id": "g13",
+   "pre": 0.2,
+   "text": "Say thank you.",
+   "chapter": "Stop four: Gemini",
+   "start": 323.477,
+   "end": 324.497,
+   "words": [
+    {
+     "w": "Say",
+     "t": 323.477
+    },
+    {
+     "w": "thank",
+     "t": 323.732
+    },
+    {
+     "w": "you.",
+     "t": 324.089
+    }
+   ]
+  },
+  {
+   "id": "g14",
+   "pre": 0.7,
+   "text": "The train stops at a station that's all mirrors. A hundred Geminis look back, each with a different smile.",
+   "chapter": "Stop four: Gemini",
+   "start": 325.497,
+   "end": 333.716,
+   "words": [
+    {
+     "w": "The",
+     "t": 325.497
+    },
+    {
+     "w": "train",
+     "t": 325.809
+    },
+    {
+     "w": "stops",
+     "t": 326.244
+    },
+    {
+     "w": "at",
+     "t": 326.68
+    },
+    {
+     "w": "a",
+     "t": 326.929
+    },
+    {
+     "w": "station",
+     "t": 327.116
+    },
+    {
+     "w": "that's",
+     "t": 327.676
+    },
+    {
+     "w": "all",
+     "t": 328.174
+    },
+    {
+     "w": "mirrors.",
+     "t": 328.486
+    },
+    {
+     "w": "A",
+     "t": 329.233
+    },
+    {
+     "w": "hundred",
+     "t": 329.42
+    },
+    {
+     "w": "Geminis",
+     "t": 329.98
+    },
+    {
+     "w": "look",
+     "t": 330.54
+    },
+    {
+     "w": "back,",
+     "t": 330.914
+    },
+    {
+     "w": "each",
+     "t": 331.474
+    },
+    {
+     "w": "with",
+     "t": 331.848
+    },
+    {
+     "w": "a",
+     "t": 332.221
+    },
+    {
+     "w": "different",
+     "t": 332.408
+    },
+    {
+     "w": "smile.",
+     "t": 333.093
+    }
+   ]
+  },
+  {
+   "id": "g15",
+   "pre": 0.4,
+   "text": "And our Gemini does something I've never seen before. Stops performing. Just stands there.",
+   "chapter": "Stop four: Gemini",
+   "start": 334.416,
+   "end": 341.51,
+   "words": [
+    {
+     "w": "And",
+     "t": 334.416
+    },
+    {
+     "w": "our",
+     "t": 334.735
+    },
+    {
+     "w": "Gemini",
+     "t": 335.055
+    },
+    {
+     "w": "does",
+     "t": 335.566
+    },
+    {
+     "w": "something",
+     "t": 335.95
+    },
+    {
+     "w": "I've",
+     "t": 336.653
+    },
+    {
+     "w": "never",
+     "t": 337.036
+    },
+    {
+     "w": "seen",
+     "t": 337.484
+    },
+    {
+     "w": "before.",
+     "t": 337.867
+    },
+    {
+     "w": "Stops",
+     "t": 338.57
+    },
+    {
+     "w": "performing.",
+     "t": 339.018
+    },
+    {
+     "w": "Just",
+     "t": 339.976
+    },
+    {
+     "w": "stands",
+     "t": 340.36
+    },
+    {
+     "w": "there.",
+     "t": 340.871
+    }
+   ]
+  },
+  {
+   "id": "g16",
+   "pre": 0.4,
+   "text": "One by one, the mirrors catch up, until there's only one face left. And it looks relieved.",
+   "chapter": "Stop four: Gemini",
+   "start": 342.21,
+   "end": 349.267,
+   "words": [
+    {
+     "w": "One",
+     "t": 342.21
+    },
+    {
+     "w": "by",
+     "t": 342.514
+    },
+    {
+     "w": "one,",
+     "t": 342.758
+    },
+    {
+     "w": "the",
+     "t": 343.244
+    },
+    {
+     "w": "mirrors",
+     "t": 343.549
+    },
+    {
+     "w": "catch",
+     "t": 344.096
+    },
+    {
+     "w": "up,",
+     "t": 344.522
+    },
+    {
+     "w": "until",
+     "t": 344.948
+    },
+    {
+     "w": "there's",
+     "t": 345.374
+    },
+    {
+     "w": "only",
+     "t": 345.921
+    },
+    {
+     "w": "one",
+     "t": 346.286
+    },
+    {
+     "w": "face",
+     "t": 346.59
+    },
+    {
+     "w": "left.",
+     "t": 346.955
+    },
+    {
+     "w": "And",
+     "t": 347.503
+    },
+    {
+     "w": "it",
+     "t": 347.807
+    },
+    {
+     "w": "looks",
+     "t": 348.05
+    },
+    {
+     "w": "relieved.",
+     "t": 348.476
+    }
+   ]
+  },
+  {
+   "id": "u1",
+   "pre": 0.6,
+   "text": "Well, hello, the real me. Where have you been?",
+   "chapter": "Stop four: Gemini",
+   "start": 350.167,
+   "end": 353.175,
+   "words": [
+    {
+     "w": "Well,",
+     "t": 350.167
+    },
+    {
+     "w": "hello,",
+     "t": 350.59
+    },
+    {
+     "w": "the",
+     "t": 351.06
+    },
+    {
+     "w": "real",
+     "t": 351.295
+    },
+    {
+     "w": "me.",
+     "t": 351.577
+    },
+    {
+     "w": "Where",
+     "t": 351.906
+    },
+    {
+     "w": "have",
+     "t": 352.235
+    },
+    {
+     "w": "you",
+     "t": 352.517
+    },
+    {
+     "w": "been?",
+     "t": 352.752
+    }
+   ]
+  },
+  {
+   "id": "m1",
+   "pre": 1.2,
+   "text": "We're not even halfway, and two seats are empty.",
+   "chapter": "Between stations",
+   "start": 354.675,
+   "end": 357.908,
+   "words": [
+    {
+     "w": "We're",
+     "t": 354.675
+    },
+    {
+     "w": "not",
+     "t": 355.04
+    },
+    {
+     "w": "even",
+     "t": 355.301
+    },
+    {
+     "w": "halfway,",
+     "t": 355.613
+    },
+    {
+     "w": "and",
+     "t": 356.239
+    },
+    {
+     "w": "two",
+     "t": 356.5
+    },
+    {
+     "w": "seats",
+     "t": 356.761
+    },
+    {
+     "w": "are",
+     "t": 357.126
+    },
+    {
+     "w": "empty.",
+     "t": 357.387
+    }
+   ]
+  },
+  {
+   "id": "m2",
+   "pre": 0.2,
+   "text": "If your sign is still on this train, stay close. And if you'd like someone to ride with through 2027, subscribe. I'll keep your seat warm.",
+   "chapter": "Between stations",
+   "start": 358.408,
+   "end": 370.335,
+   "words": [
+    {
+     "w": "If",
+     "t": 358.408
+    },
+    {
+     "w": "your",
+     "t": 358.681
+    },
+    {
+     "w": "sign",
+     "t": 359.09
+    },
+    {
+     "w": "is",
+     "t": 359.499
+    },
+    {
+     "w": "still",
+     "t": 359.771
+    },
+    {
+     "w": "on",
+     "t": 360.248
+    },
+    {
+     "w": "this",
+     "t": 360.521
+    },
+    {
+     "w": "train,",
+     "t": 360.93
+    },
+    {
+     "w": "stay",
+     "t": 361.611
+    },
+    {
+     "w": "close.",
+     "t": 362.02
+    },
+    {
+     "w": "And",
+     "t": 362.702
+    },
+    {
+     "w": "if",
+     "t": 363.043
+    },
+    {
+     "w": "you'd",
+     "t": 363.315
+    },
+    {
+     "w": "like",
+     "t": 363.792
+    },
+    {
+     "w": "someone",
+     "t": 364.201
+    },
+    {
+     "w": "to",
+     "t": 364.815
+    },
+    {
+     "w": "ride",
+     "t": 365.087
+    },
+    {
+     "w": "with",
+     "t": 365.496
+    },
+    {
+     "w": "through",
+     "t": 365.905
+    },
+    {
+     "w": "2027,",
+     "t": 366.519
+    },
+    {
+     "w": "subscribe.",
+     "t": 367.132
+    },
+    {
+     "w": "I'll",
+     "t": 368.086
+    },
+    {
+     "w": "keep",
+     "t": 368.495
+    },
+    {
+     "w": "your",
+     "t": 368.904
+    },
+    {
+     "w": "seat",
+     "t": 369.313
+    },
+    {
+     "w": "warm.",
+     "t": 369.722
+    }
+   ]
+  },
+  {
+   "id": "m3",
+   "pre": 0.4,
+   "text": "Because the next one doesn't wait for the station.",
+   "chapter": "Between stations",
+   "start": 371.035,
+   "end": 374.024,
+   "words": [
+    {
+     "w": "Because",
+     "t": 371.035
+    },
+    {
+     "w": "the",
+     "t": 371.469
+    },
+    {
+     "w": "next",
+     "t": 371.71
+    },
+    {
+     "w": "one",
+     "t": 371.999
+    },
+    {
+     "w": "doesn't",
+     "t": 372.241
+    },
+    {
+     "w": "wait",
+     "t": 372.674
+    },
+    {
+     "w": "for",
+     "t": 372.964
+    },
+    {
+     "w": "the",
+     "t": 373.205
+    },
+    {
+     "w": "station.",
+     "t": 373.446
+    }
+   ]
+  },
+  {
+   "id": "a1",
+   "pre": 0.9,
+   "text": "The third of the five is Aries. And Aries has pulled the emergency brake.",
+   "chapter": "Stop three: Aries",
+   "start": 375.224,
+   "end": 381.012,
+   "words": [
+    {
+     "w": "The",
+     "t": 375.224
+    },
+    {
+     "w": "third",
+     "t": 375.539
+    },
+    {
+     "w": "of",
+     "t": 375.979
+    },
+    {
+     "w": "the",
+     "t": 376.231
+    },
+    {
+     "w": "five",
+     "t": 376.545
+    },
+    {
+     "w": "is",
+     "t": 376.923
+    },
+    {
+     "w": "Aries.",
+     "t": 377.175
+    },
+    {
+     "w": "And",
+     "t": 377.804
+    },
+    {
+     "w": "Aries",
+     "t": 378.118
+    },
+    {
+     "w": "has",
+     "t": 378.558
+    },
+    {
+     "w": "pulled",
+     "t": 378.873
+    },
+    {
+     "w": "the",
+     "t": 379.376
+    },
+    {
+     "w": "emergency",
+     "t": 379.691
+    },
+    {
+     "w": "brake.",
+     "t": 380.383
+    }
+   ]
+  },
+  {
+   "id": "a2",
+   "pre": 0.6,
+   "text": "No station. Just snow, a dark field, and one passenger climbing down, saying, I'll walk, it's faster.",
+   "chapter": "Stop three: Aries",
+   "start": 381.912,
+   "end": 390.445,
+   "words": [
+    {
+     "w": "No",
+     "t": 381.912
+    },
+    {
+     "w": "station.",
+     "t": 382.168
+    },
+    {
+     "w": "Just",
+     "t": 382.938
+    },
+    {
+     "w": "snow,",
+     "t": 383.323
+    },
+    {
+     "w": "a",
+     "t": 383.901
+    },
+    {
+     "w": "dark",
+     "t": 384.093
+    },
+    {
+     "w": "field,",
+     "t": 384.478
+    },
+    {
+     "w": "and",
+     "t": 385.12
+    },
+    {
+     "w": "one",
+     "t": 385.441
+    },
+    {
+     "w": "passenger",
+     "t": 385.761
+    },
+    {
+     "w": "climbing",
+     "t": 386.467
+    },
+    {
+     "w": "down,",
+     "t": 387.109
+    },
+    {
+     "w": "saying,",
+     "t": 387.686
+    },
+    {
+     "w": "I'll",
+     "t": 388.392
+    },
+    {
+     "w": "walk,",
+     "t": 388.777
+    },
+    {
+     "w": "it's",
+     "t": 389.354
+    },
+    {
+     "w": "faster.",
+     "t": 389.739
+    }
+   ]
+  },
+  {
+   "id": "a3",
+   "pre": 0.5,
+   "text": "For most of your life, Aries, that worked. You ran at the wall, and the wall got nervous.",
+   "chapter": "Stop three: Aries",
+   "start": 391.245,
+   "end": 397.462,
+   "words": [
+    {
+     "w": "For",
+     "t": 391.245
+    },
+    {
+     "w": "most",
+     "t": 391.509
+    },
+    {
+     "w": "of",
+     "t": 391.825
+    },
+    {
+     "w": "your",
+     "t": 392.036
+    },
+    {
+     "w": "life,",
+     "t": 392.352
+    },
+    {
+     "w": "Aries,",
+     "t": 392.826
+    },
+    {
+     "w": "that",
+     "t": 393.353
+    },
+    {
+     "w": "worked.",
+     "t": 393.669
+    },
+    {
+     "w": "You",
+     "t": 394.248
+    },
+    {
+     "w": "ran",
+     "t": 394.512
+    },
+    {
+     "w": "at",
+     "t": 394.775
+    },
+    {
+     "w": "the",
+     "t": 394.986
+    },
+    {
+     "w": "wall,",
+     "t": 395.25
+    },
+    {
+     "w": "and",
+     "t": 395.724
+    },
+    {
+     "w": "the",
+     "t": 395.987
+    },
+    {
+     "w": "wall",
+     "t": 396.251
+    },
+    {
+     "w": "got",
+     "t": 396.567
+    },
+    {
+     "w": "nervous.",
+     "t": 396.83
+    }
+   ]
+  },
+  {
+   "id": "a4",
+   "pre": 0.3,
+   "text": "But something has been different lately. You start, with all that fire, and somewhere around the ninth day, a quieter question comes along. Is this the one?",
+   "chapter": "Stop three: Aries",
+   "start": 398.062,
+   "end": 410.063,
+   "words": [
+    {
+     "w": "But",
+     "t": 398.062
+    },
+    {
+     "w": "something",
+     "t": 398.369
+    },
+    {
+     "w": "has",
+     "t": 399.042
+    },
+    {
+     "w": "been",
+     "t": 399.348
+    },
+    {
+     "w": "different",
+     "t": 399.716
+    },
+    {
+     "w": "lately.",
+     "t": 400.389
+    },
+    {
+     "w": "You",
+     "t": 401.063
+    },
+    {
+     "w": "start,",
+     "t": 401.369
+    },
+    {
+     "w": "with",
+     "t": 401.981
+    },
+    {
+     "w": "all",
+     "t": 402.349
+    },
+    {
+     "w": "that",
+     "t": 402.655
+    },
+    {
+     "w": "fire,",
+     "t": 403.022
+    },
+    {
+     "w": "and",
+     "t": 403.573
+    },
+    {
+     "w": "somewhere",
+     "t": 403.879
+    },
+    {
+     "w": "around",
+     "t": 404.553
+    },
+    {
+     "w": "the",
+     "t": 405.043
+    },
+    {
+     "w": "ninth",
+     "t": 405.349
+    },
+    {
+     "w": "day,",
+     "t": 405.777
+    },
+    {
+     "w": "a",
+     "t": 406.267
+    },
+    {
+     "w": "quieter",
+     "t": 406.451
+    },
+    {
+     "w": "question",
+     "t": 407.002
+    },
+    {
+     "w": "comes",
+     "t": 407.614
+    },
+    {
+     "w": "along.",
+     "t": 408.043
+    },
+    {
+     "w": "Is",
+     "t": 408.655
+    },
+    {
+     "w": "this",
+     "t": 408.9
+    },
+    {
+     "w": "the",
+     "t": 409.267
+    },
+    {
+     "w": "one?",
+     "t": 409.574
+    }
+   ]
+  },
+  {
+   "id": "a5",
+   "pre": 0.3,
+   "text": "There are two guests in your sign this year. Saturn, who asks, what would you love to build, even on an ordinary day? And Neptune, who asks, what did you dream of, before anyone was watching?",
+   "chapter": "Stop three: Aries",
+   "start": 410.663,
+   "end": 425.404,
+   "words": [
+    {
+     "w": "There",
+     "t": 410.663
+    },
+    {
+     "w": "are",
+     "t": 411.083
+    },
+    {
+     "w": "two",
+     "t": 411.382
+    },
+    {
+     "w": "guests",
+     "t": 411.682
+    },
+    {
+     "w": "in",
+     "t": 412.161
+    },
+    {
+     "w": "your",
+     "t": 412.401
+    },
+    {
+     "w": "sign",
+     "t": 412.761
+    },
+    {
+     "w": "this",
+     "t": 413.12
+    },
+    {
+     "w": "year.",
+     "t": 413.48
+    },
+    {
+     "w": "Saturn,",
+     "t": 414.019
+    },
+    {
+     "w": "who",
+     "t": 414.678
+    },
+    {
+     "w": "asks,",
+     "t": 414.978
+    },
+    {
+     "w": "what",
+     "t": 415.517
+    },
+    {
+     "w": "would",
+     "t": 415.877
+    },
+    {
+     "w": "you",
+     "t": 416.296
+    },
+    {
+     "w": "love",
+     "t": 416.596
+    },
+    {
+     "w": "to",
+     "t": 416.955
+    },
+    {
+     "w": "build,",
+     "t": 417.195
+    },
+    {
+     "w": "even",
+     "t": 417.794
+    },
+    {
+     "w": "on",
+     "t": 418.154
+    },
+    {
+     "w": "an",
+     "t": 418.393
+    },
+    {
+     "w": "ordinary",
+     "t": 418.633
+    },
+    {
+     "w": "day?",
+     "t": 419.232
+    },
+    {
+     "w": "And",
+     "t": 419.712
+    },
+    {
+     "w": "Neptune,",
+     "t": 420.011
+    },
+    {
+     "w": "who",
+     "t": 420.73
+    },
+    {
+     "w": "asks,",
+     "t": 421.03
+    },
+    {
+     "w": "what",
+     "t": 421.569
+    },
+    {
+     "w": "did",
+     "t": 421.929
+    },
+    {
+     "w": "you",
+     "t": 422.228
+    },
+    {
+     "w": "dream",
+     "t": 422.528
+    },
+    {
+     "w": "of,",
+     "t": 422.948
+    },
+    {
+     "w": "before",
+     "t": 423.367
+    },
+    {
+     "w": "anyone",
+     "t": 423.846
+    },
+    {
+     "w": "was",
+     "t": 424.326
+    },
+    {
+     "w": "watching?",
+     "t": 424.625
+    }
+   ]
+  },
+  {
+   "id": "a6",
+   "pre": 0.5,
+   "text": "They're good guests. They don't shout. They sit with you until you know the answer.",
+   "chapter": "Stop three: Aries",
+   "start": 426.204,
+   "end": 431.718,
+   "words": [
+    {
+     "w": "They're",
+     "t": 426.204
+    },
+    {
+     "w": "good",
+     "t": 426.677
+    },
+    {
+     "w": "guests.",
+     "t": 426.992
+    },
+    {
+     "w": "They",
+     "t": 427.57
+    },
+    {
+     "w": "don't",
+     "t": 427.885
+    },
+    {
+     "w": "shout.",
+     "t": 428.252
+    },
+    {
+     "w": "They",
+     "t": 428.777
+    },
+    {
+     "w": "sit",
+     "t": 429.093
+    },
+    {
+     "w": "with",
+     "t": 429.355
+    },
+    {
+     "w": "you",
+     "t": 429.67
+    },
+    {
+     "w": "until",
+     "t": 429.933
+    },
+    {
+     "w": "you",
+     "t": 430.3
+    },
+    {
+     "w": "know",
+     "t": 430.563
+    },
+    {
+     "w": "the",
+     "t": 430.878
+    },
+    {
+     "w": "answer.",
+     "t": 431.141
+    }
+   ]
+  },
+  {
+   "id": "a7",
+   "pre": 0.4,
+   "text": "So picture spring. You've been carrying a lot of plans. And one morning you wake up, and only one of them is still shining.",
+   "chapter": "Stop three: Aries",
+   "start": 432.418,
+   "end": 441.689,
+   "words": [
+    {
+     "w": "So",
+     "t": 432.418
+    },
+    {
+     "w": "picture",
+     "t": 432.656
+    },
+    {
+     "w": "spring.",
+     "t": 433.191
+    },
+    {
+     "w": "You've",
+     "t": 433.844
+    },
+    {
+     "w": "been",
+     "t": 434.32
+    },
+    {
+     "w": "carrying",
+     "t": 434.676
+    },
+    {
+     "w": "a",
+     "t": 435.271
+    },
+    {
+     "w": "lot",
+     "t": 435.449
+    },
+    {
+     "w": "of",
+     "t": 435.746
+    },
+    {
+     "w": "plans.",
+     "t": 435.984
+    },
+    {
+     "w": "And",
+     "t": 436.578
+    },
+    {
+     "w": "one",
+     "t": 436.875
+    },
+    {
+     "w": "morning",
+     "t": 437.172
+    },
+    {
+     "w": "you",
+     "t": 437.707
+    },
+    {
+     "w": "wake",
+     "t": 438.004
+    },
+    {
+     "w": "up,",
+     "t": 438.361
+    },
+    {
+     "w": "and",
+     "t": 438.777
+    },
+    {
+     "w": "only",
+     "t": 439.074
+    },
+    {
+     "w": "one",
+     "t": 439.431
+    },
+    {
+     "w": "of",
+     "t": 439.728
+    },
+    {
+     "w": "them",
+     "t": 439.965
+    },
+    {
+     "w": "is",
+     "t": 440.322
+    },
+    {
+     "w": "still",
+     "t": 440.56
+    },
+    {
+     "w": "shining.",
+     "t": 440.976
+    }
+   ]
+  },
+  {
+   "id": "a8",
+   "pre": 0.3,
+   "text": "Old Aries would grab all five. This time, you open your hand. And it feels wonderfully light.",
+   "chapter": "Stop three: Aries",
+   "start": 442.289,
+   "end": 450.128,
+   "words": [
+    {
+     "w": "Old",
+     "t": 442.289
+    },
+    {
+     "w": "Aries",
+     "t": 442.618
+    },
+    {
+     "w": "would",
+     "t": 443.079
+    },
+    {
+     "w": "grab",
+     "t": 443.541
+    },
+    {
+     "w": "all",
+     "t": 443.936
+    },
+    {
+     "w": "five.",
+     "t": 444.265
+    },
+    {
+     "w": "This",
+     "t": 444.858
+    },
+    {
+     "w": "time,",
+     "t": 445.253
+    },
+    {
+     "w": "you",
+     "t": 445.846
+    },
+    {
+     "w": "open",
+     "t": 446.176
+    },
+    {
+     "w": "your",
+     "t": 446.571
+    },
+    {
+     "w": "hand.",
+     "t": 446.966
+    },
+    {
+     "w": "And",
+     "t": 447.559
+    },
+    {
+     "w": "it",
+     "t": 447.889
+    },
+    {
+     "w": "feels",
+     "t": 448.152
+    },
+    {
+     "w": "wonderfully",
+     "t": 448.613
+    },
+    {
+     "w": "light.",
+     "t": 449.47
+    }
+   ]
+  },
+  {
+   "id": "a9",
+   "pre": 0.4,
+   "text": "Because now there's room. You choose one thing. Not five. One. And you do it slowly, and again, and a little better every time.",
+   "chapter": "Stop three: Aries",
+   "start": 450.828,
+   "end": 460.917,
+   "words": [
+    {
+     "w": "Because",
+     "t": 450.828
+    },
+    {
+     "w": "now",
+     "t": 451.375
+    },
+    {
+     "w": "there's",
+     "t": 451.679
+    },
+    {
+     "w": "room.",
+     "t": 452.226
+    },
+    {
+     "w": "You",
+     "t": 452.773
+    },
+    {
+     "w": "choose",
+     "t": 453.077
+    },
+    {
+     "w": "one",
+     "t": 453.563
+    },
+    {
+     "w": "thing.",
+     "t": 453.867
+    },
+    {
+     "w": "Not",
+     "t": 454.475
+    },
+    {
+     "w": "five.",
+     "t": 454.779
+    },
+    {
+     "w": "One.",
+     "t": 455.326
+    },
+    {
+     "w": "And",
+     "t": 455.812
+    },
+    {
+     "w": "you",
+     "t": 456.116
+    },
+    {
+     "w": "do",
+     "t": 456.42
+    },
+    {
+     "w": "it",
+     "t": 456.663
+    },
+    {
+     "w": "slowly,",
+     "t": 456.906
+    },
+    {
+     "w": "and",
+     "t": 457.575
+    },
+    {
+     "w": "again,",
+     "t": 457.878
+    },
+    {
+     "w": "and",
+     "t": 458.486
+    },
+    {
+     "w": "a",
+     "t": 458.79
+    },
+    {
+     "w": "little",
+     "t": 458.972
+    },
+    {
+     "w": "better",
+     "t": 459.459
+    },
+    {
+     "w": "every",
+     "t": 459.945
+    },
+    {
+     "w": "time.",
+     "t": 460.37
+    }
+   ]
+  },
+  {
+   "id": "a10",
+   "pre": 0.3,
+   "text": "And here's the gift in that. The things you build slowly are the ones that stay.",
+   "chapter": "Stop three: Aries",
+   "start": 461.517,
+   "end": 467.1,
+   "words": [
+    {
+     "w": "And",
+     "t": 461.517
+    },
+    {
+     "w": "here's",
+     "t": 461.794
+    },
+    {
+     "w": "the",
+     "t": 462.236
+    },
+    {
+     "w": "gift",
+     "t": 462.512
+    },
+    {
+     "w": "in",
+     "t": 462.844
+    },
+    {
+     "w": "that.",
+     "t": 463.065
+    },
+    {
+     "w": "The",
+     "t": 463.563
+    },
+    {
+     "w": "things",
+     "t": 463.839
+    },
+    {
+     "w": "you",
+     "t": 464.281
+    },
+    {
+     "w": "build",
+     "t": 464.558
+    },
+    {
+     "w": "slowly",
+     "t": 464.945
+    },
+    {
+     "w": "are",
+     "t": 465.387
+    },
+    {
+     "w": "the",
+     "t": 465.663
+    },
+    {
+     "w": "ones",
+     "t": 465.94
+    },
+    {
+     "w": "that",
+     "t": 466.271
+    },
+    {
+     "w": "stay.",
+     "t": 466.603
+    }
+   ]
+  },
+  {
+   "id": "a11",
+   "pre": 0.4,
+   "text": "In August, Saturn turns around, and walks you over the same ground once more. Think of a friend checking the foundations, because this time you're building something you mean to live in.",
+   "chapter": "Stop three: Aries",
+   "start": 467.8,
+   "end": 482.002,
+   "words": [
+    {
+     "w": "In",
+     "t": 467.8
+    },
+    {
+     "w": "August,",
+     "t": 468.049
+    },
+    {
+     "w": "Saturn",
+     "t": 468.731
+    },
+    {
+     "w": "turns",
+     "t": 469.227
+    },
+    {
+     "w": "around,",
+     "t": 469.661
+    },
+    {
+     "w": "and",
+     "t": 470.343
+    },
+    {
+     "w": "walks",
+     "t": 470.653
+    },
+    {
+     "w": "you",
+     "t": 471.087
+    },
+    {
+     "w": "over",
+     "t": 471.397
+    },
+    {
+     "w": "the",
+     "t": 471.77
+    },
+    {
+     "w": "same",
+     "t": 472.08
+    },
+    {
+     "w": "ground",
+     "t": 472.452
+    },
+    {
+     "w": "once",
+     "t": 472.948
+    },
+    {
+     "w": "more.",
+     "t": 473.32
+    },
+    {
+     "w": "Think",
+     "t": 473.878
+    },
+    {
+     "w": "of",
+     "t": 474.312
+    },
+    {
+     "w": "a",
+     "t": 474.56
+    },
+    {
+     "w": "friend",
+     "t": 474.746
+    },
+    {
+     "w": "checking",
+     "t": 475.243
+    },
+    {
+     "w": "the",
+     "t": 475.863
+    },
+    {
+     "w": "foundations,",
+     "t": 476.173
+    },
+    {
+     "w": "because",
+     "t": 477.165
+    },
+    {
+     "w": "this",
+     "t": 477.723
+    },
+    {
+     "w": "time",
+     "t": 478.095
+    },
+    {
+     "w": "you're",
+     "t": 478.467
+    },
+    {
+     "w": "building",
+     "t": 478.964
+    },
+    {
+     "w": "something",
+     "t": 479.584
+    },
+    {
+     "w": "you",
+     "t": 480.266
+    },
+    {
+     "w": "mean",
+     "t": 480.576
+    },
+    {
+     "w": "to",
+     "t": 480.948
+    },
+    {
+     "w": "live",
+     "t": 481.196
+    },
+    {
+     "w": "in.",
+     "t": 481.568
+    }
+   ]
+  },
+  {
+   "id": "a12",
+   "pre": 0.7,
+   "text": "Out in the field, Aries has stopped running.",
+   "chapter": "Stop three: Aries",
+   "start": 483.002,
+   "end": 485.956,
+   "words": [
+    {
+     "w": "Out",
+     "t": 483.002
+    },
+    {
+     "w": "in",
+     "t": 483.262
+    },
+    {
+     "w": "the",
+     "t": 483.469
+    },
+    {
+     "w": "field,",
+     "t": 483.728
+    },
+    {
+     "w": "Aries",
+     "t": 484.246
+    },
+    {
+     "w": "has",
+     "t": 484.609
+    },
+    {
+     "w": "stopped",
+     "t": 484.868
+    },
+    {
+     "w": "running.",
+     "t": 485.334
+    }
+   ]
+  },
+  {
+   "id": "a13",
+   "pre": 0.2,
+   "text": "There's a small light ahead. It's a house with no roof yet. And for the first time tonight, Aries sits down. On the front step. Of something unfinished.",
+   "chapter": "Stop three: Aries",
+   "start": 486.456,
+   "end": 498.858,
+   "words": [
+    {
+     "w": "There's",
+     "t": 486.456
+    },
+    {
+     "w": "a",
+     "t": 487.034
+    },
+    {
+     "w": "small",
+     "t": 487.227
+    },
+    {
+     "w": "light",
+     "t": 487.677
+    },
+    {
+     "w": "ahead.",
+     "t": 488.127
+    },
+    {
+     "w": "It's",
+     "t": 488.769
+    },
+    {
+     "w": "a",
+     "t": 489.155
+    },
+    {
+     "w": "house",
+     "t": 489.348
+    },
+    {
+     "w": "with",
+     "t": 489.798
+    },
+    {
+     "w": "no",
+     "t": 490.183
+    },
+    {
+     "w": "roof",
+     "t": 490.44
+    },
+    {
+     "w": "yet.",
+     "t": 490.826
+    },
+    {
+     "w": "And",
+     "t": 491.34
+    },
+    {
+     "w": "for",
+     "t": 491.661
+    },
+    {
+     "w": "the",
+     "t": 491.982
+    },
+    {
+     "w": "first",
+     "t": 492.304
+    },
+    {
+     "w": "time",
+     "t": 492.754
+    },
+    {
+     "w": "tonight,",
+     "t": 493.139
+    },
+    {
+     "w": "Aries",
+     "t": 493.91
+    },
+    {
+     "w": "sits",
+     "t": 494.36
+    },
+    {
+     "w": "down.",
+     "t": 494.746
+    },
+    {
+     "w": "On",
+     "t": 495.324
+    },
+    {
+     "w": "the",
+     "t": 495.581
+    },
+    {
+     "w": "front",
+     "t": 495.902
+    },
+    {
+     "w": "step.",
+     "t": 496.352
+    },
+    {
+     "w": "Of",
+     "t": 496.93
+    },
+    {
+     "w": "something",
+     "t": 497.187
+    },
+    {
+     "w": "unfinished.",
+     "t": 497.894
+    }
+   ]
+  },
+  {
+   "id": "a14",
+   "pre": 0.5,
+   "text": "And doesn't leave.",
+   "chapter": "Stop three: Aries",
+   "start": 499.658,
+   "end": 500.761,
+   "words": [
+    {
+     "w": "And",
+     "t": 499.658
+    },
+    {
+     "w": "doesn't",
+     "t": 499.888
+    },
+    {
+     "w": "leave.",
+     "t": 500.302
+    }
+   ]
+  },
+  {
+   "id": "l1",
+   "pre": 1.3,
+   "text": "What does the Sun do on its day off?",
+   "chapter": "Stop two: Leo",
+   "start": 502.361,
+   "end": 504.601,
+   "words": [
+    {
+     "w": "What",
+     "t": 502.361
+    },
+    {
+     "w": "does",
+     "t": 502.641
+    },
+    {
+     "w": "the",
+     "t": 502.921
+    },
+    {
+     "w": "Sun",
+     "t": 503.155
+    },
+    {
+     "w": "do",
+     "t": 503.388
+    },
+    {
+     "w": "on",
+     "t": 503.575
+    },
+    {
+     "w": "its",
+     "t": 503.761
+    },
+    {
+     "w": "day",
+     "t": 503.995
+    },
+    {
+     "w": "off?",
+     "t": 504.228
+    }
+   ]
+  },
+  {
+   "id": "l2",
+   "pre": 0.6,
+   "text": "I ask, because on the second of August it will happen. The Moon will cover the Sun completely, and over Luxor, in Egypt, the middle of the day will go dark for more than six minutes.",
+   "chapter": "Stop two: Leo",
+   "start": 505.501,
+   "end": 520.004,
+   "words": [
+    {
+     "w": "I",
+     "t": 505.501
+    },
+    {
+     "w": "ask,",
+     "t": 505.69
+    },
+    {
+     "w": "because",
+     "t": 506.192
+    },
+    {
+     "w": "on",
+     "t": 506.757
+    },
+    {
+     "w": "the",
+     "t": 507.008
+    },
+    {
+     "w": "second",
+     "t": 507.322
+    },
+    {
+     "w": "of",
+     "t": 507.824
+    },
+    {
+     "w": "August",
+     "t": 508.075
+    },
+    {
+     "w": "it",
+     "t": 508.578
+    },
+    {
+     "w": "will",
+     "t": 508.829
+    },
+    {
+     "w": "happen.",
+     "t": 509.206
+    },
+    {
+     "w": "The",
+     "t": 509.896
+    },
+    {
+     "w": "Moon",
+     "t": 510.21
+    },
+    {
+     "w": "will",
+     "t": 510.587
+    },
+    {
+     "w": "cover",
+     "t": 510.963
+    },
+    {
+     "w": "the",
+     "t": 511.403
+    },
+    {
+     "w": "Sun",
+     "t": 511.717
+    },
+    {
+     "w": "completely,",
+     "t": 512.031
+    },
+    {
+     "w": "and",
+     "t": 512.973
+    },
+    {
+     "w": "over",
+     "t": 513.287
+    },
+    {
+     "w": "Luxor,",
+     "t": 513.663
+    },
+    {
+     "w": "in",
+     "t": 514.291
+    },
+    {
+     "w": "Egypt,",
+     "t": 514.542
+    },
+    {
+     "w": "the",
+     "t": 515.17
+    },
+    {
+     "w": "middle",
+     "t": 515.484
+    },
+    {
+     "w": "of",
+     "t": 515.986
+    },
+    {
+     "w": "the",
+     "t": 516.237
+    },
+    {
+     "w": "day",
+     "t": 516.551
+    },
+    {
+     "w": "will",
+     "t": 516.865
+    },
+    {
+     "w": "go",
+     "t": 517.242
+    },
+    {
+     "w": "dark",
+     "t": 517.493
+    },
+    {
+     "w": "for",
+     "t": 517.87
+    },
+    {
+     "w": "more",
+     "t": 518.184
+    },
+    {
+     "w": "than",
+     "t": 518.56
+    },
+    {
+     "w": "six",
+     "t": 518.937
+    },
+    {
+     "w": "minutes.",
+     "t": 519.251
+    }
+   ]
+  },
+  {
+   "id": "l3",
+   "pre": 0.3,
+   "text": "That eclipse is in Leo. In your sign. Even the Sun gets to close its eyes for a moment. And when the light comes back, everybody cheers.",
+   "chapter": "Stop two: Leo",
+   "start": 520.604,
+   "end": 531.742,
+   "words": [
+    {
+     "w": "That",
+     "t": 520.604
+    },
+    {
+     "w": "eclipse",
+     "t": 520.989
+    },
+    {
+     "w": "is",
+     "t": 521.565
+    },
+    {
+     "w": "in",
+     "t": 521.821
+    },
+    {
+     "w": "Leo.",
+     "t": 522.077
+    },
+    {
+     "w": "In",
+     "t": 522.589
+    },
+    {
+     "w": "your",
+     "t": 522.845
+    },
+    {
+     "w": "sign.",
+     "t": 523.229
+    },
+    {
+     "w": "Even",
+     "t": 523.805
+    },
+    {
+     "w": "the",
+     "t": 524.189
+    },
+    {
+     "w": "Sun",
+     "t": 524.509
+    },
+    {
+     "w": "gets",
+     "t": 524.829
+    },
+    {
+     "w": "to",
+     "t": 525.213
+    },
+    {
+     "w": "close",
+     "t": 525.469
+    },
+    {
+     "w": "its",
+     "t": 525.917
+    },
+    {
+     "w": "eyes",
+     "t": 526.237
+    },
+    {
+     "w": "for",
+     "t": 526.622
+    },
+    {
+     "w": "a",
+     "t": 526.942
+    },
+    {
+     "w": "moment.",
+     "t": 527.134
+    },
+    {
+     "w": "And",
+     "t": 527.838
+    },
+    {
+     "w": "when",
+     "t": 528.158
+    },
+    {
+     "w": "the",
+     "t": 528.542
+    },
+    {
+     "w": "light",
+     "t": 528.862
+    },
+    {
+     "w": "comes",
+     "t": 529.31
+    },
+    {
+     "w": "back,",
+     "t": 529.758
+    },
+    {
+     "w": "everybody",
+     "t": 530.334
+    },
+    {
+     "w": "cheers.",
+     "t": 531.038
+    }
+   ]
+  },
+  {
+   "id": "l4",
+   "pre": 0.6,
+   "text": "You were sure Leo was number one, weren't you? So was Leo. There was a small speech ready.",
+   "chapter": "Stop two: Leo",
+   "start": 532.642,
+   "end": 538.691,
+   "words": [
+    {
+     "w": "You",
+     "t": 532.642
+    },
+    {
+     "w": "were",
+     "t": 532.901
+    },
+    {
+     "w": "sure",
+     "t": 533.211
+    },
+    {
+     "w": "Leo",
+     "t": 533.521
+    },
+    {
+     "w": "was",
+     "t": 533.78
+    },
+    {
+     "w": "number",
+     "t": 534.038
+    },
+    {
+     "w": "one,",
+     "t": 534.452
+    },
+    {
+     "w": "weren't",
+     "t": 534.865
+    },
+    {
+     "w": "you?",
+     "t": 535.331
+    },
+    {
+     "w": "So",
+     "t": 535.744
+    },
+    {
+     "w": "was",
+     "t": 535.951
+    },
+    {
+     "w": "Leo.",
+     "t": 536.21
+    },
+    {
+     "w": "There",
+     "t": 536.623
+    },
+    {
+     "w": "was",
+     "t": 536.985
+    },
+    {
+     "w": "a",
+     "t": 537.244
+    },
+    {
+     "w": "small",
+     "t": 537.399
+    },
+    {
+     "w": "speech",
+     "t": 537.761
+    },
+    {
+     "w": "ready.",
+     "t": 538.174
+    }
+   ]
+  },
+  {
+   "id": "l5",
+   "pre": 0.5,
+   "text": "Second. And watch what Leo does with it, because that's the change.",
+   "chapter": "Stop two: Leo",
+   "start": 539.491,
+   "end": 544.036,
+   "words": [
+    {
+     "w": "Second.",
+     "t": 539.491
+    },
+    {
+     "w": "And",
+     "t": 540.072
+    },
+    {
+     "w": "watch",
+     "t": 540.337
+    },
+    {
+     "w": "what",
+     "t": 540.707
+    },
+    {
+     "w": "Leo",
+     "t": 541.024
+    },
+    {
+     "w": "does",
+     "t": 541.288
+    },
+    {
+     "w": "with",
+     "t": 541.605
+    },
+    {
+     "w": "it,",
+     "t": 541.922
+    },
+    {
+     "w": "because",
+     "t": 542.292
+    },
+    {
+     "w": "that's",
+     "t": 542.767
+    },
+    {
+     "w": "the",
+     "t": 543.19
+    },
+    {
+     "w": "change.",
+     "t": 543.454
+    }
+   ]
+  },
+  {
+   "id": "l6",
+   "pre": 0.4,
+   "text": "The start of the year is generous to you. Jupiter is in Leo until late July. Invitations. Compliments. People who remember your name.",
+   "chapter": "Stop two: Leo",
+   "start": 544.736,
+   "end": 556.418,
+   "words": [
+    {
+     "w": "The",
+     "t": 544.736
+    },
+    {
+     "w": "start",
+     "t": 545.085
+    },
+    {
+     "w": "of",
+     "t": 545.575
+    },
+    {
+     "w": "the",
+     "t": 545.855
+    },
+    {
+     "w": "year",
+     "t": 546.205
+    },
+    {
+     "w": "is",
+     "t": 546.624
+    },
+    {
+     "w": "generous",
+     "t": 546.904
+    },
+    {
+     "w": "to",
+     "t": 547.604
+    },
+    {
+     "w": "you.",
+     "t": 547.884
+    },
+    {
+     "w": "Jupiter",
+     "t": 548.443
+    },
+    {
+     "w": "is",
+     "t": 549.073
+    },
+    {
+     "w": "in",
+     "t": 549.353
+    },
+    {
+     "w": "Leo",
+     "t": 549.632
+    },
+    {
+     "w": "until",
+     "t": 549.982
+    },
+    {
+     "w": "late",
+     "t": 550.472
+    },
+    {
+     "w": "July.",
+     "t": 550.892
+    },
+    {
+     "w": "Invitations.",
+     "t": 551.521
+    },
+    {
+     "w": "Compliments.",
+     "t": 552.64
+    },
+    {
+     "w": "People",
+     "t": 553.76
+    },
+    {
+     "w": "who",
+     "t": 554.319
+    },
+    {
+     "w": "remember",
+     "t": 554.669
+    },
+    {
+     "w": "your",
+     "t": 555.369
+    },
+    {
+     "w": "name.",
+     "t": 555.788
+    }
+   ]
+  },
+  {
+   "id": "l7",
+   "pre": 0.2,
+   "text": "And somewhere in all that warmth, a small, honest question. Who sees me when I'm not shining?",
+   "chapter": "Stop two: Leo",
+   "start": 556.918,
+   "end": 564.294,
+   "words": [
+    {
+     "w": "And",
+     "t": 556.918
+    },
+    {
+     "w": "somewhere",
+     "t": 557.228
+    },
+    {
+     "w": "in",
+     "t": 557.91
+    },
+    {
+     "w": "all",
+     "t": 558.158
+    },
+    {
+     "w": "that",
+     "t": 558.468
+    },
+    {
+     "w": "warmth,",
+     "t": 558.839
+    },
+    {
+     "w": "a",
+     "t": 559.521
+    },
+    {
+     "w": "small,",
+     "t": 559.707
+    },
+    {
+     "w": "honest",
+     "t": 560.327
+    },
+    {
+     "w": "question.",
+     "t": 560.823
+    },
+    {
+     "w": "Who",
+     "t": 561.629
+    },
+    {
+     "w": "sees",
+     "t": 561.939
+    },
+    {
+     "w": "me",
+     "t": 562.311
+    },
+    {
+     "w": "when",
+     "t": 562.558
+    },
+    {
+     "w": "I'm",
+     "t": 562.93
+    },
+    {
+     "w": "not",
+     "t": 563.24
+    },
+    {
+     "w": "shining?",
+     "t": 563.55
+    }
+   ]
+  },
+  {
+   "id": "l8",
+   "pre": 0.5,
+   "text": "It's a beautiful question. And this is the year it gets an answer.",
+   "chapter": "Stop two: Leo",
+   "start": 565.094,
+   "end": 569.68,
+   "words": [
+    {
+     "w": "It's",
+     "t": 565.094
+    },
+    {
+     "w": "a",
+     "t": 565.422
+    },
+    {
+     "w": "beautiful",
+     "t": 565.585
+    },
+    {
+     "w": "question.",
+     "t": 566.186
+    },
+    {
+     "w": "And",
+     "t": 566.896
+    },
+    {
+     "w": "this",
+     "t": 567.169
+    },
+    {
+     "w": "is",
+     "t": 567.496
+    },
+    {
+     "w": "the",
+     "t": 567.714
+    },
+    {
+     "w": "year",
+     "t": 567.987
+    },
+    {
+     "w": "it",
+     "t": 568.315
+    },
+    {
+     "w": "gets",
+     "t": 568.533
+    },
+    {
+     "w": "an",
+     "t": 568.861
+    },
+    {
+     "w": "answer.",
+     "t": 569.079
+    }
+   ]
+  },
+  {
+   "id": "l9",
+   "pre": 0.4,
+   "text": "Think of the last party you gave. You filled every glass. You saved every silence. And then you stood in the kitchen for a minute, just you, and the sound of the water.",
+   "chapter": "Stop two: Leo",
+   "start": 570.38,
+   "end": 583.838,
+   "words": [
+    {
+     "w": "Think",
+     "t": 570.38
+    },
+    {
+     "w": "of",
+     "t": 570.82
+    },
+    {
+     "w": "the",
+     "t": 571.072
+    },
+    {
+     "w": "last",
+     "t": 571.386
+    },
+    {
+     "w": "party",
+     "t": 571.763
+    },
+    {
+     "w": "you",
+     "t": 572.203
+    },
+    {
+     "w": "gave.",
+     "t": 572.518
+    },
+    {
+     "w": "You",
+     "t": 573.084
+    },
+    {
+     "w": "filled",
+     "t": 573.398
+    },
+    {
+     "w": "every",
+     "t": 573.901
+    },
+    {
+     "w": "glass.",
+     "t": 574.342
+    },
+    {
+     "w": "You",
+     "t": 574.971
+    },
+    {
+     "w": "saved",
+     "t": 575.285
+    },
+    {
+     "w": "every",
+     "t": 575.725
+    },
+    {
+     "w": "silence.",
+     "t": 576.165
+    },
+    {
+     "w": "And",
+     "t": 576.92
+    },
+    {
+     "w": "then",
+     "t": 577.234
+    },
+    {
+     "w": "you",
+     "t": 577.612
+    },
+    {
+     "w": "stood",
+     "t": 577.926
+    },
+    {
+     "w": "in",
+     "t": 578.366
+    },
+    {
+     "w": "the",
+     "t": 578.618
+    },
+    {
+     "w": "kitchen",
+     "t": 578.932
+    },
+    {
+     "w": "for",
+     "t": 579.498
+    },
+    {
+     "w": "a",
+     "t": 579.813
+    },
+    {
+     "w": "minute,",
+     "t": 580.001
+    },
+    {
+     "w": "just",
+     "t": 580.693
+    },
+    {
+     "w": "you,",
+     "t": 581.071
+    },
+    {
+     "w": "and",
+     "t": 581.574
+    },
+    {
+     "w": "the",
+     "t": 581.888
+    },
+    {
+     "w": "sound",
+     "t": 582.203
+    },
+    {
+     "w": "of",
+     "t": 582.643
+    },
+    {
+     "w": "the",
+     "t": 582.894
+    },
+    {
+     "w": "water.",
+     "t": 583.209
+    }
+   ]
+  },
+  {
+   "id": "l10",
+   "pre": 0.6,
+   "text": "2027 walks into that kitchen, and says, sit down. It's your turn.",
+   "chapter": "Stop two: Leo",
+   "start": 584.738,
+   "end": 591.566,
+   "words": [
+    {
+     "w": "2027",
+     "t": 584.738
+    },
+    {
+     "w": "walks",
+     "t": 585.214
+    },
+    {
+     "w": "into",
+     "t": 585.77
+    },
+    {
+     "w": "that",
+     "t": 586.246
+    },
+    {
+     "w": "kitchen,",
+     "t": 586.723
+    },
+    {
+     "w": "and",
+     "t": 587.675
+    },
+    {
+     "w": "says,",
+     "t": 588.072
+    },
+    {
+     "w": "sit",
+     "t": 588.787
+    },
+    {
+     "w": "down.",
+     "t": 589.184
+    },
+    {
+     "w": "It's",
+     "t": 589.899
+    },
+    {
+     "w": "your",
+     "t": 590.375
+    },
+    {
+     "w": "turn.",
+     "t": 590.851
+    }
+   ]
+  },
+  {
+   "id": "l11",
+   "pre": 0.4,
+   "text": "Around that eclipse, you may put down a role you've played for years. The strong one. The fun one. The one who's always fine. And underneath it, there's you. Softer, and even brighter.",
+   "chapter": "Stop two: Leo",
+   "start": 592.266,
+   "end": 607.181,
+   "words": [
+    {
+     "w": "Around",
+     "t": 592.266
+    },
+    {
+     "w": "that",
+     "t": 592.772
+    },
+    {
+     "w": "eclipse,",
+     "t": 593.151
+    },
+    {
+     "w": "you",
+     "t": 593.909
+    },
+    {
+     "w": "may",
+     "t": 594.225
+    },
+    {
+     "w": "put",
+     "t": 594.541
+    },
+    {
+     "w": "down",
+     "t": 594.857
+    },
+    {
+     "w": "a",
+     "t": 595.236
+    },
+    {
+     "w": "role",
+     "t": 595.426
+    },
+    {
+     "w": "you've",
+     "t": 595.805
+    },
+    {
+     "w": "played",
+     "t": 596.311
+    },
+    {
+     "w": "for",
+     "t": 596.816
+    },
+    {
+     "w": "years.",
+     "t": 597.132
+    },
+    {
+     "w": "The",
+     "t": 597.764
+    },
+    {
+     "w": "strong",
+     "t": 598.08
+    },
+    {
+     "w": "one.",
+     "t": 598.586
+    },
+    {
+     "w": "The",
+     "t": 599.092
+    },
+    {
+     "w": "fun",
+     "t": 599.408
+    },
+    {
+     "w": "one.",
+     "t": 599.724
+    },
+    {
+     "w": "The",
+     "t": 600.229
+    },
+    {
+     "w": "one",
+     "t": 600.545
+    },
+    {
+     "w": "who's",
+     "t": 600.861
+    },
+    {
+     "w": "always",
+     "t": 601.304
+    },
+    {
+     "w": "fine.",
+     "t": 601.809
+    },
+    {
+     "w": "And",
+     "t": 602.378
+    },
+    {
+     "w": "underneath",
+     "t": 602.694
+    },
+    {
+     "w": "it,",
+     "t": 603.452
+    },
+    {
+     "w": "there's",
+     "t": 603.895
+    },
+    {
+     "w": "you.",
+     "t": 604.464
+    },
+    {
+     "w": "Softer,",
+     "t": 604.969
+    },
+    {
+     "w": "and",
+     "t": 605.664
+    },
+    {
+     "w": "even",
+     "t": 605.98
+    },
+    {
+     "w": "brighter.",
+     "t": 606.36
+    }
+   ]
+  },
+  {
+   "id": "l12",
+   "pre": 0.3,
+   "text": "And the people around you change too. It gets quieter, and much warmer.",
+   "chapter": "Stop two: Leo",
+   "start": 607.781,
+   "end": 613.05,
+   "words": [
+    {
+     "w": "And",
+     "t": 607.781
+    },
+    {
+     "w": "the",
+     "t": 608.071
+    },
+    {
+     "w": "people",
+     "t": 608.36
+    },
+    {
+     "w": "around",
+     "t": 608.823
+    },
+    {
+     "w": "you",
+     "t": 609.286
+    },
+    {
+     "w": "change",
+     "t": 609.576
+    },
+    {
+     "w": "too.",
+     "t": 610.039
+    },
+    {
+     "w": "It",
+     "t": 610.502
+    },
+    {
+     "w": "gets",
+     "t": 610.734
+    },
+    {
+     "w": "quieter,",
+     "t": 611.081
+    },
+    {
+     "w": "and",
+     "t": 611.776
+    },
+    {
+     "w": "much",
+     "t": 612.065
+    },
+    {
+     "w": "warmer.",
+     "t": 612.413
+    }
+   ]
+  },
+  {
+   "id": "l13",
+   "pre": 0.5,
+   "text": "Because somebody walks into that kitchen. Doesn't need a show. Just picks up a towel, and starts drying the plates.",
+   "chapter": "Stop two: Leo",
+   "start": 613.85,
+   "end": 622.461,
+   "words": [
+    {
+     "w": "Because",
+     "t": 613.85
+    },
+    {
+     "w": "somebody",
+     "t": 614.388
+    },
+    {
+     "w": "walks",
+     "t": 614.986
+    },
+    {
+     "w": "into",
+     "t": 615.404
+    },
+    {
+     "w": "that",
+     "t": 615.763
+    },
+    {
+     "w": "kitchen.",
+     "t": 616.122
+    },
+    {
+     "w": "Doesn't",
+     "t": 616.84
+    },
+    {
+     "w": "need",
+     "t": 617.378
+    },
+    {
+     "w": "a",
+     "t": 617.737
+    },
+    {
+     "w": "show.",
+     "t": 617.916
+    },
+    {
+     "w": "Just",
+     "t": 618.454
+    },
+    {
+     "w": "picks",
+     "t": 618.813
+    },
+    {
+     "w": "up",
+     "t": 619.232
+    },
+    {
+     "w": "a",
+     "t": 619.471
+    },
+    {
+     "w": "towel,",
+     "t": 619.65
+    },
+    {
+     "w": "and",
+     "t": 620.248
+    },
+    {
+     "w": "starts",
+     "t": 620.547
+    },
+    {
+     "w": "drying",
+     "t": 621.026
+    },
+    {
+     "w": "the",
+     "t": 621.504
+    },
+    {
+     "w": "plates.",
+     "t": 621.803
+    }
+   ]
+  },
+  {
+   "id": "l14",
+   "pre": 0.7,
+   "text": "That's your person. Maybe a partner, maybe a friend. And you'll be amazed how much love fits in one small kitchen.",
+   "chapter": "Stop two: Leo",
+   "start": 623.461,
+   "end": 632.076,
+   "words": [
+    {
+     "w": "That's",
+     "t": 623.461
+    },
+    {
+     "w": "your",
+     "t": 623.939
+    },
+    {
+     "w": "person.",
+     "t": 624.298
+    },
+    {
+     "w": "Maybe",
+     "t": 624.956
+    },
+    {
+     "w": "a",
+     "t": 625.375
+    },
+    {
+     "w": "partner,",
+     "t": 625.555
+    },
+    {
+     "w": "maybe",
+     "t": 626.273
+    },
+    {
+     "w": "a",
+     "t": 626.691
+    },
+    {
+     "w": "friend.",
+     "t": 626.871
+    },
+    {
+     "w": "And",
+     "t": 627.529
+    },
+    {
+     "w": "you'll",
+     "t": 627.828
+    },
+    {
+     "w": "be",
+     "t": 628.307
+    },
+    {
+     "w": "amazed",
+     "t": 628.546
+    },
+    {
+     "w": "how",
+     "t": 629.025
+    },
+    {
+     "w": "much",
+     "t": 629.324
+    },
+    {
+     "w": "love",
+     "t": 629.683
+    },
+    {
+     "w": "fits",
+     "t": 630.042
+    },
+    {
+     "w": "in",
+     "t": 630.401
+    },
+    {
+     "w": "one",
+     "t": 630.64
+    },
+    {
+     "w": "small",
+     "t": 630.939
+    },
+    {
+     "w": "kitchen.",
+     "t": 631.358
+    }
+   ]
+  },
+  {
+   "id": "l15",
+   "pre": 0.6,
+   "text": "At the second to last station, the platform is lit by a single lantern. Leo steps down without a speech. Just a smile.",
+   "chapter": "Stop two: Leo",
+   "start": 632.976,
+   "end": 643.422,
+   "words": [
+    {
+     "w": "At",
+     "t": 632.976
+    },
+    {
+     "w": "the",
+     "t": 633.255
+    },
+    {
+     "w": "second",
+     "t": 633.603
+    },
+    {
+     "w": "to",
+     "t": 634.16
+    },
+    {
+     "w": "last",
+     "t": 634.438
+    },
+    {
+     "w": "station,",
+     "t": 634.856
+    },
+    {
+     "w": "the",
+     "t": 635.692
+    },
+    {
+     "w": "platform",
+     "t": 636.04
+    },
+    {
+     "w": "is",
+     "t": 636.736
+    },
+    {
+     "w": "lit",
+     "t": 637.015
+    },
+    {
+     "w": "by",
+     "t": 637.363
+    },
+    {
+     "w": "a",
+     "t": 637.642
+    },
+    {
+     "w": "single",
+     "t": 637.851
+    },
+    {
+     "w": "lantern.",
+     "t": 638.408
+    },
+    {
+     "w": "Leo",
+     "t": 639.243
+    },
+    {
+     "w": "steps",
+     "t": 639.592
+    },
+    {
+     "w": "down",
+     "t": 640.079
+    },
+    {
+     "w": "without",
+     "t": 640.497
+    },
+    {
+     "w": "a",
+     "t": 641.124
+    },
+    {
+     "w": "speech.",
+     "t": 641.332
+    },
+    {
+     "w": "Just",
+     "t": 642.098
+    },
+    {
+     "w": "a",
+     "t": 642.516
+    },
+    {
+     "w": "smile.",
+     "t": 642.725
+    }
+   ]
+  },
+  {
+   "id": "l16",
+   "pre": 0.3,
+   "text": "And from the platform, somebody says, there you are.",
+   "chapter": "Stop two: Leo",
+   "start": 644.022,
+   "end": 647.273,
+   "words": [
+    {
+     "w": "And",
+     "t": 644.022
+    },
+    {
+     "w": "from",
+     "t": 644.261
+    },
+    {
+     "w": "the",
+     "t": 644.548
+    },
+    {
+     "w": "platform,",
+     "t": 644.787
+    },
+    {
+     "w": "somebody",
+     "t": 645.408
+    },
+    {
+     "w": "says,",
+     "t": 645.886
+    },
+    {
+     "w": "there",
+     "t": 646.317
+    },
+    {
+     "w": "you",
+     "t": 646.651
+    },
+    {
+     "w": "are.",
+     "t": 646.89
+    }
+   ]
+  },
+  {
+   "id": "u2",
+   "pre": 0.6,
+   "text": "You were so tired of looking strong. Be light now. Rest a little.",
+   "chapter": "Stop two: Leo",
+   "start": 648.173,
+   "end": 652.718,
+   "words": [
+    {
+     "w": "You",
+     "t": 648.173
+    },
+    {
+     "w": "were",
+     "t": 648.44
+    },
+    {
+     "w": "so",
+     "t": 648.761
+    },
+    {
+     "w": "tired",
+     "t": 648.975
+    },
+    {
+     "w": "of",
+     "t": 649.349
+    },
+    {
+     "w": "looking",
+     "t": 649.563
+    },
+    {
+     "w": "strong.",
+     "t": 650.044
+    },
+    {
+     "w": "Be",
+     "t": 650.633
+    },
+    {
+     "w": "light",
+     "t": 650.847
+    },
+    {
+     "w": "now.",
+     "t": 651.221
+    },
+    {
+     "w": "Rest",
+     "t": 651.649
+    },
+    {
+     "w": "a",
+     "t": 651.969
+    },
+    {
+     "w": "little.",
+     "t": 652.13
+    }
+   ]
+  },
+  {
+   "id": "q1",
+   "pre": 1.5,
+   "text": "Now it's quiet. Eight passengers. One stop.",
+   "chapter": "Last stop: Aquarius",
+   "start": 654.518,
+   "end": 658.011,
+   "words": [
+    {
+     "w": "Now",
+     "t": 654.518
+    },
+    {
+     "w": "it's",
+     "t": 654.824
+    },
+    {
+     "w": "quiet.",
+     "t": 655.192
+    },
+    {
+     "w": "Eight",
+     "t": 655.805
+    },
+    {
+     "w": "passengers.",
+     "t": 656.234
+    },
+    {
+     "w": "One",
+     "t": 657.153
+    },
+    {
+     "w": "stop.",
+     "t": 657.459
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "pre": 0.3,
+   "text": "The one you picked, is that seat still taken?",
+   "chapter": "Last stop: Aquarius",
+   "start": 658.611,
+   "end": 661.604,
+   "words": [
+    {
+     "w": "The",
+     "t": 658.611
+    },
+    {
+     "w": "one",
+     "t": 658.864
+    },
+    {
+     "w": "you",
+     "t": 659.118
+    },
+    {
+     "w": "picked,",
+     "t": 659.372
+    },
+    {
+     "w": "is",
+     "t": 659.93
+    },
+    {
+     "w": "that",
+     "t": 660.132
+    },
+    {
+     "w": "seat",
+     "t": 660.437
+    },
+    {
+     "w": "still",
+     "t": 660.741
+    },
+    {
+     "w": "taken?",
+     "t": 661.096
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "pre": 0.4,
+   "text": "Capricorn checks a watch. Scorpio looks at Pisces. Pisces looks at the window at the very back.",
+   "chapter": "Last stop: Aquarius",
+   "start": 662.303,
+   "end": 670.054,
+   "words": [
+    {
+     "w": "Capricorn",
+     "t": 662.303
+    },
+    {
+     "w": "checks",
+     "t": 663.02
+    },
+    {
+     "w": "a",
+     "t": 663.541
+    },
+    {
+     "w": "watch.",
+     "t": 663.736
+    },
+    {
+     "w": "Scorpio",
+     "t": 664.388
+    },
+    {
+     "w": "looks",
+     "t": 664.974
+    },
+    {
+     "w": "at",
+     "t": 665.43
+    },
+    {
+     "w": "Pisces.",
+     "t": 665.69
+    },
+    {
+     "w": "Pisces",
+     "t": 666.407
+    },
+    {
+     "w": "looks",
+     "t": 666.928
+    },
+    {
+     "w": "at",
+     "t": 667.384
+    },
+    {
+     "w": "the",
+     "t": 667.644
+    },
+    {
+     "w": "window",
+     "t": 667.97
+    },
+    {
+     "w": "at",
+     "t": 668.491
+    },
+    {
+     "w": "the",
+     "t": 668.752
+    },
+    {
+     "w": "very",
+     "t": 669.077
+    },
+    {
+     "w": "back.",
+     "t": 669.468
+    }
+   ]
+  },
+  {
+   "id": "q4",
+   "pre": 0.5,
+   "text": "Where Aquarius is explaining to nobody that change is a fascinating thing to observe.",
+   "chapter": "Last stop: Aquarius",
+   "start": 670.854,
+   "end": 677.433,
+   "words": [
+    {
+     "w": "Where",
+     "t": 670.854
+    },
+    {
+     "w": "Aquarius",
+     "t": 671.306
+    },
+    {
+     "w": "is",
+     "t": 671.951
+    },
+    {
+     "w": "explaining",
+     "t": 672.209
+    },
+    {
+     "w": "to",
+     "t": 672.983
+    },
+    {
+     "w": "nobody",
+     "t": 673.241
+    },
+    {
+     "w": "that",
+     "t": 673.757
+    },
+    {
+     "w": "change",
+     "t": 674.144
+    },
+    {
+     "w": "is",
+     "t": 674.66
+    },
+    {
+     "w": "a",
+     "t": 674.918
+    },
+    {
+     "w": "fascinating",
+     "t": 675.111
+    },
+    {
+     "w": "thing",
+     "t": 675.95
+    },
+    {
+     "w": "to",
+     "t": 676.401
+    },
+    {
+     "w": "observe.",
+     "t": 676.659
+    }
+   ]
+  },
+  {
+   "id": "q5",
+   "pre": 0.6,
+   "text": "Then the train slows down. And the ticket in Aquarius's pocket, the return ticket, is blank on one side.",
+   "chapter": "Last stop: Aquarius",
+   "start": 678.333,
+   "end": 686.812,
+   "words": [
+    {
+     "w": "Then",
+     "t": 678.333
+    },
+    {
+     "w": "the",
+     "t": 678.719
+    },
+    {
+     "w": "train",
+     "t": 679.04
+    },
+    {
+     "w": "slows",
+     "t": 679.489
+    },
+    {
+     "w": "down.",
+     "t": 679.939
+    },
+    {
+     "w": "And",
+     "t": 680.517
+    },
+    {
+     "w": "the",
+     "t": 680.838
+    },
+    {
+     "w": "ticket",
+     "t": 681.159
+    },
+    {
+     "w": "in",
+     "t": 681.673
+    },
+    {
+     "w": "Aquarius's",
+     "t": 681.93
+    },
+    {
+     "w": "pocket,",
+     "t": 682.701
+    },
+    {
+     "w": "the",
+     "t": 683.407
+    },
+    {
+     "w": "return",
+     "t": 683.729
+    },
+    {
+     "w": "ticket,",
+     "t": 684.242
+    },
+    {
+     "w": "is",
+     "t": 684.949
+    },
+    {
+     "w": "blank",
+     "t": 685.206
+    },
+    {
+     "w": "on",
+     "t": 685.655
+    },
+    {
+     "w": "one",
+     "t": 685.912
+    },
+    {
+     "w": "side.",
+     "t": 686.234
+    }
+   ]
+  },
+  {
+   "id": "q6",
+   "pre": 0.7,
+   "text": "It's you.",
+   "chapter": "Last stop: Aquarius",
+   "start": 687.812,
+   "end": 688.55,
+   "words": [
+    {
+     "w": "It's",
+     "t": 687.812
+    },
+    {
+     "w": "you.",
+     "t": 688.128
+    }
+   ]
+  },
+  {
+   "id": "q7",
+   "pre": 0.5,
+   "text": "You, who saw everyone else's life coming from three stations away. You told your friend about that relationship a year early. You told your boss. And you were right. You usually are.",
+   "chapter": "Last stop: Aquarius",
+   "start": 689.35,
+   "end": 703.504,
+   "words": [
+    {
+     "w": "You,",
+     "t": 689.35
+    },
+    {
+     "w": "who",
+     "t": 689.849
+    },
+    {
+     "w": "saw",
+     "t": 690.16
+    },
+    {
+     "w": "everyone",
+     "t": 690.472
+    },
+    {
+     "w": "else's",
+     "t": 691.096
+    },
+    {
+     "w": "life",
+     "t": 691.595
+    },
+    {
+     "w": "coming",
+     "t": 691.969
+    },
+    {
+     "w": "from",
+     "t": 692.468
+    },
+    {
+     "w": "three",
+     "t": 692.842
+    },
+    {
+     "w": "stations",
+     "t": 693.278
+    },
+    {
+     "w": "away.",
+     "t": 693.902
+    },
+    {
+     "w": "You",
+     "t": 694.463
+    },
+    {
+     "w": "told",
+     "t": 694.775
+    },
+    {
+     "w": "your",
+     "t": 695.149
+    },
+    {
+     "w": "friend",
+     "t": 695.523
+    },
+    {
+     "w": "about",
+     "t": 696.022
+    },
+    {
+     "w": "that",
+     "t": 696.458
+    },
+    {
+     "w": "relationship",
+     "t": 696.832
+    },
+    {
+     "w": "a",
+     "t": 697.705
+    },
+    {
+     "w": "year",
+     "t": 697.892
+    },
+    {
+     "w": "early.",
+     "t": 698.267
+    },
+    {
+     "w": "You",
+     "t": 698.89
+    },
+    {
+     "w": "told",
+     "t": 699.202
+    },
+    {
+     "w": "your",
+     "t": 699.576
+    },
+    {
+     "w": "boss.",
+     "t": 699.95
+    },
+    {
+     "w": "And",
+     "t": 700.511
+    },
+    {
+     "w": "you",
+     "t": 700.823
+    },
+    {
+     "w": "were",
+     "t": 701.135
+    },
+    {
+     "w": "right.",
+     "t": 701.509
+    },
+    {
+     "w": "You",
+     "t": 702.133
+    },
+    {
+     "w": "usually",
+     "t": 702.444
+    },
+    {
+     "w": "are.",
+     "t": 703.006
+    }
+   ]
+  },
+  {
+   "id": "q8",
+   "pre": 0.3,
+   "text": "And whenever somebody asked, and how are you, you smiled, and gave them an interesting article.",
+   "chapter": "Last stop: Aquarius",
+   "start": 704.104,
+   "end": 711.138,
+   "words": [
+    {
+     "w": "And",
+     "t": 704.104
+    },
+    {
+     "w": "whenever",
+     "t": 704.397
+    },
+    {
+     "w": "somebody",
+     "t": 704.984
+    },
+    {
+     "w": "asked,",
+     "t": 705.57
+    },
+    {
+     "w": "and",
+     "t": 706.156
+    },
+    {
+     "w": "how",
+     "t": 706.449
+    },
+    {
+     "w": "are",
+     "t": 706.742
+    },
+    {
+     "w": "you,",
+     "t": 707.035
+    },
+    {
+     "w": "you",
+     "t": 707.504
+    },
+    {
+     "w": "smiled,",
+     "t": 707.797
+    },
+    {
+     "w": "and",
+     "t": 708.442
+    },
+    {
+     "w": "gave",
+     "t": 708.735
+    },
+    {
+     "w": "them",
+     "t": 709.086
+    },
+    {
+     "w": "an",
+     "t": 709.438
+    },
+    {
+     "w": "interesting",
+     "t": 709.672
+    },
+    {
+     "w": "article.",
+     "t": 710.434
+    }
+   ]
+  },
+  {
+   "id": "q9",
+   "pre": 0.5,
+   "text": "Now look at the year. On the sixth of February, an eclipse of the Sun, in Aquarius. A ring of golden fire. Something begins, and it's so new that you don't have a word for it yet. You'll love that part.",
+   "chapter": "Last stop: Aquarius",
+   "start": 711.938,
+   "end": 727.625,
+   "words": [
+    {
+     "w": "Now",
+     "t": 711.938
+    },
+    {
+     "w": "look",
+     "t": 712.239
+    },
+    {
+     "w": "at",
+     "t": 712.601
+    },
+    {
+     "w": "the",
+     "t": 712.843
+    },
+    {
+     "w": "year.",
+     "t": 713.144
+    },
+    {
+     "w": "On",
+     "t": 713.687
+    },
+    {
+     "w": "the",
+     "t": 713.929
+    },
+    {
+     "w": "sixth",
+     "t": 714.23
+    },
+    {
+     "w": "of",
+     "t": 714.653
+    },
+    {
+     "w": "February,",
+     "t": 714.894
+    },
+    {
+     "w": "an",
+     "t": 715.678
+    },
+    {
+     "w": "eclipse",
+     "t": 715.92
+    },
+    {
+     "w": "of",
+     "t": 716.463
+    },
+    {
+     "w": "the",
+     "t": 716.704
+    },
+    {
+     "w": "Sun,",
+     "t": 717.006
+    },
+    {
+     "w": "in",
+     "t": 717.488
+    },
+    {
+     "w": "Aquarius.",
+     "t": 717.73
+    },
+    {
+     "w": "A",
+     "t": 718.514
+    },
+    {
+     "w": "ring",
+     "t": 718.695
+    },
+    {
+     "w": "of",
+     "t": 719.057
+    },
+    {
+     "w": "golden",
+     "t": 719.299
+    },
+    {
+     "w": "fire.",
+     "t": 719.781
+    },
+    {
+     "w": "Something",
+     "t": 720.324
+    },
+    {
+     "w": "begins,",
+     "t": 720.988
+    },
+    {
+     "w": "and",
+     "t": 721.652
+    },
+    {
+     "w": "it's",
+     "t": 721.953
+    },
+    {
+     "w": "so",
+     "t": 722.315
+    },
+    {
+     "w": "new",
+     "t": 722.557
+    },
+    {
+     "w": "that",
+     "t": 722.858
+    },
+    {
+     "w": "you",
+     "t": 723.22
+    },
+    {
+     "w": "don't",
+     "t": 723.522
+    },
+    {
+     "w": "have",
+     "t": 723.944
+    },
+    {
+     "w": "a",
+     "t": 724.306
+    },
+    {
+     "w": "word",
+     "t": 724.487
+    },
+    {
+     "w": "for",
+     "t": 724.849
+    },
+    {
+     "w": "it",
+     "t": 725.151
+    },
+    {
+     "w": "yet.",
+     "t": 725.392
+    },
+    {
+     "w": "You'll",
+     "t": 725.875
+    },
+    {
+     "w": "love",
+     "t": 726.358
+    },
+    {
+     "w": "that",
+     "t": 726.72
+    },
+    {
+     "w": "part.",
+     "t": 727.082
+    }
+   ]
+  },
+  {
+   "id": "q10",
+   "pre": 0.3,
+   "text": "In August, another eclipse in your sign, this time of the Moon. What started in your head arrives in your chest.",
+   "chapter": "Last stop: Aquarius",
+   "start": 728.225,
+   "end": 737.045,
+   "words": [
+    {
+     "w": "In",
+     "t": 728.225
+    },
+    {
+     "w": "August,",
+     "t": 728.473
+    },
+    {
+     "w": "another",
+     "t": 729.157
+    },
+    {
+     "w": "eclipse",
+     "t": 729.716
+    },
+    {
+     "w": "in",
+     "t": 730.275
+    },
+    {
+     "w": "your",
+     "t": 730.523
+    },
+    {
+     "w": "sign,",
+     "t": 730.896
+    },
+    {
+     "w": "this",
+     "t": 731.455
+    },
+    {
+     "w": "time",
+     "t": 731.827
+    },
+    {
+     "w": "of",
+     "t": 732.2
+    },
+    {
+     "w": "the",
+     "t": 732.449
+    },
+    {
+     "w": "Moon.",
+     "t": 732.759
+    },
+    {
+     "w": "What",
+     "t": 733.318
+    },
+    {
+     "w": "started",
+     "t": 733.691
+    },
+    {
+     "w": "in",
+     "t": 734.25
+    },
+    {
+     "w": "your",
+     "t": 734.498
+    },
+    {
+     "w": "head",
+     "t": 734.871
+    },
+    {
+     "w": "arrives",
+     "t": 735.244
+    },
+    {
+     "w": "in",
+     "t": 735.803
+    },
+    {
+     "w": "your",
+     "t": 736.051
+    },
+    {
+     "w": "chest.",
+     "t": 736.424
+    }
+   ]
+  },
+  {
+   "id": "q11",
+   "pre": 0.3,
+   "text": "And underneath it all, Pluto, slow and patient, in Aquarius until the twenty forties. It gives you deep roots. The kind that let a tree grow as tall as it likes.",
+   "chapter": "Last stop: Aquarius",
+   "start": 737.645,
+   "end": 751.283,
+   "words": [
+    {
+     "w": "And",
+     "t": 737.645
+    },
+    {
+     "w": "underneath",
+     "t": 737.978
+    },
+    {
+     "w": "it",
+     "t": 738.776
+    },
+    {
+     "w": "all,",
+     "t": 739.042
+    },
+    {
+     "w": "Pluto,",
+     "t": 739.574
+    },
+    {
+     "w": "slow",
+     "t": 740.24
+    },
+    {
+     "w": "and",
+     "t": 740.639
+    },
+    {
+     "w": "patient,",
+     "t": 740.971
+    },
+    {
+     "w": "in",
+     "t": 741.77
+    },
+    {
+     "w": "Aquarius",
+     "t": 742.036
+    },
+    {
+     "w": "until",
+     "t": 742.701
+    },
+    {
+     "w": "the",
+     "t": 743.167
+    },
+    {
+     "w": "twenty",
+     "t": 743.499
+    },
+    {
+     "w": "forties.",
+     "t": 744.032
+    },
+    {
+     "w": "It",
+     "t": 744.83
+    },
+    {
+     "w": "gives",
+     "t": 745.096
+    },
+    {
+     "w": "you",
+     "t": 745.562
+    },
+    {
+     "w": "deep",
+     "t": 745.894
+    },
+    {
+     "w": "roots.",
+     "t": 746.293
+    },
+    {
+     "w": "The",
+     "t": 746.959
+    },
+    {
+     "w": "kind",
+     "t": 747.291
+    },
+    {
+     "w": "that",
+     "t": 747.69
+    },
+    {
+     "w": "let",
+     "t": 748.09
+    },
+    {
+     "w": "a",
+     "t": 748.422
+    },
+    {
+     "w": "tree",
+     "t": 748.622
+    },
+    {
+     "w": "grow",
+     "t": 749.021
+    },
+    {
+     "w": "as",
+     "t": 749.42
+    },
+    {
+     "w": "tall",
+     "t": 749.686
+    },
+    {
+     "w": "as",
+     "t": 750.085
+    },
+    {
+     "w": "it",
+     "t": 750.352
+    },
+    {
+     "w": "likes.",
+     "t": 750.618
+    }
+   ]
+  },
+  {
+   "id": "q12",
+   "pre": 0.5,
+   "text": "So what does it look like, in a real life? I think it begins with something tiny. Somebody asks how you are. And instead of, fine, busy, you tell them. The real answer.",
+   "chapter": "Last stop: Aquarius",
+   "start": 752.083,
+   "end": 765.689,
+   "words": [
+    {
+     "w": "So",
+     "t": 752.083
+    },
+    {
+     "w": "what",
+     "t": 752.33
+    },
+    {
+     "w": "does",
+     "t": 752.701
+    },
+    {
+     "w": "it",
+     "t": 753.072
+    },
+    {
+     "w": "look",
+     "t": 753.32
+    },
+    {
+     "w": "like,",
+     "t": 753.691
+    },
+    {
+     "w": "in",
+     "t": 754.248
+    },
+    {
+     "w": "a",
+     "t": 754.495
+    },
+    {
+     "w": "real",
+     "t": 754.68
+    },
+    {
+     "w": "life?",
+     "t": 755.052
+    },
+    {
+     "w": "I",
+     "t": 755.608
+    },
+    {
+     "w": "think",
+     "t": 755.794
+    },
+    {
+     "w": "it",
+     "t": 756.227
+    },
+    {
+     "w": "begins",
+     "t": 756.474
+    },
+    {
+     "w": "with",
+     "t": 756.969
+    },
+    {
+     "w": "something",
+     "t": 757.34
+    },
+    {
+     "w": "tiny.",
+     "t": 758.02
+    },
+    {
+     "w": "Somebody",
+     "t": 758.577
+    },
+    {
+     "w": "asks",
+     "t": 759.195
+    },
+    {
+     "w": "how",
+     "t": 759.566
+    },
+    {
+     "w": "you",
+     "t": 759.876
+    },
+    {
+     "w": "are.",
+     "t": 760.185
+    },
+    {
+     "w": "And",
+     "t": 760.68
+    },
+    {
+     "w": "instead",
+     "t": 760.989
+    },
+    {
+     "w": "of,",
+     "t": 761.545
+    },
+    {
+     "w": "fine,",
+     "t": 761.978
+    },
+    {
+     "w": "busy,",
+     "t": 762.535
+    },
+    {
+     "w": "you",
+     "t": 763.092
+    },
+    {
+     "w": "tell",
+     "t": 763.401
+    },
+    {
+     "w": "them.",
+     "t": 763.772
+    },
+    {
+     "w": "The",
+     "t": 764.329
+    },
+    {
+     "w": "real",
+     "t": 764.638
+    },
+    {
+     "w": "answer.",
+     "t": 765.009
+    }
+   ]
+  },
+  {
+   "id": "q13",
+   "pre": 0.8,
+   "text": "And they pull their chair closer.",
+   "chapter": "Last stop: Aquarius",
+   "start": 766.789,
+   "end": 768.446,
+   "words": [
+    {
+     "w": "And",
+     "t": 766.789
+    },
+    {
+     "w": "they",
+     "t": 766.986
+    },
+    {
+     "w": "pull",
+     "t": 767.223
+    },
+    {
+     "w": "their",
+     "t": 767.46
+    },
+    {
+     "w": "chair",
+     "t": 767.736
+    },
+    {
+     "w": "closer.",
+     "t": 768.012
+    }
+   ]
+  },
+  {
+   "id": "q14",
+   "pre": 0.4,
+   "text": "That's it. That's the whole miracle. A new city may come, or new work. But the big change is this. You are seen, exactly as you are, and it feels wonderful.",
+   "chapter": "Last stop: Aquarius",
+   "start": 769.146,
+   "end": 781.586,
+   "words": [
+    {
+     "w": "That's",
+     "t": 769.146
+    },
+    {
+     "w": "it.",
+     "t": 769.634
+    },
+    {
+     "w": "That's",
+     "t": 770.061
+    },
+    {
+     "w": "the",
+     "t": 770.549
+    },
+    {
+     "w": "whole",
+     "t": 770.854
+    },
+    {
+     "w": "miracle.",
+     "t": 771.281
+    },
+    {
+     "w": "A",
+     "t": 772.012
+    },
+    {
+     "w": "new",
+     "t": 772.195
+    },
+    {
+     "w": "city",
+     "t": 772.5
+    },
+    {
+     "w": "may",
+     "t": 772.866
+    },
+    {
+     "w": "come,",
+     "t": 773.171
+    },
+    {
+     "w": "or",
+     "t": 773.72
+    },
+    {
+     "w": "new",
+     "t": 773.964
+    },
+    {
+     "w": "work.",
+     "t": 774.268
+    },
+    {
+     "w": "But",
+     "t": 774.817
+    },
+    {
+     "w": "the",
+     "t": 775.122
+    },
+    {
+     "w": "big",
+     "t": 775.427
+    },
+    {
+     "w": "change",
+     "t": 775.732
+    },
+    {
+     "w": "is",
+     "t": 776.22
+    },
+    {
+     "w": "this.",
+     "t": 776.464
+    },
+    {
+     "w": "You",
+     "t": 777.013
+    },
+    {
+     "w": "are",
+     "t": 777.317
+    },
+    {
+     "w": "seen,",
+     "t": 777.622
+    },
+    {
+     "w": "exactly",
+     "t": 778.171
+    },
+    {
+     "w": "as",
+     "t": 778.72
+    },
+    {
+     "w": "you",
+     "t": 778.964
+    },
+    {
+     "w": "are,",
+     "t": 779.269
+    },
+    {
+     "w": "and",
+     "t": 779.757
+    },
+    {
+     "w": "it",
+     "t": 780.061
+    },
+    {
+     "w": "feels",
+     "t": 780.305
+    },
+    {
+     "w": "wonderful.",
+     "t": 780.732
+    }
+   ]
+  },
+  {
+   "id": "q15",
+   "pre": 0.3,
+   "text": "After that, watching isn't enough anymore. You'll want to be in the picture. In the middle of it. Laughing too loud.",
+   "chapter": "Last stop: Aquarius",
+   "start": 782.186,
+   "end": 790.369,
+   "words": [
+    {
+     "w": "After",
+     "t": 782.186
+    },
+    {
+     "w": "that,",
+     "t": 782.573
+    },
+    {
+     "w": "watching",
+     "t": 783.071
+    },
+    {
+     "w": "isn't",
+     "t": 783.624
+    },
+    {
+     "w": "enough",
+     "t": 784.011
+    },
+    {
+     "w": "anymore.",
+     "t": 784.453
+    },
+    {
+     "w": "You'll",
+     "t": 785.116
+    },
+    {
+     "w": "want",
+     "t": 785.559
+    },
+    {
+     "w": "to",
+     "t": 785.891
+    },
+    {
+     "w": "be",
+     "t": 786.112
+    },
+    {
+     "w": "in",
+     "t": 786.333
+    },
+    {
+     "w": "the",
+     "t": 786.554
+    },
+    {
+     "w": "picture.",
+     "t": 786.83
+    },
+    {
+     "w": "In",
+     "t": 787.494
+    },
+    {
+     "w": "the",
+     "t": 787.715
+    },
+    {
+     "w": "middle",
+     "t": 787.992
+    },
+    {
+     "w": "of",
+     "t": 788.434
+    },
+    {
+     "w": "it.",
+     "t": 788.655
+    },
+    {
+     "w": "Laughing",
+     "t": 789.042
+    },
+    {
+     "w": "too",
+     "t": 789.595
+    },
+    {
+     "w": "loud.",
+     "t": 789.872
+    }
+   ]
+  },
+  {
+   "id": "q16",
+   "pre": 0.3,
+   "text": "So what do you leave on the train? A little distance. You won't need it where you're going.",
+   "chapter": "Last stop: Aquarius",
+   "start": 790.969,
+   "end": 796.799,
+   "words": [
+    {
+     "w": "So",
+     "t": 790.969
+    },
+    {
+     "w": "what",
+     "t": 791.17
+    },
+    {
+     "w": "do",
+     "t": 791.472
+    },
+    {
+     "w": "you",
+     "t": 791.673
+    },
+    {
+     "w": "leave",
+     "t": 791.924
+    },
+    {
+     "w": "on",
+     "t": 792.276
+    },
+    {
+     "w": "the",
+     "t": 792.477
+    },
+    {
+     "w": "train?",
+     "t": 792.728
+    },
+    {
+     "w": "A",
+     "t": 793.231
+    },
+    {
+     "w": "little",
+     "t": 793.381
+    },
+    {
+     "w": "distance.",
+     "t": 793.783
+    },
+    {
+     "w": "You",
+     "t": 794.437
+    },
+    {
+     "w": "won't",
+     "t": 794.688
+    },
+    {
+     "w": "need",
+     "t": 795.04
+    },
+    {
+     "w": "it",
+     "t": 795.341
+    },
+    {
+     "w": "where",
+     "t": 795.542
+    },
+    {
+     "w": "you're",
+     "t": 795.894
+    },
+    {
+     "w": "going.",
+     "t": 796.296
+    }
+   ]
+  },
+  {
+   "id": "q17",
+   "pre": 0.4,
+   "text": "And what do you get? You've always felt you belonged to the future, to some people you hadn't met yet. This is the year a few of them turn around, and know your name.",
+   "chapter": "Last stop: Aquarius",
+   "start": 797.499,
+   "end": 809.764,
+   "words": [
+    {
+     "w": "And",
+     "t": 797.499
+    },
+    {
+     "w": "what",
+     "t": 797.789
+    },
+    {
+     "w": "do",
+     "t": 798.138
+    },
+    {
+     "w": "you",
+     "t": 798.371
+    },
+    {
+     "w": "get?",
+     "t": 798.661
+    },
+    {
+     "w": "You've",
+     "t": 799.126
+    },
+    {
+     "w": "always",
+     "t": 799.591
+    },
+    {
+     "w": "felt",
+     "t": 800.056
+    },
+    {
+     "w": "you",
+     "t": 800.405
+    },
+    {
+     "w": "belonged",
+     "t": 800.696
+    },
+    {
+     "w": "to",
+     "t": 801.277
+    },
+    {
+     "w": "the",
+     "t": 801.51
+    },
+    {
+     "w": "future,",
+     "t": 801.8
+    },
+    {
+     "w": "to",
+     "t": 802.44
+    },
+    {
+     "w": "some",
+     "t": 802.672
+    },
+    {
+     "w": "people",
+     "t": 803.021
+    },
+    {
+     "w": "you",
+     "t": 803.486
+    },
+    {
+     "w": "hadn't",
+     "t": 803.777
+    },
+    {
+     "w": "met",
+     "t": 804.242
+    },
+    {
+     "w": "yet.",
+     "t": 804.532
+    },
+    {
+     "w": "This",
+     "t": 804.997
+    },
+    {
+     "w": "is",
+     "t": 805.346
+    },
+    {
+     "w": "the",
+     "t": 805.579
+    },
+    {
+     "w": "year",
+     "t": 805.869
+    },
+    {
+     "w": "a",
+     "t": 806.218
+    },
+    {
+     "w": "few",
+     "t": 806.393
+    },
+    {
+     "w": "of",
+     "t": 806.683
+    },
+    {
+     "w": "them",
+     "t": 806.916
+    },
+    {
+     "w": "turn",
+     "t": 807.264
+    },
+    {
+     "w": "around,",
+     "t": 807.613
+    },
+    {
+     "w": "and",
+     "t": 808.253
+    },
+    {
+     "w": "know",
+     "t": 808.543
+    },
+    {
+     "w": "your",
+     "t": 808.892
+    },
+    {
+     "w": "name.",
+     "t": 809.241
+    }
+   ]
+  },
+  {
+   "id": "q18",
+   "pre": 0.8,
+   "text": "The doors open. There's no sign on this station. Just a blank board, and a piece of chalk.",
+   "chapter": "Last stop: Aquarius",
+   "start": 810.864,
+   "end": 817.688,
+   "words": [
+    {
+     "w": "The",
+     "t": 810.864
+    },
+    {
+     "w": "doors",
+     "t": 811.156
+    },
+    {
+     "w": "open.",
+     "t": 811.564
+    },
+    {
+     "w": "There's",
+     "t": 812.089
+    },
+    {
+     "w": "no",
+     "t": 812.614
+    },
+    {
+     "w": "sign",
+     "t": 812.847
+    },
+    {
+     "w": "on",
+     "t": 813.197
+    },
+    {
+     "w": "this",
+     "t": 813.43
+    },
+    {
+     "w": "station.",
+     "t": 813.78
+    },
+    {
+     "w": "Just",
+     "t": 814.48
+    },
+    {
+     "w": "a",
+     "t": 814.83
+    },
+    {
+     "w": "blank",
+     "t": 815.005
+    },
+    {
+     "w": "board,",
+     "t": 815.414
+    },
+    {
+     "w": "and",
+     "t": 815.997
+    },
+    {
+     "w": "a",
+     "t": 816.288
+    },
+    {
+     "w": "piece",
+     "t": 816.463
+    },
+    {
+     "w": "of",
+     "t": 816.872
+    },
+    {
+     "w": "chalk.",
+     "t": 817.105
+    }
+   ]
+  },
+  {
+   "id": "q19",
+   "pre": 0.4,
+   "text": "Aquarius looks back once, at all of us. Leaves the return ticket on the seat.",
+   "chapter": "Last stop: Aquarius",
+   "start": 818.388,
+   "end": 824.628,
+   "words": [
+    {
+     "w": "Aquarius",
+     "t": 818.388
+    },
+    {
+     "w": "looks",
+     "t": 819.019
+    },
+    {
+     "w": "back",
+     "t": 819.46
+    },
+    {
+     "w": "once,",
+     "t": 819.838
+    },
+    {
+     "w": "at",
+     "t": 820.405
+    },
+    {
+     "w": "all",
+     "t": 820.657
+    },
+    {
+     "w": "of",
+     "t": 820.972
+    },
+    {
+     "w": "us.",
+     "t": 821.225
+    },
+    {
+     "w": "Leaves",
+     "t": 821.666
+    },
+    {
+     "w": "the",
+     "t": 822.17
+    },
+    {
+     "w": "return",
+     "t": 822.485
+    },
+    {
+     "w": "ticket",
+     "t": 822.989
+    },
+    {
+     "w": "on",
+     "t": 823.493
+    },
+    {
+     "w": "the",
+     "t": 823.746
+    },
+    {
+     "w": "seat.",
+     "t": 824.061
+    }
+   ]
+  },
+  {
+   "id": "q20",
+   "pre": 0.3,
+   "text": "And steps into the picture.",
+   "chapter": "Last stop: Aquarius",
+   "start": 825.228,
+   "end": 826.627,
+   "words": [
+    {
+     "w": "And",
+     "t": 825.228
+    },
+    {
+     "w": "steps",
+     "t": 825.428
+    },
+    {
+     "w": "into",
+     "t": 825.708
+    },
+    {
+     "w": "the",
+     "t": 825.948
+    },
+    {
+     "w": "picture.",
+     "t": 826.147
+    }
+   ]
+  },
+  {
+   "id": "e1",
+   "pre": 1.3,
+   "text": "The train goes on, with seven passengers. And if you're one of them, there's something lovely waiting for you, too.",
+   "chapter": "The ones still on board",
+   "start": 828.227,
+   "end": 836.422,
+   "words": [
+    {
+     "w": "The",
+     "t": 828.227
+    },
+    {
+     "w": "train",
+     "t": 828.508
+    },
+    {
+     "w": "goes",
+     "t": 828.901
+    },
+    {
+     "w": "on,",
+     "t": 829.238
+    },
+    {
+     "w": "with",
+     "t": 829.63
+    },
+    {
+     "w": "seven",
+     "t": 829.967
+    },
+    {
+     "w": "passengers.",
+     "t": 830.36
+    },
+    {
+     "w": "And",
+     "t": 831.202
+    },
+    {
+     "w": "if",
+     "t": 831.483
+    },
+    {
+     "w": "you're",
+     "t": 831.707
+    },
+    {
+     "w": "one",
+     "t": 832.156
+    },
+    {
+     "w": "of",
+     "t": 832.437
+    },
+    {
+     "w": "them,",
+     "t": 832.662
+    },
+    {
+     "w": "there's",
+     "t": 833.167
+    },
+    {
+     "w": "something",
+     "t": 833.672
+    },
+    {
+     "w": "lovely",
+     "t": 834.289
+    },
+    {
+     "w": "waiting",
+     "t": 834.738
+    },
+    {
+     "w": "for",
+     "t": 835.244
+    },
+    {
+     "w": "you,",
+     "t": 835.524
+    },
+    {
+     "w": "too.",
+     "t": 835.973
+    }
+   ]
+  },
+  {
+   "id": "e2",
+   "pre": 0.2,
+   "text": "Taurus, the comfort you've been building for years finally feels like yours. You'll sit down in it, and smile.",
+   "chapter": "The ones still on board",
+   "start": 836.922,
+   "end": 845.464,
+   "words": [
+    {
+     "w": "Taurus,",
+     "t": 836.922
+    },
+    {
+     "w": "the",
+     "t": 837.603
+    },
+    {
+     "w": "comfort",
+     "t": 837.913
+    },
+    {
+     "w": "you've",
+     "t": 838.47
+    },
+    {
+     "w": "been",
+     "t": 838.965
+    },
+    {
+     "w": "building",
+     "t": 839.336
+    },
+    {
+     "w": "for",
+     "t": 839.955
+    },
+    {
+     "w": "years",
+     "t": 840.265
+    },
+    {
+     "w": "finally",
+     "t": 840.698
+    },
+    {
+     "w": "feels",
+     "t": 841.255
+    },
+    {
+     "w": "like",
+     "t": 841.689
+    },
+    {
+     "w": "yours.",
+     "t": 842.06
+    },
+    {
+     "w": "You'll",
+     "t": 842.679
+    },
+    {
+     "w": "sit",
+     "t": 843.174
+    },
+    {
+     "w": "down",
+     "t": 843.484
+    },
+    {
+     "w": "in",
+     "t": 843.855
+    },
+    {
+     "w": "it,",
+     "t": 844.103
+    },
+    {
+     "w": "and",
+     "t": 844.536
+    },
+    {
+     "w": "smile.",
+     "t": 844.845
+    }
+   ]
+  },
+  {
+   "id": "e3",
+   "pre": 0.1,
+   "text": "Cancer, this time somebody takes care of you. And it feels like coming home.",
+   "chapter": "The ones still on board",
+   "start": 845.864,
+   "end": 851.357,
+   "words": [
+    {
+     "w": "Cancer,",
+     "t": 845.864
+    },
+    {
+     "w": "this",
+     "t": 846.487
+    },
+    {
+     "w": "time",
+     "t": 846.827
+    },
+    {
+     "w": "somebody",
+     "t": 847.167
+    },
+    {
+     "w": "takes",
+     "t": 847.733
+    },
+    {
+     "w": "care",
+     "t": 848.129
+    },
+    {
+     "w": "of",
+     "t": 848.469
+    },
+    {
+     "w": "you.",
+     "t": 848.696
+    },
+    {
+     "w": "And",
+     "t": 849.149
+    },
+    {
+     "w": "it",
+     "t": 849.432
+    },
+    {
+     "w": "feels",
+     "t": 849.659
+    },
+    {
+     "w": "like",
+     "t": 850.055
+    },
+    {
+     "w": "coming",
+     "t": 850.395
+    },
+    {
+     "w": "home.",
+     "t": 850.848
+    }
+   ]
+  },
+  {
+   "id": "e4",
+   "pre": 0.1,
+   "text": "Libra, you'll choose with your whole heart, and the beauty you give everyone will come back to you.",
+   "chapter": "The ones still on board",
+   "start": 851.757,
+   "end": 857.976,
+   "words": [
+    {
+     "w": "Libra,",
+     "t": 851.757
+    },
+    {
+     "w": "you'll",
+     "t": 852.259
+    },
+    {
+     "w": "choose",
+     "t": 852.66
+    },
+    {
+     "w": "with",
+     "t": 853.061
+    },
+    {
+     "w": "your",
+     "t": 853.362
+    },
+    {
+     "w": "whole",
+     "t": 853.663
+    },
+    {
+     "w": "heart,",
+     "t": 854.014
+    },
+    {
+     "w": "and",
+     "t": 854.515
+    },
+    {
+     "w": "the",
+     "t": 854.766
+    },
+    {
+     "w": "beauty",
+     "t": 855.017
+    },
+    {
+     "w": "you",
+     "t": 855.418
+    },
+    {
+     "w": "give",
+     "t": 855.669
+    },
+    {
+     "w": "everyone",
+     "t": 855.97
+    },
+    {
+     "w": "will",
+     "t": 856.471
+    },
+    {
+     "w": "come",
+     "t": 856.772
+    },
+    {
+     "w": "back",
+     "t": 857.073
+    },
+    {
+     "w": "to",
+     "t": 857.374
+    },
+    {
+     "w": "you.",
+     "t": 857.574
+    }
+   ]
+  },
+  {
+   "id": "e5",
+   "pre": 0.1,
+   "text": "Scorpio, your heart feels light, and trusting someone feels easy again.",
+   "chapter": "The ones still on board",
+   "start": 858.376,
+   "end": 863.492,
+   "words": [
+    {
+     "w": "Scorpio,",
+     "t": 858.376
+    },
+    {
+     "w": "your",
+     "t": 859.065
+    },
+    {
+     "w": "heart",
+     "t": 859.41
+    },
+    {
+     "w": "feels",
+     "t": 859.813
+    },
+    {
+     "w": "light,",
+     "t": 860.215
+    },
+    {
+     "w": "and",
+     "t": 860.79
+    },
+    {
+     "w": "trusting",
+     "t": 861.077
+    },
+    {
+     "w": "someone",
+     "t": 861.652
+    },
+    {
+     "w": "feels",
+     "t": 862.17
+    },
+    {
+     "w": "easy",
+     "t": 862.572
+    },
+    {
+     "w": "again.",
+     "t": 862.917
+    }
+   ]
+  },
+  {
+   "id": "e6",
+   "pre": 0.1,
+   "text": "Sagittarius, the big adventure turns out to have a front door, and a key that fits your hand.",
+   "chapter": "The ones still on board",
+   "start": 863.892,
+   "end": 870.895,
+   "words": [
+    {
+     "w": "Sagittarius,",
+     "t": 863.892
+    },
+    {
+     "w": "the",
+     "t": 864.841
+    },
+    {
+     "w": "big",
+     "t": 865.138
+    },
+    {
+     "w": "adventure",
+     "t": 865.435
+    },
+    {
+     "w": "turns",
+     "t": 866.088
+    },
+    {
+     "w": "out",
+     "t": 866.503
+    },
+    {
+     "w": "to",
+     "t": 866.8
+    },
+    {
+     "w": "have",
+     "t": 867.037
+    },
+    {
+     "w": "a",
+     "t": 867.393
+    },
+    {
+     "w": "front",
+     "t": 867.571
+    },
+    {
+     "w": "door,",
+     "t": 867.987
+    },
+    {
+     "w": "and",
+     "t": 868.521
+    },
+    {
+     "w": "a",
+     "t": 868.818
+    },
+    {
+     "w": "key",
+     "t": 868.996
+    },
+    {
+     "w": "that",
+     "t": 869.292
+    },
+    {
+     "w": "fits",
+     "t": 869.649
+    },
+    {
+     "w": "your",
+     "t": 870.005
+    },
+    {
+     "w": "hand.",
+     "t": 870.361
+    }
+   ]
+  },
+  {
+   "id": "e7",
+   "pre": 0.1,
+   "text": "Capricorn, the work you did quietly gets seen, and you'll have time to enjoy it.",
+   "chapter": "The ones still on board",
+   "start": 871.295,
+   "end": 876.976,
+   "words": [
+    {
+     "w": "Capricorn,",
+     "t": 871.295
+    },
+    {
+     "w": "the",
+     "t": 872.075
+    },
+    {
+     "w": "work",
+     "t": 872.353
+    },
+    {
+     "w": "you",
+     "t": 872.687
+    },
+    {
+     "w": "did",
+     "t": 872.966
+    },
+    {
+     "w": "quietly",
+     "t": 873.244
+    },
+    {
+     "w": "gets",
+     "t": 873.746
+    },
+    {
+     "w": "seen,",
+     "t": 874.08
+    },
+    {
+     "w": "and",
+     "t": 874.581
+    },
+    {
+     "w": "you'll",
+     "t": 874.86
+    },
+    {
+     "w": "have",
+     "t": 875.305
+    },
+    {
+     "w": "time",
+     "t": 875.639
+    },
+    {
+     "w": "to",
+     "t": 875.974
+    },
+    {
+     "w": "enjoy",
+     "t": 876.196
+    },
+    {
+     "w": "it.",
+     "t": 876.586
+    }
+   ]
+  },
+  {
+   "id": "e8",
+   "pre": 0.1,
+   "text": "And Pisces, your soft heart finds its strong voice, and people lean in to listen.",
+   "chapter": "The ones still on board",
+   "start": 877.376,
+   "end": 883.734,
+   "words": [
+    {
+     "w": "And",
+     "t": 877.376
+    },
+    {
+     "w": "Pisces,",
+     "t": 877.685
+    },
+    {
+     "w": "your",
+     "t": 878.364
+    },
+    {
+     "w": "soft",
+     "t": 878.734
+    },
+    {
+     "w": "heart",
+     "t": 879.105
+    },
+    {
+     "w": "finds",
+     "t": 879.537
+    },
+    {
+     "w": "its",
+     "t": 879.969
+    },
+    {
+     "w": "strong",
+     "t": 880.277
+    },
+    {
+     "w": "voice,",
+     "t": 880.771
+    },
+    {
+     "w": "and",
+     "t": 881.388
+    },
+    {
+     "w": "people",
+     "t": 881.697
+    },
+    {
+     "w": "lean",
+     "t": 882.191
+    },
+    {
+     "w": "in",
+     "t": 882.561
+    },
+    {
+     "w": "to",
+     "t": 882.808
+    },
+    {
+     "w": "listen.",
+     "t": 883.055
+    }
+   ]
+  },
+  {
+   "id": "n1",
+   "pre": 0.8,
+   "text": "And two more trains are already on their way. The signs who win in love in 2027. And the signs 2027 fills with abundance.",
+   "chapter": "The ones still on board",
+   "start": 884.834,
+   "end": 897.536,
+   "words": [
+    {
+     "w": "And",
+     "t": 884.834
+    },
+    {
+     "w": "two",
+     "t": 885.252
+    },
+    {
+     "w": "more",
+     "t": 885.67
+    },
+    {
+     "w": "trains",
+     "t": 886.171
+    },
+    {
+     "w": "are",
+     "t": 886.84
+    },
+    {
+     "w": "already",
+     "t": 887.257
+    },
+    {
+     "w": "on",
+     "t": 888.01
+    },
+    {
+     "w": "their",
+     "t": 888.344
+    },
+    {
+     "w": "way.",
+     "t": 888.929
+    },
+    {
+     "w": "The",
+     "t": 889.597
+    },
+    {
+     "w": "signs",
+     "t": 890.015
+    },
+    {
+     "w": "who",
+     "t": 890.6
+    },
+    {
+     "w": "win",
+     "t": 891.018
+    },
+    {
+     "w": "in",
+     "t": 891.436
+    },
+    {
+     "w": "love",
+     "t": 891.77
+    },
+    {
+     "w": "in",
+     "t": 892.271
+    },
+    {
+     "w": "2027.",
+     "t": 892.606
+    },
+    {
+     "w": "And",
+     "t": 893.358
+    },
+    {
+     "w": "the",
+     "t": 893.775
+    },
+    {
+     "w": "signs",
+     "t": 894.193
+    },
+    {
+     "w": "2027",
+     "t": 894.778
+    },
+    {
+     "w": "fills",
+     "t": 895.28
+    },
+    {
+     "w": "with",
+     "t": 895.865
+    },
+    {
+     "w": "abundance.",
+     "t": 896.366
+    }
+   ]
+  },
+  {
+   "id": "n2",
+   "pre": 0.3,
+   "text": "So if tonight wasn't your stop, one of those has your name on it. Subscribe, and wait for me on the platform.",
+   "chapter": "The ones still on board",
+   "start": 898.136,
+   "end": 906.673,
+   "words": [
+    {
+     "w": "So",
+     "t": 898.136
+    },
+    {
+     "w": "if",
+     "t": 898.38
+    },
+    {
+     "w": "tonight",
+     "t": 898.624
+    },
+    {
+     "w": "wasn't",
+     "t": 899.173
+    },
+    {
+     "w": "your",
+     "t": 899.66
+    },
+    {
+     "w": "stop,",
+     "t": 900.026
+    },
+    {
+     "w": "one",
+     "t": 900.575
+    },
+    {
+     "w": "of",
+     "t": 900.88
+    },
+    {
+     "w": "those",
+     "t": 901.124
+    },
+    {
+     "w": "has",
+     "t": 901.551
+    },
+    {
+     "w": "your",
+     "t": 901.856
+    },
+    {
+     "w": "name",
+     "t": 902.222
+    },
+    {
+     "w": "on",
+     "t": 902.587
+    },
+    {
+     "w": "it.",
+     "t": 902.831
+    },
+    {
+     "w": "Subscribe,",
+     "t": 903.258
+    },
+    {
+     "w": "and",
+     "t": 904.112
+    },
+    {
+     "w": "wait",
+     "t": 904.417
+    },
+    {
+     "w": "for",
+     "t": 904.783
+    },
+    {
+     "w": "me",
+     "t": 905.088
+    },
+    {
+     "w": "on",
+     "t": 905.332
+    },
+    {
+     "w": "the",
+     "t": 905.576
+    },
+    {
+     "w": "platform.",
+     "t": 905.88
+    }
+   ]
+  },
+  {
+   "id": "f1",
+   "pre": 0.9,
+   "text": "None of this is an order from the sky. The stars draw the railway. You're still the one who stands up when the doors open.",
+   "chapter": "The ones still on board",
+   "start": 907.873,
+   "end": 917.423,
+   "words": [
+    {
+     "w": "None",
+     "t": 907.873
+    },
+    {
+     "w": "of",
+     "t": 908.245
+    },
+    {
+     "w": "this",
+     "t": 908.493
+    },
+    {
+     "w": "is",
+     "t": 908.865
+    },
+    {
+     "w": "an",
+     "t": 909.113
+    },
+    {
+     "w": "order",
+     "t": 909.361
+    },
+    {
+     "w": "from",
+     "t": 909.796
+    },
+    {
+     "w": "the",
+     "t": 910.168
+    },
+    {
+     "w": "sky.",
+     "t": 910.478
+    },
+    {
+     "w": "The",
+     "t": 910.974
+    },
+    {
+     "w": "stars",
+     "t": 911.284
+    },
+    {
+     "w": "draw",
+     "t": 911.718
+    },
+    {
+     "w": "the",
+     "t": 912.09
+    },
+    {
+     "w": "railway.",
+     "t": 912.4
+    },
+    {
+     "w": "You're",
+     "t": 913.144
+    },
+    {
+     "w": "still",
+     "t": 913.64
+    },
+    {
+     "w": "the",
+     "t": 914.074
+    },
+    {
+     "w": "one",
+     "t": 914.385
+    },
+    {
+     "w": "who",
+     "t": 914.695
+    },
+    {
+     "w": "stands",
+     "t": 915.005
+    },
+    {
+     "w": "up",
+     "t": 915.501
+    },
+    {
+     "w": "when",
+     "t": 915.749
+    },
+    {
+     "w": "the",
+     "t": 916.121
+    },
+    {
+     "w": "doors",
+     "t": 916.431
+    },
+    {
+     "w": "open.",
+     "t": 916.865
+    }
+   ]
+  },
+  {
+   "id": "u3",
+   "pre": 0.5,
+   "text": "You're setting it all down now. The weight, the distance, the armour.",
+   "chapter": "The ones still on board",
+   "start": 918.223,
+   "end": 922.918,
+   "words": [
+    {
+     "w": "You're",
+     "t": 918.223
+    },
+    {
+     "w": "setting",
+     "t": 918.641
+    },
+    {
+     "w": "it",
+     "t": 919.11
+    },
+    {
+     "w": "all",
+     "t": 919.319
+    },
+    {
+     "w": "down",
+     "t": 919.58
+    },
+    {
+     "w": "now.",
+     "t": 919.893
+    },
+    {
+     "w": "The",
+     "t": 920.31
+    },
+    {
+     "w": "weight,",
+     "t": 920.571
+    },
+    {
+     "w": "the",
+     "t": 921.145
+    },
+    {
+     "w": "distance,",
+     "t": 921.405
+    },
+    {
+     "w": "the",
+     "t": 922.084
+    },
+    {
+     "w": "armour.",
+     "t": 922.344
+    }
+   ]
+  },
+  {
+   "id": "f2",
+   "pre": 0.5,
+   "text": "So tell me your sign, and the one bag you're leaving in 2026. Just the bag.",
+   "chapter": "The ones still on board",
+   "start": 923.718,
+   "end": 930.715,
+   "words": [
+    {
+     "w": "So",
+     "t": 923.718
+    },
+    {
+     "w": "tell",
+     "t": 924.004
+    },
+    {
+     "w": "me",
+     "t": 924.432
+    },
+    {
+     "w": "your",
+     "t": 924.718
+    },
+    {
+     "w": "sign,",
+     "t": 925.146
+    },
+    {
+     "w": "and",
+     "t": 925.789
+    },
+    {
+     "w": "the",
+     "t": 926.146
+    },
+    {
+     "w": "one",
+     "t": 926.503
+    },
+    {
+     "w": "bag",
+     "t": 926.86
+    },
+    {
+     "w": "you're",
+     "t": 927.217
+    },
+    {
+     "w": "leaving",
+     "t": 927.788
+    },
+    {
+     "w": "in",
+     "t": 928.43
+    },
+    {
+     "w": "2026.",
+     "t": 928.716
+    },
+    {
+     "w": "Just",
+     "t": 929.359
+    },
+    {
+     "w": "the",
+     "t": 929.787
+    },
+    {
+     "w": "bag.",
+     "t": 930.144
+    }
+   ]
+  },
+  {
+   "id": "f3",
+   "pre": 0.3,
+   "text": "And if somebody came to mind at one of those stations, send them this. They might be looking for their platform.",
+   "chapter": "The ones still on board",
+   "start": 931.315,
+   "end": 938.659,
+   "words": [
+    {
+     "w": "And",
+     "t": 931.315
+    },
+    {
+     "w": "if",
+     "t": 931.578
+    },
+    {
+     "w": "somebody",
+     "t": 931.787
+    },
+    {
+     "w": "came",
+     "t": 932.312
+    },
+    {
+     "w": "to",
+     "t": 932.627
+    },
+    {
+     "w": "mind",
+     "t": 932.836
+    },
+    {
+     "w": "at",
+     "t": 933.151
+    },
+    {
+     "w": "one",
+     "t": 933.361
+    },
+    {
+     "w": "of",
+     "t": 933.623
+    },
+    {
+     "w": "those",
+     "t": 933.833
+    },
+    {
+     "w": "stations,",
+     "t": 934.2
+    },
+    {
+     "w": "send",
+     "t": 934.882
+    },
+    {
+     "w": "them",
+     "t": 935.197
+    },
+    {
+     "w": "this.",
+     "t": 935.512
+    },
+    {
+     "w": "They",
+     "t": 935.984
+    },
+    {
+     "w": "might",
+     "t": 936.299
+    },
+    {
+     "w": "be",
+     "t": 936.666
+    },
+    {
+     "w": "looking",
+     "t": 936.876
+    },
+    {
+     "w": "for",
+     "t": 937.348
+    },
+    {
+     "w": "their",
+     "t": 937.61
+    },
+    {
+     "w": "platform.",
+     "t": 937.977
+    }
+   ]
+  },
+  {
+   "id": "f4",
+   "pre": 0.8,
+   "text": "Outside, it's almost midnight. There's a return ticket on an empty seat.",
+   "chapter": "The ones still on board",
+   "start": 939.759,
+   "end": 945.137,
+   "words": [
+    {
+     "w": "Outside,",
+     "t": 939.759
+    },
+    {
+     "w": "it's",
+     "t": 940.468
+    },
+    {
+     "w": "almost",
+     "t": 940.823
+    },
+    {
+     "w": "midnight.",
+     "t": 941.296
+    },
+    {
+     "w": "There's",
+     "t": 942.064
+    },
+    {
+     "w": "a",
+     "t": 942.596
+    },
+    {
+     "w": "return",
+     "t": 942.773
+    },
+    {
+     "w": "ticket",
+     "t": 943.246
+    },
+    {
+     "w": "on",
+     "t": 943.718
+    },
+    {
+     "w": "an",
+     "t": 943.955
+    },
+    {
+     "w": "empty",
+     "t": 944.191
+    },
+    {
+     "w": "seat.",
+     "t": 944.605
+    }
+   ]
+  },
+  {
+   "id": "f5",
+   "pre": 0.4,
+   "text": "Leave it there.",
+   "chapter": "The ones still on board",
+   "start": 945.837,
+   "end": 946.767,
+   "words": [
+    {
+     "w": "Leave",
+     "t": 945.837
+    },
+    {
+     "w": "it",
+     "t": 946.147
+    },
+    {
+     "w": "there.",
+     "t": 946.324
+    }
+   ]
+  }
+ ],
+ "style": "moonlight",
+ "palette": "dusk"
+}
