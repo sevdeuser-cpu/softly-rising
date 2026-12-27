@@ -173,7 +173,7 @@ The green flag is the one people forget: earn Scorpio's trust, and you'll have t
 ### ~12:45 — KAPANIŞ
 [12 direk, 12 metre yan yana; kamera geri çekilir.]
 A red flag isn't a verdict. It's a map of where someone got hurt first.
-Tell me your sign and the number you'd give it yourself, below. And if this one read you a little too well, you know what to do. Subscribe to The Softly Rising. Next time, we find out which signs 2027 fills with abundance.
+Tell me your sign and the number you'd give it yourself, below. And if this one read you a little too well, you know what to do. Subscribe to The Softly Rising. Next time: the signs who finally win in love in 2027.
 [Işıklar söner. Akrep'in metresi son kez yanıp söner.]
 
 ---

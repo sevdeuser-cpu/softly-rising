@@ -18,3 +18,4 @@ engine/_cloud_*.js
 out/_cloud_*
 videos/*/cast_b/lit/
 videos/*/cast_b/sheets/
+videos/*/*/*.wav

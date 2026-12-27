@@ -1,0 +1,500 @@
+{
+ "duration": 53.4,
+ "style": "ember",
+ "palette": "royal",
+ "segments": [
+  {
+   "id": "ar1",
+   "text": "I'm not mad. I'm just, done talking about it.",
+   "pre": 1.2,
+   "start": 1.48,
+   "end": 5.02,
+   "words": [
+    {
+     "w": "I'm",
+     "t": 1.48
+    },
+    {
+     "w": "not",
+     "t": 1.771
+    },
+    {
+     "w": "mad.",
+     "t": 2.061
+    },
+    {
+     "w": "I'm",
+     "t": 2.525
+    },
+    {
+     "w": "just,",
+     "t": 2.815
+    },
+    {
+     "w": "done",
+     "t": 3.337
+    },
+    {
+     "w": "talking",
+     "t": 3.685
+    },
+    {
+     "w": "about",
+     "t": 4.208
+    },
+    {
+     "w": "it.",
+     "t": 4.614
+    }
+   ]
+  },
+  {
+   "id": "ar2",
+   "text": "Aries is the sign that starts a fire and walks out before the smoke.",
+   "pre": 0.4,
+   "start": 5.72,
+   "end": 10.947,
+   "words": [
+    {
+     "w": "Aries",
+     "t": 5.72
+    },
+    {
+     "w": "is",
+     "t": 6.151
+    },
+    {
+     "w": "the",
+     "t": 6.397
+    },
+    {
+     "w": "sign",
+     "t": 6.704
+    },
+    {
+     "w": "that",
+     "t": 7.073
+    },
+    {
+     "w": "starts",
+     "t": 7.442
+    },
+    {
+     "w": "a",
+     "t": 7.934
+    },
+    {
+     "w": "fire",
+     "t": 8.118
+    },
+    {
+     "w": "and",
+     "t": 8.487
+    },
+    {
+     "w": "walks",
+     "t": 8.795
+    },
+    {
+     "w": "out",
+     "t": 9.225
+    },
+    {
+     "w": "before",
+     "t": 9.533
+    },
+    {
+     "w": "the",
+     "t": 10.025
+    },
+    {
+     "w": "smoke.",
+     "t": 10.332
+    }
+   ]
+  },
+  {
+   "id": "ar3",
+   "text": "The red flag is speed. Speed to anger, speed to decide, and sometimes, speed to lose interest once the chase is over.",
+   "start": 11.247,
+   "end": 21.589,
+   "words": [
+    {
+     "w": "The",
+     "t": 11.247
+    },
+    {
+     "w": "red",
+     "t": 11.592
+    },
+    {
+     "w": "flag",
+     "t": 11.937
+    },
+    {
+     "w": "is",
+     "t": 12.35
+    },
+    {
+     "w": "speed.",
+     "t": 12.626
+    },
+    {
+     "w": "Speed",
+     "t": 13.316
+    },
+    {
+     "w": "to",
+     "t": 13.798
+    },
+    {
+     "w": "anger,",
+     "t": 14.074
+    },
+    {
+     "w": "speed",
+     "t": 14.764
+    },
+    {
+     "w": "to",
+     "t": 15.246
+    },
+    {
+     "w": "decide,",
+     "t": 15.522
+    },
+    {
+     "w": "and",
+     "t": 16.28
+    },
+    {
+     "w": "sometimes,",
+     "t": 16.625
+    },
+    {
+     "w": "speed",
+     "t": 17.59
+    },
+    {
+     "w": "to",
+     "t": 18.073
+    },
+    {
+     "w": "lose",
+     "t": 18.349
+    },
+    {
+     "w": "interest",
+     "t": 18.763
+    },
+    {
+     "w": "once",
+     "t": 19.452
+    },
+    {
+     "w": "the",
+     "t": 19.866
+    },
+    {
+     "w": "chase",
+     "t": 20.21
+    },
+    {
+     "w": "is",
+     "t": 20.693
+    },
+    {
+     "w": "over.",
+     "t": 20.969
+    }
+   ]
+  },
+  {
+   "id": "ar4",
+   "text": "Astrologers will tell you Venus, the planet of love, is uncomfortable in Aries. Love wants to wait. Aries wants to win.",
+   "pre": 0.3,
+   "start": 22.189,
+   "end": 32.848,
+   "words": [
+    {
+     "w": "Astrologers",
+     "t": 22.189
+    },
+    {
+     "w": "will",
+     "t": 23.107
+    },
+    {
+     "w": "tell",
+     "t": 23.531
+    },
+    {
+     "w": "you",
+     "t": 23.954
+    },
+    {
+     "w": "Venus,",
+     "t": 24.307
+    },
+    {
+     "w": "the",
+     "t": 25.013
+    },
+    {
+     "w": "planet",
+     "t": 25.366
+    },
+    {
+     "w": "of",
+     "t": 25.93
+    },
+    {
+     "w": "love,",
+     "t": 26.213
+    },
+    {
+     "w": "is",
+     "t": 26.848
+    },
+    {
+     "w": "uncomfortable",
+     "t": 27.13
+    },
+    {
+     "w": "in",
+     "t": 28.189
+    },
+    {
+     "w": "Aries.",
+     "t": 28.472
+    },
+    {
+     "w": "Love",
+     "t": 29.177
+    },
+    {
+     "w": "wants",
+     "t": 29.601
+    },
+    {
+     "w": "to",
+     "t": 30.095
+    },
+    {
+     "w": "wait.",
+     "t": 30.377
+    },
+    {
+     "w": "Aries",
+     "t": 31.013
+    },
+    {
+     "w": "wants",
+     "t": 31.507
+    },
+    {
+     "w": "to",
+     "t": 32.001
+    },
+    {
+     "w": "win.",
+     "t": 32.283
+    }
+   ]
+  },
+  {
+   "id": "ar5",
+   "text": "Five out of ten. The temper is quick, but so is the forgiveness. They don't keep a list.",
+   "pre": 0.5,
+   "start": 33.648,
+   "end": 40.589,
+   "words": [
+    {
+     "w": "Five",
+     "t": 33.648
+    },
+    {
+     "w": "out",
+     "t": 34.01
+    },
+    {
+     "w": "of",
+     "t": 34.312
+    },
+    {
+     "w": "ten.",
+     "t": 34.553
+    },
+    {
+     "w": "The",
+     "t": 35.036
+    },
+    {
+     "w": "temper",
+     "t": 35.338
+    },
+    {
+     "w": "is",
+     "t": 35.821
+    },
+    {
+     "w": "quick,",
+     "t": 36.062
+    },
+    {
+     "w": "but",
+     "t": 36.666
+    },
+    {
+     "w": "so",
+     "t": 36.967
+    },
+    {
+     "w": "is",
+     "t": 37.209
+    },
+    {
+     "w": "the",
+     "t": 37.45
+    },
+    {
+     "w": "forgiveness.",
+     "t": 37.752
+    },
+    {
+     "w": "They",
+     "t": 38.718
+    },
+    {
+     "w": "don't",
+     "t": 39.08
+    },
+    {
+     "w": "keep",
+     "t": 39.502
+    },
+    {
+     "w": "a",
+     "t": 39.864
+    },
+    {
+     "w": "list.",
+     "t": 40.045
+    }
+   ]
+  },
+  {
+   "id": "ar6",
+   "text": "What's under it? Aries learned early that if you hesitate, you get left behind.",
+   "pre": 0.3,
+   "start": 41.189,
+   "end": 47.166,
+   "words": [
+    {
+     "w": "What's",
+     "t": 41.189
+    },
+    {
+     "w": "under",
+     "t": 41.667
+    },
+    {
+     "w": "it?",
+     "t": 42.085
+    },
+    {
+     "w": "Aries",
+     "t": 42.504
+    },
+    {
+     "w": "learned",
+     "t": 42.922
+    },
+    {
+     "w": "early",
+     "t": 43.46
+    },
+    {
+     "w": "that",
+     "t": 43.878
+    },
+    {
+     "w": "if",
+     "t": 44.237
+    },
+    {
+     "w": "you",
+     "t": 44.476
+    },
+    {
+     "w": "hesitate,",
+     "t": 44.775
+    },
+    {
+     "w": "you",
+     "t": 45.552
+    },
+    {
+     "w": "get",
+     "t": 45.851
+    },
+    {
+     "w": "left",
+     "t": 46.15
+    },
+    {
+     "w": "behind.",
+     "t": 46.508
+    }
+   ]
+  },
+  {
+   "id": "ar7",
+   "text": "Slow down with them, and they'll slow down with you.",
+   "start": 47.466,
+   "end": 50.803,
+   "words": [
+    {
+     "w": "Slow",
+     "t": 47.466
+    },
+    {
+     "w": "down",
+     "t": 47.765
+    },
+    {
+     "w": "with",
+     "t": 48.064
+    },
+    {
+     "w": "them,",
+     "t": 48.362
+    },
+    {
+     "w": "and",
+     "t": 48.811
+    },
+    {
+     "w": "they'll",
+     "t": 49.06
+    },
+    {
+     "w": "slow",
+     "t": 49.508
+    },
+    {
+     "w": "down",
+     "t": 49.807
+    },
+    {
+     "w": "with",
+     "t": 50.106
+    },
+    {
+     "w": "you.",
+     "t": 50.405
+    }
+   ]
+  }
+ ]
+}

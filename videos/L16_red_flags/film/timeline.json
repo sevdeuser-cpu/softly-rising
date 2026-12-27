@@ -1,0 +1,7372 @@
+{
+ "duration": 761.695,
+ "segments": [
+  {
+   "id": "in1",
+   "text": "Every sign has a red flag in love.",
+   "pre": 0.6,
+   "start": 0.72,
+   "end": 3.277,
+   "words": [
+    {
+     "w": "Every",
+     "t": 0.72
+    },
+    {
+     "w": "sign",
+     "t": 1.118
+    },
+    {
+     "w": "has",
+     "t": 1.459
+    },
+    {
+     "w": "a",
+     "t": 1.743
+    },
+    {
+     "w": "red",
+     "t": 1.913
+    },
+    {
+     "w": "flag",
+     "t": 2.197
+    },
+    {
+     "w": "in",
+     "t": 2.538
+    },
+    {
+     "w": "love.",
+     "t": 2.765
+    }
+   ]
+  },
+  {
+   "id": "in2",
+   "text": "Not a crime. Not a reason to run. Just the one thing that costs you the most when you love them.",
+   "start": 3.577,
+   "end": 10.838,
+   "words": [
+    {
+     "w": "Not",
+     "t": 3.577
+    },
+    {
+     "w": "a",
+     "t": 3.869
+    },
+    {
+     "w": "crime.",
+     "t": 4.045
+    },
+    {
+     "w": "Not",
+     "t": 4.631
+    },
+    {
+     "w": "a",
+     "t": 4.923
+    },
+    {
+     "w": "reason",
+     "t": 5.099
+    },
+    {
+     "w": "to",
+     "t": 5.568
+    },
+    {
+     "w": "run.",
+     "t": 5.802
+    },
+    {
+     "w": "Just",
+     "t": 6.27
+    },
+    {
+     "w": "the",
+     "t": 6.622
+    },
+    {
+     "w": "one",
+     "t": 6.914
+    },
+    {
+     "w": "thing",
+     "t": 7.207
+    },
+    {
+     "w": "that",
+     "t": 7.617
+    },
+    {
+     "w": "costs",
+     "t": 7.969
+    },
+    {
+     "w": "you",
+     "t": 8.378
+    },
+    {
+     "w": "the",
+     "t": 8.671
+    },
+    {
+     "w": "most",
+     "t": 8.964
+    },
+    {
+     "w": "when",
+     "t": 9.315
+    },
+    {
+     "w": "you",
+     "t": 9.667
+    },
+    {
+     "w": "love",
+     "t": 9.96
+    },
+    {
+     "w": "them.",
+     "t": 10.311
+    }
+   ]
+  },
+  {
+   "id": "in3",
+   "text": "Tonight, all twelve are in this room, and each one gets a score.",
+   "pre": 0.3,
+   "start": 11.438,
+   "end": 15.757,
+   "words": [
+    {
+     "w": "Tonight,",
+     "t": 11.438
+    },
+    {
+     "w": "all",
+     "t": 12.055
+    },
+    {
+     "w": "twelve",
+     "t": 12.312
+    },
+    {
+     "w": "are",
+     "t": 12.724
+    },
+    {
+     "w": "in",
+     "t": 12.981
+    },
+    {
+     "w": "this",
+     "t": 13.186
+    },
+    {
+     "w": "room,",
+     "t": 13.495
+    },
+    {
+     "w": "and",
+     "t": 13.958
+    },
+    {
+     "w": "each",
+     "t": 14.215
+    },
+    {
+     "w": "one",
+     "t": 14.523
+    },
+    {
+     "w": "gets",
+     "t": 14.78
+    },
+    {
+     "w": "a",
+     "t": 15.089
+    },
+    {
+     "w": "score.",
+     "t": 15.243
+    }
+   ]
+  },
+  {
+   "id": "in4",
+   "text": "Ten small flags. The more that light up, the more that habit hurts the person loving them.",
+   "start": 16.057,
+   "end": 22.583,
+   "words": [
+    {
+     "w": "Ten",
+     "t": 16.057
+    },
+    {
+     "w": "small",
+     "t": 16.344
+    },
+    {
+     "w": "flags.",
+     "t": 16.744
+    },
+    {
+     "w": "The",
+     "t": 17.317
+    },
+    {
+     "w": "more",
+     "t": 17.603
+    },
+    {
+     "w": "that",
+     "t": 17.946
+    },
+    {
+     "w": "light",
+     "t": 18.29
+    },
+    {
+     "w": "up,",
+     "t": 18.691
+    },
+    {
+     "w": "the",
+     "t": 19.091
+    },
+    {
+     "w": "more",
+     "t": 19.377
+    },
+    {
+     "w": "that",
+     "t": 19.721
+    },
+    {
+     "w": "habit",
+     "t": 20.064
+    },
+    {
+     "w": "hurts",
+     "t": 20.465
+    },
+    {
+     "w": "the",
+     "t": 20.866
+    },
+    {
+     "w": "person",
+     "t": 21.152
+    },
+    {
+     "w": "loving",
+     "t": 21.61
+    },
+    {
+     "w": "them.",
+     "t": 22.068
+    }
+   ]
+  },
+  {
+   "id": "in5",
+   "text": "And one sign didn't come with one flag. They came with three.",
+   "pre": 0.6,
+   "start": 23.483,
+   "end": 27.676,
+   "words": [
+    {
+     "w": "And",
+     "t": 23.483
+    },
+    {
+     "w": "one",
+     "t": 23.752
+    },
+    {
+     "w": "sign",
+     "t": 24.021
+    },
+    {
+     "w": "didn't",
+     "t": 24.343
+    },
+    {
+     "w": "come",
+     "t": 24.773
+    },
+    {
+     "w": "with",
+     "t": 25.096
+    },
+    {
+     "w": "one",
+     "t": 25.418
+    },
+    {
+     "w": "flag.",
+     "t": 25.687
+    },
+    {
+     "w": "They",
+     "t": 26.171
+    },
+    {
+     "w": "came",
+     "t": 26.493
+    },
+    {
+     "w": "with",
+     "t": 26.816
+    },
+    {
+     "w": "three.",
+     "t": 27.138
+    }
+   ]
+  },
+  {
+   "id": "in6",
+   "text": "Listen for your Sun sign, and if you know it, your rising sign too. That's the one people meet first.",
+   "pre": 0.4,
+   "start": 28.376,
+   "end": 36.2,
+   "words": [
+    {
+     "w": "Listen",
+     "t": 28.376
+    },
+    {
+     "w": "for",
+     "t": 28.857
+    },
+    {
+     "w": "your",
+     "t": 29.158
+    },
+    {
+     "w": "Sun",
+     "t": 29.519
+    },
+    {
+     "w": "sign,",
+     "t": 29.82
+    },
+    {
+     "w": "and",
+     "t": 30.362
+    },
+    {
+     "w": "if",
+     "t": 30.663
+    },
+    {
+     "w": "you",
+     "t": 30.904
+    },
+    {
+     "w": "know",
+     "t": 31.204
+    },
+    {
+     "w": "it,",
+     "t": 31.566
+    },
+    {
+     "w": "your",
+     "t": 31.987
+    },
+    {
+     "w": "rising",
+     "t": 32.348
+    },
+    {
+     "w": "sign",
+     "t": 32.83
+    },
+    {
+     "w": "too.",
+     "t": 33.191
+    },
+    {
+     "w": "That's",
+     "t": 33.672
+    },
+    {
+     "w": "the",
+     "t": 34.154
+    },
+    {
+     "w": "one",
+     "t": 34.455
+    },
+    {
+     "w": "people",
+     "t": 34.756
+    },
+    {
+     "w": "meet",
+     "t": 35.237
+    },
+    {
+     "w": "first.",
+     "t": 35.598
+    }
+   ]
+  },
+  {
+   "id": "in7",
+   "text": "Here's how I scored it: how quietly it hurts, how long it lasts, and how hard it is for them to see it in themselves.",
+   "pre": 0.3,
+   "start": 36.8,
+   "end": 45.63,
+   "words": [
+    {
+     "w": "Here's",
+     "t": 36.8
+    },
+    {
+     "w": "how",
+     "t": 37.277
+    },
+    {
+     "w": "I",
+     "t": 37.576
+    },
+    {
+     "w": "scored",
+     "t": 37.755
+    },
+    {
+     "w": "it:",
+     "t": 38.232
+    },
+    {
+     "w": "how",
+     "t": 38.471
+    },
+    {
+     "w": "quietly",
+     "t": 38.769
+    },
+    {
+     "w": "it",
+     "t": 39.306
+    },
+    {
+     "w": "hurts,",
+     "t": 39.545
+    },
+    {
+     "w": "how",
+     "t": 40.141
+    },
+    {
+     "w": "long",
+     "t": 40.44
+    },
+    {
+     "w": "it",
+     "t": 40.798
+    },
+    {
+     "w": "lasts,",
+     "t": 41.036
+    },
+    {
+     "w": "and",
+     "t": 41.633
+    },
+    {
+     "w": "how",
+     "t": 41.931
+    },
+    {
+     "w": "hard",
+     "t": 42.229
+    },
+    {
+     "w": "it",
+     "t": 42.587
+    },
+    {
+     "w": "is",
+     "t": 42.826
+    },
+    {
+     "w": "for",
+     "t": 43.065
+    },
+    {
+     "w": "them",
+     "t": 43.363
+    },
+    {
+     "w": "to",
+     "t": 43.721
+    },
+    {
+     "w": "see",
+     "t": 43.96
+    },
+    {
+     "w": "it",
+     "t": 44.258
+    },
+    {
+     "w": "in",
+     "t": 44.497
+    },
+    {
+     "w": "themselves.",
+     "t": 44.735
+    }
+   ]
+  },
+  {
+   "id": "in8",
+   "text": "We start with the lightest flag in the room.",
+   "pre": 0.2,
+   "start": 46.13,
+   "end": 48.729,
+   "words": [
+    {
+     "w": "We",
+     "t": 46.13
+    },
+    {
+     "w": "start",
+     "t": 46.316
+    },
+    {
+     "w": "with",
+     "t": 46.641
+    },
+    {
+     "w": "the",
+     "t": 46.919
+    },
+    {
+     "w": "lightest",
+     "t": 47.151
+    },
+    {
+     "w": "flag",
+     "t": 47.615
+    },
+    {
+     "w": "in",
+     "t": 47.894
+    },
+    {
+     "w": "the",
+     "t": 48.079
+    },
+    {
+     "w": "room.",
+     "t": 48.312
+    }
+   ]
+  },
+  {
+   "id": "sa1",
+   "text": "Let's do something this weekend.",
+   "pre": 1.2,
+   "start": 50.229,
+   "end": 52.032,
+   "words": [
+    {
+     "w": "Let's",
+     "t": 50.229
+    },
+    {
+     "w": "do",
+     "t": 50.545
+    },
+    {
+     "w": "something",
+     "t": 50.725
+    },
+    {
+     "w": "this",
+     "t": 51.221
+    },
+    {
+     "w": "weekend.",
+     "t": 51.491
+    }
+   ]
+  },
+  {
+   "id": "sa2",
+   "text": "And then the weekend comes, and Sagittarius is somewhere else. Maybe another city.",
+   "pre": 0.2,
+   "start": 52.532,
+   "end": 58.715,
+   "words": [
+    {
+     "w": "And",
+     "t": 52.532
+    },
+    {
+     "w": "then",
+     "t": 52.835
+    },
+    {
+     "w": "the",
+     "t": 53.198
+    },
+    {
+     "w": "weekend",
+     "t": 53.502
+    },
+    {
+     "w": "comes,",
+     "t": 54.047
+    },
+    {
+     "w": "and",
+     "t": 54.653
+    },
+    {
+     "w": "Sagittarius",
+     "t": 54.957
+    },
+    {
+     "w": "is",
+     "t": 55.745
+    },
+    {
+     "w": "somewhere",
+     "t": 55.987
+    },
+    {
+     "w": "else.",
+     "t": 56.654
+    },
+    {
+     "w": "Maybe",
+     "t": 57.2
+    },
+    {
+     "w": "another",
+     "t": 57.624
+    },
+    {
+     "w": "city.",
+     "t": 58.17
+    }
+   ]
+  },
+  {
+   "id": "sa3",
+   "text": "The red flag is the exit they keep open.",
+   "pre": 0.3,
+   "start": 59.315,
+   "end": 62.357,
+   "words": [
+    {
+     "w": "The",
+     "t": 59.315
+    },
+    {
+     "w": "red",
+     "t": 59.608
+    },
+    {
+     "w": "flag",
+     "t": 59.9
+    },
+    {
+     "w": "is",
+     "t": 60.251
+    },
+    {
+     "w": "the",
+     "t": 60.485
+    },
+    {
+     "w": "exit",
+     "t": 60.778
+    },
+    {
+     "w": "they",
+     "t": 61.129
+    },
+    {
+     "w": "keep",
+     "t": 61.48
+    },
+    {
+     "w": "open.",
+     "t": 61.83
+    }
+   ]
+  },
+  {
+   "id": "sa4",
+   "text": "Plans change at the last minute. Commitment talk gets a joke. And when they're honest, they're honest enough to sting.",
+   "start": 62.657,
+   "end": 71.493,
+   "words": [
+    {
+     "w": "Plans",
+     "t": 62.657
+    },
+    {
+     "w": "change",
+     "t": 63.078
+    },
+    {
+     "w": "at",
+     "t": 63.558
+    },
+    {
+     "w": "the",
+     "t": 63.799
+    },
+    {
+     "w": "last",
+     "t": 64.099
+    },
+    {
+     "w": "minute.",
+     "t": 64.46
+    },
+    {
+     "w": "Commitment",
+     "t": 65.121
+    },
+    {
+     "w": "talk",
+     "t": 65.843
+    },
+    {
+     "w": "gets",
+     "t": 66.203
+    },
+    {
+     "w": "a",
+     "t": 66.564
+    },
+    {
+     "w": "joke.",
+     "t": 66.744
+    },
+    {
+     "w": "And",
+     "t": 67.285
+    },
+    {
+     "w": "when",
+     "t": 67.586
+    },
+    {
+     "w": "they're",
+     "t": 67.947
+    },
+    {
+     "w": "honest,",
+     "t": 68.488
+    },
+    {
+     "w": "they're",
+     "t": 69.149
+    },
+    {
+     "w": "honest",
+     "t": 69.69
+    },
+    {
+     "w": "enough",
+     "t": 70.171
+    },
+    {
+     "w": "to",
+     "t": 70.651
+    },
+    {
+     "w": "sting.",
+     "t": 70.892
+    }
+   ]
+  },
+  {
+   "id": "sa5",
+   "text": "Red flag level: three out of ten. It's loud, but it's rarely cruel.",
+   "pre": 0.5,
+   "start": 72.293,
+   "end": 77.486,
+   "words": [
+    {
+     "w": "Red",
+     "t": 72.293
+    },
+    {
+     "w": "flag",
+     "t": 72.595
+    },
+    {
+     "w": "level:",
+     "t": 72.957
+    },
+    {
+     "w": "three",
+     "t": 73.38
+    },
+    {
+     "w": "out",
+     "t": 73.803
+    },
+    {
+     "w": "of",
+     "t": 74.104
+    },
+    {
+     "w": "ten.",
+     "t": 74.346
+    },
+    {
+     "w": "It's",
+     "t": 74.829
+    },
+    {
+     "w": "loud,",
+     "t": 75.191
+    },
+    {
+     "w": "but",
+     "t": 75.735
+    },
+    {
+     "w": "it's",
+     "t": 76.037
+    },
+    {
+     "w": "rarely",
+     "t": 76.399
+    },
+    {
+     "w": "cruel.",
+     "t": 76.882
+    }
+   ]
+  },
+  {
+   "id": "sa6",
+   "text": "Because the wound under it is simple: Sagittarius is scared that love means a smaller life.",
+   "pre": 0.3,
+   "start": 78.086,
+   "end": 85.278,
+   "words": [
+    {
+     "w": "Because",
+     "t": 78.086
+    },
+    {
+     "w": "the",
+     "t": 78.68
+    },
+    {
+     "w": "wound",
+     "t": 79.01
+    },
+    {
+     "w": "under",
+     "t": 79.472
+    },
+    {
+     "w": "it",
+     "t": 79.933
+    },
+    {
+     "w": "is",
+     "t": 80.197
+    },
+    {
+     "w": "simple:",
+     "t": 80.461
+    },
+    {
+     "w": "Sagittarius",
+     "t": 80.989
+    },
+    {
+     "w": "is",
+     "t": 81.847
+    },
+    {
+     "w": "scared",
+     "t": 82.111
+    },
+    {
+     "w": "that",
+     "t": 82.639
+    },
+    {
+     "w": "love",
+     "t": 83.035
+    },
+    {
+     "w": "means",
+     "t": 83.431
+    },
+    {
+     "w": "a",
+     "t": 83.893
+    },
+    {
+     "w": "smaller",
+     "t": 84.091
+    },
+    {
+     "w": "life.",
+     "t": 84.684
+    }
+   ]
+  },
+  {
+   "id": "sa7",
+   "text": "Show them it can mean a bigger one, and they stop packing.",
+   "start": 85.578,
+   "end": 89.124,
+   "words": [
+    {
+     "w": "Show",
+     "t": 85.578
+    },
+    {
+     "w": "them",
+     "t": 85.862
+    },
+    {
+     "w": "it",
+     "t": 86.146
+    },
+    {
+     "w": "can",
+     "t": 86.335
+    },
+    {
+     "w": "mean",
+     "t": 86.571
+    },
+    {
+     "w": "a",
+     "t": 86.855
+    },
+    {
+     "w": "bigger",
+     "t": 86.996
+    },
+    {
+     "w": "one,",
+     "t": 87.375
+    },
+    {
+     "w": "and",
+     "t": 87.753
+    },
+    {
+     "w": "they",
+     "t": 87.989
+    },
+    {
+     "w": "stop",
+     "t": 88.273
+    },
+    {
+     "w": "packing.",
+     "t": 88.556
+    }
+   ]
+  },
+  {
+   "id": "sa8",
+   "text": "And the green flag? They'll never lie to you to keep you comfortable.",
+   "pre": 0.3,
+   "start": 89.724,
+   "end": 94.169,
+   "words": [
+    {
+     "w": "And",
+     "t": 89.724
+    },
+    {
+     "w": "the",
+     "t": 89.979
+    },
+    {
+     "w": "green",
+     "t": 90.235
+    },
+    {
+     "w": "flag?",
+     "t": 90.592
+    },
+    {
+     "w": "They'll",
+     "t": 91.052
+    },
+    {
+     "w": "never",
+     "t": 91.512
+    },
+    {
+     "w": "lie",
+     "t": 91.869
+    },
+    {
+     "w": "to",
+     "t": 92.125
+    },
+    {
+     "w": "you",
+     "t": 92.329
+    },
+    {
+     "w": "to",
+     "t": 92.585
+    },
+    {
+     "w": "keep",
+     "t": 92.789
+    },
+    {
+     "w": "you",
+     "t": 93.096
+    },
+    {
+     "w": "comfortable.",
+     "t": 93.351
+    }
+   ]
+  },
+  {
+   "id": "ge1",
+   "text": "Have you ever had a whole conversation with Gemini and still not known how they feel?",
+   "pre": 1.2,
+   "start": 95.669,
+   "end": 101.799,
+   "words": [
+    {
+     "w": "Have",
+     "t": 95.669
+    },
+    {
+     "w": "you",
+     "t": 96.022
+    },
+    {
+     "w": "ever",
+     "t": 96.317
+    },
+    {
+     "w": "had",
+     "t": 96.671
+    },
+    {
+     "w": "a",
+     "t": 96.966
+    },
+    {
+     "w": "whole",
+     "t": 97.142
+    },
+    {
+     "w": "conversation",
+     "t": 97.555
+    },
+    {
+     "w": "with",
+     "t": 98.38
+    },
+    {
+     "w": "Gemini",
+     "t": 98.734
+    },
+    {
+     "w": "and",
+     "t": 99.206
+    },
+    {
+     "w": "still",
+     "t": 99.5
+    },
+    {
+     "w": "not",
+     "t": 99.913
+    },
+    {
+     "w": "known",
+     "t": 100.208
+    },
+    {
+     "w": "how",
+     "t": 100.62
+    },
+    {
+     "w": "they",
+     "t": 100.915
+    },
+    {
+     "w": "feel?",
+     "t": 101.269
+    }
+   ]
+  },
+  {
+   "id": "ge2",
+   "text": "That's the flag. Mixed signals. Warm on Tuesday, light as air on Thursday.",
+   "pre": 0.3,
+   "start": 102.399,
+   "end": 108.5,
+   "words": [
+    {
+     "w": "That's",
+     "t": 102.399
+    },
+    {
+     "w": "the",
+     "t": 102.908
+    },
+    {
+     "w": "flag.",
+     "t": 103.226
+    },
+    {
+     "w": "Mixed",
+     "t": 103.797
+    },
+    {
+     "w": "signals.",
+     "t": 104.242
+    },
+    {
+     "w": "Warm",
+     "t": 105.005
+    },
+    {
+     "w": "on",
+     "t": 105.386
+    },
+    {
+     "w": "Tuesday,",
+     "t": 105.64
+    },
+    {
+     "w": "light",
+     "t": 106.403
+    },
+    {
+     "w": "as",
+     "t": 106.848
+    },
+    {
+     "w": "air",
+     "t": 107.102
+    },
+    {
+     "w": "on",
+     "t": 107.42
+    },
+    {
+     "w": "Thursday.",
+     "t": 107.674
+    }
+   ]
+  },
+  {
+   "id": "ge3",
+   "text": "And when the talk gets deep, they reach for a joke.",
+   "start": 108.8,
+   "end": 111.985,
+   "words": [
+    {
+     "w": "And",
+     "t": 108.8
+    },
+    {
+     "w": "when",
+     "t": 109.038
+    },
+    {
+     "w": "the",
+     "t": 109.323
+    },
+    {
+     "w": "talk",
+     "t": 109.56
+    },
+    {
+     "w": "gets",
+     "t": 109.846
+    },
+    {
+     "w": "deep,",
+     "t": 110.131
+    },
+    {
+     "w": "they",
+     "t": 110.559
+    },
+    {
+     "w": "reach",
+     "t": 110.844
+    },
+    {
+     "w": "for",
+     "t": 111.177
+    },
+    {
+     "w": "a",
+     "t": 111.414
+    },
+    {
+     "w": "joke.",
+     "t": 111.557
+    }
+   ]
+  },
+  {
+   "id": "ge4",
+   "text": "The green flag first, this time: nobody makes a long night feel shorter. Nobody remembers the funny thing you said in March.",
+   "pre": 0.4,
+   "start": 112.685,
+   "end": 122.453,
+   "words": [
+    {
+     "w": "The",
+     "t": 112.685
+    },
+    {
+     "w": "green",
+     "t": 113.006
+    },
+    {
+     "w": "flag",
+     "t": 113.456
+    },
+    {
+     "w": "first,",
+     "t": 113.841
+    },
+    {
+     "w": "this",
+     "t": 114.484
+    },
+    {
+     "w": "time:",
+     "t": 114.87
+    },
+    {
+     "w": "nobody",
+     "t": 115.255
+    },
+    {
+     "w": "makes",
+     "t": 115.769
+    },
+    {
+     "w": "a",
+     "t": 116.219
+    },
+    {
+     "w": "long",
+     "t": 116.412
+    },
+    {
+     "w": "night",
+     "t": 116.798
+    },
+    {
+     "w": "feel",
+     "t": 117.248
+    },
+    {
+     "w": "shorter.",
+     "t": 117.633
+    },
+    {
+     "w": "Nobody",
+     "t": 118.404
+    },
+    {
+     "w": "remembers",
+     "t": 118.919
+    },
+    {
+     "w": "the",
+     "t": 119.626
+    },
+    {
+     "w": "funny",
+     "t": 119.947
+    },
+    {
+     "w": "thing",
+     "t": 120.397
+    },
+    {
+     "w": "you",
+     "t": 120.847
+    },
+    {
+     "w": "said",
+     "t": 121.168
+    },
+    {
+     "w": "in",
+     "t": 121.554
+    },
+    {
+     "w": "March.",
+     "t": 121.811
+    }
+   ]
+  },
+  {
+   "id": "ge5",
+   "text": "Underneath, Gemini is a mind that never sits still, so being pinned to one feeling feels like losing the others.",
+   "pre": 0.3,
+   "start": 123.053,
+   "end": 132.26,
+   "words": [
+    {
+     "w": "Underneath,",
+     "t": 123.053
+    },
+    {
+     "w": "Gemini",
+     "t": 124.047
+    },
+    {
+     "w": "is",
+     "t": 124.577
+    },
+    {
+     "w": "a",
+     "t": 124.842
+    },
+    {
+     "w": "mind",
+     "t": 125.04
+    },
+    {
+     "w": "that",
+     "t": 125.438
+    },
+    {
+     "w": "never",
+     "t": 125.835
+    },
+    {
+     "w": "sits",
+     "t": 126.299
+    },
+    {
+     "w": "still,",
+     "t": 126.696
+    },
+    {
+     "w": "so",
+     "t": 127.359
+    },
+    {
+     "w": "being",
+     "t": 127.624
+    },
+    {
+     "w": "pinned",
+     "t": 128.087
+    },
+    {
+     "w": "to",
+     "t": 128.617
+    },
+    {
+     "w": "one",
+     "t": 128.882
+    },
+    {
+     "w": "feeling",
+     "t": 129.213
+    },
+    {
+     "w": "feels",
+     "t": 129.81
+    },
+    {
+     "w": "like",
+     "t": 130.273
+    },
+    {
+     "w": "losing",
+     "t": 130.671
+    },
+    {
+     "w": "the",
+     "t": 131.201
+    },
+    {
+     "w": "others.",
+     "t": 131.532
+    }
+   ]
+  },
+  {
+   "id": "ge6",
+   "text": "Four out of ten. Confusing, yes. Cold, almost never.",
+   "pre": 0.5,
+   "start": 133.06,
+   "end": 138.065,
+   "words": [
+    {
+     "w": "Four",
+     "t": 133.06
+    },
+    {
+     "w": "out",
+     "t": 133.477
+    },
+    {
+     "w": "of",
+     "t": 133.825
+    },
+    {
+     "w": "ten.",
+     "t": 134.103
+    },
+    {
+     "w": "Confusing,",
+     "t": 134.659
+    },
+    {
+     "w": "yes.",
+     "t": 135.632
+    },
+    {
+     "w": "Cold,",
+     "t": 136.188
+    },
+    {
+     "w": "almost",
+     "t": 136.814
+    },
+    {
+     "w": "never.",
+     "t": 137.37
+    }
+   ]
+  },
+  {
+   "id": "ge7",
+   "text": "Ask them a direct question, and wait. They usually answer the second time.",
+   "pre": 0.2,
+   "start": 138.565,
+   "end": 144.18,
+   "words": [
+    {
+     "w": "Ask",
+     "t": 138.565
+    },
+    {
+     "w": "them",
+     "t": 138.864
+    },
+    {
+     "w": "a",
+     "t": 139.222
+    },
+    {
+     "w": "direct",
+     "t": 139.401
+    },
+    {
+     "w": "question,",
+     "t": 139.879
+    },
+    {
+     "w": "and",
+     "t": 140.656
+    },
+    {
+     "w": "wait.",
+     "t": 140.955
+    },
+    {
+     "w": "They",
+     "t": 141.492
+    },
+    {
+     "w": "usually",
+     "t": 141.851
+    },
+    {
+     "w": "answer",
+     "t": 142.388
+    },
+    {
+     "w": "the",
+     "t": 142.866
+    },
+    {
+     "w": "second",
+     "t": 143.165
+    },
+    {
+     "w": "time.",
+     "t": 143.643
+    }
+   ]
+  },
+  {
+   "id": "ar1",
+   "text": "I'm not mad. I'm just, done talking about it.",
+   "pre": 1.2,
+   "start": 145.68,
+   "end": 149.22,
+   "words": [
+    {
+     "w": "I'm",
+     "t": 145.68
+    },
+    {
+     "w": "not",
+     "t": 145.971
+    },
+    {
+     "w": "mad.",
+     "t": 146.261
+    },
+    {
+     "w": "I'm",
+     "t": 146.725
+    },
+    {
+     "w": "just,",
+     "t": 147.015
+    },
+    {
+     "w": "done",
+     "t": 147.537
+    },
+    {
+     "w": "talking",
+     "t": 147.885
+    },
+    {
+     "w": "about",
+     "t": 148.408
+    },
+    {
+     "w": "it.",
+     "t": 148.814
+    }
+   ]
+  },
+  {
+   "id": "ar2",
+   "text": "Aries is the sign that starts a fire and walks out before the smoke.",
+   "pre": 0.4,
+   "start": 149.92,
+   "end": 155.147,
+   "words": [
+    {
+     "w": "Aries",
+     "t": 149.92
+    },
+    {
+     "w": "is",
+     "t": 150.351
+    },
+    {
+     "w": "the",
+     "t": 150.597
+    },
+    {
+     "w": "sign",
+     "t": 150.904
+    },
+    {
+     "w": "that",
+     "t": 151.273
+    },
+    {
+     "w": "starts",
+     "t": 151.642
+    },
+    {
+     "w": "a",
+     "t": 152.134
+    },
+    {
+     "w": "fire",
+     "t": 152.318
+    },
+    {
+     "w": "and",
+     "t": 152.687
+    },
+    {
+     "w": "walks",
+     "t": 152.995
+    },
+    {
+     "w": "out",
+     "t": 153.425
+    },
+    {
+     "w": "before",
+     "t": 153.733
+    },
+    {
+     "w": "the",
+     "t": 154.225
+    },
+    {
+     "w": "smoke.",
+     "t": 154.532
+    }
+   ]
+  },
+  {
+   "id": "ar3",
+   "text": "The red flag is speed. Speed to anger, speed to decide, and sometimes, speed to lose interest once the chase is over.",
+   "start": 155.447,
+   "end": 165.789,
+   "words": [
+    {
+     "w": "The",
+     "t": 155.447
+    },
+    {
+     "w": "red",
+     "t": 155.792
+    },
+    {
+     "w": "flag",
+     "t": 156.137
+    },
+    {
+     "w": "is",
+     "t": 156.55
+    },
+    {
+     "w": "speed.",
+     "t": 156.826
+    },
+    {
+     "w": "Speed",
+     "t": 157.516
+    },
+    {
+     "w": "to",
+     "t": 157.998
+    },
+    {
+     "w": "anger,",
+     "t": 158.274
+    },
+    {
+     "w": "speed",
+     "t": 158.964
+    },
+    {
+     "w": "to",
+     "t": 159.446
+    },
+    {
+     "w": "decide,",
+     "t": 159.722
+    },
+    {
+     "w": "and",
+     "t": 160.48
+    },
+    {
+     "w": "sometimes,",
+     "t": 160.825
+    },
+    {
+     "w": "speed",
+     "t": 161.79
+    },
+    {
+     "w": "to",
+     "t": 162.273
+    },
+    {
+     "w": "lose",
+     "t": 162.549
+    },
+    {
+     "w": "interest",
+     "t": 162.963
+    },
+    {
+     "w": "once",
+     "t": 163.652
+    },
+    {
+     "w": "the",
+     "t": 164.066
+    },
+    {
+     "w": "chase",
+     "t": 164.41
+    },
+    {
+     "w": "is",
+     "t": 164.893
+    },
+    {
+     "w": "over.",
+     "t": 165.169
+    }
+   ]
+  },
+  {
+   "id": "ar4",
+   "text": "Astrologers will tell you Venus, the planet of love, is uncomfortable in Aries. Love wants to wait. Aries wants to win.",
+   "pre": 0.3,
+   "start": 166.389,
+   "end": 177.048,
+   "words": [
+    {
+     "w": "Astrologers",
+     "t": 166.389
+    },
+    {
+     "w": "will",
+     "t": 167.307
+    },
+    {
+     "w": "tell",
+     "t": 167.731
+    },
+    {
+     "w": "you",
+     "t": 168.154
+    },
+    {
+     "w": "Venus,",
+     "t": 168.507
+    },
+    {
+     "w": "the",
+     "t": 169.213
+    },
+    {
+     "w": "planet",
+     "t": 169.566
+    },
+    {
+     "w": "of",
+     "t": 170.13
+    },
+    {
+     "w": "love,",
+     "t": 170.413
+    },
+    {
+     "w": "is",
+     "t": 171.048
+    },
+    {
+     "w": "uncomfortable",
+     "t": 171.33
+    },
+    {
+     "w": "in",
+     "t": 172.389
+    },
+    {
+     "w": "Aries.",
+     "t": 172.672
+    },
+    {
+     "w": "Love",
+     "t": 173.377
+    },
+    {
+     "w": "wants",
+     "t": 173.801
+    },
+    {
+     "w": "to",
+     "t": 174.295
+    },
+    {
+     "w": "wait.",
+     "t": 174.577
+    },
+    {
+     "w": "Aries",
+     "t": 175.213
+    },
+    {
+     "w": "wants",
+     "t": 175.707
+    },
+    {
+     "w": "to",
+     "t": 176.201
+    },
+    {
+     "w": "win.",
+     "t": 176.483
+    }
+   ]
+  },
+  {
+   "id": "ar5",
+   "text": "Five out of ten. The temper is quick, but so is the forgiveness. They don't keep a list.",
+   "pre": 0.5,
+   "start": 177.848,
+   "end": 184.789,
+   "words": [
+    {
+     "w": "Five",
+     "t": 177.848
+    },
+    {
+     "w": "out",
+     "t": 178.21
+    },
+    {
+     "w": "of",
+     "t": 178.512
+    },
+    {
+     "w": "ten.",
+     "t": 178.753
+    },
+    {
+     "w": "The",
+     "t": 179.236
+    },
+    {
+     "w": "temper",
+     "t": 179.538
+    },
+    {
+     "w": "is",
+     "t": 180.021
+    },
+    {
+     "w": "quick,",
+     "t": 180.262
+    },
+    {
+     "w": "but",
+     "t": 180.866
+    },
+    {
+     "w": "so",
+     "t": 181.167
+    },
+    {
+     "w": "is",
+     "t": 181.409
+    },
+    {
+     "w": "the",
+     "t": 181.65
+    },
+    {
+     "w": "forgiveness.",
+     "t": 181.952
+    },
+    {
+     "w": "They",
+     "t": 182.918
+    },
+    {
+     "w": "don't",
+     "t": 183.28
+    },
+    {
+     "w": "keep",
+     "t": 183.702
+    },
+    {
+     "w": "a",
+     "t": 184.064
+    },
+    {
+     "w": "list.",
+     "t": 184.245
+    }
+   ]
+  },
+  {
+   "id": "ar6",
+   "text": "What's under it? Aries learned early that if you hesitate, you get left behind.",
+   "pre": 0.3,
+   "start": 185.389,
+   "end": 191.366,
+   "words": [
+    {
+     "w": "What's",
+     "t": 185.389
+    },
+    {
+     "w": "under",
+     "t": 185.867
+    },
+    {
+     "w": "it?",
+     "t": 186.285
+    },
+    {
+     "w": "Aries",
+     "t": 186.704
+    },
+    {
+     "w": "learned",
+     "t": 187.122
+    },
+    {
+     "w": "early",
+     "t": 187.66
+    },
+    {
+     "w": "that",
+     "t": 188.078
+    },
+    {
+     "w": "if",
+     "t": 188.437
+    },
+    {
+     "w": "you",
+     "t": 188.676
+    },
+    {
+     "w": "hesitate,",
+     "t": 188.975
+    },
+    {
+     "w": "you",
+     "t": 189.752
+    },
+    {
+     "w": "get",
+     "t": 190.051
+    },
+    {
+     "w": "left",
+     "t": 190.35
+    },
+    {
+     "w": "behind.",
+     "t": 190.708
+    }
+   ]
+  },
+  {
+   "id": "ar7",
+   "text": "Slow down with them, and they'll slow down with you.",
+   "start": 191.666,
+   "end": 195.003,
+   "words": [
+    {
+     "w": "Slow",
+     "t": 191.666
+    },
+    {
+     "w": "down",
+     "t": 191.965
+    },
+    {
+     "w": "with",
+     "t": 192.264
+    },
+    {
+     "w": "them,",
+     "t": 192.562
+    },
+    {
+     "w": "and",
+     "t": 193.011
+    },
+    {
+     "w": "they'll",
+     "t": 193.26
+    },
+    {
+     "w": "slow",
+     "t": 193.708
+    },
+    {
+     "w": "down",
+     "t": 194.007
+    },
+    {
+     "w": "with",
+     "t": 194.306
+    },
+    {
+     "w": "you.",
+     "t": 194.605
+    }
+   ]
+  },
+  {
+   "id": "le1",
+   "text": "Leo loves like a stage light. Warm, generous, impossible to miss.",
+   "pre": 1.2,
+   "start": 196.503,
+   "end": 202.319,
+   "words": [
+    {
+     "w": "Leo",
+     "t": 196.503
+    },
+    {
+     "w": "loves",
+     "t": 196.845
+    },
+    {
+     "w": "like",
+     "t": 197.324
+    },
+    {
+     "w": "a",
+     "t": 197.735
+    },
+    {
+     "w": "stage",
+     "t": 197.94
+    },
+    {
+     "w": "light.",
+     "t": 198.419
+    },
+    {
+     "w": "Warm,",
+     "t": 199.103
+    },
+    {
+     "w": "generous,",
+     "t": 199.719
+    },
+    {
+     "w": "impossible",
+     "t": 200.609
+    },
+    {
+     "w": "to",
+     "t": 201.43
+    },
+    {
+     "w": "miss.",
+     "t": 201.703
+    }
+   ]
+  },
+  {
+   "id": "le2",
+   "text": "And the flag is that the light has to come back.",
+   "pre": 0.3,
+   "start": 202.919,
+   "end": 205.867,
+   "words": [
+    {
+     "w": "And",
+     "t": 202.919
+    },
+    {
+     "w": "the",
+     "t": 203.157
+    },
+    {
+     "w": "flag",
+     "t": 203.395
+    },
+    {
+     "w": "is",
+     "t": 203.68
+    },
+    {
+     "w": "that",
+     "t": 203.87
+    },
+    {
+     "w": "the",
+     "t": 204.155
+    },
+    {
+     "w": "light",
+     "t": 204.393
+    },
+    {
+     "w": "has",
+     "t": 204.726
+    },
+    {
+     "w": "to",
+     "t": 204.964
+    },
+    {
+     "w": "come",
+     "t": 205.154
+    },
+    {
+     "w": "back.",
+     "t": 205.439
+    }
+   ]
+  },
+  {
+   "id": "le3",
+   "text": "Leo needs to be noticed, chosen, said out loud. And when there's a fight, pride stands at the door: they will rarely be the first to say sorry.",
+   "start": 206.167,
+   "end": 217.243,
+   "words": [
+    {
+     "w": "Leo",
+     "t": 206.167
+    },
+    {
+     "w": "needs",
+     "t": 206.473
+    },
+    {
+     "w": "to",
+     "t": 206.901
+    },
+    {
+     "w": "be",
+     "t": 207.146
+    },
+    {
+     "w": "noticed,",
+     "t": 207.391
+    },
+    {
+     "w": "chosen,",
+     "t": 208.125
+    },
+    {
+     "w": "said",
+     "t": 208.798
+    },
+    {
+     "w": "out",
+     "t": 209.165
+    },
+    {
+     "w": "loud.",
+     "t": 209.471
+    },
+    {
+     "w": "And",
+     "t": 210.022
+    },
+    {
+     "w": "when",
+     "t": 210.328
+    },
+    {
+     "w": "there's",
+     "t": 210.695
+    },
+    {
+     "w": "a",
+     "t": 211.246
+    },
+    {
+     "w": "fight,",
+     "t": 211.43
+    },
+    {
+     "w": "pride",
+     "t": 212.042
+    },
+    {
+     "w": "stands",
+     "t": 212.47
+    },
+    {
+     "w": "at",
+     "t": 212.959
+    },
+    {
+     "w": "the",
+     "t": 213.204
+    },
+    {
+     "w": "door:",
+     "t": 213.51
+    },
+    {
+     "w": "they",
+     "t": 213.877
+    },
+    {
+     "w": "will",
+     "t": 214.245
+    },
+    {
+     "w": "rarely",
+     "t": 214.612
+    },
+    {
+     "w": "be",
+     "t": 215.101
+    },
+    {
+     "w": "the",
+     "t": 215.346
+    },
+    {
+     "w": "first",
+     "t": 215.652
+    },
+    {
+     "w": "to",
+     "t": 216.08
+    },
+    {
+     "w": "say",
+     "t": 216.325
+    },
+    {
+     "w": "sorry.",
+     "t": 216.631
+    }
+   ]
+  },
+  {
+   "id": "le4",
+   "text": "Red flag level: five out of ten. Not because it's small, but because it's honest. You always know where you stand.",
+   "pre": 0.5,
+   "start": 218.043,
+   "end": 227.185,
+   "words": [
+    {
+     "w": "Red",
+     "t": 218.043
+    },
+    {
+     "w": "flag",
+     "t": 218.363
+    },
+    {
+     "w": "level:",
+     "t": 218.746
+    },
+    {
+     "w": "five",
+     "t": 219.194
+    },
+    {
+     "w": "out",
+     "t": 219.577
+    },
+    {
+     "w": "of",
+     "t": 219.897
+    },
+    {
+     "w": "ten.",
+     "t": 220.153
+    },
+    {
+     "w": "Not",
+     "t": 220.664
+    },
+    {
+     "w": "because",
+     "t": 220.984
+    },
+    {
+     "w": "it's",
+     "t": 221.559
+    },
+    {
+     "w": "small,",
+     "t": 221.943
+    },
+    {
+     "w": "but",
+     "t": 222.582
+    },
+    {
+     "w": "because",
+     "t": 222.902
+    },
+    {
+     "w": "it's",
+     "t": 223.477
+    },
+    {
+     "w": "honest.",
+     "t": 223.86
+    },
+    {
+     "w": "You",
+     "t": 224.564
+    },
+    {
+     "w": "always",
+     "t": 224.883
+    },
+    {
+     "w": "know",
+     "t": 225.395
+    },
+    {
+     "w": "where",
+     "t": 225.778
+    },
+    {
+     "w": "you",
+     "t": 226.226
+    },
+    {
+     "w": "stand.",
+     "t": 226.545
+    }
+   ]
+  },
+  {
+   "id": "le5",
+   "text": "The wound is that being loved quietly has never felt like being loved at all.",
+   "pre": 0.3,
+   "start": 227.785,
+   "end": 233.886,
+   "words": [
+    {
+     "w": "The",
+     "t": 227.785
+    },
+    {
+     "w": "wound",
+     "t": 228.106
+    },
+    {
+     "w": "is",
+     "t": 228.555
+    },
+    {
+     "w": "that",
+     "t": 228.812
+    },
+    {
+     "w": "being",
+     "t": 229.198
+    },
+    {
+     "w": "loved",
+     "t": 229.647
+    },
+    {
+     "w": "quietly",
+     "t": 230.097
+    },
+    {
+     "w": "has",
+     "t": 230.675
+    },
+    {
+     "w": "never",
+     "t": 230.996
+    },
+    {
+     "w": "felt",
+     "t": 231.445
+    },
+    {
+     "w": "like",
+     "t": 231.831
+    },
+    {
+     "w": "being",
+     "t": 232.216
+    },
+    {
+     "w": "loved",
+     "t": 232.666
+    },
+    {
+     "w": "at",
+     "t": 233.115
+    },
+    {
+     "w": "all.",
+     "t": 233.372
+    }
+   ]
+  },
+  {
+   "id": "le6",
+   "text": "The green flag: nobody will defend you louder in a room you're not in.",
+   "start": 234.186,
+   "end": 239.164,
+   "words": [
+    {
+     "w": "The",
+     "t": 234.186
+    },
+    {
+     "w": "green",
+     "t": 234.475
+    },
+    {
+     "w": "flag:",
+     "t": 234.88
+    },
+    {
+     "w": "nobody",
+     "t": 235.228
+    },
+    {
+     "w": "will",
+     "t": 235.691
+    },
+    {
+     "w": "defend",
+     "t": 236.038
+    },
+    {
+     "w": "you",
+     "t": 236.501
+    },
+    {
+     "w": "louder",
+     "t": 236.791
+    },
+    {
+     "w": "in",
+     "t": 237.254
+    },
+    {
+     "w": "a",
+     "t": 237.485
+    },
+    {
+     "w": "room",
+     "t": 237.659
+    },
+    {
+     "w": "you're",
+     "t": 238.006
+    },
+    {
+     "w": "not",
+     "t": 238.469
+    },
+    {
+     "w": "in.",
+     "t": 238.759
+    }
+   ]
+  },
+  {
+   "id": "lk1",
+   "text": "If one of these already sounded like someone you know, tap like, so this finds the person who needs it.",
+   "pre": 1.0,
+   "start": 240.464,
+   "end": 247.841,
+   "words": [
+    {
+     "w": "If",
+     "t": 240.464
+    },
+    {
+     "w": "one",
+     "t": 240.691
+    },
+    {
+     "w": "of",
+     "t": 240.975
+    },
+    {
+     "w": "these",
+     "t": 241.202
+    },
+    {
+     "w": "already",
+     "t": 241.599
+    },
+    {
+     "w": "sounded",
+     "t": 242.11
+    },
+    {
+     "w": "like",
+     "t": 242.62
+    },
+    {
+     "w": "someone",
+     "t": 242.961
+    },
+    {
+     "w": "you",
+     "t": 243.472
+    },
+    {
+     "w": "know,",
+     "t": 243.755
+    },
+    {
+     "w": "tap",
+     "t": 244.266
+    },
+    {
+     "w": "like,",
+     "t": 244.55
+    },
+    {
+     "w": "so",
+     "t": 245.06
+    },
+    {
+     "w": "this",
+     "t": 245.287
+    },
+    {
+     "w": "finds",
+     "t": 245.628
+    },
+    {
+     "w": "the",
+     "t": 246.025
+    },
+    {
+     "w": "person",
+     "t": 246.309
+    },
+    {
+     "w": "who",
+     "t": 246.763
+    },
+    {
+     "w": "needs",
+     "t": 247.047
+    },
+    {
+     "w": "it.",
+     "t": 247.444
+    }
+   ]
+  },
+  {
+   "id": "lk2",
+   "text": "And subscribe, because the sign with three flags is still waiting at the end.",
+   "start": 248.141,
+   "end": 253.68,
+   "words": [
+    {
+     "w": "And",
+     "t": 248.141
+    },
+    {
+     "w": "subscribe,",
+     "t": 248.429
+    },
+    {
+     "w": "because",
+     "t": 249.237
+    },
+    {
+     "w": "the",
+     "t": 249.757
+    },
+    {
+     "w": "sign",
+     "t": 250.045
+    },
+    {
+     "w": "with",
+     "t": 250.391
+    },
+    {
+     "w": "three",
+     "t": 250.738
+    },
+    {
+     "w": "flags",
+     "t": 251.141
+    },
+    {
+     "w": "is",
+     "t": 251.545
+    },
+    {
+     "w": "still",
+     "t": 251.776
+    },
+    {
+     "w": "waiting",
+     "t": 252.18
+    },
+    {
+     "w": "at",
+     "t": 252.699
+    },
+    {
+     "w": "the",
+     "t": 252.93
+    },
+    {
+     "w": "end.",
+     "t": 253.219
+    }
+   ]
+  },
+  {
+   "id": "li1",
+   "text": "Whatever you want is fine.",
+   "pre": 1.0,
+   "start": 254.98,
+   "end": 256.736,
+   "words": [
+    {
+     "w": "Whatever",
+     "t": 254.98
+    },
+    {
+     "w": "you",
+     "t": 255.497
+    },
+    {
+     "w": "want",
+     "t": 255.755
+    },
+    {
+     "w": "is",
+     "t": 256.065
+    },
+    {
+     "w": "fine.",
+     "t": 256.271
+    }
+   ]
+  },
+  {
+   "id": "li2",
+   "text": "Are you sure?",
+   "pre": 0.2,
+   "start": 257.236,
+   "end": 258.076,
+   "words": [
+    {
+     "w": "Are",
+     "t": 257.236
+    },
+    {
+     "w": "you",
+     "t": 257.457
+    },
+    {
+     "w": "sure?",
+     "t": 257.678
+    }
+   ]
+  },
+  {
+   "id": "li3",
+   "text": "I'm sure.",
+   "pre": 0.2,
+   "start": 258.576,
+   "end": 259.293,
+   "words": [
+    {
+     "w": "I'm",
+     "t": 258.576
+    },
+    {
+     "w": "sure.",
+     "t": 258.832
+    }
+   ]
+  },
+  {
+   "id": "li4",
+   "text": "They are not sure.",
+   "pre": 0.4,
+   "start": 259.993,
+   "end": 261.042,
+   "words": [
+    {
+     "w": "They",
+     "t": 259.993
+    },
+    {
+     "w": "are",
+     "t": 260.245
+    },
+    {
+     "w": "not",
+     "t": 260.455
+    },
+    {
+     "w": "sure.",
+     "t": 260.664
+    }
+   ]
+  },
+  {
+   "id": "li5",
+   "text": "Libra's red flag is that they keep the peace by losing themselves. People pleasing, a yes that means maybe, decisions that drift for weeks.",
+   "pre": 0.3,
+   "start": 261.642,
+   "end": 272.939,
+   "words": [
+    {
+     "w": "Libra's",
+     "t": 261.642
+    },
+    {
+     "w": "red",
+     "t": 262.233
+    },
+    {
+     "w": "flag",
+     "t": 262.561
+    },
+    {
+     "w": "is",
+     "t": 262.955
+    },
+    {
+     "w": "that",
+     "t": 263.218
+    },
+    {
+     "w": "they",
+     "t": 263.612
+    },
+    {
+     "w": "keep",
+     "t": 264.006
+    },
+    {
+     "w": "the",
+     "t": 264.4
+    },
+    {
+     "w": "peace",
+     "t": 264.729
+    },
+    {
+     "w": "by",
+     "t": 265.189
+    },
+    {
+     "w": "losing",
+     "t": 265.451
+    },
+    {
+     "w": "themselves.",
+     "t": 265.977
+    },
+    {
+     "w": "People",
+     "t": 266.962
+    },
+    {
+     "w": "pleasing,",
+     "t": 267.487
+    },
+    {
+     "w": "a",
+     "t": 268.341
+    },
+    {
+     "w": "yes",
+     "t": 268.538
+    },
+    {
+     "w": "that",
+     "t": 268.867
+    },
+    {
+     "w": "means",
+     "t": 269.261
+    },
+    {
+     "w": "maybe,",
+     "t": 269.721
+    },
+    {
+     "w": "decisions",
+     "t": 270.377
+    },
+    {
+     "w": "that",
+     "t": 271.1
+    },
+    {
+     "w": "drift",
+     "t": 271.494
+    },
+    {
+     "w": "for",
+     "t": 271.954
+    },
+    {
+     "w": "weeks.",
+     "t": 272.282
+    }
+   ]
+  },
+  {
+   "id": "li6",
+   "text": "And the hardest part: some Libras would rather be in the wrong relationship than in no relationship.",
+   "pre": 0.2,
+   "start": 273.439,
+   "end": 280.979,
+   "words": [
+    {
+     "w": "And",
+     "t": 273.439
+    },
+    {
+     "w": "the",
+     "t": 273.756
+    },
+    {
+     "w": "hardest",
+     "t": 274.073
+    },
+    {
+     "w": "part:",
+     "t": 274.643
+    },
+    {
+     "w": "some",
+     "t": 275.023
+    },
+    {
+     "w": "Libras",
+     "t": 275.403
+    },
+    {
+     "w": "would",
+     "t": 275.91
+    },
+    {
+     "w": "rather",
+     "t": 276.354
+    },
+    {
+     "w": "be",
+     "t": 276.861
+    },
+    {
+     "w": "in",
+     "t": 277.114
+    },
+    {
+     "w": "the",
+     "t": 277.367
+    },
+    {
+     "w": "wrong",
+     "t": 277.684
+    },
+    {
+     "w": "relationship",
+     "t": 278.128
+    },
+    {
+     "w": "than",
+     "t": 279.015
+    },
+    {
+     "w": "in",
+     "t": 279.395
+    },
+    {
+     "w": "no",
+     "t": 279.648
+    },
+    {
+     "w": "relationship.",
+     "t": 279.902
+    }
+   ]
+  },
+  {
+   "id": "li7",
+   "text": "Venus rules Libra, so love is their home language. That's exactly why being alone feels like silence in a house they built for two.",
+   "pre": 0.3,
+   "start": 281.579,
+   "end": 292.843,
+   "words": [
+    {
+     "w": "Venus",
+     "t": 281.579
+    },
+    {
+     "w": "rules",
+     "t": 282.066
+    },
+    {
+     "w": "Libra,",
+     "t": 282.552
+    },
+    {
+     "w": "so",
+     "t": 283.248
+    },
+    {
+     "w": "love",
+     "t": 283.526
+    },
+    {
+     "w": "is",
+     "t": 283.943
+    },
+    {
+     "w": "their",
+     "t": 284.221
+    },
+    {
+     "w": "home",
+     "t": 284.708
+    },
+    {
+     "w": "language.",
+     "t": 285.125
+    },
+    {
+     "w": "That's",
+     "t": 286.029
+    },
+    {
+     "w": "exactly",
+     "t": 286.585
+    },
+    {
+     "w": "why",
+     "t": 287.211
+    },
+    {
+     "w": "being",
+     "t": 287.559
+    },
+    {
+     "w": "alone",
+     "t": 288.046
+    },
+    {
+     "w": "feels",
+     "t": 288.532
+    },
+    {
+     "w": "like",
+     "t": 289.019
+    },
+    {
+     "w": "silence",
+     "t": 289.436
+    },
+    {
+     "w": "in",
+     "t": 290.062
+    },
+    {
+     "w": "a",
+     "t": 290.34
+    },
+    {
+     "w": "house",
+     "t": 290.549
+    },
+    {
+     "w": "they",
+     "t": 291.036
+    },
+    {
+     "w": "built",
+     "t": 291.453
+    },
+    {
+     "w": "for",
+     "t": 291.939
+    },
+    {
+     "w": "two.",
+     "t": 292.287
+    }
+   ]
+  },
+  {
+   "id": "li8",
+   "text": "Six out of ten. Sweet on the surface, heavy underneath.",
+   "pre": 0.5,
+   "start": 293.643,
+   "end": 298.138,
+   "words": [
+    {
+     "w": "Six",
+     "t": 293.643
+    },
+    {
+     "w": "out",
+     "t": 293.956
+    },
+    {
+     "w": "of",
+     "t": 294.268
+    },
+    {
+     "w": "ten.",
+     "t": 294.517
+    },
+    {
+     "w": "Sweet",
+     "t": 295.017
+    },
+    {
+     "w": "on",
+     "t": 295.454
+    },
+    {
+     "w": "the",
+     "t": 295.703
+    },
+    {
+     "w": "surface,",
+     "t": 296.015
+    },
+    {
+     "w": "heavy",
+     "t": 296.764
+    },
+    {
+     "w": "underneath.",
+     "t": 297.201
+    }
+   ]
+  },
+  {
+   "id": "li9",
+   "text": "The green flag: no one makes you feel more chosen. Ask them what they want, then let them take their time.",
+   "pre": 0.3,
+   "start": 298.738,
+   "end": 306.81,
+   "words": [
+    {
+     "w": "The",
+     "t": 298.738
+    },
+    {
+     "w": "green",
+     "t": 299.041
+    },
+    {
+     "w": "flag:",
+     "t": 299.466
+    },
+    {
+     "w": "no",
+     "t": 299.83
+    },
+    {
+     "w": "one",
+     "t": 300.073
+    },
+    {
+     "w": "makes",
+     "t": 300.377
+    },
+    {
+     "w": "you",
+     "t": 300.801
+    },
+    {
+     "w": "feel",
+     "t": 301.105
+    },
+    {
+     "w": "more",
+     "t": 301.469
+    },
+    {
+     "w": "chosen.",
+     "t": 301.833
+    },
+    {
+     "w": "Ask",
+     "t": 302.501
+    },
+    {
+     "w": "them",
+     "t": 302.804
+    },
+    {
+     "w": "what",
+     "t": 303.169
+    },
+    {
+     "w": "they",
+     "t": 303.533
+    },
+    {
+     "w": "want,",
+     "t": 303.897
+    },
+    {
+     "w": "then",
+     "t": 304.443
+    },
+    {
+     "w": "let",
+     "t": 304.807
+    },
+    {
+     "w": "them",
+     "t": 305.111
+    },
+    {
+     "w": "take",
+     "t": 305.475
+    },
+    {
+     "w": "their",
+     "t": 305.839
+    },
+    {
+     "w": "time.",
+     "t": 306.264
+    }
+   ]
+  },
+  {
+   "id": "cp1",
+   "text": "Capricorn will remember your anniversary. It's in the calendar, between two meetings.",
+   "pre": 1.2,
+   "start": 308.31,
+   "end": 314.64,
+   "words": [
+    {
+     "w": "Capricorn",
+     "t": 308.31
+    },
+    {
+     "w": "will",
+     "t": 308.98
+    },
+    {
+     "w": "remember",
+     "t": 309.345
+    },
+    {
+     "w": "your",
+     "t": 309.954
+    },
+    {
+     "w": "anniversary.",
+     "t": 310.319
+    },
+    {
+     "w": "It's",
+     "t": 311.293
+    },
+    {
+     "w": "in",
+     "t": 311.658
+    },
+    {
+     "w": "the",
+     "t": 311.901
+    },
+    {
+     "w": "calendar,",
+     "t": 312.206
+    },
+    {
+     "w": "between",
+     "t": 312.997
+    },
+    {
+     "w": "two",
+     "t": 313.545
+    },
+    {
+     "w": "meetings.",
+     "t": 313.849
+    }
+   ]
+  },
+  {
+   "id": "cp2",
+   "text": "That's the flag: love that feels like a responsibility instead of a feeling.",
+   "pre": 0.3,
+   "start": 315.24,
+   "end": 321.071,
+   "words": [
+    {
+     "w": "That's",
+     "t": 315.24
+    },
+    {
+     "w": "the",
+     "t": 315.753
+    },
+    {
+     "w": "flag:",
+     "t": 316.073
+    },
+    {
+     "w": "love",
+     "t": 316.458
+    },
+    {
+     "w": "that",
+     "t": 316.842
+    },
+    {
+     "w": "feels",
+     "t": 317.227
+    },
+    {
+     "w": "like",
+     "t": 317.675
+    },
+    {
+     "w": "a",
+     "t": 318.059
+    },
+    {
+     "w": "responsibility",
+     "t": 318.252
+    },
+    {
+     "w": "instead",
+     "t": 319.277
+    },
+    {
+     "w": "of",
+     "t": 319.853
+    },
+    {
+     "w": "a",
+     "t": 320.11
+    },
+    {
+     "w": "feeling.",
+     "t": 320.302
+    }
+   ]
+  },
+  {
+   "id": "cp3",
+   "text": "Long hours, short texts, and emotions saved for later, which never quite comes.",
+   "start": 321.371,
+   "end": 328.007,
+   "words": [
+    {
+     "w": "Long",
+     "t": 321.371
+    },
+    {
+     "w": "hours,",
+     "t": 321.765
+    },
+    {
+     "w": "short",
+     "t": 322.422
+    },
+    {
+     "w": "texts,",
+     "t": 322.882
+    },
+    {
+     "w": "and",
+     "t": 323.539
+    },
+    {
+     "w": "emotions",
+     "t": 323.868
+    },
+    {
+     "w": "saved",
+     "t": 324.525
+    },
+    {
+     "w": "for",
+     "t": 324.985
+    },
+    {
+     "w": "later,",
+     "t": 325.313
+    },
+    {
+     "w": "which",
+     "t": 325.97
+    },
+    {
+     "w": "never",
+     "t": 326.43
+    },
+    {
+     "w": "quite",
+     "t": 326.89
+    },
+    {
+     "w": "comes.",
+     "t": 327.35
+    }
+   ]
+  },
+  {
+   "id": "cp4",
+   "text": "But Capricorn grew up believing you're only worth keeping if you're useful.",
+   "pre": 0.3,
+   "start": 328.607,
+   "end": 333.571,
+   "words": [
+    {
+     "w": "But",
+     "t": 328.607
+    },
+    {
+     "w": "Capricorn",
+     "t": 328.883
+    },
+    {
+     "w": "grew",
+     "t": 329.49
+    },
+    {
+     "w": "up",
+     "t": 329.821
+    },
+    {
+     "w": "believing",
+     "t": 330.041
+    },
+    {
+     "w": "you're",
+     "t": 330.648
+    },
+    {
+     "w": "only",
+     "t": 331.089
+    },
+    {
+     "w": "worth",
+     "t": 331.42
+    },
+    {
+     "w": "keeping",
+     "t": 331.806
+    },
+    {
+     "w": "if",
+     "t": 332.303
+    },
+    {
+     "w": "you're",
+     "t": 332.523
+    },
+    {
+     "w": "useful.",
+     "t": 332.965
+    }
+   ]
+  },
+  {
+   "id": "cp5",
+   "text": "So they show up, they fix, they provide, and they forget to just, be there.",
+   "start": 333.871,
+   "end": 339.235,
+   "words": [
+    {
+     "w": "So",
+     "t": 333.871
+    },
+    {
+     "w": "they",
+     "t": 334.084
+    },
+    {
+     "w": "show",
+     "t": 334.402
+    },
+    {
+     "w": "up,",
+     "t": 334.721
+    },
+    {
+     "w": "they",
+     "t": 335.093
+    },
+    {
+     "w": "fix,",
+     "t": 335.411
+    },
+    {
+     "w": "they",
+     "t": 335.836
+    },
+    {
+     "w": "provide,",
+     "t": 336.155
+    },
+    {
+     "w": "and",
+     "t": 336.792
+    },
+    {
+     "w": "they",
+     "t": 337.057
+    },
+    {
+     "w": "forget",
+     "t": 337.376
+    },
+    {
+     "w": "to",
+     "t": 337.801
+    },
+    {
+     "w": "just,",
+     "t": 338.013
+    },
+    {
+     "w": "be",
+     "t": 338.491
+    },
+    {
+     "w": "there.",
+     "t": 338.704
+    }
+   ]
+  },
+  {
+   "id": "cp6",
+   "text": "Six out of ten. Quiet distance hurts more slowly, but it hurts.",
+   "pre": 0.5,
+   "start": 340.035,
+   "end": 345.11,
+   "words": [
+    {
+     "w": "Six",
+     "t": 340.035
+    },
+    {
+     "w": "out",
+     "t": 340.344
+    },
+    {
+     "w": "of",
+     "t": 340.653
+    },
+    {
+     "w": "ten.",
+     "t": 340.901
+    },
+    {
+     "w": "Quiet",
+     "t": 341.396
+    },
+    {
+     "w": "distance",
+     "t": 341.829
+    },
+    {
+     "w": "hurts",
+     "t": 342.448
+    },
+    {
+     "w": "more",
+     "t": 342.882
+    },
+    {
+     "w": "slowly,",
+     "t": 343.253
+    },
+    {
+     "w": "but",
+     "t": 343.934
+    },
+    {
+     "w": "it",
+     "t": 344.243
+    },
+    {
+     "w": "hurts.",
+     "t": 344.491
+    }
+   ]
+  },
+  {
+   "id": "cp7",
+   "text": "The green flag is the biggest one on this list: when Capricorn promises, it's a promise. Ten years from now, they'll still be keeping it.",
+   "pre": 0.3,
+   "start": 345.71,
+   "end": 356.356,
+   "words": [
+    {
+     "w": "The",
+     "t": 345.71
+    },
+    {
+     "w": "green",
+     "t": 346.023
+    },
+    {
+     "w": "flag",
+     "t": 346.461
+    },
+    {
+     "w": "is",
+     "t": 346.837
+    },
+    {
+     "w": "the",
+     "t": 347.087
+    },
+    {
+     "w": "biggest",
+     "t": 347.4
+    },
+    {
+     "w": "one",
+     "t": 347.964
+    },
+    {
+     "w": "on",
+     "t": 348.277
+    },
+    {
+     "w": "this",
+     "t": 348.528
+    },
+    {
+     "w": "list:",
+     "t": 348.903
+    },
+    {
+     "w": "when",
+     "t": 349.279
+    },
+    {
+     "w": "Capricorn",
+     "t": 349.655
+    },
+    {
+     "w": "promises,",
+     "t": 350.344
+    },
+    {
+     "w": "it's",
+     "t": 351.158
+    },
+    {
+     "w": "a",
+     "t": 351.534
+    },
+    {
+     "w": "promise.",
+     "t": 351.722
+    },
+    {
+     "w": "Ten",
+     "t": 352.473
+    },
+    {
+     "w": "years",
+     "t": 352.786
+    },
+    {
+     "w": "from",
+     "t": 353.225
+    },
+    {
+     "w": "now,",
+     "t": 353.6
+    },
+    {
+     "w": "they'll",
+     "t": 354.101
+    },
+    {
+     "w": "still",
+     "t": 354.665
+    },
+    {
+     "w": "be",
+     "t": 355.103
+    },
+    {
+     "w": "keeping",
+     "t": 355.354
+    },
+    {
+     "w": "it.",
+     "t": 355.918
+    }
+   ]
+  },
+  {
+   "id": "aq1",
+   "text": "Aquarius loves you. They just need a minute. Or a week.",
+   "pre": 1.2,
+   "start": 357.856,
+   "end": 361.924,
+   "words": [
+    {
+     "w": "Aquarius",
+     "t": 357.856
+    },
+    {
+     "w": "loves",
+     "t": 358.413
+    },
+    {
+     "w": "you.",
+     "t": 358.803
+    },
+    {
+     "w": "They",
+     "t": 359.249
+    },
+    {
+     "w": "just",
+     "t": 359.583
+    },
+    {
+     "w": "need",
+     "t": 359.918
+    },
+    {
+     "w": "a",
+     "t": 360.252
+    },
+    {
+     "w": "minute.",
+     "t": 360.419
+    },
+    {
+     "w": "Or",
+     "t": 361.032
+    },
+    {
+     "w": "a",
+     "t": 361.255
+    },
+    {
+     "w": "week.",
+     "t": 361.422
+    }
+   ]
+  },
+  {
+   "id": "aq2",
+   "text": "The red flag is hot and cold. Close one day, unreachable the next.",
+   "pre": 0.3,
+   "start": 362.524,
+   "end": 368.479,
+   "words": [
+    {
+     "w": "The",
+     "t": 362.524
+    },
+    {
+     "w": "red",
+     "t": 362.87
+    },
+    {
+     "w": "flag",
+     "t": 363.216
+    },
+    {
+     "w": "is",
+     "t": 363.632
+    },
+    {
+     "w": "hot",
+     "t": 363.909
+    },
+    {
+     "w": "and",
+     "t": 364.255
+    },
+    {
+     "w": "cold.",
+     "t": 364.601
+    },
+    {
+     "w": "Close",
+     "t": 365.224
+    },
+    {
+     "w": "one",
+     "t": 365.709
+    },
+    {
+     "w": "day,",
+     "t": 366.055
+    },
+    {
+     "w": "unreachable",
+     "t": 366.609
+    },
+    {
+     "w": "the",
+     "t": 367.51
+    },
+    {
+     "w": "next.",
+     "t": 367.856
+    }
+   ]
+  },
+  {
+   "id": "aq3",
+   "text": "And when you bring them a feeling, they bring you a theory about the feeling.",
+   "start": 368.779,
+   "end": 373.157,
+   "words": [
+    {
+     "w": "And",
+     "t": 368.779
+    },
+    {
+     "w": "when",
+     "t": 369.005
+    },
+    {
+     "w": "you",
+     "t": 369.275
+    },
+    {
+     "w": "bring",
+     "t": 369.501
+    },
+    {
+     "w": "them",
+     "t": 369.817
+    },
+    {
+     "w": "a",
+     "t": 370.088
+    },
+    {
+     "w": "feeling,",
+     "t": 370.223
+    },
+    {
+     "w": "they",
+     "t": 370.765
+    },
+    {
+     "w": "bring",
+     "t": 371.035
+    },
+    {
+     "w": "you",
+     "t": 371.351
+    },
+    {
+     "w": "a",
+     "t": 371.577
+    },
+    {
+     "w": "theory",
+     "t": 371.712
+    },
+    {
+     "w": "about",
+     "t": 372.073
+    },
+    {
+     "w": "the",
+     "t": 372.389
+    },
+    {
+     "w": "feeling.",
+     "t": 372.615
+    }
+   ]
+  },
+  {
+   "id": "aq4",
+   "text": "Seven out of ten, because the distance looks calm, and calm is hard to argue with.",
+   "pre": 0.5,
+   "start": 373.957,
+   "end": 380.661,
+   "words": [
+    {
+     "w": "Seven",
+     "t": 373.957
+    },
+    {
+     "w": "out",
+     "t": 374.404
+    },
+    {
+     "w": "of",
+     "t": 374.723
+    },
+    {
+     "w": "ten,",
+     "t": 374.978
+    },
+    {
+     "w": "because",
+     "t": 375.489
+    },
+    {
+     "w": "the",
+     "t": 376.064
+    },
+    {
+     "w": "distance",
+     "t": 376.383
+    },
+    {
+     "w": "looks",
+     "t": 377.022
+    },
+    {
+     "w": "calm,",
+     "t": 377.468
+    },
+    {
+     "w": "and",
+     "t": 378.043
+    },
+    {
+     "w": "calm",
+     "t": 378.362
+    },
+    {
+     "w": "is",
+     "t": 378.746
+    },
+    {
+     "w": "hard",
+     "t": 379.001
+    },
+    {
+     "w": "to",
+     "t": 379.384
+    },
+    {
+     "w": "argue",
+     "t": 379.639
+    },
+    {
+     "w": "with.",
+     "t": 380.086
+    }
+   ]
+  },
+  {
+   "id": "aq5",
+   "text": "Underneath, Aquarius is afraid that needing someone means losing who they are. Give them room, and they come back closer than before.",
+   "pre": 0.3,
+   "start": 381.261,
+   "end": 391.506,
+   "words": [
+    {
+     "w": "Underneath,",
+     "t": 381.261
+    },
+    {
+     "w": "Aquarius",
+     "t": 382.198
+    },
+    {
+     "w": "is",
+     "t": 382.823
+    },
+    {
+     "w": "afraid",
+     "t": 383.073
+    },
+    {
+     "w": "that",
+     "t": 383.572
+    },
+    {
+     "w": "needing",
+     "t": 383.947
+    },
+    {
+     "w": "someone",
+     "t": 384.509
+    },
+    {
+     "w": "means",
+     "t": 385.072
+    },
+    {
+     "w": "losing",
+     "t": 385.509
+    },
+    {
+     "w": "who",
+     "t": 386.009
+    },
+    {
+     "w": "they",
+     "t": 386.321
+    },
+    {
+     "w": "are.",
+     "t": 386.696
+    },
+    {
+     "w": "Give",
+     "t": 387.195
+    },
+    {
+     "w": "them",
+     "t": 387.57
+    },
+    {
+     "w": "room,",
+     "t": 387.945
+    },
+    {
+     "w": "and",
+     "t": 388.507
+    },
+    {
+     "w": "they",
+     "t": 388.82
+    },
+    {
+     "w": "come",
+     "t": 389.194
+    },
+    {
+     "w": "back",
+     "t": 389.569
+    },
+    {
+     "w": "closer",
+     "t": 389.944
+    },
+    {
+     "w": "than",
+     "t": 390.444
+    },
+    {
+     "w": "before.",
+     "t": 390.818
+    }
+   ]
+  },
+  {
+   "id": "aq6",
+   "text": "And the green flag: they will never try to change you. With Aquarius, you get to stay exactly yourself.",
+   "pre": 0.2,
+   "start": 392.006,
+   "end": 399.762,
+   "words": [
+    {
+     "w": "And",
+     "t": 392.006
+    },
+    {
+     "w": "the",
+     "t": 392.309
+    },
+    {
+     "w": "green",
+     "t": 392.612
+    },
+    {
+     "w": "flag:",
+     "t": 393.036
+    },
+    {
+     "w": "they",
+     "t": 393.399
+    },
+    {
+     "w": "will",
+     "t": 393.763
+    },
+    {
+     "w": "never",
+     "t": 394.126
+    },
+    {
+     "w": "try",
+     "t": 394.551
+    },
+    {
+     "w": "to",
+     "t": 394.853
+    },
+    {
+     "w": "change",
+     "t": 395.096
+    },
+    {
+     "w": "you.",
+     "t": 395.581
+    },
+    {
+     "w": "With",
+     "t": 396.065
+    },
+    {
+     "w": "Aquarius,",
+     "t": 396.429
+    },
+    {
+     "w": "you",
+     "t": 397.217
+    },
+    {
+     "w": "get",
+     "t": 397.52
+    },
+    {
+     "w": "to",
+     "t": 397.823
+    },
+    {
+     "w": "stay",
+     "t": 398.065
+    },
+    {
+     "w": "exactly",
+     "t": 398.428
+    },
+    {
+     "w": "yourself.",
+     "t": 398.974
+    }
+   ]
+  },
+  {
+   "id": "vi1",
+   "text": "Virgo noticed. The late reply, the thing you forgot, the way your voice changed on the phone. They notice everything.",
+   "pre": 1.2,
+   "start": 401.262,
+   "end": 410.235,
+   "words": [
+    {
+     "w": "Virgo",
+     "t": 401.262
+    },
+    {
+     "w": "noticed.",
+     "t": 401.686
+    },
+    {
+     "w": "The",
+     "t": 402.414
+    },
+    {
+     "w": "late",
+     "t": 402.717
+    },
+    {
+     "w": "reply,",
+     "t": 403.081
+    },
+    {
+     "w": "the",
+     "t": 403.687
+    },
+    {
+     "w": "thing",
+     "t": 403.99
+    },
+    {
+     "w": "you",
+     "t": 404.414
+    },
+    {
+     "w": "forgot,",
+     "t": 404.718
+    },
+    {
+     "w": "the",
+     "t": 405.385
+    },
+    {
+     "w": "way",
+     "t": 405.688
+    },
+    {
+     "w": "your",
+     "t": 405.991
+    },
+    {
+     "w": "voice",
+     "t": 406.355
+    },
+    {
+     "w": "changed",
+     "t": 406.779
+    },
+    {
+     "w": "on",
+     "t": 407.325
+    },
+    {
+     "w": "the",
+     "t": 407.567
+    },
+    {
+     "w": "phone.",
+     "t": 407.871
+    },
+    {
+     "w": "They",
+     "t": 408.477
+    },
+    {
+     "w": "notice",
+     "t": 408.841
+    },
+    {
+     "w": "everything.",
+     "t": 409.326
+    }
+   ]
+  },
+  {
+   "id": "vi2",
+   "text": "And here's the flag: love that comes out as correction.",
+   "pre": 0.3,
+   "start": 410.835,
+   "end": 414.803,
+   "words": [
+    {
+     "w": "And",
+     "t": 410.835
+    },
+    {
+     "w": "here's",
+     "t": 411.131
+    },
+    {
+     "w": "the",
+     "t": 411.605
+    },
+    {
+     "w": "flag:",
+     "t": 411.901
+    },
+    {
+     "w": "love",
+     "t": 412.257
+    },
+    {
+     "w": "that",
+     "t": 412.612
+    },
+    {
+     "w": "comes",
+     "t": 412.967
+    },
+    {
+     "w": "out",
+     "t": 413.382
+    },
+    {
+     "w": "as",
+     "t": 413.678
+    },
+    {
+     "w": "correction.",
+     "t": 413.915
+    }
+   ]
+  },
+  {
+   "id": "vi3",
+   "text": "You should. Why didn't you. Overthinking at two in the morning about one sentence you said at dinner.",
+   "start": 415.103,
+   "end": 421.912,
+   "words": [
+    {
+     "w": "You",
+     "t": 415.103
+    },
+    {
+     "w": "should.",
+     "t": 415.373
+    },
+    {
+     "w": "Why",
+     "t": 415.968
+    },
+    {
+     "w": "didn't",
+     "t": 416.238
+    },
+    {
+     "w": "you.",
+     "t": 416.67
+    },
+    {
+     "w": "Overthinking",
+     "t": 417.102
+    },
+    {
+     "w": "at",
+     "t": 417.859
+    },
+    {
+     "w": "two",
+     "t": 418.075
+    },
+    {
+     "w": "in",
+     "t": 418.345
+    },
+    {
+     "w": "the",
+     "t": 418.561
+    },
+    {
+     "w": "morning",
+     "t": 418.832
+    },
+    {
+     "w": "about",
+     "t": 419.318
+    },
+    {
+     "w": "one",
+     "t": 419.696
+    },
+    {
+     "w": "sentence",
+     "t": 419.966
+    },
+    {
+     "w": "you",
+     "t": 420.507
+    },
+    {
+     "w": "said",
+     "t": 420.777
+    },
+    {
+     "w": "at",
+     "t": 421.101
+    },
+    {
+     "w": "dinner.",
+     "t": 421.317
+    }
+   ]
+  },
+  {
+   "id": "vi4",
+   "text": "Red flag level: seven. Not because Virgo is unkind, but because it lands every day, a little at a time.",
+   "pre": 0.5,
+   "start": 422.712,
+   "end": 431.631,
+   "words": [
+    {
+     "w": "Red",
+     "t": 422.712
+    },
+    {
+     "w": "flag",
+     "t": 423.052
+    },
+    {
+     "w": "level:",
+     "t": 423.461
+    },
+    {
+     "w": "seven.",
+     "t": 423.937
+    },
+    {
+     "w": "Not",
+     "t": 424.618
+    },
+    {
+     "w": "because",
+     "t": 424.959
+    },
+    {
+     "w": "Virgo",
+     "t": 425.572
+    },
+    {
+     "w": "is",
+     "t": 426.048
+    },
+    {
+     "w": "unkind,",
+     "t": 426.32
+    },
+    {
+     "w": "but",
+     "t": 427.069
+    },
+    {
+     "w": "because",
+     "t": 427.41
+    },
+    {
+     "w": "it",
+     "t": 428.023
+    },
+    {
+     "w": "lands",
+     "t": 428.295
+    },
+    {
+     "w": "every",
+     "t": 428.772
+    },
+    {
+     "w": "day,",
+     "t": 429.248
+    },
+    {
+     "w": "a",
+     "t": 429.793
+    },
+    {
+     "w": "little",
+     "t": 429.997
+    },
+    {
+     "w": "at",
+     "t": 430.542
+    },
+    {
+     "w": "a",
+     "t": 430.814
+    },
+    {
+     "w": "time.",
+     "t": 431.018
+    }
+   ]
+  },
+  {
+   "id": "vi5",
+   "text": "Traditional astrology says Venus is at its weakest in Virgo. Love here doesn't come out as poetry. It comes out as care, and care can sound like criticism.",
+   "pre": 0.3,
+   "start": 432.231,
+   "end": 446.058,
+   "words": [
+    {
+     "w": "Traditional",
+     "t": 432.231
+    },
+    {
+     "w": "astrology",
+     "t": 433.167
+    },
+    {
+     "w": "says",
+     "t": 433.96
+    },
+    {
+     "w": "Venus",
+     "t": 434.392
+    },
+    {
+     "w": "is",
+     "t": 434.896
+    },
+    {
+     "w": "at",
+     "t": 435.184
+    },
+    {
+     "w": "its",
+     "t": 435.472
+    },
+    {
+     "w": "weakest",
+     "t": 435.832
+    },
+    {
+     "w": "in",
+     "t": 436.48
+    },
+    {
+     "w": "Virgo.",
+     "t": 436.768
+    },
+    {
+     "w": "Love",
+     "t": 437.488
+    },
+    {
+     "w": "here",
+     "t": 437.921
+    },
+    {
+     "w": "doesn't",
+     "t": 438.353
+    },
+    {
+     "w": "come",
+     "t": 439.001
+    },
+    {
+     "w": "out",
+     "t": 439.433
+    },
+    {
+     "w": "as",
+     "t": 439.793
+    },
+    {
+     "w": "poetry.",
+     "t": 440.081
+    },
+    {
+     "w": "It",
+     "t": 440.873
+    },
+    {
+     "w": "comes",
+     "t": 441.161
+    },
+    {
+     "w": "out",
+     "t": 441.665
+    },
+    {
+     "w": "as",
+     "t": 442.026
+    },
+    {
+     "w": "care,",
+     "t": 442.314
+    },
+    {
+     "w": "and",
+     "t": 442.962
+    },
+    {
+     "w": "care",
+     "t": 443.322
+    },
+    {
+     "w": "can",
+     "t": 443.754
+    },
+    {
+     "w": "sound",
+     "t": 444.114
+    },
+    {
+     "w": "like",
+     "t": 444.618
+    },
+    {
+     "w": "criticism.",
+     "t": 445.05
+    }
+   ]
+  },
+  {
+   "id": "vi6",
+   "text": "The green flag: when you're sick, Virgo is already at your door with the right medicine.",
+   "pre": 0.3,
+   "start": 446.658,
+   "end": 452.68,
+   "words": [
+    {
+     "w": "The",
+     "t": 446.658
+    },
+    {
+     "w": "green",
+     "t": 446.937
+    },
+    {
+     "w": "flag:",
+     "t": 447.328
+    },
+    {
+     "w": "when",
+     "t": 447.662
+    },
+    {
+     "w": "you're",
+     "t": 447.997
+    },
+    {
+     "w": "sick,",
+     "t": 448.443
+    },
+    {
+     "w": "Virgo",
+     "t": 448.945
+    },
+    {
+     "w": "is",
+     "t": 449.335
+    },
+    {
+     "w": "already",
+     "t": 449.558
+    },
+    {
+     "w": "at",
+     "t": 450.06
+    },
+    {
+     "w": "your",
+     "t": 450.283
+    },
+    {
+     "w": "door",
+     "t": 450.617
+    },
+    {
+     "w": "with",
+     "t": 450.952
+    },
+    {
+     "w": "the",
+     "t": 451.286
+    },
+    {
+     "w": "right",
+     "t": 451.565
+    },
+    {
+     "w": "medicine.",
+     "t": 451.955
+    }
+   ]
+  },
+  {
+   "id": "tw1",
+   "text": "Before we go on, look at who's still left. Cancer. Taurus. Pisces. Scorpio.",
+   "pre": 1.4,
+   "start": 454.38,
+   "end": 460.977,
+   "words": [
+    {
+     "w": "Before",
+     "t": 454.38
+    },
+    {
+     "w": "we",
+     "t": 454.903
+    },
+    {
+     "w": "go",
+     "t": 455.164
+    },
+    {
+     "w": "on,",
+     "t": 455.425
+    },
+    {
+     "w": "look",
+     "t": 455.882
+    },
+    {
+     "w": "at",
+     "t": 456.274
+    },
+    {
+     "w": "who's",
+     "t": 456.535
+    },
+    {
+     "w": "still",
+     "t": 456.993
+    },
+    {
+     "w": "left.",
+     "t": 457.45
+    },
+    {
+     "w": "Cancer.",
+     "t": 458.038
+    },
+    {
+     "w": "Taurus.",
+     "t": 458.756
+    },
+    {
+     "w": "Pisces.",
+     "t": 459.474
+    },
+    {
+     "w": "Scorpio.",
+     "t": 460.193
+    }
+   ]
+  },
+  {
+   "id": "tw2",
+   "text": "The gentlest signs in the zodiac are all near the top. And one of them is the sign where Venus, the planet of love itself, is at its strongest.",
+   "pre": 0.4,
+   "start": 461.677,
+   "end": 473.955,
+   "words": [
+    {
+     "w": "The",
+     "t": 461.677
+    },
+    {
+     "w": "gentlest",
+     "t": 462.016
+    },
+    {
+     "w": "signs",
+     "t": 462.694
+    },
+    {
+     "w": "in",
+     "t": 463.169
+    },
+    {
+     "w": "the",
+     "t": 463.44
+    },
+    {
+     "w": "zodiac",
+     "t": 463.78
+    },
+    {
+     "w": "are",
+     "t": 464.322
+    },
+    {
+     "w": "all",
+     "t": 464.661
+    },
+    {
+     "w": "near",
+     "t": 465.001
+    },
+    {
+     "w": "the",
+     "t": 465.408
+    },
+    {
+     "w": "top.",
+     "t": 465.747
+    },
+    {
+     "w": "And",
+     "t": 466.29
+    },
+    {
+     "w": "one",
+     "t": 466.629
+    },
+    {
+     "w": "of",
+     "t": 466.968
+    },
+    {
+     "w": "them",
+     "t": 467.239
+    },
+    {
+     "w": "is",
+     "t": 467.646
+    },
+    {
+     "w": "the",
+     "t": 467.918
+    },
+    {
+     "w": "sign",
+     "t": 468.257
+    },
+    {
+     "w": "where",
+     "t": 468.664
+    },
+    {
+     "w": "Venus,",
+     "t": 469.139
+    },
+    {
+     "w": "the",
+     "t": 469.817
+    },
+    {
+     "w": "planet",
+     "t": 470.156
+    },
+    {
+     "w": "of",
+     "t": 470.699
+    },
+    {
+     "w": "love",
+     "t": 470.97
+    },
+    {
+     "w": "itself,",
+     "t": 471.377
+    },
+    {
+     "w": "is",
+     "t": 472.124
+    },
+    {
+     "w": "at",
+     "t": 472.395
+    },
+    {
+     "w": "its",
+     "t": 472.666
+    },
+    {
+     "w": "strongest.",
+     "t": 473.006
+    }
+   ]
+  },
+  {
+   "id": "tw3",
+   "text": "Because sometimes the biggest red flag isn't loving too little. It's loving too much.",
+   "pre": 0.5,
+   "start": 474.755,
+   "end": 481.393,
+   "words": [
+    {
+     "w": "Because",
+     "t": 474.755
+    },
+    {
+     "w": "sometimes",
+     "t": 475.33
+    },
+    {
+     "w": "the",
+     "t": 476.032
+    },
+    {
+     "w": "biggest",
+     "t": 476.351
+    },
+    {
+     "w": "red",
+     "t": 476.925
+    },
+    {
+     "w": "flag",
+     "t": 477.244
+    },
+    {
+     "w": "isn't",
+     "t": 477.627
+    },
+    {
+     "w": "loving",
+     "t": 478.074
+    },
+    {
+     "w": "too",
+     "t": 478.585
+    },
+    {
+     "w": "little.",
+     "t": 478.904
+    },
+    {
+     "w": "It's",
+     "t": 479.606
+    },
+    {
+     "w": "loving",
+     "t": 479.989
+    },
+    {
+     "w": "too",
+     "t": 480.499
+    },
+    {
+     "w": "much.",
+     "t": 480.818
+    }
+   ]
+  },
+  {
+   "id": "cm1",
+   "text": "Quick, before the top four: is your sign's score fair so far? Too high, too low? Give it your own number in the comments.",
+   "pre": 0.8,
+   "start": 482.493,
+   "end": 491.782,
+   "words": [
+    {
+     "w": "Quick,",
+     "t": 482.493
+    },
+    {
+     "w": "before",
+     "t": 483.092
+    },
+    {
+     "w": "the",
+     "t": 483.571
+    },
+    {
+     "w": "top",
+     "t": 483.871
+    },
+    {
+     "w": "four:",
+     "t": 484.171
+    },
+    {
+     "w": "is",
+     "t": 484.53
+    },
+    {
+     "w": "your",
+     "t": 484.77
+    },
+    {
+     "w": "sign's",
+     "t": 485.13
+    },
+    {
+     "w": "score",
+     "t": 485.609
+    },
+    {
+     "w": "fair",
+     "t": 486.029
+    },
+    {
+     "w": "so",
+     "t": 486.388
+    },
+    {
+     "w": "far?",
+     "t": 486.628
+    },
+    {
+     "w": "Too",
+     "t": 487.107
+    },
+    {
+     "w": "high,",
+     "t": 487.407
+    },
+    {
+     "w": "too",
+     "t": 487.946
+    },
+    {
+     "w": "low?",
+     "t": 488.246
+    },
+    {
+     "w": "Give",
+     "t": 488.725
+    },
+    {
+     "w": "it",
+     "t": 489.085
+    },
+    {
+     "w": "your",
+     "t": 489.325
+    },
+    {
+     "w": "own",
+     "t": 489.684
+    },
+    {
+     "w": "number",
+     "t": 489.984
+    },
+    {
+     "w": "in",
+     "t": 490.463
+    },
+    {
+     "w": "the",
+     "t": 490.703
+    },
+    {
+     "w": "comments.",
+     "t": 491.003
+    }
+   ]
+  },
+  {
+   "id": "ca1",
+   "text": "Cancer won't tell you they're hurt.",
+   "pre": 2.2,
+   "start": 494.282,
+   "end": 496.189,
+   "words": [
+    {
+     "w": "Cancer",
+     "t": 494.282
+    },
+    {
+     "w": "won't",
+     "t": 494.629
+    },
+    {
+     "w": "tell",
+     "t": 494.932
+    },
+    {
+     "w": "you",
+     "t": 495.192
+    },
+    {
+     "w": "they're",
+     "t": 495.409
+    },
+    {
+     "w": "hurt.",
+     "t": 495.799
+    }
+   ]
+  },
+  {
+   "id": "ca2",
+   "text": "They'll tell you they're fine, and then make dinner for everyone except you.",
+   "pre": 0.2,
+   "start": 496.689,
+   "end": 501.451,
+   "words": [
+    {
+     "w": "They'll",
+     "t": 496.689
+    },
+    {
+     "w": "tell",
+     "t": 497.145
+    },
+    {
+     "w": "you",
+     "t": 497.449
+    },
+    {
+     "w": "they're",
+     "t": 497.702
+    },
+    {
+     "w": "fine,",
+     "t": 498.158
+    },
+    {
+     "w": "and",
+     "t": 498.614
+    },
+    {
+     "w": "then",
+     "t": 498.867
+    },
+    {
+     "w": "make",
+     "t": 499.171
+    },
+    {
+     "w": "dinner",
+     "t": 499.475
+    },
+    {
+     "w": "for",
+     "t": 499.88
+    },
+    {
+     "w": "everyone",
+     "t": 500.134
+    },
+    {
+     "w": "except",
+     "t": 500.64
+    },
+    {
+     "w": "you.",
+     "t": 501.046
+    }
+   ]
+  },
+  {
+   "id": "ca3",
+   "text": "That's the flag: the shell. Moods that change like tides, holding on too tight, and a quiet guilt you can feel without a single word being said.",
+   "pre": 0.4,
+   "start": 502.151,
+   "end": 513.483,
+   "words": [
+    {
+     "w": "That's",
+     "t": 502.151
+    },
+    {
+     "w": "the",
+     "t": 502.657
+    },
+    {
+     "w": "flag:",
+     "t": 502.974
+    },
+    {
+     "w": "the",
+     "t": 503.354
+    },
+    {
+     "w": "shell.",
+     "t": 503.67
+    },
+    {
+     "w": "Moods",
+     "t": 504.303
+    },
+    {
+     "w": "that",
+     "t": 504.747
+    },
+    {
+     "w": "change",
+     "t": 505.126
+    },
+    {
+     "w": "like",
+     "t": 505.633
+    },
+    {
+     "w": "tides,",
+     "t": 506.013
+    },
+    {
+     "w": "holding",
+     "t": 506.646
+    },
+    {
+     "w": "on",
+     "t": 507.215
+    },
+    {
+     "w": "too",
+     "t": 507.469
+    },
+    {
+     "w": "tight,",
+     "t": 507.785
+    },
+    {
+     "w": "and",
+     "t": 508.418
+    },
+    {
+     "w": "a",
+     "t": 508.735
+    },
+    {
+     "w": "quiet",
+     "t": 508.925
+    },
+    {
+     "w": "guilt",
+     "t": 509.368
+    },
+    {
+     "w": "you",
+     "t": 509.811
+    },
+    {
+     "w": "can",
+     "t": 510.128
+    },
+    {
+     "w": "feel",
+     "t": 510.444
+    },
+    {
+     "w": "without",
+     "t": 510.824
+    },
+    {
+     "w": "a",
+     "t": 511.394
+    },
+    {
+     "w": "single",
+     "t": 511.584
+    },
+    {
+     "w": "word",
+     "t": 512.09
+    },
+    {
+     "w": "being",
+     "t": 512.47
+    },
+    {
+     "w": "said.",
+     "t": 512.913
+    }
+   ]
+  },
+  {
+   "id": "ca4",
+   "text": "Eight out of ten. Because passive hurt is hard to answer. You can't fix what no one names.",
+   "pre": 0.5,
+   "start": 514.283,
+   "end": 521.334,
+   "words": [
+    {
+     "w": "Eight",
+     "t": 514.283
+    },
+    {
+     "w": "out",
+     "t": 514.712
+    },
+    {
+     "w": "of",
+     "t": 515.019
+    },
+    {
+     "w": "ten.",
+     "t": 515.264
+    },
+    {
+     "w": "Because",
+     "t": 515.754
+    },
+    {
+     "w": "passive",
+     "t": 516.306
+    },
+    {
+     "w": "hurt",
+     "t": 516.858
+    },
+    {
+     "w": "is",
+     "t": 517.226
+    },
+    {
+     "w": "hard",
+     "t": 517.471
+    },
+    {
+     "w": "to",
+     "t": 517.839
+    },
+    {
+     "w": "answer.",
+     "t": 518.084
+    },
+    {
+     "w": "You",
+     "t": 518.759
+    },
+    {
+     "w": "can't",
+     "t": 519.065
+    },
+    {
+     "w": "fix",
+     "t": 519.495
+    },
+    {
+     "w": "what",
+     "t": 519.801
+    },
+    {
+     "w": "no",
+     "t": 520.169
+    },
+    {
+     "w": "one",
+     "t": 520.414
+    },
+    {
+     "w": "names.",
+     "t": 520.721
+    }
+   ]
+  },
+  {
+   "id": "ca5",
+   "text": "Underneath, Cancer is terrified of being left, so they hold everything, people included.",
+   "pre": 0.3,
+   "start": 521.934,
+   "end": 528.511,
+   "words": [
+    {
+     "w": "Underneath,",
+     "t": 521.934
+    },
+    {
+     "w": "Cancer",
+     "t": 522.831
+    },
+    {
+     "w": "is",
+     "t": 523.309
+    },
+    {
+     "w": "terrified",
+     "t": 523.548
+    },
+    {
+     "w": "of",
+     "t": 524.206
+    },
+    {
+     "w": "being",
+     "t": 524.445
+    },
+    {
+     "w": "left,",
+     "t": 524.864
+    },
+    {
+     "w": "so",
+     "t": 525.402
+    },
+    {
+     "w": "they",
+     "t": 525.641
+    },
+    {
+     "w": "hold",
+     "t": 526.0
+    },
+    {
+     "w": "everything,",
+     "t": 526.358
+    },
+    {
+     "w": "people",
+     "t": 527.255
+    },
+    {
+     "w": "included.",
+     "t": 527.734
+    }
+   ]
+  },
+  {
+   "id": "ca6",
+   "text": "The green flag: being loved by Cancer feels like coming home. Just say, I'm staying, out loud. They need to hear it more than you think.",
+   "pre": 0.3,
+   "start": 529.111,
+   "end": 540.117,
+   "words": [
+    {
+     "w": "The",
+     "t": 529.111
+    },
+    {
+     "w": "green",
+     "t": 529.431
+    },
+    {
+     "w": "flag:",
+     "t": 529.879
+    },
+    {
+     "w": "being",
+     "t": 530.263
+    },
+    {
+     "w": "loved",
+     "t": 530.711
+    },
+    {
+     "w": "by",
+     "t": 531.158
+    },
+    {
+     "w": "Cancer",
+     "t": 531.414
+    },
+    {
+     "w": "feels",
+     "t": 531.926
+    },
+    {
+     "w": "like",
+     "t": 532.374
+    },
+    {
+     "w": "coming",
+     "t": 532.758
+    },
+    {
+     "w": "home.",
+     "t": 533.27
+    },
+    {
+     "w": "Just",
+     "t": 533.846
+    },
+    {
+     "w": "say,",
+     "t": 534.23
+    },
+    {
+     "w": "I'm",
+     "t": 534.742
+    },
+    {
+     "w": "staying,",
+     "t": 535.062
+    },
+    {
+     "w": "out",
+     "t": 535.83
+    },
+    {
+     "w": "loud.",
+     "t": 536.15
+    },
+    {
+     "w": "They",
+     "t": 536.725
+    },
+    {
+     "w": "need",
+     "t": 537.109
+    },
+    {
+     "w": "to",
+     "t": 537.493
+    },
+    {
+     "w": "hear",
+     "t": 537.749
+    },
+    {
+     "w": "it",
+     "t": 538.133
+    },
+    {
+     "w": "more",
+     "t": 538.389
+    },
+    {
+     "w": "than",
+     "t": 538.773
+    },
+    {
+     "w": "you",
+     "t": 539.157
+    },
+    {
+     "w": "think.",
+     "t": 539.477
+    }
+   ]
+  },
+  {
+   "id": "ta1",
+   "text": "I'm not upset.",
+   "pre": 1.2,
+   "start": 541.617,
+   "end": 542.704,
+   "words": [
+    {
+     "w": "I'm",
+     "t": 541.617
+    },
+    {
+     "w": "not",
+     "t": 541.889
+    },
+    {
+     "w": "upset.",
+     "t": 542.16
+    }
+   ]
+  },
+  {
+   "id": "ta2",
+   "text": "Two years later, they still remember exactly what you said.",
+   "pre": 0.6,
+   "start": 543.604,
+   "end": 547.658,
+   "words": [
+    {
+     "w": "Two",
+     "t": 543.604
+    },
+    {
+     "w": "years",
+     "t": 543.878
+    },
+    {
+     "w": "later,",
+     "t": 544.261
+    },
+    {
+     "w": "they",
+     "t": 544.809
+    },
+    {
+     "w": "still",
+     "t": 545.138
+    },
+    {
+     "w": "remember",
+     "t": 545.521
+    },
+    {
+     "w": "exactly",
+     "t": 546.069
+    },
+    {
+     "w": "what",
+     "t": 546.562
+    },
+    {
+     "w": "you",
+     "t": 546.891
+    },
+    {
+     "w": "said.",
+     "t": 547.165
+    }
+   ]
+  },
+  {
+   "id": "ta3",
+   "text": "Taurus is loyal, steady, and almost impossible to move. That's the red flag.",
+   "pre": 0.3,
+   "start": 548.258,
+   "end": 554.658,
+   "words": [
+    {
+     "w": "Taurus",
+     "t": 548.258
+    },
+    {
+     "w": "is",
+     "t": 548.78
+    },
+    {
+     "w": "loyal,",
+     "t": 549.042
+    },
+    {
+     "w": "steady,",
+     "t": 549.695
+    },
+    {
+     "w": "and",
+     "t": 550.413
+    },
+    {
+     "w": "almost",
+     "t": 550.74
+    },
+    {
+     "w": "impossible",
+     "t": 551.262
+    },
+    {
+     "w": "to",
+     "t": 552.046
+    },
+    {
+     "w": "move.",
+     "t": 552.307
+    },
+    {
+     "w": "That's",
+     "t": 552.895
+    },
+    {
+     "w": "the",
+     "t": 553.417
+    },
+    {
+     "w": "red",
+     "t": 553.744
+    },
+    {
+     "w": "flag.",
+     "t": 554.071
+    }
+   ]
+  },
+  {
+   "id": "ta4",
+   "text": "Stubbornness that turns a small fight into a wall. Holding on to people, routines, and grudges long after they stopped working.",
+   "start": 554.958,
+   "end": 565.304,
+   "words": [
+    {
+     "w": "Stubbornness",
+     "t": 554.958
+    },
+    {
+     "w": "that",
+     "t": 555.881
+    },
+    {
+     "w": "turns",
+     "t": 556.276
+    },
+    {
+     "w": "a",
+     "t": 556.737
+    },
+    {
+     "w": "small",
+     "t": 556.935
+    },
+    {
+     "w": "fight",
+     "t": 557.396
+    },
+    {
+     "w": "into",
+     "t": 557.858
+    },
+    {
+     "w": "a",
+     "t": 558.253
+    },
+    {
+     "w": "wall.",
+     "t": 558.451
+    },
+    {
+     "w": "Holding",
+     "t": 559.044
+    },
+    {
+     "w": "on",
+     "t": 559.637
+    },
+    {
+     "w": "to",
+     "t": 559.9
+    },
+    {
+     "w": "people,",
+     "t": 560.164
+    },
+    {
+     "w": "routines,",
+     "t": 560.889
+    },
+    {
+     "w": "and",
+     "t": 561.746
+    },
+    {
+     "w": "grudges",
+     "t": 562.075
+    },
+    {
+     "w": "long",
+     "t": 562.668
+    },
+    {
+     "w": "after",
+     "t": 563.063
+    },
+    {
+     "w": "they",
+     "t": 563.525
+    },
+    {
+     "w": "stopped",
+     "t": 563.92
+    },
+    {
+     "w": "working.",
+     "t": 564.513
+    }
+   ]
+  },
+  {
+   "id": "ta5",
+   "text": "Red flag level: eight. Taurus doesn't explode. They harden. And hard things take a long time to soften.",
+   "pre": 0.5,
+   "start": 566.104,
+   "end": 574.801,
+   "words": [
+    {
+     "w": "Red",
+     "t": 566.104
+    },
+    {
+     "w": "flag",
+     "t": 566.441
+    },
+    {
+     "w": "level:",
+     "t": 566.846
+    },
+    {
+     "w": "eight.",
+     "t": 567.317
+    },
+    {
+     "w": "Taurus",
+     "t": 567.992
+    },
+    {
+     "w": "doesn't",
+     "t": 568.531
+    },
+    {
+     "w": "explode.",
+     "t": 569.138
+    },
+    {
+     "w": "They",
+     "t": 569.947
+    },
+    {
+     "w": "harden.",
+     "t": 570.351
+    },
+    {
+     "w": "And",
+     "t": 571.093
+    },
+    {
+     "w": "hard",
+     "t": 571.43
+    },
+    {
+     "w": "things",
+     "t": 571.834
+    },
+    {
+     "w": "take",
+     "t": 572.374
+    },
+    {
+     "w": "a",
+     "t": 572.778
+    },
+    {
+     "w": "long",
+     "t": 572.98
+    },
+    {
+     "w": "time",
+     "t": 573.385
+    },
+    {
+     "w": "to",
+     "t": 573.789
+    },
+    {
+     "w": "soften.",
+     "t": 574.059
+    }
+   ]
+  },
+  {
+   "id": "ta6",
+   "text": "The wound is that change has always meant losing something. So they hold still.",
+   "pre": 0.3,
+   "start": 575.401,
+   "end": 580.932,
+   "words": [
+    {
+     "w": "The",
+     "t": 575.401
+    },
+    {
+     "w": "wound",
+     "t": 575.683
+    },
+    {
+     "w": "is",
+     "t": 576.078
+    },
+    {
+     "w": "that",
+     "t": 576.304
+    },
+    {
+     "w": "change",
+     "t": 576.642
+    },
+    {
+     "w": "has",
+     "t": 577.094
+    },
+    {
+     "w": "always",
+     "t": 577.376
+    },
+    {
+     "w": "meant",
+     "t": 577.828
+    },
+    {
+     "w": "losing",
+     "t": 578.223
+    },
+    {
+     "w": "something.",
+     "t": 578.674
+    },
+    {
+     "w": "So",
+     "t": 579.464
+    },
+    {
+     "w": "they",
+     "t": 579.69
+    },
+    {
+     "w": "hold",
+     "t": 580.029
+    },
+    {
+     "w": "still.",
+     "t": 580.368
+    }
+   ]
+  },
+  {
+   "id": "ta7",
+   "text": "And the green flag? Once Taurus chooses you, they choose you on the bad days too. Every day.",
+   "pre": 0.3,
+   "start": 581.532,
+   "end": 588.54,
+   "words": [
+    {
+     "w": "And",
+     "t": 581.532
+    },
+    {
+     "w": "the",
+     "t": 581.826
+    },
+    {
+     "w": "green",
+     "t": 582.121
+    },
+    {
+     "w": "flag?",
+     "t": 582.533
+    },
+    {
+     "w": "Once",
+     "t": 583.063
+    },
+    {
+     "w": "Taurus",
+     "t": 583.417
+    },
+    {
+     "w": "chooses",
+     "t": 583.888
+    },
+    {
+     "w": "you,",
+     "t": 584.418
+    },
+    {
+     "w": "they",
+     "t": 584.889
+    },
+    {
+     "w": "choose",
+     "t": 585.242
+    },
+    {
+     "w": "you",
+     "t": 585.713
+    },
+    {
+     "w": "on",
+     "t": 586.008
+    },
+    {
+     "w": "the",
+     "t": 586.243
+    },
+    {
+     "w": "bad",
+     "t": 586.538
+    },
+    {
+     "w": "days",
+     "t": 586.832
+    },
+    {
+     "w": "too.",
+     "t": 587.186
+    },
+    {
+     "w": "Every",
+     "t": 587.657
+    },
+    {
+     "w": "day.",
+     "t": 588.069
+    }
+   ]
+  },
+  {
+   "id": "lk3",
+   "text": "Two left. If you're still here, you probably already know who number one is.",
+   "pre": 1.0,
+   "start": 589.84,
+   "end": 595.204,
+   "words": [
+    {
+     "w": "Two",
+     "t": 589.84
+    },
+    {
+     "w": "left.",
+     "t": 590.117
+    },
+    {
+     "w": "If",
+     "t": 590.614
+    },
+    {
+     "w": "you're",
+     "t": 590.836
+    },
+    {
+     "w": "still",
+     "t": 591.278
+    },
+    {
+     "w": "here,",
+     "t": 591.665
+    },
+    {
+     "w": "you",
+     "t": 592.163
+    },
+    {
+     "w": "probably",
+     "t": 592.439
+    },
+    {
+     "w": "already",
+     "t": 592.992
+    },
+    {
+     "w": "know",
+     "t": 593.49
+    },
+    {
+     "w": "who",
+     "t": 593.822
+    },
+    {
+     "w": "number",
+     "t": 594.098
+    },
+    {
+     "w": "one",
+     "t": 594.541
+    },
+    {
+     "w": "is.",
+     "t": 594.817
+    }
+   ]
+  },
+  {
+   "id": "lk4",
+   "text": "Subscribe, and let's see if you're right.",
+   "start": 595.504,
+   "end": 597.92,
+   "words": [
+    {
+     "w": "Subscribe,",
+     "t": 595.504
+    },
+    {
+     "w": "and",
+     "t": 596.142
+    },
+    {
+     "w": "let's",
+     "t": 596.37
+    },
+    {
+     "w": "see",
+     "t": 596.689
+    },
+    {
+     "w": "if",
+     "t": 596.917
+    },
+    {
+     "w": "you're",
+     "t": 597.099
+    },
+    {
+     "w": "right.",
+     "t": 597.464
+    }
+   ]
+  },
+  {
+   "id": "pi1",
+   "text": "Pisces doesn't fall in love with who you are. They fall in love with who you could be.",
+   "pre": 1.2,
+   "start": 599.42,
+   "end": 605.078,
+   "words": [
+    {
+     "w": "Pisces",
+     "t": 599.42
+    },
+    {
+     "w": "doesn't",
+     "t": 599.835
+    },
+    {
+     "w": "fall",
+     "t": 600.302
+    },
+    {
+     "w": "in",
+     "t": 600.614
+    },
+    {
+     "w": "love",
+     "t": 600.821
+    },
+    {
+     "w": "with",
+     "t": 601.133
+    },
+    {
+     "w": "who",
+     "t": 601.444
+    },
+    {
+     "w": "you",
+     "t": 601.704
+    },
+    {
+     "w": "are.",
+     "t": 601.963
+    },
+    {
+     "w": "They",
+     "t": 602.379
+    },
+    {
+     "w": "fall",
+     "t": 602.69
+    },
+    {
+     "w": "in",
+     "t": 603.001
+    },
+    {
+     "w": "love",
+     "t": 603.209
+    },
+    {
+     "w": "with",
+     "t": 603.521
+    },
+    {
+     "w": "who",
+     "t": 603.832
+    },
+    {
+     "w": "you",
+     "t": 604.092
+    },
+    {
+     "w": "could",
+     "t": 604.351
+    },
+    {
+     "w": "be.",
+     "t": 604.714
+    }
+   ]
+  },
+  {
+   "id": "pi2",
+   "text": "That's the flag. Idealizing, rescuing, staying far too long for a person who only exists in their imagination.",
+   "pre": 0.4,
+   "start": 605.778,
+   "end": 614.883,
+   "words": [
+    {
+     "w": "That's",
+     "t": 605.778
+    },
+    {
+     "w": "the",
+     "t": 606.309
+    },
+    {
+     "w": "flag.",
+     "t": 606.642
+    },
+    {
+     "w": "Idealizing,",
+     "t": 607.24
+    },
+    {
+     "w": "rescuing,",
+     "t": 608.237
+    },
+    {
+     "w": "staying",
+     "t": 609.101
+    },
+    {
+     "w": "far",
+     "t": 609.699
+    },
+    {
+     "w": "too",
+     "t": 610.031
+    },
+    {
+     "w": "long",
+     "t": 610.364
+    },
+    {
+     "w": "for",
+     "t": 610.762
+    },
+    {
+     "w": "a",
+     "t": 611.095
+    },
+    {
+     "w": "person",
+     "t": 611.294
+    },
+    {
+     "w": "who",
+     "t": 611.826
+    },
+    {
+     "w": "only",
+     "t": 612.158
+    },
+    {
+     "w": "exists",
+     "t": 612.557
+    },
+    {
+     "w": "in",
+     "t": 613.088
+    },
+    {
+     "w": "their",
+     "t": 613.354
+    },
+    {
+     "w": "imagination.",
+     "t": 613.819
+    }
+   ]
+  },
+  {
+   "id": "pi3",
+   "text": "And when it gets real, when it gets hard, Pisces doesn't fight. They disappear.",
+   "pre": 0.2,
+   "start": 615.383,
+   "end": 621.194,
+   "words": [
+    {
+     "w": "And",
+     "t": 615.383
+    },
+    {
+     "w": "when",
+     "t": 615.668
+    },
+    {
+     "w": "it",
+     "t": 616.01
+    },
+    {
+     "w": "gets",
+     "t": 616.237
+    },
+    {
+     "w": "real,",
+     "t": 616.579
+    },
+    {
+     "w": "when",
+     "t": 617.092
+    },
+    {
+     "w": "it",
+     "t": 617.434
+    },
+    {
+     "w": "gets",
+     "t": 617.662
+    },
+    {
+     "w": "hard,",
+     "t": 618.003
+    },
+    {
+     "w": "Pisces",
+     "t": 618.516
+    },
+    {
+     "w": "doesn't",
+     "t": 618.972
+    },
+    {
+     "w": "fight.",
+     "t": 619.485
+    },
+    {
+     "w": "They",
+     "t": 620.054
+    },
+    {
+     "w": "disappear.",
+     "t": 620.396
+    }
+   ]
+  },
+  {
+   "id": "pi4",
+   "text": "Nine out of ten. The softest heart in the zodiac, and the one that gets broken by its own hope.",
+   "pre": 0.5,
+   "start": 621.994,
+   "end": 629.579,
+   "words": [
+    {
+     "w": "Nine",
+     "t": 621.994
+    },
+    {
+     "w": "out",
+     "t": 622.367
+    },
+    {
+     "w": "of",
+     "t": 622.678
+    },
+    {
+     "w": "ten.",
+     "t": 622.926
+    },
+    {
+     "w": "The",
+     "t": 623.424
+    },
+    {
+     "w": "softest",
+     "t": 623.735
+    },
+    {
+     "w": "heart",
+     "t": 624.294
+    },
+    {
+     "w": "in",
+     "t": 624.729
+    },
+    {
+     "w": "the",
+     "t": 624.978
+    },
+    {
+     "w": "zodiac,",
+     "t": 625.289
+    },
+    {
+     "w": "and",
+     "t": 625.973
+    },
+    {
+     "w": "the",
+     "t": 626.284
+    },
+    {
+     "w": "one",
+     "t": 626.595
+    },
+    {
+     "w": "that",
+     "t": 626.906
+    },
+    {
+     "w": "gets",
+     "t": 627.279
+    },
+    {
+     "w": "broken",
+     "t": 627.652
+    },
+    {
+     "w": "by",
+     "t": 628.149
+    },
+    {
+     "w": "its",
+     "t": 628.398
+    },
+    {
+     "w": "own",
+     "t": 628.709
+    },
+    {
+     "w": "hope.",
+     "t": 629.02
+    }
+   ]
+  },
+  {
+   "id": "pi5",
+   "text": "Venus is exalted in Pisces, the strongest it ever gets. Love without limits is beautiful. It just needs a shore.",
+   "pre": 0.3,
+   "start": 630.179,
+   "end": 640.329,
+   "words": [
+    {
+     "w": "Venus",
+     "t": 630.179
+    },
+    {
+     "w": "is",
+     "t": 630.683
+    },
+    {
+     "w": "exalted",
+     "t": 630.971
+    },
+    {
+     "w": "in",
+     "t": 631.619
+    },
+    {
+     "w": "Pisces,",
+     "t": 631.907
+    },
+    {
+     "w": "the",
+     "t": 632.699
+    },
+    {
+     "w": "strongest",
+     "t": 633.059
+    },
+    {
+     "w": "it",
+     "t": 633.851
+    },
+    {
+     "w": "ever",
+     "t": 634.138
+    },
+    {
+     "w": "gets.",
+     "t": 634.57
+    },
+    {
+     "w": "Love",
+     "t": 635.218
+    },
+    {
+     "w": "without",
+     "t": 635.65
+    },
+    {
+     "w": "limits",
+     "t": 636.298
+    },
+    {
+     "w": "is",
+     "t": 636.874
+    },
+    {
+     "w": "beautiful.",
+     "t": 637.162
+    },
+    {
+     "w": "It",
+     "t": 638.17
+    },
+    {
+     "w": "just",
+     "t": 638.458
+    },
+    {
+     "w": "needs",
+     "t": 638.89
+    },
+    {
+     "w": "a",
+     "t": 639.394
+    },
+    {
+     "w": "shore.",
+     "t": 639.61
+    }
+   ]
+  },
+  {
+   "id": "pi6",
+   "text": "The green flag: no one will ever understand you without words the way Pisces does.",
+   "pre": 0.3,
+   "start": 640.929,
+   "end": 647.648,
+   "words": [
+    {
+     "w": "The",
+     "t": 640.929
+    },
+    {
+     "w": "green",
+     "t": 641.269
+    },
+    {
+     "w": "flag:",
+     "t": 641.744
+    },
+    {
+     "w": "no",
+     "t": 642.151
+    },
+    {
+     "w": "one",
+     "t": 642.423
+    },
+    {
+     "w": "will",
+     "t": 642.762
+    },
+    {
+     "w": "ever",
+     "t": 643.169
+    },
+    {
+     "w": "understand",
+     "t": 643.576
+    },
+    {
+     "w": "you",
+     "t": 644.391
+    },
+    {
+     "w": "without",
+     "t": 644.73
+    },
+    {
+     "w": "words",
+     "t": 645.341
+    },
+    {
+     "w": "the",
+     "t": 645.816
+    },
+    {
+     "w": "way",
+     "t": 646.155
+    },
+    {
+     "w": "Pisces",
+     "t": 646.495
+    },
+    {
+     "w": "does.",
+     "t": 647.038
+    }
+   ]
+  },
+  {
+   "id": "sc1",
+   "text": "Scorpio.",
+   "pre": 1.6,
+   "start": 649.548,
+   "end": 650.448,
+   "words": [
+    {
+     "w": "Scorpio.",
+     "t": 649.548
+    }
+   ]
+  },
+  {
+   "id": "sc2",
+   "text": "You knew.",
+   "pre": 0.6,
+   "start": 651.348,
+   "end": 652.014,
+   "words": [
+    {
+     "w": "You",
+     "t": 651.348
+    },
+    {
+     "w": "knew.",
+     "t": 651.586
+    }
+   ]
+  },
+  {
+   "id": "sc3",
+   "text": "Flag one: jealousy. Not loud. Quiet. A name they remember, a like they noticed, a question asked a little too casually.",
+   "pre": 0.6,
+   "start": 652.914,
+   "end": 662.911,
+   "words": [
+    {
+     "w": "Flag",
+     "t": 652.914
+    },
+    {
+     "w": "one:",
+     "t": 653.309
+    },
+    {
+     "w": "jealousy.",
+     "t": 653.638
+    },
+    {
+     "w": "Not",
+     "t": 654.493
+    },
+    {
+     "w": "loud.",
+     "t": 654.821
+    },
+    {
+     "w": "Quiet.",
+     "t": 655.413
+    },
+    {
+     "w": "A",
+     "t": 656.071
+    },
+    {
+     "w": "name",
+     "t": 656.268
+    },
+    {
+     "w": "they",
+     "t": 656.663
+    },
+    {
+     "w": "remember,",
+     "t": 657.058
+    },
+    {
+     "w": "a",
+     "t": 657.913
+    },
+    {
+     "w": "like",
+     "t": 658.11
+    },
+    {
+     "w": "they",
+     "t": 658.504
+    },
+    {
+     "w": "noticed,",
+     "t": 658.899
+    },
+    {
+     "w": "a",
+     "t": 659.688
+    },
+    {
+     "w": "question",
+     "t": 659.886
+    },
+    {
+     "w": "asked",
+     "t": 660.543
+    },
+    {
+     "w": "a",
+     "t": 661.004
+    },
+    {
+     "w": "little",
+     "t": 661.201
+    },
+    {
+     "w": "too",
+     "t": 661.727
+    },
+    {
+     "w": "casually.",
+     "t": 662.056
+    }
+   ]
+  },
+  {
+   "id": "sc4",
+   "text": "Flag two: secrecy. Scorpio will learn everything about you and let you learn almost nothing about them.",
+   "pre": 0.5,
+   "start": 663.711,
+   "end": 672.117,
+   "words": [
+    {
+     "w": "Flag",
+     "t": 663.711
+    },
+    {
+     "w": "two:",
+     "t": 664.118
+    },
+    {
+     "w": "secrecy.",
+     "t": 664.457
+    },
+    {
+     "w": "Scorpio",
+     "t": 665.27
+    },
+    {
+     "w": "will",
+     "t": 665.88
+    },
+    {
+     "w": "learn",
+     "t": 666.287
+    },
+    {
+     "w": "everything",
+     "t": 666.762
+    },
+    {
+     "w": "about",
+     "t": 667.575
+    },
+    {
+     "w": "you",
+     "t": 668.05
+    },
+    {
+     "w": "and",
+     "t": 668.389
+    },
+    {
+     "w": "let",
+     "t": 668.728
+    },
+    {
+     "w": "you",
+     "t": 669.067
+    },
+    {
+     "w": "learn",
+     "t": 669.406
+    },
+    {
+     "w": "almost",
+     "t": 669.88
+    },
+    {
+     "w": "nothing",
+     "t": 670.422
+    },
+    {
+     "w": "about",
+     "t": 671.033
+    },
+    {
+     "w": "them.",
+     "t": 671.507
+    }
+   ]
+  },
+  {
+   "id": "sc5",
+   "text": "And sometimes they test you, just to see if you'll stay.",
+   "pre": 0.2,
+   "start": 672.617,
+   "end": 676.206,
+   "words": [
+    {
+     "w": "And",
+     "t": 672.617
+    },
+    {
+     "w": "sometimes",
+     "t": 672.867
+    },
+    {
+     "w": "they",
+     "t": 673.415
+    },
+    {
+     "w": "test",
+     "t": 673.714
+    },
+    {
+     "w": "you,",
+     "t": 674.013
+    },
+    {
+     "w": "just",
+     "t": 674.412
+    },
+    {
+     "w": "to",
+     "t": 674.711
+    },
+    {
+     "w": "see",
+     "t": 674.91
+    },
+    {
+     "w": "if",
+     "t": 675.16
+    },
+    {
+     "w": "you'll",
+     "t": 675.359
+    },
+    {
+     "w": "stay.",
+     "t": 675.758
+    }
+   ]
+  },
+  {
+   "id": "sc6",
+   "text": "Flag three: the silent punishment. If you break their trust, Scorpio doesn't shout. They go cold, and they remember.",
+   "pre": 0.5,
+   "start": 677.006,
+   "end": 686.348,
+   "words": [
+    {
+     "w": "Flag",
+     "t": 677.006
+    },
+    {
+     "w": "three:",
+     "t": 677.393
+    },
+    {
+     "w": "the",
+     "t": 677.844
+    },
+    {
+     "w": "silent",
+     "t": 678.166
+    },
+    {
+     "w": "punishment.",
+     "t": 678.681
+    },
+    {
+     "w": "If",
+     "t": 679.648
+    },
+    {
+     "w": "you",
+     "t": 679.905
+    },
+    {
+     "w": "break",
+     "t": 680.227
+    },
+    {
+     "w": "their",
+     "t": 680.678
+    },
+    {
+     "w": "trust,",
+     "t": 681.129
+    },
+    {
+     "w": "Scorpio",
+     "t": 681.774
+    },
+    {
+     "w": "doesn't",
+     "t": 682.353
+    },
+    {
+     "w": "shout.",
+     "t": 682.933
+    },
+    {
+     "w": "They",
+     "t": 683.578
+    },
+    {
+     "w": "go",
+     "t": 683.964
+    },
+    {
+     "w": "cold,",
+     "t": 684.222
+    },
+    {
+     "w": "and",
+     "t": 684.802
+    },
+    {
+     "w": "they",
+     "t": 685.124
+    },
+    {
+     "w": "remember.",
+     "t": 685.51
+    }
+   ]
+  },
+  {
+   "id": "sc7",
+   "text": "Red flag level: ten out of ten. Three flags, one sign.",
+   "pre": 0.7,
+   "start": 687.348,
+   "end": 692.178,
+   "words": [
+    {
+     "w": "Red",
+     "t": 687.348
+    },
+    {
+     "w": "flag",
+     "t": 687.688
+    },
+    {
+     "w": "level:",
+     "t": 688.096
+    },
+    {
+     "w": "ten",
+     "t": 688.572
+    },
+    {
+     "w": "out",
+     "t": 688.912
+    },
+    {
+     "w": "of",
+     "t": 689.252
+    },
+    {
+     "w": "ten.",
+     "t": 689.525
+    },
+    {
+     "w": "Three",
+     "t": 690.069
+    },
+    {
+     "w": "flags,",
+     "t": 690.545
+    },
+    {
+     "w": "one",
+     "t": 691.225
+    },
+    {
+     "w": "sign.",
+     "t": 691.565
+    }
+   ]
+  },
+  {
+   "id": "sc8",
+   "text": "Astrologers say Venus is uncomfortable in Scorpio, and Mars, the planet of desire and defense, is right at home. Love here comes with armor.",
+   "pre": 0.5,
+   "start": 692.978,
+   "end": 705.581,
+   "words": [
+    {
+     "w": "Astrologers",
+     "t": 692.978
+    },
+    {
+     "w": "say",
+     "t": 693.914
+    },
+    {
+     "w": "Venus",
+     "t": 694.274
+    },
+    {
+     "w": "is",
+     "t": 694.778
+    },
+    {
+     "w": "uncomfortable",
+     "t": 695.066
+    },
+    {
+     "w": "in",
+     "t": 696.147
+    },
+    {
+     "w": "Scorpio,",
+     "t": 696.435
+    },
+    {
+     "w": "and",
+     "t": 697.299
+    },
+    {
+     "w": "Mars,",
+     "t": 697.659
+    },
+    {
+     "w": "the",
+     "t": 698.307
+    },
+    {
+     "w": "planet",
+     "t": 698.667
+    },
+    {
+     "w": "of",
+     "t": 699.243
+    },
+    {
+     "w": "desire",
+     "t": 699.532
+    },
+    {
+     "w": "and",
+     "t": 700.108
+    },
+    {
+     "w": "defense,",
+     "t": 700.468
+    },
+    {
+     "w": "is",
+     "t": 701.332
+    },
+    {
+     "w": "right",
+     "t": 701.62
+    },
+    {
+     "w": "at",
+     "t": 702.124
+    },
+    {
+     "w": "home.",
+     "t": 702.412
+    },
+    {
+     "w": "Love",
+     "t": 703.061
+    },
+    {
+     "w": "here",
+     "t": 703.493
+    },
+    {
+     "w": "comes",
+     "t": 703.925
+    },
+    {
+     "w": "with",
+     "t": 704.429
+    },
+    {
+     "w": "armor.",
+     "t": 704.861
+    }
+   ]
+  },
+  {
+   "id": "sc9",
+   "text": "But under all three flags is one single wish: Scorpio wants to trust someone completely, and is terrified of what happens if they do.",
+   "pre": 0.4,
+   "start": 706.281,
+   "end": 717.584,
+   "words": [
+    {
+     "w": "But",
+     "t": 706.281
+    },
+    {
+     "w": "under",
+     "t": 706.632
+    },
+    {
+     "w": "all",
+     "t": 707.124
+    },
+    {
+     "w": "three",
+     "t": 707.475
+    },
+    {
+     "w": "flags",
+     "t": 707.966
+    },
+    {
+     "w": "is",
+     "t": 708.458
+    },
+    {
+     "w": "one",
+     "t": 708.739
+    },
+    {
+     "w": "single",
+     "t": 709.09
+    },
+    {
+     "w": "wish:",
+     "t": 709.651
+    },
+    {
+     "w": "Scorpio",
+     "t": 710.072
+    },
+    {
+     "w": "wants",
+     "t": 710.704
+    },
+    {
+     "w": "to",
+     "t": 711.196
+    },
+    {
+     "w": "trust",
+     "t": 711.476
+    },
+    {
+     "w": "someone",
+     "t": 711.968
+    },
+    {
+     "w": "completely,",
+     "t": 712.6
+    },
+    {
+     "w": "and",
+     "t": 713.653
+    },
+    {
+     "w": "is",
+     "t": 714.004
+    },
+    {
+     "w": "terrified",
+     "t": 714.285
+    },
+    {
+     "w": "of",
+     "t": 715.057
+    },
+    {
+     "w": "what",
+     "t": 715.338
+    },
+    {
+     "w": "happens",
+     "t": 715.759
+    },
+    {
+     "w": "if",
+     "t": 716.391
+    },
+    {
+     "w": "they",
+     "t": 716.671
+    },
+    {
+     "w": "do.",
+     "t": 717.093
+    }
+   ]
+  },
+  {
+   "id": "sc10",
+   "text": "The green flag is the one people forget: earn Scorpio's trust, and you'll have the most loyal person you've ever met. For life.",
+   "pre": 0.4,
+   "start": 718.284,
+   "end": 728.58,
+   "words": [
+    {
+     "w": "The",
+     "t": 718.284
+    },
+    {
+     "w": "green",
+     "t": 718.614
+    },
+    {
+     "w": "flag",
+     "t": 719.076
+    },
+    {
+     "w": "is",
+     "t": 719.472
+    },
+    {
+     "w": "the",
+     "t": 719.736
+    },
+    {
+     "w": "one",
+     "t": 720.066
+    },
+    {
+     "w": "people",
+     "t": 720.396
+    },
+    {
+     "w": "forget:",
+     "t": 720.924
+    },
+    {
+     "w": "earn",
+     "t": 721.452
+    },
+    {
+     "w": "Scorpio's",
+     "t": 721.848
+    },
+    {
+     "w": "trust,",
+     "t": 722.574
+    },
+    {
+     "w": "and",
+     "t": 723.234
+    },
+    {
+     "w": "you'll",
+     "t": 723.564
+    },
+    {
+     "w": "have",
+     "t": 724.092
+    },
+    {
+     "w": "the",
+     "t": 724.488
+    },
+    {
+     "w": "most",
+     "t": 724.818
+    },
+    {
+     "w": "loyal",
+     "t": 725.214
+    },
+    {
+     "w": "person",
+     "t": 725.676
+    },
+    {
+     "w": "you've",
+     "t": 726.204
+    },
+    {
+     "w": "ever",
+     "t": 726.732
+    },
+    {
+     "w": "met.",
+     "t": 727.128
+    },
+    {
+     "w": "For",
+     "t": 727.656
+    },
+    {
+     "w": "life.",
+     "t": 727.986
+    }
+   ]
+  },
+  {
+   "id": "en1",
+   "text": "A red flag isn't a verdict. It's a map of where someone got hurt first.",
+   "pre": 1.4,
+   "start": 730.28,
+   "end": 736.023,
+   "words": [
+    {
+     "w": "A",
+     "t": 730.28
+    },
+    {
+     "w": "red",
+     "t": 730.47
+    },
+    {
+     "w": "flag",
+     "t": 730.785
+    },
+    {
+     "w": "isn't",
+     "t": 731.164
+    },
+    {
+     "w": "a",
+     "t": 731.606
+    },
+    {
+     "w": "verdict.",
+     "t": 731.795
+    },
+    {
+     "w": "It's",
+     "t": 732.552
+    },
+    {
+     "w": "a",
+     "t": 732.931
+    },
+    {
+     "w": "map",
+     "t": 733.12
+    },
+    {
+     "w": "of",
+     "t": 733.435
+    },
+    {
+     "w": "where",
+     "t": 733.688
+    },
+    {
+     "w": "someone",
+     "t": 734.13
+    },
+    {
+     "w": "got",
+     "t": 734.697
+    },
+    {
+     "w": "hurt",
+     "t": 735.013
+    },
+    {
+     "w": "first.",
+     "t": 735.392
+    }
+   ]
+  },
+  {
+   "id": "en2",
+   "text": "Tell me your sign and the number you'd give it yourself, below.",
+   "pre": 0.5,
+   "start": 736.823,
+   "end": 740.658,
+   "words": [
+    {
+     "w": "Tell",
+     "t": 736.823
+    },
+    {
+     "w": "me",
+     "t": 737.11
+    },
+    {
+     "w": "your",
+     "t": 737.302
+    },
+    {
+     "w": "sign",
+     "t": 737.59
+    },
+    {
+     "w": "and",
+     "t": 737.877
+    },
+    {
+     "w": "the",
+     "t": 738.117
+    },
+    {
+     "w": "number",
+     "t": 738.357
+    },
+    {
+     "w": "you'd",
+     "t": 738.741
+    },
+    {
+     "w": "give",
+     "t": 739.076
+    },
+    {
+     "w": "it",
+     "t": 739.364
+    },
+    {
+     "w": "yourself,",
+     "t": 739.556
+    },
+    {
+     "w": "below.",
+     "t": 740.179
+    }
+   ]
+  },
+  {
+   "id": "en3",
+   "text": "And if this one read you a little too well, you know what to do. Subscribe to The Softly Rising.",
+   "pre": 0.2,
+   "start": 741.158,
+   "end": 748.225,
+   "words": [
+    {
+     "w": "And",
+     "t": 741.158
+    },
+    {
+     "w": "if",
+     "t": 741.446
+    },
+    {
+     "w": "this",
+     "t": 741.675
+    },
+    {
+     "w": "one",
+     "t": 742.02
+    },
+    {
+     "w": "read",
+     "t": 742.307
+    },
+    {
+     "w": "you",
+     "t": 742.652
+    },
+    {
+     "w": "a",
+     "t": 742.939
+    },
+    {
+     "w": "little",
+     "t": 743.112
+    },
+    {
+     "w": "too",
+     "t": 743.571
+    },
+    {
+     "w": "well,",
+     "t": 743.858
+    },
+    {
+     "w": "you",
+     "t": 744.376
+    },
+    {
+     "w": "know",
+     "t": 744.663
+    },
+    {
+     "w": "what",
+     "t": 745.007
+    },
+    {
+     "w": "to",
+     "t": 745.352
+    },
+    {
+     "w": "do.",
+     "t": 745.582
+    },
+    {
+     "w": "Subscribe",
+     "t": 745.984
+    },
+    {
+     "w": "to",
+     "t": 746.616
+    },
+    {
+     "w": "The",
+     "t": 746.846
+    },
+    {
+     "w": "Softly",
+     "t": 747.133
+    },
+    {
+     "w": "Rising.",
+     "t": 747.593
+    }
+   ]
+  },
+  {
+   "id": "en4",
+   "text": "Next time: the signs who finally win in love in 2027.",
+   "pre": 0.2,
+   "start": 748.725,
+   "end": 754.395,
+   "words": [
+    {
+     "w": "Next",
+     "t": 748.725
+    },
+    {
+     "w": "time:",
+     "t": 749.24
+    },
+    {
+     "w": "the",
+     "t": 749.755
+    },
+    {
+     "w": "signs",
+     "t": 750.185
+    },
+    {
+     "w": "who",
+     "t": 750.786
+    },
+    {
+     "w": "finally",
+     "t": 751.216
+    },
+    {
+     "w": "win",
+     "t": 751.989
+    },
+    {
+     "w": "in",
+     "t": 752.419
+    },
+    {
+     "w": "love",
+     "t": 752.762
+    },
+    {
+     "w": "in",
+     "t": 753.278
+    },
+    {
+     "w": "2027.",
+     "t": 753.622
+    }
+   ]
+  }
+ ],
+ "style": "ember",
+ "palette": "royal"
+}
