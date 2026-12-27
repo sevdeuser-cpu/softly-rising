@@ -1,7 +1,7 @@
 # L16 — Every Zodiac Sign's Red Flag in Love (Scorpio Gets Three) 🚩
-## SENARYO TASLAĞI v1 (27 Ara 2026) — onay bekliyor
+## SENARYO v1 — ONAYLANDI (27 Ara 2026, bonus çıkarıldı)
 
-**Türkçe özet:** Hikâyesiz, doğrudan okuma. Koyu mor stüdyo, arkada 12 bayrak direği. Anlatılan burcun karakteri öne gelir; diğerleri arkadan kısa balonlarla (≤3 kelime) tepki verir. 12 → 1 sıralama; her burç ~45–55 sn: red flag + altındaki yara + puan (Red Flag Meter) + iyi tarafı; bu dört parçanın sırası burçtan burca değişir. Ortada (Başak'tan sonra) ters köşe: Venüs'ün en güçlü olduğu Balık listenin üstünde. Final: Akrep üç bayrakla, 10/10. Sonda (isteğe bağlı) 2027 aşk bonusu ~70 sn. Beğen/abone kartı 3 yerde, yorum çağrısı ortada + sonda.
+**Türkçe özet:** Hikâyesiz, doğrudan okuma. Koyu mor stüdyo, arkada 12 bayrak direği. Anlatılan burcun karakteri öne gelir; diğerleri arkadan kısa balonlarla (≤3 kelime) tepki verir. 12 → 1 sıralama; her burç ~45–55 sn: red flag + altındaki yara + puan (Red Flag Meter) + iyi tarafı; bu dört parçanın sırası burçtan burca değişir. Ortada (Başak'tan sonra) ters köşe: Venüs'ün en güçlü olduğu Balık listenin üstünde. Final: Akrep üç bayrakla, 10/10. 2027 aşk bonusu ÇIKARILDI (27 Ara, kullanıcı: "o videoyu ayrı yapacaz"). Beğen/abone kartı 3 yerde, yorum çağrısı ortada + sonda.
 Tahmini süre: ~1.750 kelime ≈ 12–13 dk (duraklamalarla) (anlatıcı hızı 1.0).
 `[poz N]` = `lv_<burç>N.png`. `{balon}` = arka plandaki burcun kısa tepkisi. `[METRE n/10]` = Red Flag Meter dolar.
 
@@ -170,15 +170,7 @@ Astrologers say Venus is uncomfortable in Scorpio, and Mars, the planet of desir
 But under all three flags is one single wish: Scorpio wants to trust someone completely, and is terrified of what happens if they do.
 The green flag is the one people forget: earn Scorpio's trust, and you'll have the most loyal person you've ever met. For life.
 
-### ~12:45 — [İSTEĞE BAĞLI] 2027 BONUS (~70 sn, L15 sözü)
-And because I promised on the last train: the five signs who win in love in 2027, in one breath.
-Pisces, when Venus arrives in your sign on March 26th. Taurus, from May 14th. Cancer, in July. Libra, when Venus comes home on September 14th. And Scorpio, yes, you, in October, when Venus and Mars meet in your sign at the same time.
-Sagittarius and Capricorn, your train is coming too: the 2027 abundance reading is next.
-
-### ~13:20 — [KULLANICININ 2–3 CÜMLESİ]
-(senin cümlelerin buraya)
-
-### ~13:35 — KAPANIŞ
+### ~12:45 — KAPANIŞ
 [12 direk, 12 metre yan yana; kamera geri çekilir.]
 A red flag isn't a verdict. It's a map of where someone got hurt first.
 Tell me your sign and the number you'd give it yourself, below. And if this one read you a little too well, you know what to do. Subscribe to The Softly Rising. Next time, we find out which signs 2027 fills with abundance.
