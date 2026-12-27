@@ -17,7 +17,7 @@
 **Sonuç:** patlayan uzun videolar = **burç kişiliği + karanlık taraf + başlıkta ters köşe**, ~12 dk, 12 burç. Tahmin/takvim (2027, Ocak) ve zamansız tarot zayıf. Shorts'ta da aynı DNA kazanıyor (072 "Hardest to Forgive (#1 Isn't Scorpio)" 32 bin).
 
 ## 1. Başlık ve paket
-- **Başlık (öneri):** `Every Zodiac Sign's Red Flag in Love (And One Sign Doesn't Have One) 🚩`
+- **Başlık (öneri):** `Every Zodiac Sign's Red Flag in Love (Scorpio Gets Three)` 🚩 (27 Ara araştırması sonrası; eski "(And One Sign Doesn't Have One)" iptal)
   - Alternatif: `Zodiac Signs Ranked by Their Red Flag in Love (#1 Isn't Scorpio) 🚩`
   - "Toxic Side"in parantez cümlesi birebir kopyalanmaz (§0b madde 4); kalıp aynı, cümle yeni.
 - **Süre:** ~12–13 dk · 16:9 · bölümlü · İngilizce `.srt` ayrı.
@@ -37,6 +37,14 @@
 - **Final:** "Scorpio doesn't have a red flag. Scorpio has a warning label: they tell you who they are on the first night, and most people just don't believe them." (Ters köşe; olumsuz değil.)
 - **Bonus (son ~90 sn, L15 sözü):** "And since I promised: the five signs who win in love in 2027" — Akrep, Yengeç, Terazi, Boğa, Balık; birer tarih (ephem ile doğrulanmış Venüs tarihleri, aşağıda). Yay ve Oğlak'a "bolluk videosu geliyor" sözü.
 - Beğen/abone kartı 2–3 dk'da bir sakin anda; yorum çağrısı ortada ("your sign + your red flag in one word") ve sonda (başka cümle).
+
+## 2b. RED FLAG DERECESİ (27 Ara, kullanıcı: "her burcun sonunda red flag derecesi verelim")
+- Her burcun anlatımı bitince ekranda **Red Flag Meter** dolar: 10 küçük mercan bayrak, o burcun puanı kadarı yanar; anlatıcı tek cümleyle söyler ("Red flag level: six out of ten.") ve her seferinde farklı bir yarım cümle ekler (aynı kalıp tekrar etmez, §0b madde 4).
+- Puan ölçütü (videoda bir kez, girişte anlatılır): **kalbine ne kadar pahalıya patlar** = ne kadar sessiz acıtır + ne kadar sürer + fark edip değişmesi ne kadar zor. Astrolojik dayanak research.md'de (Venüs/Mars gücü, sabit/değişken nitelik).
+- Taslak puanlar (sıra 12 → 1): Yay 3 · İkizler 4 · Koç 5 · Aslan 5 · Terazi 6 · Oğlak 6 · Kova 7 · Başak 7 · Yengeç 8 · Boğa 8 · Balık 9 · **Akrep 10 (üç bayrak)**.
+- Puanın hemen ardından o burcun green flag'i gelir (izleyici kötü hissederek ayrılmaz).
+- Yorum çağrısı puana bağlanır: "Too high or too low for your sign? Give it your own number." (ortada bir kez, sonda başka cümleyle).
+- Kapakta da metre: Akrep'in metresi 10/10 dolu, bayraklar taşıyor.
 
 ## 3. Taslak sıralama (12 → 1)
 | Sıra | Burç | Red flag (taslak) | Altındaki yara |
