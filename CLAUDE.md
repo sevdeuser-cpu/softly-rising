@@ -501,6 +501,10 @@ Konuşmaların hafızası bu dosya + repo; Mac'e `git clone` ile gelir. Sohbet g
 - **SIRADAKİ UZUN VİDEOLAR (26 Ara, kullanıcı: "aşkta kazanacaklar, parada kazanacaklar beklesin, video geliyor"; L15'in içinde izleyiciye SÖZ VERİLDİ, PC üretir):**
   1. **2027'de aşkta kazanan burçlar** · 2. **2027'nin bollukla doldurduğu burçlar** ("para" sözü verilmez, "abundance" denir, §1).
   Zorunlu: L15'te durağı olmayan 7 burcun (Boğa, Yengeç, Terazi, Akrep, Yay, Oğlak, Balık) HER BİRİ bu iki videodan en az birinde yer alır; ephem ile doğrulanır; her biri başka dünya/iskelet.
+- **UZUN VİDEO VERİSİ + KARAR (27 Ara, kullanıcı: "kanalın izlenmelerine bak, uzun videoları ona göre planla, viral potansiyelli olsun"; aşk videosunun sera/çiçek hikâye planı için: "hikâye biçimini beğenmedim"):**
+  Herkese açık /videos: L14 "5 Zodiac Signs You Can't Lie To (#1 Isn't Scorpio)" 12:29 **8,8 bin / 1 gün** · "Every Zodiac Sign's Toxic Side (One of Them Isn't Toxic at All)" 12:06 **8,6 bin / 4 gün** · "Full Moon: 4 Signs Can't Hide" 908 · L13 Ocak 2027 (30:37) 428 · L15 112 (4 saat) · 2027 videoları 148–235 · element tarotları düşük.
+  → **Uzun videoda öncelik: burç kişiliği + karanlık taraf + başlıkta ters köşe, ~12 dk, 12 burç, hikâyesiz doğrudan okuma.** 2027/aylık tahmin ve zamansız tarot ikinci planda. YouTube başlıkları metadata'dan farklı olabilir (kullanıcı Studio'da değiştiriyor).
+  Sıradaki: **L16 "Every Zodiac Sign's Red Flag in Love (And One Sign Doesn't Have One)"** (`videos/L16_red_flags/plan.md`, onay bekliyor); "aşkta kazananlar 2027" sözü bu videonun sonunda ~90 sn bonus olarak önerildi.
 - **KULLANICI İSTEKLERİ (8 Ara, ÖNCELİKLİ — günlük görev önce buradan sırayla alır; kullanıcı: "öyle kurgula ki tüm video izlensin"):**
   | # | Konu | Ayak | Plan | İzletme kurgusu |
   |---|---|---|---|---|

@@ -1,0 +1,79 @@
+# L16 — Her burcun aşktaki red flag'i (PLAN, onay bekliyor)
+
+> 27 Ara, kullanıcı: "kanalın izlenmelerine bak, uzun videoları ona göre planla, viral potansiyelli olsun" + "hikâye biçimini beğenmedim".
+> Seçilen konu: **"Love Red Flag, One Has None"**. Eski sera/çiçek hikâye planı iptal (git geçmişinde).
+
+## 0. Neden bu konu (kanal verisi, 27 Ara, herkese açık /videos sayfası)
+| Uzun video | Süre | İzlenme | Ne zaman |
+|---|---|---|---|
+| 5 Zodiac Signs You Can't Lie To (#1 Isn't Scorpio) (L14) | 12:29 | **8,8 bin** | 1 gün |
+| Every Zodiac Sign's Toxic Side (One of Them Isn't Toxic at All) | 12:06 | **8,6 bin** | 4 gün |
+| Full Moon: 4 Signs Can't Hide | 8:21 | 908 | 4 gün |
+| 12 Signs in January 2027 (L13) | 30:37 | 428 | 2 gün |
+| 5 Zodiac Signs Change Forever in 2027 (L15) | 15:55 | 112 | 4 saat (erken) |
+| 2027 videoları (Why 2027…, How You Attract Love…, Birth Date…) | 9–11 dk | 148–235 | 3–4 hafta |
+| Element tarotları (4 video) | 11–12 dk | sayı görünmüyor (düşük) | 10–14 gün |
+
+**Sonuç:** patlayan uzun videolar = **burç kişiliği + karanlık taraf + başlıkta ters köşe**, ~12 dk, 12 burç. Tahmin/takvim (2027, Ocak) ve zamansız tarot zayıf. Shorts'ta da aynı DNA kazanıyor (072 "Hardest to Forgive (#1 Isn't Scorpio)" 32 bin).
+
+## 1. Başlık ve paket
+- **Başlık (öneri):** `Every Zodiac Sign's Red Flag in Love (And One Sign Doesn't Have One) 🚩`
+  - Alternatif: `Zodiac Signs Ranked by Their Red Flag in Love (#1 Isn't Scorpio) 🚩`
+  - "Toxic Side"in parantez cümlesi birebir kopyalanmaz (§0b madde 4); kalıp aynı, cümle yeni.
+- **Süre:** ~12–13 dk · 16:9 · bölümlü · İngilizce `.srt` ayrı.
+- **Kapak:** koyu kraliyet moru, ortada mercan kırmızısı bayrak, 11 bayrak dalgalanıyor, 1 direk boş + "?" → "hangisi?" merakı.
+- **Oynatma listesi:** yeni "Zodiac Signs Ranked" (L14 + Toxic Side + bu). Bitiş ekranı → L14.
+
+## 2. Anlatım: HİKÂYE YOK, doğrudan okuma (kanal sesi, sakin hız ~1.0)
+- Fısıltılı anlatıcı izleyiciyle konuşur ("you"), karakter/sahne/olay örgüsü yok.
+- **Sıra:** en hafif red flag'den en ağırına (12 → 2), en sonda red flag'i OLMAYAN burç. Sıralama sonda açıklanır; izleyici "benimki nerede?" diye sonuna kadar kalır.
+- **Her burç ~50 sn, iki vuruş (§2b armağan + gölge), şefkatli dil:**
+  1. Red flag'in kendisi (somut davranış: "they go quiet for three days and call it 'space'")
+  2. Altındaki yara (neden yapıyor)
+  3. Aynı huyun içindeki green flag
+  4. "If you love one" — onlara ne söylenir / kendine ne söylersin
+  Bu dört parçanın SIRASI her burçta değişir (§0b madde 5: kimi soruyla, kimi davranışla, kimi bir mesaj ekranıyla, kimi alıntıyla başlar).
+- **Ortada ters köşe (~%50):** "The sign people call the biggest red flag isn't even on this list yet." (Akrep'in henüz çıkmadığını fark ettirir.)
+- **Final:** "Scorpio doesn't have a red flag. Scorpio has a warning label: they tell you who they are on the first night, and most people just don't believe them." (Ters köşe; olumsuz değil.)
+- **Bonus (son ~90 sn, L15 sözü):** "And since I promised: the five signs who win in love in 2027" — Akrep, Yengeç, Terazi, Boğa, Balık; birer tarih (ephem ile doğrulanmış Venüs tarihleri, aşağıda). Yay ve Oğlak'a "bolluk videosu geliyor" sözü.
+- Beğen/abone kartı 2–3 dk'da bir sakin anda; yorum çağrısı ortada ("your sign + your red flag in one word") ve sonda (başka cümle).
+
+## 3. Taslak sıralama (12 → 1)
+| Sıra | Burç | Red flag (taslak) | Altındaki yara |
+|---|---|---|---|
+| 12 | Yay | "I'll call you" → aylar sonra | bağlanınca kafeslenme korkusu |
+| 11 | İkizler | kavga yerine şaka | ciddi olursa kaybetme korkusu |
+| 10 | Terazi | herkese "evet", kendine "hayır" | çatışma = sevilmemek sanmak |
+| 9 | Aslan | sessizce puan tutmak | görülmeden sevilmek istememek |
+| 8 | Koç | önce konuşur, sonra düşünür | yavaş kalınca terk edilme |
+| 7 | Balık | sevdiği kişinin "potansiyeline" âşık olmak | gerçeği görünce yalnız kalma |
+| 6 | Boğa | "iyiyim" deyip yıllarca küsmek | değişim = kayıp |
+| 5 | Kova | duygu yerine fikir vermek | ihtiyaç duymak = zayıflık |
+| 4 | Başak | sevgiyi düzeltme olarak göstermek | yeterince iyi olmamak |
+| 3 | Oğlak | iş takvimine sevgiyi sıkıştırmak | ancak faydalıysan sevilirsin |
+| 2 | Yengeç | geçmişi saklamak, sonra çıkarmak | bırakılma korkusu |
+| — | **Akrep** | **yok: "uyarı etiketi"** | ilk gece söylüyor, kimse inanmıyor |
+Sıra ve satırlar senaryoda kesinleşir; hiçbir burç alay edilmez, her birinin green flag'i söylenir.
+
+## 4. Görüntü (hikâye dünyası değil; her burç için yeni "dosya", §0b: slayt/kayan yazı değil)
+- Yeni motor `engine/format_redflag.html` (16:9, kod çizimi, karakter yok): koyu kraliyet moru zemin, altın ince çizgi.
+- Her burçta: takımyıldızı altın çizgiyle kendini çizer → çizgiler o burcun red flag'ine dönüşen küçük bir **obje animasyonu** olur (okundu bırakılan mesaj balonu, kapı, puan tahtası, takvim, mektup kutusu, telefon…) → mercan bayrak direğe çıkar → yara için obje kırılır/aralanır → green flag için altın ışık.
+- Her burcun objesi ve kamera hareketi FARKLI (12 obje, hiçbiri tekrar etmez); sahneler 2–8 sn, süreler eşit değil (§0b madde 2). Ekranda kısa yazı (≤6 kelime), uzun metin yok.
+- Ortada skor duvarı: 12 direk, sıralandıkça bayraklar dikilir; Akrep'in direği boş kalır (final + kapak).
+- Bonus bölüm: Venüs'ün 2027 yolu (12 burç halkası), 5 burç sırayla yanar.
+- Palet: **royal** (L15'ten farklı). Müzik koyu-sıcak sentez (ember profili), sesin ~8 dB altında.
+
+## 5. Bonus için doğrulanmış gökyüzü (ephem, UTC)
+Venüs: Balık 26 Mar · Boğa 14 May · Yengeç 3 Tem · Terazi 14 Eyl · Akrep 8 Eki · 2027'de Venüs hiç geri gitmiyor · Jüpiter → Başak 26 Tem · Venüs + Jüpiter 26 Ağu (Başak) · Mars Akrep'te 2 Eyl–15 Eki.
+
+## 6. Üretim sırası (onaydan sonra)
+1. İngilizce tam senaryo + Türkçe özeti → onayın.
+2. Ses → 30–40 sn görüntü örneği (1 burç) → onayın.
+3. Tam render, müzik, `.srt`, kapak; `python3 tools/video_check.py L16_red_flags out/L16_red_flags.mp4`.
+4. Teslim: sohbette mp4 + kapak + başlık/açıklama .txt + .srt; `archive-media` dalına `L16_red_flags.mp4`; published.json + CLAUDE.md.
+
+## 7. Onayını bekleyen
+- Başlık (öneri / alternatif)
+- Red flag'i olmayan burç: **Akrep** (öneri) mi, başka biri mi?
+- Sonda 90 sn'lik "2027 aşkta kazananlar" bonusu kalsın mı (L15 sözü), yoksa ayrı video mu?
+- Senin 2–3 cümlen (nereye girsin?)
