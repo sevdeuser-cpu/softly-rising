@@ -18,14 +18,30 @@ export default {
    "t": "card",
    "text": "not a crime. not a reason to run.",
    "cx": 1
-  }
+  },
+  "cuts": [
+   [
+    1.14,
+    "zoom"
+   ],
+   [
+    6.24,
+    "wide"
+   ]
+  ]
  },
  "in3": {
   "shot": "wide",
   "prop": {
    "t": "grid",
    "pose": 3
-  }
+  },
+  "cuts": [
+   [
+    2.88,
+    "zoom"
+   ]
+  ]
  },
  "in4": {
   "shot": "wide",
@@ -34,7 +50,13 @@ export default {
    "text": "RED FLAG METER: 0 to 10",
    "cx": 1,
    "sub": "more flags = it costs more"
-  }
+  },
+  "cuts": [
+   [
+    4.0,
+    "zoom"
+   ]
+  ]
  },
  "in5": {
   "shot": "wide",
@@ -54,7 +76,17 @@ export default {
    "text": "Sun sign + rising sign",
    "cx": 1,
    "sub": "the rising sign is the one people meet first"
-  }
+  },
+  "cuts": [
+   [
+    0.6,
+    "zoom"
+   ],
+   [
+    5.1,
+    "wide"
+   ]
+  ]
  },
  "in7": {
   "shot": "wide",
@@ -62,28 +94,56 @@ export default {
    "t": "card",
    "text": "how quietly · how long · how hard to see",
    "cx": 1
-  }
+  },
+  "cuts": [
+   [
+    0.68,
+    "zoom"
+   ],
+   [
+    5.78,
+    "wide"
+   ]
+  ]
  },
  "in8": {
   "shot": "wide",
   "prop": {
    "t": "grid",
    "pose": 6
-  }
+  },
+  "cuts": [
+   [
+    0.95,
+    "zoom"
+   ]
+  ]
  },
  "lk1": {
   "shot": "wide",
   "prop": {
    "t": "like",
    "text": "SOUNDED LIKE SOMEONE?"
-  }
+  },
+  "cuts": [
+   [
+    5.1,
+    "zoom"
+   ]
+  ]
  },
  "lk2": {
   "shot": "wide",
   "prop": {
    "t": "like",
    "text": "THREE FLAGS: STILL AHEAD"
-  }
+  },
+  "cuts": [
+   [
+    4.5,
+    "zoom"
+   ]
+  ]
  },
  "tw1": {
   "shot": "wide",
@@ -95,7 +155,13 @@ export default {
     "pisces",
     "scorpio"
    ]
-  }
+  },
+  "cuts": [
+   [
+    5.1,
+    "zoom"
+   ]
+  ]
  },
  "tw2": {
   "shot": "wide",
@@ -108,7 +174,17 @@ export default {
     "scorpio"
    ],
    "pose": 4
-  }
+  },
+  "cuts": [
+   [
+    4.5,
+    "zoom"
+   ],
+   [
+    8.5,
+    "wide"
+   ]
+  ]
  },
  "tw3": {
   "shot": "wide",
@@ -120,6 +196,16 @@ export default {
   },
   "punch": [
    "much"
+  ],
+  "cuts": [
+   [
+    0.6,
+    "zoom"
+   ],
+   [
+    5.1,
+    "wide"
+   ]
   ]
  },
  "cm1": {
@@ -128,7 +214,17 @@ export default {
    "t": "card",
    "text": "is your score fair? give it your own number",
    "cx": 1
-  }
+  },
+  "cuts": [
+   [
+    1.36,
+    "zoom"
+   ],
+   [
+    6.46,
+    "wide"
+   ]
+  ]
  },
  "lk3": {
   "shot": "wide",
@@ -142,14 +238,26 @@ export default {
   "prop": {
    "t": "like",
    "text": "WHO IS #1?"
-  }
+  },
+  "cuts": [
+   [
+    0.6,
+    "zoom"
+   ]
+  ]
  },
  "en1": {
   "shot": "wide",
   "prop": {
    "t": "grid",
    "pose": 4
-  }
+  },
+  "cuts": [
+   [
+    4.5,
+    "zoom"
+   ]
+  ]
  },
  "en2": {
   "shot": "wide",
@@ -164,7 +272,17 @@ export default {
   "prop": {
    "t": "like",
    "text": "THE SOFTLY RISING"
-  }
+  },
+  "cuts": [
+   [
+    0.6,
+    "zoom"
+   ],
+   [
+    5.7,
+    "wide"
+   ]
+  ]
  },
  "en4": {
   "shot": "wide",
@@ -172,7 +290,13 @@ export default {
    "t": "card",
    "text": "next: who wins in love in 2027",
    "cx": 1
-  }
+  },
+  "cuts": [
+   [
+    2.63,
+    "zoom"
+   ]
+  ]
  },
  "sa1": {
   "shot": "char",
@@ -207,6 +331,12 @@ export default {
   ],
   "punch": [
    "another"
+  ],
+  "cuts": [
+   [
+    4.0,
+    "char"
+   ]
   ]
  },
  "sa3": {
@@ -251,6 +381,12 @@ export default {
    "gemini",
    "lol",
    "joke"
+  ],
+  "cuts": [
+   [
+    5.1,
+    "char"
+   ]
   ]
  },
  "sa5": {
@@ -270,6 +406,12 @@ export default {
     0,
     4
    ]
+  ],
+  "cuts": [
+   [
+    4.5,
+    "char"
+   ]
   ]
  },
  "sa7": {
@@ -281,7 +423,13 @@ export default {
    ]
   ],
   "cap": "a bigger life, not a smaller one",
-  "capAt": "bigger"
+  "capAt": "bigger",
+  "cuts": [
+   [
+    1.01,
+    "close"
+   ]
+  ]
  },
  "sa8": {
   "shot": "prop",
@@ -319,7 +467,13 @@ export default {
   "prop": {
    "t": "card",
    "text": "how do they REALLY feel?"
-  }
+  },
+  "cuts": [
+   [
+    5.1,
+    "close"
+   ]
+  ]
  },
  "ge2": {
   "shot": "prop",
@@ -353,7 +507,13 @@ export default {
      "thursday"
     ]
    ]
-  }
+  },
+  "cuts": [
+   [
+    4.5,
+    "char"
+   ]
+  ]
  },
  "ge3": {
   "shot": "char",
@@ -375,6 +535,12 @@ export default {
    "virgo",
    "Classic.",
    "joke"
+  ],
+  "cuts": [
+   [
+    2.1,
+    "close"
+   ]
   ]
  },
  "ge4": {
@@ -389,7 +555,13 @@ export default {
    "t": "card",
    "text": "GREEN FLAG: no long night feels long with them",
    "fill": "#c9f2c0"
-  }
+  },
+  "cuts": [
+   [
+    5.1,
+    "char"
+   ]
+  ]
  },
  "ge5": {
   "shot": "close",
@@ -400,7 +572,13 @@ export default {
    ]
   ],
   "cap": "a mind that never sits still",
-  "capAt": "mind"
+  "capAt": "mind",
+  "cuts": [
+   [
+    4.5,
+    "char"
+   ]
+  ]
  },
  "ge6": {
   "shot": "prop",
@@ -410,7 +588,13 @@ export default {
     3
    ]
   ],
-  "meter": 4
+  "meter": 4,
+  "cuts": [
+   [
+    4.0,
+    "char"
+   ]
+  ]
  },
  "ge7": {
   "shot": "char",
@@ -440,7 +624,13 @@ export default {
      "usually"
     ]
    ]
-  }
+  },
+  "cuts": [
+   [
+    3.59,
+    "close"
+   ]
+  ]
  },
  "ar1": {
   "shot": "char",
@@ -552,6 +742,16 @@ export default {
     "Relatable.",
     "chase"
    ]
+  ],
+  "cuts": [
+   [
+    0.6,
+    "char"
+   ],
+   [
+    4.6,
+    "prop"
+   ]
   ]
  },
  "ar4": {
@@ -613,6 +813,16 @@ export default {
   "meter": 5,
   "punch": [
    "five"
+  ],
+  "cuts": [
+   [
+    0.6,
+    "char"
+   ],
+   [
+    5.1,
+    "prop"
+   ]
   ]
  },
  "ar6": {
@@ -630,7 +840,13 @@ export default {
    ]
   ],
   "cap": "hesitate = left behind",
-  "capAt": "hesitate"
+  "capAt": "hesitate",
+  "cuts": [
+   [
+    4.0,
+    "char"
+   ]
+  ]
  },
  "ar7": {
   "shot": "char",
@@ -698,6 +914,12 @@ export default {
     900,
     280
    ]
+  ],
+  "cuts": [
+   [
+    0.6,
+    "close"
+   ]
   ]
  },
  "le2": {
@@ -732,6 +954,16 @@ export default {
    "libra",
    "Oof.",
    "sorry"
+  ],
+  "cuts": [
+   [
+    1.25,
+    "char"
+   ],
+   [
+    5.25,
+    "prop"
+   ]
   ]
  },
  "le4": {
@@ -742,7 +974,17 @@ export default {
     1
    ]
   ],
-  "meter": 5
+  "meter": 5,
+  "cuts": [
+   [
+    0.6,
+    "char"
+   ],
+   [
+    5.1,
+    "prop"
+   ]
+  ]
  },
  "le5": {
   "shot": "close",
@@ -756,6 +998,12 @@ export default {
    [
     "quietly",
     0
+   ]
+  ],
+  "cuts": [
+   [
+    4.0,
+    "char"
    ]
   ]
  },
@@ -863,7 +1111,17 @@ export default {
      "decisions"
     ]
    ]
-  }
+  },
+  "cuts": [
+   [
+    4.0,
+    "char"
+   ],
+   [
+    9.1,
+    "prop"
+   ]
+  ]
  },
  "li6": {
   "shot": "close",
@@ -877,6 +1135,12 @@ export default {
    "pisces",
    "Me too.",
    "relationship"
+  ],
+  "cuts": [
+   [
+    4.5,
+    "char"
+   ]
   ]
  },
  "li7": {
@@ -888,7 +1152,21 @@ export default {
    ]
   ],
   "cap": "love is their home language",
-  "capAt": "love"
+  "capAt": "love",
+  "cuts": [
+   [
+    0.6,
+    "close"
+   ],
+   [
+    5.7,
+    "char"
+   ],
+   [
+    10.2,
+    "close"
+   ]
+  ]
  },
  "li8": {
   "shot": "prop",
@@ -912,7 +1190,17 @@ export default {
    "t": "card",
    "text": "GREEN FLAG: makes you feel chosen",
    "fill": "#c9f2c0"
-  }
+  },
+  "cuts": [
+   [
+    0.6,
+    "char"
+   ],
+   [
+    5.7,
+    "prop"
+   ]
+  ]
  },
  "cp1": {
   "shot": "prop",
@@ -926,7 +1214,17 @@ export default {
    "t": "card",
    "text": "ANNIVERSARY · 15 min",
    "sub": "between two meetings"
-  }
+  },
+  "cuts": [
+   [
+    0.63,
+    "char"
+   ],
+   [
+    4.63,
+    "prop"
+   ]
+  ]
  },
  "cp2": {
   "shot": "char",
@@ -967,7 +1265,13 @@ export default {
      "emotions"
     ]
    ]
-  }
+  },
+  "cuts": [
+   [
+    5.1,
+    "char"
+   ]
+  ]
  },
  "cp4": {
   "shot": "close",
@@ -1021,7 +1325,13 @@ export default {
     5
    ]
   ],
-  "meter": 6
+  "meter": 6,
+  "cuts": [
+   [
+    0.6,
+    "char"
+   ]
+  ]
  },
  "cp7": {
   "shot": "prop",
@@ -1040,6 +1350,16 @@ export default {
    "taurus",
    "Respect.",
    "promise"
+  ],
+  "cuts": [
+   [
+    4.0,
+    "char"
+   ],
+   [
+    9.1,
+    "prop"
+   ]
   ]
  },
  "aq1": {
@@ -1081,7 +1401,13 @@ export default {
      "unreachable"
     ]
    ]
-  }
+  },
+  "cuts": [
+   [
+    4.5,
+    "char"
+   ]
+  ]
  },
  "aq3": {
   "shot": "prop",
@@ -1109,7 +1435,17 @@ export default {
     5
    ]
   ],
-  "meter": 7
+  "meter": 7,
+  "cuts": [
+   [
+    0.6,
+    "char"
+   ],
+   [
+    5.7,
+    "prop"
+   ]
+  ]
  },
  "aq5": {
   "shot": "close",
@@ -1120,7 +1456,17 @@ export default {
    ]
   ],
   "cap": "needing someone ≠ losing yourself",
-  "capAt": "needing"
+  "capAt": "needing",
+  "cuts": [
+   [
+    4.5,
+    "char"
+   ],
+   [
+    8.5,
+    "close"
+   ]
+  ]
  },
  "aq6": {
   "shot": "prop",
@@ -1134,7 +1480,13 @@ export default {
    "t": "card",
    "text": "GREEN FLAG: never tries to change you",
    "fill": "#c9f2c0"
-  }
+  },
+  "cuts": [
+   [
+    5.1,
+    "char"
+   ]
+  ]
  },
  "vi1": {
   "shot": "char",
@@ -1157,6 +1509,16 @@ export default {
     "voice",
     0.5
    ]
+  ],
+  "cuts": [
+   [
+    0.6,
+    "close"
+   ],
+   [
+    4.6,
+    "char"
+   ]
   ]
  },
  "vi2": {
@@ -1168,7 +1530,13 @@ export default {
    ]
   ],
   "cap": "love as correction",
-  "capAt": "correction"
+  "capAt": "correction",
+  "cuts": [
+   [
+    0.6,
+    "close"
+   ]
+  ]
  },
  "vi3": {
   "shot": "prop",
@@ -1208,7 +1576,13 @@ export default {
      "overthinking"
     ]
    ]
-  }
+  },
+  "cuts": [
+   [
+    4.5,
+    "char"
+   ]
+  ]
  },
  "vi4": {
   "shot": "prop",
@@ -1218,7 +1592,13 @@ export default {
     3
    ]
   ],
-  "meter": 7
+  "meter": 7,
+  "cuts": [
+   [
+    4.0,
+    "char"
+   ]
+  ]
  },
  "vi5": {
   "shot": "close",
@@ -1229,7 +1609,17 @@ export default {
    ]
   ],
   "cap": "care can sound like criticism",
-  "capAt": "care"
+  "capAt": "care",
+  "cuts": [
+   [
+    5.1,
+    "char"
+   ],
+   [
+    9.6,
+    "close"
+   ]
+  ]
  },
  "vi6": {
   "shot": "prop",
@@ -1243,7 +1633,13 @@ export default {
    "t": "card",
    "text": "GREEN FLAG: at your door with the right medicine",
    "fill": "#c9f2c0"
-  }
+  },
+  "cuts": [
+   [
+    4.0,
+    "char"
+   ]
+  ]
  },
  "ca1": {
   "shot": "char",
@@ -1307,7 +1703,21 @@ export default {
      "guilt"
     ]
    ]
-  }
+  },
+  "cuts": [
+   [
+    0.6,
+    "char"
+   ],
+   [
+    4.6,
+    "prop"
+   ],
+   [
+    9.7,
+    "char"
+   ]
+  ]
  },
  "ca4": {
   "shot": "prop",
@@ -1323,6 +1733,12 @@ export default {
     0,
     0.67
    ]
+  ],
+  "cuts": [
+   [
+    4.5,
+    "char"
+   ]
   ]
  },
  "ca5": {
@@ -1331,6 +1747,12 @@ export default {
    [
     0,
     2
+   ]
+  ],
+  "cuts": [
+   [
+    4.0,
+    "char"
    ]
   ]
  },
@@ -1357,6 +1779,16 @@ export default {
    "pisces",
    "aww",
    "staying"
+  ],
+  "cuts": [
+   [
+    5.1,
+    "char"
+   ],
+   [
+    9.6,
+    "prop"
+   ]
   ]
  },
  "ta1": {
@@ -1400,7 +1832,13 @@ export default {
    ]
   ],
   "cap": "loyal, steady, unmovable",
-  "capAt": "loyal"
+  "capAt": "loyal",
+  "cuts": [
+   [
+    4.0,
+    "close"
+   ]
+  ]
  },
  "ta4": {
   "shot": "prop",
@@ -1430,7 +1868,13 @@ export default {
      "grudges"
     ]
    ]
-  }
+  },
+  "cuts": [
+   [
+    5.1,
+    "char"
+   ]
+  ]
  },
  "ta5": {
   "shot": "prop",
@@ -1440,7 +1884,13 @@ export default {
     5
    ]
   ],
-  "meter": 8
+  "meter": 8,
+  "cuts": [
+   [
+    4.5,
+    "char"
+   ]
+  ]
  },
  "ta6": {
   "shot": "close",
@@ -1448,6 +1898,12 @@ export default {
    [
     0,
     6
+   ]
+  ],
+  "cuts": [
+   [
+    4.0,
+    "char"
    ]
   ]
  },
@@ -1468,6 +1924,12 @@ export default {
    "cancer",
    "♥",
    "every"
+  ],
+  "cuts": [
+   [
+    5.1,
+    "char"
+   ]
   ]
  },
  "pi1": {
@@ -1481,7 +1943,13 @@ export default {
   "prop": {
    "t": "card",
    "text": "who you are ✕  who you could be ♥"
-  }
+  },
+  "cuts": [
+   [
+    4.0,
+    "char"
+   ]
+  ]
  },
  "pi2": {
   "shot": "prop",
@@ -1511,7 +1979,13 @@ export default {
      "staying"
     ]
    ]
-  }
+  },
+  "cuts": [
+   [
+    5.1,
+    "char"
+   ]
+  ]
  },
  "pi3": {
   "shot": "char",
@@ -1535,6 +2009,16 @@ export default {
   ],
   "punch": [
    "disappear"
+  ],
+  "cuts": [
+   [
+    0.6,
+    "close"
+   ],
+   [
+    4.6,
+    "char"
+   ]
   ]
  },
  "pi4": {
@@ -1545,7 +2029,13 @@ export default {
     5
    ]
   ],
-  "meter": 9
+  "meter": 9,
+  "cuts": [
+   [
+    5.1,
+    "char"
+   ]
+  ]
  },
  "pi5": {
   "shot": "close",
@@ -1556,7 +2046,17 @@ export default {
    ]
   ],
   "cap": "love needs a shore",
-  "capAt": "shore"
+  "capAt": "shore",
+  "cuts": [
+   [
+    4.5,
+    "char"
+   ],
+   [
+    8.5,
+    "close"
+   ]
+  ]
  },
  "pi6": {
   "shot": "prop",
@@ -1575,6 +2075,12 @@ export default {
    "libra",
    "Same.",
    "words"
+  ],
+  "cuts": [
+   [
+    5.1,
+    "char"
+   ]
   ]
  },
  "sc1": {
@@ -1617,7 +2123,17 @@ export default {
    "sub": "quiet, not loud"
   },
   "cap": "a like they noticed",
-  "capAt": "like"
+  "capAt": "like",
+  "cuts": [
+   [
+    4.5,
+    "char"
+   ],
+   [
+    8.5,
+    "prop"
+   ]
+  ]
  },
  "sc4": {
   "shot": "prop",
@@ -1631,7 +2147,17 @@ export default {
    "t": "card",
    "text": "FLAG 2: SECRECY",
    "sub": "learns everything, shows nothing"
-  }
+  },
+  "cuts": [
+   [
+    2.8,
+    "char"
+   ],
+   [
+    7.3,
+    "prop"
+   ]
+  ]
  },
  "sc5": {
   "shot": "close",
@@ -1662,6 +2188,12 @@ export default {
   },
   "punch": [
    "cold"
+  ],
+  "cuts": [
+   [
+    4.0,
+    "char"
+   ]
   ]
  },
  "sc7": {
@@ -1704,7 +2236,21 @@ export default {
      "mars"
     ]
    ]
-  }
+  },
+  "cuts": [
+   [
+    0.6,
+    "char"
+   ],
+   [
+    5.1,
+    "prop"
+   ],
+   [
+    9.1,
+    "char"
+   ]
+  ]
  },
  "sc9": {
   "shot": "close",
@@ -1715,7 +2261,17 @@ export default {
    ]
   ],
   "cap": "they want to trust completely",
-  "capAt": "trust"
+  "capAt": "trust",
+  "cuts": [
+   [
+    5.1,
+    "char"
+   ],
+   [
+    9.6,
+    "close"
+   ]
+  ]
  },
  "sc10": {
   "shot": "prop",
@@ -1729,6 +2285,16 @@ export default {
    "t": "card",
    "text": "GREEN FLAG: the most loyal person you'll ever meet",
    "fill": "#c9f2c0"
-  }
+  },
+  "cuts": [
+   [
+    4.0,
+    "char"
+   ],
+   [
+    9.1,
+    "prop"
+   ]
+  ]
  }
 };

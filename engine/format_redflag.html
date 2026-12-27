@@ -232,7 +232,7 @@ function bubble(z,s,t0,t){const k=ss((t-t0)/.25)*(1-ss((t-t0-2.4)/.3));if(k<=0)r
 function tracker(t,zcur){const R=raised(t);ORDER.forEach((z,i)=>{const cx=W-60-(11-i)*56,cy=60,cur=z===zcur;x.fillStyle=R[z]?coral:cur?paper:'rgba(255,250,240,.25)';x.beginPath();x.arc(cx,cy,22,0,TAU);x.fill();
   x.strokeStyle=ink;x.lineWidth=4;x.stroke();txt(R[z]?String(R[z]):GL[z],cx,cy+(R[z]?9:10),R[z]?'24px Arch':'26px Sym',R[z]?paper:ink,'center')})}
 // ---------- camera ----------
-const SHOT={wide:{ch:900,cx:.3,by:40,s:1,fx:.5,fy:.5},char:{ch:1000,cx:.29,by:60,s:1.06,fx:.3,fy:.45},close:{ch:1000,cx:.29,by:60,s:1.55,fx:.3,fy:.3},prop:{ch:940,cx:.27,by:60,s:1.12,fx:.75,fy:.5},center:{ch:1040,cx:.5,by:60,s:1,fx:.5,fy:.5}};
+const SHOT={wide:{ch:900,cx:.3,by:40,s:1,fx:.5,fy:.5},char:{ch:1000,cx:.29,by:60,s:1.06,fx:.3,fy:.45},close:{ch:1000,cx:.29,by:60,s:1.55,fx:.3,fy:.3},prop:{ch:940,cx:.27,by:60,s:1.12,fx:.75,fy:.5},center:{ch:1040,cx:.5,by:60,s:1,fx:.5,fy:.5},zoom:{ch:900,cx:.3,by:40,s:1.22,fx:.5,fy:.42}};
 window.setFrame=t=>{
   const g=segAt(t),d=D[g.id]||{},z=signOf(g)||d.sign;
   let shot=d.shot||'char',st=g.start-(g.pre||0)*.5;for(const [k,s] of d.cuts||[]){const tt=at(g,k);if(t>=tt){shot=s;st=tt}}
