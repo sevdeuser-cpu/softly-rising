@@ -459,6 +459,14 @@ yerine bu model geçerlidir; §4b'nin SES profilleri ve yumuşak geçişleri kul
 - **Uzun tarotların tanıtım Short'ları (13 Ara, kullanıcı: "uzun videoya bağlayacağım"):** `L05s_fire_pick` (S3 kart seç, 42 sn, royal) ve `L06s_earth_count` (S6 çubukları say,
   46 sn, dusk). Motor `engine/format_tarot_short.html` + `engine/tarot_cards.js` (uzun videonun kartları); son kart Short'ta ASLA açılmaz, izleyici uzun videoya gider.
 
+## 5c. APPLE MAC'E GEÇİŞ (27 Ara 2026, kullanıcı: "Apple Mac'e geçicem, PC'deki konuşmaları ona nasıl kurucaz")
+Konuşmaların hafızası bu dosya + repo; Mac'e `git clone` ile gelir. Sohbet geçmişi taşınmaz, gerek de yok.
+- **PC'den ayrılmadan ÖNCE (PC oturumu yapar):** git'te OLMAYAN her şeyi push et: uzun video motorları (`format_element`, `render_long.js`, `format_pile`, `engine/cinema/`, `design_long.py`, `build_voice_long.py`, `score.py`), `out/house/` işleyicileri, L13–L15 film dosyaları; büyük görseller (`cast_b/lit`, `cast_b/sheets`, L videolarının mp4'leri) git'e değil arşiv klasörüyle harici diske/iCloud'a. `out/archived_ids.txt` de kopyalanır (yoksa Mac tüm videoları yeniden indirir).
+- **Mac kurulumu:** Homebrew → `brew install git node python@3.12 ffmpeg` → `git clone https://github.com/sevdeuser-cpu/softly-rising.git ~/softly-rising` → `cd ~/softly-rising && ./setup.sh`. Claude masaüstü uygulaması (Mac) → Claude Code → klasör `~/softly-rising`.
+- Mac'te `python3` (python değil); PYTHONUTF8 gerekmez; PowerShell tırnak sorunu yok. Arşiv yolu: `~/Desktop/The Softly Rising Arşiv/` (`daily_archive.sh` Mac'i kendisi tanır, `ARC_ROOT=` ile değiştirilir).
+- **Zamanlanmış görevler yeniden kurulur** (Windows uygulamasındakiler Mac'e gelmez): `softly-rising-daily-archive` her gün 13:00 `./daily_archive.sh` · `softly-rising-rakip-analizi` Pzt+Per 10:00. Bulut günlük görevi (10:47) değişmez.
+- Mac render daha hızlı olabilir; ilk gün tek bir Short'u `RENDER=1` ile deneyip süreyi buraya yaz.
+
 ## 6. GÜNLÜK GÖREV (25 Ara'dan itibaren her gün 2 VİRAL Short, §0 + §3b takviminin A/B sütunları; uzun videoyu bulut YAPMAZ, PC üretir (§3f) — zamanlanmış görev bu bölümü uygular)
 1. `cd /home/user/softly-rising && git pull`; `models/` veya `node_modules/` yoksa `./setup.sh`.
 2. Bu dosyanın tamamını ve `content/published.json`'u oku (son 12 videonun structure/opening/format/style'ı).

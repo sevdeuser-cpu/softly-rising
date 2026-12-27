@@ -3,7 +3,11 @@
 # `archive-media` branch; this script DOWNLOADS it from there (seconds). Rendering locally (~40 min/video) is only a fallback. Each id is rendered ONCE: out/archived_ids.txt remembers what was already archived, so videos
 # the user deleted from the archive after uploading are never rendered again.
 cd "$(dirname "$0")"; export PYTHONUTF8=1
-ARC="$HOME/OneDrive/Masaüstü/The Softly Rising Arşiv/Bulut Shorts"
+# Mac: ~/Desktop/The Softly Rising Arşiv · Windows: OneDrive/Masaüstü (override with ARC_ROOT=...)
+if [ "$(uname)" = Darwin ]; then ARC_ROOT="${ARC_ROOT:-$HOME/Desktop/The Softly Rising Arşiv}"
+else ARC_ROOT="${ARC_ROOT:-$HOME/OneDrive/Masaüstü/The Softly Rising Arşiv}"; fi
+ARC="$ARC_ROOT/Bulut Shorts"
+python() { if command -v python3 >/dev/null 2>&1; then python3 "$@"; else command python "$@"; fi; }
 MEDIA="https://raw.githubusercontent.com/sevdeuser-cpu/softly-rising/archive-media"
 LEDGER=out/archived_ids.txt; touch "$LEDGER"
 git pull -q origin main || echo "WARN git pull failed"
