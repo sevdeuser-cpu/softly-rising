@@ -465,6 +465,7 @@ Konuşmaların hafızası bu dosya + repo; Mac'e `git clone` ile gelir. Sohbet g
 - **Mac kurulumu:** Homebrew → `brew install git node python@3.12 ffmpeg` → `git clone https://github.com/sevdeuser-cpu/softly-rising.git ~/softly-rising` → `cd ~/softly-rising && ./setup.sh`. Claude masaüstü uygulaması (Mac) → Claude Code → klasör `~/softly-rising`.
 - Mac'te `python3` (python değil); PYTHONUTF8 gerekmez; PowerShell tırnak sorunu yok. Arşiv yolu: `~/Desktop/The Softly Rising Arşiv/` (`daily_archive.sh` Mac'i kendisi tanır, `ARC_ROOT=` ile değiştirilir).
 - **Zamanlanmış görevler yeniden kurulur** (Windows uygulamasındakiler Mac'e gelmez): `softly-rising-daily-archive` her gün 13:00 `./daily_archive.sh` · `softly-rising-rakip-analizi` Pzt+Per 10:00. Bulut günlük görevi (10:47) değişmez.
+- **27 Ara, kullanıcı: "yeni videolar bu bilgisayara (Mac) kaydedilsin, PC'ye değil".** Windows PC arşivi artık KULLANILMAZ. Bulut her videoyu sohbette gönderir (Mac'e indirilir); Mac'te Remote Control klasörü buluta açılırsa (`list_computer_folders`'ta Mac görünür ve `online`) videolar doğrudan `The Softly Rising Arşiv/<Bulut Shorts|Uzun Videolar>/<id>/` içine kopyalanır. Uzun videolar ayrı bulut oturumunda ("The Softly Rising — Uzun Videolar") yapılır.
 - Mac render daha hızlı olabilir; ilk gün tek bir Short'u `RENDER=1` ile deneyip süreyi buraya yaz.
 
 ## 6. GÜNLÜK GÖREV (25 Ara'dan itibaren her gün 2 VİRAL Short, §0 + §3b takviminin A/B sütunları; uzun videoyu bulut YAPMAZ, PC üretir (§3f) — zamanlanmış görev bu bölümü uygular)
