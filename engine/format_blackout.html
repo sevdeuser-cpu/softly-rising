@@ -1,0 +1,207 @@
+<!doctype html>
+<!-- STORY SHORT (§4g Katman 2), CUT PAPER look (28 Ara): "the power goes out at 11:40 on New Year's Eve".
+     Every shot is layered torn paper with soft shadows and paper grain; windows and candle light are cut out and lit
+     from behind. The 12 signs are paper-cutout folk (element-coloured card, glyph cut through the belly, paper limbs,
+     a taped paper name tag when the narrator says their name). No moon in the sky (31 Dec 2026: the Moon rises after
+     midnight). Scenes change with the story: facade, stairwell, kitchen, hallway, fuse box, window ledge, armchair,
+     roof, desk, fuse box again, roof under the stars. -->
+<meta charset="utf-8">
+<style>
+@font-face{font-family:'Cav';src:url('../node_modules/@fontsource/caveat/files/caveat-latin-700-normal.woff2');font-weight:700}
+@font-face{font-family:'Cin';src:url('../node_modules/@fontsource/cinzel/files/cinzel-latin-700-normal.woff2');font-weight:700}
+@font-face{font-family:'Fr';src:url('../node_modules/@fontsource/fraunces/files/fraunces-latin-700-normal.woff2');font-weight:700}
+@font-face{font-family:'Jost';src:url('../node_modules/@fontsource/jost/files/jost-latin-500-normal.woff2');font-weight:500}
+*{margin:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#1d0f24;font-variant-emoji:text}
+svg{position:absolute;inset:0}
+.box{position:absolute;left:100px;right:100px;top:70px;padding:18px 24px 24px;text-align:center;background:#f4e6cf;transform:rotate(-1.2deg);
+ box-shadow:0 14px 24px #000a;clip-path:polygon(0 4%,3% 0,20% 3%,40% 0,62% 4%,80% 1%,100% 3%,99% 40%,100% 96%,80% 100%,55% 97%,30% 100%,4% 97%,0 60%)}
+.box .k{font:700 34px Cav;letter-spacing:.06em;color:#8c3f5e}
+.box .t{font:700 60px/1.06 Fr;color:#2a1633;margin-top:4px}.box .t b{color:#c4475f;font-weight:700}
+.cap{position:absolute;left:50px;right:50px;top:1612px;text-align:center;font:700 62px/1.1 Fr;color:#fff4e6;text-shadow:0 0 16px #000,0 4px 10px #000}
+.cap span.off{opacity:.35}.cap span.on{color:#ffc79a}
+.pill{position:absolute;top:1798px;left:50%;transform:translateX(-50%) rotate(1deg);padding:12px 40px;background:#f4e6cf;
+ font:500 38px Jost;color:#2a1633;white-space:nowrap;box-shadow:0 8px 16px #000a;clip-path:polygon(0 8%,50% 0,100% 10%,98% 92%,50% 100%,2% 94%)}
+</style>
+<body>
+<svg id="v" viewBox="0 0 1080 1920"><defs>
+ <filter id="pp" x="-10%" y="-10%" width="120%" height="130%"><feTurbulence type="fractalNoise" baseFrequency=".035" numOctaves="2" seed="3" result="n" /><feDisplacementMap in="SourceGraphic" in2="n" scale="9" result="d" /><feDropShadow in="d" dx="0" dy="10" stdDeviation="9" flood-color="#0b0410" flood-opacity=".55" /></filter>
+ <filter id="ps" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="6" stdDeviation="5" flood-color="#0b0410" flood-opacity=".6" /></filter>
+ <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".75" numOctaves="2" seed="7" /><feColorMatrix values="0 0 0 0 1  0 0 0 0 .95  0 0 0 0 .9  0 0 0 .09 0" /></filter>
+ <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="14" /></filter>
+ <radialGradient id="warm"><stop offset="0" stop-color="#fff1c8" stop-opacity=".95" /><stop offset=".35" stop-color="#ffc79a" stop-opacity=".45" /><stop offset="1" stop-color="#ffc79a" stop-opacity="0" /></radialGradient>
+ <radialGradient id="cool"><stop offset="0" stop-color="#d8f3ff" stop-opacity=".8" /><stop offset="1" stop-color="#9fd8ff" stop-opacity="0" /></radialGradient>
+ <linearGradient id="beam" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff6dc" stop-opacity=".75" /><stop offset="1" stop-color="#fff6dc" stop-opacity="0" /></linearGradient>
+</defs><g id="w"></g><rect width="1080" height="1920" filter="url(#grain)" /></svg>
+<div id="ui"></div><div id="cap" class="cap"></div>
+<script>
+let TL,S,T=0;const $=id=>document.getElementById(id);
+const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)),ss=x=>{x=cl(x);return x*x*(3-2*x)},lerp=(a,b,k)=>a+(b-a)*k;
+const G=s=>s+'\uFE0E';
+const SIGNS={Aries:['♈','fire'],Taurus:['♉','earth'],Gemini:['♊','air'],Cancer:['♋','water'],Leo:['♌','fire'],Virgo:['♍','earth'],Libra:['♎','air'],
+ Scorpio:['♏','water'],Sagittarius:['♐','fire'],Capricorn:['♑','earth'],Aquarius:['♒','air'],Pisces:['♓','water']};
+const CARD={fire:'#e9786a',earth:'#e2b467',air:'#b9a2e0',water:'#7cc7bf'};
+const INK='#2a1633',IVORY='#f4e6cf',WARM='#ffc79a',CORAL='#e9786a',GOLD='#f6d49a';
+// dusk paper layers, back to front
+const PL=['#2a1633','#3a1d40','#4a2445','#5e2e52','#6e3658','#8c3f5e'];
+let SEG={};const at=(id,w)=>{const g=SEG[id];if(!g)return 1e9;const x=g.words.find(z=>z.w.replace(/[^A-Za-z]/g,'').toLowerCase().startsWith(w.toLowerCase()));return x?x.t:g.start};
+const P=(d,c,f='pp',o=1)=>`<path d="${d}" fill="${c}" filter="url(#${f})" opacity="${o}" />`;
+const R=(x,y,w,h,c,f='pp',rx=4,o=1)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${rx}" fill="${c}" filter="url(#${f})" opacity="${o}" />`;
+const Tx=(x,y,t,s,c,f='Cav',a='middle',o=1)=>`<text x="${x}" y="${y}" text-anchor="${a}" font-family="${f}" font-weight="700" font-size="${s}" fill="${c}" opacity="${o}">${t}</text>`;
+// ---------- paper props ----------
+function flame(x,y,s=1,o=1){const f=1+.12*Math.sin(T*17+x)+.06*Math.sin(T*29+y);
+ return `<g opacity="${o}"><circle cx="${x}" cy="${y-10*s}" r="${110*s*f}" fill="url(#warm)" /><path transform="translate(${x} ${y}) scale(${s} ${s*f})" d="M0 -46 C16 -26 18 -10 0 0 C-18 -10 -16 -26 0 -46Z" fill="#ffd98a" /><path transform="translate(${x} ${y}) scale(${s*.55} ${s*.55*f})" d="M0 -40 C12 -22 12 -8 0 0 C-12 -8 -12 -22 0 -40Z" fill="#fff6dc" /></g>`;}
+function candle(x,y,s=1,lit=1){return R(x-14*s,y,28*s,70*s,IVORY,'ps',6)+`<path d="M${x} ${y} v-10" stroke="${INK}" stroke-width="3" />`+(lit>0?flame(x,y-8*s,s,lit):'');}
+function stars(n=60,b=1,seed=1){let s='';for(let k=0;k<n;k++){const x=(k*173*seed+29)%1080,y=(k*97*seed+13)%1000,r=2+(k%4)*1.3,tw=.5+.5*Math.abs(Math.sin(T*1.2+k));
+  s+=k%7==0?`<path transform="translate(${x} ${y}) scale(${r/3.5})" d="M0 -10 L3 -3 L10 0 L3 3 L0 10 L-3 3 L-10 0 L-3 -3Z" fill="${IVORY}" opacity="${b*tw}" />`:`<circle cx="${x}" cy="${y}" r="${r}" fill="${IVORY}" opacity="${b*tw*.85}" />`;}return s;}
+function sky(top=PL[0],low=PL[2]){return `<defs><linearGradient id="sk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${top}" /><stop offset="1" stop-color="${low}" /></linearGradient></defs><rect width="1080" height="1920" fill="url(#sk)" />`;}
+function snow(n=26){let s='';for(let k=0;k<n;k++){const x=(k*131+Math.sin(T*.8+k)*40)%1080,y=((k*211)+T*(60+k%5*15))%1920;s+=`<circle cx="${x}" cy="${y}" r="${3+k%3*2}" fill="${IVORY}" opacity=".8" filter="url(#ps)" />`;}return s;}
+function city(y,c1=PL[1],c2=PL[2]){let s='',d=`M0 ${y}`;for(let k=0;k<12;k++){const x=k*95,h=60+((k*67)%150);d+=` L${x} ${y-h} L${x+80} ${y-h} L${x+80} ${y}`;}s+=P(d+` L1080 ${y} V1920 H0Z`,c1);
+ let d2=`M0 ${y+60}`;for(let k=0;k<9;k++){const x=k*130-30,h=40+((k*53)%110);d2+=` L${x} ${y+60-h} L${x+110} ${y+60-h} L${x+110} ${y+60}`;}return s+P(d2+` L1080 ${y+60} V1920 H0Z`,c2);}
+function tagLabel(x,y,txt,k){if(k<=0)return '';const w=txt.length*20+46;return `<g transform="translate(${x} ${y}) rotate(${-4+3*Math.sin(x)}) scale(${.6+.4*ss(k)})" opacity="${ss(k)}">${R(-w/2,-34,w,52,IVORY,'ps',3)}<rect x="-24" y="-46" width="48" height="18" fill="#e9d3a8" opacity=".85" transform="rotate(6)" />${Tx(0,6,txt,38,INK)}</g>`;}
+function bubble(x,y,txt,k,w=220){if(k<=0)return '';return `<g transform="translate(${x} ${y}) scale(${ss(k)})">${P(`M${-w/2} -50 H${w/2} V30 H30 L0 70 L-10 30 H${-w/2}Z`,IVORY,'ps')}${Tx(0,8,txt,44,INK)}</g>`;}
+// ---------- paper folk ----------
+function folk(name,x,y,sc,o={}){const [g,el]=SIGNS[name],c=CARD[el],ph=T*10+x*.01,flip=o.flip?-1:1;let s=`<g transform="translate(${x} ${y}) scale(${sc*flip} ${sc})">`;
+ const step=o.run?Math.sin(ph)*24:0,bob=o.run?-Math.abs(Math.sin(ph))*10:(o.eat?Math.sin(T*12)*3:0);
+ if(!o.sit)s+=R(-34+step*.4,-24,24,40,c,'ps',10)+R(10-step*.4,-24,24,40,c,'ps',10);
+ else s+=R(-40,-30,80,26,c,'ps',12);
+ s+=`<g transform="translate(0 ${bob})">`;
+ const arm=(ax,rot,len=70)=>`<g transform="translate(${ax} -86) rotate(${rot})">${R(-11,0,22,len,c,'ps',11)}</g>`;
+ const A=o.arms||[20,-20];s+=arm(-54,A[0])+arm(54,A[1]);
+ s+=P('M0 -176 C58 -176 74 -112 72 -64 C70 -14 44 -6 0 -6 C-44 -6 -70 -14 -72 -64 C-74 -112 -58 -176 0 -176Z',c,'ps');
+ s+=`<path d="M-48 -150 C-30 -166 -10 -170 6 -168" stroke="#fff" stroke-opacity=".35" stroke-width="6" fill="none" stroke-linecap="round" />`;
+ s+=`<text x="0" y="-36" text-anchor="middle" font-family="Cin" font-weight="700" font-size="54" fill="${INK}" opacity=".85" transform="scale(${flip} 1)">${G(g)}</text>`;
+ const f=o.face||'calm',ey=-118;
+ if(f=='closed')s+=`<path d="M-30 ${ey} q8 7 16 0 M14 ${ey} q8 7 16 0" stroke="${INK}" stroke-width="5" fill="none" stroke-linecap="round" />`;
+ else if(f=='glow')s+=`<ellipse cx="-22" cy="${ey}" rx="11" ry="5" fill="#fff1c8" /><ellipse cx="22" cy="${ey}" rx="11" ry="5" fill="#fff1c8" />`;
+ else s+=`<circle cx="-22" cy="${ey}" r="7" fill="${INK}" /><circle cx="22" cy="${ey}" r="7" fill="${INK}" /><circle cx="-20" cy="${ey-3}" r="2.4" fill="#fff" /><circle cx="24" cy="${ey-3}" r="2.4" fill="#fff" />`;
+ if(f=='grin')s+=`<path d="M-14 -96 q14 14 28 0" stroke="${INK}" stroke-width="5" fill="none" stroke-linecap="round" />`;
+ else if(f=='o')s+=`<ellipse cx="0" cy="-94" rx="7" ry="9" fill="${INK}" />`;
+ else if(f=='chew')s+=`<ellipse cx="0" cy="-94" rx="${10+5*Math.sin(T*14)}" ry="${5+3*Math.abs(Math.sin(T*14))}" fill="${INK}" />`;
+ else if(f!='glow')s+=`<path d="M-9 -96 q9 6 18 0" stroke="${INK}" stroke-width="5" fill="none" stroke-linecap="round" />`;
+ if(o.hat)s+=P('M-30 -170 L0 -250 L30 -170Z',GOLD,'ps')+`<circle cx="0" cy="-252" r="10" fill="${CORAL}" />`;
+ s+=`</g>`+(o.extra||'');
+ s+=`</g>`;
+ if(o.tag)s+=tagLabel(x,y-(o.sit?220:250)*sc,G(g)+' '+name,o.tag);
+ return s;}
+// ---------- building ----------
+const WIN=[];for(let r=0;r<4;r++)for(let c=0;c<3;c++)WIN.push([300+c*180,560+r*220]);
+const ORDER=['Aquarius','Leo','Pisces','Gemini','Libra','Cancer','Virgo','Scorpio','Sagittarius','Taurus','Aries','Capricorn'];
+function facade(light,offAt){let s=sky(PL[0],PL[3])+stars(70,.35+.3*(1-light.avg))+city(1300,PL[1],PL[2]);
+ s+=P('M220 1520 V440 L540 300 L860 440 V1520Z','#4a2445')+P('M200 450 L540 290 L880 450 L860 470 L540 330 L220 470Z',PL[5]);
+ s+=R(250,1420,580,100,PL[3],'pp',0);
+ WIN.forEach(([x,y],i)=>{const L=light(i),n=ORDER[i],[g,el]=SIGNS[n];
+  s+=R(x-62,y-80,124,150,'#1f0f26','ps',6);
+  if(L>0){s+=`<rect x="${x-58}" y="${y-76}" width="116" height="142" rx="5" fill="#ffd9a3" opacity="${L}" /><circle cx="${x}" cy="${y}" r="120" fill="url(#warm)" opacity="${.5*L}" />`;
+   s+=`<g opacity="${L}"><path d="M${x-24} ${y+66} C${x-26} ${y+10} ${x-18} ${y-22} ${x} ${y-22} C${x+18} ${y-22} ${x+26} ${y+10} ${x+24} ${y+66}Z" fill="${CARD[el]}" opacity=".9" />${Tx(x,y+40,G(g),30,INK,'Cin')}</g>`;}
+  s+=`<path d="M${x} ${y-80} V${y+70} M${x-62} ${y-6} H${x+62}" stroke="${PL[4]}" stroke-width="7" filter="url(#ps)" />`;});
+ s+=R(486,1330,108,190,'#2a1633','ps',8);
+ return s+snow();}
+// ---------- shots ----------
+const SHOT={
+ lit(u,g){const l=i=>1;l.avg=1;let s=`<g transform="translate(0 ${lerp(30,0,u)})">`+facade(l)+`</g>`;
+  s+=`<g transform="translate(860 1470) rotate(4)">${R(-90,-46,180,84,IVORY,'ps',4)}${Tx(0,18,'11:40',56,INK,'Fr')}</g>`;return s;},
+ out(u,g){const c=at('out','click'),d=at('out','dark');const L=i=>1-ss((T-c-(d-c)*i/12)/.18);let av=0;for(let i=0;i<12;i++)av+=L(i);L.avg=av/12;
+  let s=`<g transform="translate(540 960) scale(${lerp(1,1.08,u)}) translate(-540 -960)">`+facade(L)+`</g>`;
+  const k=ss((T-c)/.25)*(1-ss((T-c-1.1)/.4));if(k>0)s+=`<g transform="translate(540 300) rotate(-6) scale(${.6+.5*k})" opacity="${k}">${P('M-200 0 L-120 -60 L-60 -110 L0 -70 L80 -120 L120 -50 L210 -40 L150 20 L200 90 L90 70 L20 120 L-40 70 L-150 100 L-120 30Z',IVORY,'ps')}${Tx(0,24,'click.',80,CORAL,'Fr')}</g>`;
+  return s;},
+ aries(u,g){let s=sky('#1d0f24','#2a1633');
+  for(let k=0;k<6;k++){const y=380+k*190,left=k%2==0;s+=P(left?`M80 ${y} L1000 ${y+150} L1000 ${y+190} L80 ${y+40}Z`:`M1000 ${y} L80 ${y+150} L80 ${y+190} L1000 ${y+40}Z`,PL[2+k%3]);
+   for(let j=0;j<8;j++){const x=left?140+j*110:940-j*110,yy=y+20+j*19;s+=`<path d="M${x} ${yy} h${left?90:-90}" stroke="${PL[5]}" stroke-width="5" opacity=".7" />`;}}
+  s+=R(60,300,40,1400,PL[4],'pp',0)+R(980,300,40,1400,PL[4],'pp',0);
+  const a=at('aries','Aries'),k=cl((T-a+.3)/3.2),x=lerp(900,180,k),y=lerp(520,1360,k);
+  const fl=k<.5?1:-1;
+  s+=`<path d="M${x+(fl>0?-40:40)} ${y-130} L${x+(fl>0?-460:460)} ${y+40} L${x+(fl>0?-460:460)} ${y-240}Z" fill="url(#beam)" transform="scale(1 1)" opacity=".55" />`;
+  s+=folk('Aries',x,y,1.1,{run:true,face:'o',flip:fl<0,arms:[60,-110],tag:ss((T-a)/.3),extra:R(-80,-190,60,26,'#cfcfdc','ps',6)});
+  return s;},
+ kitchen(u,g){let s=sky('#22102a','#341a3c');s+=R(0,1120,1080,800,PL[2],'pp',0)+R(0,1120,1080,30,PL[4],'ps',0);
+  // cupboards + window with stars
+  s+=R(80,260,920,300,PL[3],'pp',10);for(let k=0;k<4;k++)s+=R(110+k*225,290,200,240,PL[4],'ps',8)+`<circle cx="${290+k*225}" cy="${410}" r="8" fill="${GOLD}" />`;
+  s+=R(700,620,280,300,'#160a1c','ps',8)+`<g opacity=".9">${stars(12,.8,3).replace(/cx="(\d+)/g,(m,x)=>`cx="${700+(+x%280)}`).replace(/cy="(\d+)/g,(m,y)=>`cy="${620+(+y%300)}`)}</g>`;
+  // table + cake
+  s+=R(120,1060,560,40,'#a8624e','pp',10)+R(150,1100,30,260,'#7a4a3c','ps',4)+R(620,1100,30,260,'#7a4a3c','ps',4);
+  s+=P('M300 1060 L300 990 Q390 960 480 990 L480 1060Z','#f4c7c0','ps')+P('M300 990 Q390 960 480 990 Q390 1010 300 990Z',IVORY,'ps')+candle(390,960,.6,0);
+  const ta=at('kitchen','Taurus');s+=folk('Taurus',260,1250,1.05,{face:'chew',eat:true,arms:[30,-130],tag:ss((T-ta)/.3),extra:`<g transform="translate(70 -230)"><path d="M0 0 v60" stroke="#cfcfdc" stroke-width="6" /><path d="M-8 0 v14 M0 0 v14 M8 0 v14" stroke="#cfcfdc" stroke-width="4" /></g>`});
+  const ge=at('kitchen','Gemini'),gk=ss((T-ge+.2)/.4);
+  if(gk>0){s+=`<g opacity="${gk}"><path d="M760 1190 L640 760 L880 760Z" fill="url(#cool)" opacity=".6" />`+folk('Gemini',760,1360,1.15,{face:'o',arms:[10,-160],tag:ss((T-ge)/.3),extra:R(36,-240,40,64,'#1a1a2a','ps',8)+`<rect x="42" y="-234" width="28" height="44" rx="4" fill="#d8f3ff" />`})+`</g>`;
+   const gh=ss((T-at('kitchen','ghost'))/.5);if(gh>0)s+=`<g transform="translate(560 ${720-gh*60+Math.sin(T*3)*10}) scale(${gh})" opacity="${gh}">${P('M-70 60 L-70 -20 C-70 -90 70 -90 70 -20 L70 60 L45 40 L22 60 L0 40 L-22 60 L-45 40Z',IVORY,'ps')}<circle cx="-22" cy="-20" r="9" fill="${INK}" /><circle cx="22" cy="-20" r="9" fill="${INK}" /><ellipse cx="0" cy="12" rx="10" ry="14" fill="${INK}" /></g>`;}
+  return s;},
+ hall(u,g){let s=sky('#1d0f24','#2a1633');
+  s+=P('M0 260 L380 720 L700 720 L1080 260 V1700 L700 1180 L380 1180 L0 1700Z',PL[2])+R(380,720,320,460,'#1d0f24','ps',0);
+  const doors=[[150,700,190,560],[860,700,190,560],[470,800,140,330]];doors.forEach(([x,y,w,h],i)=>s+=R(x-w/2,y,w,h,PL[4],'pp',6)+`<circle cx="${x+w*.3}" cy="${y+h*.55}" r="9" fill="${GOLD}" />`);
+  const ca=at('hall','Cancer'),k=cl((T-ca+.2)/3),cx=lerp(860,360,k);
+  [[260,1290],[800,1290],[540,1150]].forEach(([x,y],i)=>{if(k>[.25,.05,.6][i])s+=candle(x,y,.8,ss((k-[.25,.05,.6][i])/.15));});
+  const le=at('hall','Leo'),lk=ss((T-le)/.4);
+  if(lk>0){for(let j=0;j<9;j++){const x=80+j*115,y=300+18*Math.sin(j*.9)+(1-lk)*-300;s+=P(`M${x-40} ${y} L${x+40} ${y} L${x} ${y+70}Z`,[CORAL,GOLD,'#b9a2e0','#7cc7bf'][j%4],'ps');}
+   for(let j=0;j<26;j++){const q=((T-le)*.6+j*.04)%1;s+=R((j*97)%1080,200+q*1300,14,22,[CORAL,GOLD,'#b9a2e0','#7cc7bf',IVORY][j%5],'ps',2,1-q);}}
+  s+=folk('Cancer',cx,1500,1.05,{run:k<1,face:'calm',arms:[80,-80],tag:ss((T-ca)/.3),extra:R(-80,-80,160,18,'#c9a27a','ps',4)});
+  if(lk>0)s+=`<g opacity="${lk}">`+folk('Leo',800,1520,1.15,{face:'grin',hat:true,arms:[150,-150],tag:lk})+`</g>`;
+  return s;},
+ fuse(u,g){const lb=at('fuse','Libra');
+  if(T<lb-.1){let s=sky('#1f1026','#2c1733')+R(0,0,1080,1920,'#2c1733','pp',0);
+   s+=R(560,360,380,540,'#6a6a80','pp',10)+R(590,400,320,460,'#3e3e52','ps',6);for(let k=0;k<6;k++)s+=R(620+(k%3)*95,440+Math.floor(k/3)*200,60,120,'#cfcfdc','ps',6)+R(632+(k%3)*95,452+Math.floor(k/3)*200,36,50,INK,'ps',4);
+   s+=`<path d="M380 1100 L640 560 L860 680Z" fill="url(#beam)" opacity=".5" />`;
+   const pg=Math.floor((T-g.start)*1.6)%2;
+   s+=folk('Virgo',330,1520,1.35,{face:'calm',arms:[-40,40],tag:ss((T-at('fuse','Virgo'))/.3),extra:`<g transform="translate(150 -150) rotate(-8) scale(.8)">${R(-120,-70,240,150,IVORY,'ps',6)}<path d="M0 -70 V80" stroke="${INK}" stroke-width="3" />${[0,1,2,3,4].map(j=>`<path d="M-100 ${-40+j*24} h80 M20 ${-40+j*24} h80" stroke="${INK}" stroke-width="3" opacity=".5" />`).join('')}${pg?`<path d="M0 -70 Q60 -100 116 -70 V80 Q60 50 0 80Z" fill="${IVORY}" opacity=".9" />`:''}${Tx(-60,-48,'FUSE',22,CORAL,'Fr')}</g>`});
+   return s;}
+  let s=sky('#1d0f24','#3a1d40')+stars(30,.6,5)+R(0,1180,1080,740,PL[3],'pp',0)+R(0,1160,1080,40,PL[5],'ps',0);
+  s+=R(140,300,800,820,'#160a1c','ps',10)+`<path d="M540 300 V1120 M140 700 H940" stroke="${PL[4]}" stroke-width="16" filter="url(#ps)" />`+stars(16,.9,7).replace(/cy="(\d+)/g,(m,y)=>`cy="${300+(+y%800)}`);
+  const sw=Math.sin((T-lb)*2.6);
+  s+=folk('Libra',540,1520,1.25,{face:sw>0?'o':'calm',arms:[110+30*sw,-110+30*sw],tag:ss((T-lb)/.3),extra:`<g transform="translate(-118 ${-190+40*sw})">${candle(0,0,.7,1)}</g><g transform="translate(118 ${-190-40*sw})">${candle(0,0,.7,1)}</g>`});
+  return s;},
+ scorpio(u,g){let s=`<rect width="1080" height="1920" fill="#120817" />`;
+  s+=P('M250 1480 L250 900 Q250 780 380 780 L700 780 Q830 780 830 900 L830 1480Z','#2a1633')+P('M180 1500 L180 1080 Q180 1020 240 1020 L300 1020 L300 1500Z','#341a3c')+P('M780 1500 L780 1020 L840 1020 Q900 1020 900 1080 L900 1500Z','#341a3c');
+  s+=`<g opacity="${.75}">`+folk('Scorpio',540,1380,1.3,{sit:true,face:'glow',arms:[30,-30],tag:ss((T-g.start-.1)/.3)})+`</g>`;
+  s+=bubble(790,700,'calm.',ss((T-at('scorpio','Totally'))/.3),220);
+  return s;},
+ roof(u,g){let s=sky('#1a0c22','#4a2445')+stars(110,.95,2)+city(1250,PL[1],PL[2]);
+  s+=R(0,1340,1080,600,PL[4],'pp',0)+R(0,1320,1080,40,PL[5],'ps',0)+R(760,1040,160,300,PL[3],'pp',10)+R(740,1020,200,40,PL[5],'ps',8);
+  const sa=at('roof','Sagittarius'),aq=at('roof','Aquarius'),aqk=ss((T-aq+.2)/.4);
+  s+=folk('Sagittarius',300,1500,1.15,{face:'o',arms:[200,-40],tag:ss((T-sa)/.3)});
+  if(aqk>0)s+=`<g opacity="${aqk}">`+`<g transform="translate(700 1500)"><path d="M0 0 L-40 -200 M0 0 L40 -200 M0 0 V-200" stroke="#cfcfdc" stroke-width="8" /><g transform="translate(0 -230) rotate(-35)">${R(-110,-24,220,48,GOLD,'ps',10)}${R(100,-30,30,60,'#a87a2e','ps',6)}</g></g>`+folk('Aquarius',590,1520,1.1,{face:'calm',arms:[150,-60],tag:ss((T-aq)/.3)})+`</g>`;
+  return s;},
+ pisces(u,g){let s=sky('#22102a','#341a3c')+R(560,240,420,620,'#160a1c','ps',10)+stars(14,.9,11).replace(/cx="(\d+)/g,(m,x)=>`cx="${560+(+x%420)}`).replace(/cy="(\d+)/g,(m,y)=>`cy="${240+(+y%620)}`);
+  s+=R(0,1180,1080,740,'#7a4a3c','pp',0)+R(0,1160,1080,36,'#a8624e','ps',0)+candle(820,1090,1,1);
+  const w=ss((T-at('pisces','writes'))/1.2);
+  s+=`<g transform="translate(620 1270) rotate(-6) scale(.9)">${R(-210,-110,420,240,IVORY,'ps',4)}${Tx(-170,-40,'one wish:',44,CORAL,'Cav','start')}<path d="M-170 20 h${300*w}" stroke="${INK}" stroke-width="4" /><path d="M-170 70 h${220*cl(w*1.4-.4)}" stroke="${INK}" stroke-width="4" /></g>`;
+  s+=folk('Pisces',200,1560,1.1,{face:'calm',arms:[10,-120],tag:ss((T-g.start-.1)/.3),extra:`<path d="M60 -130 l70 -60" stroke="${GOLD}" stroke-width="8" stroke-linecap="round" />`});
+  return s;},
+ capri(u,g){const on=ss((T-at('capri','fixed'))/.25);return fuseRoom(on,'up',g,'11:50');},
+ twist(u,g){const off=at('twist','off'),only=at('twist','Only');
+  if(T<only-.05)return fuseRoom(1-ss((T-off)/.15),'down',g,'11:51');
+  return roofAll(ss((T-only)/1.4),0);},
+ end(u,g){return roofAll(1,ss((T-g.start)/2));}
+};
+function fuseRoom(on,lever,g,clock){let s=sky('#1f1026','#2c1733')+R(0,0,1080,1920,'#2c1733','pp',0);
+ s+=`<circle cx="540" cy="520" r="${420}" fill="url(#warm)" opacity="${on*.9}" />`+`<path d="M540 0 V380" stroke="${INK}" stroke-width="5" /><path d="M500 380 Q540 360 580 380 L560 440 Q540 460 520 440Z" fill="${on>.5?'#fff1c8':'#5e4a5e'}" filter="url(#ps)" />`;
+ s+=R(620,700,340,480,'#6a6a80','pp',10)+R(650,740,280,400,'#3e3e52','ps',6);
+ const up=lever=='up'?on:on;s+=R(760,800,60,200,'#cfcfdc','ps',8)+R(768,lerp(930,810,up),44,60,CORAL,'ps',6);
+ const cp=at(g.id,'Capricorn');
+ s+=folk('Capricorn',420,1500,1.25,{face:on>.5&&g.id=='twist'?'grin':'calm',arms:[20,-150],tag:g.id=='capri'?ss((T-cp)/.3):1,extra:`<path d="M60 -250 l50 -40" stroke="#cfcfdc" stroke-width="9" stroke-linecap="round" />`});
+ s+=`<g transform="translate(200 360) rotate(-5)">${R(-90,-46,180,84,IVORY,'ps',4)}${Tx(0,18,clock,56,INK,'Fr')}</g>`;
+ return s;}
+// all twelve on the roof; k = stars brighten, f = fireworks (paper bursts)
+function roofAll(k,f){let s=sky(lerp(0,1,k)?'#1a0c22':'#1a0c22','#4a2445')+stars(160,.3+.7*k,2)+stars(60,k,5);
+ for(let j=0;j<5;j++){const q=((T*.5+j*.21)%1),x=150+j*190,y=360+(j%2)*140;if(f<=0)break;s+=`<g transform="translate(${x} ${y}) scale(${.4+q})" opacity="${f*(1-q)}">`;for(let r=0;r<10;r++)s+=`<path transform="rotate(${r*36})" d="M0 -40 L8 -110 L0 -130 L-8 -110Z" fill="${[CORAL,GOLD,'#b9a2e0','#7cc7bf',IVORY][j]}" filter="url(#ps)" />`;s+=`</g>`;}
+ s+=city(1250,PL[1],PL[2])+R(0,1340,1080,600,PL[4],'pp',0)+R(0,1320,1080,40,PL[5],'ps',0);
+ const N=['Aries','Taurus','Gemini','Cancer','Leo','Virgo','Libra','Scorpio','Sagittarius','Capricorn','Aquarius','Pisces'];
+ N.forEach((n,i)=>{const row=i<6?0:1,x=130+(i%6)*150+(row?75:0),y=row?1575:1450;s+=folk(n,x,y,row?.86:.74,{face:'grin',arms:[i%3?160:20,i%2?-160:-20]});});
+ if(f>0)s+=`<g transform="translate(540 300) rotate(3)" opacity="${f}">${R(-120,-50,240,92,IVORY,'ps',4)}${Tx(0,22,'00:00',64,INK,'Fr')}</g>`;
+ return s;}
+window.init=async()=>{const v='../'+new URLSearchParams(location.search).get('v')+'/';TL=await(await fetch(v+'timeline.json')).json();S=await(await fetch(v+'script.json')).json();
+ TL.segments.forEach(g=>SEG[g.id]=g);
+ $('ui').innerHTML=`<div class="box" id="box"><div class="k">${S.kicker}</div><div class="t">${S.title_box}</div></div><div class="pill" id="pill">${S.pill}</div>`;};
+function words(seg,t,from,to){return seg.words.slice(from,to).map(w=>`<span class="${t>=w.t?'on':'off'}">${w.w}</span>`).join(' ')}
+window.setFrame=t=>{T=t;const segs=TL.segments,D=TL.duration;
+ let i=segs.findLastIndex(g=>t>=g.start-.12);if(i<0)i=0;
+ const draw=j=>{const g=segs[j],e=(segs[j+1]||{start:D}).start;return SHOT[g.id](cl((t-g.start)/(e-g.start)),g)};
+ let s=draw(i);const fade=cl((t-(segs[i].start-.12))/.25);if(i>0&&fade<1)s=draw(i-1)+`<g opacity="${fade}">${s}</g>`;
+ const lk=ss((t-(D-.45))/.45);if(lk>0){const tt=T;T=0;s+=`<g opacity="${lk}">${SHOT.lit(0,segs[0])}</g>`;T=tt;}
+ $('w').innerHTML=s;
+ $('box').style.opacity=Math.max(1-ss((t-(segs[1].start-.3))/.4),lk);
+ $('pill').style.opacity=Math.max(ss((t-segs.at(-1).start)/.5),1-ss((t-(segs[1].start-.3))/.4),lk);
+ let cap='';const cur=segs.find(g=>t>=g.start-.05&&t<=g.end+.3);
+ if(cur){let k=cur.words.findLastIndex(w=>t>=w.t);if(k<0)k=0;const s0=Math.floor(k/4)*4;cap=words(cur,t,s0,s0+4)}
+ $('cap').innerHTML=cap;};
+</script>
+</body>

@@ -1,0 +1,67 @@
+{
+ "title": "The Power Goes Out at 11:40 on New Year's Eve. What Does Your Zodiac Sign Do?",
+ "format": "blackout",
+ "look": "papercut",
+ "skin": "layered cut paper",
+ "world": "apartment building in a blackout",
+ "symbol": "candle in a paper window",
+ "technique": "cut paper: layered torn paper with soft shadows, paper grain, windows cut out and lit from behind, paper-cutout star-folk with glyph holes",
+ "palette": "dusk",
+ "ending": "loop",
+ "style": "ember",
+ "voice": "af_nicole:0.7,af_heart:0.3",
+ "speed": 1.1,
+ "kicker": "NEW YEAR'S EVE · 11:40",
+ "title_box": "The power goes out.<br><b>What does your sign do?</b>",
+ "pill": "what did your sign do? 🕯️",
+ "segments": [
+  {
+   "id": "lit",
+   "text": "Eleven forty, New Year's Eve. Every window is lit."
+  },
+  {
+   "id": "out",
+   "text": "Then, click. The building goes dark."
+  },
+  {
+   "id": "aries",
+   "text": "Aries is already running downstairs to fix it."
+  },
+  {
+   "id": "kitchen",
+   "text": "Taurus keeps eating. Gemini tells a ghost story by phone light."
+  },
+  {
+   "id": "hall",
+   "text": "Cancer brings candles to every door. Leo makes it a party."
+  },
+  {
+   "id": "fuse",
+   "text": "Virgo reads the fuse box manual. Libra holds two candles and can't choose."
+  },
+  {
+   "id": "scorpio",
+   "text": "Scorpio loves it. Totally calm."
+  },
+  {
+   "id": "roof",
+   "text": "Sagittarius waits for fireworks. Aquarius brought a telescope."
+  },
+  {
+   "id": "pisces",
+   "text": "Pisces writes one wish."
+  },
+  {
+   "id": "capri",
+   "text": "Capricorn fixed the fuse at eleven fifty."
+  },
+  {
+   "id": "twist",
+   "text": "Then switched it back off. Only in the dark could they see the stars."
+  },
+  {
+   "id": "end",
+   "text": "Did your sign bring a light, or need one? Write it below."
+  }
+ ]
+}

@@ -1,0 +1,539 @@
+{
+ "duration": 47.909,
+ "segments": [
+  {
+   "id": "lit",
+   "text": "Eleven forty, New Year's Eve. Every window is lit.",
+   "start": 0.12,
+   "end": 3.951,
+   "words": [
+    {
+     "w": "Eleven",
+     "t": 0.12
+    },
+    {
+     "w": "forty,",
+     "t": 0.584
+    },
+    {
+     "w": "New",
+     "t": 1.165
+    },
+    {
+     "w": "Year's",
+     "t": 1.455
+    },
+    {
+     "w": "Eve.",
+     "t": 1.92
+    },
+    {
+     "w": "Every",
+     "t": 2.384
+    },
+    {
+     "w": "window",
+     "t": 2.79
+    },
+    {
+     "w": "is",
+     "t": 3.255
+    },
+    {
+     "w": "lit.",
+     "t": 3.487
+    }
+   ]
+  },
+  {
+   "id": "out",
+   "text": "Then, click. The building goes dark.",
+   "start": 4.171,
+   "end": 6.36,
+   "words": [
+    {
+     "w": "Then,",
+     "t": 4.171
+    },
+    {
+     "w": "click.",
+     "t": 4.573
+    },
+    {
+     "w": "The",
+     "t": 5.02
+    },
+    {
+     "w": "building",
+     "t": 5.244
+    },
+    {
+     "w": "goes",
+     "t": 5.69
+    },
+    {
+     "w": "dark.",
+     "t": 5.958
+    }
+   ]
+  },
+  {
+   "id": "aries",
+   "text": "Aries is already running downstairs to fix it.",
+   "start": 6.58,
+   "end": 9.787,
+   "words": [
+    {
+     "w": "Aries",
+     "t": 6.58
+    },
+    {
+     "w": "is",
+     "t": 6.974
+    },
+    {
+     "w": "already",
+     "t": 7.199
+    },
+    {
+     "w": "running",
+     "t": 7.705
+    },
+    {
+     "w": "downstairs",
+     "t": 8.212
+    },
+    {
+     "w": "to",
+     "t": 8.887
+    },
+    {
+     "w": "fix",
+     "t": 9.112
+    },
+    {
+     "w": "it.",
+     "t": 9.393
+    }
+   ]
+  },
+  {
+   "id": "kitchen",
+   "text": "Taurus keeps eating. Gemini tells a ghost story by phone light.",
+   "start": 10.007,
+   "end": 15.012,
+   "words": [
+    {
+     "w": "Taurus",
+     "t": 10.007
+    },
+    {
+     "w": "keeps",
+     "t": 10.514
+    },
+    {
+     "w": "eating.",
+     "t": 10.957
+    },
+    {
+     "w": "Gemini",
+     "t": 11.654
+    },
+    {
+     "w": "tells",
+     "t": 12.161
+    },
+    {
+     "w": "a",
+     "t": 12.605
+    },
+    {
+     "w": "ghost",
+     "t": 12.795
+    },
+    {
+     "w": "story",
+     "t": 13.238
+    },
+    {
+     "w": "by",
+     "t": 13.682
+    },
+    {
+     "w": "phone",
+     "t": 13.935
+    },
+    {
+     "w": "light.",
+     "t": 14.379
+    }
+   ]
+  },
+  {
+   "id": "hall",
+   "text": "Cancer brings candles to every door. Leo makes it a party.",
+   "start": 15.232,
+   "end": 19.59,
+   "words": [
+    {
+     "w": "Cancer",
+     "t": 15.232
+    },
+    {
+     "w": "brings",
+     "t": 15.704
+    },
+    {
+     "w": "candles",
+     "t": 16.175
+    },
+    {
+     "w": "to",
+     "t": 16.705
+    },
+    {
+     "w": "every",
+     "t": 16.94
+    },
+    {
+     "w": "door.",
+     "t": 17.352
+    },
+    {
+     "w": "Leo",
+     "t": 17.882
+    },
+    {
+     "w": "makes",
+     "t": 18.177
+    },
+    {
+     "w": "it",
+     "t": 18.589
+    },
+    {
+     "w": "a",
+     "t": 18.825
+    },
+    {
+     "w": "party.",
+     "t": 19.001
+    }
+   ]
+  },
+  {
+   "id": "fuse",
+   "text": "Virgo reads the fuse box manual. Libra holds two candles and can't choose.",
+   "start": 19.81,
+   "end": 25.733,
+   "words": [
+    {
+     "w": "Virgo",
+     "t": 19.81
+    },
+    {
+     "w": "reads",
+     "t": 20.261
+    },
+    {
+     "w": "the",
+     "t": 20.711
+    },
+    {
+     "w": "fuse",
+     "t": 21.033
+    },
+    {
+     "w": "box",
+     "t": 21.419
+    },
+    {
+     "w": "manual.",
+     "t": 21.741
+    },
+    {
+     "w": "Libra",
+     "t": 22.449
+    },
+    {
+     "w": "holds",
+     "t": 22.9
+    },
+    {
+     "w": "two",
+     "t": 23.351
+    },
+    {
+     "w": "candles",
+     "t": 23.673
+    },
+    {
+     "w": "and",
+     "t": 24.252
+    },
+    {
+     "w": "can't",
+     "t": 24.574
+    },
+    {
+     "w": "choose.",
+     "t": 25.024
+    }
+   ]
+  },
+  {
+   "id": "scorpio",
+   "text": "Scorpio loves it. Totally calm.",
+   "start": 25.953,
+   "end": 28.43,
+   "words": [
+    {
+     "w": "Scorpio",
+     "t": 25.953
+    },
+    {
+     "w": "loves",
+     "t": 26.496
+    },
+    {
+     "w": "it.",
+     "t": 26.919
+    },
+    {
+     "w": "Totally",
+     "t": 27.342
+    },
+    {
+     "w": "calm.",
+     "t": 27.886
+    }
+   ]
+  },
+  {
+   "id": "roof",
+   "text": "Sagittarius waits for fireworks. Aquarius brought a telescope.",
+   "start": 28.65,
+   "end": 33.566,
+   "words": [
+    {
+     "w": "Sagittarius",
+     "t": 28.65
+    },
+    {
+     "w": "waits",
+     "t": 29.502
+    },
+    {
+     "w": "for",
+     "t": 29.961
+    },
+    {
+     "w": "fireworks.",
+     "t": 30.288
+    },
+    {
+     "w": "Aquarius",
+     "t": 31.206
+    },
+    {
+     "w": "brought",
+     "t": 31.861
+    },
+    {
+     "w": "a",
+     "t": 32.451
+    },
+    {
+     "w": "telescope.",
+     "t": 32.648
+    }
+   ]
+  },
+  {
+   "id": "pisces",
+   "text": "Pisces writes one wish.",
+   "start": 33.786,
+   "end": 35.476,
+   "words": [
+    {
+     "w": "Pisces",
+     "t": 33.786
+    },
+    {
+     "w": "writes",
+     "t": 34.236
+    },
+    {
+     "w": "one",
+     "t": 34.687
+    },
+    {
+     "w": "wish.",
+     "t": 34.969
+    }
+   ]
+  },
+  {
+   "id": "capri",
+   "text": "Capricorn fixed the fuse at eleven fifty.",
+   "start": 35.696,
+   "end": 38.74,
+   "words": [
+    {
+     "w": "Capricorn",
+     "t": 35.696
+    },
+    {
+     "w": "fixed",
+     "t": 36.352
+    },
+    {
+     "w": "the",
+     "t": 36.77
+    },
+    {
+     "w": "fuse",
+     "t": 37.069
+    },
+    {
+     "w": "at",
+     "t": 37.427
+    },
+    {
+     "w": "eleven",
+     "t": 37.666
+    },
+    {
+     "w": "fifty.",
+     "t": 38.143
+    }
+   ]
+  },
+  {
+   "id": "twist",
+   "text": "Then switched it back off. Only in the dark could they see the stars.",
+   "start": 38.96,
+   "end": 43.242,
+   "words": [
+    {
+     "w": "Then",
+     "t": 38.96
+    },
+    {
+     "w": "switched",
+     "t": 39.252
+    },
+    {
+     "w": "it",
+     "t": 39.739
+    },
+    {
+     "w": "back",
+     "t": 39.933
+    },
+    {
+     "w": "off.",
+     "t": 40.225
+    },
+    {
+     "w": "Only",
+     "t": 40.615
+    },
+    {
+     "w": "in",
+     "t": 40.906
+    },
+    {
+     "w": "the",
+     "t": 41.101
+    },
+    {
+     "w": "dark",
+     "t": 41.344
+    },
+    {
+     "w": "could",
+     "t": 41.636
+    },
+    {
+     "w": "they",
+     "t": 41.977
+    },
+    {
+     "w": "see",
+     "t": 42.269
+    },
+    {
+     "w": "the",
+     "t": 42.512
+    },
+    {
+     "w": "stars.",
+     "t": 42.756
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "text": "Did your sign bring a light, or need one? Write it below.",
+   "start": 43.462,
+   "end": 47.339,
+   "words": [
+    {
+     "w": "Did",
+     "t": 43.462
+    },
+    {
+     "w": "your",
+     "t": 43.717
+    },
+    {
+     "w": "sign",
+     "t": 44.023
+    },
+    {
+     "w": "bring",
+     "t": 44.329
+    },
+    {
+     "w": "a",
+     "t": 44.686
+    },
+    {
+     "w": "light,",
+     "t": 44.839
+    },
+    {
+     "w": "or",
+     "t": 45.35
+    },
+    {
+     "w": "need",
+     "t": 45.554
+    },
+    {
+     "w": "one?",
+     "t": 45.86
+    },
+    {
+     "w": "Write",
+     "t": 46.268
+    },
+    {
+     "w": "it",
+     "t": 46.625
+    },
+    {
+     "w": "below.",
+     "t": 46.829
+    }
+   ]
+  }
+ ],
+ "look": "papercut",
+ "style": "ember",
+ "format": "blackout",
+ "kicker": "NEW YEAR'S EVE \u00b7 11:40",
+ "ending": "loop",
+ "palette": "dusk"
+}

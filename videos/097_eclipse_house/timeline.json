@@ -1,0 +1,483 @@
+{
+ "duration": 45.48,
+ "segments": [
+  {
+   "id": "hook",
+   "text": "On February sixth, the Moon slides over the Sun in Aquarius, and leaves a ring of light.",
+   "start": 0.12,
+   "end": 6.448,
+   "words": [
+    {
+     "w": "On",
+     "t": 0.12
+    },
+    {
+     "w": "February",
+     "t": 0.346
+    },
+    {
+     "w": "sixth,",
+     "t": 0.911
+    },
+    {
+     "w": "the",
+     "t": 1.476
+    },
+    {
+     "w": "Moon",
+     "t": 1.758
+    },
+    {
+     "w": "slides",
+     "t": 2.097
+    },
+    {
+     "w": "over",
+     "t": 2.549
+    },
+    {
+     "w": "the",
+     "t": 2.888
+    },
+    {
+     "w": "Sun",
+     "t": 3.171
+    },
+    {
+     "w": "in",
+     "t": 3.453
+    },
+    {
+     "w": "Aquarius,",
+     "t": 3.679
+    },
+    {
+     "w": "and",
+     "t": 4.414
+    },
+    {
+     "w": "leaves",
+     "t": 4.696
+    },
+    {
+     "w": "a",
+     "t": 5.148
+    },
+    {
+     "w": "ring",
+     "t": 5.318
+    },
+    {
+     "w": "of",
+     "t": 5.657
+    },
+    {
+     "w": "light.",
+     "t": 5.883
+    }
+   ]
+  },
+  {
+   "id": "example",
+   "text": "Watch Scorpio count. Scorpio, one. Sagittarius, two. Capricorn, three. Aquarius, four.",
+   "start": 6.668,
+   "end": 13.911,
+   "words": [
+    {
+     "w": "Watch",
+     "t": 6.668
+    },
+    {
+     "w": "Scorpio",
+     "t": 7.105
+    },
+    {
+     "w": "count.",
+     "t": 7.667
+    },
+    {
+     "w": "Scorpio,",
+     "t": 8.291
+    },
+    {
+     "w": "one.",
+     "t": 9.04
+    },
+    {
+     "w": "Sagittarius,",
+     "t": 9.54
+    },
+    {
+     "w": "two.",
+     "t": 10.539
+    },
+    {
+     "w": "Capricorn,",
+     "t": 11.039
+    },
+    {
+     "w": "three.",
+     "t": 11.913
+    },
+    {
+     "w": "Aquarius,",
+     "t": 12.537
+    },
+    {
+     "w": "four.",
+     "t": 13.349
+    }
+   ]
+  },
+  {
+   "id": "exres",
+   "text": "Four. For Scorpio, it lands at home.",
+   "start": 14.131,
+   "end": 16.662,
+   "words": [
+    {
+     "w": "Four.",
+     "t": 14.131
+    },
+    {
+     "w": "For",
+     "t": 14.587
+    },
+    {
+     "w": "Scorpio,",
+     "t": 14.84
+    },
+    {
+     "w": "it",
+     "t": 15.447
+    },
+    {
+     "w": "lands",
+     "t": 15.649
+    },
+    {
+     "w": "at",
+     "t": 16.004
+    },
+    {
+     "w": "home.",
+     "t": 16.206
+    }
+   ]
+  },
+  {
+   "id": "task",
+   "text": "Now you. Your sign is one. Count to Aquarius.",
+   "start": 16.882,
+   "end": 20.226,
+   "words": [
+    {
+     "w": "Now",
+     "t": 16.882
+    },
+    {
+     "w": "you.",
+     "t": 17.156
+    },
+    {
+     "w": "Your",
+     "t": 17.594
+    },
+    {
+     "w": "sign",
+     "t": 17.923
+    },
+    {
+     "w": "is",
+     "t": 18.252
+    },
+    {
+     "w": "one.",
+     "t": 18.472
+    },
+    {
+     "w": "Count",
+     "t": 18.91
+    },
+    {
+     "w": "to",
+     "t": 19.294
+    },
+    {
+     "w": "Aquarius.",
+     "t": 19.513
+    }
+   ]
+  },
+  {
+   "id": "m1",
+   "text": "One, a new you. Two, your worth. Three, words you keep. Four, home.",
+   "start": 20.446,
+   "end": 24.929,
+   "words": [
+    {
+     "w": "One,",
+     "t": 20.446
+    },
+    {
+     "w": "a",
+     "t": 20.816
+    },
+    {
+     "w": "new",
+     "t": 20.955
+    },
+    {
+     "w": "you.",
+     "t": 21.186
+    },
+    {
+     "w": "Two,",
+     "t": 21.555
+    },
+    {
+     "w": "your",
+     "t": 21.925
+    },
+    {
+     "w": "worth.",
+     "t": 22.202
+    },
+    {
+     "w": "Three,",
+     "t": 22.664
+    },
+    {
+     "w": "words",
+     "t": 23.127
+    },
+    {
+     "w": "you",
+     "t": 23.45
+    },
+    {
+     "w": "keep.",
+     "t": 23.681
+    },
+    {
+     "w": "Four,",
+     "t": 24.097
+    },
+    {
+     "w": "home.",
+     "t": 24.513
+    }
+   ]
+  },
+  {
+   "id": "m2",
+   "text": "Five, joy. Six, your days. Seven, one person. Eight, letting go.",
+   "start": 25.149,
+   "end": 30.704,
+   "words": [
+    {
+     "w": "Five,",
+     "t": 25.149
+    },
+    {
+     "w": "joy.",
+     "t": 25.692
+    },
+    {
+     "w": "Six,",
+     "t": 26.175
+    },
+    {
+     "w": "your",
+     "t": 26.658
+    },
+    {
+     "w": "days.",
+     "t": 27.021
+    },
+    {
+     "w": "Seven,",
+     "t": 27.564
+    },
+    {
+     "w": "one",
+     "t": 28.168
+    },
+    {
+     "w": "person.",
+     "t": 28.47
+    },
+    {
+     "w": "Eight,",
+     "t": 29.134
+    },
+    {
+     "w": "letting",
+     "t": 29.738
+    },
+    {
+     "w": "go.",
+     "t": 30.281
+    }
+   ]
+  },
+  {
+   "id": "m3",
+   "text": "Nine, far away. Ten, being seen. Eleven, your people. Twelve, rest.",
+   "start": 30.924,
+   "end": 36.454,
+   "words": [
+    {
+     "w": "Nine,",
+     "t": 30.924
+    },
+    {
+     "w": "far",
+     "t": 31.448
+    },
+    {
+     "w": "away.",
+     "t": 31.739
+    },
+    {
+     "w": "Ten,",
+     "t": 32.263
+    },
+    {
+     "w": "being",
+     "t": 32.729
+    },
+    {
+     "w": "seen.",
+     "t": 33.136
+    },
+    {
+     "w": "Eleven,",
+     "t": 33.66
+    },
+    {
+     "w": "your",
+     "t": 34.3
+    },
+    {
+     "w": "people.",
+     "t": 34.65
+    },
+    {
+     "w": "Twelve,",
+     "t": 35.29
+    },
+    {
+     "w": "rest.",
+     "t": 35.93
+    }
+   ]
+  },
+  {
+   "id": "act",
+   "text": "Say yours once, out loud.",
+   "start": 36.674,
+   "end": 38.537,
+   "words": [
+    {
+     "w": "Say",
+     "t": 36.674
+    },
+    {
+     "w": "yours",
+     "t": 36.94
+    },
+    {
+     "w": "once,",
+     "t": 37.313
+    },
+    {
+     "w": "out",
+     "t": 37.792
+    },
+    {
+     "w": "loud.",
+     "t": 38.058
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "text": "Then write your number, and see who counted the same. Follow for the full eclipse reading.",
+   "start": 38.757,
+   "end": 44.91,
+   "words": [
+    {
+     "w": "Then",
+     "t": 38.757
+    },
+    {
+     "w": "write",
+     "t": 39.084
+    },
+    {
+     "w": "your",
+     "t": 39.465
+    },
+    {
+     "w": "number,",
+     "t": 39.791
+    },
+    {
+     "w": "and",
+     "t": 40.39
+    },
+    {
+     "w": "see",
+     "t": 40.663
+    },
+    {
+     "w": "who",
+     "t": 40.935
+    },
+    {
+     "w": "counted",
+     "t": 41.207
+    },
+    {
+     "w": "the",
+     "t": 41.697
+    },
+    {
+     "w": "same.",
+     "t": 41.97
+    },
+    {
+     "w": "Follow",
+     "t": 42.46
+    },
+    {
+     "w": "for",
+     "t": 42.895
+    },
+    {
+     "w": "the",
+     "t": 43.168
+    },
+    {
+     "w": "full",
+     "t": 43.44
+    },
+    {
+     "w": "eclipse",
+     "t": 43.767
+    },
+    {
+     "w": "reading.",
+     "t": 44.257
+    }
+   ]
+  }
+ ],
+ "look": "embroidery",
+ "style": "frost",
+ "format": "embroidery",
+ "kicker": "THE FEBRUARY 6 ECLIPSE",
+ "ending": "loop",
+ "palette": "royal"
+}

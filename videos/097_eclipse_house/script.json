@@ -1,0 +1,105 @@
+{
+ "title": "Count From Your Sign to Aquarius: Where the 2027 Eclipse Lands in Your Life",
+ "format": "embroidery",
+ "look": "embroidery",
+ "skin": "hoop",
+ "world": "embroidery hoop on a sewing table",
+ "symbol": "stitched eclipse ring",
+ "technique": "embroidery: linen in a wooden hoop, 12 signs in satin stitch, a needle runs a gold stitch sign by sign, 12 small sampler patches",
+ "palette": "royal",
+ "ending": "loop",
+ "style": "frost",
+ "voice": "af_nicole:0.7,af_heart:0.3",
+ "speed": 1.1,
+ "kicker": "THE FEBRUARY 6 ECLIPSE",
+ "title_box": "Where does it land<br><b>in your life?</b>",
+ "pill": "comment your number 🧵",
+ "means": [
+  [
+   "1",
+   "a new you"
+  ],
+  [
+   "2",
+   "your worth"
+  ],
+  [
+   "3",
+   "words you keep"
+  ],
+  [
+   "4",
+   "home"
+  ],
+  [
+   "5",
+   "joy"
+  ],
+  [
+   "6",
+   "your days"
+  ],
+  [
+   "7",
+   "one person"
+  ],
+  [
+   "8",
+   "letting go"
+  ],
+  [
+   "9",
+   "far away"
+  ],
+  [
+   "10",
+   "being seen"
+  ],
+  [
+   "11",
+   "your people"
+  ],
+  [
+   "12",
+   "rest"
+  ]
+ ],
+ "segments": [
+  {
+   "id": "hook",
+   "text": "On February sixth, the Moon slides over the Sun in Aquarius, and leaves a ring of light."
+  },
+  {
+   "id": "example",
+   "text": "Watch Scorpio count. Scorpio, one. Sagittarius, two. Capricorn, three. Aquarius, four."
+  },
+  {
+   "id": "exres",
+   "text": "Four. For Scorpio, it lands at home."
+  },
+  {
+   "id": "task",
+   "text": "Now you. Your sign is one. Count to Aquarius."
+  },
+  {
+   "id": "m1",
+   "text": "One, a new you. Two, your worth. Three, words you keep. Four, home."
+  },
+  {
+   "id": "m2",
+   "text": "Five, joy. Six, your days. Seven, one person. Eight, letting go."
+  },
+  {
+   "id": "m3",
+   "text": "Nine, far away. Ten, being seen. Eleven, your people. Twelve, rest."
+  },
+  {
+   "id": "act",
+   "text": "Say yours once, out loud."
+  },
+  {
+   "id": "cta",
+   "text": "Then write your number, and see who counted the same. Follow for the full eclipse reading."
+  }
+ ]
+}
