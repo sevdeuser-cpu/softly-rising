@@ -10,14 +10,18 @@ D={}
 # ---- intro / twist / likes / end (no sign) ----
 ALL=None
 D.update({
- 'in1':dict(shot='wide',prop={'t':'grid'}),
- 'in2':dict(shot='wide',prop=card('not a crime. not a reason to run.',cx=1)),
- 'in3':dict(shot='wide',prop={'t':'grid','pose':3}),
- 'in4':dict(shot='wide',prop=card('RED FLAG METER: 0 to 10',cx=1,sub='more flags = it costs more')),
- 'in5':dict(shot='wide',prop=card('one sign came with THREE flags',cx=1),punch=['three']),
- 'in6':dict(shot='wide',prop=card('Sun sign + rising sign',cx=1,sub='the rising sign is the one people meet first')),
- 'in7':dict(shot='wide',prop=card('how quietly · how long · how hard to see',cx=1)),
- 'in8':dict(shot='wide',prop={'t':'grid','pose':6}),
+ 'in1':dict(shot='char',flash=[[0,'aries'],[.22,'taurus'],[.44,'gemini'],[.66,'cancer'],[.88,'leo'],[1.1,'virgo'],[1.32,'libra'],[1.54,'scorpio'],[1.76,'sagittarius'],[1.98,'aquarius'],[2.2,'capricorn'],[2.42,'pisces']],
+   fpose={'aries':2,'taurus':3,'gemini':6,'cancer':4,'leo':2,'virgo':5,'libra':3,'scorpio':1,'sagittarius':5,'aquarius':4,'capricorn':2,'pisces':3},
+   burst=[['red','RED FLAG!',1350,300]],punch=['red']),
+ 'in2':dict(shot='prop',flash=[[0,'aries'],['run','sagittarius'],['costs','cancer']],fpose={'aries':4,'sagittarius':5,'cancer':4},
+   prop=card('not a crime.'),propTo='reason',react=[['leo','Phew.','crime'],['virgo','Noted.','costs']],cap='the one thing that costs the most',capAt='costs'),
+ 'in3':dict(shot='wide',prop={'t':'grid'},punch=['twelve']),
+ 'in4':dict(shot='prop',sign='virgo',poses=[[0,5]],prop=card('RED FLAG METER: 0 to 10',sub='more flags = it costs more'),react=['taurus','Ten?!','light']),
+ 'in5':dict(shot='close',sign='scorpio',poses=[[0,1]],burst=[['three','x3',1350,330]],punch=['three'],react=['gemini','Only one?','one']),
+ 'in6':dict(shot='prop',sign='libra',poses=[[0,3]],prop=card('Sun sign + rising sign',sub='the rising sign is the one people meet first')),
+ 'in7':dict(shot='prop',flash=[[0,'taurus'],['long','pisces'],['hard','capricorn']],fpose={'taurus':4,'pisces':3,'capricorn':2},
+   prop=card('quiet? long? hidden?',sub='how I scored every sign')),
+ 'in8':dict(shot='char',sign='sagittarius',poses=[[0,5]],cap='the lightest flag first',capAt='lightest'),
  'lk1':dict(shot='wide',prop={'t':'like','text':'SOUNDED LIKE SOMEONE?'}),'lk2':dict(shot='wide',prop={'t':'like','text':'THREE FLAGS: STILL AHEAD'}),
  'tw1':dict(shot='wide',prop={'t':'grid','signs':['cancer','taurus','pisces','scorpio']}),
  'tw2':dict(shot='wide',prop={'t':'grid','signs':['cancer','taurus','pisces','scorpio'],'pose':4}),
@@ -153,12 +157,13 @@ for v in D.values():
 # rhythm (§0b madde 2): no shot held longer than ~5 s -> in-segment cuts (seconds from segment start)
 import json as _j
 _S=_j.load(open('/home/user/softly-rising/videos/L16_red_flags/film/timeline.json'))['segments']
-_ALT={'char':'close','close':'char','prop':'char','wide':'zoom','center':'prop'}
+_ALT={'char':'close','close':'char','prop':'propw','wide':'zoom','center':'prop'}
 _cur,_last,_k=None,0.0,0
 for g in _S:
     v=D.get(g['id'])
     if v is None: continue
     base=v.get('shot','char')
+    _alt=_ALT[base] if not ('prop' in v and base in ('char','close')) else 'prop'
     if v.get('cuts'):
         import re as _re
         k,sh=v['cuts'][-1]
@@ -169,7 +174,7 @@ for g in _S:
     t=_last+step()
     while t<g['end']-1.0:
         t=max(t,g['start']+.6)
-        nxt=_ALT[base] if _cur==base else base
+        nxt=_alt if _cur==base else base
         v.setdefault('cuts',[]).append([round(t-g['start'],2),nxt]); _cur,_last=nxt,t; _k+=1
         t=_last+step()
 

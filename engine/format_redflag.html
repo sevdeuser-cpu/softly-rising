@@ -183,7 +183,7 @@ const PROP={
   like(d,a,t,t0){x.save();pop(a,W/2,H/2,-.05);panel(W/2-520,H/2-170,1040,340,40,paper,16);txt(d.text||'LIKE + SUBSCRIBE',W/2,H/2-50,'54px Arch',ink,'center');
     const b=1+.06*Math.sin((t-t0)*6);x.save();x.translate(W/2,H/2+70);x.scale(b,b);x.fillStyle=coral;x.beginPath();x.roundRect(-230,-50,460,100,50);x.fill();x.strokeStyle=ink;x.lineWidth=7;x.stroke();txt('SUBSCRIBE',0,20,'52px Arch',paper,'center');x.restore();x.restore()},
   card(d,a,t,t0){const PX0=PX;if(d.cx){PX=W/2-PW/2}x.save();pop(a,PX+PW/2,470,-.08);const lines=wrap(d.text,PW-90,'64px Arch'),h=lines.length*78+(d.sub?70:0)+90;panel(PX,470-h/2,PW,h,30,d.fill||paper);
-    lines.forEach((l,i)=>txt(l.toUpperCase(),PX+PW/2,470-h/2+100+i*78,'64px Arch',d.col||ink,'center'));if(d.sub)txt(d.sub,PX+PW/2,470+h/2-38,'600 40px Jost',coral,'center');x.restore();PX=PX0},
+    lines.forEach((l,i)=>txt(l.toUpperCase(),PX+PW/2,470-h/2+100+i*78,'64px Arch',d.col||ink,'center'));if(d.sub){let fs=40;x.font='600 40px Jost';while(fs>24&&x.measureText(d.sub).width>PW-60){fs-=2;x.font='600 '+fs+'px Jost'}txt(d.sub,PX+PW/2,470+h/2-38,'600 '+fs+'px Jost',coral,'center')}x.restore();PX=PX0},
   quote(d,a,t,t0){x.save();pop(a,PX+PW/2,420,.06);const lines=wrap(d.text,PW-110,'600 56px Jost'),h=lines.length*70+90,top=420-h/2;
     x.fillStyle='rgba(15,5,25,.55)';x.beginPath();x.ellipse(PX+PW/2+12,420+12,PW/2+20,h/2+40,0,0,TAU);x.fill();
     x.fillStyle=paper;x.strokeStyle=ink;x.lineWidth=7;x.beginPath();x.ellipse(PX+PW/2,420,PW/2+20,h/2+40,0,0,TAU);x.fill();x.stroke();
@@ -232,12 +232,13 @@ function bubble(z,s,t0,t){const k=ss((t-t0)/.25)*(1-ss((t-t0-2.4)/.3));if(k<=0)r
 function tracker(t,zcur){const R=raised(t);ORDER.forEach((z,i)=>{const cx=W-60-(11-i)*56,cy=60,cur=z===zcur;x.fillStyle=R[z]?coral:cur?paper:'rgba(255,250,240,.25)';x.beginPath();x.arc(cx,cy,22,0,TAU);x.fill();
   x.strokeStyle=ink;x.lineWidth=4;x.stroke();txt(R[z]?String(R[z]):GL[z],cx,cy+(R[z]?9:10),R[z]?'24px Arch':'26px Sym',R[z]?paper:ink,'center')})}
 // ---------- camera ----------
-const SHOT={wide:{ch:900,cx:.3,by:40,s:1,fx:.5,fy:.5},char:{ch:1000,cx:.29,by:60,s:1.06,fx:.3,fy:.45},close:{ch:1000,cx:.29,by:60,s:1.55,fx:.3,fy:.3},prop:{ch:940,cx:.27,by:60,s:1.12,fx:.75,fy:.5},center:{ch:1040,cx:.5,by:60,s:1,fx:.5,fy:.5},zoom:{ch:900,cx:.3,by:40,s:1.22,fx:.5,fy:.42}};
+const SHOT={wide:{ch:900,cx:.3,by:40,s:1,fx:.5,fy:.5},char:{ch:1000,cx:.29,by:60,s:1.06,fx:.3,fy:.45},close:{ch:1000,cx:.29,by:60,s:1.55,fx:.3,fy:.3},prop:{ch:940,cx:.27,by:60,s:1.12,fx:.75,fy:.5},center:{ch:1040,cx:.5,by:60,s:1,fx:.5,fy:.5},zoom:{ch:900,cx:.3,by:40,s:1.22,fx:.5,fy:.42},propw:{ch:900,cx:.27,by:60,s:1,fx:.5,fy:.5}};
 window.setFrame=t=>{
-  const g=segAt(t),d=D[g.id]||{},z=signOf(g)||d.sign;
+  const g=segAt(t),d=D[g.id]||{};let z=signOf(g)||d.sign;for(const [k,sg] of d.flash||[])if(t>=at(g,k))z=sg;
   let shot=d.shot||'char',st=g.start-(g.pre||0)*.5;for(const [k,s] of d.cuts||[]){const tt=at(g,k);if(t>=tt){shot=s;st=tt}}
   const S=SHOT[shot],push=cl((t-st)/6)*.035;let pk=0;for(const q of SEG){const dq=D[q.id];for(const k of (dq&&dq.punch)||[]){const tp=at(q,k);if(t>=tp)pk=Math.max(pk,Math.exp(-(t-tp)/.16))}}const sc=S.s*(1+push)*(1+pk*.09);const cam={ch:S.ch,cx:S.cx,by:S.by,dx:Math.sin(t*.21)*10};
-  let n=1,p=null,pt=-9;for(const q of SEG){const dq=D[q.id];if(!dq||signOf(q)!==z)continue;for(const [k,pn] of dq.poses||[]){const tt=at(q,k);if(t>=tt){p=n;n=pn;pt=tt}}}
+  let n=1,p=null,pt=-9;for(const q of SEG){const dq=D[q.id];if(!dq||(signOf(q)||dq.sign)!==z)continue;for(const [k,pn] of dq.poses||[]){const tt=at(q,k);if(t>=tt){p=n;n=pn;pt=tt}}}
+  if(d.flash&&d.fpose&&d.fpose[z]){n=d.fpose[z];p=null}
   x.save();x.translate(W*S.fx,H*S.fy);x.scale(sc,sc);x.translate(-W*S.fx,-H*S.fy);
   bg(t,z,cam);character(z,{n,p,k:(t-pt)/.22},t,cam);
   for(const q of SEG){const dq=D[q.id];if(dq&&dq.mark)mark(at(q,dq.mark[0]),at(q,dq.mark[1]),t,W*cam.cx+150,250)}

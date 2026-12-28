@@ -7,117 +7,256 @@ export const SCENE = { aries: 'door', taurus: 'kitchen', gemini: 'phones', cance
 export const EXTRA = ['aries','taurus','gemini','cancer','leo','virgo','libra','scorpio','sagittarius','capricorn','aquarius','pisces'];
 export default {
  "in1": {
-  "shot": "wide",
-  "prop": {
-   "t": "grid"
-  }
- },
- "in2": {
-  "shot": "wide",
-  "prop": {
-   "t": "card",
-   "text": "not a crime. not a reason to run.",
-   "cx": 1
-  },
-  "cuts": [
+  "shot": "char",
+  "flash": [
    [
-    1.14,
-    "zoom"
+    0,
+    "aries"
    ],
    [
-    6.24,
-    "wide"
+    0.22,
+    "taurus"
+   ],
+   [
+    0.44,
+    "gemini"
+   ],
+   [
+    0.66,
+    "cancer"
+   ],
+   [
+    0.88,
+    "leo"
+   ],
+   [
+    1.1,
+    "virgo"
+   ],
+   [
+    1.32,
+    "libra"
+   ],
+   [
+    1.54,
+    "scorpio"
+   ],
+   [
+    1.76,
+    "sagittarius"
+   ],
+   [
+    1.98,
+    "aquarius"
+   ],
+   [
+    2.2,
+    "capricorn"
+   ],
+   [
+    2.42,
+    "pisces"
+   ]
+  ],
+  "fpose": {
+   "aries": 2,
+   "taurus": 3,
+   "gemini": 6,
+   "cancer": 4,
+   "leo": 2,
+   "virgo": 5,
+   "libra": 3,
+   "scorpio": 1,
+   "sagittarius": 5,
+   "aquarius": 4,
+   "capricorn": 2,
+   "pisces": 3
+  },
+  "burst": [
+   [
+    "red",
+    "RED FLAG!",
+    1350,
+    300
+   ]
+  ],
+  "punch": [
+   "red"
+  ]
+ },
+ "in2": {
+  "shot": "prop",
+  "flash": [
+   [
+    0,
+    "aries"
+   ],
+   [
+    "run",
+    "sagittarius"
+   ],
+   [
+    "costs",
+    "cancer"
+   ]
+  ],
+  "fpose": {
+   "aries": 4,
+   "sagittarius": 5,
+   "cancer": 4
+  },
+  "prop": {
+   "t": "card",
+   "text": "not a crime."
+  },
+  "propTo": "reason",
+  "react": [
+   [
+    "leo",
+    "Phew.",
+    "crime"
+   ],
+   [
+    "virgo",
+    "Noted.",
+    "costs"
+   ]
+  ],
+  "cap": "the one thing that costs the most",
+  "capAt": "costs",
+  "cuts": [
+   [
+    4.0,
+    "propw"
    ]
   ]
  },
  "in3": {
   "shot": "wide",
   "prop": {
-   "t": "grid",
-   "pose": 3
+   "t": "grid"
   },
-  "cuts": [
-   [
-    2.88,
-    "zoom"
-   ]
+  "punch": [
+   "twelve"
   ]
  },
  "in4": {
-  "shot": "wide",
+  "shot": "prop",
+  "sign": "virgo",
+  "poses": [
+   [
+    0,
+    5
+   ]
+  ],
   "prop": {
    "t": "card",
    "text": "RED FLAG METER: 0 to 10",
-   "cx": 1,
    "sub": "more flags = it costs more"
   },
+  "react": [
+   "taurus",
+   "Ten?!",
+   "light"
+  ],
   "cuts": [
    [
-    4.0,
-    "zoom"
+    5.1,
+    "propw"
    ]
   ]
  },
  "in5": {
-  "shot": "wide",
-  "prop": {
-   "t": "card",
-   "text": "one sign came with THREE flags",
-   "cx": 1
-  },
+  "shot": "close",
+  "sign": "scorpio",
+  "poses": [
+   [
+    0,
+    1
+   ]
+  ],
+  "burst": [
+   [
+    "three",
+    "x3",
+    1350,
+    330
+   ]
+  ],
   "punch": [
    "three"
+  ],
+  "react": [
+   "gemini",
+   "Only one?",
+   "one"
   ]
  },
  "in6": {
-  "shot": "wide",
+  "shot": "prop",
+  "sign": "libra",
+  "poses": [
+   [
+    0,
+    3
+   ]
+  ],
   "prop": {
    "t": "card",
    "text": "Sun sign + rising sign",
-   "cx": 1,
    "sub": "the rising sign is the one people meet first"
   },
   "cuts": [
    [
-    0.6,
-    "zoom"
-   ],
-   [
-    5.1,
-    "wide"
+    4.5,
+    "propw"
    ]
   ]
  },
  "in7": {
-  "shot": "wide",
+  "shot": "prop",
+  "flash": [
+   [
+    0,
+    "taurus"
+   ],
+   [
+    "long",
+    "pisces"
+   ],
+   [
+    "hard",
+    "capricorn"
+   ]
+  ],
+  "fpose": {
+   "taurus": 4,
+   "pisces": 3,
+   "capricorn": 2
+  },
   "prop": {
    "t": "card",
-   "text": "how quietly · how long · how hard to see",
-   "cx": 1
+   "text": "quiet? long? hidden?",
+   "sub": "how I scored every sign"
   },
   "cuts": [
    [
-    0.68,
-    "zoom"
-   ],
-   [
-    5.78,
-    "wide"
+    4.0,
+    "propw"
    ]
   ]
  },
  "in8": {
-  "shot": "wide",
-  "prop": {
-   "t": "grid",
-   "pose": 6
-  },
-  "cuts": [
+  "shot": "char",
+  "sign": "sagittarius",
+  "poses": [
    [
-    0.95,
-    "zoom"
+    0,
+    5
    ]
-  ]
+  ],
+  "cap": "the lightest flag first",
+  "capAt": "lightest"
  },
  "lk1": {
   "shot": "wide",
@@ -251,13 +390,7 @@ export default {
   "prop": {
    "t": "grid",
    "pose": 4
-  },
-  "cuts": [
-   [
-    4.5,
-    "zoom"
-   ]
-  ]
+  }
  },
  "en2": {
   "shot": "wide",
@@ -265,7 +398,13 @@ export default {
    "t": "card",
    "text": "your sign + your own number ↓",
    "cx": 1
-  }
+  },
+  "cuts": [
+   [
+    0.6,
+    "zoom"
+   ]
+  ]
  },
  "en3": {
   "shot": "wide",
@@ -275,12 +414,8 @@ export default {
   },
   "cuts": [
    [
-    0.6,
+    4.5,
     "zoom"
-   ],
-   [
-    5.7,
-    "wide"
    ]
   ]
  },
@@ -293,7 +428,7 @@ export default {
   },
   "cuts": [
    [
-    2.63,
+    4.0,
     "zoom"
    ]
   ]
@@ -334,8 +469,8 @@ export default {
   ],
   "cuts": [
    [
-    4.0,
-    "char"
+    5.1,
+    "propw"
    ]
   ]
  },
@@ -384,8 +519,8 @@ export default {
   ],
   "cuts": [
    [
-    5.1,
-    "char"
+    4.5,
+    "propw"
    ]
   ]
  },
@@ -397,7 +532,13 @@ export default {
     6
    ]
   ],
-  "meter": 3
+  "meter": 3,
+  "cuts": [
+   [
+    4.0,
+    "propw"
+   ]
+  ]
  },
  "sa6": {
   "shot": "close",
@@ -409,7 +550,7 @@ export default {
   ],
   "cuts": [
    [
-    4.5,
+    5.1,
     "char"
    ]
   ]
@@ -426,7 +567,7 @@ export default {
   "capAt": "bigger",
   "cuts": [
    [
-    1.01,
+    2.11,
     "close"
    ]
   ]
@@ -470,8 +611,8 @@ export default {
   },
   "cuts": [
    [
-    5.1,
-    "close"
+    4.0,
+    "prop"
    ]
   ]
  },
@@ -510,8 +651,8 @@ export default {
   },
   "cuts": [
    [
-    4.5,
-    "char"
+    2.37,
+    "propw"
    ]
   ]
  },
@@ -535,12 +676,6 @@ export default {
    "virgo",
    "Classic.",
    "joke"
-  ],
-  "cuts": [
-   [
-    2.1,
-    "close"
-   ]
   ]
  },
  "ge4": {
@@ -558,8 +693,12 @@ export default {
   },
   "cuts": [
    [
-    5.1,
-    "char"
+    4.5,
+    "propw"
+   ],
+   [
+    8.5,
+    "prop"
    ]
   ]
  },
@@ -575,7 +714,7 @@ export default {
   "capAt": "mind",
   "cuts": [
    [
-    4.5,
+    5.1,
     "char"
    ]
   ]
@@ -588,13 +727,7 @@ export default {
     3
    ]
   ],
-  "meter": 4,
-  "cuts": [
-   [
-    4.0,
-    "char"
-   ]
-  ]
+  "meter": 4
  },
  "ge7": {
   "shot": "char",
@@ -627,8 +760,8 @@ export default {
   },
   "cuts": [
    [
-    3.59,
-    "close"
+    4.5,
+    "prop"
    ]
   ]
  },
@@ -693,7 +826,13 @@ export default {
   },
   "propTo": ">1",
   "cap": "starts the fire, skips the smoke",
-  "capAt": "starts"
+  "capAt": "starts",
+  "cuts": [
+   [
+    4.0,
+    "propw"
+   ]
+  ]
  },
  "ar3": {
   "shot": "prop",
@@ -745,12 +884,8 @@ export default {
   ],
   "cuts": [
    [
-    0.6,
-    "char"
-   ],
-   [
-    4.6,
-    "prop"
+    5.1,
+    "propw"
    ]
   ]
  },
@@ -817,10 +952,10 @@ export default {
   "cuts": [
    [
     0.6,
-    "char"
+    "propw"
    ],
    [
-    5.1,
+    4.6,
     "prop"
    ]
   ]
@@ -840,13 +975,7 @@ export default {
    ]
   ],
   "cap": "hesitate = left behind",
-  "capAt": "hesitate",
-  "cuts": [
-   [
-    4.0,
-    "char"
-   ]
-  ]
+  "capAt": "hesitate"
  },
  "ar7": {
   "shot": "char",
@@ -958,7 +1087,7 @@ export default {
   "cuts": [
    [
     1.25,
-    "char"
+    "propw"
    ],
    [
     5.25,
@@ -978,7 +1107,7 @@ export default {
   "cuts": [
    [
     0.6,
-    "char"
+    "propw"
    ],
    [
     5.1,
@@ -1115,7 +1244,7 @@ export default {
   "cuts": [
    [
     4.0,
-    "char"
+    "propw"
    ],
    [
     9.1,
@@ -1194,7 +1323,7 @@ export default {
   "cuts": [
    [
     0.6,
-    "char"
+    "propw"
    ],
    [
     5.7,
@@ -1218,7 +1347,7 @@ export default {
   "cuts": [
    [
     0.63,
-    "char"
+    "propw"
    ],
    [
     4.63,
@@ -1269,7 +1398,7 @@ export default {
   "cuts": [
    [
     5.1,
-    "char"
+    "propw"
    ]
   ]
  },
@@ -1329,7 +1458,7 @@ export default {
   "cuts": [
    [
     0.6,
-    "char"
+    "propw"
    ]
   ]
  },
@@ -1354,7 +1483,7 @@ export default {
   "cuts": [
    [
     4.0,
-    "char"
+    "propw"
    ],
    [
     9.1,
@@ -1405,7 +1534,7 @@ export default {
   "cuts": [
    [
     4.5,
-    "char"
+    "propw"
    ]
   ]
  },
@@ -1439,7 +1568,7 @@ export default {
   "cuts": [
    [
     0.6,
-    "char"
+    "propw"
    ],
    [
     5.7,
@@ -1484,7 +1613,7 @@ export default {
   "cuts": [
    [
     5.1,
-    "char"
+    "propw"
    ]
   ]
  },
@@ -1512,12 +1641,8 @@ export default {
   ],
   "cuts": [
    [
-    0.6,
+    4.5,
     "close"
-   ],
-   [
-    4.6,
-    "char"
    ]
   ]
  },
@@ -1530,13 +1655,7 @@ export default {
    ]
   ],
   "cap": "love as correction",
-  "capAt": "correction",
-  "cuts": [
-   [
-    0.6,
-    "close"
-   ]
-  ]
+  "capAt": "correction"
  },
  "vi3": {
   "shot": "prop",
@@ -1579,8 +1698,8 @@ export default {
   },
   "cuts": [
    [
-    4.5,
-    "char"
+    4.0,
+    "propw"
    ]
   ]
  },
@@ -1595,8 +1714,8 @@ export default {
   "meter": 7,
   "cuts": [
    [
-    4.0,
-    "char"
+    5.1,
+    "propw"
    ]
   ]
  },
@@ -1612,11 +1731,11 @@ export default {
   "capAt": "care",
   "cuts": [
    [
-    5.1,
+    4.5,
     "char"
    ],
    [
-    9.6,
+    8.5,
     "close"
    ]
   ]
@@ -1633,13 +1752,7 @@ export default {
    "t": "card",
    "text": "GREEN FLAG: at your door with the right medicine",
    "fill": "#c9f2c0"
-  },
-  "cuts": [
-   [
-    4.0,
-    "char"
-   ]
-  ]
+  }
  },
  "ca1": {
   "shot": "char",
@@ -1707,7 +1820,7 @@ export default {
   "cuts": [
    [
     0.6,
-    "char"
+    "propw"
    ],
    [
     4.6,
@@ -1715,7 +1828,7 @@ export default {
    ],
    [
     9.7,
-    "char"
+    "propw"
    ]
   ]
  },
@@ -1737,7 +1850,7 @@ export default {
   "cuts": [
    [
     4.5,
-    "char"
+    "propw"
    ]
   ]
  },
@@ -1783,7 +1896,7 @@ export default {
   "cuts": [
    [
     5.1,
-    "char"
+    "propw"
    ],
    [
     9.6,
@@ -1872,7 +1985,7 @@ export default {
   "cuts": [
    [
     5.1,
-    "char"
+    "propw"
    ]
   ]
  },
@@ -1888,7 +2001,7 @@ export default {
   "cuts": [
    [
     4.5,
-    "char"
+    "propw"
    ]
   ]
  },
@@ -1928,7 +2041,7 @@ export default {
   "cuts": [
    [
     5.1,
-    "char"
+    "propw"
    ]
   ]
  },
@@ -1947,7 +2060,7 @@ export default {
   "cuts": [
    [
     4.0,
-    "char"
+    "propw"
    ]
   ]
  },
@@ -1983,7 +2096,7 @@ export default {
   "cuts": [
    [
     5.1,
-    "char"
+    "propw"
    ]
   ]
  },
@@ -2012,12 +2125,8 @@ export default {
   ],
   "cuts": [
    [
-    0.6,
+    4.5,
     "close"
-   ],
-   [
-    4.6,
-    "char"
    ]
   ]
  },
@@ -2032,8 +2141,8 @@ export default {
   "meter": 9,
   "cuts": [
    [
-    5.1,
-    "char"
+    4.0,
+    "propw"
    ]
   ]
  },
@@ -2049,12 +2158,8 @@ export default {
   "capAt": "shore",
   "cuts": [
    [
-    4.5,
+    5.1,
     "char"
-   ],
-   [
-    8.5,
-    "close"
    ]
   ]
  },
@@ -2078,8 +2183,8 @@ export default {
   ],
   "cuts": [
    [
-    5.1,
-    "char"
+    4.5,
+    "propw"
    ]
   ]
  },
@@ -2126,12 +2231,8 @@ export default {
   "capAt": "like",
   "cuts": [
    [
-    4.5,
-    "char"
-   ],
-   [
-    8.5,
-    "prop"
+    4.0,
+    "propw"
    ]
   ]
  },
@@ -2150,12 +2251,8 @@ export default {
   },
   "cuts": [
    [
-    2.8,
-    "char"
-   ],
-   [
-    7.3,
-    "prop"
+    5.1,
+    "propw"
    ]
   ]
  },
@@ -2191,8 +2288,8 @@ export default {
   ],
   "cuts": [
    [
-    4.0,
-    "char"
+    4.5,
+    "propw"
    ]
   ]
  },
@@ -2240,15 +2337,15 @@ export default {
   "cuts": [
    [
     0.6,
-    "char"
+    "propw"
    ],
    [
-    5.1,
+    5.7,
     "prop"
    ],
    [
-    9.1,
-    "char"
+    10.2,
+    "propw"
    ]
   ]
  },
@@ -2264,11 +2361,11 @@ export default {
   "capAt": "trust",
   "cuts": [
    [
-    5.1,
+    4.0,
     "char"
    ],
    [
-    9.6,
+    9.1,
     "close"
    ]
   ]
@@ -2288,11 +2385,11 @@ export default {
   },
   "cuts": [
    [
-    4.0,
-    "char"
+    4.5,
+    "propw"
    ],
    [
-    9.1,
+    8.5,
     "prop"
    ]
   ]
