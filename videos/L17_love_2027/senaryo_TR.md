@@ -1,5 +1,5 @@
 # L17 — 2027'de Aşkta Sonunda Kazanan Burçlar (#1 Terazi Değil) 💘
-## SENARYO v2 — Türkçe (29 Ara 2026, taslak; kullanıcı: "yorumlar çok genel, daha derin, daha uzun, duygulara hitap eden, görsel şovlarla")
+## SENARYO v2 — Türkçe (29 Ara 2026, ONAYLANDI; kullanıcı: "yorumlar çok genel, daha derin, daha uzun, duygulara hitap eden, görsel şovlarla")
 
 Anlatıcı videoda İngilizce konuşur; bu metin okuyup düzenlemen için. Değiştirmek istediğin satırı numarasıyla yaz (ör. "ta6").
 **[ ]** = ekranda olan (mekân, görsel şov, takvim damgası). Tüm tarihler ephem ile doğrulandı (research.md).

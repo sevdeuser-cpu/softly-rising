@@ -233,7 +233,7 @@ const PROP={
       txt(GL[z]+' '+z.toUpperCase(),0,chh/2-34,(n>6?'26':'34')+'px Arch',ink,'center');x.restore()})},
   cal(d,a,t,t0){ // wall calendar: pages flip to the month, the date is circled, a stamp slams down
     const MON=['JANUARY','FEBRUARY','MARCH','APRIL','MAY','JUNE','JULY','AUGUST','SEPTEMBER','OCTOBER','NOVEMBER','DECEMBER'];
-    x.save();pop(a,PX+PW/2,440,-.05);const X=PX+20,Y=110,w=PW-40,h=640;panel(X,Y,w,h,22);x.fillStyle=ink;for(let i=0;i<6;i++){x.beginPath();x.arc(X+70+i*(w-140)/5,Y+4,12,0,TAU);x.fill()}
+    x.save();pop(a,PX+PW/2,460,-.05);const X=PX+20,Y=150,w=PW-40,h=610;panel(X,Y,w,h,22);x.fillStyle=ink;for(let i=0;i<6;i++){x.beginPath();x.arc(X+70+i*(w-140)/5,Y+4,12,0,TAU);x.fill()}
     const all=d.m<0,from=d.from??d.m,fl=ss((t-t0)/.7),mi=all?0:Math.round(from+(d.m-from)*fl);
     x.fillStyle=coral;x.beginPath();x.roundRect(X+18,Y+26,w-36,110,14);x.fill();txt(all?'2027':MON[mi]+' 2027',X+w/2,Y+104,'60px Arch',paper,'center');
     if(all){txt('ALL YEAR',X+w/2,Y+330,'110px Arch',ink,'center')}else{
