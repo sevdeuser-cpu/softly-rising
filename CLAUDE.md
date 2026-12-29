@@ -12,11 +12,13 @@
 
 ## ★ GÜNLÜK DÜZEN — ÖZET (29 Ara 2026, kullanıcı: "karman çorman oldu" → "etkileşim Short'ları kısaydı, sadece neon/farklı tasarım ekle dedim" → "şablon aynı kalmasın, farklı şekilde anlatalım")
 **Bu kutu, aşağıdaki eski bölümlerle çelişen her şeyin önündedir (§4h'nin "tek ekran listenin yerine katılım" kuralı dahil).** Yeni karar önce buraya yazılır.
-| | 1. Short: KISA ETKİLEŞİM | 2. Short: HİKÂYE (§4g) |
+**29 Ara, kullanıcı: "etkileşimlerden devam et şimdilik" → hikâye Short'u DURDURULDU; günde 2 ETKİLEŞİM Short'u.** §0b (günde en fazla 1 tek ekran liste) yüzünden ikisi farklı türde:
+| | 1. Short: TEK EKRAN ETKİLEŞİM | 2. Short: OYUNLU ETKİLEŞİM |
 |---|---|---|
-| Ne | Kazanan kısa kalıp (072/074/079/091): 12 burç tek ekranda okunur, başlıkta ters köşe, tek yorum çağrısı | Bir yer + bir saat + bir sorun, 12 burç, ters köşe, "did your sign…?" |
-| Süre | 8–12 sn (en fazla ~15) | 30–50 sn |
-| Karakter | YOK | Sırayla: A takımı → karaktersiz → B takımı → karaktersiz (A gelene kadar A yerine B) |
+| Ne | Kazanan kısa kalıp (072/074/079/091): 12 burç tek ekranda okunur, başlıkta ters köşe, tek yorum çağrısı | Liste DEĞİL, izleyici bir şey yapar: kart/mum/kapı seç (S3) · ilk ne görüyorsun (E1) · durdur-oku (S7) · harfini/doğum gününü bul (§3g, hazır yazılı) · this or that (S11); sonda "numaranı/harfini yaz" |
+| Süre | 8–12 sn (en fazla ~15) | 12–25 sn (kart seç en fazla ~30) |
+| Karakter | YOK | YOK |
+Hikâye Short'u (§4g, A/B karakter sırası) kullanıcı yeniden isteyene kadar YAPILMAZ; kurallar kayıt için aşağıda duruyor. Haftalık aşk açılımı (#4'ten) 2. sütunda dönebilir.
 - **Kısa etkileşimde ŞABLON AYNI KALMAZ, her gün başka anlatılır:** (1) tasarım: neon çizgi, vitray, buzlu cam, 3D, hologram, nakış, suluboya… arka arkaya aynısı yok; **KÂĞIT tasarım YOK (29 Ara kullanıcı: kâğıt diorama, kesik kâğıt, kâğıt not/kart görünümü — hiçbir Short'ta, hikâyede de);** (2) düzen: sıralama 12→1 / #1'den başlar · kategori grupları · iki sütun versus · kademeler (S–D) · ızgara kartlar · telefon ekranı · kod çözücü — son 6'da en fazla 2; (3) açılış: burçlar her gün başka yolla gelir (yanar, düşer, yazılır, döner…); (4) anlatıcı her gün başka tek cümle söyler; (5) çağrının yeri değişir (başta / ortada / sonda / yalnız ekranda); (6) konu kalıbı değişir (§3h: saklanan duygu, eylem kartı, 2027, isim harfi/doğum günü…). 45 sn'lik hesaplama/katılım Short'u (097, 099 türü) günlük düzende YOK.
 - **Hiç değişmeyen:** kanal sesi (Kokoro af_nicole 0.7 + af_heart 0.3, hız 1.1), 12 burç (tek burç yok), mor palet royal ↔ dusk sırayla, sahte/para/sağlık vaadi yok, `tools/video_check.py` 6/6.
 - **Yasak:** hayvan, sevimli yaratık, maskot, komik/çocuksu figür ya da benzeri "saçma" çizimler (29 Ara kullanıcı) · kâğıt tasarımlar (diorama, kesik kâğıt) · yuvarlak "yıldız-halk" figürler · Manifestra'nın neon pasta/ızgarası · iki gün üst üste aynı tasarım ya da aynı düzen.
