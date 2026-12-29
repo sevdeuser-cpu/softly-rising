@@ -10,6 +10,20 @@
 
 ---
 
+## ★ GÜNLÜK DÜZEN — ÖZET (29 Ara 2026, kullanıcı: "karman çorman oldu bu sistem")
+**Bu kutu, aşağıdaki eski bölümlerle çelişen her şeyin önündedir.** Ayrıntı gerekirse ilgili bölüme bakılır; yeni karar önce buraya yazılır.
+| | 1. Short: KATILIM (§4h) | 2. Short: HİKÂYE (§4g) |
+|---|---|---|
+| Ne | İzleyici kendi sayısını/burcunu bulur (isim, doğum günü, burcundan say, yükselen…), gerçek hesap, örnek, sonuçlar tek tek, "yorumuna yaz" | Bir yer + bir saat + bir sorun, 12 burç, ortada/sonda ters köşe, "did your sign…?" |
+| Süre | 30–50 sn | 30–50 sn |
+| Karakter | YOK | Sırayla: A takımı → karaktersiz → B takımı → karaktersiz (A gelene kadar A yerine B) |
+- **Her gün değişen:** çizim tarzı (iki Short farklı, son 6 videoda olmayan), mekân/obje, giriş tipi, çağrının yeri, palet royal ↔ dusk.
+- **Hiç değişmeyen:** kanal sesi (Kokoro af_nicole 0.7 + af_heart 0.3, hız 1.1), 12 burç (tek burç yok), sahte/para/sağlık vaadi yok, `tools/video_check.py` 6/6.
+- **Yasak:** yuvarlak "yıldız-halk" figürler · tek ekran 12 burç listesi haftada 1'den fazla · Manifestra'nın neon pasta/ızgarası.
+- **Her Short'ta:** sabit yorum + "İlgili video" = en yeni uzun video (şu an L16) · açıklamada "Full reading for every sign on my channel" + follow.
+- **Kim yapar:** Shorts = bu bulut oturumu (her gün 10:47) · uzun video = "Uzun Videolar" oturumu · arşiv = Mac `tools/mac_archive.sh` (archive-media dalından).
+- **Açık sorular:** ayrı etkileşim Short'u (kart seç, haftalık aşk açılımı #4) geri gelsin mi · A takımı karakter dosyaları buluta gönderilecek.
+
 ## 0. HEDEF: 1 ŞUBAT 2027'YE KADAR 1000 ABONE + 4000 SAAT (24 Ara 2026, kullanıcı: "önceliği viral uzun videoya veriyorum… günde 2 tane sadece abone/izlenme/etkileşim kasan viral Shorts… 1 ay içinde 1 Şubat'a kadar 1000 abone 4000 saat")
 **Bu bölüm aşağıdaki her kuralın önündedir (§3b günde 3 Short → günde 2; uzun video artık 1. öncelik).** Ses, palet, sahte vaat yasağı, §2 tekrar etmeme, §3e/§3f/§3g aynen geçerli.
 - **Matematik:** 4000 saat = 240.000 dk, YALNIZ herkese açık UZUN videolardan (ve arşivlenmiş canlı yayınlardan) sayılır; **Shorts izlenmesi 4000 saate SAYILMAZ** (Shorts yolu ayrı: 90 günde 10 Mn Shorts izlenmesi).
