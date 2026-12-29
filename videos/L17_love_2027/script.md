@@ -16,11 +16,14 @@ And the other six? You get your dates too, right in the middle, so nobody leaves
 Listen for your Sun sign, and your rising sign if you know it.
 [Takvim 2027 kapağı açılır]
 Every date in this video comes from the real 2027 sky. Let's open the calendar.
+Here's how to use this video: when your sign comes up, look for the date stamp. That's your window. Save it, screenshot it, put it in your phone.
 
 ### ~0:45 — #6 LEO (açılış: sahne)
 [Aslan [poz 2] boş sahnede, spot yanmıyor. TAKVİM Oca → Tem]
 For the first half of 2027, the luckiest planet, Jupiter, is sitting in Leo's own sign.
 [poz 5] Jupiter doesn't hand you a person. It hands you a bigger version of yourself, and that's who people notice.
+Leo loves big and out loud. Warm, generous, the first to clap for you. The risk is falling for applause instead of a person.
+This year, Jupiter helps you tell the difference. The one worth keeping is still clapping when nobody else is watching.
 {Gemini: "Glow-up."}
 [TAKVİM Şub → DAMGA FEB 6]
 On February sixth, an eclipse lands in your house of partners. Someone new walks in, or someone familiar stops hiding.
@@ -42,6 +45,8 @@ And on August twenty-sixth, Venus and Jupiter meet in your sign. It's the only t
 {Libra: "In Virgo?!"}
 [poz 4] Astrologers say Venus feels shy in Virgo. It loves through details: the tea made just right, the thing you mentioned once.
 In 2027, let someone see those details as love, not as a checklist.
+Virgo usually waits until they're sure. Sure about the person, the timing, the plan.
+2027 doesn't wait that long. Jupiter rewards the version of you that tries before you feel ready.
 [TAKVİM Mar → DAMGA MAR 26]
 One more date: late March to April twentieth, Venus crosses your house of partners. A good month to say what you want out loud.
 
@@ -56,6 +61,8 @@ From April twentieth to May fourteenth, Venus is in Aries. You're magnetic witho
 [TAKVİM Ağu → DAMGA AUG 2]
 The August second eclipse lights up that same romance house: something starts fast.
 [poz 4] Here's the twist for Aries: the win isn't the chase this year. It's what happens after it.
+Everyone knows Aries falls fast. What people forget is how loyal Aries is once they decide.
+This year, deciding gets easier, because you finally know what you don't want.
 [TAKVİM Eyl → DAMGA SEP 14]
 In mid-September, Venus moves into your house of partners. Stay past the exciting part, and see who's still standing next to you.
 
@@ -109,11 +116,15 @@ February sixth, an eclipse in Aquarius itself. You change how you show up, and t
 [TAKVİM Ağu → DAMGA AUG 2]
 And August second, the total eclipse hits that same house. Whatever began in spring gets its answer.
 [poz 2] Aquarius loves as a friend first, and 2027 rewards exactly that: the friendship that turns, quietly, into more.
+The risk for Aquarius is keeping someone in the friend zone because it feels safer there.
+Jupiter keeps knocking anyway. You don't have to throw the door open. One notch is enough.
 
 ### ~9:25 — #2 TAURUS (açılış: alıntı)
 [Boğa [poz 3] mutfakta, iki fincan.]
 "I'll know when I know."
 Taurus never rushes love. And in 2027, love comes in at Taurus speed: slow, then all at once.
+Taurus loves with their hands. Cooking for you, fixing the thing, showing up when they said they would.
+In 2027, someone finally does it back.
 [TAKVİM May → DAMGA MAY 14]
 From May fourteenth to June eighth, Venus, your own ruling planet, is home in your sign. You look like yourself again.
 [TAKVİM Tem → DAMGA JUL 26]
@@ -135,6 +146,8 @@ Then on July twenty-sixth, Jupiter enters your house of partners, and stays thro
 And on August twenty-sixth, Venus and Jupiter meet right there, in your partner house. The two luckiest planets for love, in the one house that's about "us".
 {Scorpio: "...Fine."}
 [poz 6] Pisces, you've given a lot of love to people who didn't know what to do with it.
+One gentle warning from the same sky: Jupiter in the partner house can make everyone look like a soulmate.
+Fall slowly, Pisces. The real one will still be there in September.
 2027 is the year it comes back. Circle August twenty-sixth.
 
 ### ~11:35 — KAPANIŞ
