@@ -1644,5 +1644,22 @@
     "layer": "story",
     "call": "end (question)",
     "plan": "belt → Aries runs → wrong suitcases opened (Taurus/Gemini/Virgo/Leo/Cancer/Sagittarius/Libra/Aquarius/Pisces+Capricorn) → tags read → twist Scorpio switched them on purpose → midnight on the floor"
+  },
+  {
+    "id": "L16s_red_flag_meter",
+    "pillar": 1,
+    "title": "One Zodiac Sign Broke the Red Flag Meter. Can You Guess Which? 🚩",
+    "format": "redflag_short",
+    "look": "pop-art comic",
+    "structure": "S6 quiz",
+    "opening": "bold claim",
+    "style": "ember",
+    "palette": "royal",
+    "layer": "teaser",
+    "promotes": "L16_red_flags",
+    "cast": "B",
+    "version": "v2",
+    "date": "2026-12-29",
+    "note": "no sign or score revealed (user); cards stay ?, meter only flickers"
   }
 ]

@@ -1,0 +1,16 @@
+{
+ "voice": "af_nicole:0.7,af_heart:0.3",
+ "speed": 1.1,
+ "style": "ember",
+ "palette": "royal",
+ "gap": 0.22,
+ "tail": 1.6,
+ "segments": [
+  {"id": "h1", "text": "Twelve signs. One red flag meter.", "pre": 0.3},
+  {"id": "h2", "text": "One sign barely made it to three."},
+  {"id": "h3", "text": "One broke the meter completely.", "pre": 0.2},
+  {"id": "h4", "text": "And the one you'd never suspect is almost at the top.", "pre": 0.2},
+  {"id": "h5", "text": "Guess yours before you watch."},
+  {"id": "h6", "text": "Every score is in the full video on my channel."}
+ ]
+}

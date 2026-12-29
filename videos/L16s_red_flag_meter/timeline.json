@@ -1,0 +1,234 @@
+{
+ "duration": 18.65,
+ "segments": [
+  {
+   "id": "h1",
+   "text": "Twelve signs. One red flag meter.",
+   "pre": 0.3,
+   "start": 0.42,
+   "end": 3.243,
+   "words": [
+    {
+     "w": "Twelve",
+     "t": 0.42
+    },
+    {
+     "w": "signs.",
+     "t": 0.933
+    },
+    {
+     "w": "One",
+     "t": 1.575
+    },
+    {
+     "w": "red",
+     "t": 1.896
+    },
+    {
+     "w": "flag",
+     "t": 2.217
+    },
+    {
+     "w": "meter.",
+     "t": 2.602
+    }
+   ]
+  },
+  {
+   "id": "h2",
+   "text": "One sign barely made it to three.",
+   "start": 3.463,
+   "end": 5.498,
+   "words": [
+    {
+     "w": "One",
+     "t": 3.463
+    },
+    {
+     "w": "sign",
+     "t": 3.7
+    },
+    {
+     "w": "barely",
+     "t": 3.984
+    },
+    {
+     "w": "made",
+     "t": 4.362
+    },
+    {
+     "w": "it",
+     "t": 4.646
+    },
+    {
+     "w": "to",
+     "t": 4.836
+    },
+    {
+     "w": "three.",
+     "t": 5.025
+    }
+   ]
+  },
+  {
+   "id": "h3",
+   "text": "One broke the meter completely.",
+   "pre": 0.2,
+   "start": 5.919,
+   "end": 7.725,
+   "words": [
+    {
+     "w": "One",
+     "t": 5.919
+    },
+    {
+     "w": "broke",
+     "t": 6.15
+    },
+    {
+     "w": "the",
+     "t": 6.474
+    },
+    {
+     "w": "meter",
+     "t": 6.706
+    },
+    {
+     "w": "completely.",
+     "t": 7.03
+    }
+   ]
+  },
+  {
+   "id": "h4",
+   "text": "And the one you'd never suspect is almost at the top.",
+   "pre": 0.2,
+   "start": 8.145,
+   "end": 11.652,
+   "words": [
+    {
+     "w": "And",
+     "t": 8.145
+    },
+    {
+     "w": "the",
+     "t": 8.407
+    },
+    {
+     "w": "one",
+     "t": 8.669
+    },
+    {
+     "w": "you'd",
+     "t": 8.93
+    },
+    {
+     "w": "never",
+     "t": 9.297
+    },
+    {
+     "w": "suspect",
+     "t": 9.663
+    },
+    {
+     "w": "is",
+     "t": 10.134
+    },
+    {
+     "w": "almost",
+     "t": 10.343
+    },
+    {
+     "w": "at",
+     "t": 10.762
+    },
+    {
+     "w": "the",
+     "t": 10.972
+    },
+    {
+     "w": "top.",
+     "t": 11.233
+    }
+   ]
+  },
+  {
+   "id": "h5",
+   "text": "Guess yours before you watch.",
+   "start": 11.872,
+   "end": 13.588,
+   "words": [
+    {
+     "w": "Guess",
+     "t": 11.872
+    },
+    {
+     "w": "yours",
+     "t": 12.197
+    },
+    {
+     "w": "before",
+     "t": 12.521
+    },
+    {
+     "w": "you",
+     "t": 12.892
+    },
+    {
+     "w": "watch.",
+     "t": 13.124
+    }
+   ]
+  },
+  {
+   "id": "h6",
+   "text": "Every score is in the full video on my channel.",
+   "start": 13.808,
+   "end": 16.83,
+   "words": [
+    {
+     "w": "Every",
+     "t": 13.808
+    },
+    {
+     "w": "score",
+     "t": 14.161
+    },
+    {
+     "w": "is",
+     "t": 14.513
+    },
+    {
+     "w": "in",
+     "t": 14.715
+    },
+    {
+     "w": "the",
+     "t": 14.916
+    },
+    {
+     "w": "full",
+     "t": 15.168
+    },
+    {
+     "w": "video",
+     "t": 15.47
+    },
+    {
+     "w": "on",
+     "t": 15.823
+    },
+    {
+     "w": "my",
+     "t": 16.024
+    },
+    {
+     "w": "channel.",
+     "t": 16.226
+    }
+   ]
+  }
+ ],
+ "style": "ember",
+ "palette": "royal"
+}

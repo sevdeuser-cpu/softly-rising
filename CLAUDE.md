@@ -702,6 +702,8 @@ Konuşmaların hafızası bu dosya + repo; Mac'e `git clone` ile gelir. Sohbet g
   RAM notu: müzik karışımı ile render aynı anda çalışınca bellek yetmeyebilir; kısmi düzeltme için `out/house/l15/fix.sh` + `splice.py` yalnız değişen saniyeleri yeniden çizer.
 - **27–28 Ara (bulut uzun video oturumu):** **L16 "Every Zodiac Sign's Red Flag in Love (Scorpio Gets Three)"** (12:41; 12→1 sıralama, her burçta Red Flag Meter /10, Akrep 10/10 üç bayrak; ortada "kalan dört burç" ters köşesi, sonda söz: 2027'de aşkta kazananlar). Görünüm: Toxic Side tarzı pop-art; motor `engine/format_redflag.html` (her burca kendi çizgi roman odası: Yay havalimanı, İkizler telefonlar, Koç kapı, Aslan sahne, Terazi kapılar, Oğlak ofis, Kova gözlemevi, Başak masa, Yengeç mumlu masa, Boğa mutfak, Balık yağmurlu pencere, Akrep noir), yönetim `videos/L16_red_flags/film/make_direct.py` → `direct.js`. Kullanıcı kararları: 3D lounge/stüdyo/bokeh/hikâye reddedildi; karakter gereksiz hareket etmez; örnekler önce kare olarak, hareketli örnek en fazla 10–15 sn, kullanıcı bekletilmez.
 
+- **29 Ara (bulut uzun video oturumu):** **L16s_red_flag_meter** "One Zodiac Sign Broke the Red Flag Meter. Can You Guess Which?" (18 sn, L16'ya yönlendiren tanıtım; YENİ `engine/format_redflag_short.html` dikey pop-art: 12 karakter kartı "?" ile kapalı, mercan ışık kartlar arasında zıplar, metre yalnız titrer "?/10", her cümlede kamera başka bölgeye yaklaşır). **Kullanıcı: tanıtım Short'unda hiçbir burç/puan açık verilmez** (kamera cevap burçlarının kartlarına yaklaşmaz, zemin rengi ipucu vermez).
+
 ## 10. Bekleyenler
 - Google Cloud API anahtarı (TTS / YouTube Data API / Gemini) — gelmedi.
 - Kullanıcıdan YouTube Studio verisi: Shorts "Görüntülendi / Kaydırıldı" yüzdesi (v2'nin etkisini ölçmek için).

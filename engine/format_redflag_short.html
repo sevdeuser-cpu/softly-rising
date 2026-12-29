@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Arch;src:url(/node_modules/@fontsource/archivo-black/files/archivo-black-latin-400-normal.woff2)}
+@font-face{font-family:Jost;src:url(/node_modules/@fontsource/jost/files/jost-latin-600-normal.woff2)}
+@font-face{font-family:Sym;src:url(/node_modules/dejavu-fonts-ttf/ttf/DejaVuSans-Bold.ttf)}
+html,body{margin:0;background:#12061f;overflow:hidden}canvas{display:block}
+</style></head><body><canvas id="c" width="1080" height="1920"></canvas>
+<script>
+// L16s — vertical pop-art teaser for the long video L16 "Every Zodiac Sign's Red Flag in Love".
+// Same comic language as the long video (sunburst + halftone, white-outlined character stickers, red flag meter),
+// built for 9:16. Shows two low scores, hides #2 as a black silhouette, shows #1's three flags, sends to the full video.
+// No sign or score is revealed (user, 29 Dec): all cards stay "?", the meter only flickers, the narrator only asks.
+const W=1080,H=1920,x=document.getElementById('c').getContext('2d'),TAU=Math.PI*2;
+const cl=(v,a=0,b=1)=>Math.max(a,Math.min(b,v)),ss=v=>(v=cl(v),v*v*(3-2*v));
+const back=v=>{v=cl(v);const c=1.9;return 1+(c+1)*Math.pow(v-1,3)+c*Math.pow(v-1,2)};
+const ORDER=['aries','taurus','gemini','cancer','leo','virgo','libra','scorpio','sagittarius','capricorn','aquarius','pisces'];
+const GL=Object.fromEntries(Object.entries({aries:'♈',taurus:'♉',gemini:'♊',cancer:'♋',leo:'♌',virgo:'♍',libra:'♎',scorpio:'♏',sagittarius:'♐',capricorn:'♑',aquarius:'♒',pisces:'♓'}).map(([k,v])=>[k,v+'\uFE0E']));
+const COL={aries:['#6d0f2e','#ff5a4e'],taurus:['#7a1f55','#ff8fc0'],gemini:['#a8410f','#ffc23d'],cancer:['#2d1150','#a77bff'],leo:['#8c0f3f','#ff7096'],virgo:['#a5500e','#ffd25e'],
+  libra:['#3b1462','#c39bff'],scorpio:['#5e0b26','#ff4f6d'],sagittarius:['#a8480d','#ffb347'],capricorn:['#7d0f35','#ff7f9f'],aquarius:['#24104a','#8f6bff'],pisces:['#9e4a16','#ffd166'],_:['#1a0a2e','#7b3fd0'],dark:['#0e0418','#3b1462']};
+const ink='#1a0a2e',paper='#fff7e6',coral='#ff4f5e';
+let TL,DUR,SEG=[],IMG={},OUT={},HT;
+const load=src=>new Promise(r=>{const i=new Image();i.onload=()=>r(i);i.onerror=()=>r(null);i.src=src});
+function outline(z,n,col='#fff'){const k=z+n+col;if(OUT[k]!==undefined)return OUT[k];const im=IMG[z+n];if(!im)return OUT[k]=null;
+  const c=document.createElement('canvas');c.width=im.width+40;c.height=im.height+40;const g=c.getContext('2d');
+  for(let a=0;a<16;a++)g.drawImage(im,20+Math.cos(a/16*TAU)*13,20+Math.sin(a/16*TAU)*13);
+  g.globalCompositeOperation='source-in';g.fillStyle=col;g.fillRect(0,0,c.width,c.height);return OUT[k]=c}
+function silhouette(z,n){const k='S'+z+n;if(OUT[k])return OUT[k];const im=IMG[z+n];const c=document.createElement('canvas');c.width=im.width;c.height=im.height;const g=c.getContext('2d');
+  g.drawImage(im,0,0);g.globalCompositeOperation='source-in';g.fillStyle='#12061f';g.fillRect(0,0,c.width,c.height);return OUT[k]=c}
+// which pose each cast card / sticker uses
+const POSE={aries:2,taurus:3,gemini:6,cancer:4,leo:2,virgo:5,libra:3,scorpio:1,sagittarius:5,capricorn:2,aquarius:4,pisces:3};
+window.init=async()=>{
+  const v=new URLSearchParams(location.search).get('v');
+  TL=await(await fetch('/'+v+'/timeline.json')).json();DUR=TL.duration;SEG=TL.segments;
+  await Promise.all(ORDER.flatMap(z=>[1,2,3,4,5,6].map(async n=>{IMG[z+n]=await load(`/videos/L14_lie_detector/cast_b/lit/lv_${z}${n}.png`)})));
+  HT=document.createElement('canvas');HT.width=W;HT.height=H;const h=HT.getContext('2d');h.fillStyle='#000';
+  for(let yy=0;yy<H+20;yy+=18)for(let xx=(yy/18%2)*9;xx<W+20;xx+=18){const r=1+5*Math.pow((xx/W*.4+yy/H*.6),1.6);h.beginPath();h.arc(xx,yy,r,0,TAU);h.fill()}
+  for(const f of['Arch','Jost','Sym'])await document.fonts.load('40px '+f);
+  return {dur:DUR};
+};
+const seg=id=>SEG.find(g=>g.id===id);
+const wordT=(g,w)=>{const k=g.words.find(o=>o.w.toLowerCase().replace(/[^a-z0-9']/g,'').startsWith(w));return k?k.t:g.start};
+const segAt=t=>{let s=SEG[0];for(const g of SEG){if(t>=g.start-(g.pre||0)*.5)s=g;else break}return s};
+function txt(s,X,Y,font,col,al='left'){x.font=font;x.textAlign=al;x.fillStyle=col;x.fillText(s,X,Y)}
+function panel(X,Y,w,h,r,fill,sh=12){x.fillStyle='rgba(15,5,25,.55)';x.beginPath();x.roundRect(X+sh,Y+sh,w,h,r);x.fill();x.fillStyle=fill;x.beginPath();x.roundRect(X,Y,w,h,r);x.fill();x.strokeStyle=ink;x.lineWidth=7;x.stroke()}
+function wrap(s,maxW,font){x.font=font;const out=[];let line='';for(const w of s.split(' ')){const tr=line?line+' '+w:w;if(x.measureText(tr).width>maxW&&line){out.push(line);line=w}else line=tr}if(line)out.push(line);return out}
+function bg(t,z){const [c1,c2]=COL[z];x.fillStyle=c1;x.fillRect(0,0,W,H);const cx=W/2,cy=1150,n=22,rot=t*.05;
+  x.fillStyle=c2;x.globalAlpha=.4;for(let i=0;i<n;i++){const a=rot+i/n*TAU;x.beginPath();x.moveTo(cx,cy);x.arc(cx,cy,2600,a,a+TAU/n/2);x.closePath();x.fill()}x.globalAlpha=1;
+  const g=x.createRadialGradient(cx,cy,80,cx,cy,1000);g.addColorStop(0,'rgba(255,240,220,.35)');g.addColorStop(1,'rgba(255,240,220,0)');x.fillStyle=g;x.fillRect(0,0,W,H);
+  x.globalAlpha=.15;x.drawImage(HT,0,0);x.globalAlpha=1}
+function sticker(z,n,cx,by,w,k,dark){const im=IMG[z+n];if(!im||k<=0)return;const h=w*im.height/im.width,X=cx-w/2,Y=by-h;x.save();x.translate(cx,by);x.scale(k,k);x.translate(-cx,-by);
+  if(dark){const s=silhouette(z,n),o=outline(z,n,'#ff4f6d'),f=w/im.width;x.drawImage(o,X-20*f,Y-20*f,o.width*f,o.height*f);x.drawImage(s,X,Y,w,h)}
+  else{const o=outline(z,n),f=w/im.width;x.save();x.shadowColor='rgba(15,5,25,.5)';x.shadowOffsetX=16;x.shadowOffsetY=10;x.drawImage(o,X-20*f,Y-20*f,o.width*f,o.height*f);x.restore();x.drawImage(im,X,Y,w,h)}
+  x.restore()}
+function flag(X,Y,s,on,k=1){x.save();x.translate(X,Y);x.scale(s*k,s*k);x.strokeStyle=ink;x.lineWidth=6;x.beginPath();x.moveTo(0,0);x.lineTo(0,-110);x.stroke();
+  x.fillStyle=on?coral:'#d9cfe8';x.beginPath();x.moveTo(0,-110);x.quadraticCurveTo(40,-125,80,-100);x.quadraticCurveTo(55,-85,80,-62);x.quadraticCurveTo(40,-75,0,-62);x.closePath();x.fill();x.stroke();x.restore()}
+function meter(score,t0,t,a,hide){if(a<=0)return;x.save();x.globalAlpha=a;panel(70,1560,940,250,36,paper);txt('RED FLAG METER',W/2,1618,'40px Arch',coral,'center');
+  const lit=Math.ceil(cl((t-t0)/.75)*score-1e-6);for(let i=0;i<10;i++)flag(130+i*86,1748,.85,i<lit);x.restore();
+  x.save();x.globalAlpha=a;const s=hide?'?':String(Math.min(lit,score));panel(W/2-120,1450,240,120,30,coral,8);txt(s+'/10',W/2,1532,'70px Arch',paper,'center');x.restore()}
+function banner(t,z,label,a){if(a<=0)return;x.save();x.globalAlpha=a;panel(60,90,960,130,30,paper);txt('RED FLAGS IN LOVE',W/2,160,'54px Arch',ink,'center');txt('every sign, ranked',W/2,203,'600 34px Jost',coral,'center');
+  if(label){const k=back((t-label[2])/.4);x.save();x.translate(W/2,320);x.scale(k,k);x.font='64px Arch';const lw=Math.max(660,x.measureText(label[0]).width+90);panel(-lw/2,-62,lw,124,62,label[1]||coral,8);txt(label[0],0,22,'64px Arch',paper,'center');x.restore()}x.restore()}
+function caption(g,t){const w=g.words.filter(o=>o.t<=t+.05).map(o=>o.w).join(' ');if(!w)return;const lines=wrap(w,900,'600 54px Jost').slice(-2);
+  lines.forEach((l,i)=>{x.font='600 54px Jost';const lw=x.measureText(l).width+50,yy=455+i*74;x.fillStyle='rgba(15,5,25,.78)';x.beginPath();x.roundRect(W/2-lw/2,yy-52,lw,70,16);x.fill();txt(l,W/2,yy,'600 54px Jost','#fff','center')})}
+// 12 cast cards; every score stays hidden ("?"). A coral spotlight hops between cards (never settles on a sign).
+const hop=t=>{const k=Math.floor(t*7);const r=Math.sin(k*91.7+13.3)*43758.5;return Math.floor((r-Math.floor(r))*12)};
+function grid(t,t0,spot){const cw=300,ch=262,gx=W/2-cw*1.5,gy=560;const hi=spot?hop(t):-1;ORDER.forEach((z,i)=>{const c=i%3,r=Math.floor(i/3),k=back((t-t0-i*.05)/.3);if(k<=0)return;const px=gx+c*cw+cw/2,py=gy+r*ch+ch/2,on=i===hi;
+  x.save();x.translate(px,py);x.scale(k*(on?1.07:1),k*(on?1.07:1));x.rotate((i%2?1:-1)*.03);panel(-cw/2+12,-ch/2+12,cw-24,ch-24,22,on?coral:COL[z][1],8);x.save();x.beginPath();x.roundRect(-cw/2+20,-ch/2+20,cw-40,ch-84,16);x.clip();
+  const im=IMG[z+POSE[z]];if(im){const h=ch*1.25,w=h*im.width/im.height;x.drawImage(im,-w/2,-ch/2+12,w,h)}
+  x.fillStyle=on?'rgba(18,6,31,.35)':'rgba(18,6,31,.62)';x.fillRect(-cw/2,-ch/2,cw,ch);txt('?',0,22,'96px Arch',paper,'center');
+  x.restore();txt(GL[z]+' '+z.toUpperCase(),0,ch/2-30,(z.length>9?'21':'26')+'px Arch',ink,'center');x.restore()})}
+function spinMeter(t,mode){panel(70,1640,940,230,36,paper);txt('RED FLAG METER',W/2,1696,'40px Arch',coral,'center');
+  // flags flicker, never settle; the number stays "?"
+  const lit=mode=='low'?2+Math.round(1.5+1.5*Math.sin(t*9)):mode=='full'?10:Math.floor(5+4.5*Math.sin(t*5.3));
+  const shake=mode=='full'?Math.sin(t*60)*5:0;for(let i=0;i<10;i++)flag(130+i*86+shake,1826,.8,i<lit);
+  panel(W/2-110,1548,220,110,30,coral,8);txt('?/10',W/2,1626,'64px Arch',paper,'center')}
+function pill(t,t0,s,y,col){const k=back((t-t0)/.4);if(k<=0)return;x.save();x.translate(W/2,y);x.scale(k,k);const b=1+.04*Math.sin(t*6);x.scale(b,b);x.font='44px Arch';const lw=x.measureText(s).width+90;panel(-lw/2,-62,lw,124,62,col,8);txt(s,0,18,'44px Arch',paper,'center');x.restore()}
+window.setFrame=t=>{
+  const g=segAt(t),id=g.id,s1=seg('h1'),s5=seg('h5'),s6=seg('h6');
+  bg(t,id=='h4'||id=='h3'?'dark':'_');
+  // camera on the card wall: a different region per line (so the picture changes every sentence)
+  // regions keep Scorpio, Sagittarius and Pisces (the real answers) out of the close-ups: no hints
+  const CAM={h1:[1,540,1100],h2:[1.55,330,800],h3:[1.6,770,760],h4:[1.9,150,1150],h5:[1,540,1100],h6:[.84,540,1080]};
+  const ids=SEG.map(q=>q.id),pi=Math.max(0,ids.indexOf(id)-1),A=CAM[ids[pi]],B=CAM[id],e=ss((t-g.start+.25)/.45),cz=[0,1,2].map(i=>A[i]+(B[i]-A[i])*(id=='h1'?1:e));
+  x.save();x.translate(540,1100);x.scale(cz[0],cz[0]);x.translate(-cz[1],-cz[2]);
+  grid(t,s1.start-.2,['h2','h3','h4'].includes(id));x.restore();
+  banner(t,null,null,1);
+  if(id=='h2')spinMeter(t,'low');if(id=='h3')spinMeter(t,'full');if(id=='h4')spinMeter(t,'high');
+  if(id=='h3'){const k=back((t-wordT(g,'broke'))/.3);if(k>0){x.save();x.translate(W/2,1440);x.scale(k,k);x.rotate(-.06);panel(-300,-80,600,160,40,ink,8);txt('BROKEN',0,36,'100px Arch',coral,'center');x.restore()}}
+  if(id=='h5')pill(t,s5.start,'COMMENT YOUR GUESS 🚩'.replace('🚩','?'),1760,'#7b3fd0');
+  if(id=='h6')pill(t,wordT(s6,'full'),'FULL RANKING ON MY CHANNEL',1760,coral);
+  caption(g,t);
+  x.strokeStyle=ink;x.lineWidth=18;x.strokeRect(9,9,W-18,H-18);
+  const fb=1-ss(t/.4)*(1-ss((t-DUR+.6)/.6));if(fb>0){x.fillStyle=`rgba(12,4,20,${fb})`;x.fillRect(0,0,W,H)}
+};
+</script></body></html>
