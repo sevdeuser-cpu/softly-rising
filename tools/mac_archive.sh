@@ -1,11 +1,12 @@
 #!/bin/bash
+# SOFTLY_ARCHIVE_V2
 # Mac: The Softly Rising videolarını kendi klasörüne indirir (git / python gerekmez, yalnız curl).
 # Kurulum (bir kez, Terminal):
 #   curl -fsSL https://raw.githubusercontent.com/sevdeuser-cpu/softly-rising/main/tools/mac_archive.sh -o ~/.softly_archive.sh && bash ~/.softly_archive.sh --install
 # Sonra her saat kendiliğinden çalışır. Klasör: ~/The Softly Rising Arşiv (Bulut Shorts / Uzun Videolar alt klasörleri).
 # Kaldırmak: bash ~/.softly_archive.sh --uninstall
 ARC="${SOFTLY_ARC:-$HOME/The Softly Rising Arşiv}"
-RAW="https://raw.githubusercontent.com/sevdeuser-cpu/softly-rising"
+RAW="${SOFTLY_RAW:-https://raw.githubusercontent.com/sevdeuser-cpu/softly-rising}"
 PLIST="$HOME/Library/LaunchAgents/com.softlyrising.archive.plist"
 
 if [ "$1" = "--uninstall" ]; then
@@ -32,6 +33,18 @@ fi
 
 mkdir -p "$ARC"
 LEDGER="$ARC/.indirilenler.txt"
+# Kendini güncelle (yeni sürüm bir sonraki çalışmada devreye girer).
+if curl -fsSL -o "$ARC/.betik.tmp" "$RAW/main/tools/mac_archive.sh" && grep -q "SOFTLY_ARCHIVE_V2" "$ARC/.betik.tmp"; then
+  cmp -s "$ARC/.betik.tmp" "$HOME/.softly_archive.sh" || cp "$ARC/.betik.tmp" "$HOME/.softly_archive.sh"
+fi
+rm -f "$ARC/.betik.tmp"
+# Yeniden düzenlenen videolar: content/reissue.txt satırı "ID SÜRÜM". Sürüm değiştiyse video yeniden indirilir, eskisinin üstüne yazılır.
+VERS="$ARC/.surumler.txt"; touch "$VERS" "$LEDGER"
+REISSUE=$(curl -fsSL "$RAW/main/content/reissue.txt" 2>/dev/null)
+while read -r RID RV; do
+  [ -z "$RID" ] && continue; case "$RID" in \#*) continue;; esac
+  if ! grep -qx "$RID $RV" "$VERS"; then grep -vx "$RID" "$LEDGER" > "$LEDGER.tmp"; mv "$LEDGER.tmp" "$LEDGER"; fi
+done <<< "$REISSUE"
 PJ=$(curl -fsSL "$RAW/main/content/published.json") || { echo "$(date) internet yok"; exit 0; }
 IDS=$(printf '%s' "$PJ" | grep -oE '"id": *"[^"]+"' | sed -E 's/.*"([^"]+)"$/\1/')
 # İlk çalışma: eski videolar atlanır, yalnız en yeni 4 video indirilir.
@@ -48,6 +61,8 @@ for ID in $IDS; do
     curl -fsSL -o "$D/baslik_aciklama.txt" "$RAW/main/videos/$ID/metadata.md" || rm -f "$D/baslik_aciklama.txt"
     curl -fsSL -o "$D/altyazi.srt" "$RAW/main/videos/$ID/$ID.srt" 2>/dev/null || rm -f "$D/altyazi.srt"
     echo "$ID" >> "$LEDGER"; echo "$(date) indirildi: $ID"
+    RV=$(printf '%s\n' "$REISSUE" | awk -v i="$ID" '$1==i{print $2}' | tail -1)
+    if [ -n "$RV" ]; then grep -v "^$ID " "$VERS" > "$VERS.tmp"; echo "$ID $RV" >> "$VERS.tmp"; mv "$VERS.tmp" "$VERS"; fi
   else
     rm -f "$D/video.mp4.part"; rmdir "$D" 2>/dev/null
   fi

@@ -1,0 +1,2 @@
+# Yeniden düzenlenen videolar: "ID SÜRÜM". Bir video yeniden düzenlenip archive-media dalına konunca SÜRÜM 1 artırılır; Mac (tools/mac_archive.sh) yeni sürümü indirip eskisinin üstüne yazar.
+L16_red_flags 2
