@@ -1,0 +1,67 @@
+{
+ "title": "Twelve Suitcases Got Switched on the Last Flight of 2026. Whose Did Your Sign Open?",
+ "format": "charcoal",
+ "look": "charcoal",
+ "skin": "pencil and soft pastel on dusk paper",
+ "world": "airport baggage claim at night",
+ "symbol": "switched luggage tags",
+ "technique": "charcoal sketch: doubled shaky strokes, cross-hatching, rubbed soft pastel colour, thumb smudges; sketched star-folk, names on luggage tags",
+ "palette": "dusk",
+ "ending": "loop",
+ "style": "cosmic",
+ "voice": "af_nicole:0.7,af_heart:0.3",
+ "speed": 1.1,
+ "kicker": "LAST FLIGHT OF 2026 · 22:40",
+ "title_box": "Twelve suitcases.<br><b>All switched.</b>",
+ "pill": "whose did your sign open? 🧳",
+ "segments": [
+  {
+   "id": "belt",
+   "text": "Ten forty at night. Twelve suitcases, all the same purple."
+  },
+  {
+   "id": "aries",
+   "text": "Aries grabs one and runs."
+  },
+  {
+   "id": "taurus",
+   "text": "Taurus opens one: six chargers, ten half ideas."
+  },
+  {
+   "id": "gemini",
+   "text": "Gemini finds labelled bags. Virgo finds one sock. Aries packed light."
+  },
+  {
+   "id": "swap1",
+   "text": "Leo finds snacks for twelve. Cancer finds one photo of home."
+  },
+  {
+   "id": "swap2",
+   "text": "Sagittarius finds four outfits. Libra finds a passport, nothing else."
+  },
+  {
+   "id": "aqua",
+   "text": "Aquarius finds homemade jam. Taurus's."
+  },
+  {
+   "id": "capri",
+   "text": "Pisces finds a gift for every year Capricorn missed home."
+  },
+  {
+   "id": "tags",
+   "text": "Then they read the tags. All switched."
+  },
+  {
+   "id": "scorpio",
+   "text": "Scorpio. On purpose. To see what everyone carries."
+  },
+  {
+   "id": "end",
+   "text": "At midnight, nobody swaps back. They share the snacks."
+  },
+  {
+   "id": "cta",
+   "text": "Did your sign open the wrong one, or switch the tags?"
+  }
+ ]
+}

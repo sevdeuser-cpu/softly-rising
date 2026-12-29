@@ -1,0 +1,527 @@
+{
+ "duration": 50.934,
+ "segments": [
+  {
+   "id": "belt",
+   "text": "Ten forty at night. Twelve suitcases, all the same purple.",
+   "start": 0.12,
+   "end": 4.748,
+   "words": [
+    {
+     "w": "Ten",
+     "t": 0.12
+    },
+    {
+     "w": "forty",
+     "t": 0.429
+    },
+    {
+     "w": "at",
+     "t": 0.86
+    },
+    {
+     "w": "night.",
+     "t": 1.107
+    },
+    {
+     "w": "Twelve",
+     "t": 1.724
+    },
+    {
+     "w": "suitcases,",
+     "t": 2.218
+    },
+    {
+     "w": "all",
+     "t": 3.082
+    },
+    {
+     "w": "the",
+     "t": 3.39
+    },
+    {
+     "w": "same",
+     "t": 3.699
+    },
+    {
+     "w": "purple.",
+     "t": 4.069
+    }
+   ]
+  },
+  {
+   "id": "aries",
+   "text": "Aries grabs one and runs.",
+   "start": 4.968,
+   "end": 6.771,
+   "words": [
+    {
+     "w": "Aries",
+     "t": 4.968
+    },
+    {
+     "w": "grabs",
+     "t": 5.35
+    },
+    {
+     "w": "one",
+     "t": 5.733
+    },
+    {
+     "w": "and",
+     "t": 6.006
+    },
+    {
+     "w": "runs.",
+     "t": 6.28
+    }
+   ]
+  },
+  {
+   "id": "taurus",
+   "text": "Taurus opens one: six chargers, ten half ideas.",
+   "start": 6.991,
+   "end": 11.164,
+   "words": [
+    {
+     "w": "Taurus",
+     "t": 6.991
+    },
+    {
+     "w": "opens",
+     "t": 7.557
+    },
+    {
+     "w": "one:",
+     "t": 8.052
+    },
+    {
+     "w": "six",
+     "t": 8.406
+    },
+    {
+     "w": "chargers,",
+     "t": 8.759
+    },
+    {
+     "w": "ten",
+     "t": 9.679
+    },
+    {
+     "w": "half",
+     "t": 10.032
+    },
+    {
+     "w": "ideas.",
+     "t": 10.457
+    }
+   ]
+  },
+  {
+   "id": "gemini",
+   "text": "Gemini finds labelled bags. Virgo finds one sock. Aries packed light.",
+   "start": 11.384,
+   "end": 17.19,
+   "words": [
+    {
+     "w": "Gemini",
+     "t": 11.384
+    },
+    {
+     "w": "finds",
+     "t": 11.918
+    },
+    {
+     "w": "labelled",
+     "t": 12.385
+    },
+    {
+     "w": "bags.",
+     "t": 13.052
+    },
+    {
+     "w": "Virgo",
+     "t": 13.653
+    },
+    {
+     "w": "finds",
+     "t": 14.12
+    },
+    {
+     "w": "one",
+     "t": 14.587
+    },
+    {
+     "w": "sock.",
+     "t": 14.921
+    },
+    {
+     "w": "Aries",
+     "t": 15.522
+    },
+    {
+     "w": "packed",
+     "t": 15.989
+    },
+    {
+     "w": "light.",
+     "t": 16.523
+    }
+   ]
+  },
+  {
+   "id": "swap1",
+   "text": "Leo finds snacks for twelve. Cancer finds one photo of home.",
+   "start": 17.41,
+   "end": 22.135,
+   "words": [
+    {
+     "w": "Leo",
+     "t": 17.41
+    },
+    {
+     "w": "finds",
+     "t": 17.721
+    },
+    {
+     "w": "snacks",
+     "t": 18.156
+    },
+    {
+     "w": "for",
+     "t": 18.653
+    },
+    {
+     "w": "twelve.",
+     "t": 18.964
+    },
+    {
+     "w": "Cancer",
+     "t": 19.648
+    },
+    {
+     "w": "finds",
+     "t": 20.145
+    },
+    {
+     "w": "one",
+     "t": 20.58
+    },
+    {
+     "w": "photo",
+     "t": 20.891
+    },
+    {
+     "w": "of",
+     "t": 21.326
+    },
+    {
+     "w": "home.",
+     "t": 21.575
+    }
+   ]
+  },
+  {
+   "id": "swap2",
+   "text": "Sagittarius finds four outfits. Libra finds a passport, nothing else.",
+   "start": 22.355,
+   "end": 28.137,
+   "words": [
+    {
+     "w": "Sagittarius",
+     "t": 22.355
+    },
+    {
+     "w": "finds",
+     "t": 23.229
+    },
+    {
+     "w": "four",
+     "t": 23.699
+    },
+    {
+     "w": "outfits.",
+     "t": 24.103
+    },
+    {
+     "w": "Libra",
+     "t": 24.91
+    },
+    {
+     "w": "finds",
+     "t": 25.38
+    },
+    {
+     "w": "a",
+     "t": 25.851
+    },
+    {
+     "w": "passport,",
+     "t": 26.053
+    },
+    {
+     "w": "nothing",
+     "t": 26.927
+    },
+    {
+     "w": "else.",
+     "t": 27.532
+    }
+   ]
+  },
+  {
+   "id": "aqua",
+   "text": "Aquarius finds homemade jam. Taurus's.",
+   "start": 28.357,
+   "end": 31.736,
+   "words": [
+    {
+     "w": "Aquarius",
+     "t": 28.357
+    },
+    {
+     "w": "finds",
+     "t": 29.061
+    },
+    {
+     "w": "homemade",
+     "t": 29.554
+    },
+    {
+     "w": "jam.",
+     "t": 30.258
+    },
+    {
+     "w": "Taurus's.",
+     "t": 30.821
+    }
+   ]
+  },
+  {
+   "id": "capri",
+   "text": "Pisces finds a gift for every year Capricorn missed home.",
+   "start": 31.956,
+   "end": 36.028,
+   "words": [
+    {
+     "w": "Pisces",
+     "t": 31.956
+    },
+    {
+     "w": "finds",
+     "t": 32.421
+    },
+    {
+     "w": "a",
+     "t": 32.828
+    },
+    {
+     "w": "gift",
+     "t": 33.003
+    },
+    {
+     "w": "for",
+     "t": 33.352
+    },
+    {
+     "w": "every",
+     "t": 33.643
+    },
+    {
+     "w": "year",
+     "t": 34.05
+    },
+    {
+     "w": "Capricorn",
+     "t": 34.399
+    },
+    {
+     "w": "missed",
+     "t": 35.039
+    },
+    {
+     "w": "home.",
+     "t": 35.505
+    }
+   ]
+  },
+  {
+   "id": "tags",
+   "text": "Then they read the tags. All switched.",
+   "start": 36.248,
+   "end": 38.73,
+   "words": [
+    {
+     "w": "Then",
+     "t": 36.248
+    },
+    {
+     "w": "they",
+     "t": 36.546
+    },
+    {
+     "w": "read",
+     "t": 36.844
+    },
+    {
+     "w": "the",
+     "t": 37.142
+    },
+    {
+     "w": "tags.",
+     "t": 37.39
+    },
+    {
+     "w": "All",
+     "t": 37.837
+    },
+    {
+     "w": "switched.",
+     "t": 38.085
+    }
+   ]
+  },
+  {
+   "id": "scorpio",
+   "text": "Scorpio. On purpose. To see what everyone carries.",
+   "start": 38.95,
+   "end": 42.564,
+   "words": [
+    {
+     "w": "Scorpio.",
+     "t": 38.95
+    },
+    {
+     "w": "On",
+     "t": 39.617
+    },
+    {
+     "w": "purpose.",
+     "t": 39.84
+    },
+    {
+     "w": "To",
+     "t": 40.507
+    },
+    {
+     "w": "see",
+     "t": 40.729
+    },
+    {
+     "w": "what",
+     "t": 41.007
+    },
+    {
+     "w": "everyone",
+     "t": 41.341
+    },
+    {
+     "w": "carries.",
+     "t": 41.897
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "text": "At midnight, nobody swaps back. They share the snacks.",
+   "start": 42.784,
+   "end": 46.666,
+   "words": [
+    {
+     "w": "At",
+     "t": 42.784
+    },
+    {
+     "w": "midnight,",
+     "t": 43.006
+    },
+    {
+     "w": "nobody",
+     "t": 43.727
+    },
+    {
+     "w": "swaps",
+     "t": 44.171
+    },
+    {
+     "w": "back.",
+     "t": 44.559
+    },
+    {
+     "w": "They",
+     "t": 45.058
+    },
+    {
+     "w": "share",
+     "t": 45.391
+    },
+    {
+     "w": "the",
+     "t": 45.779
+    },
+    {
+     "w": "snacks.",
+     "t": 46.056
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "text": "Did your sign open the wrong one, or switch the tags?",
+   "start": 46.886,
+   "end": 50.364,
+   "words": [
+    {
+     "w": "Did",
+     "t": 46.886
+    },
+    {
+     "w": "your",
+     "t": 47.138
+    },
+    {
+     "w": "sign",
+     "t": 47.441
+    },
+    {
+     "w": "open",
+     "t": 47.743
+    },
+    {
+     "w": "the",
+     "t": 48.046
+    },
+    {
+     "w": "wrong",
+     "t": 48.298
+    },
+    {
+     "w": "one,",
+     "t": 48.65
+    },
+    {
+     "w": "or",
+     "t": 49.054
+    },
+    {
+     "w": "switch",
+     "t": 49.255
+    },
+    {
+     "w": "the",
+     "t": 49.658
+    },
+    {
+     "w": "tags?",
+     "t": 49.91
+    }
+   ]
+  }
+ ],
+ "look": "charcoal",
+ "style": "cosmic",
+ "format": "charcoal",
+ "kicker": "LAST FLIGHT OF 2026 \u00b7 22:40",
+ "ending": "loop",
+ "palette": "dusk"
+}

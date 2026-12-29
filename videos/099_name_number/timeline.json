@@ -1,0 +1,543 @@
+{
+ "duration": 47.031,
+ "segments": [
+  {
+   "id": "hook",
+   "text": "Your first name has been hiding a number since the day you got it.",
+   "start": 0.12,
+   "end": 4.419,
+   "words": [
+    {
+     "w": "Your",
+     "t": 0.12
+    },
+    {
+     "w": "first",
+     "t": 0.431
+    },
+    {
+     "w": "name",
+     "t": 0.793
+    },
+    {
+     "w": "has",
+     "t": 1.104
+    },
+    {
+     "w": "been",
+     "t": 1.363
+    },
+    {
+     "w": "hiding",
+     "t": 1.674
+    },
+    {
+     "w": "a",
+     "t": 2.088
+    },
+    {
+     "w": "number",
+     "t": 2.243
+    },
+    {
+     "w": "since",
+     "t": 2.658
+    },
+    {
+     "w": "the",
+     "t": 3.02
+    },
+    {
+     "w": "day",
+     "t": 3.279
+    },
+    {
+     "w": "you",
+     "t": 3.538
+    },
+    {
+     "w": "got",
+     "t": 3.797
+    },
+    {
+     "w": "it.",
+     "t": 4.056
+    }
+   ]
+  },
+  {
+   "id": "table",
+   "text": "Every letter is worth something.",
+   "start": 4.639,
+   "end": 6.34,
+   "words": [
+    {
+     "w": "Every",
+     "t": 4.639
+    },
+    {
+     "w": "letter",
+     "t": 4.936
+    },
+    {
+     "w": "is",
+     "t": 5.277
+    },
+    {
+     "w": "worth",
+     "t": 5.447
+    },
+    {
+     "w": "something.",
+     "t": 5.744
+    }
+   ]
+  },
+  {
+   "id": "task",
+   "text": "Find your letters here, add them up, then add again until one digit is left.",
+   "start": 6.56,
+   "end": 11.908,
+   "words": [
+    {
+     "w": "Find",
+     "t": 6.56
+    },
+    {
+     "w": "your",
+     "t": 6.887
+    },
+    {
+     "w": "letters",
+     "t": 7.215
+    },
+    {
+     "w": "here,",
+     "t": 7.706
+    },
+    {
+     "w": "add",
+     "t": 8.197
+    },
+    {
+     "w": "them",
+     "t": 8.47
+    },
+    {
+     "w": "up,",
+     "t": 8.797
+    },
+    {
+     "w": "then",
+     "t": 9.179
+    },
+    {
+     "w": "add",
+     "t": 9.507
+    },
+    {
+     "w": "again",
+     "t": 9.779
+    },
+    {
+     "w": "until",
+     "t": 10.161
+    },
+    {
+     "w": "one",
+     "t": 10.543
+    },
+    {
+     "w": "digit",
+     "t": 10.816
+    },
+    {
+     "w": "is",
+     "t": 11.198
+    },
+    {
+     "w": "left.",
+     "t": 11.416
+    }
+   ]
+  },
+  {
+   "id": "call",
+   "text": "Got your number? Put it in the comments, before you hear what it means.",
+   "start": 12.128,
+   "end": 16.311,
+   "words": [
+    {
+     "w": "Got",
+     "t": 12.128
+    },
+    {
+     "w": "your",
+     "t": 12.355
+    },
+    {
+     "w": "number?",
+     "t": 12.628
+    },
+    {
+     "w": "Put",
+     "t": 13.128
+    },
+    {
+     "w": "it",
+     "t": 13.355
+    },
+    {
+     "w": "in",
+     "t": 13.537
+    },
+    {
+     "w": "the",
+     "t": 13.719
+    },
+    {
+     "w": "comments,",
+     "t": 13.946
+    },
+    {
+     "w": "before",
+     "t": 14.538
+    },
+    {
+     "w": "you",
+     "t": 14.901
+    },
+    {
+     "w": "hear",
+     "t": 15.129
+    },
+    {
+     "w": "what",
+     "t": 15.402
+    },
+    {
+     "w": "it",
+     "t": 15.674
+    },
+    {
+     "w": "means.",
+     "t": 15.856
+    }
+   ]
+  },
+  {
+   "id": "m1",
+   "text": "One goes first, alone. Two feels the whole room. Three laughs over the ache.",
+   "start": 16.531,
+   "end": 22.197,
+   "words": [
+    {
+     "w": "One",
+     "t": 16.531
+    },
+    {
+     "w": "goes",
+     "t": 16.817
+    },
+    {
+     "w": "first,",
+     "t": 17.161
+    },
+    {
+     "w": "alone.",
+     "t": 17.733
+    },
+    {
+     "w": "Two",
+     "t": 18.305
+    },
+    {
+     "w": "feels",
+     "t": 18.591
+    },
+    {
+     "w": "the",
+     "t": 18.992
+    },
+    {
+     "w": "whole",
+     "t": 19.278
+    },
+    {
+     "w": "room.",
+     "t": 19.679
+    },
+    {
+     "w": "Three",
+     "t": 20.194
+    },
+    {
+     "w": "laughs",
+     "t": 20.595
+    },
+    {
+     "w": "over",
+     "t": 21.053
+    },
+    {
+     "w": "the",
+     "t": 21.396
+    },
+    {
+     "w": "ache.",
+     "t": 21.682
+    }
+   ]
+  },
+  {
+   "id": "m2",
+   "text": "Four builds the floor. Five hates small walls. Six carries everyone.",
+   "start": 22.417,
+   "end": 27.87,
+   "words": [
+    {
+     "w": "Four",
+     "t": 22.417
+    },
+    {
+     "w": "builds",
+     "t": 22.798
+    },
+    {
+     "w": "the",
+     "t": 23.305
+    },
+    {
+     "w": "floor.",
+     "t": 23.622
+    },
+    {
+     "w": "Five",
+     "t": 24.256
+    },
+    {
+     "w": "hates",
+     "t": 24.637
+    },
+    {
+     "w": "small",
+     "t": 25.081
+    },
+    {
+     "w": "walls.",
+     "t": 25.524
+    },
+    {
+     "w": "Six",
+     "t": 26.158
+    },
+    {
+     "w": "carries",
+     "t": 26.475
+    },
+    {
+     "w": "everyone.",
+     "t": 27.046
+    }
+   ]
+  },
+  {
+   "id": "m3",
+   "text": "Seven trusts slowly. Eight never asks for help. Nine lets go last.",
+   "start": 28.09,
+   "end": 33.767,
+   "words": [
+    {
+     "w": "Seven",
+     "t": 28.09
+    },
+    {
+     "w": "trusts",
+     "t": 28.558
+    },
+    {
+     "w": "slowly.",
+     "t": 29.092
+    },
+    {
+     "w": "Eight",
+     "t": 29.827
+    },
+    {
+     "w": "never",
+     "t": 30.294
+    },
+    {
+     "w": "asks",
+     "t": 30.762
+    },
+    {
+     "w": "for",
+     "t": 31.162
+    },
+    {
+     "w": "help.",
+     "t": 31.496
+    },
+    {
+     "w": "Nine",
+     "t": 32.097
+    },
+    {
+     "w": "lets",
+     "t": 32.498
+    },
+    {
+     "w": "go",
+     "t": 32.898
+    },
+    {
+     "w": "last.",
+     "t": 33.166
+    }
+   ]
+  },
+  {
+   "id": "example",
+   "text": "Stuck? Maya. Four, one, seven, one. Thirteen. One plus three. Four.",
+   "start": 33.987,
+   "end": 39.222,
+   "words": [
+    {
+     "w": "Stuck?",
+     "t": 33.987
+    },
+    {
+     "w": "Maya.",
+     "t": 34.526
+    },
+    {
+     "w": "Four,",
+     "t": 35.012
+    },
+    {
+     "w": "one,",
+     "t": 35.498
+    },
+    {
+     "w": "seven,",
+     "t": 35.93
+    },
+    {
+     "w": "one.",
+     "t": 36.47
+    },
+    {
+     "w": "Thirteen.",
+     "t": 36.901
+    },
+    {
+     "w": "One",
+     "t": 37.603
+    },
+    {
+     "w": "plus",
+     "t": 37.873
+    },
+    {
+     "w": "three.",
+     "t": 38.197
+    },
+    {
+     "w": "Four.",
+     "t": 38.737
+    }
+   ]
+  },
+  {
+   "id": "act",
+   "text": "Now say your name once, slowly, like someone who loves you.",
+   "start": 39.442,
+   "end": 43.244,
+   "words": [
+    {
+     "w": "Now",
+     "t": 39.442
+    },
+    {
+     "w": "say",
+     "t": 39.689
+    },
+    {
+     "w": "your",
+     "t": 39.936
+    },
+    {
+     "w": "name",
+     "t": 40.232
+    },
+    {
+     "w": "once,",
+     "t": 40.528
+    },
+    {
+     "w": "slowly,",
+     "t": 40.973
+    },
+    {
+     "w": "like",
+     "t": 41.516
+    },
+    {
+     "w": "someone",
+     "t": 41.812
+    },
+    {
+     "w": "who",
+     "t": 42.256
+    },
+    {
+     "w": "loves",
+     "t": 42.503
+    },
+    {
+     "w": "you.",
+     "t": 42.849
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "text": "Tomorrow, your rising sign. Stay close.",
+   "start": 43.464,
+   "end": 46.461,
+   "words": [
+    {
+     "w": "Tomorrow,",
+     "t": 43.464
+    },
+    {
+     "w": "your",
+     "t": 44.213
+    },
+    {
+     "w": "rising",
+     "t": 44.559
+    },
+    {
+     "w": "sign.",
+     "t": 45.02
+    },
+    {
+     "w": "Stay",
+     "t": 45.539
+    },
+    {
+     "w": "close.",
+     "t": 45.885
+    }
+   ]
+  }
+ ],
+ "look": "watercolor",
+ "style": "healing",
+ "format": "abacus",
+ "kicker": "YOUR FIRST NAME",
+ "ending": "loop",
+ "palette": "royal"
+}

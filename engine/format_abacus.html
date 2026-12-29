@@ -1,0 +1,155 @@
+<!doctype html>
+<!-- PARTICIPATION SHORT (§4h), WATERCOLOR look (29 Ara): "add up the letters of your first name".
+     Everything is a wet watercolour wash on cream cotton paper: soft blooms, darker drying edges, paper grain.
+     The carrier object is a painted abacus: 9 rods = the Pythagorean numbers 1–9, each with its letters
+     (A J S = 1 … I R = 9) and one bead per letter. Shots: wet "?" bead → whole abacus → zoom on the letter table →
+     comment card → rows light as the narrator reads them (three different camera moves) → solved example "MAYA"
+     → name line inside a blooming wash → sunrise wash (tomorrow: rising sign). Segment ids are shot names. -->
+<meta charset="utf-8">
+<style>
+@font-face{font-family:'Cav';src:url('../node_modules/@fontsource/caveat/files/caveat-latin-700-normal.woff2');font-weight:700}
+@font-face{font-family:'Cin';src:url('../node_modules/@fontsource/cinzel/files/cinzel-latin-700-normal.woff2');font-weight:700}
+@font-face{font-family:'DMS';src:url('../node_modules/@fontsource/dm-serif-display/files/dm-serif-display-latin-400-normal.woff2')}
+@font-face{font-family:'Jost';src:url('../node_modules/@fontsource/jost/files/jost-latin-500-normal.woff2');font-weight:500}
+*{margin:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#f2e8da}
+svg{position:absolute;inset:0}
+.box{position:absolute;left:80px;right:80px;top:64px;padding:26px 30px 34px;text-align:center}
+.box:before{content:'';position:absolute;inset:0;background:#3b1462;filter:url(#wcbox);opacity:.94;border-radius:40px}
+.box .k,.box .t{position:relative}
+.box .k{font:700 30px Cin;letter-spacing:.16em;color:#f6d49a}
+.box .t{font:400 66px/1.04 DMS;color:#fbf1e2;margin-top:8px}.box .t b{color:#ffc79a;font-weight:400}
+.cap{position:absolute;z-index:1;left:50px;right:50px;top:1610px;text-align:center;font:400 64px/1.1 DMS;color:#2d1150}
+.cap:before{content:'';position:absolute;left:-10px;right:-10px;top:-14px;bottom:-18px;background:#f8f0e4;filter:url(#wcbox);opacity:.9;border-radius:40px;z-index:-1}.cap:empty:before{display:none}
+.cap span.off{opacity:.3}.cap span.on{color:#b4405a}
+.pill{position:absolute;top:1800px;left:50%;transform:translateX(-50%) rotate(-1deg);padding:12px 42px;font:500 38px Jost;color:#fbf1e2;white-space:nowrap}
+.pill:before{content:'';position:absolute;inset:0;background:#b4405a;filter:url(#wcbox);border-radius:40px;z-index:-1}
+</style>
+<body>
+<svg id="v" viewBox="0 0 1080 1920"><defs>
+ <filter id="wcbox" x="-10%" y="-20%" width="120%" height="140%"><feTurbulence type="fractalNoise" baseFrequency=".02" numOctaves="3" seed="9" result="n" /><feDisplacementMap in="SourceGraphic" in2="n" scale="26" /></filter>
+ <filter id="w1" x="-20%" y="-20%" width="140%" height="140%"><feTurbulence type="fractalNoise" baseFrequency=".016" numOctaves="3" seed="2" result="n" /><feDisplacementMap in="SourceGraphic" in2="n" scale="24" result="d" /><feGaussianBlur in="d" stdDeviation="1.4" /></filter>
+ <filter id="w2" x="-20%" y="-20%" width="140%" height="140%"><feTurbulence type="fractalNoise" baseFrequency=".03" numOctaves="2" seed="5" result="n" /><feDisplacementMap in="SourceGraphic" in2="n" scale="14" result="d" /><feGaussianBlur in="d" stdDeviation="1" /></filter>
+ <filter id="w3" x="-30%" y="-30%" width="160%" height="160%"><feTurbulence type="fractalNoise" baseFrequency=".01" numOctaves="4" seed="11" result="n" /><feDisplacementMap in="SourceGraphic" in2="n" scale="60" result="d" /><feGaussianBlur in="d" stdDeviation="6" /></filter>
+ <filter id="edge" x="-20%" y="-20%" width="140%" height="140%"><feTurbulence type="fractalNoise" baseFrequency=".016" numOctaves="3" seed="2" result="n" /><feDisplacementMap in="SourceGraphic" in2="n" scale="24" result="d" /><feGaussianBlur in="d" stdDeviation="2.2" /></filter>
+ <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="3" seed="4" /><feColorMatrix values="0 0 0 0 .45  0 0 0 0 .3  0 0 0 0 .4  0 0 0 .16 0" /></filter>
+ <filter id="gran"><feTurbulence type="fractalNoise" baseFrequency=".05" numOctaves="2" seed="8" /><feColorMatrix values="0 0 0 0 .2  0 0 0 0 .05  0 0 0 0 .3  0 0 0 .22 0" /></filter>
+ <radialGradient id="vig" cx=".5" cy=".5" r=".75"><stop offset=".55" stop-color="#5a2a8a" stop-opacity="0" /><stop offset="1" stop-color="#2d1150" stop-opacity=".55" /></radialGradient>
+ <radialGradient id="hi" cx=".35" cy=".3" r=".6"><stop offset="0" stop-color="#fff" stop-opacity=".7" /><stop offset="1" stop-color="#fff" stop-opacity="0" /></radialGradient>
+</defs><rect width="1080" height="1920" fill="#f2e8da" /><rect width="1080" height="1920" filter="url(#gran)" opacity=".5" /><g id="w"></g><rect width="1080" height="1920" fill="url(#vig)" filter="url(#w3)" /><rect width="1080" height="1920" filter="url(#grain)" /></svg>
+<div id="ui"></div><div id="cap" class="cap"></div>
+<script>
+let TL,S,T=0;const $=id=>document.getElementById(id);
+const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)),ss=x=>{x=cl(x);return x*x*(3-2*x)},lerp=(a,b,k)=>a+(b-a)*k;
+const INK='#2d1150',ROY='#3b1462',AME='#5a2a8a',CORAL='#e9786a',PEACH='#ffc79a',GOLD='#e8b860',ROSE='#b4405a';
+// bead colours per rod (royal palette, warm accents)
+const BC=['#e9786a','#8e5cc2','#f0a36c','#5a2a8a','#d9a441','#b4405a','#7a4fb0','#c86a8a','#e8b860'];
+const GROUPS=['A J S','B K T','C L U','D M V','E N W','F O X','G P Y','H Q Z','I R'];
+let SEG={};const at=(id,w,n=0)=>{const g=SEG[id];if(!g)return 1e9;const xs=g.words.filter(z=>z.w.replace(/[^A-Za-z0-9]/g,'').toLowerCase().startsWith(w.toLowerCase()));return xs.length?xs[Math.min(n,xs.length-1)].t:g.start};
+const Tx=(x,y,t,s,c,f='Cav',a='middle',o=1,extra='')=>`<text x="${x}" y="${y}" text-anchor="${a}" font-family="${f}" font-weight="700" font-size="${s}" fill="${c}" opacity="${o}" ${extra}>${t}</text>`;
+// a watercolour wash: soft fill + darker drying edge
+function wash(d,c,o=.8,f='w1',edge=1){return `<path d="${d}" fill="${c}" opacity="${o}" filter="url(#${f})" />`+(edge?`<path d="${d}" fill="none" stroke="${c}" stroke-width="5" opacity="${o*.55}" filter="url(#edge)" />`:'');}
+const circ=(x,y,r)=>`M${x-r} ${y} a${r} ${r} 0 1 0 ${2*r} 0 a${r} ${r} 0 1 0 ${-2*r} 0Z`;
+const rect=(x,y,w,h)=>`M${x} ${y} h${w} v${h} h${-w}Z`;
+// bloom: a bead that is being painted (k 0..1 grows from a wet drop)
+function bead(x,y,r,c,k=1,glow=0){if(k<=0)return '';const rr=r*(.35+.65*ss(k));
+ let s='';if(glow>0)s+=`<circle cx="${x}" cy="${y}" r="${r*2.2}" fill="${c}" opacity="${.22*glow}" filter="url(#w3)" />`;
+ return s+wash(circ(x,y,rr),c,.55+.3*ss(k),'w2')+`<circle cx="${x}" cy="${y}" r="${rr*.9}" fill="url(#hi)" opacity=".8" />`;}
+// handwriting reveal (clip grows left to right)
+let CID=0;function hand(x,y,t,s,c,k,a='start',f='Cav'){if(k<=0)return '';const id='c'+(CID++),w=t.length*s*.62+40,x0=a=='middle'?x-w/2:x-10;
+ return `<clipPath id="${id}"><rect x="${x0}" y="${y-s*1.2}" width="${w*ss(k)}" height="${s*1.7}" /></clipPath><g clip-path="url(#${id})">${Tx(x,y,t,s,c,f,a)}</g>`;}
+// ---------- the abacus ----------
+const RY=i=>470+i*118, RX0=400, RX1=960;
+function abacus(o={}){let s='';
+ // frame: two rods of wet wood + side posts
+ s+=wash(rect(80,376,920,44),ROY,.85)+wash(rect(80,1418,920,44),ROY,.85)+wash(rect(80,376,44,1086),ROY,.8)+wash(rect(956,376,44,1086),ROY,.8);
+ s+=wash(rect(110,404,860,1028),'#cdb6e6',.25,'w3',0);
+ for(let i=0;i<9;i++){const y=RY(i),lit=o.lit?o.lit(i):0,lab=o.labels?o.labels(i):1,dim=o.dim?o.dim(i):1;
+  s+=`<g opacity="${dim}">`;
+  if(lit>0)s+=wash(`M${RX0-260} ${y-50} h${RX1-RX0+250} v100 h${-(RX1-RX0+250)}Z`,BC[i],.22*ss(lit),'w3',0);
+  s+=`<path d="M${RX0-10} ${y} H${RX1-10}" stroke="#8b6a4e" stroke-width="7" opacity=".75" filter="url(#w2)" />`;
+  // number disc
+  s+=wash(circ(178,y,40),BC[i],.75,'w2')+Tx(178,y+20,i+1,58,'#fbf1e2','DMS');
+  // letters
+  if(lab>0)s+=hand(250,y+16,GROUPS[i],46,INK,lab);
+  // beads: one per letter, resting at the right end unless moved
+  const n=GROUPS[i].split(' ').length;
+  for(let b=0;b<n;b++){const mv=o.move?o.move(i,b):0,x=lerp(RX1-40-b*56,RX0+30+b*56,ss(mv));
+   s+=bead(x,y,25,BC[i],o.paint?o.paint(i,b):1,lit*(o.meanAt?0:1));}
+  if(o.mean&&o.mean(i)>0)s+=hand(RX0-6,y+16,MEAN[i],44,INK,o.mean(i));
+  s+=`</g>`;}
+ return s;}
+let MEAN=[];
+// ---------- shots ----------
+const tint=c=>`<rect x="-40" y="-40" width="1160" height="2000" fill="${c}" opacity=".92" filter="url(#w3)" />`;
+function cam(s,cx,cy,sc){return `<g transform="translate(540 960) scale(${sc}) translate(${-cx} ${-cy})">${s}</g>`;}
+const SHOT={
+ hook(u,g){// one wet bead with a question mark, being painted, the rest of the paper empty
+  const k=ss((T-g.start)/1.2);let s=wash(circ(540,1060,250),AME,.18,'w3',0);
+  s+=bead(540,1060,170,'#8e5cc2',k,1)+Tx(540,1130,'?',220,'#fbf1e2','DMS','middle',ss((T-g.start-.6)/.6));
+  // a brush tip lifting off
+  const by=lerp(860,760,ss((T-g.start)/2));s+=`<g transform="translate(${720+30*Math.sin(T*2)} ${by}) rotate(35)"><path d="M0 0 C-14 -40 -10 -80 0 -110 C10 -80 14 -40 0 0Z" fill="${ROY}" opacity=".85" /><rect x="-9" y="-260" width="18" height="150" rx="6" fill="#8b6a4e" /><rect x="-11" y="-130" width="22" height="34" fill="#c9b27a" /></g>`;
+  s+=hand(540,1440,'your first name = ?',72,INK,ss((T-g.start-.3)/1.4),'middle');
+  return cam(s,540,1000,lerp(1.04,1,u));},
+ table(u,g){return tint('#efe3d3')+cam(abacus({labels:i=>ss((T-g.start-i*.12)/.5),paint:(i,b)=>ss((T-g.start-i*.08-b*.05)/.4)}),540,920,lerp(.94,.98,u));},
+ task(u,g){// zoom on the letter column; the brush ticks letters
+  const s=abacus({dim:i=>1});const x=lerp(330,300,u),y=lerp(700,1150,u);
+  return tint('#c9aee0')+cam(s+`<path d="M${x-60} ${y+30} q30 26 70 -30" stroke="${ROSE}" stroke-width="9" fill="none" stroke-linecap="round" filter="url(#w2)" opacity="${.5+.5*Math.sin(T*6)**2}" />`,lerp(360,380,u),lerp(820,1060,u),1.75);},
+ call(u,g){let s=tint('#3b1462')+`<g opacity=".18">${abacus()}</g>`;
+  const k=ss((T-g.start)/.5);s+=`<g transform="translate(540 930) scale(${.8+.2*k}) rotate(-3)" opacity="${k}">${wash('M-380 -190 C-200 -260 200 -250 380 -190 C440 -60 430 90 370 180 C200 240 -200 240 -380 180 C-430 60 -440 -80 -380 -190Z','#fbf1e2',.96,'w1')}${wash('M-380 -190 C-200 -260 200 -250 380 -190 C440 -60 430 90 370 180 C200 240 -200 240 -380 180 C-430 60 -440 -80 -380 -190Z',AME,.12,'w3',0)}
+   ${Tx(0,-70,'write your number',66,INK,'DMS')}${Tx(0,40,'before you hear',60,ROSE,'Cav')}${Tx(0,120,'what it means',60,ROSE,'Cav')}</g>`;
+  for(let j=0;j<5;j++){const q=((T-g.start)*.5+j*.2)%1;s+=Tx(180+j*180,1460-q*300,j+1+3,70,BC[j+3],'DMS','middle',.6*(1-q));}
+  return s;},
+ m1(u,g){return tint('#f3e9dc')+rows(g,0,u,[560,660,1.28]);},
+ m2(u,g){return tint('#c3a6dc')+rows(g,3,u,[525,990,1.34]);},
+ m3(u,g){return tint('#f6d6c0')+rows(g,6,u,[560,1250,1.26]);},
+ example(u,g){// solved example: MAYA
+  let s=tint('#b99ad6')+wash(rect(90,380,900,1060),'#efe2f6',.6,'w3',0);
+  const L=[['M',4,'four'],['A',1,'one'],['Y',7,'seven'],['A',1,'one',1]];
+  L.forEach(([c,v,w,n],j)=>{const x=210+j*220,k=ss((T-at('example',w,n||0)+.15)/.35),k0=ss((T-g.start-j*.1)/.4);
+   s+=wash(circ(x,640,88),BC[v-1],.25+.5*k,'w2')+Tx(x,680,c,120,INK,'DMS','middle',k0);
+   s+=bead(x,840,36,BC[v-1],k)+Tx(x,856,v,46,'#fbf1e2','DMS','middle',k);
+   if(j<3)s+=Tx(x+110,860,'+',60,INK,'DMS','middle',k);});
+  const t13=ss((T-at('example','thirteen')+.1)/.4),t4=ss((T-at('example','four',1)+.1)/.5);
+  s+=`<path d="M160 960 H920" stroke="${INK}" stroke-width="5" opacity="${t13}" filter="url(#w2)" />`;
+  s+=Tx(540,1110,'13',140,INK,'DMS','middle',t13*(1-.6*t4))+Tx(540,1200,'1 + 3',64,ROSE,'Cav','middle',ss((T-at('example','plus')+.1)/.4));
+  s+=bead(540,1330,lerp(30,80,t4),BC[3],t4,t4)+Tx(540,1362,'4',lerp(30,96,t4),'#fbf1e2','DMS','middle',t4);
+  s+=hand(800,1350,'builds the floor',40,INK,ss((T-at('example','four',1)-.2)/.8),'middle');
+  return cam(s,540,lerp(900,960,u),1.02);},
+ act(u,g){// a blooming wash around one blank name line
+  const k=ss((T-g.start)/2.5);let s='';
+  for(let j=0;j<4;j++)s+=wash(circ(540+[-120,140,-60,90][j]*k,980+[-80,40,120,-130][j]*k,lerp(60,300,k)*[1,.8,.7,.9][j]),[PEACH,'#c9a2e8',CORAL,GOLD][j],.32,'w3',0);
+  s+=`<path d="M290 1050 H790" stroke="${INK}" stroke-width="5" filter="url(#w2)" />`+hand(540,1030,'your name',90,ROY,ss((T-at('act','name')+.1)/1.6),'middle','Cav');
+  s+=hand(540,1170,'s l o w l y',54,ROSE,ss((T-at('act','slowly'))/1),'middle');
+  return cam(s,540,1000,lerp(1.15,1,u));},
+ cta(u,g){// sunrise wash: the next promise (rising sign)
+  const k=ss((T-g.start)/2.6);let s=wash(rect(0,0,1080,1920),'#3b1462',.85,'w3',0)+wash(rect(0,820,1080,700),'#8c3f8e',.5*k,'w3',0);
+  s+=wash(circ(540,lerp(1420,1180,k),190),PEACH,.85,'w1')+wash(circ(540,lerp(1420,1180,k),300),CORAL,.3,'w3',0);
+  s+=wash('M0 1300 C200 1220 360 1260 540 1300 C760 1350 900 1240 1080 1280 V1920 H0Z','#2d1150',.95,'w1')+wash('M0 1420 C240 1380 420 1440 640 1410 C820 1390 960 1430 1080 1420 V1920 H0Z','#1a0a2e',.95,'w1');
+  s+=Tx(540,520,'tomorrow',62,PEACH,'Cav','middle',ss((T-at('cta','Tomorrow'))/.5))+Tx(540,640,'your rising sign',84,'#fbf1e2','DMS','middle',ss((T-at('cta','rising'))/.5));
+  return s;}
+};
+function rows(g,i0,u,[cx,cy,sc]){const seg=g.id,ns=['One','Two','Three','Four','Five','Six','Seven','Eight','Nine'];
+ const st=i=>{if(i<i0)return 2;if(i>i0+2)return -1;return T-at(seg,ns[i])};
+ const lit=i=>{const v=st(i);return v==2?.35:v<0?0:ss((v+.1)/.35)};
+ const mean=i=>{const v=st(i);return v==2?1:v<0?0:ss((v+.25)/1.1)};
+ const dim=i=>i<i0||i>i0+2?.45:1;
+ return cam(abacus({lit,mean,dim,move:(i,b)=>i<i0?1:i>i0+2?0:0,meanAt:1}),cx,lerp(cy-30,cy+30,u),sc);}
+window.init=async()=>{const v='../'+new URLSearchParams(location.search).get('v')+'/';TL=await(await fetch(v+'timeline.json')).json();S=await(await fetch(v+'script.json')).json();
+ TL.segments.forEach(g=>SEG[g.id]=g);MEAN=S.means;
+ $('ui').innerHTML=`<div class="box" id="box"><div class="k">${S.kicker}</div><div class="t">${S.title_box}</div></div><div class="pill" id="pill">${S.pill}</div>`;};
+function words(seg,t,from,to){return seg.words.slice(from,to).map(w=>`<span class="${t>=w.t?'on':'off'}">${w.w}</span>`).join(' ')}
+window.setFrame=t=>{T=t;CID=0;const segs=TL.segments,D=TL.duration;
+ let i=segs.findLastIndex(g=>t>=g.start-.12);if(i<0)i=0;
+ const draw=j=>{const g=segs[j],e=(segs[j+1]||{start:D}).start;return SHOT[g.id](cl((t-g.start)/(e-g.start)),g)};
+ let s=draw(i);const fade=cl((t-(segs[i].start-.12))/.3);if(i>0&&fade<1)s=`<g opacity="${1-fade}">${draw(i-1)}</g><g opacity="${fade}">${s}</g>`;
+ const lk=ss((t-(D-.45))/.45);if(lk>0){const tt=T;T=segs[0].start+1.6;s=`<g opacity="${1-lk}">${s}</g><g opacity="${lk}">${SHOT.hook(.6,segs[0])}</g>`;T=tt;}
+ $('w').innerHTML=s;
+ $('box').style.opacity=Math.max(1-ss((t-(segs[1].start-.3))/.4),lk);
+ const call=segs.find(g=>g.id=='call');
+ $('pill').style.opacity=Math.max(ss((t-call.start-.4)/.5)*(1-ss((t-call.end-.3)/.4)),ss((t-segs.at(-1).start-1)/.5)*(1-lk),1-ss((t-(segs[1].start-.3))/.4),lk);
+ let cap='';const cur=segs.find(g=>t>=g.start-.05&&t<=g.end+.3);
+ if(cur){let k=cur.words.findLastIndex(w=>t>=w.t);if(k<0)k=0;const s0=Math.floor(k/4)*4;cap=words(cur,t,s0,s0+4)}
+ $('cap').innerHTML=cap;};
+</script>
+</body>

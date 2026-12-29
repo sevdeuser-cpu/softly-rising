@@ -1,0 +1,70 @@
+{
+ "title": "Add Up the Letters of Your First Name. The Number Already Knows You",
+ "format": "abacus",
+ "look": "watercolor",
+ "skin": "wet wash on cotton paper",
+ "world": "painted abacus on cream paper",
+ "symbol": "abacus beads",
+ "technique": "watercolor: wet washes with darker drying edges, blooms, paper grain; an abacus of 9 rods (Pythagorean 1-9), one painted bead per letter",
+ "palette": "royal",
+ "ending": "loop",
+ "style": "healing",
+ "voice": "af_nicole:0.7,af_heart:0.3",
+ "speed": 1.1,
+ "kicker": "YOUR FIRST NAME",
+ "title_box": "has been hiding<br><b>a number</b>",
+ "pill": "comment your number 🖌️",
+ "means": [
+  "goes first, alone",
+  "feels the whole room",
+  "laughs over the ache",
+  "builds the floor",
+  "hates small walls",
+  "carries everyone",
+  "trusts slowly",
+  "never asks for help",
+  "lets go last"
+ ],
+ "segments": [
+  {
+   "id": "hook",
+   "text": "Your first name has been hiding a number since the day you got it."
+  },
+  {
+   "id": "table",
+   "text": "Every letter is worth something."
+  },
+  {
+   "id": "task",
+   "text": "Find your letters here, add them up, then add again until one digit is left."
+  },
+  {
+   "id": "call",
+   "text": "Got your number? Put it in the comments, before you hear what it means."
+  },
+  {
+   "id": "m1",
+   "text": "One goes first, alone. Two feels the whole room. Three laughs over the ache."
+  },
+  {
+   "id": "m2",
+   "text": "Four builds the floor. Five hates small walls. Six carries everyone."
+  },
+  {
+   "id": "m3",
+   "text": "Seven trusts slowly. Eight never asks for help. Nine lets go last."
+  },
+  {
+   "id": "example",
+   "text": "Stuck? Maya. Four, one, seven, one. Thirteen. One plus three. Four."
+  },
+  {
+   "id": "act",
+   "text": "Now say your name once, slowly, like someone who loves you."
+  },
+  {
+   "id": "cta",
+   "text": "Tomorrow, your rising sign. Stay close."
+  }
+ ]
+}
