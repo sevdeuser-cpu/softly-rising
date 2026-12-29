@@ -23,7 +23,7 @@
 | **Başak** | Jüpiter kendi burcunda 26 Tem→ · kavuşum kendi burcunda 26 Ağu (görünmek, çekim) · Venüs 7. ev Mar–Nis (ama Venüs Başak'ta düşüşte) | ★★★ |
 | Aslan | Jüpiter kendi burcunda Oca–Tem · 2 Ağu tutulma kendi burcunda · 6 Şub tutulma 7. evde · Venüs 7. ev Mar | ★★★ |
 | Yengeç | Venüs kendi burcunda 3–27 Tem · Venüs 7. ev Şub ve Kas–Ara · Mars 5. ev Eyl–Eki, 7. ev Kas–Ara | ★★ |
-| İkizler | Venüs 7. ev Oca, Kas · Venüs kendi burcunda Haz · Mars 5. ev Tem–Ağu, 7. ev Eki–Kas · 6 Şub tutulma 5. evde | ★★ |
+| İkizler | Venüs 7. ev Oca, Kas · Venüs kendi burcunda Haz · Mars 5. ev Tem–Ağu, 7. ev Eki–Kas | ★★ |
 | Oğlak | Venüs kendi burcunda Şub, Kas–Ara · Venüs 7. ev Tem (yavaş, geç gelen) | ★★ |
 | Akrep | Venüs kendi burcunda 8 Eki–1 Kas · Venüs 7. ev May–Haz | ★★ |
 | Yay | Venüs kendi burcunda Oca, Kas · Venüs 7. ev Haz · Satürn 5. ev (flörtte ciddiyet) | ★★ |
