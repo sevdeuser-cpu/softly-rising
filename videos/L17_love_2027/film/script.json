@@ -1,0 +1,383 @@
+{
+ "voice": "af_nicole:0.7,af_heart:0.3",
+ "speed": 1.0,
+ "style": "healing",
+ "palette": "dusk",
+ "gap": 0.3,
+ "tail": 7,
+ "segments": [
+  {
+   "id": "in1",
+   "text": "Venus rules Libra. Venus is the planet of love. So why isn't Libra at the top of 2027?",
+   "pre": 0.6
+  },
+  {
+   "id": "in2",
+   "text": "This year, six signs get the biggest love windows in the sky."
+  },
+  {
+   "id": "in3",
+   "text": "I'll count them down, and I'll tell you the exact days."
+  },
+  {
+   "id": "in4",
+   "text": "And the other six? You get your dates too, right in the middle, so nobody leaves empty-handed."
+  },
+  {
+   "id": "in5",
+   "text": "Listen for your Sun sign, and your rising sign if you know it."
+  },
+  {
+   "id": "in6",
+   "text": "Every date in this video comes from the real 2027 sky. Let's open the calendar."
+  },
+  {
+   "id": "in7",
+   "text": "Here's how to use this video: when your sign comes up, look for the date stamp. That's your window."
+  },
+  {
+   "id": "in8",
+   "text": "Save it, screenshot it, put it in your phone."
+  },
+  {
+   "id": "le1",
+   "text": "For the first half of 2027, the luckiest planet, Jupiter, is sitting in Leo's own sign.",
+   "pre": 1.0
+  },
+  {
+   "id": "le2",
+   "text": "Jupiter doesn't hand you a person. It hands you a bigger version of yourself, and that's who people notice."
+  },
+  {
+   "id": "le3",
+   "text": "Leo loves big and out loud. Warm, generous, the first to clap for you."
+  },
+  {
+   "id": "le4",
+   "text": "The risk is falling for applause instead of a person."
+  },
+  {
+   "id": "le5",
+   "text": "This year, Jupiter helps you tell the difference. The one worth keeping is still clapping when nobody else is watching."
+  },
+  {
+   "id": "le6",
+   "text": "On February sixth, an eclipse lands in your house of partners. Someone new walks in, or someone familiar stops hiding."
+  },
+  {
+   "id": "le7",
+   "text": "Then on August second, a total eclipse falls right in Leo."
+  },
+  {
+   "id": "le8",
+   "text": "This one is about you, not them: the year you stop waiting to be picked, and pick."
+  },
+  {
+   "id": "le9",
+   "text": "And from late July to August twentieth, Venus joins you. Warmth returns, the kind you don't have to perform."
+  },
+  {
+   "id": "le10",
+   "text": "And before all that, from January seventh to early February, Venus crosses your house of romance."
+  },
+  {
+   "id": "le11",
+   "text": "Leo, your love windows: January for the spark, August for the decision."
+  },
+  {
+   "id": "vi1",
+   "text": "Virgo, what if the right person sees the unfinished version of you, and stays?",
+   "pre": 1.0
+  },
+  {
+   "id": "vi2",
+   "text": "On July twenty-sixth, Jupiter moves into Virgo and stays there for the rest of the year."
+  },
+  {
+   "id": "vi3",
+   "text": "That's the planet of growth standing in your doorway for months."
+  },
+  {
+   "id": "vi4",
+   "text": "And on August twenty-sixth, Venus and Jupiter meet in your sign. It's the only time the two of them meet all year."
+  },
+  {
+   "id": "vi5",
+   "text": "Astrologers say Venus feels shy in Virgo. It loves through details: the tea made just right, the thing you mentioned once."
+  },
+  {
+   "id": "vi6",
+   "text": "In 2027, let someone see those details as love, not as a checklist."
+  },
+  {
+   "id": "vi7",
+   "text": "Virgo usually waits until they're sure. Sure about the person, the timing, the plan."
+  },
+  {
+   "id": "vi8",
+   "text": "2027 doesn't wait that long. Jupiter rewards the version of you that tries before you feel ready."
+  },
+  {
+   "id": "vi9",
+   "text": "One more date: late March to April twentieth, Venus crosses your house of partners."
+  },
+  {
+   "id": "vi10",
+   "text": "A good month to say what you want out loud."
+  },
+  {
+   "id": "ar1",
+   "text": "Aries doesn't wait for love. Aries goes and gets it.",
+   "pre": 1.0
+  },
+  {
+   "id": "ar2",
+   "text": "And until late July, Jupiter is in your house of romance. Dates, flirting, fun, the yes-without-a-plan kind of year."
+  },
+  {
+   "id": "ar3",
+   "text": "From April twentieth to May fourteenth, Venus is in Aries. You're magnetic without trying."
+  },
+  {
+   "id": "ar4",
+   "text": "The August second eclipse lights up that same romance house: something starts fast."
+  },
+  {
+   "id": "ar5",
+   "text": "Here's the twist for Aries: the win isn't the chase this year. It's what happens after it."
+  },
+  {
+   "id": "ar6",
+   "text": "Everyone knows Aries falls fast. What people forget is how loyal Aries is once they decide."
+  },
+  {
+   "id": "ar7",
+   "text": "This year, deciding gets easier, because you finally know what you don't want."
+  },
+  {
+   "id": "ar8",
+   "text": "In mid-September, Venus moves into your house of partners. Stay past the exciting part, and see who's still standing next to you."
+  },
+  {
+   "id": "lk1",
+   "text": "If you're waiting for your sign, it's coming.",
+   "pre": 1.0
+  },
+  {
+   "id": "lk2",
+   "text": "Tap like now so you don't lose your place, and subscribe, because the abundance video is next."
+  },
+  {
+   "id": "sb1",
+   "text": "Now, the six signs that don't get Jupiter's spotlight in love this year. Slow burn doesn't mean no burn.",
+   "pre": 1.0
+  },
+  {
+   "id": "ca1",
+   "text": "From July third to the twenty-seventh, Venus is in Cancer. Your birthday season comes with softness on purpose.",
+   "pre": 1.0
+  },
+  {
+   "id": "ca2",
+   "text": "Then autumn turns up the heat: Mars and Venus both pass through your romance house between September and early November."
+  },
+  {
+   "id": "ge1",
+   "text": "Gemini, Venus is in your sign from June eighth to July third.",
+   "pre": 1.0
+  },
+  {
+   "id": "ge2",
+   "text": "But the serious conversation comes later: from mid-October, Mars moves into your house of partners. Someone wants a real answer."
+  },
+  {
+   "id": "ge3",
+   "text": "You'll have one."
+  },
+  {
+   "id": "cp1",
+   "text": "Capricorn, your date is in July. Venus crosses your house of partners for most of the month.",
+   "pre": 1.0
+  },
+  {
+   "id": "cp2",
+   "text": "It isn't loud. It's the kind of love that shows up on time, every time, and that's always been your language."
+  },
+  {
+   "id": "sc1",
+   "text": "Scorpio, from early September to mid-October, Mars is in your own sign, and on October eighth, Venus arrives too.",
+   "pre": 1.0
+  },
+  {
+   "id": "sc2",
+   "text": "Both love planets in Scorpio at the same time, for about a week. Intense? Yes. That's never scared you."
+  },
+  {
+   "id": "sa1",
+   "text": "Sagittarius, Venus crosses your house of partners in June.",
+   "pre": 1.0
+  },
+  {
+   "id": "sa2",
+   "text": "And all year, Saturn sits in your house of romance. Fun, but with weight."
+  },
+  {
+   "id": "sa3",
+   "text": "The person who makes you want to unpack might arrive this year."
+  },
+  {
+   "id": "li1",
+   "text": "And now Libra, the twist from the beginning.",
+   "pre": 1.0
+  },
+  {
+   "id": "li2",
+   "text": "In 2027, Saturn spends the entire year in your house of partners."
+  },
+  {
+   "id": "li3",
+   "text": "Saturn is the planet of time and commitment. It doesn't bring fireworks. It asks one question: is this real?"
+  },
+  {
+   "id": "li4",
+   "text": "So Libra isn't number one in luck this year. Libra is number one in choosing what lasts."
+  },
+  {
+   "id": "li5",
+   "text": "And from September fourteenth to October eighth, Venus comes home to Libra. Whatever survives Saturn's question, you'll feel it then."
+  },
+  {
+   "id": "cm1",
+   "text": "Which month did you get? Write your sign and your month below, and look for the people who got the same one.",
+   "pre": 1.0
+  },
+  {
+   "id": "aq1",
+   "text": "January first. Jupiter is already sitting in Aquarius's house of partners, and it stays until late July.",
+   "pre": 1.0
+  },
+  {
+   "id": "aq2",
+   "text": "Seven months of the luckiest planet pointed straight at your relationships."
+  },
+  {
+   "id": "aq3",
+   "text": "February sixth, an eclipse in Aquarius itself. You change how you show up, and the right people notice."
+  },
+  {
+   "id": "aq4",
+   "text": "From late February to mid-May, Mars joins Jupiter in your partner house. Things move."
+  },
+  {
+   "id": "aq5",
+   "text": "And August second, the total eclipse hits that same house. Whatever began in spring gets its answer."
+  },
+  {
+   "id": "aq6",
+   "text": "Aquarius loves as a friend first, and 2027 rewards exactly that: the friendship that turns, quietly, into more."
+  },
+  {
+   "id": "aq7",
+   "text": "The risk for Aquarius is keeping someone in the friend zone because it feels safer there."
+  },
+  {
+   "id": "aq8",
+   "text": "Jupiter keeps knocking anyway. You don't have to throw the door open. One notch is enough."
+  },
+  {
+   "id": "ta1",
+   "text": "\"I'll know when I know.\"",
+   "pre": 1.0
+  },
+  {
+   "id": "ta2",
+   "text": "Taurus never rushes love. And in 2027, love comes in at Taurus speed: slow, then all at once."
+  },
+  {
+   "id": "ta3",
+   "text": "Taurus loves with their hands. Cooking for you, fixing the thing, showing up when they said they would."
+  },
+  {
+   "id": "ta4",
+   "text": "In 2027, someone finally does it back."
+  },
+  {
+   "id": "ta5",
+   "text": "From May fourteenth to June eighth, Venus, your own ruling planet, is home in your sign. You look like yourself again."
+  },
+  {
+   "id": "ta6",
+   "text": "Then July twenty-sixth, Jupiter enters your house of romance and stays for the rest of the year."
+  },
+  {
+   "id": "ta7",
+   "text": "On August twenty-sixth, Venus and Jupiter meet in that romance house. For Taurus, that's the sweetest date of 2027."
+  },
+  {
+   "id": "ta8",
+   "text": "And from September to mid-October, Mars crosses your house of partners. Feelings ask for a decision."
+  },
+  {
+   "id": "ta9",
+   "text": "Taurus, you don't have to chase anything this year. Just keep the door open."
+  },
+  {
+   "id": "pi1",
+   "text": "Number one is the sign that loves love more than anyone: Pisces.",
+   "pre": 1.0
+  },
+  {
+   "id": "pi2",
+   "text": "It starts on March twenty-sixth. Venus enters Pisces, the sign where astrologers say Venus is strongest of all."
+  },
+  {
+   "id": "pi3",
+   "text": "Until April twentieth, you're glowing."
+  },
+  {
+   "id": "pi4",
+   "text": "Then on July twenty-sixth, Jupiter enters your house of partners, and stays through the end of the year."
+  },
+  {
+   "id": "pi5",
+   "text": "And on August twenty-sixth, Venus and Jupiter meet right there, in your partner house."
+  },
+  {
+   "id": "pi6",
+   "text": "The two luckiest planets for love, in the one house that's about \"us\"."
+  },
+  {
+   "id": "pi7",
+   "text": "Pisces, you've given a lot of love to people who didn't know what to do with it."
+  },
+  {
+   "id": "pi8",
+   "text": "One gentle warning from the same sky: Jupiter in the partner house can make everyone look like a soulmate."
+  },
+  {
+   "id": "pi9",
+   "text": "Fall slowly, Pisces. The real one will still be there in September."
+  },
+  {
+   "id": "pi10",
+   "text": "2027 is the year it comes back. Circle August twenty-sixth."
+  },
+  {
+   "id": "en1",
+   "text": "Love doesn't follow a calendar exactly. But the sky does, and now you know where yours opens.",
+   "pre": 1.0
+  },
+  {
+   "id": "en2",
+   "text": "Write your sign and your date below, and see who shares it with you."
+  },
+  {
+   "id": "en3",
+   "text": "And next: the signs 2027 fills with abundance. Subscribe so you're here when it opens."
+  },
+  {
+   "id": "en4",
+   "text": "For entertainment and reflection. Heal. Glow. Rise."
+  }
+ ]
+}

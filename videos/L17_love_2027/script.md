@@ -1,5 +1,5 @@
 # L17 — The Zodiac Signs Who Finally Win in Love in 2027 (#1 Isn't Libra) 💘
-## SENARYO v1 — TASLAK (29 Ara 2026, akış A: geri sayım + ortada yavaş yanan aşk)
+## SENARYO v1 — ONAYLANDI (29 Ara 2026, akış A: geri sayım + ortada yavaş yanan aşk)
 
 **Türkçe özet:** Hikâyesiz, doğrudan okuma, umut tonu. 6 kazanan geri sayımla (#6 Aslan → #1 Balık), ortada kalan 6 burç "slow burn" turunda kendi tarihini alır, Terazi ters köşe (Satürn yıl boyu 7. evde = kalıcı olanı seçmek). Her burçta duvar takvimi döner, burcun ayında durur, tarih damgası iner (L16'daki puan metresinin yerine). Her burç başka yerden başlar: tarih / soru / sahne / tek cümle / alıntı. Hiçbir burca olumsuz cümle yok; ilişki ya da evlilik SÖZÜ yok ("a window opens", "it tends to"). Tüm tarihler ephem ile doğrulandı (`research.md`), ABD izleyicisi için gün adı verilir, saat verilmez.
 Tahmini süre: ~1.750 kelime ≈ 12 dk (anlatıcı hızı 1.0).
