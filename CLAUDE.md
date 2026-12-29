@@ -10,19 +10,19 @@
 
 ---
 
-## ★ GÜNLÜK DÜZEN — ÖZET (29 Ara 2026, kullanıcı: "karman çorman oldu bu sistem")
-**Bu kutu, aşağıdaki eski bölümlerle çelişen her şeyin önündedir.** Ayrıntı gerekirse ilgili bölüme bakılır; yeni karar önce buraya yazılır.
-| | 1. Short: KATILIM (§4h) | 2. Short: HİKÂYE (§4g) |
+## ★ GÜNLÜK DÜZEN — ÖZET (29 Ara 2026, kullanıcı: "karman çorman oldu" → "etkileşim Short'ları kısaydı, sadece neon/farklı tasarım ekle dedim" → "şablon aynı kalmasın, farklı şekilde anlatalım")
+**Bu kutu, aşağıdaki eski bölümlerle çelişen her şeyin önündedir (§4h'nin "tek ekran listenin yerine katılım" kuralı dahil).** Yeni karar önce buraya yazılır.
+| | 1. Short: KISA ETKİLEŞİM | 2. Short: HİKÂYE (§4g) |
 |---|---|---|
-| Ne | İzleyici kendi sayısını/burcunu bulur (isim, doğum günü, burcundan say, yükselen…), gerçek hesap, örnek, sonuçlar tek tek, "yorumuna yaz" | Bir yer + bir saat + bir sorun, 12 burç, ortada/sonda ters köşe, "did your sign…?" |
-| Süre | 30–50 sn | 30–50 sn |
+| Ne | Kazanan kısa kalıp (072/074/079/091): 12 burç tek ekranda okunur, başlıkta ters köşe, tek yorum çağrısı | Bir yer + bir saat + bir sorun, 12 burç, ters köşe, "did your sign…?" |
+| Süre | 8–12 sn (en fazla ~15) | 30–50 sn |
 | Karakter | YOK | Sırayla: A takımı → karaktersiz → B takımı → karaktersiz (A gelene kadar A yerine B) |
-- **Her gün değişen:** çizim tarzı (iki Short farklı, son 6 videoda olmayan), mekân/obje, giriş tipi, çağrının yeri, palet royal ↔ dusk.
-- **Hiç değişmeyen:** kanal sesi (Kokoro af_nicole 0.7 + af_heart 0.3, hız 1.1), 12 burç (tek burç yok), sahte/para/sağlık vaadi yok, `tools/video_check.py` 6/6.
-- **Yasak:** yuvarlak "yıldız-halk" figürler · tek ekran 12 burç listesi haftada 1'den fazla · Manifestra'nın neon pasta/ızgarası.
+- **Kısa etkileşimde ŞABLON AYNI KALMAZ, her gün başka anlatılır:** (1) tasarım: neon çizgi, vitray, buzlu cam, 3D, kâğıt diorama, hologram, nakış, suluboya… arka arkaya aynısı yok; (2) düzen: sıralama 12→1 / #1'den başlar · kategori grupları · iki sütun versus · kademeler (S–D) · ızgara kartlar · telefon ekranı · kod çözücü — son 6'da en fazla 2; (3) açılış: burçlar her gün başka yolla gelir (yanar, düşer, yazılır, döner…); (4) anlatıcı her gün başka tek cümle söyler; (5) çağrının yeri değişir (başta / ortada / sonda / yalnız ekranda); (6) konu kalıbı değişir (§3h: saklanan duygu, eylem kartı, 2027, isim harfi/doğum günü…). 45 sn'lik hesaplama/katılım Short'u (097, 099 türü) günlük düzende YOK.
+- **Hiç değişmeyen:** kanal sesi (Kokoro af_nicole 0.7 + af_heart 0.3, hız 1.1), 12 burç (tek burç yok), mor palet royal ↔ dusk sırayla, sahte/para/sağlık vaadi yok, `tools/video_check.py` 6/6.
+- **Yasak:** yuvarlak "yıldız-halk" figürler · Manifestra'nın neon pasta/ızgarası · iki gün üst üste aynı tasarım ya da aynı düzen.
 - **Her Short'ta:** sabit yorum + "İlgili video" = en yeni uzun video (şu an L16) · açıklamada "Full reading for every sign on my channel" + follow.
 - **Kim yapar:** Shorts = bu bulut oturumu (her gün 10:47) · uzun video = "Uzun Videolar" oturumu · arşiv = Mac `tools/mac_archive.sh` (archive-media dalından).
-- **Açık sorular:** ayrı etkileşim Short'u (kart seç, haftalık aşk açılımı #4) geri gelsin mi · A takımı karakter dosyaları buluta gönderilecek.
+- **Bekleyen:** A takımı karakter dosyaları buluta gönderilecek.
 
 ## 0. HEDEF: 1 ŞUBAT 2027'YE KADAR 1000 ABONE + 4000 SAAT (24 Ara 2026, kullanıcı: "önceliği viral uzun videoya veriyorum… günde 2 tane sadece abone/izlenme/etkileşim kasan viral Shorts… 1 ay içinde 1 Şubat'a kadar 1000 abone 4000 saat")
 **Bu bölüm aşağıdaki her kuralın önündedir (§3b günde 3 Short → günde 2; uzun video artık 1. öncelik).** Ses, palet, sahte vaat yasağı, §2 tekrar etmeme, §3e/§3f/§3g aynen geçerli.
