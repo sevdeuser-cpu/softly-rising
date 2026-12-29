@@ -1,0 +1,6108 @@
+{
+ "duration": 654.957,
+ "segments": [
+  {
+   "id": "in1",
+   "text": "Venus rules Libra. Venus is the planet of love. So why isn't Libra at the top of 2027?",
+   "pre": 0.6,
+   "start": 0.72,
+   "end": 10.445,
+   "words": [
+    {
+     "w": "Venus",
+     "t": 0.72
+    },
+    {
+     "w": "rules",
+     "t": 1.333
+    },
+    {
+     "w": "Libra.",
+     "t": 1.947
+    },
+    {
+     "w": "Venus",
+     "t": 2.823
+    },
+    {
+     "w": "is",
+     "t": 3.436
+    },
+    {
+     "w": "the",
+     "t": 3.787
+    },
+    {
+     "w": "planet",
+     "t": 4.225
+    },
+    {
+     "w": "of",
+     "t": 4.926
+    },
+    {
+     "w": "love.",
+     "t": 5.276
+    },
+    {
+     "w": "So",
+     "t": 6.065
+    },
+    {
+     "w": "why",
+     "t": 6.415
+    },
+    {
+     "w": "isn't",
+     "t": 6.853
+    },
+    {
+     "w": "Libra",
+     "t": 7.466
+    },
+    {
+     "w": "at",
+     "t": 8.08
+    },
+    {
+     "w": "the",
+     "t": 8.43
+    },
+    {
+     "w": "top",
+     "t": 8.868
+    },
+    {
+     "w": "of",
+     "t": 9.306
+    },
+    {
+     "w": "2027?",
+     "t": 9.657
+    }
+   ]
+  },
+  {
+   "id": "in2",
+   "text": "This year, six signs get the biggest love windows in the sky.",
+   "start": 10.745,
+   "end": 14.865,
+   "words": [
+    {
+     "w": "This",
+     "t": 10.745
+    },
+    {
+     "w": "year,",
+     "t": 11.062
+    },
+    {
+     "w": "six",
+     "t": 11.537
+    },
+    {
+     "w": "signs",
+     "t": 11.802
+    },
+    {
+     "w": "get",
+     "t": 12.171
+    },
+    {
+     "w": "the",
+     "t": 12.435
+    },
+    {
+     "w": "biggest",
+     "t": 12.699
+    },
+    {
+     "w": "love",
+     "t": 13.175
+    },
+    {
+     "w": "windows",
+     "t": 13.492
+    },
+    {
+     "w": "in",
+     "t": 13.967
+    },
+    {
+     "w": "the",
+     "t": 14.178
+    },
+    {
+     "w": "sky.",
+     "t": 14.442
+    }
+   ]
+  },
+  {
+   "id": "in3",
+   "text": "I'll count them down, and I'll tell you the exact days.",
+   "start": 15.165,
+   "end": 18.751,
+   "words": [
+    {
+     "w": "I'll",
+     "t": 15.165
+    },
+    {
+     "w": "count",
+     "t": 15.468
+    },
+    {
+     "w": "them",
+     "t": 15.821
+    },
+    {
+     "w": "down,",
+     "t": 16.124
+    },
+    {
+     "w": "and",
+     "t": 16.579
+    },
+    {
+     "w": "I'll",
+     "t": 16.832
+    },
+    {
+     "w": "tell",
+     "t": 17.135
+    },
+    {
+     "w": "you",
+     "t": 17.438
+    },
+    {
+     "w": "the",
+     "t": 17.691
+    },
+    {
+     "w": "exact",
+     "t": 17.943
+    },
+    {
+     "w": "days.",
+     "t": 18.297
+    }
+   ]
+  },
+  {
+   "id": "in4",
+   "text": "And the other six? You get your dates too, right in the middle, so nobody leaves empty-handed.",
+   "start": 19.051,
+   "end": 25.642,
+   "words": [
+    {
+     "w": "And",
+     "t": 19.051
+    },
+    {
+     "w": "the",
+     "t": 19.328
+    },
+    {
+     "w": "other",
+     "t": 19.605
+    },
+    {
+     "w": "six?",
+     "t": 19.993
+    },
+    {
+     "w": "You",
+     "t": 20.436
+    },
+    {
+     "w": "get",
+     "t": 20.713
+    },
+    {
+     "w": "your",
+     "t": 20.99
+    },
+    {
+     "w": "dates",
+     "t": 21.322
+    },
+    {
+     "w": "too,",
+     "t": 21.71
+    },
+    {
+     "w": "right",
+     "t": 22.153
+    },
+    {
+     "w": "in",
+     "t": 22.54
+    },
+    {
+     "w": "the",
+     "t": 22.762
+    },
+    {
+     "w": "middle,",
+     "t": 23.039
+    },
+    {
+     "w": "so",
+     "t": 23.648
+    },
+    {
+     "w": "nobody",
+     "t": 23.87
+    },
+    {
+     "w": "leaves",
+     "t": 24.313
+    },
+    {
+     "w": "empty-handed.",
+     "t": 24.756
+    }
+   ]
+  },
+  {
+   "id": "in5",
+   "text": "Listen for your Sun sign, and your rising sign if you know it.",
+   "start": 25.942,
+   "end": 30.339,
+   "words": [
+    {
+     "w": "Listen",
+     "t": 25.942
+    },
+    {
+     "w": "for",
+     "t": 26.381
+    },
+    {
+     "w": "your",
+     "t": 26.656
+    },
+    {
+     "w": "Sun",
+     "t": 26.986
+    },
+    {
+     "w": "sign,",
+     "t": 27.261
+    },
+    {
+     "w": "and",
+     "t": 27.755
+    },
+    {
+     "w": "your",
+     "t": 28.03
+    },
+    {
+     "w": "rising",
+     "t": 28.36
+    },
+    {
+     "w": "sign",
+     "t": 28.8
+    },
+    {
+     "w": "if",
+     "t": 29.129
+    },
+    {
+     "w": "you",
+     "t": 29.349
+    },
+    {
+     "w": "know",
+     "t": 29.624
+    },
+    {
+     "w": "it.",
+     "t": 29.954
+    }
+   ]
+  },
+  {
+   "id": "in6",
+   "text": "Every date in this video comes from the real 2027 sky. Let's open the calendar.",
+   "start": 30.639,
+   "end": 38.605,
+   "words": [
+    {
+     "w": "Every",
+     "t": 30.639
+    },
+    {
+     "w": "date",
+     "t": 31.202
+    },
+    {
+     "w": "in",
+     "t": 31.685
+    },
+    {
+     "w": "this",
+     "t": 32.007
+    },
+    {
+     "w": "video",
+     "t": 32.489
+    },
+    {
+     "w": "comes",
+     "t": 33.053
+    },
+    {
+     "w": "from",
+     "t": 33.616
+    },
+    {
+     "w": "the",
+     "t": 34.099
+    },
+    {
+     "w": "real",
+     "t": 34.501
+    },
+    {
+     "w": "2027",
+     "t": 34.984
+    },
+    {
+     "w": "sky.",
+     "t": 35.467
+    },
+    {
+     "w": "Let's",
+     "t": 36.111
+    },
+    {
+     "w": "open",
+     "t": 36.674
+    },
+    {
+     "w": "the",
+     "t": 37.157
+    },
+    {
+     "w": "calendar.",
+     "t": 37.559
+    }
+   ]
+  },
+  {
+   "id": "in7",
+   "text": "Here's how to use this video: when your sign comes up, look for the date stamp. That's your window.",
+   "start": 38.905,
+   "end": 45.977,
+   "words": [
+    {
+     "w": "Here's",
+     "t": 38.905
+    },
+    {
+     "w": "how",
+     "t": 39.361
+    },
+    {
+     "w": "to",
+     "t": 39.647
+    },
+    {
+     "w": "use",
+     "t": 39.875
+    },
+    {
+     "w": "this",
+     "t": 40.16
+    },
+    {
+     "w": "video:",
+     "t": 40.502
+    },
+    {
+     "w": "when",
+     "t": 40.901
+    },
+    {
+     "w": "your",
+     "t": 41.243
+    },
+    {
+     "w": "sign",
+     "t": 41.586
+    },
+    {
+     "w": "comes",
+     "t": 41.928
+    },
+    {
+     "w": "up,",
+     "t": 42.327
+    },
+    {
+     "w": "look",
+     "t": 42.726
+    },
+    {
+     "w": "for",
+     "t": 43.068
+    },
+    {
+     "w": "the",
+     "t": 43.354
+    },
+    {
+     "w": "date",
+     "t": 43.639
+    },
+    {
+     "w": "stamp.",
+     "t": 43.981
+    },
+    {
+     "w": "That's",
+     "t": 44.551
+    },
+    {
+     "w": "your",
+     "t": 45.007
+    },
+    {
+     "w": "window.",
+     "t": 45.35
+    }
+   ]
+  },
+  {
+   "id": "in8",
+   "text": "Save it, screenshot it, put it in your phone.",
+   "start": 46.277,
+   "end": 48.979,
+   "words": [
+    {
+     "w": "Save",
+     "t": 46.277
+    },
+    {
+     "w": "it,",
+     "t": 46.543
+    },
+    {
+     "w": "screenshot",
+     "t": 46.853
+    },
+    {
+     "w": "it,",
+     "t": 47.384
+    },
+    {
+     "w": "put",
+     "t": 47.694
+    },
+    {
+     "w": "it",
+     "t": 47.916
+    },
+    {
+     "w": "in",
+     "t": 48.093
+    },
+    {
+     "w": "your",
+     "t": 48.27
+    },
+    {
+     "w": "phone.",
+     "t": 48.536
+    }
+   ]
+  },
+  {
+   "id": "le1",
+   "text": "For the first half of 2027, the luckiest planet, Jupiter, is sitting in Leo's own sign.",
+   "pre": 1.0,
+   "start": 50.279,
+   "end": 58.629,
+   "words": [
+    {
+     "w": "For",
+     "t": 50.279
+    },
+    {
+     "w": "the",
+     "t": 50.652
+    },
+    {
+     "w": "first",
+     "t": 51.025
+    },
+    {
+     "w": "half",
+     "t": 51.546
+    },
+    {
+     "w": "of",
+     "t": 51.994
+    },
+    {
+     "w": "2027,",
+     "t": 52.292
+    },
+    {
+     "w": "the",
+     "t": 52.963
+    },
+    {
+     "w": "luckiest",
+     "t": 53.336
+    },
+    {
+     "w": "planet,",
+     "t": 54.081
+    },
+    {
+     "w": "Jupiter,",
+     "t": 54.901
+    },
+    {
+     "w": "is",
+     "t": 55.796
+    },
+    {
+     "w": "sitting",
+     "t": 56.094
+    },
+    {
+     "w": "in",
+     "t": 56.765
+    },
+    {
+     "w": "Leo's",
+     "t": 57.063
+    },
+    {
+     "w": "own",
+     "t": 57.585
+    },
+    {
+     "w": "sign.",
+     "t": 57.958
+    }
+   ]
+  },
+  {
+   "id": "le2",
+   "text": "Jupiter doesn't hand you a person. It hands you a bigger version of yourself, and that's who people notice.",
+   "start": 58.929,
+   "end": 66.491,
+   "words": [
+    {
+     "w": "Jupiter",
+     "t": 58.929
+    },
+    {
+     "w": "doesn't",
+     "t": 59.441
+    },
+    {
+     "w": "hand",
+     "t": 59.952
+    },
+    {
+     "w": "you",
+     "t": 60.293
+    },
+    {
+     "w": "a",
+     "t": 60.578
+    },
+    {
+     "w": "person.",
+     "t": 60.748
+    },
+    {
+     "w": "It",
+     "t": 61.374
+    },
+    {
+     "w": "hands",
+     "t": 61.601
+    },
+    {
+     "w": "you",
+     "t": 61.999
+    },
+    {
+     "w": "a",
+     "t": 62.283
+    },
+    {
+     "w": "bigger",
+     "t": 62.454
+    },
+    {
+     "w": "version",
+     "t": 62.909
+    },
+    {
+     "w": "of",
+     "t": 63.421
+    },
+    {
+     "w": "yourself,",
+     "t": 63.648
+    },
+    {
+     "w": "and",
+     "t": 64.387
+    },
+    {
+     "w": "that's",
+     "t": 64.672
+    },
+    {
+     "w": "who",
+     "t": 65.126
+    },
+    {
+     "w": "people",
+     "t": 65.411
+    },
+    {
+     "w": "notice.",
+     "t": 65.866
+    }
+   ]
+  },
+  {
+   "id": "le3",
+   "text": "Leo loves big and out loud. Warm, generous, the first to clap for you.",
+   "start": 66.791,
+   "end": 72.809,
+   "words": [
+    {
+     "w": "Leo",
+     "t": 66.791
+    },
+    {
+     "w": "loves",
+     "t": 67.115
+    },
+    {
+     "w": "big",
+     "t": 67.568
+    },
+    {
+     "w": "and",
+     "t": 67.891
+    },
+    {
+     "w": "out",
+     "t": 68.215
+    },
+    {
+     "w": "loud.",
+     "t": 68.538
+    },
+    {
+     "w": "Warm,",
+     "t": 69.121
+    },
+    {
+     "w": "generous,",
+     "t": 69.703
+    },
+    {
+     "w": "the",
+     "t": 70.544
+    },
+    {
+     "w": "first",
+     "t": 70.868
+    },
+    {
+     "w": "to",
+     "t": 71.321
+    },
+    {
+     "w": "clap",
+     "t": 71.58
+    },
+    {
+     "w": "for",
+     "t": 71.968
+    },
+    {
+     "w": "you.",
+     "t": 72.291
+    }
+   ]
+  },
+  {
+   "id": "le4",
+   "text": "The risk is falling for applause instead of a person.",
+   "start": 73.109,
+   "end": 76.792,
+   "words": [
+    {
+     "w": "The",
+     "t": 73.109
+    },
+    {
+     "w": "risk",
+     "t": 73.388
+    },
+    {
+     "w": "is",
+     "t": 73.723
+    },
+    {
+     "w": "falling",
+     "t": 73.946
+    },
+    {
+     "w": "for",
+     "t": 74.448
+    },
+    {
+     "w": "applause",
+     "t": 74.727
+    },
+    {
+     "w": "instead",
+     "t": 75.285
+    },
+    {
+     "w": "of",
+     "t": 75.787
+    },
+    {
+     "w": "a",
+     "t": 76.011
+    },
+    {
+     "w": "person.",
+     "t": 76.178
+    }
+   ]
+  },
+  {
+   "id": "le5",
+   "text": "This year, Jupiter helps you tell the difference. The one worth keeping is still clapping when nobody else is watching.",
+   "start": 77.092,
+   "end": 85.595,
+   "words": [
+    {
+     "w": "This",
+     "t": 77.092
+    },
+    {
+     "w": "year,",
+     "t": 77.441
+    },
+    {
+     "w": "Jupiter",
+     "t": 77.965
+    },
+    {
+     "w": "helps",
+     "t": 78.49
+    },
+    {
+     "w": "you",
+     "t": 78.897
+    },
+    {
+     "w": "tell",
+     "t": 79.189
+    },
+    {
+     "w": "the",
+     "t": 79.538
+    },
+    {
+     "w": "difference.",
+     "t": 79.829
+    },
+    {
+     "w": "The",
+     "t": 80.703
+    },
+    {
+     "w": "one",
+     "t": 80.994
+    },
+    {
+     "w": "worth",
+     "t": 81.285
+    },
+    {
+     "w": "keeping",
+     "t": 81.693
+    },
+    {
+     "w": "is",
+     "t": 82.217
+    },
+    {
+     "w": "still",
+     "t": 82.45
+    },
+    {
+     "w": "clapping",
+     "t": 82.858
+    },
+    {
+     "w": "when",
+     "t": 83.44
+    },
+    {
+     "w": "nobody",
+     "t": 83.79
+    },
+    {
+     "w": "else",
+     "t": 84.256
+    },
+    {
+     "w": "is",
+     "t": 84.605
+    },
+    {
+     "w": "watching.",
+     "t": 84.838
+    }
+   ]
+  },
+  {
+   "id": "le6",
+   "text": "On February sixth, an eclipse lands in your house of partners. Someone new walks in, or someone familiar stops hiding.",
+   "start": 85.895,
+   "end": 95.648,
+   "words": [
+    {
+     "w": "On",
+     "t": 85.895
+    },
+    {
+     "w": "February",
+     "t": 86.161
+    },
+    {
+     "w": "sixth,",
+     "t": 86.824
+    },
+    {
+     "w": "an",
+     "t": 87.487
+    },
+    {
+     "w": "eclipse",
+     "t": 87.753
+    },
+    {
+     "w": "lands",
+     "t": 88.35
+    },
+    {
+     "w": "in",
+     "t": 88.814
+    },
+    {
+     "w": "your",
+     "t": 89.08
+    },
+    {
+     "w": "house",
+     "t": 89.478
+    },
+    {
+     "w": "of",
+     "t": 89.942
+    },
+    {
+     "w": "partners.",
+     "t": 90.208
+    },
+    {
+     "w": "Someone",
+     "t": 91.07
+    },
+    {
+     "w": "new",
+     "t": 91.667
+    },
+    {
+     "w": "walks",
+     "t": 91.999
+    },
+    {
+     "w": "in,",
+     "t": 92.463
+    },
+    {
+     "w": "or",
+     "t": 92.928
+    },
+    {
+     "w": "someone",
+     "t": 93.193
+    },
+    {
+     "w": "familiar",
+     "t": 93.79
+    },
+    {
+     "w": "stops",
+     "t": 94.454
+    },
+    {
+     "w": "hiding.",
+     "t": 94.918
+    }
+   ]
+  },
+  {
+   "id": "le7",
+   "text": "Then on August second, a total eclipse falls right in Leo.",
+   "start": 95.948,
+   "end": 100.544,
+   "words": [
+    {
+     "w": "Then",
+     "t": 95.948
+    },
+    {
+     "w": "on",
+     "t": 96.321
+    },
+    {
+     "w": "August",
+     "t": 96.569
+    },
+    {
+     "w": "second,",
+     "t": 97.066
+    },
+    {
+     "w": "a",
+     "t": 97.749
+    },
+    {
+     "w": "total",
+     "t": 97.936
+    },
+    {
+     "w": "eclipse",
+     "t": 98.37
+    },
+    {
+     "w": "falls",
+     "t": 98.929
+    },
+    {
+     "w": "right",
+     "t": 99.364
+    },
+    {
+     "w": "in",
+     "t": 99.799
+    },
+    {
+     "w": "Leo.",
+     "t": 100.047
+    }
+   ]
+  },
+  {
+   "id": "le8",
+   "text": "This one is about you, not them: the year you stop waiting to be picked, and pick.",
+   "start": 100.844,
+   "end": 106.646,
+   "words": [
+    {
+     "w": "This",
+     "t": 100.844
+    },
+    {
+     "w": "one",
+     "t": 101.176
+    },
+    {
+     "w": "is",
+     "t": 101.452
+    },
+    {
+     "w": "about",
+     "t": 101.673
+    },
+    {
+     "w": "you,",
+     "t": 102.06
+    },
+    {
+     "w": "not",
+     "t": 102.502
+    },
+    {
+     "w": "them:",
+     "t": 102.778
+    },
+    {
+     "w": "the",
+     "t": 103.11
+    },
+    {
+     "w": "year",
+     "t": 103.386
+    },
+    {
+     "w": "you",
+     "t": 103.718
+    },
+    {
+     "w": "stop",
+     "t": 103.994
+    },
+    {
+     "w": "waiting",
+     "t": 104.326
+    },
+    {
+     "w": "to",
+     "t": 104.823
+    },
+    {
+     "w": "be",
+     "t": 105.044
+    },
+    {
+     "w": "picked,",
+     "t": 105.265
+    },
+    {
+     "w": "and",
+     "t": 105.873
+    },
+    {
+     "w": "pick.",
+     "t": 106.149
+    }
+   ]
+  },
+  {
+   "id": "le9",
+   "text": "And from late July to August twentieth, Venus joins you. Warmth returns, the kind you don't have to perform.",
+   "start": 106.946,
+   "end": 115.58,
+   "words": [
+    {
+     "w": "And",
+     "t": 106.946
+    },
+    {
+     "w": "from",
+     "t": 107.264
+    },
+    {
+     "w": "late",
+     "t": 107.645
+    },
+    {
+     "w": "July",
+     "t": 108.026
+    },
+    {
+     "w": "to",
+     "t": 108.407
+    },
+    {
+     "w": "August",
+     "t": 108.66
+    },
+    {
+     "w": "twentieth,",
+     "t": 109.168
+    },
+    {
+     "w": "Venus",
+     "t": 110.057
+    },
+    {
+     "w": "joins",
+     "t": 110.501
+    },
+    {
+     "w": "you.",
+     "t": 110.946
+    },
+    {
+     "w": "Warmth",
+     "t": 111.454
+    },
+    {
+     "w": "returns,",
+     "t": 111.962
+    },
+    {
+     "w": "the",
+     "t": 112.723
+    },
+    {
+     "w": "kind",
+     "t": 113.041
+    },
+    {
+     "w": "you",
+     "t": 113.422
+    },
+    {
+     "w": "don't",
+     "t": 113.739
+    },
+    {
+     "w": "have",
+     "t": 114.183
+    },
+    {
+     "w": "to",
+     "t": 114.564
+    },
+    {
+     "w": "perform.",
+     "t": 114.818
+    }
+   ]
+  },
+  {
+   "id": "le10",
+   "text": "And before all that, from January seventh to early February, Venus crosses your house of romance.",
+   "start": 115.88,
+   "end": 123.327,
+   "words": [
+    {
+     "w": "And",
+     "t": 115.88
+    },
+    {
+     "w": "before",
+     "t": 116.19
+    },
+    {
+     "w": "all",
+     "t": 116.687
+    },
+    {
+     "w": "that,",
+     "t": 116.997
+    },
+    {
+     "w": "from",
+     "t": 117.555
+    },
+    {
+     "w": "January",
+     "t": 117.928
+    },
+    {
+     "w": "seventh",
+     "t": 118.486
+    },
+    {
+     "w": "to",
+     "t": 119.045
+    },
+    {
+     "w": "early",
+     "t": 119.293
+    },
+    {
+     "w": "February,",
+     "t": 119.727
+    },
+    {
+     "w": "Venus",
+     "t": 120.534
+    },
+    {
+     "w": "crosses",
+     "t": 120.969
+    },
+    {
+     "w": "your",
+     "t": 121.527
+    },
+    {
+     "w": "house",
+     "t": 121.899
+    },
+    {
+     "w": "of",
+     "t": 122.334
+    },
+    {
+     "w": "romance.",
+     "t": 122.582
+    }
+   ]
+  },
+  {
+   "id": "le11",
+   "text": "Leo, your love windows: January for the spark, August for the decision.",
+   "start": 123.627,
+   "end": 129.183,
+   "words": [
+    {
+     "w": "Leo,",
+     "t": 123.627
+    },
+    {
+     "w": "your",
+     "t": 124.126
+    },
+    {
+     "w": "love",
+     "t": 124.501
+    },
+    {
+     "w": "windows:",
+     "t": 124.875
+    },
+    {
+     "w": "January",
+     "t": 125.437
+    },
+    {
+     "w": "for",
+     "t": 125.999
+    },
+    {
+     "w": "the",
+     "t": 126.311
+    },
+    {
+     "w": "spark,",
+     "t": 126.623
+    },
+    {
+     "w": "August",
+     "t": 127.247
+    },
+    {
+     "w": "for",
+     "t": 127.747
+    },
+    {
+     "w": "the",
+     "t": 128.059
+    },
+    {
+     "w": "decision.",
+     "t": 128.371
+    }
+   ]
+  },
+  {
+   "id": "vi1",
+   "text": "Virgo, what if the right person sees the unfinished version of you, and stays?",
+   "pre": 1.0,
+   "start": 130.483,
+   "end": 135.762,
+   "words": [
+    {
+     "w": "Virgo,",
+     "t": 130.483
+    },
+    {
+     "w": "what",
+     "t": 131.016
+    },
+    {
+     "w": "if",
+     "t": 131.336
+    },
+    {
+     "w": "the",
+     "t": 131.549
+    },
+    {
+     "w": "right",
+     "t": 131.816
+    },
+    {
+     "w": "person",
+     "t": 132.189
+    },
+    {
+     "w": "sees",
+     "t": 132.616
+    },
+    {
+     "w": "the",
+     "t": 132.936
+    },
+    {
+     "w": "unfinished",
+     "t": 133.202
+    },
+    {
+     "w": "version",
+     "t": 133.842
+    },
+    {
+     "w": "of",
+     "t": 134.322
+    },
+    {
+     "w": "you,",
+     "t": 134.535
+    },
+    {
+     "w": "and",
+     "t": 134.962
+    },
+    {
+     "w": "stays?",
+     "t": 135.228
+    }
+   ]
+  },
+  {
+   "id": "vi2",
+   "text": "On July twenty-sixth, Jupiter moves into Virgo and stays there for the rest of the year.",
+   "start": 136.062,
+   "end": 142.801,
+   "words": [
+    {
+     "w": "On",
+     "t": 136.062
+    },
+    {
+     "w": "July",
+     "t": 136.311
+    },
+    {
+     "w": "twenty-sixth,",
+     "t": 136.686
+    },
+    {
+     "w": "Jupiter",
+     "t": 137.684
+    },
+    {
+     "w": "moves",
+     "t": 138.246
+    },
+    {
+     "w": "into",
+     "t": 138.683
+    },
+    {
+     "w": "Virgo",
+     "t": 139.057
+    },
+    {
+     "w": "and",
+     "t": 139.494
+    },
+    {
+     "w": "stays",
+     "t": 139.806
+    },
+    {
+     "w": "there",
+     "t": 140.243
+    },
+    {
+     "w": "for",
+     "t": 140.679
+    },
+    {
+     "w": "the",
+     "t": 140.991
+    },
+    {
+     "w": "rest",
+     "t": 141.303
+    },
+    {
+     "w": "of",
+     "t": 141.678
+    },
+    {
+     "w": "the",
+     "t": 141.927
+    },
+    {
+     "w": "year.",
+     "t": 142.239
+    }
+   ]
+  },
+  {
+   "id": "vi3",
+   "text": "That's the planet of growth standing in your doorway for months.",
+   "start": 143.101,
+   "end": 147.228,
+   "words": [
+    {
+     "w": "That's",
+     "t": 143.101
+    },
+    {
+     "w": "the",
+     "t": 143.524
+    },
+    {
+     "w": "planet",
+     "t": 143.789
+    },
+    {
+     "w": "of",
+     "t": 144.212
+    },
+    {
+     "w": "growth",
+     "t": 144.424
+    },
+    {
+     "w": "standing",
+     "t": 144.847
+    },
+    {
+     "w": "in",
+     "t": 145.376
+    },
+    {
+     "w": "your",
+     "t": 145.588
+    },
+    {
+     "w": "doorway",
+     "t": 145.905
+    },
+    {
+     "w": "for",
+     "t": 146.382
+    },
+    {
+     "w": "months.",
+     "t": 146.646
+    }
+   ]
+  },
+  {
+   "id": "vi4",
+   "text": "And on August twenty-sixth, Venus and Jupiter meet in your sign. It's the only time the two of them meet all year.",
+   "start": 147.528,
+   "end": 156.74,
+   "words": [
+    {
+     "w": "And",
+     "t": 147.528
+    },
+    {
+     "w": "on",
+     "t": 147.853
+    },
+    {
+     "w": "August",
+     "t": 148.112
+    },
+    {
+     "w": "twenty-sixth,",
+     "t": 148.631
+    },
+    {
+     "w": "Venus",
+     "t": 149.669
+    },
+    {
+     "w": "and",
+     "t": 150.123
+    },
+    {
+     "w": "Jupiter",
+     "t": 150.448
+    },
+    {
+     "w": "meet",
+     "t": 151.031
+    },
+    {
+     "w": "in",
+     "t": 151.421
+    },
+    {
+     "w": "your",
+     "t": 151.68
+    },
+    {
+     "w": "sign.",
+     "t": 152.069
+    },
+    {
+     "w": "It's",
+     "t": 152.653
+    },
+    {
+     "w": "the",
+     "t": 153.042
+    },
+    {
+     "w": "only",
+     "t": 153.367
+    },
+    {
+     "w": "time",
+     "t": 153.756
+    },
+    {
+     "w": "the",
+     "t": 154.145
+    },
+    {
+     "w": "two",
+     "t": 154.47
+    },
+    {
+     "w": "of",
+     "t": 154.794
+    },
+    {
+     "w": "them",
+     "t": 155.053
+    },
+    {
+     "w": "meet",
+     "t": 155.443
+    },
+    {
+     "w": "all",
+     "t": 155.832
+    },
+    {
+     "w": "year.",
+     "t": 156.156
+    }
+   ]
+  },
+  {
+   "id": "vi5",
+   "text": "Astrologers say Venus feels shy in Virgo. It loves through details: the tea made just right, the thing you mentioned once.",
+   "start": 157.04,
+   "end": 167.259,
+   "words": [
+    {
+     "w": "Astrologers",
+     "t": 157.04
+    },
+    {
+     "w": "say",
+     "t": 157.932
+    },
+    {
+     "w": "Venus",
+     "t": 158.275
+    },
+    {
+     "w": "feels",
+     "t": 158.755
+    },
+    {
+     "w": "shy",
+     "t": 159.235
+    },
+    {
+     "w": "in",
+     "t": 159.578
+    },
+    {
+     "w": "Virgo.",
+     "t": 159.852
+    },
+    {
+     "w": "It",
+     "t": 160.538
+    },
+    {
+     "w": "loves",
+     "t": 160.812
+    },
+    {
+     "w": "through",
+     "t": 161.292
+    },
+    {
+     "w": "details:",
+     "t": 161.91
+    },
+    {
+     "w": "the",
+     "t": 162.527
+    },
+    {
+     "w": "tea",
+     "t": 162.87
+    },
+    {
+     "w": "made",
+     "t": 163.213
+    },
+    {
+     "w": "just",
+     "t": 163.624
+    },
+    {
+     "w": "right,",
+     "t": 164.036
+    },
+    {
+     "w": "the",
+     "t": 164.722
+    },
+    {
+     "w": "thing",
+     "t": 165.065
+    },
+    {
+     "w": "you",
+     "t": 165.545
+    },
+    {
+     "w": "mentioned",
+     "t": 165.888
+    },
+    {
+     "w": "once.",
+     "t": 166.642
+    }
+   ]
+  },
+  {
+   "id": "vi6",
+   "text": "In 2027, let someone see those details as love, not as a checklist.",
+   "start": 167.559,
+   "end": 174.622,
+   "words": [
+    {
+     "w": "In",
+     "t": 167.559
+    },
+    {
+     "w": "2027,",
+     "t": 167.884
+    },
+    {
+     "w": "let",
+     "t": 168.615
+    },
+    {
+     "w": "someone",
+     "t": 169.021
+    },
+    {
+     "w": "see",
+     "t": 169.751
+    },
+    {
+     "w": "those",
+     "t": 170.157
+    },
+    {
+     "w": "details",
+     "t": 170.726
+    },
+    {
+     "w": "as",
+     "t": 171.456
+    },
+    {
+     "w": "love,",
+     "t": 171.781
+    },
+    {
+     "w": "not",
+     "t": 172.512
+    },
+    {
+     "w": "as",
+     "t": 172.918
+    },
+    {
+     "w": "a",
+     "t": 173.242
+    },
+    {
+     "w": "checklist.",
+     "t": 173.486
+    }
+   ]
+  },
+  {
+   "id": "vi7",
+   "text": "Virgo usually waits until they're sure. Sure about the person, the timing, the plan.",
+   "start": 174.922,
+   "end": 181.741,
+   "words": [
+    {
+     "w": "Virgo",
+     "t": 174.922
+    },
+    {
+     "w": "usually",
+     "t": 175.369
+    },
+    {
+     "w": "waits",
+     "t": 175.942
+    },
+    {
+     "w": "until",
+     "t": 176.388
+    },
+    {
+     "w": "they're",
+     "t": 176.834
+    },
+    {
+     "w": "sure.",
+     "t": 177.408
+    },
+    {
+     "w": "Sure",
+     "t": 177.981
+    },
+    {
+     "w": "about",
+     "t": 178.363
+    },
+    {
+     "w": "the",
+     "t": 178.809
+    },
+    {
+     "w": "person,",
+     "t": 179.128
+    },
+    {
+     "w": "the",
+     "t": 179.829
+    },
+    {
+     "w": "timing,",
+     "t": 180.148
+    },
+    {
+     "w": "the",
+     "t": 180.849
+    },
+    {
+     "w": "plan.",
+     "t": 181.167
+    }
+   ]
+  },
+  {
+   "id": "vi8",
+   "text": "2027 doesn't wait that long. Jupiter rewards the version of you that tries before you feel ready.",
+   "start": 182.041,
+   "end": 191.197,
+   "words": [
+    {
+     "w": "2027",
+     "t": 182.041
+    },
+    {
+     "w": "doesn't",
+     "t": 182.502
+    },
+    {
+     "w": "wait",
+     "t": 183.195
+    },
+    {
+     "w": "that",
+     "t": 183.657
+    },
+    {
+     "w": "long.",
+     "t": 184.118
+    },
+    {
+     "w": "Jupiter",
+     "t": 184.811
+    },
+    {
+     "w": "rewards",
+     "t": 185.503
+    },
+    {
+     "w": "the",
+     "t": 186.196
+    },
+    {
+     "w": "version",
+     "t": 186.58
+    },
+    {
+     "w": "of",
+     "t": 187.273
+    },
+    {
+     "w": "you",
+     "t": 187.581
+    },
+    {
+     "w": "that",
+     "t": 187.966
+    },
+    {
+     "w": "tries",
+     "t": 188.427
+    },
+    {
+     "w": "before",
+     "t": 188.966
+    },
+    {
+     "w": "you",
+     "t": 189.581
+    },
+    {
+     "w": "feel",
+     "t": 189.966
+    },
+    {
+     "w": "ready.",
+     "t": 190.428
+    }
+   ]
+  },
+  {
+   "id": "vi9",
+   "text": "One more date: late March to April twentieth, Venus crosses your house of partners.",
+   "start": 191.497,
+   "end": 197.876,
+   "words": [
+    {
+     "w": "One",
+     "t": 191.497
+    },
+    {
+     "w": "more",
+     "t": 191.813
+    },
+    {
+     "w": "date:",
+     "t": 192.192
+    },
+    {
+     "w": "late",
+     "t": 192.571
+    },
+    {
+     "w": "March",
+     "t": 192.95
+    },
+    {
+     "w": "to",
+     "t": 193.392
+    },
+    {
+     "w": "April",
+     "t": 193.645
+    },
+    {
+     "w": "twentieth,",
+     "t": 194.087
+    },
+    {
+     "w": "Venus",
+     "t": 194.971
+    },
+    {
+     "w": "crosses",
+     "t": 195.413
+    },
+    {
+     "w": "your",
+     "t": 195.981
+    },
+    {
+     "w": "house",
+     "t": 196.36
+    },
+    {
+     "w": "of",
+     "t": 196.802
+    },
+    {
+     "w": "partners.",
+     "t": 197.055
+    }
+   ]
+  },
+  {
+   "id": "vi10",
+   "text": "A good month to say what you want out loud.",
+   "start": 198.176,
+   "end": 200.839,
+   "words": [
+    {
+     "w": "A",
+     "t": 198.176
+    },
+    {
+     "w": "good",
+     "t": 198.319
+    },
+    {
+     "w": "month",
+     "t": 198.604
+    },
+    {
+     "w": "to",
+     "t": 198.937
+    },
+    {
+     "w": "say",
+     "t": 199.127
+    },
+    {
+     "w": "what",
+     "t": 199.365
+    },
+    {
+     "w": "you",
+     "t": 199.65
+    },
+    {
+     "w": "want",
+     "t": 199.888
+    },
+    {
+     "w": "out",
+     "t": 200.174
+    },
+    {
+     "w": "loud.",
+     "t": 200.411
+    }
+   ]
+  },
+  {
+   "id": "ar1",
+   "text": "Aries doesn't wait for love. Aries goes and gets it.",
+   "pre": 1.0,
+   "start": 202.139,
+   "end": 206.393,
+   "words": [
+    {
+     "w": "Aries",
+     "t": 202.139
+    },
+    {
+     "w": "doesn't",
+     "t": 202.584
+    },
+    {
+     "w": "wait",
+     "t": 203.155
+    },
+    {
+     "w": "for",
+     "t": 203.536
+    },
+    {
+     "w": "love.",
+     "t": 203.854
+    },
+    {
+     "w": "Aries",
+     "t": 204.425
+    },
+    {
+     "w": "goes",
+     "t": 204.87
+    },
+    {
+     "w": "and",
+     "t": 205.25
+    },
+    {
+     "w": "gets",
+     "t": 205.568
+    },
+    {
+     "w": "it.",
+     "t": 205.949
+    }
+   ]
+  },
+  {
+   "id": "ar2",
+   "text": "And until late July, Jupiter is in your house of romance. Dates, flirting, fun, the yes-without-a-plan kind of year.",
+   "start": 206.693,
+   "end": 216.348,
+   "words": [
+    {
+     "w": "And",
+     "t": 206.693
+    },
+    {
+     "w": "until",
+     "t": 207.026
+    },
+    {
+     "w": "late",
+     "t": 207.492
+    },
+    {
+     "w": "July,",
+     "t": 207.892
+    },
+    {
+     "w": "Jupiter",
+     "t": 208.491
+    },
+    {
+     "w": "is",
+     "t": 209.09
+    },
+    {
+     "w": "in",
+     "t": 209.357
+    },
+    {
+     "w": "your",
+     "t": 209.623
+    },
+    {
+     "w": "house",
+     "t": 210.022
+    },
+    {
+     "w": "of",
+     "t": 210.489
+    },
+    {
+     "w": "romance.",
+     "t": 210.755
+    },
+    {
+     "w": "Dates,",
+     "t": 211.554
+    },
+    {
+     "w": "flirting,",
+     "t": 212.22
+    },
+    {
+     "w": "fun,",
+     "t": 213.085
+    },
+    {
+     "w": "the",
+     "t": 213.618
+    },
+    {
+     "w": "yes-without-a-plan",
+     "t": 213.951
+    },
+    {
+     "w": "kind",
+     "t": 215.083
+    },
+    {
+     "w": "of",
+     "t": 215.482
+    },
+    {
+     "w": "year.",
+     "t": 215.749
+    }
+   ]
+  },
+  {
+   "id": "ar3",
+   "text": "From April twentieth to May fourteenth, Venus is in Aries. You're magnetic without trying.",
+   "start": 216.648,
+   "end": 224.074,
+   "words": [
+    {
+     "w": "From",
+     "t": 216.648
+    },
+    {
+     "w": "April",
+     "t": 217.049
+    },
+    {
+     "w": "twentieth",
+     "t": 217.518
+    },
+    {
+     "w": "to",
+     "t": 218.253
+    },
+    {
+     "w": "May",
+     "t": 218.521
+    },
+    {
+     "w": "fourteenth,",
+     "t": 218.856
+    },
+    {
+     "w": "Venus",
+     "t": 219.859
+    },
+    {
+     "w": "is",
+     "t": 220.327
+    },
+    {
+     "w": "in",
+     "t": 220.595
+    },
+    {
+     "w": "Aries.",
+     "t": 220.863
+    },
+    {
+     "w": "You're",
+     "t": 221.532
+    },
+    {
+     "w": "magnetic",
+     "t": 222.067
+    },
+    {
+     "w": "without",
+     "t": 222.736
+    },
+    {
+     "w": "trying.",
+     "t": 223.338
+    }
+   ]
+  },
+  {
+   "id": "ar4",
+   "text": "The August second eclipse lights up that same romance house: something starts fast.",
+   "start": 224.374,
+   "end": 230.656,
+   "words": [
+    {
+     "w": "The",
+     "t": 224.374
+    },
+    {
+     "w": "August",
+     "t": 224.694
+    },
+    {
+     "w": "second",
+     "t": 225.207
+    },
+    {
+     "w": "eclipse",
+     "t": 225.72
+    },
+    {
+     "w": "lights",
+     "t": 226.297
+    },
+    {
+     "w": "up",
+     "t": 226.81
+    },
+    {
+     "w": "that",
+     "t": 227.066
+    },
+    {
+     "w": "same",
+     "t": 227.451
+    },
+    {
+     "w": "romance",
+     "t": 227.836
+    },
+    {
+     "w": "house:",
+     "t": 228.413
+    },
+    {
+     "w": "something",
+     "t": 228.861
+    },
+    {
+     "w": "starts",
+     "t": 229.567
+    },
+    {
+     "w": "fast.",
+     "t": 230.079
+    }
+   ]
+  },
+  {
+   "id": "ar5",
+   "text": "Here's the twist for Aries: the win isn't the chase this year. It's what happens after it.",
+   "start": 230.956,
+   "end": 237.826,
+   "words": [
+    {
+     "w": "Here's",
+     "t": 230.956
+    },
+    {
+     "w": "the",
+     "t": 231.451
+    },
+    {
+     "w": "twist",
+     "t": 231.761
+    },
+    {
+     "w": "for",
+     "t": 232.194
+    },
+    {
+     "w": "Aries:",
+     "t": 232.504
+    },
+    {
+     "w": "the",
+     "t": 232.937
+    },
+    {
+     "w": "win",
+     "t": 233.246
+    },
+    {
+     "w": "isn't",
+     "t": 233.556
+    },
+    {
+     "w": "the",
+     "t": 233.989
+    },
+    {
+     "w": "chase",
+     "t": 234.298
+    },
+    {
+     "w": "this",
+     "t": 234.732
+    },
+    {
+     "w": "year.",
+     "t": 235.103
+    },
+    {
+     "w": "It's",
+     "t": 235.66
+    },
+    {
+     "w": "what",
+     "t": 236.031
+    },
+    {
+     "w": "happens",
+     "t": 236.402
+    },
+    {
+     "w": "after",
+     "t": 236.959
+    },
+    {
+     "w": "it.",
+     "t": 237.393
+    }
+   ]
+  },
+  {
+   "id": "ar6",
+   "text": "Everyone knows Aries falls fast. What people forget is how loyal Aries is once they decide.",
+   "start": 238.126,
+   "end": 246.204,
+   "words": [
+    {
+     "w": "Everyone",
+     "t": 238.126
+    },
+    {
+     "w": "knows",
+     "t": 238.847
+    },
+    {
+     "w": "Aries",
+     "t": 239.352
+    },
+    {
+     "w": "falls",
+     "t": 239.857
+    },
+    {
+     "w": "fast.",
+     "t": 240.362
+    },
+    {
+     "w": "What",
+     "t": 241.011
+    },
+    {
+     "w": "people",
+     "t": 241.444
+    },
+    {
+     "w": "forget",
+     "t": 242.021
+    },
+    {
+     "w": "is",
+     "t": 242.598
+    },
+    {
+     "w": "how",
+     "t": 242.886
+    },
+    {
+     "w": "loyal",
+     "t": 243.247
+    },
+    {
+     "w": "Aries",
+     "t": 243.752
+    },
+    {
+     "w": "is",
+     "t": 244.256
+    },
+    {
+     "w": "once",
+     "t": 244.545
+    },
+    {
+     "w": "they",
+     "t": 244.978
+    },
+    {
+     "w": "decide.",
+     "t": 245.41
+    }
+   ]
+  },
+  {
+   "id": "ar7",
+   "text": "This year, deciding gets easier, because you finally know what you don't want.",
+   "start": 246.504,
+   "end": 251.777,
+   "words": [
+    {
+     "w": "This",
+     "t": 246.504
+    },
+    {
+     "w": "year,",
+     "t": 246.827
+    },
+    {
+     "w": "deciding",
+     "t": 247.311
+    },
+    {
+     "w": "gets",
+     "t": 247.849
+    },
+    {
+     "w": "easier,",
+     "t": 248.172
+    },
+    {
+     "w": "because",
+     "t": 248.764
+    },
+    {
+     "w": "you",
+     "t": 249.248
+    },
+    {
+     "w": "finally",
+     "t": 249.517
+    },
+    {
+     "w": "know",
+     "t": 250.001
+    },
+    {
+     "w": "what",
+     "t": 250.324
+    },
+    {
+     "w": "you",
+     "t": 250.647
+    },
+    {
+     "w": "don't",
+     "t": 250.916
+    },
+    {
+     "w": "want.",
+     "t": 251.293
+    }
+   ]
+  },
+  {
+   "id": "ar8",
+   "text": "In mid-September, Venus moves into your house of partners. Stay past the exciting part, and see who's still standing next to you.",
+   "start": 252.077,
+   "end": 262.143,
+   "words": [
+    {
+     "w": "In",
+     "t": 252.077
+    },
+    {
+     "w": "mid-September,",
+     "t": 252.33
+    },
+    {
+     "w": "Venus",
+     "t": 253.406
+    },
+    {
+     "w": "moves",
+     "t": 253.85
+    },
+    {
+     "w": "into",
+     "t": 254.293
+    },
+    {
+     "w": "your",
+     "t": 254.673
+    },
+    {
+     "w": "house",
+     "t": 255.052
+    },
+    {
+     "w": "of",
+     "t": 255.496
+    },
+    {
+     "w": "partners.",
+     "t": 255.749
+    },
+    {
+     "w": "Stay",
+     "t": 256.572
+    },
+    {
+     "w": "past",
+     "t": 256.952
+    },
+    {
+     "w": "the",
+     "t": 257.332
+    },
+    {
+     "w": "exciting",
+     "t": 257.648
+    },
+    {
+     "w": "part,",
+     "t": 258.281
+    },
+    {
+     "w": "and",
+     "t": 258.851
+    },
+    {
+     "w": "see",
+     "t": 259.168
+    },
+    {
+     "w": "who's",
+     "t": 259.484
+    },
+    {
+     "w": "still",
+     "t": 259.927
+    },
+    {
+     "w": "standing",
+     "t": 260.37
+    },
+    {
+     "w": "next",
+     "t": 261.004
+    },
+    {
+     "w": "to",
+     "t": 261.383
+    },
+    {
+     "w": "you.",
+     "t": 261.637
+    }
+   ]
+  },
+  {
+   "id": "lk1",
+   "text": "If you're waiting for your sign, it's coming.",
+   "pre": 1.0,
+   "start": 263.443,
+   "end": 265.974,
+   "words": [
+    {
+     "w": "If",
+     "t": 263.443
+    },
+    {
+     "w": "you're",
+     "t": 263.618
+    },
+    {
+     "w": "waiting",
+     "t": 263.967
+    },
+    {
+     "w": "for",
+     "t": 264.359
+    },
+    {
+     "w": "your",
+     "t": 264.578
+    },
+    {
+     "w": "sign,",
+     "t": 264.839
+    },
+    {
+     "w": "it's",
+     "t": 265.232
+    },
+    {
+     "w": "coming.",
+     "t": 265.494
+    }
+   ]
+  },
+  {
+   "id": "lk2",
+   "text": "Tap like now so you don't lose your place, and subscribe, because the abundance video is next.",
+   "start": 266.274,
+   "end": 273.226,
+   "words": [
+    {
+     "w": "Tap",
+     "t": 266.274
+    },
+    {
+     "w": "like",
+     "t": 266.568
+    },
+    {
+     "w": "now",
+     "t": 266.922
+    },
+    {
+     "w": "so",
+     "t": 267.216
+    },
+    {
+     "w": "you",
+     "t": 267.452
+    },
+    {
+     "w": "don't",
+     "t": 267.747
+    },
+    {
+     "w": "lose",
+     "t": 268.159
+    },
+    {
+     "w": "your",
+     "t": 268.513
+    },
+    {
+     "w": "place,",
+     "t": 268.866
+    },
+    {
+     "w": "and",
+     "t": 269.455
+    },
+    {
+     "w": "subscribe,",
+     "t": 269.75
+    },
+    {
+     "w": "because",
+     "t": 270.575
+    },
+    {
+     "w": "the",
+     "t": 271.105
+    },
+    {
+     "w": "abundance",
+     "t": 271.4
+    },
+    {
+     "w": "video",
+     "t": 272.048
+    },
+    {
+     "w": "is",
+     "t": 272.46
+    },
+    {
+     "w": "next.",
+     "t": 272.696
+    }
+   ]
+  },
+  {
+   "id": "sb1",
+   "text": "Now, the six signs that don't get Jupiter's spotlight in love this year. Slow burn doesn't mean no burn.",
+   "pre": 1.0,
+   "start": 274.526,
+   "end": 283.049,
+   "words": [
+    {
+     "w": "Now,",
+     "t": 274.526
+    },
+    {
+     "w": "the",
+     "t": 275.051
+    },
+    {
+     "w": "six",
+     "t": 275.378
+    },
+    {
+     "w": "signs",
+     "t": 275.706
+    },
+    {
+     "w": "that",
+     "t": 276.165
+    },
+    {
+     "w": "don't",
+     "t": 276.559
+    },
+    {
+     "w": "get",
+     "t": 277.017
+    },
+    {
+     "w": "Jupiter's",
+     "t": 277.345
+    },
+    {
+     "w": "spotlight",
+     "t": 278.066
+    },
+    {
+     "w": "in",
+     "t": 278.788
+    },
+    {
+     "w": "love",
+     "t": 279.05
+    },
+    {
+     "w": "this",
+     "t": 279.443
+    },
+    {
+     "w": "year.",
+     "t": 279.837
+    },
+    {
+     "w": "Slow",
+     "t": 280.427
+    },
+    {
+     "w": "burn",
+     "t": 280.82
+    },
+    {
+     "w": "doesn't",
+     "t": 281.213
+    },
+    {
+     "w": "mean",
+     "t": 281.803
+    },
+    {
+     "w": "no",
+     "t": 282.197
+    },
+    {
+     "w": "burn.",
+     "t": 282.459
+    }
+   ]
+  },
+  {
+   "id": "ca1",
+   "text": "From July third to the twenty-seventh, Venus is in Cancer. Your birthday season comes with softness on purpose.",
+   "pre": 1.0,
+   "start": 284.349,
+   "end": 293.739,
+   "words": [
+    {
+     "w": "From",
+     "t": 284.349
+    },
+    {
+     "w": "July",
+     "t": 284.766
+    },
+    {
+     "w": "third",
+     "t": 285.184
+    },
+    {
+     "w": "to",
+     "t": 285.671
+    },
+    {
+     "w": "the",
+     "t": 285.949
+    },
+    {
+     "w": "twenty-seventh,",
+     "t": 286.297
+    },
+    {
+     "w": "Venus",
+     "t": 287.548
+    },
+    {
+     "w": "is",
+     "t": 288.035
+    },
+    {
+     "w": "in",
+     "t": 288.314
+    },
+    {
+     "w": "Cancer.",
+     "t": 288.592
+    },
+    {
+     "w": "Your",
+     "t": 289.357
+    },
+    {
+     "w": "birthday",
+     "t": 289.774
+    },
+    {
+     "w": "season",
+     "t": 290.47
+    },
+    {
+     "w": "comes",
+     "t": 291.026
+    },
+    {
+     "w": "with",
+     "t": 291.513
+    },
+    {
+     "w": "softness",
+     "t": 291.93
+    },
+    {
+     "w": "on",
+     "t": 292.626
+    },
+    {
+     "w": "purpose.",
+     "t": 292.904
+    }
+   ]
+  },
+  {
+   "id": "ca2",
+   "text": "Then autumn turns up the heat: Mars and Venus both pass through your romance house between September and early November.",
+   "start": 294.039,
+   "end": 303.575,
+   "words": [
+    {
+     "w": "Then",
+     "t": 294.039
+    },
+    {
+     "w": "autumn",
+     "t": 294.442
+    },
+    {
+     "w": "turns",
+     "t": 294.979
+    },
+    {
+     "w": "up",
+     "t": 295.449
+    },
+    {
+     "w": "the",
+     "t": 295.718
+    },
+    {
+     "w": "heat:",
+     "t": 296.053
+    },
+    {
+     "w": "Mars",
+     "t": 296.456
+    },
+    {
+     "w": "and",
+     "t": 296.859
+    },
+    {
+     "w": "Venus",
+     "t": 297.195
+    },
+    {
+     "w": "both",
+     "t": 297.665
+    },
+    {
+     "w": "pass",
+     "t": 298.068
+    },
+    {
+     "w": "through",
+     "t": 298.471
+    },
+    {
+     "w": "your",
+     "t": 299.076
+    },
+    {
+     "w": "romance",
+     "t": 299.479
+    },
+    {
+     "w": "house",
+     "t": 300.083
+    },
+    {
+     "w": "between",
+     "t": 300.553
+    },
+    {
+     "w": "September",
+     "t": 301.158
+    },
+    {
+     "w": "and",
+     "t": 301.896
+    },
+    {
+     "w": "early",
+     "t": 302.232
+    },
+    {
+     "w": "November.",
+     "t": 302.702
+    }
+   ]
+  },
+  {
+   "id": "ge1",
+   "text": "Gemini, Venus is in your sign from June eighth to July third.",
+   "pre": 1.0,
+   "start": 304.875,
+   "end": 309.87,
+   "words": [
+    {
+     "w": "Gemini,",
+     "t": 304.875
+    },
+    {
+     "w": "Venus",
+     "t": 305.58
+    },
+    {
+     "w": "is",
+     "t": 306.028
+    },
+    {
+     "w": "in",
+     "t": 306.284
+    },
+    {
+     "w": "your",
+     "t": 306.54
+    },
+    {
+     "w": "sign",
+     "t": 306.925
+    },
+    {
+     "w": "from",
+     "t": 307.309
+    },
+    {
+     "w": "June",
+     "t": 307.693
+    },
+    {
+     "w": "eighth",
+     "t": 308.077
+    },
+    {
+     "w": "to",
+     "t": 308.589
+    },
+    {
+     "w": "July",
+     "t": 308.846
+    },
+    {
+     "w": "third.",
+     "t": 309.23
+    }
+   ]
+  },
+  {
+   "id": "ge2",
+   "text": "But the serious conversation comes later: from mid-October, Mars moves into your house of partners. Someone wants a real answer.",
+   "start": 310.17,
+   "end": 320.748,
+   "words": [
+    {
+     "w": "But",
+     "t": 310.17
+    },
+    {
+     "w": "the",
+     "t": 310.516
+    },
+    {
+     "w": "serious",
+     "t": 310.861
+    },
+    {
+     "w": "conversation",
+     "t": 311.484
+    },
+    {
+     "w": "comes",
+     "t": 312.452
+    },
+    {
+     "w": "later:",
+     "t": 312.936
+    },
+    {
+     "w": "from",
+     "t": 313.419
+    },
+    {
+     "w": "mid-October,",
+     "t": 313.834
+    },
+    {
+     "w": "Mars",
+     "t": 314.871
+    },
+    {
+     "w": "moves",
+     "t": 315.286
+    },
+    {
+     "w": "into",
+     "t": 315.77
+    },
+    {
+     "w": "your",
+     "t": 316.185
+    },
+    {
+     "w": "house",
+     "t": 316.6
+    },
+    {
+     "w": "of",
+     "t": 317.084
+    },
+    {
+     "w": "partners.",
+     "t": 317.36
+    },
+    {
+     "w": "Someone",
+     "t": 318.259
+    },
+    {
+     "w": "wants",
+     "t": 318.881
+    },
+    {
+     "w": "a",
+     "t": 319.365
+    },
+    {
+     "w": "real",
+     "t": 319.572
+    },
+    {
+     "w": "answer.",
+     "t": 319.987
+    }
+   ]
+  },
+  {
+   "id": "ge3",
+   "text": "You'll have one.",
+   "start": 321.048,
+   "end": 322.006,
+   "words": [
+    {
+     "w": "You'll",
+     "t": 321.048
+    },
+    {
+     "w": "have",
+     "t": 321.396
+    },
+    {
+     "w": "one.",
+     "t": 321.657
+    }
+   ]
+  },
+  {
+   "id": "cp1",
+   "text": "Capricorn, your date is in July. Venus crosses your house of partners for most of the month.",
+   "pre": 1.0,
+   "start": 323.306,
+   "end": 331.034,
+   "words": [
+    {
+     "w": "Capricorn,",
+     "t": 323.306
+    },
+    {
+     "w": "your",
+     "t": 324.238
+    },
+    {
+     "w": "date",
+     "t": 324.638
+    },
+    {
+     "w": "is",
+     "t": 325.038
+    },
+    {
+     "w": "in",
+     "t": 325.304
+    },
+    {
+     "w": "July.",
+     "t": 325.571
+    },
+    {
+     "w": "Venus",
+     "t": 326.17
+    },
+    {
+     "w": "crosses",
+     "t": 326.637
+    },
+    {
+     "w": "your",
+     "t": 327.236
+    },
+    {
+     "w": "house",
+     "t": 327.636
+    },
+    {
+     "w": "of",
+     "t": 328.102
+    },
+    {
+     "w": "partners",
+     "t": 328.369
+    },
+    {
+     "w": "for",
+     "t": 329.035
+    },
+    {
+     "w": "most",
+     "t": 329.368
+    },
+    {
+     "w": "of",
+     "t": 329.768
+    },
+    {
+     "w": "the",
+     "t": 330.034
+    },
+    {
+     "w": "month.",
+     "t": 330.368
+    }
+   ]
+  },
+  {
+   "id": "cp2",
+   "text": "It isn't loud. It's the kind of love that shows up on time, every time, and that's always been your language.",
+   "start": 331.334,
+   "end": 339.316,
+   "words": [
+    {
+     "w": "It",
+     "t": 331.334
+    },
+    {
+     "w": "isn't",
+     "t": 331.563
+    },
+    {
+     "w": "loud.",
+     "t": 331.965
+    },
+    {
+     "w": "It's",
+     "t": 332.482
+    },
+    {
+     "w": "the",
+     "t": 332.827
+    },
+    {
+     "w": "kind",
+     "t": 333.114
+    },
+    {
+     "w": "of",
+     "t": 333.459
+    },
+    {
+     "w": "love",
+     "t": 333.688
+    },
+    {
+     "w": "that",
+     "t": 334.033
+    },
+    {
+     "w": "shows",
+     "t": 334.377
+    },
+    {
+     "w": "up",
+     "t": 334.779
+    },
+    {
+     "w": "on",
+     "t": 335.009
+    },
+    {
+     "w": "time,",
+     "t": 335.239
+    },
+    {
+     "w": "every",
+     "t": 335.756
+    },
+    {
+     "w": "time,",
+     "t": 336.158
+    },
+    {
+     "w": "and",
+     "t": 336.675
+    },
+    {
+     "w": "that's",
+     "t": 336.962
+    },
+    {
+     "w": "always",
+     "t": 337.421
+    },
+    {
+     "w": "been",
+     "t": 337.881
+    },
+    {
+     "w": "your",
+     "t": 338.225
+    },
+    {
+     "w": "language.",
+     "t": 338.57
+    }
+   ]
+  },
+  {
+   "id": "sc1",
+   "text": "Scorpio, from early September to mid-October, Mars is in your own sign, and on October eighth, Venus arrives too.",
+   "pre": 1.0,
+   "start": 340.616,
+   "end": 350.204,
+   "words": [
+    {
+     "w": "Scorpio,",
+     "t": 340.616
+    },
+    {
+     "w": "from",
+     "t": 341.426
+    },
+    {
+     "w": "early",
+     "t": 341.832
+    },
+    {
+     "w": "September",
+     "t": 342.304
+    },
+    {
+     "w": "to",
+     "t": 343.047
+    },
+    {
+     "w": "mid-October,",
+     "t": 343.317
+    },
+    {
+     "w": "Mars",
+     "t": 344.33
+    },
+    {
+     "w": "is",
+     "t": 344.735
+    },
+    {
+     "w": "in",
+     "t": 345.005
+    },
+    {
+     "w": "your",
+     "t": 345.275
+    },
+    {
+     "w": "own",
+     "t": 345.68
+    },
+    {
+     "w": "sign,",
+     "t": 346.018
+    },
+    {
+     "w": "and",
+     "t": 346.626
+    },
+    {
+     "w": "on",
+     "t": 346.963
+    },
+    {
+     "w": "October",
+     "t": 347.233
+    },
+    {
+     "w": "eighth,",
+     "t": 347.841
+    },
+    {
+     "w": "Venus",
+     "t": 348.584
+    },
+    {
+     "w": "arrives",
+     "t": 349.057
+    },
+    {
+     "w": "too.",
+     "t": 349.664
+    }
+   ]
+  },
+  {
+   "id": "sc2",
+   "text": "Both love planets in Scorpio at the same time, for about a week. Intense? Yes. That's never scared you.",
+   "start": 350.504,
+   "end": 359.132,
+   "words": [
+    {
+     "w": "Both",
+     "t": 350.504
+    },
+    {
+     "w": "love",
+     "t": 350.894
+    },
+    {
+     "w": "planets",
+     "t": 351.283
+    },
+    {
+     "w": "in",
+     "t": 351.867
+    },
+    {
+     "w": "Scorpio",
+     "t": 352.126
+    },
+    {
+     "w": "at",
+     "t": 352.71
+    },
+    {
+     "w": "the",
+     "t": 352.969
+    },
+    {
+     "w": "same",
+     "t": 353.294
+    },
+    {
+     "w": "time,",
+     "t": 353.683
+    },
+    {
+     "w": "for",
+     "t": 354.267
+    },
+    {
+     "w": "about",
+     "t": 354.591
+    },
+    {
+     "w": "a",
+     "t": 355.045
+    },
+    {
+     "w": "week.",
+     "t": 355.24
+    },
+    {
+     "w": "Intense?",
+     "t": 355.824
+    },
+    {
+     "w": "Yes.",
+     "t": 356.602
+    },
+    {
+     "w": "That's",
+     "t": 357.121
+    },
+    {
+     "w": "never",
+     "t": 357.64
+    },
+    {
+     "w": "scared",
+     "t": 358.094
+    },
+    {
+     "w": "you.",
+     "t": 358.613
+    }
+   ]
+  },
+  {
+   "id": "sa1",
+   "text": "Sagittarius, Venus crosses your house of partners in June.",
+   "pre": 1.0,
+   "start": 360.432,
+   "end": 364.917,
+   "words": [
+    {
+     "w": "Sagittarius,",
+     "t": 360.432
+    },
+    {
+     "w": "Venus",
+     "t": 361.429
+    },
+    {
+     "w": "crosses",
+     "t": 361.865
+    },
+    {
+     "w": "your",
+     "t": 362.425
+    },
+    {
+     "w": "house",
+     "t": 362.799
+    },
+    {
+     "w": "of",
+     "t": 363.235
+    },
+    {
+     "w": "partners",
+     "t": 363.484
+    },
+    {
+     "w": "in",
+     "t": 364.107
+    },
+    {
+     "w": "June.",
+     "t": 364.356
+    }
+   ]
+  },
+  {
+   "id": "sa2",
+   "text": "And all year, Saturn sits in your house of romance. Fun, but with weight.",
+   "start": 365.217,
+   "end": 370.79,
+   "words": [
+    {
+     "w": "And",
+     "t": 365.217
+    },
+    {
+     "w": "all",
+     "t": 365.507
+    },
+    {
+     "w": "year,",
+     "t": 365.797
+    },
+    {
+     "w": "Saturn",
+     "t": 366.32
+    },
+    {
+     "w": "sits",
+     "t": 366.784
+    },
+    {
+     "w": "in",
+     "t": 367.133
+    },
+    {
+     "w": "your",
+     "t": 367.365
+    },
+    {
+     "w": "house",
+     "t": 367.713
+    },
+    {
+     "w": "of",
+     "t": 368.12
+    },
+    {
+     "w": "romance.",
+     "t": 368.352
+    },
+    {
+     "w": "Fun,",
+     "t": 369.049
+    },
+    {
+     "w": "but",
+     "t": 369.513
+    },
+    {
+     "w": "with",
+     "t": 369.803
+    },
+    {
+     "w": "weight.",
+     "t": 370.152
+    }
+   ]
+  },
+  {
+   "id": "sa3",
+   "text": "The person who makes you want to unpack might arrive this year.",
+   "start": 371.09,
+   "end": 375.072,
+   "words": [
+    {
+     "w": "The",
+     "t": 371.09
+    },
+    {
+     "w": "person",
+     "t": 371.346
+    },
+    {
+     "w": "who",
+     "t": 371.754
+    },
+    {
+     "w": "makes",
+     "t": 372.009
+    },
+    {
+     "w": "you",
+     "t": 372.367
+    },
+    {
+     "w": "want",
+     "t": 372.622
+    },
+    {
+     "w": "to",
+     "t": 372.928
+    },
+    {
+     "w": "unpack",
+     "t": 373.132
+    },
+    {
+     "w": "might",
+     "t": 373.541
+    },
+    {
+     "w": "arrive",
+     "t": 373.898
+    },
+    {
+     "w": "this",
+     "t": 374.306
+    },
+    {
+     "w": "year.",
+     "t": 374.613
+    }
+   ]
+  },
+  {
+   "id": "li1",
+   "text": "And now Libra, the twist from the beginning.",
+   "pre": 1.0,
+   "start": 376.372,
+   "end": 379.288,
+   "words": [
+    {
+     "w": "And",
+     "t": 376.372
+    },
+    {
+     "w": "now",
+     "t": 376.628
+    },
+    {
+     "w": "Libra,",
+     "t": 376.884
+    },
+    {
+     "w": "the",
+     "t": 377.395
+    },
+    {
+     "w": "twist",
+     "t": 377.651
+    },
+    {
+     "w": "from",
+     "t": 378.009
+    },
+    {
+     "w": "the",
+     "t": 378.316
+    },
+    {
+     "w": "beginning.",
+     "t": 378.572
+    }
+   ]
+  },
+  {
+   "id": "li2",
+   "text": "In 2027, Saturn spends the entire year in your house of partners.",
+   "start": 379.588,
+   "end": 385.985,
+   "words": [
+    {
+     "w": "In",
+     "t": 379.588
+    },
+    {
+     "w": "2027,",
+     "t": 379.901
+    },
+    {
+     "w": "Saturn",
+     "t": 380.603
+    },
+    {
+     "w": "spends",
+     "t": 381.227
+    },
+    {
+     "w": "the",
+     "t": 381.851
+    },
+    {
+     "w": "entire",
+     "t": 382.241
+    },
+    {
+     "w": "year",
+     "t": 382.865
+    },
+    {
+     "w": "in",
+     "t": 383.333
+    },
+    {
+     "w": "your",
+     "t": 383.645
+    },
+    {
+     "w": "house",
+     "t": 384.113
+    },
+    {
+     "w": "of",
+     "t": 384.659
+    },
+    {
+     "w": "partners.",
+     "t": 384.971
+    }
+   ]
+  },
+  {
+   "id": "li3",
+   "text": "Saturn is the planet of time and commitment. It doesn't bring fireworks. It asks one question: is this real?",
+   "start": 386.285,
+   "end": 395.514,
+   "words": [
+    {
+     "w": "Saturn",
+     "t": 386.285
+    },
+    {
+     "w": "is",
+     "t": 386.84
+    },
+    {
+     "w": "the",
+     "t": 387.118
+    },
+    {
+     "w": "planet",
+     "t": 387.465
+    },
+    {
+     "w": "of",
+     "t": 388.02
+    },
+    {
+     "w": "time",
+     "t": 388.297
+    },
+    {
+     "w": "and",
+     "t": 388.714
+    },
+    {
+     "w": "commitment.",
+     "t": 389.061
+    },
+    {
+     "w": "It",
+     "t": 390.102
+    },
+    {
+     "w": "doesn't",
+     "t": 390.379
+    },
+    {
+     "w": "bring",
+     "t": 391.004
+    },
+    {
+     "w": "fireworks.",
+     "t": 391.489
+    },
+    {
+     "w": "It",
+     "t": 392.461
+    },
+    {
+     "w": "asks",
+     "t": 392.739
+    },
+    {
+     "w": "one",
+     "t": 393.155
+    },
+    {
+     "w": "question:",
+     "t": 393.502
+    },
+    {
+     "w": "is",
+     "t": 394.196
+    },
+    {
+     "w": "this",
+     "t": 394.473
+    },
+    {
+     "w": "real?",
+     "t": 394.89
+    }
+   ]
+  },
+  {
+   "id": "li4",
+   "text": "So Libra isn't number one in luck this year. Libra is number one in choosing what lasts.",
+   "start": 395.814,
+   "end": 402.887,
+   "words": [
+    {
+     "w": "So",
+     "t": 395.814
+    },
+    {
+     "w": "Libra",
+     "t": 396.072
+    },
+    {
+     "w": "isn't",
+     "t": 396.522
+    },
+    {
+     "w": "number",
+     "t": 396.972
+    },
+    {
+     "w": "one",
+     "t": 397.486
+    },
+    {
+     "w": "in",
+     "t": 397.808
+    },
+    {
+     "w": "luck",
+     "t": 398.065
+    },
+    {
+     "w": "this",
+     "t": 398.451
+    },
+    {
+     "w": "year.",
+     "t": 398.836
+    },
+    {
+     "w": "Libra",
+     "t": 399.415
+    },
+    {
+     "w": "is",
+     "t": 399.865
+    },
+    {
+     "w": "number",
+     "t": 400.122
+    },
+    {
+     "w": "one",
+     "t": 400.637
+    },
+    {
+     "w": "in",
+     "t": 400.958
+    },
+    {
+     "w": "choosing",
+     "t": 401.215
+    },
+    {
+     "w": "what",
+     "t": 401.858
+    },
+    {
+     "w": "lasts.",
+     "t": 402.244
+    }
+   ]
+  },
+  {
+   "id": "li5",
+   "text": "And from September fourteenth to October eighth, Venus comes home to Libra. Whatever survives Saturn's question, you'll feel it then.",
+   "start": 403.187,
+   "end": 413.549,
+   "words": [
+    {
+     "w": "And",
+     "t": 403.187
+    },
+    {
+     "w": "from",
+     "t": 403.507
+    },
+    {
+     "w": "September",
+     "t": 403.891
+    },
+    {
+     "w": "fourteenth",
+     "t": 404.594
+    },
+    {
+     "w": "to",
+     "t": 405.362
+    },
+    {
+     "w": "October",
+     "t": 405.618
+    },
+    {
+     "w": "eighth,",
+     "t": 406.193
+    },
+    {
+     "w": "Venus",
+     "t": 406.897
+    },
+    {
+     "w": "comes",
+     "t": 407.345
+    },
+    {
+     "w": "home",
+     "t": 407.792
+    },
+    {
+     "w": "to",
+     "t": 408.176
+    },
+    {
+     "w": "Libra.",
+     "t": 408.432
+    },
+    {
+     "w": "Whatever",
+     "t": 409.072
+    },
+    {
+     "w": "survives",
+     "t": 409.711
+    },
+    {
+     "w": "Saturn's",
+     "t": 410.351
+    },
+    {
+     "w": "question,",
+     "t": 410.99
+    },
+    {
+     "w": "you'll",
+     "t": 411.822
+    },
+    {
+     "w": "feel",
+     "t": 412.334
+    },
+    {
+     "w": "it",
+     "t": 412.717
+    },
+    {
+     "w": "then.",
+     "t": 412.973
+    }
+   ]
+  },
+  {
+   "id": "cm1",
+   "text": "Which month did you get? Write your sign and your month below, and look for the people who got the same one.",
+   "pre": 1.0,
+   "start": 414.849,
+   "end": 422.121,
+   "words": [
+    {
+     "w": "Which",
+     "t": 414.849
+    },
+    {
+     "w": "month",
+     "t": 415.22
+    },
+    {
+     "w": "did",
+     "t": 415.592
+    },
+    {
+     "w": "you",
+     "t": 415.857
+    },
+    {
+     "w": "get?",
+     "t": 416.123
+    },
+    {
+     "w": "Write",
+     "t": 416.547
+    },
+    {
+     "w": "your",
+     "t": 416.919
+    },
+    {
+     "w": "sign",
+     "t": 417.237
+    },
+    {
+     "w": "and",
+     "t": 417.556
+    },
+    {
+     "w": "your",
+     "t": 417.821
+    },
+    {
+     "w": "month",
+     "t": 418.14
+    },
+    {
+     "w": "below,",
+     "t": 418.511
+    },
+    {
+     "w": "and",
+     "t": 419.042
+    },
+    {
+     "w": "look",
+     "t": 419.307
+    },
+    {
+     "w": "for",
+     "t": 419.626
+    },
+    {
+     "w": "the",
+     "t": 419.891
+    },
+    {
+     "w": "people",
+     "t": 420.157
+    },
+    {
+     "w": "who",
+     "t": 420.581
+    },
+    {
+     "w": "got",
+     "t": 420.847
+    },
+    {
+     "w": "the",
+     "t": 421.112
+    },
+    {
+     "w": "same",
+     "t": 421.377
+    },
+    {
+     "w": "one.",
+     "t": 421.696
+    }
+   ]
+  },
+  {
+   "id": "aq1",
+   "text": "January first. Jupiter is already sitting in Aquarius's house of partners, and it stays until late July.",
+   "pre": 1.0,
+   "start": 423.421,
+   "end": 432.309,
+   "words": [
+    {
+     "w": "January",
+     "t": 423.421
+    },
+    {
+     "w": "first.",
+     "t": 424.045
+    },
+    {
+     "w": "Jupiter",
+     "t": 424.74
+    },
+    {
+     "w": "is",
+     "t": 425.365
+    },
+    {
+     "w": "already",
+     "t": 425.643
+    },
+    {
+     "w": "sitting",
+     "t": 426.268
+    },
+    {
+     "w": "in",
+     "t": 426.893
+    },
+    {
+     "w": "Aquarius's",
+     "t": 427.17
+    },
+    {
+     "w": "house",
+     "t": 428.004
+    },
+    {
+     "w": "of",
+     "t": 428.49
+    },
+    {
+     "w": "partners,",
+     "t": 428.767
+    },
+    {
+     "w": "and",
+     "t": 429.67
+    },
+    {
+     "w": "it",
+     "t": 430.017
+    },
+    {
+     "w": "stays",
+     "t": 430.295
+    },
+    {
+     "w": "until",
+     "t": 430.781
+    },
+    {
+     "w": "late",
+     "t": 431.267
+    },
+    {
+     "w": "July.",
+     "t": 431.684
+    }
+   ]
+  },
+  {
+   "id": "aq2",
+   "text": "Seven months of the luckiest planet pointed straight at your relationships.",
+   "start": 432.609,
+   "end": 438.211,
+   "words": [
+    {
+     "w": "Seven",
+     "t": 432.609
+    },
+    {
+     "w": "months",
+     "t": 433.049
+    },
+    {
+     "w": "of",
+     "t": 433.553
+    },
+    {
+     "w": "the",
+     "t": 433.805
+    },
+    {
+     "w": "luckiest",
+     "t": 434.12
+    },
+    {
+     "w": "planet",
+     "t": 434.749
+    },
+    {
+     "w": "pointed",
+     "t": 435.253
+    },
+    {
+     "w": "straight",
+     "t": 435.819
+    },
+    {
+     "w": "at",
+     "t": 436.449
+    },
+    {
+     "w": "your",
+     "t": 436.701
+    },
+    {
+     "w": "relationships.",
+     "t": 437.078
+    }
+   ]
+  },
+  {
+   "id": "aq3",
+   "text": "February sixth, an eclipse in Aquarius itself. You change how you show up, and the right people notice.",
+   "start": 438.511,
+   "end": 446.571,
+   "words": [
+    {
+     "w": "February",
+     "t": 438.511
+    },
+    {
+     "w": "sixth,",
+     "t": 439.131
+    },
+    {
+     "w": "an",
+     "t": 439.751
+    },
+    {
+     "w": "eclipse",
+     "t": 439.999
+    },
+    {
+     "w": "in",
+     "t": 440.557
+    },
+    {
+     "w": "Aquarius",
+     "t": 440.805
+    },
+    {
+     "w": "itself.",
+     "t": 441.425
+    },
+    {
+     "w": "You",
+     "t": 442.107
+    },
+    {
+     "w": "change",
+     "t": 442.417
+    },
+    {
+     "w": "how",
+     "t": 442.913
+    },
+    {
+     "w": "you",
+     "t": 443.223
+    },
+    {
+     "w": "show",
+     "t": 443.533
+    },
+    {
+     "w": "up,",
+     "t": 443.905
+    },
+    {
+     "w": "and",
+     "t": 444.339
+    },
+    {
+     "w": "the",
+     "t": 444.649
+    },
+    {
+     "w": "right",
+     "t": 444.959
+    },
+    {
+     "w": "people",
+     "t": 445.393
+    },
+    {
+     "w": "notice.",
+     "t": 445.889
+    }
+   ]
+  },
+  {
+   "id": "aq4",
+   "text": "From late February to mid-May, Mars joins Jupiter in your partner house. Things move.",
+   "start": 446.871,
+   "end": 453.835,
+   "words": [
+    {
+     "w": "From",
+     "t": 446.871
+    },
+    {
+     "w": "late",
+     "t": 447.269
+    },
+    {
+     "w": "February",
+     "t": 447.667
+    },
+    {
+     "w": "to",
+     "t": 448.33
+    },
+    {
+     "w": "mid-May,",
+     "t": 448.595
+    },
+    {
+     "w": "Mars",
+     "t": 449.325
+    },
+    {
+     "w": "joins",
+     "t": 449.723
+    },
+    {
+     "w": "Jupiter",
+     "t": 450.187
+    },
+    {
+     "w": "in",
+     "t": 450.784
+    },
+    {
+     "w": "your",
+     "t": 451.049
+    },
+    {
+     "w": "partner",
+     "t": 451.447
+    },
+    {
+     "w": "house.",
+     "t": 452.044
+    },
+    {
+     "w": "Things",
+     "t": 452.707
+    },
+    {
+     "w": "move.",
+     "t": 453.238
+    }
+   ]
+  },
+  {
+   "id": "aq5",
+   "text": "And August second, the total eclipse hits that same house. Whatever began in spring gets its answer.",
+   "start": 454.135,
+   "end": 461.787,
+   "words": [
+    {
+     "w": "And",
+     "t": 454.135
+    },
+    {
+     "w": "August",
+     "t": 454.443
+    },
+    {
+     "w": "second,",
+     "t": 454.937
+    },
+    {
+     "w": "the",
+     "t": 455.616
+    },
+    {
+     "w": "total",
+     "t": 455.924
+    },
+    {
+     "w": "eclipse",
+     "t": 456.356
+    },
+    {
+     "w": "hits",
+     "t": 456.912
+    },
+    {
+     "w": "that",
+     "t": 457.282
+    },
+    {
+     "w": "same",
+     "t": 457.652
+    },
+    {
+     "w": "house.",
+     "t": 458.022
+    },
+    {
+     "w": "Whatever",
+     "t": 458.64
+    },
+    {
+     "w": "began",
+     "t": 459.257
+    },
+    {
+     "w": "in",
+     "t": 459.689
+    },
+    {
+     "w": "spring",
+     "t": 459.935
+    },
+    {
+     "w": "gets",
+     "t": 460.429
+    },
+    {
+     "w": "its",
+     "t": 460.799
+    },
+    {
+     "w": "answer.",
+     "t": 461.108
+    }
+   ]
+  },
+  {
+   "id": "aq6",
+   "text": "Aquarius loves as a friend first, and 2027 rewards exactly that: the friendship that turns, quietly, into more.",
+   "start": 462.087,
+   "end": 473.176,
+   "words": [
+    {
+     "w": "Aquarius",
+     "t": 462.087
+    },
+    {
+     "w": "loves",
+     "t": 462.896
+    },
+    {
+     "w": "as",
+     "t": 463.463
+    },
+    {
+     "w": "a",
+     "t": 463.786
+    },
+    {
+     "w": "friend",
+     "t": 464.029
+    },
+    {
+     "w": "first,",
+     "t": 464.677
+    },
+    {
+     "w": "and",
+     "t": 465.486
+    },
+    {
+     "w": "2027",
+     "t": 465.891
+    },
+    {
+     "w": "rewards",
+     "t": 466.377
+    },
+    {
+     "w": "exactly",
+     "t": 467.105
+    },
+    {
+     "w": "that:",
+     "t": 467.834
+    },
+    {
+     "w": "the",
+     "t": 468.319
+    },
+    {
+     "w": "friendship",
+     "t": 468.724
+    },
+    {
+     "w": "that",
+     "t": 469.695
+    },
+    {
+     "w": "turns,",
+     "t": 470.181
+    },
+    {
+     "w": "quietly,",
+     "t": 470.99
+    },
+    {
+     "w": "into",
+     "t": 471.962
+    },
+    {
+     "w": "more.",
+     "t": 472.447
+    }
+   ]
+  },
+  {
+   "id": "aq7",
+   "text": "The risk for Aquarius is keeping someone in the friend zone because it feels safer there.",
+   "start": 473.476,
+   "end": 480.076,
+   "words": [
+    {
+     "w": "The",
+     "t": 473.476
+    },
+    {
+     "w": "risk",
+     "t": 473.782
+    },
+    {
+     "w": "for",
+     "t": 474.148
+    },
+    {
+     "w": "Aquarius",
+     "t": 474.454
+    },
+    {
+     "w": "is",
+     "t": 475.065
+    },
+    {
+     "w": "keeping",
+     "t": 475.309
+    },
+    {
+     "w": "someone",
+     "t": 475.86
+    },
+    {
+     "w": "in",
+     "t": 476.41
+    },
+    {
+     "w": "the",
+     "t": 476.654
+    },
+    {
+     "w": "friend",
+     "t": 476.96
+    },
+    {
+     "w": "zone",
+     "t": 477.449
+    },
+    {
+     "w": "because",
+     "t": 477.815
+    },
+    {
+     "w": "it",
+     "t": 478.365
+    },
+    {
+     "w": "feels",
+     "t": 478.61
+    },
+    {
+     "w": "safer",
+     "t": 479.038
+    },
+    {
+     "w": "there.",
+     "t": 479.465
+    }
+   ]
+  },
+  {
+   "id": "aq8",
+   "text": "Jupiter keeps knocking anyway. You don't have to throw the door open. One notch is enough.",
+   "start": 480.376,
+   "end": 487.049,
+   "words": [
+    {
+     "w": "Jupiter",
+     "t": 480.376
+    },
+    {
+     "w": "keeps",
+     "t": 480.908
+    },
+    {
+     "w": "knocking",
+     "t": 481.321
+    },
+    {
+     "w": "anyway.",
+     "t": 481.912
+    },
+    {
+     "w": "You",
+     "t": 482.561
+    },
+    {
+     "w": "don't",
+     "t": 482.857
+    },
+    {
+     "w": "have",
+     "t": 483.27
+    },
+    {
+     "w": "to",
+     "t": 483.624
+    },
+    {
+     "w": "throw",
+     "t": 483.861
+    },
+    {
+     "w": "the",
+     "t": 484.274
+    },
+    {
+     "w": "door",
+     "t": 484.569
+    },
+    {
+     "w": "open.",
+     "t": 484.924
+    },
+    {
+     "w": "One",
+     "t": 485.455
+    },
+    {
+     "w": "notch",
+     "t": 485.75
+    },
+    {
+     "w": "is",
+     "t": 486.164
+    },
+    {
+     "w": "enough.",
+     "t": 486.4
+    }
+   ]
+  },
+  {
+   "id": "ta1",
+   "text": "\"I'll know when I know.\"",
+   "pre": 1.0,
+   "start": 488.349,
+   "end": 489.565,
+   "words": [
+    {
+     "w": "\"I'll",
+     "t": 488.349
+    },
+    {
+     "w": "know",
+     "t": 488.62
+    },
+    {
+     "w": "when",
+     "t": 488.89
+    },
+    {
+     "w": "I",
+     "t": 489.16
+    },
+    {
+     "w": "know.\"",
+     "t": 489.295
+    }
+   ]
+  },
+  {
+   "id": "ta2",
+   "text": "Taurus never rushes love. And in 2027, love comes in at Taurus speed: slow, then all at once.",
+   "start": 489.865,
+   "end": 499.5,
+   "words": [
+    {
+     "w": "Taurus",
+     "t": 489.865
+    },
+    {
+     "w": "never",
+     "t": 490.513
+    },
+    {
+     "w": "rushes",
+     "t": 491.079
+    },
+    {
+     "w": "love.",
+     "t": 491.727
+    },
+    {
+     "w": "And",
+     "t": 492.456
+    },
+    {
+     "w": "in",
+     "t": 492.861
+    },
+    {
+     "w": "2027,",
+     "t": 493.185
+    },
+    {
+     "w": "love",
+     "t": 493.913
+    },
+    {
+     "w": "comes",
+     "t": 494.399
+    },
+    {
+     "w": "in",
+     "t": 494.966
+    },
+    {
+     "w": "at",
+     "t": 495.29
+    },
+    {
+     "w": "Taurus",
+     "t": 495.613
+    },
+    {
+     "w": "speed:",
+     "t": 496.261
+    },
+    {
+     "w": "slow,",
+     "t": 496.828
+    },
+    {
+     "w": "then",
+     "t": 497.557
+    },
+    {
+     "w": "all",
+     "t": 498.042
+    },
+    {
+     "w": "at",
+     "t": 498.447
+    },
+    {
+     "w": "once.",
+     "t": 498.771
+    }
+   ]
+  },
+  {
+   "id": "ta3",
+   "text": "Taurus loves with their hands. Cooking for you, fixing the thing, showing up when they said they would.",
+   "start": 499.8,
+   "end": 506.976,
+   "words": [
+    {
+     "w": "Taurus",
+     "t": 499.8
+    },
+    {
+     "w": "loves",
+     "t": 500.241
+    },
+    {
+     "w": "with",
+     "t": 500.628
+    },
+    {
+     "w": "their",
+     "t": 500.959
+    },
+    {
+     "w": "hands.",
+     "t": 501.346
+    },
+    {
+     "w": "Cooking",
+     "t": 501.898
+    },
+    {
+     "w": "for",
+     "t": 502.394
+    },
+    {
+     "w": "you,",
+     "t": 502.67
+    },
+    {
+     "w": "fixing",
+     "t": 503.112
+    },
+    {
+     "w": "the",
+     "t": 503.554
+    },
+    {
+     "w": "thing,",
+     "t": 503.83
+    },
+    {
+     "w": "showing",
+     "t": 504.382
+    },
+    {
+     "w": "up",
+     "t": 504.879
+    },
+    {
+     "w": "when",
+     "t": 505.099
+    },
+    {
+     "w": "they",
+     "t": 505.431
+    },
+    {
+     "w": "said",
+     "t": 505.762
+    },
+    {
+     "w": "they",
+     "t": 506.093
+    },
+    {
+     "w": "would.",
+     "t": 506.424
+    }
+   ]
+  },
+  {
+   "id": "ta4",
+   "text": "In 2027, someone finally does it back.",
+   "start": 507.276,
+   "end": 511.845,
+   "words": [
+    {
+     "w": "In",
+     "t": 507.276
+    },
+    {
+     "w": "2027,",
+     "t": 507.642
+    },
+    {
+     "w": "someone",
+     "t": 508.464
+    },
+    {
+     "w": "finally",
+     "t": 509.286
+    },
+    {
+     "w": "does",
+     "t": 510.109
+    },
+    {
+     "w": "it",
+     "t": 510.657
+    },
+    {
+     "w": "back.",
+     "t": 511.022
+    }
+   ]
+  },
+  {
+   "id": "ta5",
+   "text": "From May fourteenth to June eighth, Venus, your own ruling planet, is home in your sign. You look like yourself again.",
+   "start": 512.145,
+   "end": 521.345,
+   "words": [
+    {
+     "w": "From",
+     "t": 512.145
+    },
+    {
+     "w": "May",
+     "t": 512.513
+    },
+    {
+     "w": "fourteenth",
+     "t": 512.819
+    },
+    {
+     "w": "to",
+     "t": 513.555
+    },
+    {
+     "w": "June",
+     "t": 513.801
+    },
+    {
+     "w": "eighth,",
+     "t": 514.169
+    },
+    {
+     "w": "Venus,",
+     "t": 514.844
+    },
+    {
+     "w": "your",
+     "t": 515.457
+    },
+    {
+     "w": "own",
+     "t": 515.825
+    },
+    {
+     "w": "ruling",
+     "t": 516.132
+    },
+    {
+     "w": "planet,",
+     "t": 516.622
+    },
+    {
+     "w": "is",
+     "t": 517.297
+    },
+    {
+     "w": "home",
+     "t": 517.542
+    },
+    {
+     "w": "in",
+     "t": 517.91
+    },
+    {
+     "w": "your",
+     "t": 518.156
+    },
+    {
+     "w": "sign.",
+     "t": 518.524
+    },
+    {
+     "w": "You",
+     "t": 519.076
+    },
+    {
+     "w": "look",
+     "t": 519.383
+    },
+    {
+     "w": "like",
+     "t": 519.751
+    },
+    {
+     "w": "yourself",
+     "t": 520.119
+    },
+    {
+     "w": "again.",
+     "t": 520.732
+    }
+   ]
+  },
+  {
+   "id": "ta6",
+   "text": "Then July twenty-sixth, Jupiter enters your house of romance and stays for the rest of the year.",
+   "start": 521.645,
+   "end": 529.303,
+   "words": [
+    {
+     "w": "Then",
+     "t": 521.645
+    },
+    {
+     "w": "July",
+     "t": 522.038
+    },
+    {
+     "w": "twenty-sixth,",
+     "t": 522.431
+    },
+    {
+     "w": "Jupiter",
+     "t": 523.478
+    },
+    {
+     "w": "enters",
+     "t": 524.067
+    },
+    {
+     "w": "your",
+     "t": 524.591
+    },
+    {
+     "w": "house",
+     "t": 524.983
+    },
+    {
+     "w": "of",
+     "t": 525.442
+    },
+    {
+     "w": "romance",
+     "t": 525.703
+    },
+    {
+     "w": "and",
+     "t": 526.292
+    },
+    {
+     "w": "stays",
+     "t": 526.62
+    },
+    {
+     "w": "for",
+     "t": 527.078
+    },
+    {
+     "w": "the",
+     "t": 527.405
+    },
+    {
+     "w": "rest",
+     "t": 527.732
+    },
+    {
+     "w": "of",
+     "t": 528.125
+    },
+    {
+     "w": "the",
+     "t": 528.387
+    },
+    {
+     "w": "year.",
+     "t": 528.714
+    }
+   ]
+  },
+  {
+   "id": "ta7",
+   "text": "On August twenty-sixth, Venus and Jupiter meet in that romance house. For Taurus, that's the sweetest date of 2027.",
+   "start": 529.603,
+   "end": 540.462,
+   "words": [
+    {
+     "w": "On",
+     "t": 529.603
+    },
+    {
+     "w": "August",
+     "t": 529.909
+    },
+    {
+     "w": "twenty-sixth,",
+     "t": 530.521
+    },
+    {
+     "w": "Venus",
+     "t": 531.744
+    },
+    {
+     "w": "and",
+     "t": 532.28
+    },
+    {
+     "w": "Jupiter",
+     "t": 532.662
+    },
+    {
+     "w": "meet",
+     "t": 533.35
+    },
+    {
+     "w": "in",
+     "t": 533.809
+    },
+    {
+     "w": "that",
+     "t": 534.115
+    },
+    {
+     "w": "romance",
+     "t": 534.574
+    },
+    {
+     "w": "house.",
+     "t": 535.262
+    },
+    {
+     "w": "For",
+     "t": 536.027
+    },
+    {
+     "w": "Taurus,",
+     "t": 536.409
+    },
+    {
+     "w": "that's",
+     "t": 537.25
+    },
+    {
+     "w": "the",
+     "t": 537.862
+    },
+    {
+     "w": "sweetest",
+     "t": 538.244
+    },
+    {
+     "w": "date",
+     "t": 539.009
+    },
+    {
+     "w": "of",
+     "t": 539.468
+    },
+    {
+     "w": "2027.",
+     "t": 539.774
+    }
+   ]
+  },
+  {
+   "id": "ta8",
+   "text": "And from September to mid-October, Mars crosses your house of partners. Feelings ask for a decision.",
+   "start": 540.762,
+   "end": 548.725,
+   "words": [
+    {
+     "w": "And",
+     "t": 540.762
+    },
+    {
+     "w": "from",
+     "t": 541.088
+    },
+    {
+     "w": "September",
+     "t": 541.48
+    },
+    {
+     "w": "to",
+     "t": 542.198
+    },
+    {
+     "w": "mid-October,",
+     "t": 542.459
+    },
+    {
+     "w": "Mars",
+     "t": 543.438
+    },
+    {
+     "w": "crosses",
+     "t": 543.829
+    },
+    {
+     "w": "your",
+     "t": 544.417
+    },
+    {
+     "w": "house",
+     "t": 544.808
+    },
+    {
+     "w": "of",
+     "t": 545.265
+    },
+    {
+     "w": "partners.",
+     "t": 545.526
+    },
+    {
+     "w": "Feelings",
+     "t": 546.375
+    },
+    {
+     "w": "ask",
+     "t": 547.028
+    },
+    {
+     "w": "for",
+     "t": 547.354
+    },
+    {
+     "w": "a",
+     "t": 547.68
+    },
+    {
+     "w": "decision.",
+     "t": 547.876
+    }
+   ]
+  },
+  {
+   "id": "ta9",
+   "text": "Taurus, you don't have to chase anything this year. Just keep the door open.",
+   "start": 549.025,
+   "end": 554.495,
+   "words": [
+    {
+     "w": "Taurus,",
+     "t": 549.025
+    },
+    {
+     "w": "you",
+     "t": 549.645
+    },
+    {
+     "w": "don't",
+     "t": 549.927
+    },
+    {
+     "w": "have",
+     "t": 550.322
+    },
+    {
+     "w": "to",
+     "t": 550.66
+    },
+    {
+     "w": "chase",
+     "t": 550.886
+    },
+    {
+     "w": "anything",
+     "t": 551.281
+    },
+    {
+     "w": "this",
+     "t": 551.845
+    },
+    {
+     "w": "year.",
+     "t": 552.183
+    },
+    {
+     "w": "Just",
+     "t": 552.691
+    },
+    {
+     "w": "keep",
+     "t": 553.029
+    },
+    {
+     "w": "the",
+     "t": 553.367
+    },
+    {
+     "w": "door",
+     "t": 553.649
+    },
+    {
+     "w": "open.",
+     "t": 553.988
+    }
+   ]
+  },
+  {
+   "id": "pi1",
+   "text": "Number one is the sign that loves love more than anyone: Pisces.",
+   "pre": 1.0,
+   "start": 555.795,
+   "end": 561.001,
+   "words": [
+    {
+     "w": "Number",
+     "t": 555.795
+    },
+    {
+     "w": "one",
+     "t": 556.329
+    },
+    {
+     "w": "is",
+     "t": 556.663
+    },
+    {
+     "w": "the",
+     "t": 556.93
+    },
+    {
+     "w": "sign",
+     "t": 557.264
+    },
+    {
+     "w": "that",
+     "t": 557.664
+    },
+    {
+     "w": "loves",
+     "t": 558.065
+    },
+    {
+     "w": "love",
+     "t": 558.532
+    },
+    {
+     "w": "more",
+     "t": 558.932
+    },
+    {
+     "w": "than",
+     "t": 559.333
+    },
+    {
+     "w": "anyone:",
+     "t": 559.733
+    },
+    {
+     "w": "Pisces.",
+     "t": 560.267
+    }
+   ]
+  },
+  {
+   "id": "pi2",
+   "text": "It starts on March twenty-sixth. Venus enters Pisces, the sign where astrologers say Venus is strongest of all.",
+   "start": 561.301,
+   "end": 571.069,
+   "words": [
+    {
+     "w": "It",
+     "t": 561.301
+    },
+    {
+     "w": "starts",
+     "t": 561.591
+    },
+    {
+     "w": "on",
+     "t": 562.17
+    },
+    {
+     "w": "March",
+     "t": 562.459
+    },
+    {
+     "w": "twenty-sixth.",
+     "t": 562.966
+    },
+    {
+     "w": "Venus",
+     "t": 564.123
+    },
+    {
+     "w": "enters",
+     "t": 564.63
+    },
+    {
+     "w": "Pisces,",
+     "t": 565.209
+    },
+    {
+     "w": "the",
+     "t": 566.004
+    },
+    {
+     "w": "sign",
+     "t": 566.366
+    },
+    {
+     "w": "where",
+     "t": 566.8
+    },
+    {
+     "w": "astrologers",
+     "t": 567.307
+    },
+    {
+     "w": "say",
+     "t": 568.247
+    },
+    {
+     "w": "Venus",
+     "t": 568.609
+    },
+    {
+     "w": "is",
+     "t": 569.116
+    },
+    {
+     "w": "strongest",
+     "t": 569.405
+    },
+    {
+     "w": "of",
+     "t": 570.201
+    },
+    {
+     "w": "all.",
+     "t": 570.49
+    }
+   ]
+  },
+  {
+   "id": "pi3",
+   "text": "Until April twentieth, you're glowing.",
+   "start": 571.369,
+   "end": 573.817,
+   "words": [
+    {
+     "w": "Until",
+     "t": 571.369
+    },
+    {
+     "w": "April",
+     "t": 571.726
+    },
+    {
+     "w": "twentieth,",
+     "t": 572.083
+    },
+    {
+     "w": "you're",
+     "t": 572.797
+    },
+    {
+     "w": "glowing.",
+     "t": 573.205
+    }
+   ]
+  },
+  {
+   "id": "pi4",
+   "text": "Then on July twenty-sixth, Jupiter enters your house of partners, and stays through the end of the year.",
+   "start": 574.117,
+   "end": 581.894,
+   "words": [
+    {
+     "w": "Then",
+     "t": 574.117
+    },
+    {
+     "w": "on",
+     "t": 574.481
+    },
+    {
+     "w": "July",
+     "t": 574.724
+    },
+    {
+     "w": "twenty-sixth,",
+     "t": 575.089
+    },
+    {
+     "w": "Jupiter",
+     "t": 576.061
+    },
+    {
+     "w": "enters",
+     "t": 576.608
+    },
+    {
+     "w": "your",
+     "t": 577.094
+    },
+    {
+     "w": "house",
+     "t": 577.459
+    },
+    {
+     "w": "of",
+     "t": 577.884
+    },
+    {
+     "w": "partners,",
+     "t": 578.127
+    },
+    {
+     "w": "and",
+     "t": 578.917
+    },
+    {
+     "w": "stays",
+     "t": 579.221
+    },
+    {
+     "w": "through",
+     "t": 579.646
+    },
+    {
+     "w": "the",
+     "t": 580.193
+    },
+    {
+     "w": "end",
+     "t": 580.497
+    },
+    {
+     "w": "of",
+     "t": 580.801
+    },
+    {
+     "w": "the",
+     "t": 581.044
+    },
+    {
+     "w": "year.",
+     "t": 581.348
+    }
+   ]
+  },
+  {
+   "id": "pi5",
+   "text": "And on August twenty-sixth, Venus and Jupiter meet right there, in your partner house.",
+   "start": 582.194,
+   "end": 588.613,
+   "words": [
+    {
+     "w": "And",
+     "t": 582.194
+    },
+    {
+     "w": "on",
+     "t": 582.497
+    },
+    {
+     "w": "August",
+     "t": 582.739
+    },
+    {
+     "w": "twenty-sixth,",
+     "t": 583.224
+    },
+    {
+     "w": "Venus",
+     "t": 584.193
+    },
+    {
+     "w": "and",
+     "t": 584.617
+    },
+    {
+     "w": "Jupiter",
+     "t": 584.919
+    },
+    {
+     "w": "meet",
+     "t": 585.464
+    },
+    {
+     "w": "right",
+     "t": 585.828
+    },
+    {
+     "w": "there,",
+     "t": 586.252
+    },
+    {
+     "w": "in",
+     "t": 586.857
+    },
+    {
+     "w": "your",
+     "t": 587.099
+    },
+    {
+     "w": "partner",
+     "t": 587.463
+    },
+    {
+     "w": "house.",
+     "t": 588.008
+    }
+   ]
+  },
+  {
+   "id": "pi6",
+   "text": "The two luckiest planets for love, in the one house that's about \"us\".",
+   "start": 588.913,
+   "end": 594.023,
+   "words": [
+    {
+     "w": "The",
+     "t": 588.913
+    },
+    {
+     "w": "two",
+     "t": 589.21
+    },
+    {
+     "w": "luckiest",
+     "t": 589.507
+    },
+    {
+     "w": "planets",
+     "t": 590.102
+    },
+    {
+     "w": "for",
+     "t": 590.636
+    },
+    {
+     "w": "love,",
+     "t": 590.933
+    },
+    {
+     "w": "in",
+     "t": 591.468
+    },
+    {
+     "w": "the",
+     "t": 591.706
+    },
+    {
+     "w": "one",
+     "t": 592.003
+    },
+    {
+     "w": "house",
+     "t": 592.3
+    },
+    {
+     "w": "that's",
+     "t": 592.716
+    },
+    {
+     "w": "about",
+     "t": 593.191
+    },
+    {
+     "w": "\"us\".",
+     "t": 593.607
+    }
+   ]
+  },
+  {
+   "id": "pi7",
+   "text": "Pisces, you've given a lot of love to people who didn't know what to do with it.",
+   "start": 594.323,
+   "end": 599.206,
+   "words": [
+    {
+     "w": "Pisces,",
+     "t": 594.323
+    },
+    {
+     "w": "you've",
+     "t": 594.849
+    },
+    {
+     "w": "given",
+     "t": 595.232
+    },
+    {
+     "w": "a",
+     "t": 595.568
+    },
+    {
+     "w": "lot",
+     "t": 595.711
+    },
+    {
+     "w": "of",
+     "t": 595.951
+    },
+    {
+     "w": "love",
+     "t": 596.142
+    },
+    {
+     "w": "to",
+     "t": 596.429
+    },
+    {
+     "w": "people",
+     "t": 596.621
+    },
+    {
+     "w": "who",
+     "t": 597.004
+    },
+    {
+     "w": "didn't",
+     "t": 597.243
+    },
+    {
+     "w": "know",
+     "t": 597.626
+    },
+    {
+     "w": "what",
+     "t": 597.913
+    },
+    {
+     "w": "to",
+     "t": 598.201
+    },
+    {
+     "w": "do",
+     "t": 598.392
+    },
+    {
+     "w": "with",
+     "t": 598.584
+    },
+    {
+     "w": "it.",
+     "t": 598.871
+    }
+   ]
+  },
+  {
+   "id": "pi8",
+   "text": "One gentle warning from the same sky: Jupiter in the partner house can make everyone look like a soulmate.",
+   "start": 599.506,
+   "end": 607.845,
+   "words": [
+    {
+     "w": "One",
+     "t": 599.506
+    },
+    {
+     "w": "gentle",
+     "t": 599.834
+    },
+    {
+     "w": "warning",
+     "t": 600.36
+    },
+    {
+     "w": "from",
+     "t": 600.951
+    },
+    {
+     "w": "the",
+     "t": 601.344
+    },
+    {
+     "w": "same",
+     "t": 601.673
+    },
+    {
+     "w": "sky:",
+     "t": 602.067
+    },
+    {
+     "w": "Jupiter",
+     "t": 602.395
+    },
+    {
+     "w": "in",
+     "t": 602.986
+    },
+    {
+     "w": "the",
+     "t": 603.249
+    },
+    {
+     "w": "partner",
+     "t": 603.577
+    },
+    {
+     "w": "house",
+     "t": 604.168
+    },
+    {
+     "w": "can",
+     "t": 604.627
+    },
+    {
+     "w": "make",
+     "t": 604.956
+    },
+    {
+     "w": "everyone",
+     "t": 605.35
+    },
+    {
+     "w": "look",
+     "t": 606.006
+    },
+    {
+     "w": "like",
+     "t": 606.4
+    },
+    {
+     "w": "a",
+     "t": 606.794
+    },
+    {
+     "w": "soulmate.",
+     "t": 606.991
+    }
+   ]
+  },
+  {
+   "id": "pi9",
+   "text": "Fall slowly, Pisces. The real one will still be there in September.",
+   "start": 608.145,
+   "end": 613.363,
+   "words": [
+    {
+     "w": "Fall",
+     "t": 608.145
+    },
+    {
+     "w": "slowly,",
+     "t": 608.509
+    },
+    {
+     "w": "Pisces.",
+     "t": 609.176
+    },
+    {
+     "w": "The",
+     "t": 609.844
+    },
+    {
+     "w": "real",
+     "t": 610.147
+    },
+    {
+     "w": "one",
+     "t": 610.511
+    },
+    {
+     "w": "will",
+     "t": 610.814
+    },
+    {
+     "w": "still",
+     "t": 611.178
+    },
+    {
+     "w": "be",
+     "t": 611.603
+    },
+    {
+     "w": "there",
+     "t": 611.846
+    },
+    {
+     "w": "in",
+     "t": 612.271
+    },
+    {
+     "w": "September.",
+     "t": 612.513
+    }
+   ]
+  },
+  {
+   "id": "pi10",
+   "text": "2027 is the year it comes back. Circle August twenty-sixth.",
+   "start": 613.663,
+   "end": 620.246,
+   "words": [
+    {
+     "w": "2027",
+     "t": 613.663
+    },
+    {
+     "w": "is",
+     "t": 614.204
+    },
+    {
+     "w": "the",
+     "t": 614.565
+    },
+    {
+     "w": "year",
+     "t": 615.015
+    },
+    {
+     "w": "it",
+     "t": 615.557
+    },
+    {
+     "w": "comes",
+     "t": 615.917
+    },
+    {
+     "w": "back.",
+     "t": 616.549
+    },
+    {
+     "w": "Circle",
+     "t": 617.36
+    },
+    {
+     "w": "August",
+     "t": 618.082
+    },
+    {
+     "w": "twenty-sixth.",
+     "t": 618.803
+    }
+   ]
+  },
+  {
+   "id": "en1",
+   "text": "Love doesn't follow a calendar exactly. But the sky does, and now you know where yours opens.",
+   "pre": 1.0,
+   "start": 621.546,
+   "end": 629.409,
+   "words": [
+    {
+     "w": "Love",
+     "t": 621.546
+    },
+    {
+     "w": "doesn't",
+     "t": 621.949
+    },
+    {
+     "w": "follow",
+     "t": 622.554
+    },
+    {
+     "w": "a",
+     "t": 623.092
+    },
+    {
+     "w": "calendar",
+     "t": 623.293
+    },
+    {
+     "w": "exactly.",
+     "t": 623.965
+    },
+    {
+     "w": "But",
+     "t": 624.772
+    },
+    {
+     "w": "the",
+     "t": 625.108
+    },
+    {
+     "w": "sky",
+     "t": 625.444
+    },
+    {
+     "w": "does,",
+     "t": 625.78
+    },
+    {
+     "w": "and",
+     "t": 626.385
+    },
+    {
+     "w": "now",
+     "t": 626.721
+    },
+    {
+     "w": "you",
+     "t": 627.057
+    },
+    {
+     "w": "know",
+     "t": 627.393
+    },
+    {
+     "w": "where",
+     "t": 627.796
+    },
+    {
+     "w": "yours",
+     "t": 628.266
+    },
+    {
+     "w": "opens.",
+     "t": 628.737
+    }
+   ]
+  },
+  {
+   "id": "en2",
+   "text": "Write your sign and your date below, and see who shares it with you.",
+   "start": 629.709,
+   "end": 634.073,
+   "words": [
+    {
+     "w": "Write",
+     "t": 629.709
+    },
+    {
+     "w": "your",
+     "t": 630.06
+    },
+    {
+     "w": "sign",
+     "t": 630.361
+    },
+    {
+     "w": "and",
+     "t": 630.662
+    },
+    {
+     "w": "your",
+     "t": 630.913
+    },
+    {
+     "w": "date",
+     "t": 631.214
+    },
+    {
+     "w": "below,",
+     "t": 631.515
+    },
+    {
+     "w": "and",
+     "t": 632.016
+    },
+    {
+     "w": "see",
+     "t": 632.267
+    },
+    {
+     "w": "who",
+     "t": 632.518
+    },
+    {
+     "w": "shares",
+     "t": 632.768
+    },
+    {
+     "w": "it",
+     "t": 633.17
+    },
+    {
+     "w": "with",
+     "t": 633.37
+    },
+    {
+     "w": "you.",
+     "t": 633.671
+    }
+   ]
+  },
+  {
+   "id": "en3",
+   "text": "And next: the signs 2027 fills with abundance. Subscribe so you're here when it opens.",
+   "start": 634.373,
+   "end": 643.1,
+   "words": [
+    {
+     "w": "And",
+     "t": 634.373
+    },
+    {
+     "w": "next:",
+     "t": 634.788
+    },
+    {
+     "w": "the",
+     "t": 635.287
+    },
+    {
+     "w": "signs",
+     "t": 635.703
+    },
+    {
+     "w": "2027",
+     "t": 636.284
+    },
+    {
+     "w": "fills",
+     "t": 636.783
+    },
+    {
+     "w": "with",
+     "t": 637.365
+    },
+    {
+     "w": "abundance.",
+     "t": 637.864
+    },
+    {
+     "w": "Subscribe",
+     "t": 639.027
+    },
+    {
+     "w": "so",
+     "t": 639.942
+    },
+    {
+     "w": "you're",
+     "t": 640.274
+    },
+    {
+     "w": "here",
+     "t": 640.939
+    },
+    {
+     "w": "when",
+     "t": 641.438
+    },
+    {
+     "w": "it",
+     "t": 641.937
+    },
+    {
+     "w": "opens.",
+     "t": 642.269
+    }
+   ]
+  },
+  {
+   "id": "en4",
+   "text": "For entertainment and reflection. Heal. Glow. Rise.",
+   "start": 643.4,
+   "end": 647.657,
+   "words": [
+    {
+     "w": "For",
+     "t": 643.4
+    },
+    {
+     "w": "entertainment",
+     "t": 643.718
+    },
+    {
+     "w": "and",
+     "t": 644.671
+    },
+    {
+     "w": "reflection.",
+     "t": 644.989
+    },
+    {
+     "w": "Heal.",
+     "t": 645.942
+    },
+    {
+     "w": "Glow.",
+     "t": 646.513
+    },
+    {
+     "w": "Rise.",
+     "t": 647.085
+    }
+   ]
+  }
+ ],
+ "style": "healing",
+ "palette": "dusk"
+}
