@@ -114,7 +114,7 @@ Süre: ~15–16 dakika.
 - **li7** Satürn'ün sorusundan ne geçerse, onu Eylül'de hissedeceksin. Ve bu sefer "sen ne istersen" değil; "ben bunu istiyorum" diyeceksin.
 
 ### YORUM ÇAĞRISI (~11:00)
-- **cm1** Hangi ay sana çıktı? Burcunu ve ayını aşağıya yaz. Aynı ayı alanları bul; belki o ay hepiniz aynı cesareti bulursunuz.
+- **cm1** Aşkta kader ayın hangisi? Burcunu ve o ayı aşağıya yaz. Aynı ayı alanları bul; belki o ay hepiniz aynı cesareti bulursunuz.
 
 ### #3 KOVA (~11:15) — açılış: tarih
 [Gece radyo stüdyosu, plak dönüyor, "ON AIR" ışığı yanıp sönüyor]
