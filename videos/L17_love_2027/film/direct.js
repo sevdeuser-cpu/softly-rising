@@ -2343,7 +2343,20 @@ export default {
  },
  "sb1": {
   "shot": "wide",
-  "plate": "roof",
+  "plate": [
+   [
+    0,
+    "roof"
+   ],
+   [
+    6.5,
+    "restaurant"
+   ],
+   [
+    12.5,
+    "bakery"
+   ]
+  ],
   "prop": {
    "t": "card",
    "text": "slow burn",
