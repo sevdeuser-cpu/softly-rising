@@ -26,7 +26,7 @@ const COL={aries:['#7a1238','#ff6f7d'],taurus:['#6e1a52','#ff9ccf'],gemini:['#8a
 const PRE={sa:'sagittarius',ge:'gemini',ar:'aries',le:'leo',li:'libra',cp:'capricorn',aq:'aquarius',vi:'virgo',ca:'cancer',ta:'taurus',pi:'pisces',sc:'scorpio'};
 let TL,DUR,SEG=[],D={},IMG={},OUT={},RANK={},RAISED={},SCENE={},HT,PLATE={},PLATES='';
 const load=src=>new Promise(r=>{const i=new Image();i.onload=()=>r(i);i.onerror=()=>r(null);i.src=src});
-const img=(z,n)=>IMG[z+n];
+let CAST='videos/L14_lie_detector/cast_b/lit',NP=6,PMAP=null,CSC=1;const img=(z,n)=>IMG[z+(PMAP&&PMAP[z]?PMAP[z][n-1]||1:((n-1)%NP+1))];
 function outline(z,n){ // white sticker edge, made once per pose
   const k=z+n;if(OUT[k]!==undefined)return OUT[k];const im=img(z,n);if(!im)return OUT[k]=null;
   const c=document.createElement('canvas');c.width=im.width+40;c.height=im.height+40;const g=c.getContext('2d');
@@ -36,9 +36,9 @@ function outline(z,n){ // white sticker edge, made once per pose
 window.init=async()=>{
   const v=new URLSearchParams(location.search).get('v');
   TL=await(await fetch('/'+v+'/timeline.json')).json();DUR=TL.duration;SEG=TL.segments;
-  const m=await import('/'+v+'/direct.js');D=m.default;RANK=m.RANK||{};RAISED=m.RAISED||{};SCENE=m.SCENE||{};PLATES=m.PLATES||'';
+  const m=await import('/'+v+'/direct.js');D=m.default;RANK=m.RANK||{};RAISED=m.RAISED||{};SCENE=m.SCENE||{};PLATES=m.PLATES||'';if(m.CAST){CAST=m.CAST;NP=m.CASTN||5;PMAP=m.POSEMAP||null;CSC=m.CASTSCALE||1}
   const need=new Set();SEG.forEach(g=>{const z=signOf(g);if(z)need.add(z);const r=D[g.id]&&D[g.id].react;if(r)(Array.isArray(r[0])?r:[r]).forEach(q=>need.add(q[0]))});(m.EXTRA||[]).forEach(z=>need.add(z));
-  await Promise.all([...need].flatMap(z=>[1,2,3,4,5,6].map(async n=>{IMG[z+n]=await load(`/videos/L14_lie_detector/cast_b/lit/lv_${z}${n}.png`)})));
+  await Promise.all([...need].flatMap(z=>[...Array(NP).keys()].map(async i=>{IMG[z+(i+1)]=await load(`/${CAST}/lv_${z}${i+1}.png`)})));
   // realistic photo plates (L17+): one jpg per scene name, drawn with a slow camera drift instead of the comic room
   if(PLATES)await Promise.all([...new Set([...Object.values(SCENE),'intro'])].map(async n=>{try{PLATE[n]=await load(`/${PLATES}/${n}.jpg`)}catch(e){}}));
   // halftone sheet: dots grow toward the lower right
@@ -227,7 +227,7 @@ function bg(t,z,cam){
 }
 function character(z,pose,t,cam){
   if(!z)return;const im=img(z,pose.n);if(!im)return;
-  const h=cam.ch,w=h*1300/898,cx=W*cam.cx+cam.dx,by=H+cam.by+Math.sin(t*1.6)*3,br=1+Math.sin(t*1.7)*.004;
+  const h=cam.ch*CSC,w=h*im.width/im.height,cx=W*cam.cx+cam.dx,by=H+cam.by+Math.sin(t*1.6)*3,br=1+Math.sin(t*1.7)*.004;
   const draw=(n,a)=>{const i=img(z,n),o=outline(z,n);if(!i||a<=0)return;const ww=w*br,hh=h*br,X=cx-ww/2,Y=by-hh,f=ww/i.width;
     x.globalAlpha=a;x.save();x.shadowColor='rgba(15,5,25,.45)';x.shadowOffsetX=16;x.shadowOffsetY=10;x.drawImage(o,X-20*f,Y-20*f,o.width*f,o.height*f);x.restore();x.drawImage(i,X,Y,ww,hh);x.globalAlpha=1};
   if(pose.p&&pose.k<1)draw(pose.p,1);draw(pose.n,pose.k<1?ss(pose.k):1);
@@ -239,7 +239,7 @@ const PROP={
   grid(d,a,t,t0){ // the cast as a sticker grid, centered over the whole frame
     const L=d.signs||ORDER,n=L.length,cols=n>6?6:n,rows=Math.ceil(n/cols),cw=n>6?270:340,chh=n>6?300:380,gx=W/2-cols*cw/2,gy=(n>6?170:250);
     L.forEach((z,i)=>{const c=i%cols,r=Math.floor(i/cols),k=back(ss((t-t0-i*.06)/.3))*a;if(k<=0)return;const px=gx+c*cw+cw/2,py=gy+r*chh+chh/2;x.save();x.translate(px,py);x.scale(k,k);x.rotate((i%2?1:-1)*.03);
-      panel(-cw/2+12,-chh/2+12,cw-24,chh-24,22,COL[z][1]);x.save();x.beginPath();x.roundRect(-cw/2+20,-chh/2+20,cw-40,chh-90,16);x.clip();const im=img(z,d.pose||1);if(im){const h=chh*1.25,w=h*1300/898;x.drawImage(im,-w/2,-chh/2+10,w,h)}x.restore();
+      panel(-cw/2+12,-chh/2+12,cw-24,chh-24,22,COL[z][1]);x.save();x.beginPath();x.roundRect(-cw/2+20,-chh/2+20,cw-40,chh-90,16);x.clip();const im=img(z,d.pose||1);if(im){const h=chh*1.25,w=h*im.width/im.height;x.drawImage(im,-w/2,-chh/2+10,w,h)}x.restore();
       txt(GL[z]+' '+z.toUpperCase(),0,chh/2-34,(n>6?'26':'34')+'px Arch',ink,'center');x.restore()})},
   cal(d,a,t,t0){ // wall calendar: pages flip to the month, the date is circled, a stamp slams down
     const MON=['JANUARY','FEBRUARY','MARCH','APRIL','MAY','JUNE','JULY','AUGUST','SEPTEMBER','OCTOBER','NOVEMBER','DECEMBER'];
@@ -301,7 +301,7 @@ function banner(z,a,small){ // big title card when a sign begins, then it parks 
 function caption(s,t0,t){const a=ss((t-t0)/.2)*(1-ss((t-t0-2.6)/.25));if(a<=0||!s)return;x.save();x.globalAlpha=a;x.font='52px Arch';const w=x.measureText(s.toUpperCase()).width+80;
   x.fillStyle=ink;x.beginPath();x.roundRect(W/2-w/2,H-150,w,92,14);x.fill();txt(s.toUpperCase(),W/2,H-84,'52px Arch',gold,'center');x.restore()}
 function bubble(z,s,t0,t){const k=ss((t-t0)/.25)*(1-ss((t-t0-2.4)/.3));if(k<=0)return;const im=img(z,3)||img(z,1),cx=W-170,cy=H-170,r=110;
-  x.save();x.globalAlpha=k;x.beginPath();x.arc(cx,cy,r,0,TAU);x.fillStyle=COL[z][1];x.fill();x.save();x.clip();if(im){const h=880,w=h*1300/898;x.drawImage(im,cx-w/2,cy-h*.25,w,h)}x.restore();
+  x.save();x.globalAlpha=k;x.beginPath();x.arc(cx,cy,r,0,TAU);x.fillStyle=COL[z][1];x.fill();x.save();x.clip();if(im){const h=880,w=h*im.width/im.height;x.drawImage(im,cx-w/2,cy-h*.25,w,h)}x.restore();
   x.strokeStyle=ink;x.lineWidth=8;x.beginPath();x.arc(cx,cy,r,0,TAU);x.stroke();
   x.font='700 56px Cav';const tw=x.measureText(s).width+60,bx=cx-r-tw-40,by=cy-45;panel(bx,by,tw,90,44);x.fillStyle=paper;x.beginPath();x.moveTo(bx+tw-4,by+30);x.lineTo(bx+tw+44,by+45);x.lineTo(bx+tw-4,by+62);x.fill();
   txt(s,bx+tw/2,by+62,'700 56px Cav',ink,'center');x.restore()}

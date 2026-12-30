@@ -215,5 +215,65 @@
   "source": "https://unsplash.com/photos/a-table-set-up-for-a-halloween-party-Q0UKSokEh9E",
   "alt": "a table set up for a halloween party",
   "license": "Unsplash License (free)"
+ },
+ {
+  "file": "assets/photos/l13_bakery.jpg",
+  "scene": "bakery",
+  "source": "L13 background (user archive, Asus session)",
+  "license": "used in L13/L15 already"
+ },
+ {
+  "file": "assets/photos/l13_bedroom.jpg",
+  "scene": "bedroom",
+  "source": "L13 background (user archive, Asus session)",
+  "license": "used in L13/L15 already"
+ },
+ {
+  "file": "assets/photos/l13_desk.jpg",
+  "scene": "desk",
+  "source": "L13 background (user archive, Asus session)",
+  "license": "used in L13/L15 already"
+ },
+ {
+  "file": "assets/photos/l13_kitchen.jpg",
+  "scene": "kitchen",
+  "source": "L13 background (user archive, Asus session)",
+  "license": "used in L13/L15 already"
+ },
+ {
+  "file": "assets/photos/l13_living.jpg",
+  "scene": "living",
+  "source": "L13 background (user archive, Asus session)",
+  "license": "used in L13/L15 already"
+ },
+ {
+  "file": "assets/photos/l13_restaurant.jpg",
+  "scene": "restaurant",
+  "source": "L13 background (user archive, Asus session)",
+  "license": "used in L13/L15 already"
+ },
+ {
+  "file": "assets/photos/l13_roof.jpg",
+  "scene": "roof",
+  "source": "L13 background (user archive, Asus session)",
+  "license": "used in L13/L15 already"
+ },
+ {
+  "file": "assets/photos/l13_stage.jpg",
+  "scene": "stage",
+  "source": "L13 background (user archive, Asus session)",
+  "license": "used in L13/L15 already"
+ },
+ {
+  "file": "assets/photos/l13_station.jpg",
+  "scene": "station",
+  "source": "L13 background (user archive, Asus session)",
+  "license": "used in L13/L15 already"
+ },
+ {
+  "file": "assets/photos/l13_street.jpg",
+  "scene": "street",
+  "source": "L13 background (user archive, Asus session)",
+  "license": "used in L13/L15 already"
  }
 ]
