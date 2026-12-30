@@ -1,0 +1,97 @@
+<!doctype html><html><head><meta charset="utf-8">
+<!-- "3d_dial" (102, 30 Dec 2026): playful interaction, real 3D. A brass-rimmed enamel dial: outer ring = the 12 signs (Aries at the top,
+     clockwise), inner ring = 12 two-hour birth windows counted from a ~6 AM sunrise, each with its step count (+0 … +11).
+     The viewer finds their hour and counts that many signs forward from their sun sign (rising sign, roughly).
+     Each segment is its own camera + room tone (hard cuts). Segment ids: hook, rule, steps, example, call.
+     script.json: kicker, head, pill, hours [[time, ampm, step]] ×12, example {from, hour, to} (sector indexes). -->
+<style>
+@font-face{font-family:Cinzel;font-weight:700;src:url("../node_modules/@fontsource/cinzel/files/cinzel-latin-700-normal.woff2")}
+@font-face{font-family:Cormorant;font-style:italic;font-weight:500;src:url("../node_modules/@fontsource/cormorant-garamond/files/cormorant-garamond-latin-500-italic.woff2")}
+@font-face{font-family:Jost;font-weight:500;src:url("../node_modules/@fontsource/jost/files/jost-latin-500-normal.woff2")}
+@font-face{font-family:Bebas;src:url("../node_modules/@fontsource/bebas-neue/files/bebas-neue-latin-400-normal.woff2")}
+*{margin:0;padding:0}html,body{width:1080px;height:1920px;overflow:hidden;background:#1d0b25}
+.hd{position:absolute;left:0;right:0;top:86px;text-align:center;text-shadow:0 4px 24px rgba(0,0,0,.95)}
+.hd .k{font:500 30px Jost;letter-spacing:.34em;color:#ffc79a}.hd .t{margin-top:12px;font:700 64px/1.08 Cinzel;color:#f6d49a}.hd .t em{display:block;font:italic 500 78px Cormorant;color:#fff3dc}
+.cap{position:absolute;left:60px;right:60px;top:1600px;text-align:center;font:italic 500 66px/1.08 Cormorant;color:#fff3dc;text-shadow:0 0 18px #000,0 4px 10px #000}
+.cap span.off{opacity:.35}.cap span.on{color:#ffd38a}
+.pill{position:absolute;left:50%;top:1790px;transform:translateX(-50%);padding:14px 44px;border-radius:50px;border:2px solid #f6d49a;color:#f6d49a;font:500 36px Jost;letter-spacing:.06em;background:rgba(29,11,37,.8);white-space:nowrap}
+.tag{position:absolute;left:50%;top:1450px;transform:translateX(-50%);font:700 76px Cinzel;color:#ffd38a;text-shadow:0 0 30px #000,0 0 12px #ff9a5a;white-space:nowrap}
+</style>
+<script type="importmap">{"imports":{"three":"./vendor/three/build/three.module.js","three/addons/":"./vendor/three/examples/jsm/"}}</script>
+</head><body>
+<div class="hd" id="hd"></div><div class="tag" id="tag"></div><div class="cap" id="cap"></div><div class="pill" id="pill"></div>
+<script type="module">
+import {THREE,load,stage,tex,motes,rnd,eo,cl} from './lib3d.js';
+let S,TL,st,dust,dial,hl=[],ptr,trail;const R=4,TH=.36;
+const GLY=['♈','♉','♊','♋','♌','♍','♎','♏','♐','♑','♒','♓'],NAM=['ARIES','TAURUS','GEMINI','CANCER','LEO','VIRGO','LIBRA','SCORPIO','SAGITTARIUS','CAPRICORN','AQUARIUS','PISCES'];
+const $=id=>document.getElementById(id),ss=x=>{x=cl(x);return x*x*(3-2*x)},lerp=(a,b,k)=>a+(b-a)*k;
+const TONE={hook:'#140814',rule:'#5a2a55',steps:'#0e0510',example:'#8c3f5e',call:'#2a1633'};
+// sector k centred at clock angle k*30+15 (from the top, clockwise) → three.js angle
+const th=k=>(90-(k*30+15))*Math.PI/180;
+function face(g,w,h){const c=w/2,px=r=>r/R*c;
+  const bg=g.createRadialGradient(c,c,0,c,c,c);bg.addColorStop(0,'#4a2445');bg.addColorStop(.7,'#2a1633');bg.addColorStop(1,'#1d0b25');g.fillStyle=bg;g.fillRect(0,0,w,h);
+  // fine engraved rings
+  g.strokeStyle='rgba(246,212,154,.75)';[px(3.95),px(3.2),px(3.12),px(1.05)].forEach((r,i)=>{g.lineWidth=i==1||i==2?3:6;g.beginPath();g.arc(c,c,r,0,7);g.stroke()});
+  for(let k=0;k<12;k++){const a=(k*30-90)*Math.PI/180;g.lineWidth=3;g.beginPath();g.moveTo(c+Math.cos(a)*px(1.05),c+Math.sin(a)*px(1.05));g.lineTo(c+Math.cos(a)*px(3.95),c+Math.sin(a)*px(3.95));g.stroke()}
+  for(let k=0;k<120;k++){const a=k*3*Math.PI/180;g.lineWidth=2;g.beginPath();g.moveTo(c+Math.cos(a)*px(3.12),c+Math.sin(a)*px(3.12));g.lineTo(c+Math.cos(a)*px(k%5?3.06:2.98),c+Math.sin(a)*px(k%5?3.06:2.98));g.stroke()}
+  g.textAlign='center';g.textBaseline='middle';
+  for(let k=0;k<12;k++){const a=(k*30+15-90)*Math.PI/180,ca=Math.cos(a),sa=Math.sin(a);
+    // outer ring: glyph + name, rotated along the ring
+    g.save();g.translate(c+ca*px(3.56),c+sa*px(3.56));g.rotate(a+Math.PI/2);
+    g.fillStyle='#fff3dc';g.font='96px serif';g.fillText(GLY[k]+'\uFE0E',0,-22);g.font='700 30px Cinzel';g.fillStyle='#f6d49a';g.fillText(NAM[k],0,52);g.restore();
+    // inner ring: birth window, upright
+    const [tm,ap,stp]=S.hours[k],x=c+ca*px(2.15),y=c+sa*px(2.15);
+    g.fillStyle='#fff3dc';g.font='88px Bebas';g.fillText(tm,x,y-58);g.font='500 34px Jost';g.fillStyle='#ffc79a';g.fillText(ap,x,y-8);
+    g.font='700 58px Cinzel';g.fillStyle='#ffd38a';g.fillText(stp,x,y+50);}
+  // centre: little sun
+  g.fillStyle='#f6d49a';g.beginPath();g.arc(c,c,px(.55),0,7);g.fill();g.fillStyle='#8c3f5e';g.font='600 34px Jost';g.fillText('SUNRISE',c,c-px(.75));
+  g.fillStyle='#1d0b25';g.font='700 46px Cinzel';g.fillText('☀\uFE0E',c,c+4);}
+window.init=async()=>{({S,TL}=await load());
+  $('hd').innerHTML=`<div class="k">${S.kicker}</div><div class="t">${S.head}</div>`;$('pill').textContent=S.pill;
+  st=stage({fog:[30,60],bloom:[.45,.5,.85],exposure:1.05,bg:'#140814'});const {scene}=st;
+  scene.add(new THREE.AmbientLight('#b08ac0',1.1));
+  const key=new THREE.SpotLight('#ffe2c0',220,60,.55,.6,1.5);key.position.set(-6,9,14);key.castShadow=true;scene.add(key,key.target);
+  const rim=new THREE.PointLight('#ff8f9a',60,30,1.5);rim.position.set(7,-4,6);scene.add(rim);
+  dial=new THREE.Group();scene.add(dial);
+  const ft=tex(2048,2048,face);
+  const brass=new THREE.MeshStandardMaterial({color:'#c9974f',metalness:.85,roughness:.32});
+  const body=new THREE.Mesh(new THREE.CylinderGeometry(R,R,TH,128),[brass,new THREE.MeshStandardMaterial({map:ft,roughness:.55,metalness:.15,emissiveMap:ft,emissive:'#ffffff',emissiveIntensity:.16}),brass]);
+  body.rotation.x=Math.PI/2;body.rotation.y=Math.PI/2;body.castShadow=true;dial.add(body);
+  const rimT=new THREE.Mesh(new THREE.TorusGeometry(R+.06,.14,24,160),brass);rimT.position.z=TH/2;dial.add(rimT);
+  const hub=new THREE.Mesh(new THREE.SphereGeometry(.22,32,16),brass);hub.position.z=TH/2+.05;dial.add(hub);
+  // highlight wedges: inner ring (hours) and outer ring (signs)
+  for(let k=0;k<12;k++){const mk=(r0,r1)=>{const m=new THREE.Mesh(new THREE.RingGeometry(r0,r1,40,1,th(k)-Math.PI/12,Math.PI/6),new THREE.MeshBasicMaterial({color:'#ffd38a',transparent:true,opacity:0,depthWrite:false,blending:THREE.AdditiveBlending}));m.position.z=TH/2+.012;dial.add(m);return m};
+    hl.push({h:mk(1.07,3.1),s:mk(3.22,3.93)})}
+  ptr=new THREE.Mesh(new THREE.SphereGeometry(.2,32,16),new THREE.MeshStandardMaterial({color:'#ffd38a',emissive:'#ffb060',emissiveIntensity:1.1}));ptr.position.z=TH/2+.25;dial.add(ptr);
+  const back=new THREE.Mesh(new THREE.PlaneGeometry(80,80),new THREE.MeshStandardMaterial({color:'#2a1633',roughness:1}));back.position.z=-3;back.receiveShadow=true;scene.add(back);st.back=back;
+  dust=motes(scene,{n:420,box:[16,18,8],y0:-9,color:'#ffd9a8',size:.045,speed:.18,opacity:.55});
+};
+const seg=t=>TL.segments.find(s=>t>=s.start-.12&&t<(s.end+(s.gap||0)+.4))||TL.segments[TL.segments.length-1];
+function shot(id,u){ // camera per segment, u = 0..1 inside it
+  switch(id){
+  case 'hook':return {p:[3.4-1.2*u,4.6,4.4],l:[1.2,2.6,0],fov:40};
+  case 'rule':return {p:[-1.2+.8*u,1.0,19.2-.8*u],l:[0,.1,0],fov:46};
+  case 'steps':{const a=-.5+1*u;return {p:[Math.sin(a)*9,-6.8,8.6],l:[0,-.2,0],fov:50}}
+  case 'example':return {p:[.2-.2*u,-8.4,14.2],l:[0,-2.4,0],fov:44};
+  default:return {p:[0,-.4,18.6+.8*u],l:[0,-.4,0],fov:46};}}
+window.setFrame=t=>{const D=TL.duration,loop=TL.ending==='loop'&&t>D-.45,T=loop?.02:t,sg=loop?TL.segments[0]:seg(T),u=cl((T-sg.start)/Math.max(.5,sg.end-sg.start+.4));
+  const c=shot(sg.id,u),{cam}=st;cam.fov=c.fov;cam.updateProjectionMatrix();cam.position.set(...c.p);cam.lookAt(...c.l);
+  st.scene.background.set(TONE[sg.id]);st.scene.fog.color.set(TONE[sg.id]);st.back.material.color.set(TONE[sg.id]);
+  dial.rotation.z=.02*Math.sin(T*.7);
+  const E=S.example,at=(id,w,n)=>{const g=TL.segments.find(s=>s.id===id);if(!g)return 1e9;const k=g.words.findIndex(x=>x.w.toLowerCase().replace(/[^a-z]/g,'').startsWith(w));return k<0?g.start:g.words[Math.min(g.words.length-1,k+(n||0))].t};
+  hl.forEach((o,k)=>{let h=0,s=0;
+    if(sg.id==='rule')h=k===0?ss((T-sg.start)/.4):0;
+    if(sg.id==='steps')h=ss((T-sg.start-k*.16)/.25)*(.35+.65*Math.max(0,Math.sin((T-sg.start)*3-k*.5)));
+    if(sg.id==='example'){h=k===E.hour?1:0;const hop=cl((T-at('example','three'))/1.4)*3;s=(k===E.from?1:0)*.6+(k>E.from&&k<=E.from+Math.floor(hop+.02)?(k===E.to&&hop>=2.98?1:.45):0)}
+    if(sg.id==='call'){h=.25+.25*Math.sin(T*3+k);s=.2+.2*Math.sin(T*3+k+1)}
+    o.h.material.opacity=.42*h;o.s.material.opacity=.5*s;});
+  // pointer: rests on the hub, travels in the example
+  let pk=null;if(sg.id==='example'){const hop=cl((T-at('example','three'))/1.4)*3;pk=E.from+hop}
+  if(pk===null){ptr.position.x=0;ptr.position.y=0;ptr.scale.setScalar(.01)}else{const a=th(pk);ptr.position.x=Math.cos(a)*3.25;ptr.position.y=Math.sin(a)*3.25;ptr.scale.setScalar(.7+.1*Math.sin(T*8))}
+  $('tag').textContent=sg.id==='example'&&T>at('example','scorpio')-.1?S.example.label:'';
+  $('hd').style.opacity=sg.id==='hook'||sg.id==='call'?1:.0;
+  dust.tick(t);st.render();
+  let cap='';const cur=TL.segments.find(g=>t>=g.start-.05&&t<=g.end+.3&&g.words&&g.words.length);
+  if(cur&&!loop){let k=cur.words.findLastIndex(w=>t>=w.t);if(k<0)k=0;const s0=Math.floor(k/5)*5;cap=cur.words.slice(s0,s0+5).map(w=>`<span class="${t>=w.t?'on':'off'}">${w.w}</span>`).join(' ')}
+  $('cap').innerHTML=cap;$('pill').style.transform=`translateX(-50%) scale(${1+.03*Math.sin(t*5)})`;};
+</script></body></html>

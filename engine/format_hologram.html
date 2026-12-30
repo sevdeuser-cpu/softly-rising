@@ -1,0 +1,96 @@
+<!doctype html>
+<!-- ONE-SCREEN INTERACTION, HOLOGRAM look (30 Ara 2026): a hexagonal projector on a dark lab desk throws a cone of light;
+     inside it floats a translucent decoder: one phrase at the top, 12 signs below, each with what they really mean.
+     Iridescent cyan / pink / violet, scanlines, chromatic edges, a scan beam that travels up the rows, small glitches.
+     All 12 rows are readable from the first frame (faint), the beam boots them brighter bottom → top; loop back at the end.
+     script: kicker, title_box(<b>), sub, phrase, pill, rows [[glyph, name, meaning]], gold (name kept lit). -->
+<meta charset="utf-8">
+<style>
+@font-face{font-family:'Cin';src:url('../node_modules/@fontsource/cinzel/files/cinzel-latin-700-normal.woff2');font-weight:700}
+@font-face{font-family:'Cor';src:url('../node_modules/@fontsource/cormorant-garamond/files/cormorant-garamond-latin-600-italic.woff2');font-weight:600;font-style:italic}
+@font-face{font-family:'SG';src:url('../node_modules/@fontsource/space-grotesk/files/space-grotesk-latin-500-normal.woff2');font-weight:500}
+@font-face{font-family:'SG';src:url('../node_modules/@fontsource/space-grotesk/files/space-grotesk-latin-700-normal.woff2');font-weight:700}
+@font-face{font-family:'Mono';src:url('../node_modules/@fontsource/space-mono/files/space-mono-latin-400-normal.woff2')}
+*{margin:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#0b0418;font-variant-emoji:text}
+svg{position:absolute;inset:0}
+.box{position:absolute;left:90px;right:90px;top:64px;padding:18px 20px 20px;text-align:center;border-radius:22px;
+ background:linear-gradient(135deg,rgba(127,243,255,.16),rgba(255,139,230,.14) 55%,rgba(180,140,255,.18));border:3px solid #9ff6ff;
+ box-shadow:0 0 30px rgba(127,243,255,.55),inset 0 0 40px rgba(255,139,230,.25);backdrop-filter:blur(2px)}
+.box .k{font:500 28px SG;letter-spacing:.34em;color:#9ff6ff}
+.box .t{font:700 56px/1.06 Cin;color:#fff;margin-top:8px;text-shadow:-3px 0 rgba(255,80,200,.7),3px 0 rgba(80,240,255,.7)}.box .t b{color:#ffd38a}
+.box .s{font:600 italic 40px Cor;color:#ffc7f1;margin-top:4px}
+#holo{position:absolute;left:92px;width:896px;top:404px;height:1140px;transform-origin:50% 100%}
+.ph{position:absolute;left:150px;right:150px;top:0;height:92px;border-radius:46px;border:3px solid #ffd38a;text-align:center;
+ font:700 50px/86px SG;color:#fff4dc;background:rgba(255,211,138,.12);box-shadow:0 0 26px rgba(255,211,138,.6)}
+.row{position:absolute;left:0;right:0;height:78px;border-radius:14px;display:flex;align-items:center;padding:0 22px;
+ border:2px solid rgba(159,246,255,.75);background:linear-gradient(90deg,rgba(127,243,255,.13),rgba(255,139,230,.10));}
+.row .g{width:56px;font:700 46px SG;color:#9ff6ff;text-align:center}
+.row .n{width:272px;font:700 32px SG;letter-spacing:.06em;color:#fff;text-transform:uppercase;padding-left:10px}
+.row .m{flex:1;font:600 italic 44px Cor;color:#ffe6fb;white-space:nowrap}
+.row.gold{border-color:#ffd38a}.row.gold .m{color:#ffd38a}.row.gold .g{color:#ffd38a}
+.txt{text-shadow:-2px 0 rgba(255,60,190,.65),2px 0 rgba(60,240,255,.65),0 0 14px rgba(160,240,255,.5)}
+#scan{position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(0,0,0,.0) 0 3px,rgba(10,2,30,.32) 3px 5px);pointer-events:none}
+.cap{position:absolute;left:60px;right:60px;top:1650px;text-align:center;font:700 54px/1.1 SG;color:#fff;text-shadow:0 0 18px #000,0 4px 10px #000}
+.cap span.off{opacity:.35}.cap span.on{color:#9ff6ff}
+.pill{position:absolute;top:1796px;left:50%;transform:translateX(-50%);padding:12px 40px;border-radius:60px;background:rgba(11,4,24,.85);border:3px solid #ff8be6;
+ font:500 38px SG;color:#ffd9f6;white-space:nowrap;box-shadow:0 0 22px rgba(255,139,230,.6)}
+</style>
+<body>
+<svg viewBox="0 0 1080 1920"><defs>
+ <radialGradient id="room" cx=".5" cy=".78" r=".8"><stop offset="0" stop-color="#3b1462" /><stop offset=".55" stop-color="#1a0a2e" /><stop offset="1" stop-color="#0b0418" /></radialGradient>
+ <linearGradient id="cone" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#9ff6ff" stop-opacity=".55" /><stop offset=".5" stop-color="#c79bff" stop-opacity=".16" /><stop offset="1" stop-color="#ff8be6" stop-opacity="0" /></linearGradient>
+ <linearGradient id="desk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2d1150" /><stop offset="1" stop-color="#0b0418" /></linearGradient>
+ <filter id="bl"><feGaussianBlur stdDeviation="14" /></filter><filter id="bl2"><feGaussianBlur stdDeviation="4" /></filter>
+</defs><g id="bg"></g></svg>
+<div id="holo"></div><div id="scan"></div>
+<div id="ui"></div><div id="cap" class="cap"></div>
+<script>
+let TL,S;const $=id=>document.getElementById(id);
+const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)),ss=x=>{x=cl(x);return x*x*(3-2*x)},lerp=(a,b,k)=>a+(b-a)*k;
+const rnd=i=>{const x=Math.sin(i*127.1+311.7)*43758.5453;return x-Math.floor(x)};
+const ROWY=i=>124+i*81;
+function bg(t,boot){let s=`<rect width="1080" height="1920" fill="url(#room)" />`;
+ // far grid wall
+ for(let k=0;k<14;k++){s+=`<path d="M${k*84} 0 V1500" stroke="#7a5aa8" stroke-opacity=".07" stroke-width="2" />`}
+ for(let k=0;k<18;k++){s+=`<path d="M0 ${k*84} H1080" stroke="#7a5aa8" stroke-opacity=".06" stroke-width="2" />`}
+ // desk
+ s+=`<path d="M0 1500 H1080 V1920 H0Z" fill="url(#desk)" /><path d="M0 1500 H1080" stroke="#9ff6ff" stroke-opacity=".25" stroke-width="3" />`;
+ // reflections of the hologram on the desk
+ s+=`<ellipse cx="540" cy="1610" rx="${420+20*Math.sin(t*2)}" ry="60" fill="#9ff6ff" opacity="${.10+.12*boot}" filter="url(#bl)" />`;
+ // the cone of light
+ const fl=.85+.15*Math.sin(t*23)*Math.sin(t*7);
+ s+=`<path d="M450 1560 L40 420 H1040 L630 1560Z" fill="url(#cone)" opacity="${(.35+.5*boot)*fl}" />`;
+ for(let k=0;k<7;k++){const x=470+k*23;s+=`<path d="M${x} 1560 L${60+k*160} 420" stroke="#bff8ff" stroke-opacity="${.05+.04*Math.sin(t*3+k)}" stroke-width="3" />`}
+ // hexagonal projector
+ const hx=540,hy=1580,hex=(r,dy=0)=>Array.from({length:6},(_,k)=>{const a=k*Math.PI/3+Math.PI/6;return `${hx+Math.cos(a)*r},${hy+dy+Math.sin(a)*r*.32}`}).join(' ');
+ s+=`<polygon points="${hex(150,26)}" fill="#1a0a2e" stroke="#5e3a8e" stroke-width="4" /><polygon points="${hex(150)}" fill="#2d1150" stroke="#9ff6ff" stroke-width="3" />`;
+ s+=`<polygon points="${hex(96)}" fill="#0b0418" stroke="#ff8be6" stroke-width="3" /><ellipse cx="${hx}" cy="${hy}" rx="70" ry="20" fill="#bff8ff" opacity="${.5+.4*fl}" filter="url(#bl2)" />`;
+ for(let k=0;k<6;k++){const a=k*Math.PI/3+t*1.2;s+=`<circle cx="${hx+Math.cos(a)*122}" cy="${hy+Math.sin(a)*39}" r="5" fill="${k%2?'#ff8be6':'#9ff6ff'}" />`}
+ // dust in the beam
+ for(let k=0;k<40;k++){const y=1550-((k*71+t*(40+k%5*12))%1120),x=540+(rnd(k)-.5)*(1000*(1550-y)/1130+60);s+=`<circle cx="${x}" cy="${y}" r="${1.5+k%3}" fill="#e9fbff" opacity="${.15+.35*Math.abs(Math.sin(t*2+k))}" />`}
+ return s;}
+window.init=async()=>{const v='../'+new URLSearchParams(location.search).get('v')+'/';TL=await(await fetch(v+'timeline.json')).json();S=await(await fetch(v+'script.json')).json();
+ await document.fonts.load('700 40px SG');await document.fonts.load('600 italic 40px Cor');await document.fonts.load('700 40px Cin');await document.fonts.ready;
+ $('ui').innerHTML=`<div class="box"><div class="k">${S.kicker}</div><div class="t">${S.title_box}</div><div class="s">${S.sub}</div></div><div class="pill">${S.pill}</div>`;
+ $('holo').innerHTML=`<div class="ph txt" id="ph">${S.phrase}</div>`+S.rows.map((r,i)=>`<div class="row ${r[1]===S.gold?'gold':''}" id="r${i}" style="top:${ROWY(i)}px"><span class="g txt">${r[0]}\uFE0E</span><span class="n txt">${r[1]}</span><span class="m txt">${r[2]}</span></div>`).join('');};
+function words(seg,t,from,to){return seg.words.slice(from,to).map(w=>`<span class="${t>=w.t?'on':'off'}">${w.w}</span>`).join(' ')}
+window.setFrame=t=>{const D=TL.duration,back=ss((t-(D-.45))/.45);
+ // boot: the scan beam climbs from the projector (row 11) to the phrase in ~1.6 s, then keeps sweeping slowly
+ const boot=ss(t/1.6)*(1-back);
+ $('bg').innerHTML=bg(back>0?lerp(t,0,back):t,boot);
+ const H=$('holo');H.style.transform=`perspective(1600px) rotateX(${6-2*Math.sin(t*.6)}deg) rotateY(${3*Math.sin(t*.45)}deg) translateY(${6*Math.sin(t*1.3)}px)`;
+ const sweep=1.6+((t-1.6)%3.2+3.2)%3.2/3.2*1.0; // after boot: a slow beam moving top→bottom every 3.2 s
+ S.rows.forEach((r,i)=>{const e=$('r'+i),order=11-i,on=ss((t*1-order*.11)/.35)*(1-back);
+  const beam=t>1.6?Math.exp(-Math.pow(((t-1.6)%3.2)/3.2*13-i,2)/1.2):0;
+  const gl=(rnd(i*7+Math.floor(t*9))>.965)?(rnd(i+Math.floor(t*9))-.5)*26:0;
+  e.style.opacity=(.42+.58*on)*(.92+.08*Math.sin(t*31+i));
+  e.style.transform=`translateX(${gl+(1-on)*-30}px)`;
+  e.style.boxShadow=`0 0 ${10+28*beam}px rgba(${r[1]===S.gold?'255,211,138':'127,243,255'},${.25+.6*beam})`;
+  e.style.background=`linear-gradient(90deg,rgba(127,243,255,${.10+.22*beam}),rgba(255,139,230,${.08+.18*beam}))`;});
+ const ph=$('ph'),pon=ss((t-1.3)/.4)*(1-back);ph.style.opacity=.45+.55*pon;ph.style.transform=`scale(${1+.04*Math.sin(t*3)*pon})`;
+ let cap='';const cur=TL.segments.find(g=>t>=g.start-.05&&t<=g.end+.3&&g.words&&g.words.length);
+ if(cur){let k=cur.words.findLastIndex(w=>t>=w.t);if(k<0)k=0;const s0=Math.floor(k/5)*5;cap=words(cur,t,s0,s0+5)}
+ $('cap').innerHTML=cap;};
+</script>
+</body>

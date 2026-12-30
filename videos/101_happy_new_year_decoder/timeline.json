@@ -1,0 +1,97 @@
+{
+ "duration": 8.398,
+ "segments": [
+  {
+   "id": "call",
+   "text": "Find your sign first. Then tell me who gets your text.",
+   "start": 0.12,
+   "end": 3.941,
+   "words": [
+    {
+     "w": "Find",
+     "t": 0.12
+    },
+    {
+     "w": "your",
+     "t": 0.447
+    },
+    {
+     "w": "sign",
+     "t": 0.775
+    },
+    {
+     "w": "first.",
+     "t": 1.102
+    },
+    {
+     "w": "Then",
+     "t": 1.648
+    },
+    {
+     "w": "tell",
+     "t": 1.976
+    },
+    {
+     "w": "me",
+     "t": 2.303
+    },
+    {
+     "w": "who",
+     "t": 2.522
+    },
+    {
+     "w": "gets",
+     "t": 2.795
+    },
+    {
+     "w": "your",
+     "t": 3.122
+    },
+    {
+     "w": "text.",
+     "t": 3.45
+    }
+   ]
+  },
+  {
+   "id": "turn",
+   "pre": 0.6,
+   "text": "Same two words. Twelve different confessions.",
+   "start": 4.761,
+   "end": 7.828,
+   "words": [
+    {
+     "w": "Same",
+     "t": 4.761
+    },
+    {
+     "w": "two",
+     "t": 5.089
+    },
+    {
+     "w": "words.",
+     "t": 5.363
+    },
+    {
+     "w": "Twelve",
+     "t": 5.911
+    },
+    {
+     "w": "different",
+     "t": 6.349
+    },
+    {
+     "w": "confessions.",
+     "t": 6.952
+    }
+   ]
+  }
+ ],
+ "look": "hologram",
+ "style": "cosmic",
+ "format": "hologram",
+ "layout": "decoder",
+ "kicker": "DECODED \u00b7 12 SIGNS",
+ "ending": "loop",
+ "palette": "royal"
+}

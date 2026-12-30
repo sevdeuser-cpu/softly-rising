@@ -1,0 +1,17 @@
+{
+ "title": "What Each Zodiac Sign Really Means by \"Happy New Year\" (Scorpio's Is Different)",
+ "format": "hologram", "look": "hologram", "skin": "projector decoder", "world": "dark lab desk with a hexagonal projector", "symbol": "hologram decoder",
+ "layout": "decoder",
+ "technique": "hologram: iridescent cyan/pink projection in a light cone, scanlines, chromatic edges, scan beam boots the rows bottom → top",
+ "palette": "royal", "ending": "loop", "style": "cosmic", "look_style": "cosmic",
+ "voice": "af_nicole:0.7,af_heart:0.3", "speed": 1.1,
+ "kicker": "DECODED · 12 SIGNS", "title_box": "What they really mean by<br><b>“Happy New Year”</b>", "sub": "Scorpio's is different",
+ "phrase": "“Happy New Year 🎉”", "pill": "who gets your text? 💬", "gold": "Scorpio",
+ "rows": [["♈","Aries","I'm already planning us"],["♉","Taurus","Come over, I cooked"],["♊","Gemini","Sent to forty. You first"],["♋","Cancer","I still keep your photo"],
+          ["♌","Leo","Did you see my post?"],["♍","Virgo","Proofread three times"],["♎","Libra","Please say it back"],["♏","Scorpio","I miss you. Don't reply"],
+          ["♐","Sagittarius","Typed at an airport"],["♑","Capricorn","Sent at exactly 00:00"],["♒","Aquarius","Sent at 00:07, on purpose"],["♓","Pisces","I cried writing this"]],
+ "segments": [
+  {"id": "call", "text": "Find your sign first. Then tell me who gets your text."},
+  {"id": "turn", "pre": 0.6, "text": "Same two words. Twelve different confessions."}
+ ]
+}

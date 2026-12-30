@@ -1,0 +1,20 @@
+{
+ "title": "What Time Were You Born? Your Rising Sign Is Hiding in That Hour",
+ "format": "3d_dial", "look": "3d", "skin": "brass and enamel dial", "world": "brass birth-hour dial in a dark room", "symbol": "birth-hour dial",
+ "layout": "dial (find your hour)",
+ "technique": "real 3D: brass-rimmed enamel dial, outer ring of 12 signs, inner ring of 12 two-hour birth windows with step counts; a gold bead hops sign to sign",
+ "palette": "dusk", "ending": "loop", "style": "dawn", "look_style": "dawn",
+ "voice": "af_nicole:0.7,af_heart:0.3", "speed": 1.1,
+ "kicker": "FIND YOUR RISING · ROUGHLY", "head": "What time<em>were you born?</em>",
+ "pill": "write your rising ↓ (roughly)",
+ "hours": [["6–8","AM","+0"],["8–10","AM","+1"],["10–12","AM","+2"],["12–2","PM","+3"],["2–4","PM","+4"],["4–6","PM","+5"],
+           ["6–8","PM","+6"],["8–10","PM","+7"],["10–12","PM","+8"],["12–2","AM","+9"],["2–4","AM","+10"],["4–6","AM","+11"]],
+ "example": {"from": 4, "hour": 3, "to": 7, "label": "♌︎ Leo → ♏︎ Scorpio"},
+ "segments": [
+  {"id": "hook", "text": "What time were you born? Your rising sign is roughly hiding in that hour."},
+  {"id": "rule", "text": "Born around sunrise? Your rising is your own sun sign."},
+  {"id": "steps", "text": "Every two hours after that, step one sign forward."},
+  {"id": "example", "text": "A Leo born at one in the afternoon: three steps. Scorpio rising."},
+  {"id": "call", "text": "Find your hour, take your steps, and write your rising below."}
+ ]
+}

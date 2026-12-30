@@ -1,0 +1,276 @@
+{
+ "duration": 23.815,
+ "segments": [
+  {
+   "id": "hook",
+   "text": "What time were you born? Your rising sign is roughly hiding in that hour.",
+   "start": 0.12,
+   "end": 5.245,
+   "words": [
+    {
+     "w": "What",
+     "t": 0.12
+    },
+    {
+     "w": "time",
+     "t": 0.454
+    },
+    {
+     "w": "were",
+     "t": 0.788
+    },
+    {
+     "w": "you",
+     "t": 1.123
+    },
+    {
+     "w": "born?",
+     "t": 1.401
+    },
+    {
+     "w": "Your",
+     "t": 1.903
+    },
+    {
+     "w": "rising",
+     "t": 2.237
+    },
+    {
+     "w": "sign",
+     "t": 2.683
+    },
+    {
+     "w": "is",
+     "t": 3.017
+    },
+    {
+     "w": "roughly",
+     "t": 3.24
+    },
+    {
+     "w": "hiding",
+     "t": 3.741
+    },
+    {
+     "w": "in",
+     "t": 4.187
+    },
+    {
+     "w": "that",
+     "t": 4.409
+    },
+    {
+     "w": "hour.",
+     "t": 4.744
+    }
+   ]
+  },
+  {
+   "id": "rule",
+   "text": "Born around sunrise? Your rising is your own sun sign.",
+   "start": 5.465,
+   "end": 9.57,
+   "words": [
+    {
+     "w": "Born",
+     "t": 5.465
+    },
+    {
+     "w": "around",
+     "t": 5.822
+    },
+    {
+     "w": "sunrise?",
+     "t": 6.298
+    },
+    {
+     "w": "Your",
+     "t": 7.012
+    },
+    {
+     "w": "rising",
+     "t": 7.369
+    },
+    {
+     "w": "is",
+     "t": 7.845
+    },
+    {
+     "w": "your",
+     "t": 8.083
+    },
+    {
+     "w": "own",
+     "t": 8.44
+    },
+    {
+     "w": "sun",
+     "t": 8.737
+    },
+    {
+     "w": "sign.",
+     "t": 9.034
+    }
+   ]
+  },
+  {
+   "id": "steps",
+   "text": "Every two hours after that, step one sign forward.",
+   "start": 9.79,
+   "end": 13.317,
+   "words": [
+    {
+     "w": "Every",
+     "t": 9.79
+    },
+    {
+     "w": "two",
+     "t": 10.176
+    },
+    {
+     "w": "hours",
+     "t": 10.451
+    },
+    {
+     "w": "after",
+     "t": 10.837
+    },
+    {
+     "w": "that,",
+     "t": 11.223
+    },
+    {
+     "w": "step",
+     "t": 11.719
+    },
+    {
+     "w": "one",
+     "t": 12.049
+    },
+    {
+     "w": "sign",
+     "t": 12.325
+    },
+    {
+     "w": "forward.",
+     "t": 12.655
+    }
+   ]
+  },
+  {
+   "id": "example",
+   "text": "A Leo born at one in the afternoon: three steps. Scorpio rising.",
+   "start": 13.537,
+   "end": 18.837,
+   "words": [
+    {
+     "w": "A",
+     "t": 13.537
+    },
+    {
+     "w": "Leo",
+     "t": 13.735
+    },
+    {
+     "w": "born",
+     "t": 14.067
+    },
+    {
+     "w": "at",
+     "t": 14.464
+    },
+    {
+     "w": "one",
+     "t": 14.729
+    },
+    {
+     "w": "in",
+     "t": 15.06
+    },
+    {
+     "w": "the",
+     "t": 15.325
+    },
+    {
+     "w": "afternoon:",
+     "t": 15.657
+    },
+    {
+     "w": "three",
+     "t": 16.386
+    },
+    {
+     "w": "steps.",
+     "t": 16.849
+    },
+    {
+     "w": "Scorpio",
+     "t": 17.512
+    },
+    {
+     "w": "rising.",
+     "t": 18.108
+    }
+   ]
+  },
+  {
+   "id": "call",
+   "text": "Find your hour, take your steps, and write your rising below.",
+   "start": 19.057,
+   "end": 23.245,
+   "words": [
+    {
+     "w": "Find",
+     "t": 19.057
+    },
+    {
+     "w": "your",
+     "t": 19.375
+    },
+    {
+     "w": "hour,",
+     "t": 19.693
+    },
+    {
+     "w": "take",
+     "t": 20.17
+    },
+    {
+     "w": "your",
+     "t": 20.488
+    },
+    {
+     "w": "steps,",
+     "t": 20.806
+    },
+    {
+     "w": "and",
+     "t": 21.336
+    },
+    {
+     "w": "write",
+     "t": 21.601
+    },
+    {
+     "w": "your",
+     "t": 21.973
+    },
+    {
+     "w": "rising",
+     "t": 22.291
+    },
+    {
+     "w": "below.",
+     "t": 22.715
+    }
+   ]
+  }
+ ],
+ "look": "3d",
+ "style": "dawn",
+ "format": "3d_dial",
+ "layout": "dial (find your hour)",
+ "kicker": "FIND YOUR RISING \u00b7 ROUGHLY",
+ "ending": "loop",
+ "palette": "dusk"
+}
