@@ -38,3 +38,14 @@ Kaynaklar (genel ev anlamları, tam-burç ev sistemi): Astrodienst/astro.com "ho
 5. **Terazi** — ilk yarı 11. ev + Venüs kendi burcunda.
 6. **Balık** — Satürn 2. evde: yavaş ama kalıcı (ters köşe: "en yavaş ama en kalıcı").
 Diğerleri: Koç (iş evi), Boğa (Venüs), İkizler (Satürn 11. ev), Başak (yeni döngü), Oğlak (tutulma 2. ev), Kova (tutulma kendi burcu).
+
+## Kaynak kontrolü (30 Ara, web)
+- Jüpiter → Başak 26 Tem 2027 (tropikal), Başak'ta 24 Ağu 2028'e kadar: [Cafe Astrology](https://cafeastrology.com/events/jupiter-enters-virgo/), [my-zodiac-ai](https://my-zodiac-ai.com/blog/jupiter-in-virgo-2027-dates-meaning-by-sign). Vedik (sidereal) kaynaklar 26 Kas der; biz tropikal kullanıyoruz.
+- Cafe Astrology: Başak'ta Jüpiter "zararında" (detriment) → kazanımlar gösterişsiz, iş/sağlık/rutin üzerinden gelir. Senaryoda 2. yarı bolluğu "sessiz, düzenli, emekle" anlatılır.
+- Ev anlamları: [Cafe Astrology – Jupiter transits houses](https://cafeastrology.com/jupiter_transits_houses.html), [YourTango](https://www.yourtango.com/zodiac/meaning-jupiter-houses): 2. ev = değer, öz değer, kaynak (aşırı harcama uyarısı); 10. ev = görünürlük, rol, itibar (emek şart); 11. ev = çevre, destek, dileklerin gerçekleşmesi, eski bağlantılar.
+- Başak için Jüpiter'in 2016'dan beri ilk girişi, 13 aylık genişleme: [AstroTwins](https://astrostyle.com/virgo-2027-horoscope-astrology-forecast/).
+- Kural: Güneş burcu + yükselen birlikte dinlenmeli (videoda söylenir).
+
+## KARAR (30 Ara, kullanıcı)
+- Akış: **İKİ YARI** — 1. perde Oca–Tem (Jüpiter Aslan), 2. perde Tem–Ara (Jüpiter Başak), finalde "iki kez kazanan tek burç" Akrep.
+- Karakterler: **B takımı** (`cast_b`, L14/L16).
