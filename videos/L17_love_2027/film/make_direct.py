@@ -65,10 +65,10 @@ NOSIGN={'in1':dict(shot='char',flash=[[0,'libra'],[1.4,'leo'],[1.6,'virgo'],[1.8
  'in3':dict(shot='wide',prop={'t':'grid','signs':['cancer','gemini','capricorn','scorpio','sagittarius','libra'],'pose':4}),
  'in4':dict(shot='prop',sign='libra',poses=[[0,3]],prop=card('Sun sign + rising sign',sub='the rising sign is the face people meet first')),
  'in5':dict(shot='prop',sign='pisces',poses=[[0,3]],prop={'t':'cal','m':7,'d':26,'stamp':'YOUR DATE','from':0}),
- 'lk1':dict(shot='wide',prop={'t':'grid','signs':['cancer','gemini','capricorn','scorpio','sagittarius','libra'],'pose':6}),
- 'lk2':dict(shot='wide',prop={'t':'like','text':'WAITING FOR YOUR SIGN?'}),
- 'sb1':dict(shot='wide',prop=card('slow burn',sub="love arrives deep, not loud")),
- 'cm1':dict(shot='wide',prop=card("what's your fated month in love?",sub='your sign + your month ↓')),
+ 'lk1':dict(shot='wide',plate='station',prop={'t':'grid','signs':['cancer','gemini','capricorn','scorpio','sagittarius','libra'],'pose':6}),
+ 'lk2':dict(shot='wide',plate='street',prop={'t':'like','text':'WAITING FOR YOUR SIGN?'}),
+ 'sb1':dict(shot='wide',plate='roof',prop=card('slow burn',sub="love arrives deep, not loud")),
+ 'cm1':dict(shot='wide',plate='living',prop=card("what's your fated month in love?",sub='your sign + your month ↓')),
  'en1':dict(shot='wide',prop={'t':'grid','pose':4}),'en2':dict(shot='wide',prop=card('your sign + your date ↓',sub='come back when it arrives')),
  'en3':dict(shot='wide',prop={'t':'like','text':'NEXT: ABUNDANCE 2027'}),'en4':dict(shot='wide',prop={'t':'grid','pose':1})}
 D.update(NOSIGN)

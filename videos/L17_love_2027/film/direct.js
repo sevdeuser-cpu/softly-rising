@@ -2303,6 +2303,7 @@ export default {
  },
  "lk1": {
   "shot": "wide",
+  "plate": "station",
   "prop": {
    "t": "grid",
    "signs": [
@@ -2324,6 +2325,7 @@ export default {
  },
  "lk2": {
   "shot": "wide",
+  "plate": "street",
   "prop": {
    "t": "like",
    "text": "WAITING FOR YOUR SIGN?"
@@ -2341,6 +2343,7 @@ export default {
  },
  "sb1": {
   "shot": "wide",
+  "plate": "roof",
   "prop": {
    "t": "card",
    "text": "slow burn",
@@ -2367,6 +2370,7 @@ export default {
  },
  "cm1": {
   "shot": "wide",
+  "plate": "living",
   "prop": {
    "t": "card",
    "text": "what's your fated month in love?",
