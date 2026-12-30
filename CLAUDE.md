@@ -708,6 +708,8 @@ Konuşmaların hafızası bu dosya + repo; Mac'e `git clone` ile gelir. Sohbet g
 
 - **29 Ara (bulut uzun video oturumu):** **L16s_red_flag_meter** "One Zodiac Sign Broke the Red Flag Meter. Can You Guess Which?" (18 sn, L16'ya yönlendiren tanıtım; YENİ `engine/format_redflag_short.html` dikey pop-art: 12 karakter kartı "?" ile kapalı, mercan ışık kartlar arasında zıplar, metre yalnız titrer "?/10", her cümlede kamera başka bölgeye yaklaşır). **Kullanıcı: tanıtım Short'unda hiçbir burç/puan açık verilmez** (kamera cevap burçlarının kartlarına yaklaşmaz, zemin rengi ipucu vermez).
 
+- **30 Ara (bulut uzun video oturumu):** **L17 "The Zodiac Signs Who Finally Win in Love in 2027 (#1 Isn't Libra)"** (18:42; #6→#1 Aslan, Başak, Koç, Kova, Boğa, **Balık**; ortada 6 burç "slow burn" + Terazi ters köşesi; her burçta duvar takvimi + tarih damgası, ephem ile doğrulandı). Motor `engine/format_lovecal.html` (redflag motorunun kopyası) + `videos/L17_love_2027/film/make_direct.py` → `direct.js`. **Kullanıcı kararları:** senaryo Türkçe gözden geçirildi (`senaryo_TR.md`), yorumlar "daha derin, daha uzun, duygusal" yazıldı · **arka planlar GERÇEKÇİ olacak** (3D plaka denendi, yetmedi) → gerçek fotoğraflar (`assets/photos/`, Unsplash + L13 arka planları) + Boğa için vidIQ yapay zekâ gül bahçesi (Studio'da AI beyanı) · **karakterler A takımı** (B değil). Kontrol listesi 1-2-3-5 OK, 4'te L10/L14 ile ortak sıradan kalıplar (kabul). Söz: sıradaki "2027 bolluk" videosu.
+
 ## 10. Bekleyenler
 - Google Cloud API anahtarı (TTS / YouTube Data API / Gemini) — gelmedi.
 - Kullanıcıdan YouTube Studio verisi: Shorts "Görüntülendi / Kaydırıldı" yüzdesi (v2'nin etkisini ölçmek için).
