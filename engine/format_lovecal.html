@@ -24,7 +24,7 @@ const GL=Object.fromEntries(Object.entries({aries:'♈',taurus:'♉',gemini:'♊
 const COL={aries:['#7a1238','#ff6f7d'],taurus:['#6e1a52','#ff9ccf'],gemini:['#8a2a5e','#ffb38a'],cancer:['#3b1462','#d79cff'],leo:['#8c1a3a','#ffa07a'],virgo:['#5a1f63','#ffc6e5'],
   libra:['#2d1150','#f59ad6'],scorpio:['#4a0d2e','#ff5f8a'],sagittarius:['#7a2448','#ffc27a'],capricorn:['#3a124d','#e59aff'],aquarius:['#24104a','#9fb4ff'],pisces:['#5e1d5c','#ffb3d9'],_:['#2a0f3e','#ff8fc8']};
 const PRE={sa:'sagittarius',ge:'gemini',ar:'aries',le:'leo',li:'libra',cp:'capricorn',aq:'aquarius',vi:'virgo',ca:'cancer',ta:'taurus',pi:'pisces',sc:'scorpio'};
-let TL,DUR,SEG=[],D={},IMG={},OUT={},RANK={},RAISED={},SCENE={},HT;
+let TL,DUR,SEG=[],D={},IMG={},OUT={},RANK={},RAISED={},SCENE={},HT,PLATE={},PLATES='';
 const load=src=>new Promise(r=>{const i=new Image();i.onload=()=>r(i);i.onerror=()=>r(null);i.src=src});
 const img=(z,n)=>IMG[z+n];
 function outline(z,n){ // white sticker edge, made once per pose
@@ -36,9 +36,11 @@ function outline(z,n){ // white sticker edge, made once per pose
 window.init=async()=>{
   const v=new URLSearchParams(location.search).get('v');
   TL=await(await fetch('/'+v+'/timeline.json')).json();DUR=TL.duration;SEG=TL.segments;
-  const m=await import('/'+v+'/direct.js');D=m.default;RANK=m.RANK||{};RAISED=m.RAISED||{};SCENE=m.SCENE||{};
+  const m=await import('/'+v+'/direct.js');D=m.default;RANK=m.RANK||{};RAISED=m.RAISED||{};SCENE=m.SCENE||{};PLATES=m.PLATES||'';
   const need=new Set();SEG.forEach(g=>{const z=signOf(g);if(z)need.add(z);const r=D[g.id]&&D[g.id].react;if(r)(Array.isArray(r[0])?r:[r]).forEach(q=>need.add(q[0]))});(m.EXTRA||[]).forEach(z=>need.add(z));
   await Promise.all([...need].flatMap(z=>[1,2,3,4,5,6].map(async n=>{IMG[z+n]=await load(`/videos/L14_lie_detector/cast_b/lit/lv_${z}${n}.png`)})));
+  // realistic photo plates (L17+): one jpg per scene name, drawn with a slow camera drift instead of the comic room
+  if(PLATES)await Promise.all([...new Set([...Object.values(SCENE),'intro'])].map(async n=>{try{PLATE[n]=await load(`/${PLATES}/${n}.jpg`)}catch(e){}}));
   // halftone sheet: dots grow toward the lower right
   HT=document.createElement('canvas');HT.width=W;HT.height=H;const h=HT.getContext('2d');h.fillStyle='#000';
   for(let yy=0;yy<H+20;yy+=18)for(let xx=(yy/18%2)*9;xx<W+20;xx+=18){const r=1+5.2*Math.pow((xx/W*.6+yy/H*.4),1.6);h.beginPath();h.arc(xx,yy,r,0,TAU);h.fill()}
@@ -207,7 +209,15 @@ function txt(s,px,py,font,col=ink,al='left'){x.font=font;x.fillStyle=col;x.textA
 function wrap(s,maxW,font){x.font=font;const out=[];let l='';for(const w of s.split(' ')){const tt=l?l+' '+w:w;if(x.measureText(tt).width>maxW&&l){out.push(l);l=w}else l=tt}out.push(l);return out}
 function pop(a,ox,oy,rot=0){x.translate(ox,oy);const s=back(a);x.scale(s,s);x.rotate(rot*(1-a));x.translate(-ox,-oy)}
 // ---------- background ----------
+function plate(n,t,cam,dark=0){const im=PLATE[n];if(!im)return false;
+  const k=1.08+.04*Math.sin(t*.05),w=W*k,h=H*k,X=(W-w)/2+cam.dx*.35+Math.sin(t*.07)*18,Y=(H-h)/2+Math.cos(t*.06)*10;x.drawImage(im,X,Y,w,h);
+  x.globalCompositeOperation='multiply';x.fillStyle='rgba(120,80,170,.28)';x.fillRect(0,0,W,H);x.globalCompositeOperation='source-over';
+  const fl=.05*(Math.sin(t*3.1)+Math.sin(t*7.3)*.5);const g=x.createRadialGradient(W*.55,H*.45,120,W*.55,H*.45,1150);g.addColorStop(0,`rgba(255,200,140,${.07+fl})`);g.addColorStop(.6,'rgba(0,0,0,0)');g.addColorStop(1,`rgba(10,2,20,${.62+dark})`);x.fillStyle=g;x.fillRect(0,0,W,H);
+  const s=x.createLinearGradient(0,0,W*.42,0);s.addColorStop(0,'rgba(10,2,20,.35)');s.addColorStop(1,'rgba(10,2,20,0)');x.fillStyle=s;x.fillRect(0,0,W,H);
+  x.globalAlpha=.05;x.drawImage(HT,0,0);x.globalAlpha=1;return true}
 function bg(t,z,cam){
+  if(z&&SCENE[z]&&plate(SCENE[z],t,cam))return;
+  if(!z&&plate('intro',t,cam,.1))return;
   if(z&&SCENE[z]&&SCENES[SCENE[z]])return SCENES[SCENE[z]](t,z,cam);
   const [c1,c2]=COL[z||'_'];x.fillStyle=c1;x.fillRect(0,0,W,H);
   const cx=W*.3+cam.dx*.3,cy=H*.6,R=2600,n=22,rot=t*.04;

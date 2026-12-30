@@ -431,6 +431,7 @@ yerine bu model geçerlidir; §4b'nin SES profilleri ve yumuşak geçişleri kul
   Doğrulanmış Aralık 2026: Venüs→Akrep 4 Ara · Yeni Ay Yay 9 Ara 00:51 UTC · Satürn direkt (Koç) 11 Ara ·
   Jüpiter retro (Aslan) 13 Ara · Neptün direkt 13 Ara · Gündönümü/Güneş→Oğlak 21 Ara 20:49 UTC ·
   Soğuk Ay Yengeç 2° 24 Ara 01:28 UTC · Mars tüm ay Başak · 2027 tutulmaları 6 Şub halkalı, 2 Ağu tam. Evler: Güneş burcundan tam-burç ev.
+- **GERÇEK FOTOĞRAF KÜTÜPHANESİ (30 Ara, kullanıcı: "en iyi görünenleri kullan, sonraki videolarda da kullanırsın"):** `assets/photos/<sahne>_<n>.jpg` (Unsplash, ücretsiz lisans, kaynaklar `assets/photos/credits.json`; tanınabilir yabancı kişi olanlar alınmadı). Uzun videoda arka plan = bu fotoğraflar (yavaş kayma + mor ton + vinyet, `format_lovecal.html` `PLATES`); 3D çizim yalnız fotoğraf yoksa. Yeni arama Unsplash'ten tarayıcıyla yapılır (kullanıcı onayıyla). Yapay zekâ görseli (vidIQ, 12 kredi) yalnız gerekirse; o zaman Studio'da "AI use" işaretlenir.
 - Commit: yazar "The Softly Rising" <noreply@anthropic.com>; mp4/wav commit edilmez (gitignore); kapaklar `out/covers/` commit edilir.
   Push: `git -c push.negotiate=true push origin main`.
 

@@ -2,6 +2,7 @@
 export const RANK = {"leo": 6, "virgo": 5, "aries": 4, "aquarius": 3, "taurus": 2, "pisces": 1, "cancer": "SLOW BURN", "gemini": "SLOW BURN", "capricorn": "SLOW BURN", "scorpio": "SLOW BURN", "sagittarius": "SLOW BURN", "libra": "THE TWIST"};
 export const RAISED = {};
 export const SCENE = {"leo": "rooftop", "virgo": "bookshop", "aries": "fair", "aquarius": "onair", "taurus": "garden", "pisces": "dock", "libra": "hourglass", "cancer": "train", "gemini": "train", "capricorn": "train", "scorpio": "train", "sagittarius": "train"};
+export const PLATES = "videos/L17_love_2027/bg";
 export const EXTRA = ["leo", "virgo", "aries", "cancer", "gemini", "capricorn", "scorpio", "sagittarius", "libra", "aquarius", "taurus", "pisces"];
 export default {
  "le1": {
