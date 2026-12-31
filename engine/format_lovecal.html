@@ -36,7 +36,7 @@ function outline(z,n){ // white sticker edge, made once per pose
 window.init=async()=>{
   const v=new URLSearchParams(location.search).get('v');
   TL=await(await fetch('/'+v+'/timeline.json')).json();DUR=TL.duration;SEG=TL.segments;
-  const m=await import('/'+v+'/direct.js');D=m.default;RANK=m.RANK||{};RAISED=m.RAISED||{};SCENE=m.SCENE||{};PLATES=m.PLATES||'';if(m.CAST){CAST=m.CAST;NP=m.CASTN||5;PMAP=m.POSEMAP||null;CSC=m.CASTSCALE||1}
+  const m=await import('/'+v+'/direct.js');D=m.default;RANK=m.RANK||{};RAISED=m.RAISED||{};SCENE=m.SCENE||{};PLATES=m.PLATES||'';if(m.PRE)Object.assign(PRE,m.PRE);if(m.CAST){CAST=m.CAST;NP=m.CASTN||5;PMAP=m.POSEMAP||null;CSC=m.CASTSCALE||1}
   const need=new Set();SEG.forEach(g=>{const z=signOf(g);if(z)need.add(z);const r=D[g.id]&&D[g.id].react;if(r)(Array.isArray(r[0])?r:[r]).forEach(q=>need.add(q[0]))});(m.EXTRA||[]).forEach(z=>need.add(z));
   await Promise.all([...need].flatMap(z=>[...Array(NP).keys()].map(async i=>{IMG[z+(i+1)]=await load(`/${CAST}/lv_${z}${i+1}.png`)})));
   // realistic photo plates (L17+): one jpg per scene name, drawn with a slow camera drift instead of the comic room
