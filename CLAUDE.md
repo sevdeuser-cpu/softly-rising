@@ -714,6 +714,7 @@ Konuşmaların hafızası bu dosya + repo; Mac'e `git clone` ile gelir. Sohbet g
 - Google Cloud API anahtarı (TTS / YouTube Data API / Gemini) — gelmedi.
 - Kullanıcıdan YouTube Studio verisi: Shorts "Görüntülendi / Kaydırıldı" yüzdesi (v2'nin etkisini ölçmek için).
 - Verilen sözler: **tutulma okuması Şubat'tan önce (097 → Şubat 2027 uzun videosu, ~25 Oca)** · aura part 2 (030) · haftalık aşk açılımı (051 → #2 = 064 16 Ara; #3 = 084 23 Ara; #4 §0 nedeniyle ertelendi, 30 sn'lik kart seç Short'u yapılmıyor).
+- **098 ve 100 YÜKLENMEYECEK (31 Ara, kullanıcı: yıldız-halk figürleri beğenilmedi), published.json `upload: skip`.**
 - **083 (İkizler mektubu) ve 087 (Noel kar küresi) YÜKLENMEYECEK (26 Ara, kullanıcı: "sil"): archive-media dalından silindi, published.json `upload: skip`. Kaynakları kural geçmişi için repoda duruyor.**
 - **L13 January 2027 (12 burç) YAYINDA (25 Ara, kullanıcı).** Bundan sonra her Short'un sabit yorumu + "İlgili video" = L13 (yeni uzun video çıkana kadar). Eski Short'lar (074, 079, 090, 091, 092) de L13'e bağlanır.
 - §0 hedef: kullanıcı her Short'a ilgili video olarak en yeni uzun videoyu bağlamalı; haftalık Studio izlenme saati rakamı. (master numbers 040'ta yapıldı)
