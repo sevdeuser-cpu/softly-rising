@@ -1,0 +1,69 @@
+{
+ "title": "Pick a Firework",
+ "format": "decofire",
+ "look": "art-deco",
+ "skin": "gold leaf on dusk lacquer, stepped Deco skyline",
+ "world": "Deco city skyline over a river at midnight",
+ "symbol": "three sealed Deco rockets opening as gold sunbursts",
+ "layout": "pick",
+ "kind": "playful",
+ "call": "end",
+ "technique": "art deco: gold-leaf geometry, fan rays, stepped frame corners, engraved gold plates; five hard-cut framings",
+ "palette": "dusk",
+ "ending": "loop",
+ "style": "pick",
+ "look_style": "dawn",
+ "voice": "af_nicole:0.7,af_heart:0.3",
+ "speed": 1.1,
+ "kicker": "PICK ONE · I · II · III",
+ "sub": "your first message from 2027",
+ "pill": "comment your number 🎆",
+ "opts": [
+  [
+   "1",
+   "#ff7aa8",
+   "YOU WALK PAST IT",
+   "the door you kept knocking on"
+  ],
+  [
+   "2",
+   "#6fe3e0",
+   "THE SENTENCE ARRIVES",
+   "the one you needed all year"
+  ],
+  [
+   "3",
+   "#c59bff",
+   "YOU JUST BEGIN",
+   "ready never comes first"
+  ]
+ ],
+ "segments": [
+  {
+   "id": "hook",
+   "text": "Pick a firework. It carries your first message from 2027."
+  },
+  {
+   "id": "wait",
+   "pre": 0.3,
+   "text": "Got one? Three... Two... One."
+  },
+  {
+   "id": "c1",
+   "pre": 0.2,
+   "text": "One. The door you kept knocking on? You walk past it, free."
+  },
+  {
+   "id": "c2",
+   "text": "Two. The sentence you needed all year finally arrives."
+  },
+  {
+   "id": "c3",
+   "text": "Three. Ready never comes first. You just begin."
+  },
+  {
+   "id": "cta",
+   "text": "Comment your number. Who picked your sky?"
+  }
+ ]
+}

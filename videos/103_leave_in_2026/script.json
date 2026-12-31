@@ -1,0 +1,24 @@
+{
+ "title": "Before Midnight, Leave This in 2026 (Find Your Zodiac Sign)",
+ "format": "neonsign", "look": "neon-sign", "skin": "shop neon tubes on a wet brick wall", "world": "rainy brick alley wall at night with six neon signs", "symbol": "six neon signs buzzing on",
+ "layout": "groups",
+ "technique": "real neon-sign tubes on black backplates, flicker switch-on one by one, coloured spill on bricks, rain + wet pavement reflections",
+ "palette": "royal", "ending": "loop", "style": "beat", "look_style": "ember",
+ "voice": "af_nicole:0.7,af_heart:0.3", "speed": 1.1,
+ "kicker": "LAST NIGHT OF 2026", "title": "Leave this <b>behind</b>", "sub": "find your sign", "pill": "which one are you leaving? 🎆",
+ "gold": "",
+ "order": [0, 3, 1, 4, 2, 5],
+ "groups": [
+  ["The apology you never got", [["♋","Cancer"],["♏","Scorpio"]], "#ff5fd2"],
+  ["Saying “I'm fine”", [["♌","Leo"],["♑","Capricorn"]], "#56e8ff"],
+  ["Carrying everyone", [["♍","Virgo"],["♓","Pisces"]], "#b98bff"],
+  ["Rereading old texts", [["♊","Gemini"],["♎","Libra"]], "#ff8a5c"],
+  ["Proving you're enough", [["♈","Aries"],["♐","Sagittarius"]], "#ffd34d"],
+  ["Waiting to be chosen", [["♉","Taurus"],["♒","Aquarius"]], "#7dffb2"]
+ ],
+ "segments": [
+  {"id": "hook", "text": "Six things that don't get a ticket into 2027."},
+  {"id": "call", "pre": 0.4, "text": "Find your sign. Tell me which one you're leaving."},
+  {"id": "turn", "pre": 0.5, "text": "Midnight is a door. Walk through lighter."}
+ ]
+}

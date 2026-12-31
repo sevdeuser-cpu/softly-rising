@@ -1,0 +1,266 @@
+{
+ "duration": 22.39,
+ "segments": [
+  {
+   "id": "hook",
+   "text": "Pick a firework. It carries your first message from 2027.",
+   "start": 0.12,
+   "end": 5.251,
+   "words": [
+    {
+     "w": "Pick",
+     "t": 0.12
+    },
+    {
+     "w": "a",
+     "t": 0.548
+    },
+    {
+     "w": "firework.",
+     "t": 0.761
+    },
+    {
+     "w": "It",
+     "t": 1.688
+    },
+    {
+     "w": "carries",
+     "t": 1.973
+    },
+    {
+     "w": "your",
+     "t": 2.614
+    },
+    {
+     "w": "first",
+     "t": 3.042
+    },
+    {
+     "w": "message",
+     "t": 3.541
+    },
+    {
+     "w": "from",
+     "t": 4.182
+    },
+    {
+     "w": "2027.",
+     "t": 4.61
+    }
+   ]
+  },
+  {
+   "id": "wait",
+   "pre": 0.3,
+   "text": "Got one? Three... Two... One.",
+   "start": 5.771,
+   "end": 7.559,
+   "words": [
+    {
+     "w": "Got",
+     "t": 5.771
+    },
+    {
+     "w": "one?",
+     "t": 6.0
+    },
+    {
+     "w": "Three...",
+     "t": 6.367
+    },
+    {
+     "w": "Two...",
+     "t": 6.826
+    },
+    {
+     "w": "One.",
+     "t": 7.193
+    }
+   ]
+  },
+  {
+   "id": "c1",
+   "pre": 0.2,
+   "text": "One. The door you kept knocking on? You walk past it, free.",
+   "start": 7.979,
+   "end": 11.971,
+   "words": [
+    {
+     "w": "One.",
+     "t": 7.979
+    },
+    {
+     "w": "The",
+     "t": 8.379
+    },
+    {
+     "w": "door",
+     "t": 8.628
+    },
+    {
+     "w": "you",
+     "t": 8.927
+    },
+    {
+     "w": "kept",
+     "t": 9.177
+    },
+    {
+     "w": "knocking",
+     "t": 9.476
+    },
+    {
+     "w": "on?",
+     "t": 9.975
+    },
+    {
+     "w": "You",
+     "t": 10.324
+    },
+    {
+     "w": "walk",
+     "t": 10.574
+    },
+    {
+     "w": "past",
+     "t": 10.873
+    },
+    {
+     "w": "it,",
+     "t": 11.173
+    },
+    {
+     "w": "free.",
+     "t": 11.522
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "text": "Two. The sentence you needed all year finally arrives.",
+   "start": 12.191,
+   "end": 15.904,
+   "words": [
+    {
+     "w": "Two.",
+     "t": 12.191
+    },
+    {
+     "w": "The",
+     "t": 12.628
+    },
+    {
+     "w": "sentence",
+     "t": 12.901
+    },
+    {
+     "w": "you",
+     "t": 13.447
+    },
+    {
+     "w": "needed",
+     "t": 13.72
+    },
+    {
+     "w": "all",
+     "t": 14.157
+    },
+    {
+     "w": "year",
+     "t": 14.43
+    },
+    {
+     "w": "finally",
+     "t": 14.757
+    },
+    {
+     "w": "arrives.",
+     "t": 15.249
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "text": "Three. Ready never comes first. You just begin.",
+   "start": 16.124,
+   "end": 19.288,
+   "words": [
+    {
+     "w": "Three.",
+     "t": 16.124
+    },
+    {
+     "w": "Ready",
+     "t": 16.634
+    },
+    {
+     "w": "never",
+     "t": 16.992
+    },
+    {
+     "w": "comes",
+     "t": 17.349
+    },
+    {
+     "w": "first.",
+     "t": 17.706
+    },
+    {
+     "w": "You",
+     "t": 18.216
+    },
+    {
+     "w": "just",
+     "t": 18.472
+    },
+    {
+     "w": "begin.",
+     "t": 18.778
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "text": "Comment your number. Who picked your sky?",
+   "start": 19.508,
+   "end": 21.82,
+   "words": [
+    {
+     "w": "Comment",
+     "t": 19.508
+    },
+    {
+     "w": "your",
+     "t": 19.901
+    },
+    {
+     "w": "number.",
+     "t": 20.163
+    },
+    {
+     "w": "Who",
+     "t": 20.642
+    },
+    {
+     "w": "picked",
+     "t": 20.86
+    },
+    {
+     "w": "your",
+     "t": 21.209
+    },
+    {
+     "w": "sky?",
+     "t": 21.471
+    }
+   ]
+  }
+ ],
+ "look": "art-deco",
+ "style": "pick",
+ "format": "decofire",
+ "layout": "pick",
+ "kicker": "PICK ONE \u00b7 I \u00b7 II \u00b7 III",
+ "ending": "loop",
+ "palette": "dusk"
+}

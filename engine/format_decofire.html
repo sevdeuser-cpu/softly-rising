@@ -1,0 +1,117 @@
+<!doctype html>
+<!-- PLAYFUL INTERACTION, ART DECO look (31 Ara 2026): "pick a firework". Gold-leaf geometry on a dusk lacquer sky,
+     a stepped Deco skyline, three sealed Deco rockets numbered I / II / III. Countdown, then each rocket opens as a
+     geometric gold sunburst with an engraved plate (its message). Hard cuts between five framings, loop back to the wide shot.
+     segments: hook | wait (countdown words "Three." "Two." "One.") | c1 c2 c3 (title, line) | cta.  script: kicker, title, sub, pill, opts [[num, colour]] -->
+<meta charset="utf-8">
+<style>
+@font-face{font-family:'Ab';src:url('../node_modules/@fontsource/abril-fatface/files/abril-fatface-latin-400-normal.woff2')}
+@font-face{font-family:'Mar';src:url('../node_modules/@fontsource/marcellus/files/marcellus-latin-400-normal.woff2')}
+@font-face{font-family:'Ita';src:url('../node_modules/@fontsource/italiana/files/italiana-latin-400-normal.woff2')}
+@font-face{font-family:'Jo';src:url('../node_modules/@fontsource/jost/files/jost-latin-700-normal.woff2');font-weight:700}
+@font-face{font-family:'Jo';src:url('../node_modules/@fontsource/jost/files/jost-latin-500-normal.woff2');font-weight:500}
+*{margin:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#2a1633}
+#w{position:absolute;left:0;top:0;width:1080px;height:1920px;transform-origin:0 0}
+svg{position:absolute;inset:0}
+.hd{position:absolute;left:110px;right:110px;top:96px;text-align:center;padding:26px 20px 30px;color:#f6d49a}
+.hd .k{font:500 26px Jo;letter-spacing:.42em}
+.hd .t{font:400 92px/1 Ab;margin-top:12px;color:#ffe2a8}
+.hd .s{font:400 46px Ita;margin-top:10px;color:#ffd7c7;letter-spacing:.04em}
+.plate{position:absolute;left:150px;right:150px;text-align:center;color:#2a1633;padding:40px 30px 44px}
+.plate .n{font:400 120px/1 Ab}
+.plate .t{font:400 64px/1.05 Mar;letter-spacing:.06em;margin-top:6px}
+.plate .l{font:400 50px/1.15 Ita;margin-top:16px}
+.cd{position:absolute;left:0;right:0;top:1170px;text-align:center;font:400 400px/1 Ab;color:#ffe2a8;text-shadow:0 0 40px rgba(255,200,120,.6)}
+.cap{position:absolute;left:60px;right:60px;top:1660px;text-align:center;font:700 54px/1.1 Jo;color:#fff;text-shadow:0 0 18px #1a0a1e,0 4px 10px #1a0a1e}
+.cap span.off{opacity:.4}.cap span.on{color:#ffd38a}
+.pill{position:absolute;top:1800px;left:50%;transform:translateX(-50%);padding:12px 42px;border-radius:60px;background:rgba(42,22,51,.92);border:3px solid #f6d49a;
+ font:500 38px Jo;color:#ffe9c4;white-space:nowrap}
+</style>
+<body>
+<div id="w"><svg viewBox="0 0 1080 1920"><defs>
+ <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a1633" /><stop offset=".55" stop-color="#4a2445" /><stop offset="1" stop-color="#8c3f5e" /></linearGradient>
+ <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff0c4" /><stop offset=".45" stop-color="#e9b764" /><stop offset=".7" stop-color="#b9823a" /><stop offset="1" stop-color="#f6d49a" /></linearGradient>
+ <filter id="bl"><feGaussianBlur stdDeviation="18" /></filter><filter id="bl2"><feGaussianBlur stdDeviation="5" /></filter>
+</defs><g id="g"></g></svg><div id="h"></div></div>
+<div id="ov"></div><div id="cap" class="cap"></div><div id="pill" class="pill"></div>
+<script>
+let TL,S;const $=id=>document.getElementById(id);
+const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)),ss=x=>{x=cl(x);return x*x*(3-2*x)};
+const rnd=i=>{const x=Math.sin(i*127.1+311.7)*43758.5453;return x-Math.floor(x)};
+const RX=[270,540,810],RY=1250;
+function frame(){// Deco border: double gold line with stepped corners
+ const st=(x,y,sx,sy)=>`M${x} ${y+sy*90} v${-sy*40} h${sx*20} v${-sy*30} h${sx*30} v${-sy*20} h${sx*40}`;
+ return `<rect x="34" y="34" width="1012" height="1852" fill="none" stroke="url(#gold)" stroke-width="5" /><rect x="52" y="52" width="976" height="1816" fill="none" stroke="#e9b764" stroke-opacity=".55" stroke-width="2" />`+
+ [[52,52,1,1],[1028,52,-1,1],[52,1868,1,-1],[1028,1868,-1,-1]].map(a=>`<path d="${st(...a)}" fill="none" stroke="url(#gold)" stroke-width="4" />`).join('');}
+function sky(t){let s=`<rect width="1080" height="1920" fill="url(#sky)" />`;
+ // fan rays behind the skyline (Deco sunrise motif)
+ for(let k=0;k<19;k++){const a=Math.PI*(k/18);s+=`<path d="M540 1560 L${540-Math.cos(a)*1400} ${1560-Math.sin(a)*1400}" stroke="#f6d49a" stroke-opacity="${k%2?.05:.09}" stroke-width="${k%2?2:5}" />`}
+ for(let k=0;k<90;k++){const x=rnd(k)*1080,y=rnd(k+40)*1150;s+=`<circle cx="${x}" cy="${y}" r="${1+2*rnd(k+7)}" fill="#ffe9c4" opacity="${.25+.5*Math.abs(Math.sin(t*1.5+k))}" />`}
+ return s;}
+function skyline(){let s='';const T=[[60,140,330],[190,110,430],[290,90,300],[370,150,520],[510,120,610],[620,100,470],[710,160,380],[860,120,500],[970,110,300]];
+ T.forEach(([x,w,h],i)=>{const y=1600-h;s+=`<path d="M${x} 1600 V${y+60} h${w*.15} v-30 h${w*.15} v-30 h${w*.4} v30 h${w*.15} v30 h${w*.15} V1600Z" fill="#1d0d24" stroke="#e9b764" stroke-opacity=".7" stroke-width="2" />`;
+  s+=`<path d="M${x+w/2} ${y} V${y-40-30*(i%3)}" stroke="#e9b764" stroke-width="3" />`;
+  for(let r=0;r<Math.floor((h-80)/46);r++)for(let c=0;c<3;c++)if(rnd(i*50+r*3+c)>.45)s+=`<rect x="${x+w*.22+c*w*.2}" y="${y+90+r*46}" width="${w*.1}" height="22" fill="#ffd38a" opacity=".55" />`});
+ s+=`<rect y="1600" width="1080" height="320" fill="#1d0d24" /><path d="M0 1600 H1080" stroke="url(#gold)" stroke-width="4" />`;
+ // reflections on the river
+ for(let k=0;k<26;k++){const y=1630+k*10;s+=`<path d="M${80+rnd(k)*700} ${y} h${60+rnd(k+3)*200}" stroke="#e9b764" stroke-opacity="${.12+.2*rnd(k+9)}" stroke-width="3" />`}
+ return s;}
+function rocket(i,glow){const x=RX[i],y=RY,num=['I','II','III'][i];
+ return `<g><ellipse cx="${x}" cy="${y+40}" rx="110" ry="160" fill="#ffd38a" opacity="${.12+.35*glow}" filter="url(#bl)" />
+ <path d="M${x} ${y-200} L${x+52} ${y-110} V${y+150} L${x+80} ${y+210} H${x-80} L${x-52} ${y+150} V${y-110}Z" fill="#2a1633" stroke="url(#gold)" stroke-width="6" />
+ <path d="M${x} ${y-200} L${x+52} ${y-110} H${x-52}Z" fill="url(#gold)" />
+ ${[0,1,2].map(k=>`<path d="M${x-52} ${y-60+k*22} H${x+52}" stroke="#e9b764" stroke-width="2" />`).join('')}
+ <path d="M${x} ${y+150} V${y+240}" stroke="#e9b764" stroke-width="3" stroke-dasharray="6 6" />
+ <text x="${x}" y="${y+90}" text-anchor="middle" font-family="Ab" font-size="84" fill="#ffe2a8">${num}</text></g>`;}
+function burst(cx,cy,R,p,col,seed){if(p<=0)return '';let s='';const k=ss(p);
+ s+=`<circle cx="${cx}" cy="${cy}" r="${R*1.05*k}" fill="${col}" opacity="${.22*k}" filter="url(#bl)" />`;
+ for(let j=0;j<36;j++){const a=j/36*Math.PI*2,r0=R*.18*k,r1=R*(j%2?.78:1)*k;
+  s+=`<path d="M${cx+Math.cos(a)*r0} ${cy+Math.sin(a)*r0} L${cx+Math.cos(a)*r1} ${cy+Math.sin(a)*r1}" stroke="${j%3?'#f6d49a':col}" stroke-width="${j%2?3:6}" stroke-linecap="round" />`;
+  s+=`<circle cx="${cx+Math.cos(a)*r1}" cy="${cy+Math.sin(a)*r1}" r="${j%2?5:9}" fill="#fff0c4" />`}
+ [.35,.55,.92].forEach((q,m)=>{s+=`<circle cx="${cx}" cy="${cy}" r="${R*q*k}" fill="none" stroke="#f6d49a" stroke-opacity="${.7-.15*m}" stroke-width="3" stroke-dasharray="${m==1?'4 14':'none'}" />`});
+ for(let j=0;j<30;j++){const a=rnd(seed+j)*6.28,d=R*(1+.5*rnd(seed+j+50))*k,fall=Math.max(0,p-.6)*120;
+  s+=`<circle cx="${cx+Math.cos(a)*d}" cy="${cy+Math.sin(a)*d+fall}" r="3" fill="${col}" opacity="${(1-cl((p-.4)*1.2))*.9}" />`}
+ return s;}
+function seg(id){return TL.segments.find(g=>g.id===id)}
+const VIEW={hook:[1,0,0],wait:[1.55,-297,-1330],c1:[1,0,0],c2:[1,0,0],c3:[1,0,0],cta:[1,0,0]};
+window.init=async()=>{const v='../'+new URLSearchParams(location.search).get('v')+'/';TL=await(await fetch(v+'timeline.json')).json();S=await(await fetch(v+'script.json')).json();
+ await document.fonts.load('400 40px Ab');await document.fonts.load('400 40px Mar');await document.fonts.load('400 40px Ita');await document.fonts.load('700 40px Jo');await document.fonts.ready;$('pill').innerHTML=S.pill;};
+function words(sg,t,from,to){return sg.words.slice(from,to).map(w=>`<span class="${t>=w.t?'on':'off'}">${w.w}</span>`).join(' ')}
+window.setFrame=t=>{const D=TL.duration;
+ let cur=TL.segments.find(g=>t>=g.start-.05&&t<g.end+.25)||TL.segments.filter(g=>g.start<=t).pop()||TL.segments[0];
+ // the shot holds until the next segment starts
+ const nx=TL.segments.find(g=>g.start>t);let id=TL.segments.filter(g=>g.start-.15<=t).pop()?.id||'hook';
+ const back=ss((t-(D-.45))/.45);if(back>.5)id='hook';
+ const sg=seg(id),u=t-(sg?sg.start:0);
+ let g=sky(t),h='',ov='';
+ const ci=['c1','c2','c3'].indexOf(id);
+ if(ci>=0){// full burst framing: the sky opens in the chosen rocket's colour
+  const o=S.opts[ci],p=cl(u/1.1);
+  g+=`<rect width="1080" height="1920" fill="${o[1]}" opacity=".18" />`+skyline().replace(/V1600Z/g,'V1600Z')+burst(540,760,470,p,o[1],ci*99);
+  g+=`<path d="M${RX[ci]} 1600 Q${(RX[ci]+540)/2} 1300 540 ${760+400*(1-cl(u/.35))}" stroke="#f6d49a" stroke-width="4" stroke-dasharray="10 14" opacity="${1-cl((u-.4)/.3)}" fill="none" />`;
+  const pa=ss((u-.45)/.4);
+  ov=`<div class="plate" style="top:${560+30*(1-pa)}px;opacity:${pa};background:linear-gradient(135deg,#fff0c4,#e9b764 55%,#f6d49a);clip-path:polygon(40px 0,calc(100% - 40px) 0,100% 40px,100% calc(100% - 40px),calc(100% - 40px) 100%,40px 100%,0 calc(100% - 40px),0 40px)">
+   <div class="n">${['I','II','III'][ci]}</div><div class="t">${o[2]}</div><div class="l">${o[3]}</div></div>`;
+ }else{
+  g+=skyline();
+  const glow=id==='wait'?.5+.5*Math.sin(t*9):.3+.2*Math.sin(t*2);
+  if(id==='cta'){// all three opened, small, above the city, each with its word
+   S.opts.forEach((o,i)=>{const p=cl((u-i*.18)/.9)*(1-back);g+=burst(RX[i],600+(i%2)*170,230,p,o[1],i*99+7);
+    if(p>.3)h+=`<div style="position:absolute;left:${RX[i]-150}px;width:300px;top:${560+(i%2)*170}px;text-align:center;font:400 90px Ab;color:#2a1633;opacity:${ss((p-.3)/.3)}"><span style="background:#f6d49a;border-radius:50%;padding:0 26px">${i+1}</span></div>`});
+   S.opts.forEach((o,i)=>{g+=`<path d="M${RX[i]} 1600 V${1600-60*(1-back)}" stroke="#e9b764" stroke-width="3" />`});
+   if(back>0)S.opts.forEach((o,i)=>g+=`<g opacity="${back}">${rocket(i,.3)}</g>`);
+  }else S.opts.forEach((o,i)=>g+=rocket(i,glow));
+  if(id==='hook'||id==='cta')h+=`<div class="hd"><div class="k">${S.kicker}</div><div class="t">${S.title}</div><div class="s">${S.sub}</div></div>`;
+  if(id==='wait'){const ws=sg.words||[];const marks=['Three.','Two.','One.'].map(w=>(ws.find(x=>x.w.replace(/\.+$/,'')===w.replace('.',''))||{t:1e9}).t);let n='';marks.forEach((m,k)=>{if(t>=m)n=['3','2','1'][k]});
+   if(n)ov=`<div class="cd">${n}</div>`;}
+ }
+ g+=frame();
+ $('g').innerHTML=g;$('h').innerHTML=h;$('ov').innerHTML=ov;
+ const V=VIEW[id]||[1,0,0],z=id==='wait'?1+0.55*1:1,drift=id==='hook'?1+.015*u:1;
+ $('w').style.transform=id==='wait'?`translate(${V[1]}px,${V[2]}px) scale(${V[0]+.02*u})`:`scale(${drift})`;
+ let cap='';const cw=TL.segments.find(q=>t>=q.start-.05&&t<=q.end+.3&&q.words&&q.words.length);
+ if(cw){let k=cw.words.findLastIndex(w=>t>=w.t);if(k<0)k=0;const s0=Math.floor(k/5)*5;cap=words(cw,t,s0,s0+5)}
+ $('cap').innerHTML=cap;$('pill').style.opacity=(id==='hook'||id==='cta')?1:0;};
+</script>
+</body>

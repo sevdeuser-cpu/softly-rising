@@ -1,0 +1,138 @@
+{
+ "duration": 11.811,
+ "segments": [
+  {
+   "id": "hook",
+   "text": "Six things that don't get a ticket into 2027.",
+   "start": 0.12,
+   "end": 4.477,
+   "words": [
+    {
+     "w": "Six",
+     "t": 0.12
+    },
+    {
+     "w": "things",
+     "t": 0.502
+    },
+    {
+     "w": "that",
+     "t": 1.114
+    },
+    {
+     "w": "don't",
+     "t": 1.572
+    },
+    {
+     "w": "get",
+     "t": 2.107
+    },
+    {
+     "w": "a",
+     "t": 2.489
+    },
+    {
+     "w": "ticket",
+     "t": 2.719
+    },
+    {
+     "w": "into",
+     "t": 3.33
+    },
+    {
+     "w": "2027.",
+     "t": 3.789
+    }
+   ]
+  },
+  {
+   "id": "call",
+   "pre": 0.4,
+   "text": "Find your sign. Tell me which one you're leaving.",
+   "start": 5.097,
+   "end": 8.007,
+   "words": [
+    {
+     "w": "Find",
+     "t": 5.097
+    },
+    {
+     "w": "your",
+     "t": 5.374
+    },
+    {
+     "w": "sign.",
+     "t": 5.651
+    },
+    {
+     "w": "Tell",
+     "t": 6.067
+    },
+    {
+     "w": "me",
+     "t": 6.344
+    },
+    {
+     "w": "which",
+     "t": 6.529
+    },
+    {
+     "w": "one",
+     "t": 6.852
+    },
+    {
+     "w": "you're",
+     "t": 7.083
+    },
+    {
+     "w": "leaving.",
+     "t": 7.453
+    }
+   ]
+  },
+  {
+   "id": "turn",
+   "pre": 0.5,
+   "text": "Midnight is a door. Walk through lighter.",
+   "start": 8.727,
+   "end": 11.241,
+   "words": [
+    {
+     "w": "Midnight",
+     "t": 8.727
+    },
+    {
+     "w": "is",
+     "t": 9.201
+    },
+    {
+     "w": "a",
+     "t": 9.391
+    },
+    {
+     "w": "door.",
+     "t": 9.534
+    },
+    {
+     "w": "Walk",
+     "t": 9.96
+    },
+    {
+     "w": "through",
+     "t": 10.245
+    },
+    {
+     "w": "lighter.",
+     "t": 10.672
+    }
+   ]
+  }
+ ],
+ "look": "neon-sign",
+ "style": "beat",
+ "format": "neonsign",
+ "layout": "groups",
+ "kicker": "LAST NIGHT OF 2026",
+ "ending": "loop",
+ "palette": "royal"
+}

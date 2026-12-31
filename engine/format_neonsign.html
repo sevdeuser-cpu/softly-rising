@@ -1,0 +1,88 @@
+<!doctype html>
+<!-- ONE-SCREEN INTERACTION, NEON SIGN look (31 Ara 2026): a wet brick alley wall at night with six real shop-style neon signs
+     (glass tubes on black backplates, brackets, cables), in two columns × three rows = category groups, two signs in each.
+     Unlit tubes are readable from frame 1 (pale glass); then the signs buzz on one by one with a flicker, the title sign last-but-one.
+     Rain streaks + reflections on the wet pavement. Loop: in the last 0.5 s the tubes dim back to the first frame.
+     script: kicker, title (<b>), sub, pill, groups [[label, [[glyph,name],[glyph,name]], colour]], order (indexes in switch-on order). -->
+<meta charset="utf-8">
+<style>
+@font-face{font-family:'Mon';src:url('../node_modules/@fontsource/monoton/files/monoton-latin-400-normal.woff2')}
+@font-face{font-family:'Shr';src:url('../node_modules/@fontsource/shrikhand/files/shrikhand-latin-400-normal.woff2')}
+@font-face{font-family:'Cin';src:url('../node_modules/@fontsource/cinzel/files/cinzel-latin-700-normal.woff2');font-weight:700}
+@font-face{font-family:'Jo';src:url('../node_modules/@fontsource/jost/files/jost-latin-500-normal.woff2');font-weight:500}
+@font-face{font-family:'Jo';src:url('../node_modules/@fontsource/jost/files/jost-latin-700-normal.woff2');font-weight:700}
+*{margin:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#0d0519;font-variant-emoji:text}
+svg{position:absolute;inset:0}
+.plate{position:absolute;border-radius:26px;background:rgba(8,3,16,.88);border:3px solid #2b1a40;box-shadow:0 18px 40px rgba(0,0,0,.7)}
+.tube{color:var(--c);transition:none}
+.ttl{position:absolute;left:70px;right:70px;top:70px;height:300px;text-align:center;padding-top:22px}
+.ttl .k{font:500 26px Jo;letter-spacing:.4em}
+.ttl .t{font:700 62px/1.04 Cin;margin-top:10px}
+.ttl .s{font:400 46px Shr;margin-top:6px}
+.sg{position:absolute;width:452px;height:372px;padding:26px 22px 0;text-align:center}
+.sg .l{font:400 40px/1.08 Shr;height:96px;display:flex;align-items:center;justify-content:center}
+.sg .bar{height:4px;margin:18px 40px 22px;border-radius:2px}
+.sg .r{font:700 44px Jo;letter-spacing:.05em;margin:8px 0;white-space:nowrap}
+.sg .r i{font-style:normal;display:inline-block;width:60px;font-size:50px}
+.cap{position:absolute;left:60px;right:60px;top:1668px;text-align:center;font:700 52px/1.1 Jo;color:#fff;text-shadow:0 0 18px #000,0 4px 10px #000}
+.cap span.off{opacity:.38}.cap span.on{color:#ffd38a}
+.pill{position:absolute;top:1800px;left:50%;transform:translateX(-50%);padding:12px 42px;border-radius:60px;background:rgba(8,3,16,.9);border:3px solid #ff5fd2;
+ font:500 38px Jo;color:#ffd6f4;white-space:nowrap;box-shadow:0 0 22px rgba(255,95,210,.6)}
+</style>
+<body>
+<svg viewBox="0 0 1080 1920"><defs>
+ <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a0a2e" /><stop offset=".7" stop-color="#2d1150" /><stop offset="1" stop-color="#1a0a2e" /></linearGradient>
+ <linearGradient id="wet" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#241040" /><stop offset="1" stop-color="#0d0519" /></linearGradient>
+ <filter id="bl"><feGaussianBlur stdDeviation="22" /></filter><filter id="bl2"><feGaussianBlur stdDeviation="6" /></filter>
+</defs><g id="bg"></g></svg>
+<div id="signs"></div><svg viewBox="0 0 1080 1920" style="pointer-events:none"><g id="fg"></g></svg>
+<div id="cap" class="cap"></div><div id="pill" class="pill"></div>
+<script>
+let TL,S;const $=id=>document.getElementById(id);
+const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)),ss=x=>{x=cl(x);return x*x*(3-2*x)};
+const rnd=i=>{const x=Math.sin(i*127.1+311.7)*43758.5453;return x-Math.floor(x)};
+const POS=i=>({x:i%2?574:54,y:420+Math.floor(i/2)*400});
+let BRICK='';
+function bricks(){let s='';for(let r=0;r<44;r++){const y=r*36,off=r%2?60:0;for(let c=-1;c<10;c++){const x=c*120+off,sh=rnd(r*31+c);
+ s+=`<rect x="${x+3}" y="${y+3}" width="114" height="30" rx="3" fill="rgb(${44+sh*16|0},${20+sh*8|0},${58+sh*18|0})" />`}}return s}
+function bg(t,lit){let s=`<rect width="1080" height="1920" fill="#120720" />`+BRICK;
+ // coloured spill of the lit signs on the bricks
+ S.groups.forEach((g,i)=>{const p=POS(i),L=lit[i];if(L>.05)s+=`<ellipse cx="${p.x+226}" cy="${p.y+190}" rx="330" ry="300" fill="${g[2]}" opacity="${.22*L}" filter="url(#bl)" />`});
+ s+=`<ellipse cx="540" cy="220" rx="520" ry="230" fill="#ffd38a" opacity="${.16*lit[6]}" filter="url(#bl)" />`;
+ // wet pavement + reflections
+ s+=`<rect y="1640" width="1080" height="280" fill="url(#wet)" />`;
+ S.groups.forEach((g,i)=>{const p=POS(i),L=lit[i];if(i>3&&L>.05)s+=`<rect x="${p.x+60}" y="1660" width="330" height="${200+40*Math.sin(t*2+i)}" fill="${g[2]}" opacity="${.18*L}" filter="url(#bl)" />`});
+ // vignette
+ s+=`<rect width="1080" height="1920" fill="none" stroke="#000" stroke-opacity=".55" stroke-width="180" filter="url(#bl)" />`;
+ return s;}
+function fg(t){let s='';// rain
+ for(let k=0;k<70;k++){const x=(rnd(k)*1180+t*60)%1180-50,y=((rnd(k+9)*1920+t*(1500+rnd(k+3)*600))%2100)-120;s+=`<path d="M${x} ${y} l-10 46" stroke="#d9c8ff" stroke-opacity="${.12+.18*rnd(k+5)}" stroke-width="2" />`}
+ // brackets / cables for each plate
+ S.groups.forEach((g,i)=>{const p=POS(i);s+=`<path d="M${p.x+120} ${p.y} v-14 M${p.x+332} ${p.y} v-14" stroke="#3a2a4e" stroke-width="6" />`});
+ return s;}
+function glow(c,L){if(L<.02)return 'none';const a=L.toFixed(2);return `0 0 4px rgba(255,255,255,${a*.9}),0 0 10px ${c},0 0 26px ${c},0 0 54px ${c}`}
+function tube(e,c,L){e.style.color=L>.02?`color-mix(in srgb,#fff ${40*L}%,${c})`:'#8f7fa6';e.style.opacity=.62+.38*L;e.style.textShadow=glow(c,L)}
+// switch-on with flicker: on at time a, 3 stutters
+function lightAt(t,a){if(t<a)return 0;const u=t-a;if(u<.08)return 1;if(u<.13)return .1;if(u<.2)return .9;if(u<.24)return .2;return 1;}
+window.init=async()=>{const v='../'+new URLSearchParams(location.search).get('v')+'/';TL=await(await fetch(v+'timeline.json')).json();S=await(await fetch(v+'script.json')).json();
+ await document.fonts.load('400 40px Shr');await document.fonts.load('700 40px Jo');await document.fonts.load('700 40px Cin');await document.fonts.ready;BRICK=bricks();
+ let h=`<div class="plate ttl" id="T"><div class="k tube" id="tk">${S.kicker}</div><div class="t tube" id="tt">${S.title}</div><div class="s tube" id="ts">${S.sub}</div></div>`;
+ S.groups.forEach((g,i)=>{const p=POS(i);h+=`<div class="plate sg" style="left:${p.x}px;top:${p.y}px"><div class="l tube" id="l${i}">${g[0]}</div><div class="bar" id="b${i}"></div>`+
+  g[1].map((r,j)=>`<div class="r tube" id="r${i}_${j}"><i>${r[0]}\uFE0E</i>${r[1]}</div>`).join('')+`</div>`});
+ $('signs').innerHTML=h;$('pill').innerHTML=S.pill;};
+function words(seg,t,from,to){return seg.words.slice(from,to).map(w=>`<span class="${t>=w.t?'on':'off'}">${w.w}</span>`).join(' ')}
+window.setFrame=t=>{const D=TL.duration,back=1-ss((t-(D-.5))/.5);
+ const ord=S.order;const lit=[];ord.forEach((gi,k)=>{lit[gi]=lightAt(t,.25+k*.32)*back});lit[6]=lightAt(t,.25+6*.32*.0+.05)*back; // title buzzes on first
+ // gentle hum after on
+ for(let i=0;i<7;i++)if(lit[i]>.5)lit[i]*=.93+.07*Math.sin(t*41+i*3);
+ // one sign keeps a faulty letter flicker
+ $('bg').innerHTML=bg(t,lit);$('fg').innerHTML=fg(t);
+ const tc='#ffd38a';['tk','tt','ts'].forEach((id,j)=>tube($(id),j==2?'#ff5fd2':tc,lit[6]));
+ S.groups.forEach((g,i)=>{const L=lit[i];tube($('l'+i),g[2],L);$('b'+i).style.background=L>.02?g[2]:'#3a2a4e';$('b'+i).style.boxShadow=glow(g[2],L).replace(/^0 0 4px[^,]*,/,'');
+  g[1].forEach((r,j)=>{const c=(S.gold&&r[1]===S.gold)?'#ffd38a':'#bff6ff';tube($(`r${i}_${j}`),c,L*(.85+.15*(j==0?1:Math.abs(Math.sin(t*.7+i)))) )})});
+ let cap='';const cur=TL.segments.find(g=>t>=g.start-.05&&t<=g.end+.3&&g.words&&g.words.length);
+ if(cur){let k=cur.words.findLastIndex(w=>t>=w.t);if(k<0)k=0;const s0=Math.floor(k/5)*5;cap=words(cur,t,s0,s0+5)}
+ $('cap').innerHTML=cap;};
+</script>
+</body>
