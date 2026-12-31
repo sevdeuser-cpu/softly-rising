@@ -258,6 +258,18 @@ const PROP={
     x.restore()},
   like(d,a,t,t0){x.save();pop(a,W/2,H/2,-.05);panel(W/2-520,H/2-170,1040,340,40,paper,16);txt(d.text||'LIKE + SUBSCRIBE',W/2,H/2-50,'54px Arch',ink,'center');
     const b=1+.06*Math.sin((t-t0)*6);x.save();x.translate(W/2,H/2+70);x.scale(b,b);x.fillStyle=coral;x.beginPath();x.roundRect(-230,-50,460,100,50);x.fill();x.strokeStyle=ink;x.lineWidth=7;x.stroke();txt('SUBSCRIBE',0,20,'52px Arch',paper,'center');x.restore();x.restore()},
+  house(d,a,t,t0){ // astrological wheel: 12 houses, the planet's house lights up and pulses, label + meaning below
+    x.save();pop(a,PX+PW/2,430,-.05);const cx=PX+PW/2,cy=400,R=250,r0=95,hn=d.n,k=ss((t-t0)/.8),pl=d.p||'jupiter';
+    panel(PX+10,100,PW-20,660,30,'#21102f');
+    for(let i=0;i<12;i++){const a0=Math.PI+i*TAU/12,a1=a0+TAU/12,on=i+1===hn;x.beginPath();x.moveTo(cx+Math.cos(a0)*r0,cy+Math.sin(a0)*r0);x.arc(cx,cy,R,a0,a1);x.arc(cx,cy,r0,a1,a0,true);x.closePath();
+      x.fillStyle=on?`rgba(255,209,102,${.35+.6*k*(0.8+0.2*Math.sin(t*3))})`:'rgba(255,250,240,.06)';x.fill();x.strokeStyle=on?gold:'rgba(255,250,240,.35)';x.lineWidth=on?6:2;x.stroke();
+      const am=(a0+a1)/2;txt(String(i+1),cx+Math.cos(am)*(R-38),cy+Math.sin(am)*(R-38)+12,(on?'40':'28')+'px Arch',on?ink:'rgba(255,250,240,.7)','center')}
+    x.beginPath();x.arc(cx,cy,r0-8,0,TAU);x.fillStyle=pl==='saturn'?'#cdb7ff':gold;x.fill();x.strokeStyle=ink;x.lineWidth=6;x.stroke();
+    txt(pl==='saturn'?'♄':'♃',cx,cy+30,'92px Sym',ink,'center');
+    const ord=hn+(['th','st','nd','rd'][(hn%100>10&&hn%100<14)?0:Math.min(hn%10,4)%4]||'th');
+    txt((pl==='saturn'?'SATURN':'JUPITER')+' · '+ord.toUpperCase()+' HOUSE',cx,712,'46px Arch',paper,'center');
+    if(d.sub){let fs=34;x.font='600 34px Jost';while(fs>22&&x.measureText(d.sub).width>PW-80){fs-=2;x.font='600 '+fs+'px Jost'}txt(d.sub,cx,748,'600 '+fs+'px Jost',gold,'center')}
+    x.restore()},
   card(d,a,t,t0){const PX0=PX;if(d.cx){PX=W/2-PW/2}x.save();pop(a,PX+PW/2,470,-.08);const lines=wrap(d.text,PW-90,'64px Arch'),h=lines.length*78+(d.sub?70:0)+90;panel(PX,470-h/2,PW,h,30,d.fill||paper);
     lines.forEach((l,i)=>txt(l.toUpperCase(),PX+PW/2,470-h/2+100+i*78,'64px Arch',d.col||ink,'center'));if(d.sub){let fs=40;x.font='600 40px Jost';while(fs>24&&x.measureText(d.sub).width>PW-60){fs-=2;x.font='600 '+fs+'px Jost'}txt(d.sub,PX+PW/2,470+h/2-38,'600 '+fs+'px Jost',coral,'center')}x.restore();PX=PX0},
   quote(d,a,t,t0){x.save();pop(a,PX+PW/2,420,.06);const lines=wrap(d.text,PW-110,'600 56px Jost'),h=lines.length*70+90,top=420-h/2;

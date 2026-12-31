@@ -1,4 +1,4 @@
-# L18 — 2027'nin Bollukla Doldurduğu Burçlar · TÜRKÇE SENARYO v4 (TASLAK, ONAY BEKLİYOR)
+# L18 — 2027'nin Bollukla Doldurduğu Burçlar · TÜRKÇE SENARYO v4 — ONAYLANDI (31 Ara, kullanıcı)
 
 **Başlık önerisi (İngilizce):** "The Zodiac Signs 2027 Fills With Abundance (One Sign Gets It Twice)"
 **Akış:** İKİ YARI. Giriş → 1. Perde Ocak–Temmuz (Jüpiter Aslan'da) → 26 Temmuz dönüm noktası → 2. Perde Temmuz–Aralık (Jüpiter Başak'ta) → Final: iki kez kazanan burç.
