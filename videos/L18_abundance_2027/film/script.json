@@ -1,0 +1,531 @@
+{
+ "voice": "af_nicole:0.7,af_heart:0.3",
+ "speed": 1.0,
+ "style": "dawn",
+ "palette": "royal",
+ "gap": 0.3,
+ "tail": 7,
+ "segments": [
+  {
+   "id": "in1",
+   "text": "For one sign, 2027 knocks on the door twice. Once in the first half of the year, and once again in the second. I'll tell you who before we finish.",
+   "pre": 0.6
+  },
+  {
+   "id": "in2",
+   "text": "But first, know this. Abundance doesn't always mean more. Sometimes it means enough. Sometimes it means being seen for the first time. And sometimes it's hearing, of course, from someone you never expected."
+  },
+  {
+   "id": "in3",
+   "text": "In 2027, Jupiter, the great expander, lives in two different signs. Until July twenty-sixth it's in Leo, and after that, in Virgo."
+  },
+  {
+   "id": "in4",
+   "text": "So the year has two halves. I'll tell you whose door opens in the first half, and whose opens in the second. And I won't just say \"good year\" and move on. I'll tell you what it could actually look like in your life."
+  },
+  {
+   "id": "in5",
+   "text": "One more hint. Whatever your rising sign is, don't skip that part either. Sometimes the real message is there."
+  },
+  {
+   "id": "a0",
+   "text": "The first half. Jupiter is in Leo, but it's moving backward until April thirteenth. So the first three months are for looking at things again. The real speed comes after mid April."
+  },
+  {
+   "id": "ca1",
+   "text": "Cancer, there's a question that keeps you awake at night. What if it isn't enough? For the people you love, for your home, for tomorrow."
+  },
+  {
+   "id": "ca2",
+   "text": "In 2026 you carried that question without telling anyone. You put your own fear last, so everyone else could be okay."
+  },
+  {
+   "id": "ca3",
+   "text": "From January to July, Jupiter moves through your second house, the house of your resources, and of the value you give yourself."
+  },
+  {
+   "id": "ca4",
+   "text": "In real life, it could look like this. Someone telling you that the thing you've done for free for years deserves something back."
+  },
+  {
+   "id": "ca5",
+   "text": "Or sitting at a table where you have to talk about what your work is worth, and noticing that, this time, your voice isn't shaking."
+  },
+  {
+   "id": "ca6",
+   "text": "It could mean finally getting the thing you've put off for years, for your home or for yourself. Or making room for something that's good for you, without calling it a luxury."
+  },
+  {
+   "id": "ca7",
+   "text": "Your strongest months run from mid April to July. Then August second brings a solar eclipse to that very house, and the story opens again, deeper."
+  },
+  {
+   "id": "ca8",
+   "text": "One warning. The second house grows spending as easily as it grows abundance. Covering everything for everyone you love isn't your job. Not every bill is yours."
+  },
+  {
+   "id": "ca9",
+   "text": "Your small step: at least once this year, say, no, this is worth something. Even if your voice shakes."
+  },
+  {
+   "id": "le1",
+   "text": "Leo, in 2026 you quietly let something go. A dream, a stage, maybe a part of yourself."
+  },
+  {
+   "id": "le2",
+   "text": "Nobody noticed, because you kept smiling. But inside, you still wonder where that spark went."
+  },
+  {
+   "id": "le3",
+   "text": "Until late July, Jupiter travels through Leo itself. A guest that only comes once every twelve years."
+  },
+  {
+   "id": "le4",
+   "text": "It could look like finally starting the project you've called \"one day\" for years. A stage, an account, a business idea, a piece of writing."
+  },
+  {
+   "id": "le5",
+   "text": "You might want to change how you look. Your hair, your style, maybe even your city. And this time, not for anyone else. For you."
+  },
+  {
+   "id": "le6",
+   "text": "People may notice you more easily. A recommendation, an invitation, a message that begins with, we thought of you."
+  },
+  {
+   "id": "le7",
+   "text": "Your brightest stretch is mid April to July. And your story doesn't end here. We'll see you again in the second half."
+  },
+  {
+   "id": "le8",
+   "text": "A warning. Jupiter makes everything bigger, pride included. When you hear a no, don't slam the door. Some doors open on the second knock."
+  },
+  {
+   "id": "le9",
+   "text": "Your small step: this year, when someone praises you, don't wave it away. Just say, thank you."
+  },
+  {
+   "id": "li1",
+   "text": "Libra, for a long time you've been asking yourself the same quiet question. When is it my turn?"
+  },
+  {
+   "id": "li2",
+   "text": "Everyone around you seemed to move forward while you stayed on hold. The waiting wore you down. But it didn't break you."
+  },
+  {
+   "id": "li3",
+   "text": "For the first half, Jupiter sits in your eleventh house. The house of friends, of your circle, and of wishes."
+  },
+  {
+   "id": "li4",
+   "text": "It could look like someone you used to work with reaching out again. A message that starts with, you came to mind."
+  },
+  {
+   "id": "li5",
+   "text": "Joining a group, a class, a circle, and finally feeling at ease there."
+  },
+  {
+   "id": "li6",
+   "text": "Or a wish you wrote in a notebook years ago, quietly starting to come true, without you telling a soul."
+  },
+  {
+   "id": "li7",
+   "text": "And on September fourteenth, Venus enters your sign and stays until early October. The most graceful, most magnetic weeks of your year."
+  },
+  {
+   "id": "li8",
+   "text": "A warning. The eleventh house loves a crowd. Say yes to every invitation, and there's nothing left for you."
+  },
+  {
+   "id": "li9",
+   "text": "Your small step: once this year, ask for help. And hear someone say, of course."
+  },
+  {
+   "id": "ar1",
+   "text": "Aries, 2026 told you to stop. Maybe a door closed. Maybe a plan was left half done. Maybe your body slowed you down."
+  },
+  {
+   "id": "ar2",
+   "text": "And stopping felt like losing. But that pause was the preparation for your real beginning."
+  },
+  {
+   "id": "ar3",
+   "text": "Through the first half, Jupiter lights up your fifth house. The house of joy, creativity, and play."
+  },
+  {
+   "id": "ar4",
+   "text": "It could look like a hobby you started just for fun catching someone's eye. A sport, a drawing, a song."
+  },
+  {
+   "id": "ar5",
+   "text": "Something you do outside of work leading somewhere new."
+  },
+  {
+   "id": "ar6",
+   "text": "And once Jupiter changes signs in late July, it moves into your sixth house, the house of work and daily rhythm. So what you find in the first half could turn into real work, something steady, in the second."
+  },
+  {
+   "id": "ar7",
+   "text": "Saturn stays in Aries from January to December. It isn't an easy year. It tests your patience. But whatever you build, stays."
+  },
+  {
+   "id": "ar8",
+   "text": "A warning. Saturn doesn't want speed from you. It wants steadiness. A little every week lasts longer than everything in one night."
+  },
+  {
+   "id": "ar9",
+   "text": "Your small step: go back to something you left unfinished. This time, without rushing, and without letting go."
+  },
+  {
+   "id": "ta1",
+   "text": "Taurus, you want solid ground under your feet. In 2026, that ground shook more than once."
+  },
+  {
+   "id": "ta2",
+   "text": "A change came that you didn't ask for. And deep down you wished for just one thing. That everything would finally settle."
+  },
+  {
+   "id": "ta3",
+   "text": "Until July, Jupiter warms your fourth house. Home, family, roots."
+  },
+  {
+   "id": "ta4",
+   "text": "It could look like moving to a bigger, brighter place. Or finally turning the home you have into one you love."
+  },
+  {
+   "id": "ta5",
+   "text": "A wound in your family softening. Sitting at the same table again with someone you haven't spoken to in a long time."
+  },
+  {
+   "id": "ta6",
+   "text": "And on May fourteenth, Venus enters your sign and stays until early June. The weeks you feel most beautiful, and people find it easiest to come close."
+  },
+  {
+   "id": "ta7",
+   "text": "After July, Jupiter moves into your fifth house. Joy, creativity, romance. The second half of your year is lighter, more playful."
+  },
+  {
+   "id": "ta8",
+   "text": "A warning. Saturn spends the year in your twelfth house. Don't ignore your tiredness. Rest is work too."
+  },
+  {
+   "id": "ta9",
+   "text": "Your small step: don't be shy about giving yourself something beautiful. This abundance is your comfort."
+  },
+  {
+   "id": "cp1",
+   "text": "Capricorn, for years you've said, later. Later I'll rest. Later I'll take care of myself. Later I'll be happy."
+  },
+  {
+   "id": "cp2",
+   "text": "And as 2026 closed, you paused and realized. That later never seems to come."
+  },
+  {
+   "id": "cp3",
+   "text": "February sixth brings a solar eclipse to your second house. Resources, and value."
+  },
+  {
+   "id": "cp4",
+   "text": "It could look like the way you're rewarded for your work changing early in the year. One way of working closing, and a new one opening."
+  },
+  {
+   "id": "cp5",
+   "text": "Meanwhile Jupiter crosses your eighth house. What's shared, partnerships, trust."
+  },
+  {
+   "id": "cp6",
+   "text": "Going into something together with someone. An offer to partner up. Or someone wanting to support you. Saying yes to that is the hardest part for you."
+  },
+  {
+   "id": "cp7",
+   "text": "After July, Jupiter moves into your ninth house. Travel and learning. A course, a journey, something that widens your view."
+  },
+  {
+   "id": "cp8",
+   "text": "A warning. Don't try to control the change. An eclipse sometimes brings something better than your plan."
+  },
+  {
+   "id": "cp9",
+   "text": "Your small step: this year, don't carry everything alone. Accepting help is abundance too."
+  },
+  {
+   "id": "mid1",
+   "text": "And now the day the year turns. July twenty-sixth. Jupiter steps out of Leo and into Virgo."
+  },
+  {
+   "id": "mid2",
+   "text": "Jupiter in Leo gives out loud. Jupiter in Virgo gives quietly. Through order, through effort, through small steps. Not flashy. But real."
+  },
+  {
+   "id": "mid3",
+   "text": "If you haven't heard your sign yet, your door opens in the second half. Stay, and I'll tell you. And if this video feels good, leave a like, so it can find someone else too."
+  },
+  {
+   "id": "vi1",
+   "text": "Virgo, in the second half of 2026 you carried a tiredness you couldn't name."
+  },
+  {
+   "id": "vi2",
+   "text": "As if something was closing and nothing new was opening. You blamed yourself. But that feeling wasn't for nothing."
+  },
+  {
+   "id": "vi3",
+   "text": "On July twenty-sixth, Jupiter arrives in Virgo. Its first visit since 2016."
+  },
+  {
+   "id": "vi4",
+   "text": "It's the start of a new twelve year cycle. The seeds of your next years are planted here."
+  },
+  {
+   "id": "vi5",
+   "text": "It could look like starting your own thing, becoming the expert in your field, beginning what you've called \"not ready yet\" for years."
+  },
+  {
+   "id": "vi6",
+   "text": "Taking better care of your body. A routine, a morning, a walk. And noticing it changes everything."
+  },
+  {
+   "id": "vi7",
+   "text": "People trusting you more. Hearing more often, you do it, you'll do it best."
+  },
+  {
+   "id": "vi8",
+   "text": "If January to July left you tired, that's normal. Jupiter was in your twelfth house, the house of rest and endings. Now it's time to wake up."
+  },
+  {
+   "id": "vi9",
+   "text": "A warning. Don't wait for it to be perfect. Jupiter in Virgo doesn't rush, but it doesn't like standing still either."
+  },
+  {
+   "id": "vi10",
+   "text": "Your small step: start one thing this year before it's perfect. The first step is enough."
+  },
+  {
+   "id": "sa1",
+   "text": "Sagittarius, in 2026 you learned so much and saw so much. But a voice inside you said, nobody sees any of this."
+  },
+  {
+   "id": "sa2",
+   "text": "There were moments your truth hung in the air, and your effort went nowhere. For you, that's one of the heaviest feelings there is."
+  },
+  {
+   "id": "sa3",
+   "text": "Before July, Jupiter moves through your ninth house. Travel, learning, belief. A course, a journey, a teacher."
+  },
+  {
+   "id": "sa4",
+   "text": "After July, it moves into your tenth house. Career, visibility, your name."
+  },
+  {
+   "id": "sa5",
+   "text": "It could look like something you learned in the first half becoming your work in the second."
+  },
+  {
+   "id": "sa6",
+   "text": "A more visible role. A conversation about a promotion. Stepping onto a stage, or being asked to lead a team."
+  },
+  {
+   "id": "sa7",
+   "text": "People starting to connect your name with a subject. Like saying, I know a Sagittarius for that."
+  },
+  {
+   "id": "sa8",
+   "text": "A warning. Being seen brings responsibility too. Start writing down what you promise."
+  },
+  {
+   "id": "sa9",
+   "text": "Your small step: share something you learned this year. A post, a talk, a lesson. Being seen starts there."
+  },
+  {
+   "id": "ge1",
+   "text": "Gemini, your mind never goes quiet. In 2026, that voice sometimes kept you up at night."
+  },
+  {
+   "id": "ge2",
+   "text": "And maybe what you miss most is this. Stopping somewhere and saying, okay, this place is safe."
+  },
+  {
+   "id": "ge3",
+   "text": "All through 2027, Saturn sits in your eleventh house. Friendships, your circle, wishes."
+  },
+  {
+   "id": "ge4",
+   "text": "It could look like some connections quietly fading, and seeing that the ones who stay are the ones who truly open doors for you."
+  },
+  {
+   "id": "ge5",
+   "text": "Finding a slow but solid place in a group or a community. A project team, a side project, a long term plan."
+  },
+  {
+   "id": "ge6",
+   "text": "From late July, Jupiter settles into your fourth house. Home, family, your inner world."
+  },
+  {
+   "id": "ge7",
+   "text": "A change of home, a move, or a family matter finally easing. Finally saying, this is my place."
+  },
+  {
+   "id": "ge8",
+   "text": "A warning. Don't try to keep up with everyone. Saturn asks you for fewer, deeper bonds."
+  },
+  {
+   "id": "ge9",
+   "text": "Your small step: make a corner at home this year that belongs only to you. The place you go when your mind goes quiet."
+  },
+  {
+   "id": "aq1",
+   "text": "Aquarius, you imagine a future for everyone. But in 2026, your own future went blurry."
+  },
+  {
+   "id": "aq2",
+   "text": "You questioned who to trust, and who to walk with. And for a while, you chose to carry everything alone."
+  },
+  {
+   "id": "aq3",
+   "text": "February sixth brings a solar eclipse right in Aquarius. So early in the year, you give yourself a new face, and a new direction."
+  },
+  {
+   "id": "aq4",
+   "text": "Until July, Jupiter stands in your seventh house. Partnerships, one on one bonds. Standing beside the right person."
+  },
+  {
+   "id": "aq5",
+   "text": "After July, it moves into your eighth house. Trust, shared resources, deep bonds."
+  },
+  {
+   "id": "aq6",
+   "text": "It could look like starting something together with someone. Someone trusting you with something. A responsibility, an idea, an investment."
+  },
+  {
+   "id": "aq7",
+   "text": "Or telling someone what you've carried inside for years, and feeling lighter."
+  },
+  {
+   "id": "aq8",
+   "text": "A warning. The eighth house wants everything shared. Don't go into anything without talking about your boundaries."
+  },
+  {
+   "id": "aq9",
+   "text": "Your small step: once this year, say, I don't have to do this alone."
+  },
+  {
+   "id": "pi1",
+   "text": "Pisces, in 2026 some things slipped through your fingers. Time, a chance, maybe a person."
+  },
+  {
+   "id": "pi2",
+   "text": "And inside you there's a small, quiet wish. Just once, let something stay in my hands."
+  },
+  {
+   "id": "pi3",
+   "text": "From January to December, Saturn stays in your second house. Your resources, your worth, your solid ground."
+  },
+  {
+   "id": "pi4",
+   "text": "It could look like keeping a budget, maybe your first, and finding that it calms you instead of scaring you."
+  },
+  {
+   "id": "pi5",
+   "text": "Turning a talent you've put off for a long time into small, real work. And watching it grow, slowly."
+  },
+  {
+   "id": "pi6",
+   "text": "Then from late July, Jupiter joins your seventh house. Partnerships. Someone is beside you. A partner in work, a partner in life, someone who backs you."
+  },
+  {
+   "id": "pi7",
+   "text": "This year abundance may not arrive in a flashy way. It may not arrive fast. But it arrives brick by brick. And it stays."
+  },
+  {
+   "id": "pi8",
+   "text": "A warning. While you try to save everyone, don't give away your own bricks."
+  },
+  {
+   "id": "pi9",
+   "text": "Your small step: every month this year, set something aside just for you. An hour, a saving, a silence."
+  },
+  {
+   "id": "le10",
+   "text": "And as I promised. Leo, we're back to you."
+  },
+  {
+   "id": "le11",
+   "text": "When Jupiter leaves Leo on July twenty-sixth, it steps into your second house. Your resources and your worth."
+  },
+  {
+   "id": "le12",
+   "text": "And August second brings a solar eclipse right in Leo."
+  },
+  {
+   "id": "le13",
+   "text": "In the first half, you showed yourself. In the second half, you start to see what it brings back."
+  },
+  {
+   "id": "le14",
+   "text": "It could look like the thing you started in the first half turning into a new door for your work, an offer, a reward. Or simply renegotiating something, because now you know your worth."
+  },
+  {
+   "id": "le15",
+   "text": "So is Leo the sign that gets the knock twice? Almost. Your second door comes with the eclipse in August, but in the first half the guest stayed with you, not with your resources. There's one sign that sits in two houses of abundance all year long."
+  },
+  {
+   "id": "fi1",
+   "text": "All year, in both halves, only one sign has Jupiter in a house of abundance."
+  },
+  {
+   "id": "fi2",
+   "text": "Scorpio."
+  },
+  {
+   "id": "fi3",
+   "text": "Scorpio, for a long time you've worked where no one could see. Nobody really knows how hard you've fought."
+  },
+  {
+   "id": "fi4",
+   "text": "In 2026 you asked yourself more than once, is it worth it? There was a night you thought about letting go. But you didn't."
+  },
+  {
+   "id": "fi5",
+   "text": "From January to July, Jupiter crosses your tenth house. Career, visibility, your name."
+  },
+  {
+   "id": "fi6",
+   "text": "It could look like the work you've done quietly for years finally being noticed. A conversation about a promotion, a more visible role, your name at the top of a project."
+  },
+  {
+   "id": "fi7",
+   "text": "Then, from late July, it enters your eleventh house. Support, community, wishes."
+  },
+  {
+   "id": "fi8",
+   "text": "And that could look like this. Being seen starts to bring something back. The right people find you. A team, a circle, someone who opens a door."
+  },
+  {
+   "id": "fi9",
+   "text": "And on September second, Mars enters your sign and stays until mid October. Your month to move. The weeks your courage is at its highest."
+  },
+  {
+   "id": "fi10",
+   "text": "But there's one condition. No hiding. The door is open, but walking in is up to you."
+  },
+  {
+   "id": "fi11",
+   "text": "Your small step: once this year, tell someone how much effort you've really put in. Being seen might be safer than hiding."
+  },
+  {
+   "id": "en1",
+   "text": "Abundance is sometimes a door. Sometimes a person. Sometimes just being able to say, enough."
+  },
+  {
+   "id": "en2",
+   "text": "Tell me in a comment which month your door opens, and your sign. When that month arrives, come back and find your own words."
+  },
+  {
+   "id": "en3",
+   "text": "In the next video, the hardest, and most growing moments of 2027. Subscribe so you don't miss it."
+  },
+  {
+   "id": "en4",
+   "text": "Take care of yourself."
+  }
+ ]
+}
