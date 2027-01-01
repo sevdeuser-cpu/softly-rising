@@ -1,0 +1,11356 @@
+{
+ "duration": 1196.83,
+ "segments": [
+  {
+   "id": "in1",
+   "text": "For one sign, 2027 knocks on the door twice. Once in the first half of the year, and once again in the second. I'll tell you who before we finish.",
+   "pre": 0.6,
+   "start": 0.72,
+   "end": 14.107,
+   "words": [
+    {
+     "w": "For",
+     "t": 0.72
+    },
+    {
+     "w": "one",
+     "t": 1.078
+    },
+    {
+     "w": "sign,",
+     "t": 1.436
+    },
+    {
+     "w": "2027",
+     "t": 2.08
+    },
+    {
+     "w": "knocks",
+     "t": 2.51
+    },
+    {
+     "w": "on",
+     "t": 3.082
+    },
+    {
+     "w": "the",
+     "t": 3.369
+    },
+    {
+     "w": "door",
+     "t": 3.727
+    },
+    {
+     "w": "twice.",
+     "t": 4.156
+    },
+    {
+     "w": "Once",
+     "t": 4.872
+    },
+    {
+     "w": "in",
+     "t": 5.301
+    },
+    {
+     "w": "the",
+     "t": 5.588
+    },
+    {
+     "w": "first",
+     "t": 5.946
+    },
+    {
+     "w": "half",
+     "t": 6.447
+    },
+    {
+     "w": "of",
+     "t": 6.876
+    },
+    {
+     "w": "the",
+     "t": 7.163
+    },
+    {
+     "w": "year,",
+     "t": 7.521
+    },
+    {
+     "w": "and",
+     "t": 8.165
+    },
+    {
+     "w": "once",
+     "t": 8.523
+    },
+    {
+     "w": "again",
+     "t": 8.952
+    },
+    {
+     "w": "in",
+     "t": 9.453
+    },
+    {
+     "w": "the",
+     "t": 9.74
+    },
+    {
+     "w": "second.",
+     "t": 10.098
+    },
+    {
+     "w": "I'll",
+     "t": 10.885
+    },
+    {
+     "w": "tell",
+     "t": 11.315
+    },
+    {
+     "w": "you",
+     "t": 11.744
+    },
+    {
+     "w": "who",
+     "t": 12.102
+    },
+    {
+     "w": "before",
+     "t": 12.46
+    },
+    {
+     "w": "we",
+     "t": 13.033
+    },
+    {
+     "w": "finish.",
+     "t": 13.319
+    }
+   ]
+  },
+  {
+   "id": "in2",
+   "text": "But first, know this. Abundance doesn't always mean more. Sometimes it means enough. Sometimes it means being seen for the first time. And sometimes it's hearing, of course, from someone you never expected.",
+   "start": 14.407,
+   "end": 31.847,
+   "words": [
+    {
+     "w": "But",
+     "t": 14.407
+    },
+    {
+     "w": "first,",
+     "t": 14.747
+    },
+    {
+     "w": "know",
+     "t": 15.428
+    },
+    {
+     "w": "this.",
+     "t": 15.837
+    },
+    {
+     "w": "Abundance",
+     "t": 16.45
+    },
+    {
+     "w": "doesn't",
+     "t": 17.2
+    },
+    {
+     "w": "always",
+     "t": 17.813
+    },
+    {
+     "w": "mean",
+     "t": 18.358
+    },
+    {
+     "w": "more.",
+     "t": 18.767
+    },
+    {
+     "w": "Sometimes",
+     "t": 19.38
+    },
+    {
+     "w": "it",
+     "t": 20.129
+    },
+    {
+     "w": "means",
+     "t": 20.402
+    },
+    {
+     "w": "enough.",
+     "t": 20.879
+    },
+    {
+     "w": "Sometimes",
+     "t": 21.628
+    },
+    {
+     "w": "it",
+     "t": 22.377
+    },
+    {
+     "w": "means",
+     "t": 22.65
+    },
+    {
+     "w": "being",
+     "t": 23.127
+    },
+    {
+     "w": "seen",
+     "t": 23.604
+    },
+    {
+     "w": "for",
+     "t": 24.013
+    },
+    {
+     "w": "the",
+     "t": 24.353
+    },
+    {
+     "w": "first",
+     "t": 24.694
+    },
+    {
+     "w": "time.",
+     "t": 25.171
+    },
+    {
+     "w": "And",
+     "t": 25.784
+    },
+    {
+     "w": "sometimes",
+     "t": 26.125
+    },
+    {
+     "w": "it's",
+     "t": 26.874
+    },
+    {
+     "w": "hearing,",
+     "t": 27.283
+    },
+    {
+     "w": "of",
+     "t": 28.1
+    },
+    {
+     "w": "course,",
+     "t": 28.373
+    },
+    {
+     "w": "from",
+     "t": 29.122
+    },
+    {
+     "w": "someone",
+     "t": 29.531
+    },
+    {
+     "w": "you",
+     "t": 30.144
+    },
+    {
+     "w": "never",
+     "t": 30.485
+    },
+    {
+     "w": "expected.",
+     "t": 30.962
+    }
+   ]
+  },
+  {
+   "id": "in3",
+   "text": "In 2027, Jupiter, the great expander, lives in two different signs. Until July twenty-sixth it's in Leo, and after that, in Virgo.",
+   "start": 32.147,
+   "end": 45.332,
+   "words": [
+    {
+     "w": "In",
+     "t": 32.147
+    },
+    {
+     "w": "2027,",
+     "t": 32.465
+    },
+    {
+     "w": "Jupiter,",
+     "t": 33.18
+    },
+    {
+     "w": "the",
+     "t": 34.133
+    },
+    {
+     "w": "great",
+     "t": 34.53
+    },
+    {
+     "w": "expander,",
+     "t": 35.086
+    },
+    {
+     "w": "lives",
+     "t": 36.119
+    },
+    {
+     "w": "in",
+     "t": 36.675
+    },
+    {
+     "w": "two",
+     "t": 36.992
+    },
+    {
+     "w": "different",
+     "t": 37.39
+    },
+    {
+     "w": "signs.",
+     "t": 38.263
+    },
+    {
+     "w": "Until",
+     "t": 39.058
+    },
+    {
+     "w": "July",
+     "t": 39.614
+    },
+    {
+     "w": "twenty-sixth",
+     "t": 40.09
+    },
+    {
+     "w": "it's",
+     "t": 41.123
+    },
+    {
+     "w": "in",
+     "t": 41.599
+    },
+    {
+     "w": "Leo,",
+     "t": 41.917
+    },
+    {
+     "w": "and",
+     "t": 42.552
+    },
+    {
+     "w": "after",
+     "t": 42.95
+    },
+    {
+     "w": "that,",
+     "t": 43.506
+    },
+    {
+     "w": "in",
+     "t": 44.22
+    },
+    {
+     "w": "Virgo.",
+     "t": 44.538
+    }
+   ]
+  },
+  {
+   "id": "in4",
+   "text": "So the year has two halves. I'll tell you whose door opens in the first half, and whose opens in the second. And I won't just say \"good year\" and move on. I'll tell you what it could actually look like in your life.",
+   "start": 45.632,
+   "end": 61.387,
+   "words": [
+    {
+     "w": "So",
+     "t": 45.632
+    },
+    {
+     "w": "the",
+     "t": 45.868
+    },
+    {
+     "w": "year",
+     "t": 46.161
+    },
+    {
+     "w": "has",
+     "t": 46.514
+    },
+    {
+     "w": "two",
+     "t": 46.808
+    },
+    {
+     "w": "halves.",
+     "t": 47.102
+    },
+    {
+     "w": "I'll",
+     "t": 47.749
+    },
+    {
+     "w": "tell",
+     "t": 48.101
+    },
+    {
+     "w": "you",
+     "t": 48.454
+    },
+    {
+     "w": "whose",
+     "t": 48.748
+    },
+    {
+     "w": "door",
+     "t": 49.159
+    },
+    {
+     "w": "opens",
+     "t": 49.512
+    },
+    {
+     "w": "in",
+     "t": 49.924
+    },
+    {
+     "w": "the",
+     "t": 50.159
+    },
+    {
+     "w": "first",
+     "t": 50.453
+    },
+    {
+     "w": "half,",
+     "t": 50.864
+    },
+    {
+     "w": "and",
+     "t": 51.393
+    },
+    {
+     "w": "whose",
+     "t": 51.687
+    },
+    {
+     "w": "opens",
+     "t": 52.099
+    },
+    {
+     "w": "in",
+     "t": 52.51
+    },
+    {
+     "w": "the",
+     "t": 52.745
+    },
+    {
+     "w": "second.",
+     "t": 53.039
+    },
+    {
+     "w": "And",
+     "t": 53.686
+    },
+    {
+     "w": "I",
+     "t": 53.98
+    },
+    {
+     "w": "won't",
+     "t": 54.156
+    },
+    {
+     "w": "just",
+     "t": 54.568
+    },
+    {
+     "w": "say",
+     "t": 54.92
+    },
+    {
+     "w": "\"good",
+     "t": 55.214
+    },
+    {
+     "w": "year\"",
+     "t": 55.567
+    },
+    {
+     "w": "and",
+     "t": 55.92
+    },
+    {
+     "w": "move",
+     "t": 56.214
+    },
+    {
+     "w": "on.",
+     "t": 56.566
+    },
+    {
+     "w": "I'll",
+     "t": 56.978
+    },
+    {
+     "w": "tell",
+     "t": 57.33
+    },
+    {
+     "w": "you",
+     "t": 57.683
+    },
+    {
+     "w": "what",
+     "t": 57.977
+    },
+    {
+     "w": "it",
+     "t": 58.33
+    },
+    {
+     "w": "could",
+     "t": 58.565
+    },
+    {
+     "w": "actually",
+     "t": 58.976
+    },
+    {
+     "w": "look",
+     "t": 59.564
+    },
+    {
+     "w": "like",
+     "t": 59.917
+    },
+    {
+     "w": "in",
+     "t": 60.27
+    },
+    {
+     "w": "your",
+     "t": 60.505
+    },
+    {
+     "w": "life.",
+     "t": 60.857
+    }
+   ]
+  },
+  {
+   "id": "in5",
+   "text": "One more hint. Whatever your rising sign is, don't skip that part either. Sometimes the real message is there.",
+   "start": 61.687,
+   "end": 70.447,
+   "words": [
+    {
+     "w": "One",
+     "t": 61.687
+    },
+    {
+     "w": "more",
+     "t": 62.004
+    },
+    {
+     "w": "hint.",
+     "t": 62.385
+    },
+    {
+     "w": "Whatever",
+     "t": 62.956
+    },
+    {
+     "w": "your",
+     "t": 63.591
+    },
+    {
+     "w": "rising",
+     "t": 63.972
+    },
+    {
+     "w": "sign",
+     "t": 64.48
+    },
+    {
+     "w": "is,",
+     "t": 64.861
+    },
+    {
+     "w": "don't",
+     "t": 65.305
+    },
+    {
+     "w": "skip",
+     "t": 65.749
+    },
+    {
+     "w": "that",
+     "t": 66.13
+    },
+    {
+     "w": "part",
+     "t": 66.511
+    },
+    {
+     "w": "either.",
+     "t": 66.892
+    },
+    {
+     "w": "Sometimes",
+     "t": 67.59
+    },
+    {
+     "w": "the",
+     "t": 68.289
+    },
+    {
+     "w": "real",
+     "t": 68.606
+    },
+    {
+     "w": "message",
+     "t": 68.987
+    },
+    {
+     "w": "is",
+     "t": 69.558
+    },
+    {
+     "w": "there.",
+     "t": 69.812
+    }
+   ]
+  },
+  {
+   "id": "a0",
+   "text": "The first half. Jupiter is in Leo, but it's moving backward until April thirteenth. So the first three months are for looking at things again. The real speed comes after mid April.",
+   "start": 70.747,
+   "end": 85.36,
+   "words": [
+    {
+     "w": "The",
+     "t": 70.747
+    },
+    {
+     "w": "first",
+     "t": 71.075
+    },
+    {
+     "w": "half.",
+     "t": 71.533
+    },
+    {
+     "w": "Jupiter",
+     "t": 72.123
+    },
+    {
+     "w": "is",
+     "t": 72.713
+    },
+    {
+     "w": "in",
+     "t": 72.975
+    },
+    {
+     "w": "Leo,",
+     "t": 73.237
+    },
+    {
+     "w": "but",
+     "t": 73.761
+    },
+    {
+     "w": "it's",
+     "t": 74.089
+    },
+    {
+     "w": "moving",
+     "t": 74.482
+    },
+    {
+     "w": "backward",
+     "t": 75.006
+    },
+    {
+     "w": "until",
+     "t": 75.662
+    },
+    {
+     "w": "April",
+     "t": 76.12
+    },
+    {
+     "w": "thirteenth.",
+     "t": 76.579
+    },
+    {
+     "w": "So",
+     "t": 77.562
+    },
+    {
+     "w": "the",
+     "t": 77.824
+    },
+    {
+     "w": "first",
+     "t": 78.152
+    },
+    {
+     "w": "three",
+     "t": 78.61
+    },
+    {
+     "w": "months",
+     "t": 79.069
+    },
+    {
+     "w": "are",
+     "t": 79.593
+    },
+    {
+     "w": "for",
+     "t": 79.921
+    },
+    {
+     "w": "looking",
+     "t": 80.248
+    },
+    {
+     "w": "at",
+     "t": 80.838
+    },
+    {
+     "w": "things",
+     "t": 81.1
+    },
+    {
+     "w": "again.",
+     "t": 81.625
+    },
+    {
+     "w": "The",
+     "t": 82.28
+    },
+    {
+     "w": "real",
+     "t": 82.607
+    },
+    {
+     "w": "speed",
+     "t": 83.001
+    },
+    {
+     "w": "comes",
+     "t": 83.459
+    },
+    {
+     "w": "after",
+     "t": 83.918
+    },
+    {
+     "w": "mid",
+     "t": 84.377
+    },
+    {
+     "w": "April.",
+     "t": 84.704
+    }
+   ]
+  },
+  {
+   "id": "ca1",
+   "text": "Cancer, there's a question that keeps you awake at night. What if it isn't enough? For the people you love, for your home, for tomorrow.",
+   "start": 85.66,
+   "end": 95.361,
+   "words": [
+    {
+     "w": "Cancer,",
+     "t": 85.66
+    },
+    {
+     "w": "there's",
+     "t": 86.273
+    },
+    {
+     "w": "a",
+     "t": 86.775
+    },
+    {
+     "w": "question",
+     "t": 86.942
+    },
+    {
+     "w": "that",
+     "t": 87.499
+    },
+    {
+     "w": "keeps",
+     "t": 87.834
+    },
+    {
+     "w": "you",
+     "t": 88.224
+    },
+    {
+     "w": "awake",
+     "t": 88.503
+    },
+    {
+     "w": "at",
+     "t": 88.893
+    },
+    {
+     "w": "night.",
+     "t": 89.116
+    },
+    {
+     "w": "What",
+     "t": 89.674
+    },
+    {
+     "w": "if",
+     "t": 90.008
+    },
+    {
+     "w": "it",
+     "t": 90.231
+    },
+    {
+     "w": "isn't",
+     "t": 90.455
+    },
+    {
+     "w": "enough?",
+     "t": 90.845
+    },
+    {
+     "w": "For",
+     "t": 91.458
+    },
+    {
+     "w": "the",
+     "t": 91.737
+    },
+    {
+     "w": "people",
+     "t": 92.016
+    },
+    {
+     "w": "you",
+     "t": 92.462
+    },
+    {
+     "w": "love,",
+     "t": 92.74
+    },
+    {
+     "w": "for",
+     "t": 93.242
+    },
+    {
+     "w": "your",
+     "t": 93.521
+    },
+    {
+     "w": "home,",
+     "t": 93.856
+    },
+    {
+     "w": "for",
+     "t": 94.357
+    },
+    {
+     "w": "tomorrow.",
+     "t": 94.636
+    }
+   ]
+  },
+  {
+   "id": "ca2",
+   "text": "In 2026 you carried that question without telling anyone. You put your own fear last, so everyone else could be okay.",
+   "start": 95.661,
+   "end": 105.938,
+   "words": [
+    {
+     "w": "In",
+     "t": 95.661
+    },
+    {
+     "w": "2026",
+     "t": 95.944
+    },
+    {
+     "w": "you",
+     "t": 96.37
+    },
+    {
+     "w": "carried",
+     "t": 96.724
+    },
+    {
+     "w": "that",
+     "t": 97.362
+    },
+    {
+     "w": "question",
+     "t": 97.787
+    },
+    {
+     "w": "without",
+     "t": 98.496
+    },
+    {
+     "w": "telling",
+     "t": 99.134
+    },
+    {
+     "w": "anyone.",
+     "t": 99.772
+    },
+    {
+     "w": "You",
+     "t": 100.551
+    },
+    {
+     "w": "put",
+     "t": 100.906
+    },
+    {
+     "w": "your",
+     "t": 101.26
+    },
+    {
+     "w": "own",
+     "t": 101.685
+    },
+    {
+     "w": "fear",
+     "t": 102.04
+    },
+    {
+     "w": "last,",
+     "t": 102.465
+    },
+    {
+     "w": "so",
+     "t": 103.103
+    },
+    {
+     "w": "everyone",
+     "t": 103.386
+    },
+    {
+     "w": "else",
+     "t": 104.095
+    },
+    {
+     "w": "could",
+     "t": 104.52
+    },
+    {
+     "w": "be",
+     "t": 105.016
+    },
+    {
+     "w": "okay.",
+     "t": 105.3
+    }
+   ]
+  },
+  {
+   "id": "ca3",
+   "text": "From January to July, Jupiter moves through your second house, the house of your resources, and of the value you give yourself.",
+   "start": 106.238,
+   "end": 116.296,
+   "words": [
+    {
+     "w": "From",
+     "t": 106.238
+    },
+    {
+     "w": "January",
+     "t": 106.62
+    },
+    {
+     "w": "to",
+     "t": 107.192
+    },
+    {
+     "w": "July,",
+     "t": 107.447
+    },
+    {
+     "w": "Jupiter",
+     "t": 108.02
+    },
+    {
+     "w": "moves",
+     "t": 108.593
+    },
+    {
+     "w": "through",
+     "t": 109.039
+    },
+    {
+     "w": "your",
+     "t": 109.612
+    },
+    {
+     "w": "second",
+     "t": 109.993
+    },
+    {
+     "w": "house,",
+     "t": 110.503
+    },
+    {
+     "w": "the",
+     "t": 111.139
+    },
+    {
+     "w": "house",
+     "t": 111.458
+    },
+    {
+     "w": "of",
+     "t": 111.903
+    },
+    {
+     "w": "your",
+     "t": 112.158
+    },
+    {
+     "w": "resources,",
+     "t": 112.54
+    },
+    {
+     "w": "and",
+     "t": 113.431
+    },
+    {
+     "w": "of",
+     "t": 113.749
+    },
+    {
+     "w": "the",
+     "t": 114.004
+    },
+    {
+     "w": "value",
+     "t": 114.322
+    },
+    {
+     "w": "you",
+     "t": 114.768
+    },
+    {
+     "w": "give",
+     "t": 115.086
+    },
+    {
+     "w": "yourself.",
+     "t": 115.468
+    }
+   ]
+  },
+  {
+   "id": "ca4",
+   "text": "In real life, it could look like this. Someone telling you that the thing you've done for free for years deserves something back.",
+   "start": 116.596,
+   "end": 125.583,
+   "words": [
+    {
+     "w": "In",
+     "t": 116.596
+    },
+    {
+     "w": "real",
+     "t": 116.822
+    },
+    {
+     "w": "life,",
+     "t": 117.161
+    },
+    {
+     "w": "it",
+     "t": 117.67
+    },
+    {
+     "w": "could",
+     "t": 117.896
+    },
+    {
+     "w": "look",
+     "t": 118.291
+    },
+    {
+     "w": "like",
+     "t": 118.631
+    },
+    {
+     "w": "this.",
+     "t": 118.97
+    },
+    {
+     "w": "Someone",
+     "t": 119.478
+    },
+    {
+     "w": "telling",
+     "t": 119.987
+    },
+    {
+     "w": "you",
+     "t": 120.496
+    },
+    {
+     "w": "that",
+     "t": 120.779
+    },
+    {
+     "w": "the",
+     "t": 121.118
+    },
+    {
+     "w": "thing",
+     "t": 121.4
+    },
+    {
+     "w": "you've",
+     "t": 121.796
+    },
+    {
+     "w": "done",
+     "t": 122.248
+    },
+    {
+     "w": "for",
+     "t": 122.587
+    },
+    {
+     "w": "free",
+     "t": 122.87
+    },
+    {
+     "w": "for",
+     "t": 123.209
+    },
+    {
+     "w": "years",
+     "t": 123.492
+    },
+    {
+     "w": "deserves",
+     "t": 123.887
+    },
+    {
+     "w": "something",
+     "t": 124.453
+    },
+    {
+     "w": "back.",
+     "t": 125.074
+    }
+   ]
+  },
+  {
+   "id": "ca5",
+   "text": "Or sitting at a table where you have to talk about what your work is worth, and noticing that, this time, your voice isn't shaking.",
+   "start": 125.883,
+   "end": 135.595,
+   "words": [
+    {
+     "w": "Or",
+     "t": 125.883
+    },
+    {
+     "w": "sitting",
+     "t": 126.119
+    },
+    {
+     "w": "at",
+     "t": 126.648
+    },
+    {
+     "w": "a",
+     "t": 126.884
+    },
+    {
+     "w": "table",
+     "t": 127.06
+    },
+    {
+     "w": "where",
+     "t": 127.472
+    },
+    {
+     "w": "you",
+     "t": 127.884
+    },
+    {
+     "w": "have",
+     "t": 128.179
+    },
+    {
+     "w": "to",
+     "t": 128.532
+    },
+    {
+     "w": "talk",
+     "t": 128.767
+    },
+    {
+     "w": "about",
+     "t": 129.121
+    },
+    {
+     "w": "what",
+     "t": 129.533
+    },
+    {
+     "w": "your",
+     "t": 129.886
+    },
+    {
+     "w": "work",
+     "t": 130.239
+    },
+    {
+     "w": "is",
+     "t": 130.592
+    },
+    {
+     "w": "worth,",
+     "t": 130.827
+    },
+    {
+     "w": "and",
+     "t": 131.416
+    },
+    {
+     "w": "noticing",
+     "t": 131.71
+    },
+    {
+     "w": "that,",
+     "t": 132.299
+    },
+    {
+     "w": "this",
+     "t": 132.829
+    },
+    {
+     "w": "time,",
+     "t": 133.182
+    },
+    {
+     "w": "your",
+     "t": 133.712
+    },
+    {
+     "w": "voice",
+     "t": 134.065
+    },
+    {
+     "w": "isn't",
+     "t": 134.477
+    },
+    {
+     "w": "shaking.",
+     "t": 134.889
+    }
+   ]
+  },
+  {
+   "id": "ca6",
+   "text": "It could mean finally getting the thing you've put off for years, for your home or for yourself. Or making room for something that's good for you, without calling it a luxury.",
+   "start": 135.895,
+   "end": 148.497,
+   "words": [
+    {
+     "w": "It",
+     "t": 135.895
+    },
+    {
+     "w": "could",
+     "t": 136.128
+    },
+    {
+     "w": "mean",
+     "t": 136.537
+    },
+    {
+     "w": "finally",
+     "t": 136.887
+    },
+    {
+     "w": "getting",
+     "t": 137.412
+    },
+    {
+     "w": "the",
+     "t": 137.937
+    },
+    {
+     "w": "thing",
+     "t": 138.229
+    },
+    {
+     "w": "you've",
+     "t": 138.637
+    },
+    {
+     "w": "put",
+     "t": 139.104
+    },
+    {
+     "w": "off",
+     "t": 139.396
+    },
+    {
+     "w": "for",
+     "t": 139.687
+    },
+    {
+     "w": "years,",
+     "t": 139.979
+    },
+    {
+     "w": "for",
+     "t": 140.563
+    },
+    {
+     "w": "your",
+     "t": 140.854
+    },
+    {
+     "w": "home",
+     "t": 141.204
+    },
+    {
+     "w": "or",
+     "t": 141.554
+    },
+    {
+     "w": "for",
+     "t": 141.788
+    },
+    {
+     "w": "yourself.",
+     "t": 142.079
+    },
+    {
+     "w": "Or",
+     "t": 142.838
+    },
+    {
+     "w": "making",
+     "t": 143.071
+    },
+    {
+     "w": "room",
+     "t": 143.538
+    },
+    {
+     "w": "for",
+     "t": 143.888
+    },
+    {
+     "w": "something",
+     "t": 144.18
+    },
+    {
+     "w": "that's",
+     "t": 144.822
+    },
+    {
+     "w": "good",
+     "t": 145.288
+    },
+    {
+     "w": "for",
+     "t": 145.638
+    },
+    {
+     "w": "you,",
+     "t": 145.93
+    },
+    {
+     "w": "without",
+     "t": 146.397
+    },
+    {
+     "w": "calling",
+     "t": 146.922
+    },
+    {
+     "w": "it",
+     "t": 147.447
+    },
+    {
+     "w": "a",
+     "t": 147.68
+    },
+    {
+     "w": "luxury.",
+     "t": 147.855
+    }
+   ]
+  },
+  {
+   "id": "ca7",
+   "text": "Your strongest months run from mid April to July. Then August second brings a solar eclipse to that very house, and the story opens again, deeper.",
+   "start": 148.797,
+   "end": 161.848,
+   "words": [
+    {
+     "w": "Your",
+     "t": 148.797
+    },
+    {
+     "w": "strongest",
+     "t": 149.23
+    },
+    {
+     "w": "months",
+     "t": 150.023
+    },
+    {
+     "w": "run",
+     "t": 150.6
+    },
+    {
+     "w": "from",
+     "t": 150.96
+    },
+    {
+     "w": "mid",
+     "t": 151.393
+    },
+    {
+     "w": "April",
+     "t": 151.754
+    },
+    {
+     "w": "to",
+     "t": 152.258
+    },
+    {
+     "w": "July.",
+     "t": 152.547
+    },
+    {
+     "w": "Then",
+     "t": 153.196
+    },
+    {
+     "w": "August",
+     "t": 153.628
+    },
+    {
+     "w": "second",
+     "t": 154.205
+    },
+    {
+     "w": "brings",
+     "t": 154.782
+    },
+    {
+     "w": "a",
+     "t": 155.359
+    },
+    {
+     "w": "solar",
+     "t": 155.575
+    },
+    {
+     "w": "eclipse",
+     "t": 156.08
+    },
+    {
+     "w": "to",
+     "t": 156.729
+    },
+    {
+     "w": "that",
+     "t": 157.017
+    },
+    {
+     "w": "very",
+     "t": 157.45
+    },
+    {
+     "w": "house,",
+     "t": 157.883
+    },
+    {
+     "w": "and",
+     "t": 158.604
+    },
+    {
+     "w": "the",
+     "t": 158.964
+    },
+    {
+     "w": "story",
+     "t": 159.325
+    },
+    {
+     "w": "opens",
+     "t": 159.829
+    },
+    {
+     "w": "again,",
+     "t": 160.334
+    },
+    {
+     "w": "deeper.",
+     "t": 161.055
+    }
+   ]
+  },
+  {
+   "id": "ca8",
+   "text": "One warning. The second house grows spending as easily as it grows abundance. Covering everything for everyone you love isn't your job. Not every bill is yours.",
+   "start": 162.148,
+   "end": 175.637,
+   "words": [
+    {
+     "w": "One",
+     "t": 162.148
+    },
+    {
+     "w": "warning.",
+     "t": 162.493
+    },
+    {
+     "w": "The",
+     "t": 163.318
+    },
+    {
+     "w": "second",
+     "t": 163.662
+    },
+    {
+     "w": "house",
+     "t": 164.213
+    },
+    {
+     "w": "grows",
+     "t": 164.695
+    },
+    {
+     "w": "spending",
+     "t": 165.177
+    },
+    {
+     "w": "as",
+     "t": 165.865
+    },
+    {
+     "w": "easily",
+     "t": 166.14
+    },
+    {
+     "w": "as",
+     "t": 166.691
+    },
+    {
+     "w": "it",
+     "t": 166.966
+    },
+    {
+     "w": "grows",
+     "t": 167.241
+    },
+    {
+     "w": "abundance.",
+     "t": 167.723
+    },
+    {
+     "w": "Covering",
+     "t": 168.686
+    },
+    {
+     "w": "everything",
+     "t": 169.375
+    },
+    {
+     "w": "for",
+     "t": 170.2
+    },
+    {
+     "w": "everyone",
+     "t": 170.545
+    },
+    {
+     "w": "you",
+     "t": 171.233
+    },
+    {
+     "w": "love",
+     "t": 171.577
+    },
+    {
+     "w": "isn't",
+     "t": 171.99
+    },
+    {
+     "w": "your",
+     "t": 172.471
+    },
+    {
+     "w": "job.",
+     "t": 172.884
+    },
+    {
+     "w": "Not",
+     "t": 173.435
+    },
+    {
+     "w": "every",
+     "t": 173.779
+    },
+    {
+     "w": "bill",
+     "t": 174.261
+    },
+    {
+     "w": "is",
+     "t": 174.674
+    },
+    {
+     "w": "yours.",
+     "t": 174.949
+    }
+   ]
+  },
+  {
+   "id": "ca9",
+   "text": "Your small step: at least once this year, say, no, this is worth something. Even if your voice shakes.",
+   "start": 175.937,
+   "end": 183.673,
+   "words": [
+    {
+     "w": "Your",
+     "t": 175.937
+    },
+    {
+     "w": "small",
+     "t": 176.292
+    },
+    {
+     "w": "step:",
+     "t": 176.705
+    },
+    {
+     "w": "at",
+     "t": 177.059
+    },
+    {
+     "w": "least",
+     "t": 177.295
+    },
+    {
+     "w": "once",
+     "t": 177.709
+    },
+    {
+     "w": "this",
+     "t": 178.063
+    },
+    {
+     "w": "year,",
+     "t": 178.417
+    },
+    {
+     "w": "say,",
+     "t": 178.949
+    },
+    {
+     "w": "no,",
+     "t": 179.421
+    },
+    {
+     "w": "this",
+     "t": 179.835
+    },
+    {
+     "w": "is",
+     "t": 180.189
+    },
+    {
+     "w": "worth",
+     "t": 180.425
+    },
+    {
+     "w": "something.",
+     "t": 180.839
+    },
+    {
+     "w": "Even",
+     "t": 181.665
+    },
+    {
+     "w": "if",
+     "t": 182.02
+    },
+    {
+     "w": "your",
+     "t": 182.256
+    },
+    {
+     "w": "voice",
+     "t": 182.61
+    },
+    {
+     "w": "shakes.",
+     "t": 183.024
+    }
+   ]
+  },
+  {
+   "id": "le1",
+   "text": "Leo, in 2026 you quietly let something go. A dream, a stage, maybe a part of yourself.",
+   "start": 183.973,
+   "end": 192.649,
+   "words": [
+    {
+     "w": "Leo,",
+     "t": 183.973
+    },
+    {
+     "w": "in",
+     "t": 184.582
+    },
+    {
+     "w": "2026",
+     "t": 184.887
+    },
+    {
+     "w": "you",
+     "t": 185.343
+    },
+    {
+     "w": "quietly",
+     "t": 185.724
+    },
+    {
+     "w": "let",
+     "t": 186.409
+    },
+    {
+     "w": "something",
+     "t": 186.789
+    },
+    {
+     "w": "go.",
+     "t": 187.626
+    },
+    {
+     "w": "A",
+     "t": 188.159
+    },
+    {
+     "w": "dream,",
+     "t": 188.387
+    },
+    {
+     "w": "a",
+     "t": 189.148
+    },
+    {
+     "w": "stage,",
+     "t": 189.377
+    },
+    {
+     "w": "maybe",
+     "t": 190.138
+    },
+    {
+     "w": "a",
+     "t": 190.67
+    },
+    {
+     "w": "part",
+     "t": 190.899
+    },
+    {
+     "w": "of",
+     "t": 191.355
+    },
+    {
+     "w": "yourself.",
+     "t": 191.66
+    }
+   ]
+  },
+  {
+   "id": "le2",
+   "text": "Nobody noticed, because you kept smiling. But inside, you still wonder where that spark went.",
+   "start": 192.949,
+   "end": 199.966,
+   "words": [
+    {
+     "w": "Nobody",
+     "t": 192.949
+    },
+    {
+     "w": "noticed,",
+     "t": 193.429
+    },
+    {
+     "w": "because",
+     "t": 194.148
+    },
+    {
+     "w": "you",
+     "t": 194.688
+    },
+    {
+     "w": "kept",
+     "t": 194.988
+    },
+    {
+     "w": "smiling.",
+     "t": 195.348
+    },
+    {
+     "w": "But",
+     "t": 196.067
+    },
+    {
+     "w": "inside,",
+     "t": 196.367
+    },
+    {
+     "w": "you",
+     "t": 197.027
+    },
+    {
+     "w": "still",
+     "t": 197.327
+    },
+    {
+     "w": "wonder",
+     "t": 197.747
+    },
+    {
+     "w": "where",
+     "t": 198.227
+    },
+    {
+     "w": "that",
+     "t": 198.646
+    },
+    {
+     "w": "spark",
+     "t": 199.006
+    },
+    {
+     "w": "went.",
+     "t": 199.426
+    }
+   ]
+  },
+  {
+   "id": "le3",
+   "text": "Until late July, Jupiter travels through Leo itself. A guest that only comes once every twelve years.",
+   "start": 200.266,
+   "end": 208.788,
+   "words": [
+    {
+     "w": "Until",
+     "t": 200.266
+    },
+    {
+     "w": "late",
+     "t": 200.743
+    },
+    {
+     "w": "July,",
+     "t": 201.152
+    },
+    {
+     "w": "Jupiter",
+     "t": 201.766
+    },
+    {
+     "w": "travels",
+     "t": 202.379
+    },
+    {
+     "w": "through",
+     "t": 202.993
+    },
+    {
+     "w": "Leo",
+     "t": 203.607
+    },
+    {
+     "w": "itself.",
+     "t": 203.947
+    },
+    {
+     "w": "A",
+     "t": 204.697
+    },
+    {
+     "w": "guest",
+     "t": 204.902
+    },
+    {
+     "w": "that",
+     "t": 205.379
+    },
+    {
+     "w": "only",
+     "t": 205.788
+    },
+    {
+     "w": "comes",
+     "t": 206.197
+    },
+    {
+     "w": "once",
+     "t": 206.675
+    },
+    {
+     "w": "every",
+     "t": 207.084
+    },
+    {
+     "w": "twelve",
+     "t": 207.561
+    },
+    {
+     "w": "years.",
+     "t": 208.107
+    }
+   ]
+  },
+  {
+   "id": "le4",
+   "text": "It could look like finally starting the project you've called \"one day\" for years. A stage, an account, a business idea, a piece of writing.",
+   "start": 209.088,
+   "end": 219.971,
+   "words": [
+    {
+     "w": "It",
+     "t": 209.088
+    },
+    {
+     "w": "could",
+     "t": 209.338
+    },
+    {
+     "w": "look",
+     "t": 209.776
+    },
+    {
+     "w": "like",
+     "t": 210.152
+    },
+    {
+     "w": "finally",
+     "t": 210.527
+    },
+    {
+     "w": "starting",
+     "t": 211.09
+    },
+    {
+     "w": "the",
+     "t": 211.715
+    },
+    {
+     "w": "project",
+     "t": 212.028
+    },
+    {
+     "w": "you've",
+     "t": 212.591
+    },
+    {
+     "w": "called",
+     "t": 213.091
+    },
+    {
+     "w": "\"one",
+     "t": 213.591
+    },
+    {
+     "w": "day\"",
+     "t": 213.904
+    },
+    {
+     "w": "for",
+     "t": 214.217
+    },
+    {
+     "w": "years.",
+     "t": 214.53
+    },
+    {
+     "w": "A",
+     "t": 215.155
+    },
+    {
+     "w": "stage,",
+     "t": 215.343
+    },
+    {
+     "w": "an",
+     "t": 215.968
+    },
+    {
+     "w": "account,",
+     "t": 216.218
+    },
+    {
+     "w": "a",
+     "t": 216.969
+    },
+    {
+     "w": "business",
+     "t": 217.156
+    },
+    {
+     "w": "idea,",
+     "t": 217.782
+    },
+    {
+     "w": "a",
+     "t": 218.345
+    },
+    {
+     "w": "piece",
+     "t": 218.532
+    },
+    {
+     "w": "of",
+     "t": 218.97
+    },
+    {
+     "w": "writing.",
+     "t": 219.22
+    }
+   ]
+  },
+  {
+   "id": "le5",
+   "text": "You might want to change how you look. Your hair, your style, maybe even your city. And this time, not for anyone else. For you.",
+   "start": 220.271,
+   "end": 230.422,
+   "words": [
+    {
+     "w": "You",
+     "t": 220.271
+    },
+    {
+     "w": "might",
+     "t": 220.573
+    },
+    {
+     "w": "want",
+     "t": 220.996
+    },
+    {
+     "w": "to",
+     "t": 221.359
+    },
+    {
+     "w": "change",
+     "t": 221.6
+    },
+    {
+     "w": "how",
+     "t": 222.084
+    },
+    {
+     "w": "you",
+     "t": 222.386
+    },
+    {
+     "w": "look.",
+     "t": 222.688
+    },
+    {
+     "w": "Your",
+     "t": 223.232
+    },
+    {
+     "w": "hair,",
+     "t": 223.594
+    },
+    {
+     "w": "your",
+     "t": 224.138
+    },
+    {
+     "w": "style,",
+     "t": 224.501
+    },
+    {
+     "w": "maybe",
+     "t": 225.105
+    },
+    {
+     "w": "even",
+     "t": 225.528
+    },
+    {
+     "w": "your",
+     "t": 225.891
+    },
+    {
+     "w": "city.",
+     "t": 226.253
+    },
+    {
+     "w": "And",
+     "t": 226.797
+    },
+    {
+     "w": "this",
+     "t": 227.099
+    },
+    {
+     "w": "time,",
+     "t": 227.462
+    },
+    {
+     "w": "not",
+     "t": 228.005
+    },
+    {
+     "w": "for",
+     "t": 228.308
+    },
+    {
+     "w": "anyone",
+     "t": 228.61
+    },
+    {
+     "w": "else.",
+     "t": 229.093
+    },
+    {
+     "w": "For",
+     "t": 229.637
+    },
+    {
+     "w": "you.",
+     "t": 229.939
+    }
+   ]
+  },
+  {
+   "id": "le6",
+   "text": "People may notice you more easily. A recommendation, an invitation, a message that begins with, we thought of you.",
+   "start": 230.722,
+   "end": 239.786,
+   "words": [
+    {
+     "w": "People",
+     "t": 230.722
+    },
+    {
+     "w": "may",
+     "t": 231.226
+    },
+    {
+     "w": "notice",
+     "t": 231.541
+    },
+    {
+     "w": "you",
+     "t": 232.044
+    },
+    {
+     "w": "more",
+     "t": 232.359
+    },
+    {
+     "w": "easily.",
+     "t": 232.736
+    },
+    {
+     "w": "A",
+     "t": 233.429
+    },
+    {
+     "w": "recommendation,",
+     "t": 233.618
+    },
+    {
+     "w": "an",
+     "t": 234.813
+    },
+    {
+     "w": "invitation,",
+     "t": 235.065
+    },
+    {
+     "w": "a",
+     "t": 236.009
+    },
+    {
+     "w": "message",
+     "t": 236.198
+    },
+    {
+     "w": "that",
+     "t": 236.764
+    },
+    {
+     "w": "begins",
+     "t": 237.142
+    },
+    {
+     "w": "with,",
+     "t": 237.646
+    },
+    {
+     "w": "we",
+     "t": 238.212
+    },
+    {
+     "w": "thought",
+     "t": 238.464
+    },
+    {
+     "w": "of",
+     "t": 239.03
+    },
+    {
+     "w": "you.",
+     "t": 239.282
+    }
+   ]
+  },
+  {
+   "id": "le7",
+   "text": "Your brightest stretch is mid April to July. And your story doesn't end here. We'll see you again in the second half.",
+   "start": 240.086,
+   "end": 249.257,
+   "words": [
+    {
+     "w": "Your",
+     "t": 240.086
+    },
+    {
+     "w": "brightest",
+     "t": 240.462
+    },
+    {
+     "w": "stretch",
+     "t": 241.153
+    },
+    {
+     "w": "is",
+     "t": 241.719
+    },
+    {
+     "w": "mid",
+     "t": 241.97
+    },
+    {
+     "w": "April",
+     "t": 242.284
+    },
+    {
+     "w": "to",
+     "t": 242.724
+    },
+    {
+     "w": "July.",
+     "t": 242.975
+    },
+    {
+     "w": "And",
+     "t": 243.541
+    },
+    {
+     "w": "your",
+     "t": 243.855
+    },
+    {
+     "w": "story",
+     "t": 244.232
+    },
+    {
+     "w": "doesn't",
+     "t": 244.671
+    },
+    {
+     "w": "end",
+     "t": 245.237
+    },
+    {
+     "w": "here.",
+     "t": 245.551
+    },
+    {
+     "w": "We'll",
+     "t": 246.116
+    },
+    {
+     "w": "see",
+     "t": 246.556
+    },
+    {
+     "w": "you",
+     "t": 246.87
+    },
+    {
+     "w": "again",
+     "t": 247.184
+    },
+    {
+     "w": "in",
+     "t": 247.624
+    },
+    {
+     "w": "the",
+     "t": 247.875
+    },
+    {
+     "w": "second",
+     "t": 248.189
+    },
+    {
+     "w": "half.",
+     "t": 248.692
+    }
+   ]
+  },
+  {
+   "id": "le8",
+   "text": "A warning. Jupiter makes everything bigger, pride included. When you hear a no, don't slam the door. Some doors open on the second knock.",
+   "start": 249.557,
+   "end": 260.598,
+   "words": [
+    {
+     "w": "A",
+     "t": 249.557
+    },
+    {
+     "w": "warning.",
+     "t": 249.748
+    },
+    {
+     "w": "Jupiter",
+     "t": 250.509
+    },
+    {
+     "w": "makes",
+     "t": 251.08
+    },
+    {
+     "w": "everything",
+     "t": 251.524
+    },
+    {
+     "w": "bigger,",
+     "t": 252.286
+    },
+    {
+     "w": "pride",
+     "t": 252.984
+    },
+    {
+     "w": "included.",
+     "t": 253.428
+    },
+    {
+     "w": "When",
+     "t": 254.253
+    },
+    {
+     "w": "you",
+     "t": 254.633
+    },
+    {
+     "w": "hear",
+     "t": 254.951
+    },
+    {
+     "w": "a",
+     "t": 255.331
+    },
+    {
+     "w": "no,",
+     "t": 255.522
+    },
+    {
+     "w": "don't",
+     "t": 255.966
+    },
+    {
+     "w": "slam",
+     "t": 256.41
+    },
+    {
+     "w": "the",
+     "t": 256.791
+    },
+    {
+     "w": "door.",
+     "t": 257.108
+    },
+    {
+     "w": "Some",
+     "t": 257.679
+    },
+    {
+     "w": "doors",
+     "t": 258.06
+    },
+    {
+     "w": "open",
+     "t": 258.504
+    },
+    {
+     "w": "on",
+     "t": 258.884
+    },
+    {
+     "w": "the",
+     "t": 259.138
+    },
+    {
+     "w": "second",
+     "t": 259.455
+    },
+    {
+     "w": "knock.",
+     "t": 259.963
+    }
+   ]
+  },
+  {
+   "id": "le9",
+   "text": "Your small step: this year, when someone praises you, don't wave it away. Just say, thank you.",
+   "start": 260.898,
+   "end": 268.111,
+   "words": [
+    {
+     "w": "Your",
+     "t": 260.898
+    },
+    {
+     "w": "small",
+     "t": 261.255
+    },
+    {
+     "w": "step:",
+     "t": 261.673
+    },
+    {
+     "w": "this",
+     "t": 262.03
+    },
+    {
+     "w": "year,",
+     "t": 262.388
+    },
+    {
+     "w": "when",
+     "t": 262.924
+    },
+    {
+     "w": "someone",
+     "t": 263.282
+    },
+    {
+     "w": "praises",
+     "t": 263.819
+    },
+    {
+     "w": "you,",
+     "t": 264.355
+    },
+    {
+     "w": "don't",
+     "t": 264.832
+    },
+    {
+     "w": "wave",
+     "t": 265.249
+    },
+    {
+     "w": "it",
+     "t": 265.607
+    },
+    {
+     "w": "away.",
+     "t": 265.845
+    },
+    {
+     "w": "Just",
+     "t": 266.382
+    },
+    {
+     "w": "say,",
+     "t": 266.74
+    },
+    {
+     "w": "thank",
+     "t": 267.217
+    },
+    {
+     "w": "you.",
+     "t": 267.634
+    }
+   ]
+  },
+  {
+   "id": "li1",
+   "text": "Libra, for a long time you've been asking yourself the same quiet question. When is it my turn?",
+   "start": 268.411,
+   "end": 275.849,
+   "words": [
+    {
+     "w": "Libra,",
+     "t": 268.411
+    },
+    {
+     "w": "for",
+     "t": 269.031
+    },
+    {
+     "w": "a",
+     "t": 269.34
+    },
+    {
+     "w": "long",
+     "t": 269.526
+    },
+    {
+     "w": "time",
+     "t": 269.898
+    },
+    {
+     "w": "you've",
+     "t": 270.27
+    },
+    {
+     "w": "been",
+     "t": 270.766
+    },
+    {
+     "w": "asking",
+     "t": 271.138
+    },
+    {
+     "w": "yourself",
+     "t": 271.634
+    },
+    {
+     "w": "the",
+     "t": 272.254
+    },
+    {
+     "w": "same",
+     "t": 272.564
+    },
+    {
+     "w": "quiet",
+     "t": 272.935
+    },
+    {
+     "w": "question.",
+     "t": 273.369
+    },
+    {
+     "w": "When",
+     "t": 274.175
+    },
+    {
+     "w": "is",
+     "t": 274.547
+    },
+    {
+     "w": "it",
+     "t": 274.795
+    },
+    {
+     "w": "my",
+     "t": 275.043
+    },
+    {
+     "w": "turn?",
+     "t": 275.291
+    }
+   ]
+  },
+  {
+   "id": "li2",
+   "text": "Everyone around you seemed to move forward while you stayed on hold. The waiting wore you down. But it didn't break you.",
+   "start": 276.149,
+   "end": 284.207,
+   "words": [
+    {
+     "w": "Everyone",
+     "t": 276.149
+    },
+    {
+     "w": "around",
+     "t": 276.689
+    },
+    {
+     "w": "you",
+     "t": 277.122
+    },
+    {
+     "w": "seemed",
+     "t": 277.392
+    },
+    {
+     "w": "to",
+     "t": 277.825
+    },
+    {
+     "w": "move",
+     "t": 278.041
+    },
+    {
+     "w": "forward",
+     "t": 278.366
+    },
+    {
+     "w": "while",
+     "t": 278.853
+    },
+    {
+     "w": "you",
+     "t": 279.231
+    },
+    {
+     "w": "stayed",
+     "t": 279.502
+    },
+    {
+     "w": "on",
+     "t": 279.934
+    },
+    {
+     "w": "hold.",
+     "t": 280.151
+    },
+    {
+     "w": "The",
+     "t": 280.637
+    },
+    {
+     "w": "waiting",
+     "t": 280.908
+    },
+    {
+     "w": "wore",
+     "t": 281.394
+    },
+    {
+     "w": "you",
+     "t": 281.719
+    },
+    {
+     "w": "down.",
+     "t": 281.989
+    },
+    {
+     "w": "But",
+     "t": 282.476
+    },
+    {
+     "w": "it",
+     "t": 282.746
+    },
+    {
+     "w": "didn't",
+     "t": 282.963
+    },
+    {
+     "w": "break",
+     "t": 283.395
+    },
+    {
+     "w": "you.",
+     "t": 283.774
+    }
+   ]
+  },
+  {
+   "id": "li3",
+   "text": "For the first half, Jupiter sits in your eleventh house. The house of friends, of your circle, and of wishes.",
+   "start": 284.506,
+   "end": 292.521,
+   "words": [
+    {
+     "w": "For",
+     "t": 284.506
+    },
+    {
+     "w": "the",
+     "t": 284.793
+    },
+    {
+     "w": "first",
+     "t": 285.079
+    },
+    {
+     "w": "half,",
+     "t": 285.48
+    },
+    {
+     "w": "Jupiter",
+     "t": 285.995
+    },
+    {
+     "w": "sits",
+     "t": 286.51
+    },
+    {
+     "w": "in",
+     "t": 286.854
+    },
+    {
+     "w": "your",
+     "t": 287.083
+    },
+    {
+     "w": "eleventh",
+     "t": 287.426
+    },
+    {
+     "w": "house.",
+     "t": 287.999
+    },
+    {
+     "w": "The",
+     "t": 288.571
+    },
+    {
+     "w": "house",
+     "t": 288.857
+    },
+    {
+     "w": "of",
+     "t": 289.258
+    },
+    {
+     "w": "friends,",
+     "t": 289.487
+    },
+    {
+     "w": "of",
+     "t": 290.174
+    },
+    {
+     "w": "your",
+     "t": 290.403
+    },
+    {
+     "w": "circle,",
+     "t": 290.747
+    },
+    {
+     "w": "and",
+     "t": 291.376
+    },
+    {
+     "w": "of",
+     "t": 291.663
+    },
+    {
+     "w": "wishes.",
+     "t": 291.892
+    }
+   ]
+  },
+  {
+   "id": "li4",
+   "text": "It could look like someone you used to work with reaching out again. A message that starts with, you came to mind.",
+   "start": 292.821,
+   "end": 300.779,
+   "words": [
+    {
+     "w": "It",
+     "t": 292.821
+    },
+    {
+     "w": "could",
+     "t": 293.044
+    },
+    {
+     "w": "look",
+     "t": 293.433
+    },
+    {
+     "w": "like",
+     "t": 293.767
+    },
+    {
+     "w": "someone",
+     "t": 294.101
+    },
+    {
+     "w": "you",
+     "t": 294.602
+    },
+    {
+     "w": "used",
+     "t": 294.88
+    },
+    {
+     "w": "to",
+     "t": 295.214
+    },
+    {
+     "w": "work",
+     "t": 295.437
+    },
+    {
+     "w": "with",
+     "t": 295.77
+    },
+    {
+     "w": "reaching",
+     "t": 296.104
+    },
+    {
+     "w": "out",
+     "t": 296.661
+    },
+    {
+     "w": "again.",
+     "t": 296.939
+    },
+    {
+     "w": "A",
+     "t": 297.496
+    },
+    {
+     "w": "message",
+     "t": 297.662
+    },
+    {
+     "w": "that",
+     "t": 298.163
+    },
+    {
+     "w": "starts",
+     "t": 298.497
+    },
+    {
+     "w": "with,",
+     "t": 298.942
+    },
+    {
+     "w": "you",
+     "t": 299.443
+    },
+    {
+     "w": "came",
+     "t": 299.721
+    },
+    {
+     "w": "to",
+     "t": 300.055
+    },
+    {
+     "w": "mind.",
+     "t": 300.278
+    }
+   ]
+  },
+  {
+   "id": "li5",
+   "text": "Joining a group, a class, a circle, and finally feeling at ease there.",
+   "start": 301.079,
+   "end": 306.452,
+   "words": [
+    {
+     "w": "Joining",
+     "t": 301.079
+    },
+    {
+     "w": "a",
+     "t": 301.604
+    },
+    {
+     "w": "group,",
+     "t": 301.779
+    },
+    {
+     "w": "a",
+     "t": 302.364
+    },
+    {
+     "w": "class,",
+     "t": 302.539
+    },
+    {
+     "w": "a",
+     "t": 303.123
+    },
+    {
+     "w": "circle,",
+     "t": 303.298
+    },
+    {
+     "w": "and",
+     "t": 303.94
+    },
+    {
+     "w": "finally",
+     "t": 304.232
+    },
+    {
+     "w": "feeling",
+     "t": 304.758
+    },
+    {
+     "w": "at",
+     "t": 305.284
+    },
+    {
+     "w": "ease",
+     "t": 305.517
+    },
+    {
+     "w": "there.",
+     "t": 305.868
+    }
+   ]
+  },
+  {
+   "id": "li6",
+   "text": "Or a wish you wrote in a notebook years ago, quietly starting to come true, without you telling a soul.",
+   "start": 306.752,
+   "end": 313.796,
+   "words": [
+    {
+     "w": "Or",
+     "t": 306.752
+    },
+    {
+     "w": "a",
+     "t": 306.968
+    },
+    {
+     "w": "wish",
+     "t": 307.131
+    },
+    {
+     "w": "you",
+     "t": 307.456
+    },
+    {
+     "w": "wrote",
+     "t": 307.727
+    },
+    {
+     "w": "in",
+     "t": 308.106
+    },
+    {
+     "w": "a",
+     "t": 308.323
+    },
+    {
+     "w": "notebook",
+     "t": 308.486
+    },
+    {
+     "w": "years",
+     "t": 309.028
+    },
+    {
+     "w": "ago,",
+     "t": 309.407
+    },
+    {
+     "w": "quietly",
+     "t": 309.84
+    },
+    {
+     "w": "starting",
+     "t": 310.328
+    },
+    {
+     "w": "to",
+     "t": 310.87
+    },
+    {
+     "w": "come",
+     "t": 311.087
+    },
+    {
+     "w": "true,",
+     "t": 311.412
+    },
+    {
+     "w": "without",
+     "t": 311.9
+    },
+    {
+     "w": "you",
+     "t": 312.387
+    },
+    {
+     "w": "telling",
+     "t": 312.658
+    },
+    {
+     "w": "a",
+     "t": 313.146
+    },
+    {
+     "w": "soul.",
+     "t": 313.309
+    }
+   ]
+  },
+  {
+   "id": "li7",
+   "text": "And on September fourteenth, Venus enters your sign and stays until early October. The most graceful, most magnetic weeks of your year.",
+   "start": 314.096,
+   "end": 325.678,
+   "words": [
+    {
+     "w": "And",
+     "t": 314.096
+    },
+    {
+     "w": "on",
+     "t": 314.445
+    },
+    {
+     "w": "September",
+     "t": 314.724
+    },
+    {
+     "w": "fourteenth,",
+     "t": 315.492
+    },
+    {
+     "w": "Venus",
+     "t": 316.538
+    },
+    {
+     "w": "enters",
+     "t": 317.027
+    },
+    {
+     "w": "your",
+     "t": 317.585
+    },
+    {
+     "w": "sign",
+     "t": 318.003
+    },
+    {
+     "w": "and",
+     "t": 318.422
+    },
+    {
+     "w": "stays",
+     "t": 318.771
+    },
+    {
+     "w": "until",
+     "t": 319.259
+    },
+    {
+     "w": "early",
+     "t": 319.748
+    },
+    {
+     "w": "October.",
+     "t": 320.236
+    },
+    {
+     "w": "The",
+     "t": 321.073
+    },
+    {
+     "w": "most",
+     "t": 321.422
+    },
+    {
+     "w": "graceful,",
+     "t": 321.841
+    },
+    {
+     "w": "most",
+     "t": 322.748
+    },
+    {
+     "w": "magnetic",
+     "t": 323.167
+    },
+    {
+     "w": "weeks",
+     "t": 323.864
+    },
+    {
+     "w": "of",
+     "t": 324.353
+    },
+    {
+     "w": "your",
+     "t": 324.632
+    },
+    {
+     "w": "year.",
+     "t": 325.05
+    }
+   ]
+  },
+  {
+   "id": "li8",
+   "text": "A warning. The eleventh house loves a crowd. Say yes to every invitation, and there's nothing left for you.",
+   "start": 325.978,
+   "end": 334.285,
+   "words": [
+    {
+     "w": "A",
+     "t": 325.978
+    },
+    {
+     "w": "warning.",
+     "t": 326.163
+    },
+    {
+     "w": "The",
+     "t": 326.901
+    },
+    {
+     "w": "eleventh",
+     "t": 327.209
+    },
+    {
+     "w": "house",
+     "t": 327.824
+    },
+    {
+     "w": "loves",
+     "t": 328.255
+    },
+    {
+     "w": "a",
+     "t": 328.686
+    },
+    {
+     "w": "crowd.",
+     "t": 328.87
+    },
+    {
+     "w": "Say",
+     "t": 329.486
+    },
+    {
+     "w": "yes",
+     "t": 329.793
+    },
+    {
+     "w": "to",
+     "t": 330.101
+    },
+    {
+     "w": "every",
+     "t": 330.347
+    },
+    {
+     "w": "invitation,",
+     "t": 330.778
+    },
+    {
+     "w": "and",
+     "t": 331.701
+    },
+    {
+     "w": "there's",
+     "t": 332.008
+    },
+    {
+     "w": "nothing",
+     "t": 332.562
+    },
+    {
+     "w": "left",
+     "t": 333.116
+    },
+    {
+     "w": "for",
+     "t": 333.485
+    },
+    {
+     "w": "you.",
+     "t": 333.793
+    }
+   ]
+  },
+  {
+   "id": "li9",
+   "text": "Your small step: once this year, ask for help. And hear someone say, of course.",
+   "start": 334.585,
+   "end": 340.586,
+   "words": [
+    {
+     "w": "Your",
+     "t": 334.585
+    },
+    {
+     "w": "small",
+     "t": 334.938
+    },
+    {
+     "w": "step:",
+     "t": 335.35
+    },
+    {
+     "w": "once",
+     "t": 335.703
+    },
+    {
+     "w": "this",
+     "t": 336.056
+    },
+    {
+     "w": "year,",
+     "t": 336.409
+    },
+    {
+     "w": "ask",
+     "t": 336.938
+    },
+    {
+     "w": "for",
+     "t": 337.233
+    },
+    {
+     "w": "help.",
+     "t": 337.527
+    },
+    {
+     "w": "And",
+     "t": 338.056
+    },
+    {
+     "w": "hear",
+     "t": 338.351
+    },
+    {
+     "w": "someone",
+     "t": 338.704
+    },
+    {
+     "w": "say,",
+     "t": 339.233
+    },
+    {
+     "w": "of",
+     "t": 339.704
+    },
+    {
+     "w": "course.",
+     "t": 339.939
+    }
+   ]
+  },
+  {
+   "id": "ar1",
+   "text": "Aries, 2026 told you to stop. Maybe a door closed. Maybe a plan was left half done. Maybe your body slowed you down.",
+   "start": 340.886,
+   "end": 351.976,
+   "words": [
+    {
+     "w": "Aries,",
+     "t": 340.886
+    },
+    {
+     "w": "2026",
+     "t": 341.626
+    },
+    {
+     "w": "told",
+     "t": 342.069
+    },
+    {
+     "w": "you",
+     "t": 342.513
+    },
+    {
+     "w": "to",
+     "t": 342.882
+    },
+    {
+     "w": "stop.",
+     "t": 343.178
+    },
+    {
+     "w": "Maybe",
+     "t": 343.844
+    },
+    {
+     "w": "a",
+     "t": 344.361
+    },
+    {
+     "w": "door",
+     "t": 344.583
+    },
+    {
+     "w": "closed.",
+     "t": 345.026
+    },
+    {
+     "w": "Maybe",
+     "t": 345.84
+    },
+    {
+     "w": "a",
+     "t": 346.357
+    },
+    {
+     "w": "plan",
+     "t": 346.579
+    },
+    {
+     "w": "was",
+     "t": 347.023
+    },
+    {
+     "w": "left",
+     "t": 347.392
+    },
+    {
+     "w": "half",
+     "t": 347.836
+    },
+    {
+     "w": "done.",
+     "t": 348.279
+    },
+    {
+     "w": "Maybe",
+     "t": 348.945
+    },
+    {
+     "w": "your",
+     "t": 349.462
+    },
+    {
+     "w": "body",
+     "t": 349.906
+    },
+    {
+     "w": "slowed",
+     "t": 350.349
+    },
+    {
+     "w": "you",
+     "t": 350.941
+    },
+    {
+     "w": "down.",
+     "t": 351.311
+    }
+   ]
+  },
+  {
+   "id": "ar2",
+   "text": "And stopping felt like losing. But that pause was the preparation for your real beginning.",
+   "start": 352.276,
+   "end": 359.026,
+   "words": [
+    {
+     "w": "And",
+     "t": 352.276
+    },
+    {
+     "w": "stopping",
+     "t": 352.583
+    },
+    {
+     "w": "felt",
+     "t": 353.196
+    },
+    {
+     "w": "like",
+     "t": 353.565
+    },
+    {
+     "w": "losing.",
+     "t": 353.933
+    },
+    {
+     "w": "But",
+     "t": 354.608
+    },
+    {
+     "w": "that",
+     "t": 354.915
+    },
+    {
+     "w": "pause",
+     "t": 355.283
+    },
+    {
+     "w": "was",
+     "t": 355.712
+    },
+    {
+     "w": "the",
+     "t": 356.019
+    },
+    {
+     "w": "preparation",
+     "t": 356.326
+    },
+    {
+     "w": "for",
+     "t": 357.124
+    },
+    {
+     "w": "your",
+     "t": 357.431
+    },
+    {
+     "w": "real",
+     "t": 357.799
+    },
+    {
+     "w": "beginning.",
+     "t": 358.167
+    }
+   ]
+  },
+  {
+   "id": "ar3",
+   "text": "Through the first half, Jupiter lights up your fifth house. The house of joy, creativity, and play.",
+   "start": 359.326,
+   "end": 366.594,
+   "words": [
+    {
+     "w": "Through",
+     "t": 359.326
+    },
+    {
+     "w": "the",
+     "t": 359.841
+    },
+    {
+     "w": "first",
+     "t": 360.127
+    },
+    {
+     "w": "half,",
+     "t": 360.528
+    },
+    {
+     "w": "Jupiter",
+     "t": 361.043
+    },
+    {
+     "w": "lights",
+     "t": 361.558
+    },
+    {
+     "w": "up",
+     "t": 362.016
+    },
+    {
+     "w": "your",
+     "t": 362.245
+    },
+    {
+     "w": "fifth",
+     "t": 362.588
+    },
+    {
+     "w": "house.",
+     "t": 362.989
+    },
+    {
+     "w": "The",
+     "t": 363.561
+    },
+    {
+     "w": "house",
+     "t": 363.847
+    },
+    {
+     "w": "of",
+     "t": 364.248
+    },
+    {
+     "w": "joy,",
+     "t": 364.477
+    },
+    {
+     "w": "creativity,",
+     "t": 364.934
+    },
+    {
+     "w": "and",
+     "t": 365.793
+    },
+    {
+     "w": "play.",
+     "t": 366.079
+    }
+   ]
+  },
+  {
+   "id": "ar4",
+   "text": "It could look like a hobby you started just for fun catching someone's eye. A sport, a drawing, a song.",
+   "start": 366.894,
+   "end": 374.904,
+   "words": [
+    {
+     "w": "It",
+     "t": 366.894
+    },
+    {
+     "w": "could",
+     "t": 367.137
+    },
+    {
+     "w": "look",
+     "t": 367.561
+    },
+    {
+     "w": "like",
+     "t": 367.926
+    },
+    {
+     "w": "a",
+     "t": 368.29
+    },
+    {
+     "w": "hobby",
+     "t": 368.472
+    },
+    {
+     "w": "you",
+     "t": 368.897
+    },
+    {
+     "w": "started",
+     "t": 369.2
+    },
+    {
+     "w": "just",
+     "t": 369.746
+    },
+    {
+     "w": "for",
+     "t": 370.11
+    },
+    {
+     "w": "fun",
+     "t": 370.414
+    },
+    {
+     "w": "catching",
+     "t": 370.717
+    },
+    {
+     "w": "someone's",
+     "t": 371.324
+    },
+    {
+     "w": "eye.",
+     "t": 371.991
+    },
+    {
+     "w": "A",
+     "t": 372.477
+    },
+    {
+     "w": "sport,",
+     "t": 372.659
+    },
+    {
+     "w": "a",
+     "t": 373.266
+    },
+    {
+     "w": "drawing,",
+     "t": 373.448
+    },
+    {
+     "w": "a",
+     "t": 374.176
+    },
+    {
+     "w": "song.",
+     "t": 374.358
+    }
+   ]
+  },
+  {
+   "id": "ar5",
+   "text": "Something you do outside of work leading somewhere new.",
+   "start": 375.204,
+   "end": 378.576,
+   "words": [
+    {
+     "w": "Something",
+     "t": 375.204
+    },
+    {
+     "w": "you",
+     "t": 375.758
+    },
+    {
+     "w": "do",
+     "t": 376.009
+    },
+    {
+     "w": "outside",
+     "t": 376.211
+    },
+    {
+     "w": "of",
+     "t": 376.664
+    },
+    {
+     "w": "work",
+     "t": 376.865
+    },
+    {
+     "w": "leading",
+     "t": 377.167
+    },
+    {
+     "w": "somewhere",
+     "t": 377.62
+    },
+    {
+     "w": "new.",
+     "t": 378.173
+    }
+   ]
+  },
+  {
+   "id": "ar6",
+   "text": "And once Jupiter changes signs in late July, it moves into your sixth house, the house of work and daily rhythm. So what you find in the first half could turn into real work, something steady, in the second.",
+   "start": 378.876,
+   "end": 396.065,
+   "words": [
+    {
+     "w": "And",
+     "t": 378.876
+    },
+    {
+     "w": "once",
+     "t": 379.208
+    },
+    {
+     "w": "Jupiter",
+     "t": 379.606
+    },
+    {
+     "w": "changes",
+     "t": 380.203
+    },
+    {
+     "w": "signs",
+     "t": 380.801
+    },
+    {
+     "w": "in",
+     "t": 381.265
+    },
+    {
+     "w": "late",
+     "t": 381.531
+    },
+    {
+     "w": "July,",
+     "t": 381.929
+    },
+    {
+     "w": "it",
+     "t": 382.526
+    },
+    {
+     "w": "moves",
+     "t": 382.792
+    },
+    {
+     "w": "into",
+     "t": 383.256
+    },
+    {
+     "w": "your",
+     "t": 383.654
+    },
+    {
+     "w": "sixth",
+     "t": 384.053
+    },
+    {
+     "w": "house,",
+     "t": 384.517
+    },
+    {
+     "w": "the",
+     "t": 385.181
+    },
+    {
+     "w": "house",
+     "t": 385.513
+    },
+    {
+     "w": "of",
+     "t": 385.977
+    },
+    {
+     "w": "work",
+     "t": 386.243
+    },
+    {
+     "w": "and",
+     "t": 386.641
+    },
+    {
+     "w": "daily",
+     "t": 386.973
+    },
+    {
+     "w": "rhythm.",
+     "t": 387.437
+    },
+    {
+     "w": "So",
+     "t": 388.167
+    },
+    {
+     "w": "what",
+     "t": 388.433
+    },
+    {
+     "w": "you",
+     "t": 388.831
+    },
+    {
+     "w": "find",
+     "t": 389.163
+    },
+    {
+     "w": "in",
+     "t": 389.561
+    },
+    {
+     "w": "the",
+     "t": 389.827
+    },
+    {
+     "w": "first",
+     "t": 390.158
+    },
+    {
+     "w": "half",
+     "t": 390.623
+    },
+    {
+     "w": "could",
+     "t": 391.021
+    },
+    {
+     "w": "turn",
+     "t": 391.486
+    },
+    {
+     "w": "into",
+     "t": 391.884
+    },
+    {
+     "w": "real",
+     "t": 392.282
+    },
+    {
+     "w": "work,",
+     "t": 392.68
+    },
+    {
+     "w": "something",
+     "t": 393.278
+    },
+    {
+     "w": "steady,",
+     "t": 394.008
+    },
+    {
+     "w": "in",
+     "t": 394.738
+    },
+    {
+     "w": "the",
+     "t": 395.003
+    },
+    {
+     "w": "second.",
+     "t": 395.335
+    }
+   ]
+  },
+  {
+   "id": "ar7",
+   "text": "Saturn stays in Aries from January to December. It isn't an easy year. It tests your patience. But whatever you build, stays.",
+   "start": 396.365,
+   "end": 407.006,
+   "words": [
+    {
+     "w": "Saturn",
+     "t": 396.365
+    },
+    {
+     "w": "stays",
+     "t": 396.904
+    },
+    {
+     "w": "in",
+     "t": 397.375
+    },
+    {
+     "w": "Aries",
+     "t": 397.645
+    },
+    {
+     "w": "from",
+     "t": 398.116
+    },
+    {
+     "w": "January",
+     "t": 398.52
+    },
+    {
+     "w": "to",
+     "t": 399.126
+    },
+    {
+     "w": "December.",
+     "t": 399.396
+    },
+    {
+     "w": "It",
+     "t": 400.271
+    },
+    {
+     "w": "isn't",
+     "t": 400.541
+    },
+    {
+     "w": "an",
+     "t": 401.012
+    },
+    {
+     "w": "easy",
+     "t": 401.281
+    },
+    {
+     "w": "year.",
+     "t": 401.685
+    },
+    {
+     "w": "It",
+     "t": 402.292
+    },
+    {
+     "w": "tests",
+     "t": 402.561
+    },
+    {
+     "w": "your",
+     "t": 403.032
+    },
+    {
+     "w": "patience.",
+     "t": 403.436
+    },
+    {
+     "w": "But",
+     "t": 404.312
+    },
+    {
+     "w": "whatever",
+     "t": 404.649
+    },
+    {
+     "w": "you",
+     "t": 405.322
+    },
+    {
+     "w": "build,",
+     "t": 405.659
+    },
+    {
+     "w": "stays.",
+     "t": 406.332
+    }
+   ]
+  },
+  {
+   "id": "ar8",
+   "text": "A warning. Saturn doesn't want speed from you. It wants steadiness. A little every week lasts longer than everything in one night.",
+   "start": 407.306,
+   "end": 417.576,
+   "words": [
+    {
+     "w": "A",
+     "t": 407.306
+    },
+    {
+     "w": "warning.",
+     "t": 407.497
+    },
+    {
+     "w": "Saturn",
+     "t": 408.263
+    },
+    {
+     "w": "doesn't",
+     "t": 408.773
+    },
+    {
+     "w": "want",
+     "t": 409.347
+    },
+    {
+     "w": "speed",
+     "t": 409.73
+    },
+    {
+     "w": "from",
+     "t": 410.176
+    },
+    {
+     "w": "you.",
+     "t": 410.559
+    },
+    {
+     "w": "It",
+     "t": 411.069
+    },
+    {
+     "w": "wants",
+     "t": 411.325
+    },
+    {
+     "w": "steadiness.",
+     "t": 411.771
+    },
+    {
+     "w": "A",
+     "t": 412.728
+    },
+    {
+     "w": "little",
+     "t": 412.919
+    },
+    {
+     "w": "every",
+     "t": 413.43
+    },
+    {
+     "w": "week",
+     "t": 413.876
+    },
+    {
+     "w": "lasts",
+     "t": 414.259
+    },
+    {
+     "w": "longer",
+     "t": 414.706
+    },
+    {
+     "w": "than",
+     "t": 415.216
+    },
+    {
+     "w": "everything",
+     "t": 415.599
+    },
+    {
+     "w": "in",
+     "t": 416.364
+    },
+    {
+     "w": "one",
+     "t": 416.619
+    },
+    {
+     "w": "night.",
+     "t": 416.938
+    }
+   ]
+  },
+  {
+   "id": "ar9",
+   "text": "Your small step: go back to something you left unfinished. This time, without rushing, and without letting go.",
+   "start": 417.876,
+   "end": 426.473,
+   "words": [
+    {
+     "w": "Your",
+     "t": 417.876
+    },
+    {
+     "w": "small",
+     "t": 418.255
+    },
+    {
+     "w": "step:",
+     "t": 418.698
+    },
+    {
+     "w": "go",
+     "t": 419.077
+    },
+    {
+     "w": "back",
+     "t": 419.33
+    },
+    {
+     "w": "to",
+     "t": 419.709
+    },
+    {
+     "w": "something",
+     "t": 419.962
+    },
+    {
+     "w": "you",
+     "t": 420.658
+    },
+    {
+     "w": "left",
+     "t": 420.974
+    },
+    {
+     "w": "unfinished.",
+     "t": 421.353
+    },
+    {
+     "w": "This",
+     "t": 422.301
+    },
+    {
+     "w": "time,",
+     "t": 422.68
+    },
+    {
+     "w": "without",
+     "t": 423.249
+    },
+    {
+     "w": "rushing,",
+     "t": 423.818
+    },
+    {
+     "w": "and",
+     "t": 424.577
+    },
+    {
+     "w": "without",
+     "t": 424.893
+    },
+    {
+     "w": "letting",
+     "t": 425.462
+    },
+    {
+     "w": "go.",
+     "t": 426.031
+    }
+   ]
+  },
+  {
+   "id": "ta1",
+   "text": "Taurus, you want solid ground under your feet. In 2026, that ground shook more than once.",
+   "start": 426.773,
+   "end": 434.968,
+   "words": [
+    {
+     "w": "Taurus,",
+     "t": 426.773
+    },
+    {
+     "w": "you",
+     "t": 427.564
+    },
+    {
+     "w": "want",
+     "t": 427.923
+    },
+    {
+     "w": "solid",
+     "t": 428.355
+    },
+    {
+     "w": "ground",
+     "t": 428.858
+    },
+    {
+     "w": "under",
+     "t": 429.433
+    },
+    {
+     "w": "your",
+     "t": 429.936
+    },
+    {
+     "w": "feet.",
+     "t": 430.367
+    },
+    {
+     "w": "In",
+     "t": 431.014
+    },
+    {
+     "w": "2026,",
+     "t": 431.302
+    },
+    {
+     "w": "that",
+     "t": 431.949
+    },
+    {
+     "w": "ground",
+     "t": 432.38
+    },
+    {
+     "w": "shook",
+     "t": 432.955
+    },
+    {
+     "w": "more",
+     "t": 433.458
+    },
+    {
+     "w": "than",
+     "t": 433.89
+    },
+    {
+     "w": "once.",
+     "t": 434.321
+    }
+   ]
+  },
+  {
+   "id": "ta2",
+   "text": "A change came that you didn't ask for. And deep down you wished for just one thing. That everything would finally settle.",
+   "start": 435.268,
+   "end": 444.364,
+   "words": [
+    {
+     "w": "A",
+     "t": 435.268
+    },
+    {
+     "w": "change",
+     "t": 435.45
+    },
+    {
+     "w": "came",
+     "t": 435.935
+    },
+    {
+     "w": "that",
+     "t": 436.299
+    },
+    {
+     "w": "you",
+     "t": 436.663
+    },
+    {
+     "w": "didn't",
+     "t": 436.966
+    },
+    {
+     "w": "ask",
+     "t": 437.451
+    },
+    {
+     "w": "for.",
+     "t": 437.754
+    },
+    {
+     "w": "And",
+     "t": 438.239
+    },
+    {
+     "w": "deep",
+     "t": 438.543
+    },
+    {
+     "w": "down",
+     "t": 438.906
+    },
+    {
+     "w": "you",
+     "t": 439.27
+    },
+    {
+     "w": "wished",
+     "t": 439.573
+    },
+    {
+     "w": "for",
+     "t": 440.059
+    },
+    {
+     "w": "just",
+     "t": 440.362
+    },
+    {
+     "w": "one",
+     "t": 440.726
+    },
+    {
+     "w": "thing.",
+     "t": 441.029
+    },
+    {
+     "w": "That",
+     "t": 441.635
+    },
+    {
+     "w": "everything",
+     "t": 441.999
+    },
+    {
+     "w": "would",
+     "t": 442.727
+    },
+    {
+     "w": "finally",
+     "t": 443.151
+    },
+    {
+     "w": "settle.",
+     "t": 443.697
+    }
+   ]
+  },
+  {
+   "id": "ta3",
+   "text": "Until July, Jupiter warms your fourth house. Home, family, roots.",
+   "start": 444.664,
+   "end": 450.319,
+   "words": [
+    {
+     "w": "Until",
+     "t": 444.664
+    },
+    {
+     "w": "July,",
+     "t": 445.124
+    },
+    {
+     "w": "Jupiter",
+     "t": 445.716
+    },
+    {
+     "w": "warms",
+     "t": 446.308
+    },
+    {
+     "w": "your",
+     "t": 446.768
+    },
+    {
+     "w": "fourth",
+     "t": 447.163
+    },
+    {
+     "w": "house.",
+     "t": 447.689
+    },
+    {
+     "w": "Home,",
+     "t": 448.347
+    },
+    {
+     "w": "family,",
+     "t": 448.938
+    },
+    {
+     "w": "roots.",
+     "t": 449.662
+    }
+   ]
+  },
+  {
+   "id": "ta4",
+   "text": "It could look like moving to a bigger, brighter place. Or finally turning the home you have into one you love.",
+   "start": 450.619,
+   "end": 458.734,
+   "words": [
+    {
+     "w": "It",
+     "t": 450.619
+    },
+    {
+     "w": "could",
+     "t": 450.854
+    },
+    {
+     "w": "look",
+     "t": 451.266
+    },
+    {
+     "w": "like",
+     "t": 451.619
+    },
+    {
+     "w": "moving",
+     "t": 451.972
+    },
+    {
+     "w": "to",
+     "t": 452.442
+    },
+    {
+     "w": "a",
+     "t": 452.677
+    },
+    {
+     "w": "bigger,",
+     "t": 452.854
+    },
+    {
+     "w": "brighter",
+     "t": 453.501
+    },
+    {
+     "w": "place.",
+     "t": 454.089
+    },
+    {
+     "w": "Or",
+     "t": 454.677
+    },
+    {
+     "w": "finally",
+     "t": 454.912
+    },
+    {
+     "w": "turning",
+     "t": 455.441
+    },
+    {
+     "w": "the",
+     "t": 455.97
+    },
+    {
+     "w": "home",
+     "t": 456.264
+    },
+    {
+     "w": "you",
+     "t": 456.617
+    },
+    {
+     "w": "have",
+     "t": 456.911
+    },
+    {
+     "w": "into",
+     "t": 457.264
+    },
+    {
+     "w": "one",
+     "t": 457.617
+    },
+    {
+     "w": "you",
+     "t": 457.911
+    },
+    {
+     "w": "love.",
+     "t": 458.205
+    }
+   ]
+  },
+  {
+   "id": "ta5",
+   "text": "A wound in your family softening. Sitting at the same table again with someone you haven't spoken to in a long time.",
+   "start": 459.034,
+   "end": 468.066,
+   "words": [
+    {
+     "w": "A",
+     "t": 459.034
+    },
+    {
+     "w": "wound",
+     "t": 459.224
+    },
+    {
+     "w": "in",
+     "t": 459.666
+    },
+    {
+     "w": "your",
+     "t": 459.918
+    },
+    {
+     "w": "family",
+     "t": 460.297
+    },
+    {
+     "w": "softening.",
+     "t": 460.803
+    },
+    {
+     "w": "Sitting",
+     "t": 461.687
+    },
+    {
+     "w": "at",
+     "t": 462.255
+    },
+    {
+     "w": "the",
+     "t": 462.508
+    },
+    {
+     "w": "same",
+     "t": 462.824
+    },
+    {
+     "w": "table",
+     "t": 463.203
+    },
+    {
+     "w": "again",
+     "t": 463.645
+    },
+    {
+     "w": "with",
+     "t": 464.087
+    },
+    {
+     "w": "someone",
+     "t": 464.466
+    },
+    {
+     "w": "you",
+     "t": 465.034
+    },
+    {
+     "w": "haven't",
+     "t": 465.35
+    },
+    {
+     "w": "spoken",
+     "t": 465.918
+    },
+    {
+     "w": "to",
+     "t": 466.424
+    },
+    {
+     "w": "in",
+     "t": 466.676
+    },
+    {
+     "w": "a",
+     "t": 466.929
+    },
+    {
+     "w": "long",
+     "t": 467.118
+    },
+    {
+     "w": "time.",
+     "t": 467.497
+    }
+   ]
+  },
+  {
+   "id": "ta6",
+   "text": "And on May fourteenth, Venus enters your sign and stays until early June. The weeks you feel most beautiful, and people find it easiest to come close.",
+   "start": 468.366,
+   "end": 480.964,
+   "words": [
+    {
+     "w": "And",
+     "t": 468.366
+    },
+    {
+     "w": "on",
+     "t": 468.704
+    },
+    {
+     "w": "May",
+     "t": 468.975
+    },
+    {
+     "w": "fourteenth,",
+     "t": 469.314
+    },
+    {
+     "w": "Venus",
+     "t": 470.33
+    },
+    {
+     "w": "enters",
+     "t": 470.804
+    },
+    {
+     "w": "your",
+     "t": 471.346
+    },
+    {
+     "w": "sign",
+     "t": 471.752
+    },
+    {
+     "w": "and",
+     "t": 472.159
+    },
+    {
+     "w": "stays",
+     "t": 472.497
+    },
+    {
+     "w": "until",
+     "t": 472.972
+    },
+    {
+     "w": "early",
+     "t": 473.446
+    },
+    {
+     "w": "June.",
+     "t": 473.92
+    },
+    {
+     "w": "The",
+     "t": 474.529
+    },
+    {
+     "w": "weeks",
+     "t": 474.868
+    },
+    {
+     "w": "you",
+     "t": 475.342
+    },
+    {
+     "w": "feel",
+     "t": 475.681
+    },
+    {
+     "w": "most",
+     "t": 476.087
+    },
+    {
+     "w": "beautiful,",
+     "t": 476.494
+    },
+    {
+     "w": "and",
+     "t": 477.442
+    },
+    {
+     "w": "people",
+     "t": 477.781
+    },
+    {
+     "w": "find",
+     "t": 478.322
+    },
+    {
+     "w": "it",
+     "t": 478.729
+    },
+    {
+     "w": "easiest",
+     "t": 479.0
+    },
+    {
+     "w": "to",
+     "t": 479.609
+    },
+    {
+     "w": "come",
+     "t": 479.88
+    },
+    {
+     "w": "close.",
+     "t": 480.287
+    }
+   ]
+  },
+  {
+   "id": "ta7",
+   "text": "After July, Jupiter moves into your fifth house. Joy, creativity, romance. The second half of your year is lighter, more playful.",
+   "start": 481.264,
+   "end": 491.949,
+   "words": [
+    {
+     "w": "After",
+     "t": 481.264
+    },
+    {
+     "w": "July,",
+     "t": 481.717
+    },
+    {
+     "w": "Jupiter",
+     "t": 482.3
+    },
+    {
+     "w": "moves",
+     "t": 482.883
+    },
+    {
+     "w": "into",
+     "t": 483.336
+    },
+    {
+     "w": "your",
+     "t": 483.725
+    },
+    {
+     "w": "fifth",
+     "t": 484.113
+    },
+    {
+     "w": "house.",
+     "t": 484.566
+    },
+    {
+     "w": "Joy,",
+     "t": 485.214
+    },
+    {
+     "w": "creativity,",
+     "t": 485.732
+    },
+    {
+     "w": "romance.",
+     "t": 486.703
+    },
+    {
+     "w": "The",
+     "t": 487.48
+    },
+    {
+     "w": "second",
+     "t": 487.804
+    },
+    {
+     "w": "half",
+     "t": 488.322
+    },
+    {
+     "w": "of",
+     "t": 488.711
+    },
+    {
+     "w": "your",
+     "t": 488.97
+    },
+    {
+     "w": "year",
+     "t": 489.358
+    },
+    {
+     "w": "is",
+     "t": 489.747
+    },
+    {
+     "w": "lighter,",
+     "t": 490.006
+    },
+    {
+     "w": "more",
+     "t": 490.783
+    },
+    {
+     "w": "playful.",
+     "t": 491.172
+    }
+   ]
+  },
+  {
+   "id": "ta8",
+   "text": "A warning. Saturn spends the year in your twelfth house. Don't ignore your tiredness. Rest is work too.",
+   "start": 492.249,
+   "end": 500.557,
+   "words": [
+    {
+     "w": "A",
+     "t": 492.249
+    },
+    {
+     "w": "warning.",
+     "t": 492.44
+    },
+    {
+     "w": "Saturn",
+     "t": 493.207
+    },
+    {
+     "w": "spends",
+     "t": 493.719
+    },
+    {
+     "w": "the",
+     "t": 494.23
+    },
+    {
+     "w": "year",
+     "t": 494.55
+    },
+    {
+     "w": "in",
+     "t": 494.933
+    },
+    {
+     "w": "your",
+     "t": 495.189
+    },
+    {
+     "w": "twelfth",
+     "t": 495.572
+    },
+    {
+     "w": "house.",
+     "t": 496.147
+    },
+    {
+     "w": "Don't",
+     "t": 496.786
+    },
+    {
+     "w": "ignore",
+     "t": 497.234
+    },
+    {
+     "w": "your",
+     "t": 497.745
+    },
+    {
+     "w": "tiredness.",
+     "t": 498.129
+    },
+    {
+     "w": "Rest",
+     "t": 499.023
+    },
+    {
+     "w": "is",
+     "t": 499.407
+    },
+    {
+     "w": "work",
+     "t": 499.663
+    },
+    {
+     "w": "too.",
+     "t": 500.046
+    }
+   ]
+  },
+  {
+   "id": "ta9",
+   "text": "Your small step: don't be shy about giving yourself something beautiful. This abundance is your comfort.",
+   "start": 500.857,
+   "end": 508.745,
+   "words": [
+    {
+     "w": "Your",
+     "t": 500.857
+    },
+    {
+     "w": "small",
+     "t": 501.239
+    },
+    {
+     "w": "step:",
+     "t": 501.684
+    },
+    {
+     "w": "don't",
+     "t": 502.066
+    },
+    {
+     "w": "be",
+     "t": 502.511
+    },
+    {
+     "w": "shy",
+     "t": 502.766
+    },
+    {
+     "w": "about",
+     "t": 503.084
+    },
+    {
+     "w": "giving",
+     "t": 503.529
+    },
+    {
+     "w": "yourself",
+     "t": 504.038
+    },
+    {
+     "w": "something",
+     "t": 504.674
+    },
+    {
+     "w": "beautiful.",
+     "t": 505.374
+    },
+    {
+     "w": "This",
+     "t": 506.264
+    },
+    {
+     "w": "abundance",
+     "t": 506.646
+    },
+    {
+     "w": "is",
+     "t": 507.346
+    },
+    {
+     "w": "your",
+     "t": 507.6
+    },
+    {
+     "w": "comfort.",
+     "t": 507.982
+    }
+   ]
+  },
+  {
+   "id": "cp1",
+   "text": "Capricorn, for years you've said, later. Later I'll rest. Later I'll take care of myself. Later I'll be happy.",
+   "start": 509.045,
+   "end": 518.4,
+   "words": [
+    {
+     "w": "Capricorn,",
+     "t": 509.045
+    },
+    {
+     "w": "for",
+     "t": 509.968
+    },
+    {
+     "w": "years",
+     "t": 510.297
+    },
+    {
+     "w": "you've",
+     "t": 510.758
+    },
+    {
+     "w": "said,",
+     "t": 511.285
+    },
+    {
+     "w": "later.",
+     "t": 511.878
+    },
+    {
+     "w": "Later",
+     "t": 512.537
+    },
+    {
+     "w": "I'll",
+     "t": 512.998
+    },
+    {
+     "w": "rest.",
+     "t": 513.393
+    },
+    {
+     "w": "Later",
+     "t": 513.986
+    },
+    {
+     "w": "I'll",
+     "t": 514.447
+    },
+    {
+     "w": "take",
+     "t": 514.843
+    },
+    {
+     "w": "care",
+     "t": 515.238
+    },
+    {
+     "w": "of",
+     "t": 515.633
+    },
+    {
+     "w": "myself.",
+     "t": 515.897
+    },
+    {
+     "w": "Later",
+     "t": 516.621
+    },
+    {
+     "w": "I'll",
+     "t": 517.082
+    },
+    {
+     "w": "be",
+     "t": 517.478
+    },
+    {
+     "w": "happy.",
+     "t": 517.741
+    }
+   ]
+  },
+  {
+   "id": "cp2",
+   "text": "And as 2026 closed, you paused and realized. That later never seems to come.",
+   "start": 518.7,
+   "end": 526.133,
+   "words": [
+    {
+     "w": "And",
+     "t": 518.7
+    },
+    {
+     "w": "as",
+     "t": 519.083
+    },
+    {
+     "w": "2026",
+     "t": 519.39
+    },
+    {
+     "w": "closed,",
+     "t": 519.849
+    },
+    {
+     "w": "you",
+     "t": 520.692
+    },
+    {
+     "w": "paused",
+     "t": 521.076
+    },
+    {
+     "w": "and",
+     "t": 521.689
+    },
+    {
+     "w": "realized.",
+     "t": 522.072
+    },
+    {
+     "w": "That",
+     "t": 523.068
+    },
+    {
+     "w": "later",
+     "t": 523.528
+    },
+    {
+     "w": "never",
+     "t": 524.064
+    },
+    {
+     "w": "seems",
+     "t": 524.601
+    },
+    {
+     "w": "to",
+     "t": 525.137
+    },
+    {
+     "w": "come.",
+     "t": 525.444
+    }
+   ]
+  },
+  {
+   "id": "cp3",
+   "text": "February sixth brings a solar eclipse to your second house. Resources, and value.",
+   "start": 526.433,
+   "end": 532.939,
+   "words": [
+    {
+     "w": "February",
+     "t": 526.433
+    },
+    {
+     "w": "sixth",
+     "t": 527.078
+    },
+    {
+     "w": "brings",
+     "t": 527.529
+    },
+    {
+     "w": "a",
+     "t": 528.044
+    },
+    {
+     "w": "solar",
+     "t": 528.237
+    },
+    {
+     "w": "eclipse",
+     "t": 528.688
+    },
+    {
+     "w": "to",
+     "t": 529.268
+    },
+    {
+     "w": "your",
+     "t": 529.525
+    },
+    {
+     "w": "second",
+     "t": 529.912
+    },
+    {
+     "w": "house.",
+     "t": 530.427
+    },
+    {
+     "w": "Resources,",
+     "t": 531.071
+    },
+    {
+     "w": "and",
+     "t": 531.973
+    },
+    {
+     "w": "value.",
+     "t": 532.295
+    }
+   ]
+  },
+  {
+   "id": "cp4",
+   "text": "It could look like the way you're rewarded for your work changing early in the year. One way of working closing, and a new one opening.",
+   "start": 533.239,
+   "end": 543.075,
+   "words": [
+    {
+     "w": "It",
+     "t": 533.239
+    },
+    {
+     "w": "could",
+     "t": 533.474
+    },
+    {
+     "w": "look",
+     "t": 533.883
+    },
+    {
+     "w": "like",
+     "t": 534.235
+    },
+    {
+     "w": "the",
+     "t": 534.586
+    },
+    {
+     "w": "way",
+     "t": 534.879
+    },
+    {
+     "w": "you're",
+     "t": 535.171
+    },
+    {
+     "w": "rewarded",
+     "t": 535.64
+    },
+    {
+     "w": "for",
+     "t": 536.225
+    },
+    {
+     "w": "your",
+     "t": 536.518
+    },
+    {
+     "w": "work",
+     "t": 536.869
+    },
+    {
+     "w": "changing",
+     "t": 537.22
+    },
+    {
+     "w": "early",
+     "t": 537.806
+    },
+    {
+     "w": "in",
+     "t": 538.216
+    },
+    {
+     "w": "the",
+     "t": 538.45
+    },
+    {
+     "w": "year.",
+     "t": 538.743
+    },
+    {
+     "w": "One",
+     "t": 539.269
+    },
+    {
+     "w": "way",
+     "t": 539.562
+    },
+    {
+     "w": "of",
+     "t": 539.855
+    },
+    {
+     "w": "working",
+     "t": 540.089
+    },
+    {
+     "w": "closing,",
+     "t": 540.616
+    },
+    {
+     "w": "and",
+     "t": 541.318
+    },
+    {
+     "w": "a",
+     "t": 541.611
+    },
+    {
+     "w": "new",
+     "t": 541.787
+    },
+    {
+     "w": "one",
+     "t": 542.079
+    },
+    {
+     "w": "opening.",
+     "t": 542.372
+    }
+   ]
+  },
+  {
+   "id": "cp5",
+   "text": "Meanwhile Jupiter crosses your eighth house. What's shared, partnerships, trust.",
+   "start": 543.375,
+   "end": 549.052,
+   "words": [
+    {
+     "w": "Meanwhile",
+     "t": 543.375
+    },
+    {
+     "w": "Jupiter",
+     "t": 544.006
+    },
+    {
+     "w": "crosses",
+     "t": 544.522
+    },
+    {
+     "w": "your",
+     "t": 545.038
+    },
+    {
+     "w": "eighth",
+     "t": 545.382
+    },
+    {
+     "w": "house.",
+     "t": 545.841
+    },
+    {
+     "w": "What's",
+     "t": 546.414
+    },
+    {
+     "w": "shared,",
+     "t": 546.873
+    },
+    {
+     "w": "partnerships,",
+     "t": 547.504
+    },
+    {
+     "w": "trust.",
+     "t": 548.479
+    }
+   ]
+  },
+  {
+   "id": "cp6",
+   "text": "Going into something together with someone. An offer to partner up. Or someone wanting to support you. Saying yes to that is the hardest part for you.",
+   "start": 549.352,
+   "end": 560.764,
+   "words": [
+    {
+     "w": "Going",
+     "t": 549.352
+    },
+    {
+     "w": "into",
+     "t": 549.782
+    },
+    {
+     "w": "something",
+     "t": 550.15
+    },
+    {
+     "w": "together",
+     "t": 550.825
+    },
+    {
+     "w": "with",
+     "t": 551.439
+    },
+    {
+     "w": "someone.",
+     "t": 551.807
+    },
+    {
+     "w": "An",
+     "t": 552.543
+    },
+    {
+     "w": "offer",
+     "t": 552.788
+    },
+    {
+     "w": "to",
+     "t": 553.218
+    },
+    {
+     "w": "partner",
+     "t": 553.463
+    },
+    {
+     "w": "up.",
+     "t": 554.015
+    },
+    {
+     "w": "Or",
+     "t": 554.445
+    },
+    {
+     "w": "someone",
+     "t": 554.69
+    },
+    {
+     "w": "wanting",
+     "t": 555.243
+    },
+    {
+     "w": "to",
+     "t": 555.795
+    },
+    {
+     "w": "support",
+     "t": 556.04
+    },
+    {
+     "w": "you.",
+     "t": 556.592
+    },
+    {
+     "w": "Saying",
+     "t": 557.083
+    },
+    {
+     "w": "yes",
+     "t": 557.574
+    },
+    {
+     "w": "to",
+     "t": 557.881
+    },
+    {
+     "w": "that",
+     "t": 558.126
+    },
+    {
+     "w": "is",
+     "t": 558.494
+    },
+    {
+     "w": "the",
+     "t": 558.74
+    },
+    {
+     "w": "hardest",
+     "t": 559.047
+    },
+    {
+     "w": "part",
+     "t": 559.599
+    },
+    {
+     "w": "for",
+     "t": 559.967
+    },
+    {
+     "w": "you.",
+     "t": 560.274
+    }
+   ]
+  },
+  {
+   "id": "cp7",
+   "text": "After July, Jupiter moves into your ninth house. Travel and learning. A course, a journey, something that widens your view.",
+   "start": 561.064,
+   "end": 571.434,
+   "words": [
+    {
+     "w": "After",
+     "t": 561.064
+    },
+    {
+     "w": "July,",
+     "t": 561.53
+    },
+    {
+     "w": "Jupiter",
+     "t": 562.128
+    },
+    {
+     "w": "moves",
+     "t": 562.726
+    },
+    {
+     "w": "into",
+     "t": 563.192
+    },
+    {
+     "w": "your",
+     "t": 563.59
+    },
+    {
+     "w": "ninth",
+     "t": 563.989
+    },
+    {
+     "w": "house.",
+     "t": 564.455
+    },
+    {
+     "w": "Travel",
+     "t": 565.119
+    },
+    {
+     "w": "and",
+     "t": 565.651
+    },
+    {
+     "w": "learning.",
+     "t": 565.984
+    },
+    {
+     "w": "A",
+     "t": 566.848
+    },
+    {
+     "w": "course,",
+     "t": 567.047
+    },
+    {
+     "w": "a",
+     "t": 567.778
+    },
+    {
+     "w": "journey,",
+     "t": 567.978
+    },
+    {
+     "w": "something",
+     "t": 568.775
+    },
+    {
+     "w": "that",
+     "t": 569.507
+    },
+    {
+     "w": "widens",
+     "t": 569.906
+    },
+    {
+     "w": "your",
+     "t": 570.437
+    },
+    {
+     "w": "view.",
+     "t": 570.836
+    }
+   ]
+  },
+  {
+   "id": "cp8",
+   "text": "A warning. Don't try to control the change. An eclipse sometimes brings something better than your plan.",
+   "start": 571.734,
+   "end": 579.794,
+   "words": [
+    {
+     "w": "A",
+     "t": 571.734
+    },
+    {
+     "w": "warning.",
+     "t": 571.923
+    },
+    {
+     "w": "Don't",
+     "t": 572.679
+    },
+    {
+     "w": "try",
+     "t": 573.12
+    },
+    {
+     "w": "to",
+     "t": 573.435
+    },
+    {
+     "w": "control",
+     "t": 573.686
+    },
+    {
+     "w": "the",
+     "t": 574.253
+    },
+    {
+     "w": "change.",
+     "t": 574.568
+    },
+    {
+     "w": "An",
+     "t": 575.261
+    },
+    {
+     "w": "eclipse",
+     "t": 575.512
+    },
+    {
+     "w": "sometimes",
+     "t": 576.079
+    },
+    {
+     "w": "brings",
+     "t": 576.772
+    },
+    {
+     "w": "something",
+     "t": 577.275
+    },
+    {
+     "w": "better",
+     "t": 577.968
+    },
+    {
+     "w": "than",
+     "t": 578.472
+    },
+    {
+     "w": "your",
+     "t": 578.85
+    },
+    {
+     "w": "plan.",
+     "t": 579.227
+    }
+   ]
+  },
+  {
+   "id": "cp9",
+   "text": "Your small step: this year, don't carry everything alone. Accepting help is abundance too.",
+   "start": 580.094,
+   "end": 587.328,
+   "words": [
+    {
+     "w": "Your",
+     "t": 580.094
+    },
+    {
+     "w": "small",
+     "t": 580.489
+    },
+    {
+     "w": "step:",
+     "t": 580.949
+    },
+    {
+     "w": "this",
+     "t": 581.344
+    },
+    {
+     "w": "year,",
+     "t": 581.738
+    },
+    {
+     "w": "don't",
+     "t": 582.33
+    },
+    {
+     "w": "carry",
+     "t": 582.79
+    },
+    {
+     "w": "everything",
+     "t": 583.251
+    },
+    {
+     "w": "alone.",
+     "t": 584.04
+    },
+    {
+     "w": "Accepting",
+     "t": 584.698
+    },
+    {
+     "w": "help",
+     "t": 585.421
+    },
+    {
+     "w": "is",
+     "t": 585.816
+    },
+    {
+     "w": "abundance",
+     "t": 586.079
+    },
+    {
+     "w": "too.",
+     "t": 586.802
+    }
+   ]
+  },
+  {
+   "id": "mid1",
+   "text": "And now the day the year turns. July twenty-sixth. Jupiter steps out of Leo and into Virgo.",
+   "start": 587.628,
+   "end": 595.32,
+   "words": [
+    {
+     "w": "And",
+     "t": 587.628
+    },
+    {
+     "w": "now",
+     "t": 587.966
+    },
+    {
+     "w": "the",
+     "t": 588.303
+    },
+    {
+     "w": "day",
+     "t": 588.64
+    },
+    {
+     "w": "the",
+     "t": 588.978
+    },
+    {
+     "w": "year",
+     "t": 589.315
+    },
+    {
+     "w": "turns.",
+     "t": 589.72
+    },
+    {
+     "w": "July",
+     "t": 590.395
+    },
+    {
+     "w": "twenty-sixth.",
+     "t": 590.799
+    },
+    {
+     "w": "Jupiter",
+     "t": 591.879
+    },
+    {
+     "w": "steps",
+     "t": 592.486
+    },
+    {
+     "w": "out",
+     "t": 592.959
+    },
+    {
+     "w": "of",
+     "t": 593.296
+    },
+    {
+     "w": "Leo",
+     "t": 593.566
+    },
+    {
+     "w": "and",
+     "t": 593.903
+    },
+    {
+     "w": "into",
+     "t": 594.241
+    },
+    {
+     "w": "Virgo.",
+     "t": 594.646
+    }
+   ]
+  },
+  {
+   "id": "mid2",
+   "text": "Jupiter in Leo gives out loud. Jupiter in Virgo gives quietly. Through order, through effort, through small steps. Not flashy. But real.",
+   "start": 595.62,
+   "end": 607.287,
+   "words": [
+    {
+     "w": "Jupiter",
+     "t": 595.62
+    },
+    {
+     "w": "in",
+     "t": 596.227
+    },
+    {
+     "w": "Leo",
+     "t": 596.497
+    },
+    {
+     "w": "gives",
+     "t": 596.834
+    },
+    {
+     "w": "out",
+     "t": 597.306
+    },
+    {
+     "w": "loud.",
+     "t": 597.643
+    },
+    {
+     "w": "Jupiter",
+     "t": 598.25
+    },
+    {
+     "w": "in",
+     "t": 598.857
+    },
+    {
+     "w": "Virgo",
+     "t": 599.127
+    },
+    {
+     "w": "gives",
+     "t": 599.599
+    },
+    {
+     "w": "quietly.",
+     "t": 600.071
+    },
+    {
+     "w": "Through",
+     "t": 600.88
+    },
+    {
+     "w": "order,",
+     "t": 601.487
+    },
+    {
+     "w": "through",
+     "t": 602.162
+    },
+    {
+     "w": "effort,",
+     "t": 602.768
+    },
+    {
+     "w": "through",
+     "t": 603.51
+    },
+    {
+     "w": "small",
+     "t": 604.117
+    },
+    {
+     "w": "steps.",
+     "t": 604.589
+    },
+    {
+     "w": "Not",
+     "t": 605.264
+    },
+    {
+     "w": "flashy.",
+     "t": 605.601
+    },
+    {
+     "w": "But",
+     "t": 606.343
+    },
+    {
+     "w": "real.",
+     "t": 606.68
+    }
+   ]
+  },
+  {
+   "id": "mid3",
+   "text": "If you haven't heard your sign yet, your door opens in the second half. Stay, and I'll tell you. And if this video feels good, leave a like, so it can find someone else too.",
+   "start": 607.587,
+   "end": 620.676,
+   "words": [
+    {
+     "w": "If",
+     "t": 607.587
+    },
+    {
+     "w": "you",
+     "t": 607.821
+    },
+    {
+     "w": "haven't",
+     "t": 608.115
+    },
+    {
+     "w": "heard",
+     "t": 608.643
+    },
+    {
+     "w": "your",
+     "t": 609.054
+    },
+    {
+     "w": "sign",
+     "t": 609.406
+    },
+    {
+     "w": "yet,",
+     "t": 609.759
+    },
+    {
+     "w": "your",
+     "t": 610.228
+    },
+    {
+     "w": "door",
+     "t": 610.58
+    },
+    {
+     "w": "opens",
+     "t": 610.933
+    },
+    {
+     "w": "in",
+     "t": 611.343
+    },
+    {
+     "w": "the",
+     "t": 611.578
+    },
+    {
+     "w": "second",
+     "t": 611.872
+    },
+    {
+     "w": "half.",
+     "t": 612.341
+    },
+    {
+     "w": "Stay,",
+     "t": 612.87
+    },
+    {
+     "w": "and",
+     "t": 613.398
+    },
+    {
+     "w": "I'll",
+     "t": 613.691
+    },
+    {
+     "w": "tell",
+     "t": 614.044
+    },
+    {
+     "w": "you.",
+     "t": 614.396
+    },
+    {
+     "w": "And",
+     "t": 614.865
+    },
+    {
+     "w": "if",
+     "t": 615.159
+    },
+    {
+     "w": "this",
+     "t": 615.394
+    },
+    {
+     "w": "video",
+     "t": 615.746
+    },
+    {
+     "w": "feels",
+     "t": 616.157
+    },
+    {
+     "w": "good,",
+     "t": 616.568
+    },
+    {
+     "w": "leave",
+     "t": 617.096
+    },
+    {
+     "w": "a",
+     "t": 617.507
+    },
+    {
+     "w": "like,",
+     "t": 617.683
+    },
+    {
+     "w": "so",
+     "t": 618.211
+    },
+    {
+     "w": "it",
+     "t": 618.446
+    },
+    {
+     "w": "can",
+     "t": 618.681
+    },
+    {
+     "w": "find",
+     "t": 618.974
+    },
+    {
+     "w": "someone",
+     "t": 619.326
+    },
+    {
+     "w": "else",
+     "t": 619.855
+    },
+    {
+     "w": "too.",
+     "t": 620.207
+    }
+   ]
+  },
+  {
+   "id": "vi1",
+   "text": "Virgo, in the second half of 2026 you carried a tiredness you couldn't name.",
+   "start": 620.976,
+   "end": 627.674,
+   "words": [
+    {
+     "w": "Virgo,",
+     "t": 620.976
+    },
+    {
+     "w": "in",
+     "t": 621.682
+    },
+    {
+     "w": "the",
+     "t": 621.964
+    },
+    {
+     "w": "second",
+     "t": 622.316
+    },
+    {
+     "w": "half",
+     "t": 622.88
+    },
+    {
+     "w": "of",
+     "t": 623.303
+    },
+    {
+     "w": "2026",
+     "t": 623.585
+    },
+    {
+     "w": "you",
+     "t": 624.008
+    },
+    {
+     "w": "carried",
+     "t": 624.361
+    },
+    {
+     "w": "a",
+     "t": 624.995
+    },
+    {
+     "w": "tiredness",
+     "t": 625.207
+    },
+    {
+     "w": "you",
+     "t": 625.982
+    },
+    {
+     "w": "couldn't",
+     "t": 626.335
+    },
+    {
+     "w": "name.",
+     "t": 627.04
+    }
+   ]
+  },
+  {
+   "id": "vi2",
+   "text": "As if something was closing and nothing new was opening. You blamed yourself. But that feeling wasn't for nothing.",
+   "start": 627.974,
+   "end": 636.728,
+   "words": [
+    {
+     "w": "As",
+     "t": 627.974
+    },
+    {
+     "w": "if",
+     "t": 628.224
+    },
+    {
+     "w": "something",
+     "t": 628.475
+    },
+    {
+     "w": "was",
+     "t": 629.162
+    },
+    {
+     "w": "closing",
+     "t": 629.475
+    },
+    {
+     "w": "and",
+     "t": 630.038
+    },
+    {
+     "w": "nothing",
+     "t": 630.35
+    },
+    {
+     "w": "new",
+     "t": 630.913
+    },
+    {
+     "w": "was",
+     "t": 631.226
+    },
+    {
+     "w": "opening.",
+     "t": 631.538
+    },
+    {
+     "w": "You",
+     "t": 632.289
+    },
+    {
+     "w": "blamed",
+     "t": 632.601
+    },
+    {
+     "w": "yourself.",
+     "t": 633.102
+    },
+    {
+     "w": "But",
+     "t": 633.915
+    },
+    {
+     "w": "that",
+     "t": 634.227
+    },
+    {
+     "w": "feeling",
+     "t": 634.602
+    },
+    {
+     "w": "wasn't",
+     "t": 635.165
+    },
+    {
+     "w": "for",
+     "t": 635.665
+    },
+    {
+     "w": "nothing.",
+     "t": 635.978
+    }
+   ]
+  },
+  {
+   "id": "vi3",
+   "text": "On July twenty-sixth, Jupiter arrives in Virgo. Its first visit since 2016.",
+   "start": 637.028,
+   "end": 644.818,
+   "words": [
+    {
+     "w": "On",
+     "t": 637.028
+    },
+    {
+     "w": "July",
+     "t": 637.363
+    },
+    {
+     "w": "twenty-sixth,",
+     "t": 637.866
+    },
+    {
+     "w": "Jupiter",
+     "t": 639.206
+    },
+    {
+     "w": "arrives",
+     "t": 639.96
+    },
+    {
+     "w": "in",
+     "t": 640.714
+    },
+    {
+     "w": "Virgo.",
+     "t": 641.049
+    },
+    {
+     "w": "Its",
+     "t": 641.887
+    },
+    {
+     "w": "first",
+     "t": 642.305
+    },
+    {
+     "w": "visit",
+     "t": 642.892
+    },
+    {
+     "w": "since",
+     "t": 643.478
+    },
+    {
+     "w": "2016.",
+     "t": 644.064
+    }
+   ]
+  },
+  {
+   "id": "vi4",
+   "text": "It's the start of a new twelve year cycle. The seeds of your next years are planted here.",
+   "start": 645.118,
+   "end": 651.651,
+   "words": [
+    {
+     "w": "It's",
+     "t": 645.118
+    },
+    {
+     "w": "the",
+     "t": 645.468
+    },
+    {
+     "w": "start",
+     "t": 645.76
+    },
+    {
+     "w": "of",
+     "t": 646.168
+    },
+    {
+     "w": "a",
+     "t": 646.401
+    },
+    {
+     "w": "new",
+     "t": 646.576
+    },
+    {
+     "w": "twelve",
+     "t": 646.868
+    },
+    {
+     "w": "year",
+     "t": 647.335
+    },
+    {
+     "w": "cycle.",
+     "t": 647.685
+    },
+    {
+     "w": "The",
+     "t": 648.268
+    },
+    {
+     "w": "seeds",
+     "t": 648.56
+    },
+    {
+     "w": "of",
+     "t": 648.968
+    },
+    {
+     "w": "your",
+     "t": 649.201
+    },
+    {
+     "w": "next",
+     "t": 649.551
+    },
+    {
+     "w": "years",
+     "t": 649.901
+    },
+    {
+     "w": "are",
+     "t": 650.309
+    },
+    {
+     "w": "planted",
+     "t": 650.601
+    },
+    {
+     "w": "here.",
+     "t": 651.126
+    }
+   ]
+  },
+  {
+   "id": "vi5",
+   "text": "It could look like starting your own thing, becoming the expert in your field, beginning what you've called \"not ready yet\" for years.",
+   "start": 651.951,
+   "end": 661.168,
+   "words": [
+    {
+     "w": "It",
+     "t": 651.951
+    },
+    {
+     "w": "could",
+     "t": 652.178
+    },
+    {
+     "w": "look",
+     "t": 652.577
+    },
+    {
+     "w": "like",
+     "t": 652.918
+    },
+    {
+     "w": "starting",
+     "t": 653.259
+    },
+    {
+     "w": "your",
+     "t": 653.828
+    },
+    {
+     "w": "own",
+     "t": 654.17
+    },
+    {
+     "w": "thing,",
+     "t": 654.454
+    },
+    {
+     "w": "becoming",
+     "t": 655.023
+    },
+    {
+     "w": "the",
+     "t": 655.592
+    },
+    {
+     "w": "expert",
+     "t": 655.877
+    },
+    {
+     "w": "in",
+     "t": 656.332
+    },
+    {
+     "w": "your",
+     "t": 656.559
+    },
+    {
+     "w": "field,",
+     "t": 656.901
+    },
+    {
+     "w": "beginning",
+     "t": 657.47
+    },
+    {
+     "w": "what",
+     "t": 658.096
+    },
+    {
+     "w": "you've",
+     "t": 658.437
+    },
+    {
+     "w": "called",
+     "t": 658.892
+    },
+    {
+     "w": "\"not",
+     "t": 659.347
+    },
+    {
+     "w": "ready",
+     "t": 659.632
+    },
+    {
+     "w": "yet\"",
+     "t": 660.03
+    },
+    {
+     "w": "for",
+     "t": 660.314
+    },
+    {
+     "w": "years.",
+     "t": 660.599
+    }
+   ]
+  },
+  {
+   "id": "vi6",
+   "text": "Taking better care of your body. A routine, a morning, a walk. And noticing it changes everything.",
+   "start": 661.468,
+   "end": 669.53,
+   "words": [
+    {
+     "w": "Taking",
+     "t": 661.468
+    },
+    {
+     "w": "better",
+     "t": 661.98
+    },
+    {
+     "w": "care",
+     "t": 662.492
+    },
+    {
+     "w": "of",
+     "t": 662.876
+    },
+    {
+     "w": "your",
+     "t": 663.132
+    },
+    {
+     "w": "body.",
+     "t": 663.515
+    },
+    {
+     "w": "A",
+     "t": 664.091
+    },
+    {
+     "w": "routine,",
+     "t": 664.283
+    },
+    {
+     "w": "a",
+     "t": 665.051
+    },
+    {
+     "w": "morning,",
+     "t": 665.243
+    },
+    {
+     "w": "a",
+     "t": 666.011
+    },
+    {
+     "w": "walk.",
+     "t": 666.203
+    },
+    {
+     "w": "And",
+     "t": 666.779
+    },
+    {
+     "w": "noticing",
+     "t": 667.099
+    },
+    {
+     "w": "it",
+     "t": 667.739
+    },
+    {
+     "w": "changes",
+     "t": 667.995
+    },
+    {
+     "w": "everything.",
+     "t": 668.571
+    }
+   ]
+  },
+  {
+   "id": "vi7",
+   "text": "People trusting you more. Hearing more often, you do it, you'll do it best.",
+   "start": 669.83,
+   "end": 674.879,
+   "words": [
+    {
+     "w": "People",
+     "t": 669.83
+    },
+    {
+     "w": "trusting",
+     "t": 670.243
+    },
+    {
+     "w": "you",
+     "t": 670.758
+    },
+    {
+     "w": "more.",
+     "t": 671.015
+    },
+    {
+     "w": "Hearing",
+     "t": 671.479
+    },
+    {
+     "w": "more",
+     "t": 671.942
+    },
+    {
+     "w": "often,",
+     "t": 672.252
+    },
+    {
+     "w": "you",
+     "t": 672.767
+    },
+    {
+     "w": "do",
+     "t": 673.024
+    },
+    {
+     "w": "it,",
+     "t": 673.23
+    },
+    {
+     "w": "you'll",
+     "t": 673.591
+    },
+    {
+     "w": "do",
+     "t": 674.003
+    },
+    {
+     "w": "it",
+     "t": 674.209
+    },
+    {
+     "w": "best.",
+     "t": 674.415
+    }
+   ]
+  },
+  {
+   "id": "vi8",
+   "text": "If January to July left you tired, that's normal. Jupiter was in your twelfth house, the house of rest and endings. Now it's time to wake up.",
+   "start": 675.179,
+   "end": 687.352,
+   "words": [
+    {
+     "w": "If",
+     "t": 675.179
+    },
+    {
+     "w": "January",
+     "t": 675.451
+    },
+    {
+     "w": "to",
+     "t": 676.063
+    },
+    {
+     "w": "July",
+     "t": 676.335
+    },
+    {
+     "w": "left",
+     "t": 676.743
+    },
+    {
+     "w": "you",
+     "t": 677.151
+    },
+    {
+     "w": "tired,",
+     "t": 677.491
+    },
+    {
+     "w": "that's",
+     "t": 678.171
+    },
+    {
+     "w": "normal.",
+     "t": 678.715
+    },
+    {
+     "w": "Jupiter",
+     "t": 679.463
+    },
+    {
+     "w": "was",
+     "t": 680.075
+    },
+    {
+     "w": "in",
+     "t": 680.415
+    },
+    {
+     "w": "your",
+     "t": 680.687
+    },
+    {
+     "w": "twelfth",
+     "t": 681.095
+    },
+    {
+     "w": "house,",
+     "t": 681.707
+    },
+    {
+     "w": "the",
+     "t": 682.387
+    },
+    {
+     "w": "house",
+     "t": 682.728
+    },
+    {
+     "w": "of",
+     "t": 683.204
+    },
+    {
+     "w": "rest",
+     "t": 683.476
+    },
+    {
+     "w": "and",
+     "t": 683.884
+    },
+    {
+     "w": "endings.",
+     "t": 684.224
+    },
+    {
+     "w": "Now",
+     "t": 685.04
+    },
+    {
+     "w": "it's",
+     "t": 685.38
+    },
+    {
+     "w": "time",
+     "t": 685.788
+    },
+    {
+     "w": "to",
+     "t": 686.196
+    },
+    {
+     "w": "wake",
+     "t": 686.468
+    },
+    {
+     "w": "up.",
+     "t": 686.876
+    }
+   ]
+  },
+  {
+   "id": "vi9",
+   "text": "A warning. Don't wait for it to be perfect. Jupiter in Virgo doesn't rush, but it doesn't like standing still either.",
+   "start": 687.652,
+   "end": 696.234,
+   "words": [
+    {
+     "w": "A",
+     "t": 687.652
+    },
+    {
+     "w": "warning.",
+     "t": 687.827
+    },
+    {
+     "w": "Don't",
+     "t": 688.528
+    },
+    {
+     "w": "wait",
+     "t": 688.936
+    },
+    {
+     "w": "for",
+     "t": 689.287
+    },
+    {
+     "w": "it",
+     "t": 689.579
+    },
+    {
+     "w": "to",
+     "t": 689.812
+    },
+    {
+     "w": "be",
+     "t": 690.046
+    },
+    {
+     "w": "perfect.",
+     "t": 690.279
+    },
+    {
+     "w": "Jupiter",
+     "t": 690.98
+    },
+    {
+     "w": "in",
+     "t": 691.505
+    },
+    {
+     "w": "Virgo",
+     "t": 691.739
+    },
+    {
+     "w": "doesn't",
+     "t": 692.147
+    },
+    {
+     "w": "rush,",
+     "t": 692.673
+    },
+    {
+     "w": "but",
+     "t": 693.198
+    },
+    {
+     "w": "it",
+     "t": 693.49
+    },
+    {
+     "w": "doesn't",
+     "t": 693.724
+    },
+    {
+     "w": "like",
+     "t": 694.249
+    },
+    {
+     "w": "standing",
+     "t": 694.599
+    },
+    {
+     "w": "still",
+     "t": 695.183
+    },
+    {
+     "w": "either.",
+     "t": 695.592
+    }
+   ]
+  },
+  {
+   "id": "vi10",
+   "text": "Your small step: start one thing this year before it's perfect. The first step is enough.",
+   "start": 696.534,
+   "end": 703.281,
+   "words": [
+    {
+     "w": "Your",
+     "t": 696.534
+    },
+    {
+     "w": "small",
+     "t": 696.905
+    },
+    {
+     "w": "step:",
+     "t": 697.339
+    },
+    {
+     "w": "start",
+     "t": 697.71
+    },
+    {
+     "w": "one",
+     "t": 698.143
+    },
+    {
+     "w": "thing",
+     "t": 698.453
+    },
+    {
+     "w": "this",
+     "t": 698.886
+    },
+    {
+     "w": "year",
+     "t": 699.258
+    },
+    {
+     "w": "before",
+     "t": 699.629
+    },
+    {
+     "w": "it's",
+     "t": 700.124
+    },
+    {
+     "w": "perfect.",
+     "t": 700.496
+    },
+    {
+     "w": "The",
+     "t": 701.239
+    },
+    {
+     "w": "first",
+     "t": 701.548
+    },
+    {
+     "w": "step",
+     "t": 701.981
+    },
+    {
+     "w": "is",
+     "t": 702.353
+    },
+    {
+     "w": "enough.",
+     "t": 702.6
+    }
+   ]
+  },
+  {
+   "id": "sa1",
+   "text": "Sagittarius, in 2026 you learned so much and saw so much. But a voice inside you said, nobody sees any of this.",
+   "start": 703.581,
+   "end": 714.759,
+   "words": [
+    {
+     "w": "Sagittarius,",
+     "t": 703.581
+    },
+    {
+     "w": "in",
+     "t": 704.841
+    },
+    {
+     "w": "2026",
+     "t": 705.156
+    },
+    {
+     "w": "you",
+     "t": 705.628
+    },
+    {
+     "w": "learned",
+     "t": 706.022
+    },
+    {
+     "w": "so",
+     "t": 706.73
+    },
+    {
+     "w": "much",
+     "t": 707.045
+    },
+    {
+     "w": "and",
+     "t": 707.517
+    },
+    {
+     "w": "saw",
+     "t": 707.911
+    },
+    {
+     "w": "so",
+     "t": 708.304
+    },
+    {
+     "w": "much.",
+     "t": 708.619
+    },
+    {
+     "w": "But",
+     "t": 709.328
+    },
+    {
+     "w": "a",
+     "t": 709.721
+    },
+    {
+     "w": "voice",
+     "t": 709.957
+    },
+    {
+     "w": "inside",
+     "t": 710.508
+    },
+    {
+     "w": "you",
+     "t": 711.138
+    },
+    {
+     "w": "said,",
+     "t": 711.532
+    },
+    {
+     "w": "nobody",
+     "t": 712.24
+    },
+    {
+     "w": "sees",
+     "t": 712.87
+    },
+    {
+     "w": "any",
+     "t": 713.342
+    },
+    {
+     "w": "of",
+     "t": 713.736
+    },
+    {
+     "w": "this.",
+     "t": 714.051
+    }
+   ]
+  },
+  {
+   "id": "sa2",
+   "text": "There were moments your truth hung in the air, and your effort went nowhere. For you, that's one of the heaviest feelings there is.",
+   "start": 715.059,
+   "end": 724.388,
+   "words": [
+    {
+     "w": "There",
+     "t": 715.059
+    },
+    {
+     "w": "were",
+     "t": 715.457
+    },
+    {
+     "w": "moments",
+     "t": 715.799
+    },
+    {
+     "w": "your",
+     "t": 716.311
+    },
+    {
+     "w": "truth",
+     "t": 716.652
+    },
+    {
+     "w": "hung",
+     "t": 717.05
+    },
+    {
+     "w": "in",
+     "t": 717.391
+    },
+    {
+     "w": "the",
+     "t": 717.619
+    },
+    {
+     "w": "air,",
+     "t": 717.903
+    },
+    {
+     "w": "and",
+     "t": 718.358
+    },
+    {
+     "w": "your",
+     "t": 718.643
+    },
+    {
+     "w": "effort",
+     "t": 718.984
+    },
+    {
+     "w": "went",
+     "t": 719.439
+    },
+    {
+     "w": "nowhere.",
+     "t": 719.78
+    },
+    {
+     "w": "For",
+     "t": 720.463
+    },
+    {
+     "w": "you,",
+     "t": 720.747
+    },
+    {
+     "w": "that's",
+     "t": 721.202
+    },
+    {
+     "w": "one",
+     "t": 721.657
+    },
+    {
+     "w": "of",
+     "t": 721.942
+    },
+    {
+     "w": "the",
+     "t": 722.169
+    },
+    {
+     "w": "heaviest",
+     "t": 722.454
+    },
+    {
+     "w": "feelings",
+     "t": 723.022
+    },
+    {
+     "w": "there",
+     "t": 723.591
+    },
+    {
+     "w": "is.",
+     "t": 723.989
+    }
+   ]
+  },
+  {
+   "id": "sa3",
+   "text": "Before July, Jupiter moves through your ninth house. Travel, learning, belief. A course, a journey, a teacher.",
+   "start": 724.688,
+   "end": 733.443,
+   "words": [
+    {
+     "w": "Before",
+     "t": 724.688
+    },
+    {
+     "w": "July,",
+     "t": 725.174
+    },
+    {
+     "w": "Jupiter",
+     "t": 725.721
+    },
+    {
+     "w": "moves",
+     "t": 726.268
+    },
+    {
+     "w": "through",
+     "t": 726.694
+    },
+    {
+     "w": "your",
+     "t": 727.241
+    },
+    {
+     "w": "ninth",
+     "t": 727.606
+    },
+    {
+     "w": "house.",
+     "t": 728.031
+    },
+    {
+     "w": "Travel,",
+     "t": 728.639
+    },
+    {
+     "w": "learning,",
+     "t": 729.308
+    },
+    {
+     "w": "belief.",
+     "t": 730.099
+    },
+    {
+     "w": "A",
+     "t": 730.767
+    },
+    {
+     "w": "course,",
+     "t": 730.95
+    },
+    {
+     "w": "a",
+     "t": 731.619
+    },
+    {
+     "w": "journey,",
+     "t": 731.801
+    },
+    {
+     "w": "a",
+     "t": 732.531
+    },
+    {
+     "w": "teacher.",
+     "t": 732.713
+    }
+   ]
+  },
+  {
+   "id": "sa4",
+   "text": "After July, it moves into your tenth house. Career, visibility, your name.",
+   "start": 733.743,
+   "end": 739.807,
+   "words": [
+    {
+     "w": "After",
+     "t": 733.743
+    },
+    {
+     "w": "July,",
+     "t": 734.18
+    },
+    {
+     "w": "it",
+     "t": 734.743
+    },
+    {
+     "w": "moves",
+     "t": 734.993
+    },
+    {
+     "w": "into",
+     "t": 735.431
+    },
+    {
+     "w": "your",
+     "t": 735.806
+    },
+    {
+     "w": "tenth",
+     "t": 736.181
+    },
+    {
+     "w": "house.",
+     "t": 736.618
+    },
+    {
+     "w": "Career,",
+     "t": 737.244
+    },
+    {
+     "w": "visibility,",
+     "t": 737.931
+    },
+    {
+     "w": "your",
+     "t": 738.869
+    },
+    {
+     "w": "name.",
+     "t": 739.244
+    }
+   ]
+  },
+  {
+   "id": "sa5",
+   "text": "It could look like something you learned in the first half becoming your work in the second.",
+   "start": 740.107,
+   "end": 746.255,
+   "words": [
+    {
+     "w": "It",
+     "t": 740.107
+    },
+    {
+     "w": "could",
+     "t": 740.327
+    },
+    {
+     "w": "look",
+     "t": 740.711
+    },
+    {
+     "w": "like",
+     "t": 741.04
+    },
+    {
+     "w": "something",
+     "t": 741.369
+    },
+    {
+     "w": "you",
+     "t": 741.973
+    },
+    {
+     "w": "learned",
+     "t": 742.248
+    },
+    {
+     "w": "in",
+     "t": 742.742
+    },
+    {
+     "w": "the",
+     "t": 742.961
+    },
+    {
+     "w": "first",
+     "t": 743.236
+    },
+    {
+     "w": "half",
+     "t": 743.62
+    },
+    {
+     "w": "becoming",
+     "t": 743.949
+    },
+    {
+     "w": "your",
+     "t": 744.498
+    },
+    {
+     "w": "work",
+     "t": 744.828
+    },
+    {
+     "w": "in",
+     "t": 745.157
+    },
+    {
+     "w": "the",
+     "t": 745.376
+    },
+    {
+     "w": "second.",
+     "t": 745.651
+    }
+   ]
+  },
+  {
+   "id": "sa6",
+   "text": "A more visible role. A conversation about a promotion. Stepping onto a stage, or being asked to lead a team.",
+   "start": 746.555,
+   "end": 755.447,
+   "words": [
+    {
+     "w": "A",
+     "t": 746.555
+    },
+    {
+     "w": "more",
+     "t": 746.749
+    },
+    {
+     "w": "visible",
+     "t": 747.139
+    },
+    {
+     "w": "role.",
+     "t": 747.723
+    },
+    {
+     "w": "A",
+     "t": 748.307
+    },
+    {
+     "w": "conversation",
+     "t": 748.502
+    },
+    {
+     "w": "about",
+     "t": 749.41
+    },
+    {
+     "w": "a",
+     "t": 749.865
+    },
+    {
+     "w": "promotion.",
+     "t": 750.059
+    },
+    {
+     "w": "Stepping",
+     "t": 750.968
+    },
+    {
+     "w": "onto",
+     "t": 751.617
+    },
+    {
+     "w": "a",
+     "t": 752.007
+    },
+    {
+     "w": "stage,",
+     "t": 752.201
+    },
+    {
+     "w": "or",
+     "t": 752.85
+    },
+    {
+     "w": "being",
+     "t": 753.11
+    },
+    {
+     "w": "asked",
+     "t": 753.564
+    },
+    {
+     "w": "to",
+     "t": 754.019
+    },
+    {
+     "w": "lead",
+     "t": 754.278
+    },
+    {
+     "w": "a",
+     "t": 754.668
+    },
+    {
+     "w": "team.",
+     "t": 754.862
+    }
+   ]
+  },
+  {
+   "id": "sa7",
+   "text": "People starting to connect your name with a subject. Like saying, I know a Sagittarius for that.",
+   "start": 755.747,
+   "end": 762.98,
+   "words": [
+    {
+     "w": "People",
+     "t": 755.747
+    },
+    {
+     "w": "starting",
+     "t": 756.229
+    },
+    {
+     "w": "to",
+     "t": 756.832
+    },
+    {
+     "w": "connect",
+     "t": 757.073
+    },
+    {
+     "w": "your",
+     "t": 757.615
+    },
+    {
+     "w": "name",
+     "t": 757.977
+    },
+    {
+     "w": "with",
+     "t": 758.339
+    },
+    {
+     "w": "a",
+     "t": 758.7
+    },
+    {
+     "w": "subject.",
+     "t": 758.881
+    },
+    {
+     "w": "Like",
+     "t": 759.605
+    },
+    {
+     "w": "saying,",
+     "t": 759.966
+    },
+    {
+     "w": "I",
+     "t": 760.629
+    },
+    {
+     "w": "know",
+     "t": 760.81
+    },
+    {
+     "w": "a",
+     "t": 761.172
+    },
+    {
+     "w": "Sagittarius",
+     "t": 761.353
+    },
+    {
+     "w": "for",
+     "t": 762.136
+    },
+    {
+     "w": "that.",
+     "t": 762.438
+    }
+   ]
+  },
+  {
+   "id": "sa8",
+   "text": "A warning. Being seen brings responsibility too. Start writing down what you promise.",
+   "start": 763.28,
+   "end": 770.229,
+   "words": [
+    {
+     "w": "A",
+     "t": 763.28
+    },
+    {
+     "w": "warning.",
+     "t": 763.479
+    },
+    {
+     "w": "Being",
+     "t": 764.273
+    },
+    {
+     "w": "seen",
+     "t": 764.736
+    },
+    {
+     "w": "brings",
+     "t": 765.133
+    },
+    {
+     "w": "responsibility",
+     "t": 765.663
+    },
+    {
+     "w": "too.",
+     "t": 766.721
+    },
+    {
+     "w": "Start",
+     "t": 767.251
+    },
+    {
+     "w": "writing",
+     "t": 767.714
+    },
+    {
+     "w": "down",
+     "t": 768.31
+    },
+    {
+     "w": "what",
+     "t": 768.707
+    },
+    {
+     "w": "you",
+     "t": 769.104
+    },
+    {
+     "w": "promise.",
+     "t": 769.435
+    }
+   ]
+  },
+  {
+   "id": "sa9",
+   "text": "Your small step: share something you learned this year. A post, a talk, a lesson. Being seen starts there.",
+   "start": 770.529,
+   "end": 778.853,
+   "words": [
+    {
+     "w": "Your",
+     "t": 770.529
+    },
+    {
+     "w": "small",
+     "t": 770.899
+    },
+    {
+     "w": "step:",
+     "t": 771.33
+    },
+    {
+     "w": "share",
+     "t": 771.7
+    },
+    {
+     "w": "something",
+     "t": 772.132
+    },
+    {
+     "w": "you",
+     "t": 772.81
+    },
+    {
+     "w": "learned",
+     "t": 773.118
+    },
+    {
+     "w": "this",
+     "t": 773.673
+    },
+    {
+     "w": "year.",
+     "t": 774.043
+    },
+    {
+     "w": "A",
+     "t": 774.598
+    },
+    {
+     "w": "post,",
+     "t": 774.783
+    },
+    {
+     "w": "a",
+     "t": 775.338
+    },
+    {
+     "w": "talk,",
+     "t": 775.523
+    },
+    {
+     "w": "a",
+     "t": 776.078
+    },
+    {
+     "w": "lesson.",
+     "t": 776.263
+    },
+    {
+     "w": "Being",
+     "t": 776.941
+    },
+    {
+     "w": "seen",
+     "t": 777.373
+    },
+    {
+     "w": "starts",
+     "t": 777.743
+    },
+    {
+     "w": "there.",
+     "t": 778.236
+    }
+   ]
+  },
+  {
+   "id": "ge1",
+   "text": "Gemini, your mind never goes quiet. In 2026, that voice sometimes kept you up at night.",
+   "start": 779.153,
+   "end": 787.455,
+   "words": [
+    {
+     "w": "Gemini,",
+     "t": 779.153
+    },
+    {
+     "w": "your",
+     "t": 779.968
+    },
+    {
+     "w": "mind",
+     "t": 780.413
+    },
+    {
+     "w": "never",
+     "t": 780.857
+    },
+    {
+     "w": "goes",
+     "t": 781.376
+    },
+    {
+     "w": "quiet.",
+     "t": 781.821
+    },
+    {
+     "w": "In",
+     "t": 782.562
+    },
+    {
+     "w": "2026,",
+     "t": 782.859
+    },
+    {
+     "w": "that",
+     "t": 783.526
+    },
+    {
+     "w": "voice",
+     "t": 783.971
+    },
+    {
+     "w": "sometimes",
+     "t": 784.49
+    },
+    {
+     "w": "kept",
+     "t": 785.305
+    },
+    {
+     "w": "you",
+     "t": 785.75
+    },
+    {
+     "w": "up",
+     "t": 786.12
+    },
+    {
+     "w": "at",
+     "t": 786.417
+    },
+    {
+     "w": "night.",
+     "t": 786.713
+    }
+   ]
+  },
+  {
+   "id": "ge2",
+   "text": "And maybe what you miss most is this. Stopping somewhere and saying, okay, this place is safe.",
+   "start": 787.755,
+   "end": 794.885,
+   "words": [
+    {
+     "w": "And",
+     "t": 787.755
+    },
+    {
+     "w": "maybe",
+     "t": 788.052
+    },
+    {
+     "w": "what",
+     "t": 788.468
+    },
+    {
+     "w": "you",
+     "t": 788.824
+    },
+    {
+     "w": "miss",
+     "t": 789.121
+    },
+    {
+     "w": "most",
+     "t": 789.478
+    },
+    {
+     "w": "is",
+     "t": 789.835
+    },
+    {
+     "w": "this.",
+     "t": 790.072
+    },
+    {
+     "w": "Stopping",
+     "t": 790.607
+    },
+    {
+     "w": "somewhere",
+     "t": 791.201
+    },
+    {
+     "w": "and",
+     "t": 791.855
+    },
+    {
+     "w": "saying,",
+     "t": 792.152
+    },
+    {
+     "w": "okay,",
+     "t": 792.806
+    },
+    {
+     "w": "this",
+     "t": 793.34
+    },
+    {
+     "w": "place",
+     "t": 793.697
+    },
+    {
+     "w": "is",
+     "t": 794.113
+    },
+    {
+     "w": "safe.",
+     "t": 794.351
+    }
+   ]
+  },
+  {
+   "id": "ge3",
+   "text": "All through 2027, Saturn sits in your eleventh house. Friendships, your circle, wishes.",
+   "start": 795.185,
+   "end": 803.788,
+   "words": [
+    {
+     "w": "All",
+     "t": 795.185
+    },
+    {
+     "w": "through",
+     "t": 795.573
+    },
+    {
+     "w": "2027,",
+     "t": 796.27
+    },
+    {
+     "w": "Saturn",
+     "t": 796.968
+    },
+    {
+     "w": "sits",
+     "t": 797.588
+    },
+    {
+     "w": "in",
+     "t": 798.053
+    },
+    {
+     "w": "your",
+     "t": 798.363
+    },
+    {
+     "w": "eleventh",
+     "t": 798.828
+    },
+    {
+     "w": "house.",
+     "t": 799.603
+    },
+    {
+     "w": "Friendships,",
+     "t": 800.378
+    },
+    {
+     "w": "your",
+     "t": 801.618
+    },
+    {
+     "w": "circle,",
+     "t": 802.083
+    },
+    {
+     "w": "wishes.",
+     "t": 802.936
+    }
+   ]
+  },
+  {
+   "id": "ge4",
+   "text": "It could look like some connections quietly fading, and seeing that the ones who stay are the ones who truly open doors for you.",
+   "start": 804.088,
+   "end": 813.52,
+   "words": [
+    {
+     "w": "It",
+     "t": 804.088
+    },
+    {
+     "w": "could",
+     "t": 804.329
+    },
+    {
+     "w": "look",
+     "t": 804.749
+    },
+    {
+     "w": "like",
+     "t": 805.11
+    },
+    {
+     "w": "some",
+     "t": 805.47
+    },
+    {
+     "w": "connections",
+     "t": 805.831
+    },
+    {
+     "w": "quietly",
+     "t": 806.612
+    },
+    {
+     "w": "fading,",
+     "t": 807.152
+    },
+    {
+     "w": "and",
+     "t": 807.813
+    },
+    {
+     "w": "seeing",
+     "t": 808.113
+    },
+    {
+     "w": "that",
+     "t": 808.594
+    },
+    {
+     "w": "the",
+     "t": 808.955
+    },
+    {
+     "w": "ones",
+     "t": 809.255
+    },
+    {
+     "w": "who",
+     "t": 809.615
+    },
+    {
+     "w": "stay",
+     "t": 809.916
+    },
+    {
+     "w": "are",
+     "t": 810.276
+    },
+    {
+     "w": "the",
+     "t": 810.577
+    },
+    {
+     "w": "ones",
+     "t": 810.877
+    },
+    {
+     "w": "who",
+     "t": 811.237
+    },
+    {
+     "w": "truly",
+     "t": 811.538
+    },
+    {
+     "w": "open",
+     "t": 811.958
+    },
+    {
+     "w": "doors",
+     "t": 812.319
+    },
+    {
+     "w": "for",
+     "t": 812.739
+    },
+    {
+     "w": "you.",
+     "t": 813.04
+    }
+   ]
+  },
+  {
+   "id": "ge5",
+   "text": "Finding a slow but solid place in a group or a community. A project team, a side project, a long term plan.",
+   "start": 813.82,
+   "end": 823.457,
+   "words": [
+    {
+     "w": "Finding",
+     "t": 813.82
+    },
+    {
+     "w": "a",
+     "t": 814.449
+    },
+    {
+     "w": "slow",
+     "t": 814.658
+    },
+    {
+     "w": "but",
+     "t": 815.077
+    },
+    {
+     "w": "solid",
+     "t": 815.427
+    },
+    {
+     "w": "place",
+     "t": 815.915
+    },
+    {
+     "w": "in",
+     "t": 816.404
+    },
+    {
+     "w": "a",
+     "t": 816.683
+    },
+    {
+     "w": "group",
+     "t": 816.893
+    },
+    {
+     "w": "or",
+     "t": 817.382
+    },
+    {
+     "w": "a",
+     "t": 817.661
+    },
+    {
+     "w": "community.",
+     "t": 817.871
+    },
+    {
+     "w": "A",
+     "t": 818.848
+    },
+    {
+     "w": "project",
+     "t": 819.058
+    },
+    {
+     "w": "team,",
+     "t": 819.686
+    },
+    {
+     "w": "a",
+     "t": 820.315
+    },
+    {
+     "w": "side",
+     "t": 820.524
+    },
+    {
+     "w": "project,",
+     "t": 820.943
+    },
+    {
+     "w": "a",
+     "t": 821.781
+    },
+    {
+     "w": "long",
+     "t": 821.991
+    },
+    {
+     "w": "term",
+     "t": 822.41
+    },
+    {
+     "w": "plan.",
+     "t": 822.829
+    }
+   ]
+  },
+  {
+   "id": "ge6",
+   "text": "From late July, Jupiter settles into your fourth house. Home, family, your inner world.",
+   "start": 823.757,
+   "end": 830.569,
+   "words": [
+    {
+     "w": "From",
+     "t": 823.757
+    },
+    {
+     "w": "late",
+     "t": 824.122
+    },
+    {
+     "w": "July,",
+     "t": 824.487
+    },
+    {
+     "w": "Jupiter",
+     "t": 825.034
+    },
+    {
+     "w": "settles",
+     "t": 825.582
+    },
+    {
+     "w": "into",
+     "t": 826.129
+    },
+    {
+     "w": "your",
+     "t": 826.494
+    },
+    {
+     "w": "fourth",
+     "t": 826.859
+    },
+    {
+     "w": "house.",
+     "t": 827.346
+    },
+    {
+     "w": "Home,",
+     "t": 827.954
+    },
+    {
+     "w": "family,",
+     "t": 828.501
+    },
+    {
+     "w": "your",
+     "t": 829.17
+    },
+    {
+     "w": "inner",
+     "t": 829.535
+    },
+    {
+     "w": "world.",
+     "t": 829.961
+    }
+   ]
+  },
+  {
+   "id": "ge7",
+   "text": "A change of home, a move, or a family matter finally easing. Finally saying, this is my place.",
+   "start": 830.869,
+   "end": 838.921,
+   "words": [
+    {
+     "w": "A",
+     "t": 830.869
+    },
+    {
+     "w": "change",
+     "t": 831.065
+    },
+    {
+     "w": "of",
+     "t": 831.589
+    },
+    {
+     "w": "home,",
+     "t": 831.851
+    },
+    {
+     "w": "a",
+     "t": 832.44
+    },
+    {
+     "w": "move,",
+     "t": 832.636
+    },
+    {
+     "w": "or",
+     "t": 833.226
+    },
+    {
+     "w": "a",
+     "t": 833.487
+    },
+    {
+     "w": "family",
+     "t": 833.684
+    },
+    {
+     "w": "matter",
+     "t": 834.207
+    },
+    {
+     "w": "finally",
+     "t": 834.731
+    },
+    {
+     "w": "easing.",
+     "t": 835.32
+    },
+    {
+     "w": "Finally",
+     "t": 836.04
+    },
+    {
+     "w": "saying,",
+     "t": 836.629
+    },
+    {
+     "w": "this",
+     "t": 837.35
+    },
+    {
+     "w": "is",
+     "t": 837.742
+    },
+    {
+     "w": "my",
+     "t": 838.004
+    },
+    {
+     "w": "place.",
+     "t": 838.266
+    }
+   ]
+  },
+  {
+   "id": "ge8",
+   "text": "A warning. Don't try to keep up with everyone. Saturn asks you for fewer, deeper bonds.",
+   "start": 839.221,
+   "end": 846.087,
+   "words": [
+    {
+     "w": "A",
+     "t": 839.221
+    },
+    {
+     "w": "warning.",
+     "t": 839.404
+    },
+    {
+     "w": "Don't",
+     "t": 840.14
+    },
+    {
+     "w": "try",
+     "t": 840.569
+    },
+    {
+     "w": "to",
+     "t": 840.876
+    },
+    {
+     "w": "keep",
+     "t": 841.121
+    },
+    {
+     "w": "up",
+     "t": 841.489
+    },
+    {
+     "w": "with",
+     "t": 841.734
+    },
+    {
+     "w": "everyone.",
+     "t": 842.102
+    },
+    {
+     "w": "Saturn",
+     "t": 842.899
+    },
+    {
+     "w": "asks",
+     "t": 843.389
+    },
+    {
+     "w": "you",
+     "t": 843.757
+    },
+    {
+     "w": "for",
+     "t": 844.064
+    },
+    {
+     "w": "fewer,",
+     "t": 844.37
+    },
+    {
+     "w": "deeper",
+     "t": 844.983
+    },
+    {
+     "w": "bonds.",
+     "t": 845.474
+    }
+   ]
+  },
+  {
+   "id": "ge9",
+   "text": "Your small step: make a corner at home this year that belongs only to you. The place you go when your mind goes quiet.",
+   "start": 846.387,
+   "end": 855.423,
+   "words": [
+    {
+     "w": "Your",
+     "t": 846.387
+    },
+    {
+     "w": "small",
+     "t": 846.758
+    },
+    {
+     "w": "step:",
+     "t": 847.191
+    },
+    {
+     "w": "make",
+     "t": 847.563
+    },
+    {
+     "w": "a",
+     "t": 847.934
+    },
+    {
+     "w": "corner",
+     "t": 848.12
+    },
+    {
+     "w": "at",
+     "t": 848.615
+    },
+    {
+     "w": "home",
+     "t": 848.862
+    },
+    {
+     "w": "this",
+     "t": 849.234
+    },
+    {
+     "w": "year",
+     "t": 849.605
+    },
+    {
+     "w": "that",
+     "t": 849.977
+    },
+    {
+     "w": "belongs",
+     "t": 850.348
+    },
+    {
+     "w": "only",
+     "t": 850.905
+    },
+    {
+     "w": "to",
+     "t": 851.276
+    },
+    {
+     "w": "you.",
+     "t": 851.524
+    },
+    {
+     "w": "The",
+     "t": 852.019
+    },
+    {
+     "w": "place",
+     "t": 852.328
+    },
+    {
+     "w": "you",
+     "t": 852.762
+    },
+    {
+     "w": "go",
+     "t": 853.071
+    },
+    {
+     "w": "when",
+     "t": 853.319
+    },
+    {
+     "w": "your",
+     "t": 853.69
+    },
+    {
+     "w": "mind",
+     "t": 854.061
+    },
+    {
+     "w": "goes",
+     "t": 854.433
+    },
+    {
+     "w": "quiet.",
+     "t": 854.804
+    }
+   ]
+  },
+  {
+   "id": "aq1",
+   "text": "Aquarius, you imagine a future for everyone. But in 2026, your own future went blurry.",
+   "start": 855.723,
+   "end": 863.899,
+   "words": [
+    {
+     "w": "Aquarius,",
+     "t": 855.723
+    },
+    {
+     "w": "you",
+     "t": 856.689
+    },
+    {
+     "w": "imagine",
+     "t": 857.061
+    },
+    {
+     "w": "a",
+     "t": 857.73
+    },
+    {
+     "w": "future",
+     "t": 857.953
+    },
+    {
+     "w": "for",
+     "t": 858.548
+    },
+    {
+     "w": "everyone.",
+     "t": 858.919
+    },
+    {
+     "w": "But",
+     "t": 859.886
+    },
+    {
+     "w": "in",
+     "t": 860.257
+    },
+    {
+     "w": "2026,",
+     "t": 860.555
+    },
+    {
+     "w": "your",
+     "t": 861.224
+    },
+    {
+     "w": "own",
+     "t": 861.67
+    },
+    {
+     "w": "future",
+     "t": 862.041
+    },
+    {
+     "w": "went",
+     "t": 862.636
+    },
+    {
+     "w": "blurry.",
+     "t": 863.082
+    }
+   ]
+  },
+  {
+   "id": "aq2",
+   "text": "You questioned who to trust, and who to walk with. And for a while, you chose to carry everything alone.",
+   "start": 864.199,
+   "end": 871.579,
+   "words": [
+    {
+     "w": "You",
+     "t": 864.199
+    },
+    {
+     "w": "questioned",
+     "t": 864.477
+    },
+    {
+     "w": "who",
+     "t": 865.143
+    },
+    {
+     "w": "to",
+     "t": 865.42
+    },
+    {
+     "w": "trust,",
+     "t": 865.642
+    },
+    {
+     "w": "and",
+     "t": 866.197
+    },
+    {
+     "w": "who",
+     "t": 866.474
+    },
+    {
+     "w": "to",
+     "t": 866.752
+    },
+    {
+     "w": "walk",
+     "t": 866.974
+    },
+    {
+     "w": "with.",
+     "t": 867.306
+    },
+    {
+     "w": "And",
+     "t": 867.806
+    },
+    {
+     "w": "for",
+     "t": 868.083
+    },
+    {
+     "w": "a",
+     "t": 868.361
+    },
+    {
+     "w": "while,",
+     "t": 868.527
+    },
+    {
+     "w": "you",
+     "t": 869.082
+    },
+    {
+     "w": "chose",
+     "t": 869.359
+    },
+    {
+     "w": "to",
+     "t": 869.748
+    },
+    {
+     "w": "carry",
+     "t": 869.97
+    },
+    {
+     "w": "everything",
+     "t": 870.358
+    },
+    {
+     "w": "alone.",
+     "t": 871.024
+    }
+   ]
+  },
+  {
+   "id": "aq3",
+   "text": "February sixth brings a solar eclipse right in Aquarius. So early in the year, you give yourself a new face, and a new direction.",
+   "start": 871.879,
+   "end": 882.588,
+   "words": [
+    {
+     "w": "February",
+     "t": 871.879
+    },
+    {
+     "w": "sixth",
+     "t": 872.54
+    },
+    {
+     "w": "brings",
+     "t": 873.002
+    },
+    {
+     "w": "a",
+     "t": 873.531
+    },
+    {
+     "w": "solar",
+     "t": 873.73
+    },
+    {
+     "w": "eclipse",
+     "t": 874.192
+    },
+    {
+     "w": "right",
+     "t": 874.787
+    },
+    {
+     "w": "in",
+     "t": 875.25
+    },
+    {
+     "w": "Aquarius.",
+     "t": 875.515
+    },
+    {
+     "w": "So",
+     "t": 876.374
+    },
+    {
+     "w": "early",
+     "t": 876.639
+    },
+    {
+     "w": "in",
+     "t": 877.101
+    },
+    {
+     "w": "the",
+     "t": 877.366
+    },
+    {
+     "w": "year,",
+     "t": 877.696
+    },
+    {
+     "w": "you",
+     "t": 878.291
+    },
+    {
+     "w": "give",
+     "t": 878.622
+    },
+    {
+     "w": "yourself",
+     "t": 879.018
+    },
+    {
+     "w": "a",
+     "t": 879.68
+    },
+    {
+     "w": "new",
+     "t": 879.878
+    },
+    {
+     "w": "face,",
+     "t": 880.208
+    },
+    {
+     "w": "and",
+     "t": 880.803
+    },
+    {
+     "w": "a",
+     "t": 881.134
+    },
+    {
+     "w": "new",
+     "t": 881.332
+    },
+    {
+     "w": "direction.",
+     "t": 881.663
+    }
+   ]
+  },
+  {
+   "id": "aq4",
+   "text": "Until July, Jupiter stands in your seventh house. Partnerships, one on one bonds. Standing beside the right person.",
+   "start": 882.888,
+   "end": 892.588,
+   "words": [
+    {
+     "w": "Until",
+     "t": 882.888
+    },
+    {
+     "w": "July,",
+     "t": 883.36
+    },
+    {
+     "w": "Jupiter",
+     "t": 883.966
+    },
+    {
+     "w": "stands",
+     "t": 884.572
+    },
+    {
+     "w": "in",
+     "t": 885.111
+    },
+    {
+     "w": "your",
+     "t": 885.381
+    },
+    {
+     "w": "seventh",
+     "t": 885.785
+    },
+    {
+     "w": "house.",
+     "t": 886.391
+    },
+    {
+     "w": "Partnerships,",
+     "t": 887.065
+    },
+    {
+     "w": "one",
+     "t": 888.21
+    },
+    {
+     "w": "on",
+     "t": 888.546
+    },
+    {
+     "w": "one",
+     "t": 888.816
+    },
+    {
+     "w": "bonds.",
+     "t": 889.153
+    },
+    {
+     "w": "Standing",
+     "t": 889.826
+    },
+    {
+     "w": "beside",
+     "t": 890.5
+    },
+    {
+     "w": "the",
+     "t": 891.039
+    },
+    {
+     "w": "right",
+     "t": 891.375
+    },
+    {
+     "w": "person.",
+     "t": 891.847
+    }
+   ]
+  },
+  {
+   "id": "aq5",
+   "text": "After July, it moves into your eighth house. Trust, shared resources, deep bonds.",
+   "start": 892.888,
+   "end": 899.782,
+   "words": [
+    {
+     "w": "After",
+     "t": 892.888
+    },
+    {
+     "w": "July,",
+     "t": 893.347
+    },
+    {
+     "w": "it",
+     "t": 893.938
+    },
+    {
+     "w": "moves",
+     "t": 894.201
+    },
+    {
+     "w": "into",
+     "t": 894.661
+    },
+    {
+     "w": "your",
+     "t": 895.055
+    },
+    {
+     "w": "eighth",
+     "t": 895.449
+    },
+    {
+     "w": "house.",
+     "t": 895.974
+    },
+    {
+     "w": "Trust,",
+     "t": 896.631
+    },
+    {
+     "w": "shared",
+     "t": 897.287
+    },
+    {
+     "w": "resources,",
+     "t": 897.813
+    },
+    {
+     "w": "deep",
+     "t": 898.732
+    },
+    {
+     "w": "bonds.",
+     "t": 899.126
+    }
+   ]
+  },
+  {
+   "id": "aq6",
+   "text": "It could look like starting something together with someone. Someone trusting you with something. A responsibility, an idea, an investment.",
+   "start": 900.082,
+   "end": 910.277,
+   "words": [
+    {
+     "w": "It",
+     "t": 900.082
+    },
+    {
+     "w": "could",
+     "t": 900.322
+    },
+    {
+     "w": "look",
+     "t": 900.742
+    },
+    {
+     "w": "like",
+     "t": 901.102
+    },
+    {
+     "w": "starting",
+     "t": 901.462
+    },
+    {
+     "w": "something",
+     "t": 902.061
+    },
+    {
+     "w": "together",
+     "t": 902.721
+    },
+    {
+     "w": "with",
+     "t": 903.321
+    },
+    {
+     "w": "someone.",
+     "t": 903.68
+    },
+    {
+     "w": "Someone",
+     "t": 904.4
+    },
+    {
+     "w": "trusting",
+     "t": 904.94
+    },
+    {
+     "w": "you",
+     "t": 905.539
+    },
+    {
+     "w": "with",
+     "t": 905.839
+    },
+    {
+     "w": "something.",
+     "t": 906.199
+    },
+    {
+     "w": "A",
+     "t": 907.039
+    },
+    {
+     "w": "responsibility,",
+     "t": 907.219
+    },
+    {
+     "w": "an",
+     "t": 908.358
+    },
+    {
+     "w": "idea,",
+     "t": 908.598
+    },
+    {
+     "w": "an",
+     "t": 909.138
+    },
+    {
+     "w": "investment.",
+     "t": 909.377
+    }
+   ]
+  },
+  {
+   "id": "aq7",
+   "text": "Or telling someone what you've carried inside for years, and feeling lighter.",
+   "start": 910.577,
+   "end": 915.722,
+   "words": [
+    {
+     "w": "Or",
+     "t": 910.577
+    },
+    {
+     "w": "telling",
+     "t": 910.796
+    },
+    {
+     "w": "someone",
+     "t": 911.289
+    },
+    {
+     "w": "what",
+     "t": 911.781
+    },
+    {
+     "w": "you've",
+     "t": 912.11
+    },
+    {
+     "w": "carried",
+     "t": 912.547
+    },
+    {
+     "w": "inside",
+     "t": 913.04
+    },
+    {
+     "w": "for",
+     "t": 913.478
+    },
+    {
+     "w": "years,",
+     "t": 913.752
+    },
+    {
+     "w": "and",
+     "t": 914.299
+    },
+    {
+     "w": "feeling",
+     "t": 914.573
+    },
+    {
+     "w": "lighter.",
+     "t": 915.065
+    }
+   ]
+  },
+  {
+   "id": "aq8",
+   "text": "A warning. The eighth house wants everything shared. Don't go into anything without talking about your boundaries.",
+   "start": 916.022,
+   "end": 924.21,
+   "words": [
+    {
+     "w": "A",
+     "t": 916.022
+    },
+    {
+     "w": "warning.",
+     "t": 916.2
+    },
+    {
+     "w": "The",
+     "t": 916.912
+    },
+    {
+     "w": "eighth",
+     "t": 917.209
+    },
+    {
+     "w": "house",
+     "t": 917.683
+    },
+    {
+     "w": "wants",
+     "t": 918.099
+    },
+    {
+     "w": "everything",
+     "t": 918.514
+    },
+    {
+     "w": "shared.",
+     "t": 919.226
+    },
+    {
+     "w": "Don't",
+     "t": 919.879
+    },
+    {
+     "w": "go",
+     "t": 920.294
+    },
+    {
+     "w": "into",
+     "t": 920.531
+    },
+    {
+     "w": "anything",
+     "t": 920.887
+    },
+    {
+     "w": "without",
+     "t": 921.48
+    },
+    {
+     "w": "talking",
+     "t": 922.014
+    },
+    {
+     "w": "about",
+     "t": 922.548
+    },
+    {
+     "w": "your",
+     "t": 922.964
+    },
+    {
+     "w": "boundaries.",
+     "t": 923.32
+    }
+   ]
+  },
+  {
+   "id": "aq9",
+   "text": "Your small step: once this year, say, I don't have to do this alone.",
+   "start": 924.51,
+   "end": 929.566,
+   "words": [
+    {
+     "w": "Your",
+     "t": 924.51
+    },
+    {
+     "w": "small",
+     "t": 924.854
+    },
+    {
+     "w": "step:",
+     "t": 925.257
+    },
+    {
+     "w": "once",
+     "t": 925.601
+    },
+    {
+     "w": "this",
+     "t": 925.946
+    },
+    {
+     "w": "year,",
+     "t": 926.291
+    },
+    {
+     "w": "say,",
+     "t": 926.808
+    },
+    {
+     "w": "I",
+     "t": 927.268
+    },
+    {
+     "w": "don't",
+     "t": 927.44
+    },
+    {
+     "w": "have",
+     "t": 927.842
+    },
+    {
+     "w": "to",
+     "t": 928.187
+    },
+    {
+     "w": "do",
+     "t": 928.417
+    },
+    {
+     "w": "this",
+     "t": 928.647
+    },
+    {
+     "w": "alone.",
+     "t": 928.992
+    }
+   ]
+  },
+  {
+   "id": "pi1",
+   "text": "Pisces, in 2026 some things slipped through your fingers. Time, a chance, maybe a person.",
+   "start": 929.866,
+   "end": 938.362,
+   "words": [
+    {
+     "w": "Pisces,",
+     "t": 929.866
+    },
+    {
+     "w": "in",
+     "t": 930.679
+    },
+    {
+     "w": "2026",
+     "t": 930.974
+    },
+    {
+     "w": "some",
+     "t": 931.418
+    },
+    {
+     "w": "things",
+     "t": 931.861
+    },
+    {
+     "w": "slipped",
+     "t": 932.452
+    },
+    {
+     "w": "through",
+     "t": 933.117
+    },
+    {
+     "w": "your",
+     "t": 933.782
+    },
+    {
+     "w": "fingers.",
+     "t": 934.225
+    },
+    {
+     "w": "Time,",
+     "t": 935.112
+    },
+    {
+     "w": "a",
+     "t": 935.777
+    },
+    {
+     "w": "chance,",
+     "t": 935.998
+    },
+    {
+     "w": "maybe",
+     "t": 936.811
+    },
+    {
+     "w": "a",
+     "t": 937.328
+    },
+    {
+     "w": "person.",
+     "t": 937.55
+    }
+   ]
+  },
+  {
+   "id": "pi2",
+   "text": "And inside you there's a small, quiet wish. Just once, let something stay in my hands.",
+   "start": 938.662,
+   "end": 945.714,
+   "words": [
+    {
+     "w": "And",
+     "t": 938.662
+    },
+    {
+     "w": "inside",
+     "t": 938.98
+    },
+    {
+     "w": "you",
+     "t": 939.488
+    },
+    {
+     "w": "there's",
+     "t": 939.806
+    },
+    {
+     "w": "a",
+     "t": 940.378
+    },
+    {
+     "w": "small,",
+     "t": 940.568
+    },
+    {
+     "w": "quiet",
+     "t": 941.203
+    },
+    {
+     "w": "wish.",
+     "t": 941.648
+    },
+    {
+     "w": "Just",
+     "t": 942.22
+    },
+    {
+     "w": "once,",
+     "t": 942.601
+    },
+    {
+     "w": "let",
+     "t": 943.173
+    },
+    {
+     "w": "something",
+     "t": 943.49
+    },
+    {
+     "w": "stay",
+     "t": 944.189
+    },
+    {
+     "w": "in",
+     "t": 944.57
+    },
+    {
+     "w": "my",
+     "t": 944.825
+    },
+    {
+     "w": "hands.",
+     "t": 945.079
+    }
+   ]
+  },
+  {
+   "id": "pi3",
+   "text": "From January to December, Saturn stays in your second house. Your resources, your worth, your solid ground.",
+   "start": 946.014,
+   "end": 954.406,
+   "words": [
+    {
+     "w": "From",
+     "t": 946.014
+    },
+    {
+     "w": "January",
+     "t": 946.387
+    },
+    {
+     "w": "to",
+     "t": 946.946
+    },
+    {
+     "w": "December,",
+     "t": 947.195
+    },
+    {
+     "w": "Saturn",
+     "t": 948.003
+    },
+    {
+     "w": "stays",
+     "t": 948.501
+    },
+    {
+     "w": "in",
+     "t": 948.936
+    },
+    {
+     "w": "your",
+     "t": 949.184
+    },
+    {
+     "w": "second",
+     "t": 949.557
+    },
+    {
+     "w": "house.",
+     "t": 950.055
+    },
+    {
+     "w": "Your",
+     "t": 950.676
+    },
+    {
+     "w": "resources,",
+     "t": 951.049
+    },
+    {
+     "w": "your",
+     "t": 951.92
+    },
+    {
+     "w": "worth,",
+     "t": 952.293
+    },
+    {
+     "w": "your",
+     "t": 952.914
+    },
+    {
+     "w": "solid",
+     "t": 953.287
+    },
+    {
+     "w": "ground.",
+     "t": 953.722
+    }
+   ]
+  },
+  {
+   "id": "pi4",
+   "text": "It could look like keeping a budget, maybe your first, and finding that it calms you instead of scaring you.",
+   "start": 954.706,
+   "end": 962.403,
+   "words": [
+    {
+     "w": "It",
+     "t": 954.706
+    },
+    {
+     "w": "could",
+     "t": 954.934
+    },
+    {
+     "w": "look",
+     "t": 955.333
+    },
+    {
+     "w": "like",
+     "t": 955.675
+    },
+    {
+     "w": "keeping",
+     "t": 956.017
+    },
+    {
+     "w": "a",
+     "t": 956.53
+    },
+    {
+     "w": "budget,",
+     "t": 956.701
+    },
+    {
+     "w": "maybe",
+     "t": 957.329
+    },
+    {
+     "w": "your",
+     "t": 957.728
+    },
+    {
+     "w": "first,",
+     "t": 958.07
+    },
+    {
+     "w": "and",
+     "t": 958.64
+    },
+    {
+     "w": "finding",
+     "t": 958.925
+    },
+    {
+     "w": "that",
+     "t": 959.438
+    },
+    {
+     "w": "it",
+     "t": 959.78
+    },
+    {
+     "w": "calms",
+     "t": 960.008
+    },
+    {
+     "w": "you",
+     "t": 960.407
+    },
+    {
+     "w": "instead",
+     "t": 960.692
+    },
+    {
+     "w": "of",
+     "t": 961.205
+    },
+    {
+     "w": "scaring",
+     "t": 961.433
+    },
+    {
+     "w": "you.",
+     "t": 961.946
+    }
+   ]
+  },
+  {
+   "id": "pi5",
+   "text": "Turning a talent you've put off for a long time into small, real work. And watching it grow, slowly.",
+   "start": 962.703,
+   "end": 970.688,
+   "words": [
+    {
+     "w": "Turning",
+     "t": 962.703
+    },
+    {
+     "w": "a",
+     "t": 963.264
+    },
+    {
+     "w": "talent",
+     "t": 963.451
+    },
+    {
+     "w": "you've",
+     "t": 963.95
+    },
+    {
+     "w": "put",
+     "t": 964.449
+    },
+    {
+     "w": "off",
+     "t": 964.761
+    },
+    {
+     "w": "for",
+     "t": 965.073
+    },
+    {
+     "w": "a",
+     "t": 965.385
+    },
+    {
+     "w": "long",
+     "t": 965.572
+    },
+    {
+     "w": "time",
+     "t": 965.947
+    },
+    {
+     "w": "into",
+     "t": 966.321
+    },
+    {
+     "w": "small,",
+     "t": 966.695
+    },
+    {
+     "w": "real",
+     "t": 967.319
+    },
+    {
+     "w": "work.",
+     "t": 967.693
+    },
+    {
+     "w": "And",
+     "t": 968.255
+    },
+    {
+     "w": "watching",
+     "t": 968.567
+    },
+    {
+     "w": "it",
+     "t": 969.191
+    },
+    {
+     "w": "grow,",
+     "t": 969.44
+    },
+    {
+     "w": "slowly.",
+     "t": 970.002
+    }
+   ]
+  },
+  {
+   "id": "pi6",
+   "text": "Then from late July, Jupiter joins your seventh house. Partnerships. Someone is beside you. A partner in work, a partner in life, someone who backs you.",
+   "start": 970.988,
+   "end": 983.544,
+   "words": [
+    {
+     "w": "Then",
+     "t": 970.988
+    },
+    {
+     "w": "from",
+     "t": 971.378
+    },
+    {
+     "w": "late",
+     "t": 971.769
+    },
+    {
+     "w": "July,",
+     "t": 972.159
+    },
+    {
+     "w": "Jupiter",
+     "t": 972.745
+    },
+    {
+     "w": "joins",
+     "t": 973.33
+    },
+    {
+     "w": "your",
+     "t": 973.785
+    },
+    {
+     "w": "seventh",
+     "t": 974.176
+    },
+    {
+     "w": "house.",
+     "t": 974.761
+    },
+    {
+     "w": "Partnerships.",
+     "t": 975.412
+    },
+    {
+     "w": "Someone",
+     "t": 976.518
+    },
+    {
+     "w": "is",
+     "t": 977.103
+    },
+    {
+     "w": "beside",
+     "t": 977.364
+    },
+    {
+     "w": "you.",
+     "t": 977.884
+    },
+    {
+     "w": "A",
+     "t": 978.405
+    },
+    {
+     "w": "partner",
+     "t": 978.6
+    },
+    {
+     "w": "in",
+     "t": 979.185
+    },
+    {
+     "w": "work,",
+     "t": 979.446
+    },
+    {
+     "w": "a",
+     "t": 980.031
+    },
+    {
+     "w": "partner",
+     "t": 980.226
+    },
+    {
+     "w": "in",
+     "t": 980.812
+    },
+    {
+     "w": "life,",
+     "t": 981.072
+    },
+    {
+     "w": "someone",
+     "t": 981.658
+    },
+    {
+     "w": "who",
+     "t": 982.243
+    },
+    {
+     "w": "backs",
+     "t": 982.568
+    },
+    {
+     "w": "you.",
+     "t": 983.024
+    }
+   ]
+  },
+  {
+   "id": "pi7",
+   "text": "This year abundance may not arrive in a flashy way. It may not arrive fast. But it arrives brick by brick. And it stays.",
+   "start": 983.844,
+   "end": 993.445,
+   "words": [
+    {
+     "w": "This",
+     "t": 983.844
+    },
+    {
+     "w": "year",
+     "t": 984.221
+    },
+    {
+     "w": "abundance",
+     "t": 984.597
+    },
+    {
+     "w": "may",
+     "t": 985.287
+    },
+    {
+     "w": "not",
+     "t": 985.601
+    },
+    {
+     "w": "arrive",
+     "t": 985.915
+    },
+    {
+     "w": "in",
+     "t": 986.417
+    },
+    {
+     "w": "a",
+     "t": 986.668
+    },
+    {
+     "w": "flashy",
+     "t": 986.856
+    },
+    {
+     "w": "way.",
+     "t": 987.358
+    },
+    {
+     "w": "It",
+     "t": 987.86
+    },
+    {
+     "w": "may",
+     "t": 988.111
+    },
+    {
+     "w": "not",
+     "t": 988.425
+    },
+    {
+     "w": "arrive",
+     "t": 988.739
+    },
+    {
+     "w": "fast.",
+     "t": 989.241
+    },
+    {
+     "w": "But",
+     "t": 989.805
+    },
+    {
+     "w": "it",
+     "t": 990.119
+    },
+    {
+     "w": "arrives",
+     "t": 990.37
+    },
+    {
+     "w": "brick",
+     "t": 990.935
+    },
+    {
+     "w": "by",
+     "t": 991.374
+    },
+    {
+     "w": "brick.",
+     "t": 991.625
+    },
+    {
+     "w": "And",
+     "t": 992.252
+    },
+    {
+     "w": "it",
+     "t": 992.566
+    },
+    {
+     "w": "stays.",
+     "t": 992.817
+    }
+   ]
+  },
+  {
+   "id": "pi8",
+   "text": "A warning. While you try to save everyone, don't give away your own bricks.",
+   "start": 993.745,
+   "end": 998.846,
+   "words": [
+    {
+     "w": "A",
+     "t": 993.745
+    },
+    {
+     "w": "warning.",
+     "t": 993.904
+    },
+    {
+     "w": "While",
+     "t": 994.542
+    },
+    {
+     "w": "you",
+     "t": 994.914
+    },
+    {
+     "w": "try",
+     "t": 995.179
+    },
+    {
+     "w": "to",
+     "t": 995.445
+    },
+    {
+     "w": "save",
+     "t": 995.658
+    },
+    {
+     "w": "everyone,",
+     "t": 995.976
+    },
+    {
+     "w": "don't",
+     "t": 996.667
+    },
+    {
+     "w": "give",
+     "t": 997.039
+    },
+    {
+     "w": "away",
+     "t": 997.358
+    },
+    {
+     "w": "your",
+     "t": 997.677
+    },
+    {
+     "w": "own",
+     "t": 997.996
+    },
+    {
+     "w": "bricks.",
+     "t": 998.261
+    }
+   ]
+  },
+  {
+   "id": "pi9",
+   "text": "Your small step: every month this year, set something aside just for you. An hour, a saving, a silence.",
+   "start": 999.146,
+   "end": 1007.631,
+   "words": [
+    {
+     "w": "Your",
+     "t": 999.146
+    },
+    {
+     "w": "small",
+     "t": 999.532
+    },
+    {
+     "w": "step:",
+     "t": 999.982
+    },
+    {
+     "w": "every",
+     "t": 1000.367
+    },
+    {
+     "w": "month",
+     "t": 1000.817
+    },
+    {
+     "w": "this",
+     "t": 1001.267
+    },
+    {
+     "w": "year,",
+     "t": 1001.653
+    },
+    {
+     "w": "set",
+     "t": 1002.231
+    },
+    {
+     "w": "something",
+     "t": 1002.553
+    },
+    {
+     "w": "aside",
+     "t": 1003.26
+    },
+    {
+     "w": "just",
+     "t": 1003.71
+    },
+    {
+     "w": "for",
+     "t": 1004.095
+    },
+    {
+     "w": "you.",
+     "t": 1004.417
+    },
+    {
+     "w": "An",
+     "t": 1004.931
+    },
+    {
+     "w": "hour,",
+     "t": 1005.188
+    },
+    {
+     "w": "a",
+     "t": 1005.767
+    },
+    {
+     "w": "saving,",
+     "t": 1005.959
+    },
+    {
+     "w": "a",
+     "t": 1006.666
+    },
+    {
+     "w": "silence.",
+     "t": 1006.859
+    }
+   ]
+  },
+  {
+   "id": "le10",
+   "text": "And as I promised. Leo, we're back to you.",
+   "start": 1007.931,
+   "end": 1011.108,
+   "words": [
+    {
+     "w": "And",
+     "t": 1007.931
+    },
+    {
+     "w": "as",
+     "t": 1008.205
+    },
+    {
+     "w": "I",
+     "t": 1008.424
+    },
+    {
+     "w": "promised.",
+     "t": 1008.588
+    },
+    {
+     "w": "Leo,",
+     "t": 1009.3
+    },
+    {
+     "w": "we're",
+     "t": 1009.739
+    },
+    {
+     "w": "back",
+     "t": 1010.122
+    },
+    {
+     "w": "to",
+     "t": 1010.451
+    },
+    {
+     "w": "you.",
+     "t": 1010.67
+    }
+   ]
+  },
+  {
+   "id": "le11",
+   "text": "When Jupiter leaves Leo on July twenty-sixth, it steps into your second house. Your resources and your worth.",
+   "start": 1011.408,
+   "end": 1020.334,
+   "words": [
+    {
+     "w": "When",
+     "t": 1011.408
+    },
+    {
+     "w": "Jupiter",
+     "t": 1011.811
+    },
+    {
+     "w": "leaves",
+     "t": 1012.415
+    },
+    {
+     "w": "Leo",
+     "t": 1012.952
+    },
+    {
+     "w": "on",
+     "t": 1013.288
+    },
+    {
+     "w": "July",
+     "t": 1013.556
+    },
+    {
+     "w": "twenty-sixth,",
+     "t": 1013.959
+    },
+    {
+     "w": "it",
+     "t": 1015.032
+    },
+    {
+     "w": "steps",
+     "t": 1015.301
+    },
+    {
+     "w": "into",
+     "t": 1015.771
+    },
+    {
+     "w": "your",
+     "t": 1016.173
+    },
+    {
+     "w": "second",
+     "t": 1016.576
+    },
+    {
+     "w": "house.",
+     "t": 1017.113
+    },
+    {
+     "w": "Your",
+     "t": 1017.784
+    },
+    {
+     "w": "resources",
+     "t": 1018.186
+    },
+    {
+     "w": "and",
+     "t": 1018.925
+    },
+    {
+     "w": "your",
+     "t": 1019.26
+    },
+    {
+     "w": "worth.",
+     "t": 1019.663
+    }
+   ]
+  },
+  {
+   "id": "le12",
+   "text": "And August second brings a solar eclipse right in Leo.",
+   "start": 1020.634,
+   "end": 1024.81,
+   "words": [
+    {
+     "w": "And",
+     "t": 1020.634
+    },
+    {
+     "w": "August",
+     "t": 1020.946
+    },
+    {
+     "w": "second",
+     "t": 1021.444
+    },
+    {
+     "w": "brings",
+     "t": 1021.943
+    },
+    {
+     "w": "a",
+     "t": 1022.442
+    },
+    {
+     "w": "solar",
+     "t": 1022.629
+    },
+    {
+     "w": "eclipse",
+     "t": 1023.065
+    },
+    {
+     "w": "right",
+     "t": 1023.626
+    },
+    {
+     "w": "in",
+     "t": 1024.062
+    },
+    {
+     "w": "Leo.",
+     "t": 1024.311
+    }
+   ]
+  },
+  {
+   "id": "le13",
+   "text": "In the first half, you showed yourself. In the second half, you start to see what it brings back.",
+   "start": 1025.11,
+   "end": 1031.77,
+   "words": [
+    {
+     "w": "In",
+     "t": 1025.11
+    },
+    {
+     "w": "the",
+     "t": 1025.323
+    },
+    {
+     "w": "first",
+     "t": 1025.59
+    },
+    {
+     "w": "half,",
+     "t": 1025.963
+    },
+    {
+     "w": "you",
+     "t": 1026.442
+    },
+    {
+     "w": "showed",
+     "t": 1026.708
+    },
+    {
+     "w": "yourself.",
+     "t": 1027.135
+    },
+    {
+     "w": "In",
+     "t": 1027.827
+    },
+    {
+     "w": "the",
+     "t": 1028.04
+    },
+    {
+     "w": "second",
+     "t": 1028.307
+    },
+    {
+     "w": "half,",
+     "t": 1028.733
+    },
+    {
+     "w": "you",
+     "t": 1029.212
+    },
+    {
+     "w": "start",
+     "t": 1029.479
+    },
+    {
+     "w": "to",
+     "t": 1029.852
+    },
+    {
+     "w": "see",
+     "t": 1030.065
+    },
+    {
+     "w": "what",
+     "t": 1030.331
+    },
+    {
+     "w": "it",
+     "t": 1030.651
+    },
+    {
+     "w": "brings",
+     "t": 1030.864
+    },
+    {
+     "w": "back.",
+     "t": 1031.29
+    }
+   ]
+  },
+  {
+   "id": "le14",
+   "text": "It could look like the thing you started in the first half turning into a new door for your work, an offer, a reward. Or simply renegotiating something, because now you know your worth.",
+   "start": 1032.07,
+   "end": 1046.169,
+   "words": [
+    {
+     "w": "It",
+     "t": 1032.07
+    },
+    {
+     "w": "could",
+     "t": 1032.315
+    },
+    {
+     "w": "look",
+     "t": 1032.744
+    },
+    {
+     "w": "like",
+     "t": 1033.112
+    },
+    {
+     "w": "the",
+     "t": 1033.48
+    },
+    {
+     "w": "thing",
+     "t": 1033.786
+    },
+    {
+     "w": "you",
+     "t": 1034.215
+    },
+    {
+     "w": "started",
+     "t": 1034.522
+    },
+    {
+     "w": "in",
+     "t": 1035.073
+    },
+    {
+     "w": "the",
+     "t": 1035.319
+    },
+    {
+     "w": "first",
+     "t": 1035.625
+    },
+    {
+     "w": "half",
+     "t": 1036.054
+    },
+    {
+     "w": "turning",
+     "t": 1036.422
+    },
+    {
+     "w": "into",
+     "t": 1036.974
+    },
+    {
+     "w": "a",
+     "t": 1037.342
+    },
+    {
+     "w": "new",
+     "t": 1037.526
+    },
+    {
+     "w": "door",
+     "t": 1037.832
+    },
+    {
+     "w": "for",
+     "t": 1038.2
+    },
+    {
+     "w": "your",
+     "t": 1038.506
+    },
+    {
+     "w": "work,",
+     "t": 1038.874
+    },
+    {
+     "w": "an",
+     "t": 1039.426
+    },
+    {
+     "w": "offer,",
+     "t": 1039.671
+    },
+    {
+     "w": "a",
+     "t": 1040.284
+    },
+    {
+     "w": "reward.",
+     "t": 1040.468
+    },
+    {
+     "w": "Or",
+     "t": 1041.142
+    },
+    {
+     "w": "simply",
+     "t": 1041.388
+    },
+    {
+     "w": "renegotiating",
+     "t": 1041.878
+    },
+    {
+     "w": "something,",
+     "t": 1042.798
+    },
+    {
+     "w": "because",
+     "t": 1043.656
+    },
+    {
+     "w": "now",
+     "t": 1044.208
+    },
+    {
+     "w": "you",
+     "t": 1044.514
+    },
+    {
+     "w": "know",
+     "t": 1044.821
+    },
+    {
+     "w": "your",
+     "t": 1045.189
+    },
+    {
+     "w": "worth.",
+     "t": 1045.556
+    }
+   ]
+  },
+  {
+   "id": "le15",
+   "text": "So is Leo the sign that gets the knock twice? Almost. Your second door comes with the eclipse in August, but in the first half the guest stayed with you, not with your resources. There's one sign that sits in two houses of abundance all year long.",
+   "start": 1046.469,
+   "end": 1066.355,
+   "words": [
+    {
+     "w": "So",
+     "t": 1046.469
+    },
+    {
+     "w": "is",
+     "t": 1046.728
+    },
+    {
+     "w": "Leo",
+     "t": 1046.988
+    },
+    {
+     "w": "the",
+     "t": 1047.311
+    },
+    {
+     "w": "sign",
+     "t": 1047.635
+    },
+    {
+     "w": "that",
+     "t": 1048.024
+    },
+    {
+     "w": "gets",
+     "t": 1048.413
+    },
+    {
+     "w": "the",
+     "t": 1048.801
+    },
+    {
+     "w": "knock",
+     "t": 1049.125
+    },
+    {
+     "w": "twice?",
+     "t": 1049.579
+    },
+    {
+     "w": "Almost.",
+     "t": 1050.226
+    },
+    {
+     "w": "Your",
+     "t": 1050.939
+    },
+    {
+     "w": "second",
+     "t": 1051.327
+    },
+    {
+     "w": "door",
+     "t": 1051.846
+    },
+    {
+     "w": "comes",
+     "t": 1052.234
+    },
+    {
+     "w": "with",
+     "t": 1052.688
+    },
+    {
+     "w": "the",
+     "t": 1053.076
+    },
+    {
+     "w": "eclipse",
+     "t": 1053.4
+    },
+    {
+     "w": "in",
+     "t": 1053.983
+    },
+    {
+     "w": "August,",
+     "t": 1054.242
+    },
+    {
+     "w": "but",
+     "t": 1054.955
+    },
+    {
+     "w": "in",
+     "t": 1055.279
+    },
+    {
+     "w": "the",
+     "t": 1055.538
+    },
+    {
+     "w": "first",
+     "t": 1055.862
+    },
+    {
+     "w": "half",
+     "t": 1056.315
+    },
+    {
+     "w": "the",
+     "t": 1056.704
+    },
+    {
+     "w": "guest",
+     "t": 1057.028
+    },
+    {
+     "w": "stayed",
+     "t": 1057.481
+    },
+    {
+     "w": "with",
+     "t": 1057.999
+    },
+    {
+     "w": "you,",
+     "t": 1058.388
+    },
+    {
+     "w": "not",
+     "t": 1058.906
+    },
+    {
+     "w": "with",
+     "t": 1059.23
+    },
+    {
+     "w": "your",
+     "t": 1059.618
+    },
+    {
+     "w": "resources.",
+     "t": 1060.007
+    },
+    {
+     "w": "There's",
+     "t": 1060.914
+    },
+    {
+     "w": "one",
+     "t": 1061.497
+    },
+    {
+     "w": "sign",
+     "t": 1061.821
+    },
+    {
+     "w": "that",
+     "t": 1062.209
+    },
+    {
+     "w": "sits",
+     "t": 1062.598
+    },
+    {
+     "w": "in",
+     "t": 1062.987
+    },
+    {
+     "w": "two",
+     "t": 1063.246
+    },
+    {
+     "w": "houses",
+     "t": 1063.57
+    },
+    {
+     "w": "of",
+     "t": 1064.088
+    },
+    {
+     "w": "abundance",
+     "t": 1064.347
+    },
+    {
+     "w": "all",
+     "t": 1065.059
+    },
+    {
+     "w": "year",
+     "t": 1065.383
+    },
+    {
+     "w": "long.",
+     "t": 1065.772
+    }
+   ]
+  },
+  {
+   "id": "fi1",
+   "text": "All year, in both halves, only one sign has Jupiter in a house of abundance.",
+   "start": 1066.655,
+   "end": 1072.649,
+   "words": [
+    {
+     "w": "All",
+     "t": 1066.655
+    },
+    {
+     "w": "year,",
+     "t": 1066.961
+    },
+    {
+     "w": "in",
+     "t": 1067.511
+    },
+    {
+     "w": "both",
+     "t": 1067.756
+    },
+    {
+     "w": "halves,",
+     "t": 1068.123
+    },
+    {
+     "w": "only",
+     "t": 1068.796
+    },
+    {
+     "w": "one",
+     "t": 1069.163
+    },
+    {
+     "w": "sign",
+     "t": 1069.469
+    },
+    {
+     "w": "has",
+     "t": 1069.836
+    },
+    {
+     "w": "Jupiter",
+     "t": 1070.141
+    },
+    {
+     "w": "in",
+     "t": 1070.692
+    },
+    {
+     "w": "a",
+     "t": 1070.937
+    },
+    {
+     "w": "house",
+     "t": 1071.12
+    },
+    {
+     "w": "of",
+     "t": 1071.548
+    },
+    {
+     "w": "abundance.",
+     "t": 1071.793
+    }
+   ]
+  },
+  {
+   "id": "fi2",
+   "text": "Scorpio.",
+   "start": 1072.949,
+   "end": 1073.849,
+   "words": [
+    {
+     "w": "Scorpio.",
+     "t": 1072.949
+    }
+   ]
+  },
+  {
+   "id": "fi3",
+   "text": "Scorpio, for a long time you've worked where no one could see. Nobody really knows how hard you've fought.",
+   "start": 1074.149,
+   "end": 1081.74,
+   "words": [
+    {
+     "w": "Scorpio,",
+     "t": 1074.149
+    },
+    {
+     "w": "for",
+     "t": 1074.839
+    },
+    {
+     "w": "a",
+     "t": 1075.127
+    },
+    {
+     "w": "long",
+     "t": 1075.3
+    },
+    {
+     "w": "time",
+     "t": 1075.645
+    },
+    {
+     "w": "you've",
+     "t": 1075.99
+    },
+    {
+     "w": "worked",
+     "t": 1076.45
+    },
+    {
+     "w": "where",
+     "t": 1076.91
+    },
+    {
+     "w": "no",
+     "t": 1077.312
+    },
+    {
+     "w": "one",
+     "t": 1077.542
+    },
+    {
+     "w": "could",
+     "t": 1077.83
+    },
+    {
+     "w": "see.",
+     "t": 1078.232
+    },
+    {
+     "w": "Nobody",
+     "t": 1078.692
+    },
+    {
+     "w": "really",
+     "t": 1079.153
+    },
+    {
+     "w": "knows",
+     "t": 1079.613
+    },
+    {
+     "w": "how",
+     "t": 1080.015
+    },
+    {
+     "w": "hard",
+     "t": 1080.303
+    },
+    {
+     "w": "you've",
+     "t": 1080.648
+    },
+    {
+     "w": "fought.",
+     "t": 1081.108
+    }
+   ]
+  },
+  {
+   "id": "fi4",
+   "text": "In 2026 you asked yourself more than once, is it worth it? There was a night you thought about letting go. But you didn't.",
+   "start": 1082.04,
+   "end": 1092.564,
+   "words": [
+    {
+     "w": "In",
+     "t": 1082.04
+    },
+    {
+     "w": "2026",
+     "t": 1082.312
+    },
+    {
+     "w": "you",
+     "t": 1082.719
+    },
+    {
+     "w": "asked",
+     "t": 1083.059
+    },
+    {
+     "w": "yourself",
+     "t": 1083.534
+    },
+    {
+     "w": "more",
+     "t": 1084.213
+    },
+    {
+     "w": "than",
+     "t": 1084.62
+    },
+    {
+     "w": "once,",
+     "t": 1085.028
+    },
+    {
+     "w": "is",
+     "t": 1085.639
+    },
+    {
+     "w": "it",
+     "t": 1085.91
+    },
+    {
+     "w": "worth",
+     "t": 1086.182
+    },
+    {
+     "w": "it?",
+     "t": 1086.657
+    },
+    {
+     "w": "There",
+     "t": 1087.132
+    },
+    {
+     "w": "was",
+     "t": 1087.608
+    },
+    {
+     "w": "a",
+     "t": 1087.947
+    },
+    {
+     "w": "night",
+     "t": 1088.151
+    },
+    {
+     "w": "you",
+     "t": 1088.626
+    },
+    {
+     "w": "thought",
+     "t": 1088.965
+    },
+    {
+     "w": "about",
+     "t": 1089.576
+    },
+    {
+     "w": "letting",
+     "t": 1090.052
+    },
+    {
+     "w": "go.",
+     "t": 1090.663
+    },
+    {
+     "w": "But",
+     "t": 1091.138
+    },
+    {
+     "w": "you",
+     "t": 1091.477
+    },
+    {
+     "w": "didn't.",
+     "t": 1091.817
+    }
+   ]
+  },
+  {
+   "id": "fi5",
+   "text": "From January to July, Jupiter crosses your tenth house. Career, visibility, your name.",
+   "start": 1092.864,
+   "end": 1100.153,
+   "words": [
+    {
+     "w": "From",
+     "t": 1092.864
+    },
+    {
+     "w": "January",
+     "t": 1093.261
+    },
+    {
+     "w": "to",
+     "t": 1093.858
+    },
+    {
+     "w": "July,",
+     "t": 1094.123
+    },
+    {
+     "w": "Jupiter",
+     "t": 1094.719
+    },
+    {
+     "w": "crosses",
+     "t": 1095.316
+    },
+    {
+     "w": "your",
+     "t": 1095.912
+    },
+    {
+     "w": "tenth",
+     "t": 1096.31
+    },
+    {
+     "w": "house.",
+     "t": 1096.774
+    },
+    {
+     "w": "Career,",
+     "t": 1097.436
+    },
+    {
+     "w": "visibility,",
+     "t": 1098.165
+    },
+    {
+     "w": "your",
+     "t": 1099.159
+    },
+    {
+     "w": "name.",
+     "t": 1099.557
+    }
+   ]
+  },
+  {
+   "id": "fi6",
+   "text": "It could look like the work you've done quietly for years finally being noticed. A conversation about a promotion, a more visible role, your name at the top of a project.",
+   "start": 1100.453,
+   "end": 1114.273,
+   "words": [
+    {
+     "w": "It",
+     "t": 1100.453
+    },
+    {
+     "w": "could",
+     "t": 1100.717
+    },
+    {
+     "w": "look",
+     "t": 1101.177
+    },
+    {
+     "w": "like",
+     "t": 1101.572
+    },
+    {
+     "w": "the",
+     "t": 1101.967
+    },
+    {
+     "w": "work",
+     "t": 1102.296
+    },
+    {
+     "w": "you've",
+     "t": 1102.691
+    },
+    {
+     "w": "done",
+     "t": 1103.217
+    },
+    {
+     "w": "quietly",
+     "t": 1103.612
+    },
+    {
+     "w": "for",
+     "t": 1104.204
+    },
+    {
+     "w": "years",
+     "t": 1104.533
+    },
+    {
+     "w": "finally",
+     "t": 1104.994
+    },
+    {
+     "w": "being",
+     "t": 1105.586
+    },
+    {
+     "w": "noticed.",
+     "t": 1106.047
+    },
+    {
+     "w": "A",
+     "t": 1106.837
+    },
+    {
+     "w": "conversation",
+     "t": 1107.034
+    },
+    {
+     "w": "about",
+     "t": 1107.955
+    },
+    {
+     "w": "a",
+     "t": 1108.416
+    },
+    {
+     "w": "promotion,",
+     "t": 1108.614
+    },
+    {
+     "w": "a",
+     "t": 1109.535
+    },
+    {
+     "w": "more",
+     "t": 1109.732
+    },
+    {
+     "w": "visible",
+     "t": 1110.127
+    },
+    {
+     "w": "role,",
+     "t": 1110.719
+    },
+    {
+     "w": "your",
+     "t": 1111.312
+    },
+    {
+     "w": "name",
+     "t": 1111.707
+    },
+    {
+     "w": "at",
+     "t": 1112.101
+    },
+    {
+     "w": "the",
+     "t": 1112.365
+    },
+    {
+     "w": "top",
+     "t": 1112.694
+    },
+    {
+     "w": "of",
+     "t": 1113.023
+    },
+    {
+     "w": "a",
+     "t": 1113.286
+    },
+    {
+     "w": "project.",
+     "t": 1113.483
+    }
+   ]
+  },
+  {
+   "id": "fi7",
+   "text": "Then, from late July, it enters your eleventh house. Support, community, wishes.",
+   "start": 1114.573,
+   "end": 1121.205,
+   "words": [
+    {
+     "w": "Then,",
+     "t": 1114.573
+    },
+    {
+     "w": "from",
+     "t": 1115.141
+    },
+    {
+     "w": "late",
+     "t": 1115.52
+    },
+    {
+     "w": "July,",
+     "t": 1115.899
+    },
+    {
+     "w": "it",
+     "t": 1116.468
+    },
+    {
+     "w": "enters",
+     "t": 1116.72
+    },
+    {
+     "w": "your",
+     "t": 1117.226
+    },
+    {
+     "w": "eleventh",
+     "t": 1117.605
+    },
+    {
+     "w": "house.",
+     "t": 1118.236
+    },
+    {
+     "w": "Support,",
+     "t": 1118.868
+    },
+    {
+     "w": "community,",
+     "t": 1119.626
+    },
+    {
+     "w": "wishes.",
+     "t": 1120.51
+    }
+   ]
+  },
+  {
+   "id": "fi8",
+   "text": "And that could look like this. Being seen starts to bring something back. The right people find you. A team, a circle, someone who opens a door.",
+   "start": 1121.505,
+   "end": 1132.46,
+   "words": [
+    {
+     "w": "And",
+     "t": 1121.505
+    },
+    {
+     "w": "that",
+     "t": 1121.803
+    },
+    {
+     "w": "could",
+     "t": 1122.16
+    },
+    {
+     "w": "look",
+     "t": 1122.576
+    },
+    {
+     "w": "like",
+     "t": 1122.934
+    },
+    {
+     "w": "this.",
+     "t": 1123.291
+    },
+    {
+     "w": "Being",
+     "t": 1123.827
+    },
+    {
+     "w": "seen",
+     "t": 1124.244
+    },
+    {
+     "w": "starts",
+     "t": 1124.601
+    },
+    {
+     "w": "to",
+     "t": 1125.077
+    },
+    {
+     "w": "bring",
+     "t": 1125.315
+    },
+    {
+     "w": "something",
+     "t": 1125.732
+    },
+    {
+     "w": "back.",
+     "t": 1126.387
+    },
+    {
+     "w": "The",
+     "t": 1126.923
+    },
+    {
+     "w": "right",
+     "t": 1127.22
+    },
+    {
+     "w": "people",
+     "t": 1127.637
+    },
+    {
+     "w": "find",
+     "t": 1128.113
+    },
+    {
+     "w": "you.",
+     "t": 1128.471
+    },
+    {
+     "w": "A",
+     "t": 1128.947
+    },
+    {
+     "w": "team,",
+     "t": 1129.125
+    },
+    {
+     "w": "a",
+     "t": 1129.661
+    },
+    {
+     "w": "circle,",
+     "t": 1129.84
+    },
+    {
+     "w": "someone",
+     "t": 1130.495
+    },
+    {
+     "w": "who",
+     "t": 1131.031
+    },
+    {
+     "w": "opens",
+     "t": 1131.328
+    },
+    {
+     "w": "a",
+     "t": 1131.745
+    },
+    {
+     "w": "door.",
+     "t": 1131.924
+    }
+   ]
+  },
+  {
+   "id": "fi9",
+   "text": "And on September second, Mars enters your sign and stays until mid October. Your month to move. The weeks your courage is at its highest.",
+   "start": 1132.76,
+   "end": 1144.725,
+   "words": [
+    {
+     "w": "And",
+     "t": 1132.76
+    },
+    {
+     "w": "on",
+     "t": 1133.109
+    },
+    {
+     "w": "September",
+     "t": 1133.389
+    },
+    {
+     "w": "second,",
+     "t": 1134.159
+    },
+    {
+     "w": "Mars",
+     "t": 1134.929
+    },
+    {
+     "w": "enters",
+     "t": 1135.349
+    },
+    {
+     "w": "your",
+     "t": 1135.908
+    },
+    {
+     "w": "sign",
+     "t": 1136.328
+    },
+    {
+     "w": "and",
+     "t": 1136.748
+    },
+    {
+     "w": "stays",
+     "t": 1137.098
+    },
+    {
+     "w": "until",
+     "t": 1137.588
+    },
+    {
+     "w": "mid",
+     "t": 1138.078
+    },
+    {
+     "w": "October.",
+     "t": 1138.427
+    },
+    {
+     "w": "Your",
+     "t": 1139.267
+    },
+    {
+     "w": "month",
+     "t": 1139.687
+    },
+    {
+     "w": "to",
+     "t": 1140.177
+    },
+    {
+     "w": "move.",
+     "t": 1140.457
+    },
+    {
+     "w": "The",
+     "t": 1141.086
+    },
+    {
+     "w": "weeks",
+     "t": 1141.436
+    },
+    {
+     "w": "your",
+     "t": 1141.926
+    },
+    {
+     "w": "courage",
+     "t": 1142.346
+    },
+    {
+     "w": "is",
+     "t": 1142.976
+    },
+    {
+     "w": "at",
+     "t": 1143.256
+    },
+    {
+     "w": "its",
+     "t": 1143.536
+    },
+    {
+     "w": "highest.",
+     "t": 1143.885
+    }
+   ]
+  },
+  {
+   "id": "fi10",
+   "text": "But there's one condition. No hiding. The door is open, but walking in is up to you.",
+   "start": 1145.025,
+   "end": 1151.546,
+   "words": [
+    {
+     "w": "But",
+     "t": 1145.025
+    },
+    {
+     "w": "there's",
+     "t": 1145.322
+    },
+    {
+     "w": "one",
+     "t": 1145.855
+    },
+    {
+     "w": "condition.",
+     "t": 1146.152
+    },
+    {
+     "w": "No",
+     "t": 1146.981
+    },
+    {
+     "w": "hiding.",
+     "t": 1147.219
+    },
+    {
+     "w": "The",
+     "t": 1147.871
+    },
+    {
+     "w": "door",
+     "t": 1148.167
+    },
+    {
+     "w": "is",
+     "t": 1148.523
+    },
+    {
+     "w": "open,",
+     "t": 1148.76
+    },
+    {
+     "w": "but",
+     "t": 1149.293
+    },
+    {
+     "w": "walking",
+     "t": 1149.59
+    },
+    {
+     "w": "in",
+     "t": 1150.123
+    },
+    {
+     "w": "is",
+     "t": 1150.361
+    },
+    {
+     "w": "up",
+     "t": 1150.598
+    },
+    {
+     "w": "to",
+     "t": 1150.835
+    },
+    {
+     "w": "you.",
+     "t": 1151.072
+    }
+   ]
+  },
+  {
+   "id": "fi11",
+   "text": "Your small step: once this year, tell someone how much effort you've really put in. Being seen might be safer than hiding.",
+   "start": 1151.846,
+   "end": 1161.376,
+   "words": [
+    {
+     "w": "Your",
+     "t": 1151.846
+    },
+    {
+     "w": "small",
+     "t": 1152.227
+    },
+    {
+     "w": "step:",
+     "t": 1152.672
+    },
+    {
+     "w": "once",
+     "t": 1153.053
+    },
+    {
+     "w": "this",
+     "t": 1153.435
+    },
+    {
+     "w": "year,",
+     "t": 1153.816
+    },
+    {
+     "w": "tell",
+     "t": 1154.388
+    },
+    {
+     "w": "someone",
+     "t": 1154.769
+    },
+    {
+     "w": "how",
+     "t": 1155.341
+    },
+    {
+     "w": "much",
+     "t": 1155.658
+    },
+    {
+     "w": "effort",
+     "t": 1156.039
+    },
+    {
+     "w": "you've",
+     "t": 1156.548
+    },
+    {
+     "w": "really",
+     "t": 1157.056
+    },
+    {
+     "w": "put",
+     "t": 1157.564
+    },
+    {
+     "w": "in.",
+     "t": 1157.882
+    },
+    {
+     "w": "Being",
+     "t": 1158.327
+    },
+    {
+     "w": "seen",
+     "t": 1158.771
+    },
+    {
+     "w": "might",
+     "t": 1159.153
+    },
+    {
+     "w": "be",
+     "t": 1159.597
+    },
+    {
+     "w": "safer",
+     "t": 1159.851
+    },
+    {
+     "w": "than",
+     "t": 1160.296
+    },
+    {
+     "w": "hiding.",
+     "t": 1160.677
+    }
+   ]
+  },
+  {
+   "id": "en1",
+   "text": "Abundance is sometimes a door. Sometimes a person. Sometimes just being able to say, enough.",
+   "start": 1161.676,
+   "end": 1169.343,
+   "words": [
+    {
+     "w": "Abundance",
+     "t": 1161.676
+    },
+    {
+     "w": "is",
+     "t": 1162.403
+    },
+    {
+     "w": "sometimes",
+     "t": 1162.668
+    },
+    {
+     "w": "a",
+     "t": 1163.395
+    },
+    {
+     "w": "door.",
+     "t": 1163.593
+    },
+    {
+     "w": "Sometimes",
+     "t": 1164.188
+    },
+    {
+     "w": "a",
+     "t": 1164.915
+    },
+    {
+     "w": "person.",
+     "t": 1165.113
+    },
+    {
+     "w": "Sometimes",
+     "t": 1165.84
+    },
+    {
+     "w": "just",
+     "t": 1166.567
+    },
+    {
+     "w": "being",
+     "t": 1166.964
+    },
+    {
+     "w": "able",
+     "t": 1167.427
+    },
+    {
+     "w": "to",
+     "t": 1167.823
+    },
+    {
+     "w": "say,",
+     "t": 1168.088
+    },
+    {
+     "w": "enough.",
+     "t": 1168.616
+    }
+   ]
+  },
+  {
+   "id": "en2",
+   "text": "Tell me in a comment which month your door opens, and your sign. When that month arrives, come back and find your own words.",
+   "start": 1169.643,
+   "end": 1178.842,
+   "words": [
+    {
+     "w": "Tell",
+     "t": 1169.643
+    },
+    {
+     "w": "me",
+     "t": 1169.995
+    },
+    {
+     "w": "in",
+     "t": 1170.229
+    },
+    {
+     "w": "a",
+     "t": 1170.464
+    },
+    {
+     "w": "comment",
+     "t": 1170.639
+    },
+    {
+     "w": "which",
+     "t": 1171.167
+    },
+    {
+     "w": "month",
+     "t": 1171.577
+    },
+    {
+     "w": "your",
+     "t": 1171.987
+    },
+    {
+     "w": "door",
+     "t": 1172.338
+    },
+    {
+     "w": "opens,",
+     "t": 1172.69
+    },
+    {
+     "w": "and",
+     "t": 1173.276
+    },
+    {
+     "w": "your",
+     "t": 1173.569
+    },
+    {
+     "w": "sign.",
+     "t": 1173.92
+    },
+    {
+     "w": "When",
+     "t": 1174.448
+    },
+    {
+     "w": "that",
+     "t": 1174.799
+    },
+    {
+     "w": "month",
+     "t": 1175.151
+    },
+    {
+     "w": "arrives,",
+     "t": 1175.561
+    },
+    {
+     "w": "come",
+     "t": 1176.264
+    },
+    {
+     "w": "back",
+     "t": 1176.616
+    },
+    {
+     "w": "and",
+     "t": 1176.967
+    },
+    {
+     "w": "find",
+     "t": 1177.26
+    },
+    {
+     "w": "your",
+     "t": 1177.612
+    },
+    {
+     "w": "own",
+     "t": 1177.963
+    },
+    {
+     "w": "words.",
+     "t": 1178.256
+    }
+   ]
+  },
+  {
+   "id": "en3",
+   "text": "In the next video, the hardest, and most growing moments of 2027. Subscribe so you don't miss it.",
+   "start": 1179.142,
+   "end": 1187.891,
+   "words": [
+    {
+     "w": "In",
+     "t": 1179.142
+    },
+    {
+     "w": "the",
+     "t": 1179.424
+    },
+    {
+     "w": "next",
+     "t": 1179.777
+    },
+    {
+     "w": "video,",
+     "t": 1180.2
+    },
+    {
+     "w": "the",
+     "t": 1180.906
+    },
+    {
+     "w": "hardest,",
+     "t": 1181.259
+    },
+    {
+     "w": "and",
+     "t": 1182.105
+    },
+    {
+     "w": "most",
+     "t": 1182.458
+    },
+    {
+     "w": "growing",
+     "t": 1182.882
+    },
+    {
+     "w": "moments",
+     "t": 1183.517
+    },
+    {
+     "w": "of",
+     "t": 1184.152
+    },
+    {
+     "w": "2027.",
+     "t": 1184.434
+    },
+    {
+     "w": "Subscribe",
+     "t": 1185.069
+    },
+    {
+     "w": "so",
+     "t": 1185.845
+    },
+    {
+     "w": "you",
+     "t": 1186.127
+    },
+    {
+     "w": "don't",
+     "t": 1186.48
+    },
+    {
+     "w": "miss",
+     "t": 1186.974
+    },
+    {
+     "w": "it.",
+     "t": 1187.398
+    }
+   ]
+  },
+  {
+   "id": "en4",
+   "text": "Take care of yourself.",
+   "start": 1188.191,
+   "end": 1189.53,
+   "words": [
+    {
+     "w": "Take",
+     "t": 1188.191
+    },
+    {
+     "w": "care",
+     "t": 1188.468
+    },
+    {
+     "w": "of",
+     "t": 1188.745
+    },
+    {
+     "w": "yourself.",
+     "t": 1188.93
+    }
+   ]
+  }
+ ],
+ "style": "dawn",
+ "palette": "royal"
+}
