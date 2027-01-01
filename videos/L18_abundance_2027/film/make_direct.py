@@ -66,11 +66,11 @@ D['vi4']={'shot':'prop','poses':[[0,5]],'prop':card('a new 12-year cycle',sub='t
 D['le7']['prop']=card('to be continued…',sub="Leo returns in the second half");D['le7']['shot']='prop'
 D['le15']={'shot':'char','poses':[[0,3]],'cap':'almost…'}
 NOSIGN={
- 'in1':dict(shot='wide',plate='intro',prop={'t':'grid','pose':1}),
- 'in2':dict(shot='wide',plate='intro',prop=card('abundance',sub='sometimes it just means: enough',cx=1)),
+ 'in1':dict(shot='wide',plate=[[0,'intro'],[6.5,'turn']],prop={'t':'grid','pose':1}),
+ 'in2':dict(shot='wide',plate='living',prop=card('abundance',sub='sometimes it just means: enough',cx=1)),
  'in3':dict(shot='prop',sign='leo',poses=[[0,1]],plate='intro',prop={'t':'cal','m':6,'d':26,'stamp':'JUL 26','from':0,'note':'Jupiter: Leo → Virgo'}),
- 'in4':dict(shot='wide',plate='intro',prop=card('first half · second half',sub="whose door opens when",cx=1)),
- 'in5':dict(shot='wide',plate='intro',prop=card('Sun sign + rising sign',sub="listen for both",cx=1)),
+ 'in4':dict(shot='wide',plate='station',prop=card('two halves',sub="whose door opens when",cx=1)),
+ 'in5':dict(shot='wide',plate='bakery',prop=card('Sun sign + rising sign',sub="listen for both",cx=1)),
  'a0':dict(shot='prop',sign='leo',poses=[[0,3]],plate='intro',prop={'t':'cal','m':3,'d':13,'stamp':'APR 13','from':0,'note':'Jupiter turns forward'}),
  'mid1':dict(shot='prop',sign='virgo',poses=[[0,5]],plate='turn',prop={'t':'cal','m':6,'d':26,'stamp':'JUL 26','from':3,'note':'the year turns'}),
  'mid2':dict(shot='wide',plate='turn',prop=card('loud → quiet',sub='Jupiter in Leo gives out loud · in Virgo, quietly',cx=1)),
@@ -82,6 +82,19 @@ NOSIGN={
  'en4':dict(shot='wide',plate='close',prop={'t':'grid','pose':5})}
 D.update(NOSIGN)
 D['fi2']={'shot':'char','poses':[[0,5]],'cap':'two doors'}
+# variety: every prop gets its own entrance, and calendars / wheels / balloons rotate their inner animation (user: "animations all the same")
+import random
+rng=random.Random(18);last=-1;cnt={'cal':0,'house':0,'quote':0}
+for g in T:
+    v=D.get(g['id']);pr=v and v.get('prop')
+    if not pr: continue
+    e=rng.randrange(8)
+    while e==last: e=rng.randrange(8)
+    pr['enter']=last=e
+    ty=pr['t']
+    if ty=='cal': pr['cv']=[1,0,2,1,2,0][cnt['cal']%6];cnt['cal']+=1
+    if ty=='house': pr['hv']=[1,2,0,2,1,0][cnt['house']%6];cnt['house']+=1
+    if ty=='quote': pr['qv']=[1,2,0,2,0,1][cnt['quote']%6];cnt['quote']+=1
 # rhythm: no shot held longer than ~5 s
 _ALT={'char':'close','close':'char','prop':'propw','wide':'zoom','center':'prop'};_cur,_last,_k=None,0.0,0
 for g in T:
