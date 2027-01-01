@@ -16,9 +16,7 @@ export default {
   "shot": "prop",
   "prop": {
    "t": "quote",
-   "text": "What if it isn't enough?",
-   "enter": 2,
-   "qv": 1
+   "text": "What if it isn't enough?"
   },
   "cuts": [
    [
@@ -54,9 +52,7 @@ export default {
    "t": "house",
    "n": 2,
    "p": "jupiter",
-   "sub": "resources · self-worth",
-   "enter": 7,
-   "hv": 1
+   "sub": "resources · self-worth"
   },
   "cuts": [
    [
@@ -136,9 +132,7 @@ export default {
    "d": 2,
    "stamp": "AUG 2",
    "from": 4,
-   "note": "solar eclipse",
-   "enter": 4,
-   "cv": 2
+   "note": "solar eclipse"
   },
   "cuts": [
    [
@@ -163,9 +157,7 @@ export default {
    "t": "house",
    "n": 2,
    "p": "jupiter",
-   "sub": "resources · self-worth",
-   "enter": 7,
-   "hv": 2
+   "sub": "resources · self-worth"
   },
   "cuts": [
    [
@@ -192,9 +184,7 @@ export default {
   "shot": "prop",
   "prop": {
    "t": "quote",
-   "text": "This is worth something.",
-   "enter": 4,
-   "qv": 2
+   "text": "This is worth something."
   },
   "cuts": [
    [
@@ -228,9 +218,7 @@ export default {
   "shot": "prop",
   "prop": {
    "t": "quote",
-   "text": "Where did that spark go?",
-   "enter": 3,
-   "qv": 0
+   "text": "Where did that spark go?"
   },
   "cuts": [
    [
@@ -251,9 +239,7 @@ export default {
    "t": "house",
    "n": 1,
    "p": "jupiter",
-   "sub": "in your own sign · once in 12 years",
-   "enter": 4,
-   "hv": 0
+   "sub": "in your own sign · once in 12 years"
   },
   "cuts": [
    [
@@ -326,8 +312,7 @@ export default {
   "prop": {
    "t": "card",
    "text": "to be continued…",
-   "sub": "Leo returns in the second half",
-   "enter": 1
+   "sub": "Leo returns in the second half"
   },
   "cuts": [
    [
@@ -365,9 +350,7 @@ export default {
   "shot": "char",
   "prop": {
    "t": "quote",
-   "text": "Thank you.",
-   "enter": 5,
-   "qv": 2
+   "text": "Thank you."
   },
   "cuts": [
    [
@@ -386,9 +369,7 @@ export default {
   "shot": "prop",
   "prop": {
    "t": "quote",
-   "text": "When is it my turn?",
-   "enter": 2,
-   "qv": 0
+   "text": "When is it my turn?"
   },
   "cuts": [
    [
@@ -428,9 +409,7 @@ export default {
    "t": "house",
    "n": 11,
    "p": "jupiter",
-   "sub": "friends · circle · wishes",
-   "enter": 3,
-   "hv": 2
+   "sub": "friends · circle · wishes"
   },
   "cuts": [
    [
@@ -502,9 +481,7 @@ export default {
    "d": 14,
    "stamp": "SEP 14",
    "from": 5,
-   "note": "Venus arrives",
-   "enter": 2,
-   "cv": 1
+   "note": "Venus arrives"
   },
   "cuts": [
    [
@@ -529,9 +506,7 @@ export default {
    "t": "house",
    "n": 11,
    "p": "jupiter",
-   "sub": "friends · circle · wishes",
-   "enter": 3,
-   "hv": 1
+   "sub": "friends · circle · wishes"
   },
   "cuts": [
    [
@@ -554,9 +529,7 @@ export default {
   "shot": "char",
   "prop": {
    "t": "quote",
-   "text": "Of course.",
-   "enter": 5,
-   "qv": 1
+   "text": "Of course."
   },
   "cuts": [
    [
@@ -594,9 +567,7 @@ export default {
   "shot": "prop",
   "prop": {
    "t": "quote",
-   "text": "Stopping felt like losing.",
-   "enter": 3,
-   "qv": 1
+   "text": "Stopping felt like losing."
   },
   "cuts": [
    [
@@ -617,9 +588,7 @@ export default {
    "t": "house",
    "n": 5,
    "p": "jupiter",
-   "sub": "joy · creativity · play",
-   "enter": 7,
-   "hv": 0
+   "sub": "joy · creativity · play"
   },
   "cuts": [
    [
@@ -670,9 +639,7 @@ export default {
    "t": "house",
    "n": 6,
    "p": "jupiter",
-   "sub": "work · daily rhythm",
-   "enter": 3,
-   "hv": 1
+   "sub": "work · daily rhythm"
   },
   "cuts": [
    [
@@ -737,9 +704,7 @@ export default {
   "shot": "prop",
   "prop": {
    "t": "quote",
-   "text": "Slowly. But don't let go.",
-   "enter": 4,
-   "qv": 2
+   "text": "Slowly. But don't let go."
   },
   "cuts": [
    [
@@ -773,9 +738,7 @@ export default {
   "shot": "prop",
   "prop": {
    "t": "quote",
-   "text": "Let everything settle.",
-   "enter": 0,
-   "qv": 0
+   "text": "Let everything settle."
   },
   "cuts": [
    [
@@ -796,9 +759,7 @@ export default {
    "t": "house",
    "n": 4,
    "p": "jupiter",
-   "sub": "home · family · roots",
-   "enter": 5,
-   "hv": 2
+   "sub": "home · family · roots"
   },
   "cuts": [
    [
@@ -855,9 +816,7 @@ export default {
    "d": 14,
    "stamp": "MAY 14",
    "from": 1,
-   "note": "Venus arrives",
-   "enter": 6,
-   "cv": 2
+   "note": "Venus arrives"
   },
   "cuts": [
    [
@@ -882,9 +841,7 @@ export default {
    "t": "house",
    "n": 5,
    "p": "jupiter",
-   "sub": "joy · creativity · play",
-   "enter": 3,
-   "hv": 0
+   "sub": "joy · creativity · play"
   },
   "cuts": [
    [
@@ -909,9 +866,7 @@ export default {
    "t": "house",
    "n": 12,
    "p": "saturn",
-   "sub": "rest · endings",
-   "enter": 6,
-   "hv": 2
+   "sub": "rest · endings"
   },
   "cuts": [
    [
@@ -934,9 +889,7 @@ export default {
   "shot": "prop",
   "prop": {
    "t": "quote",
-   "text": "This is your comfort.",
-   "enter": 5,
-   "qv": 2
+   "text": "This is your comfort."
   },
   "cuts": [
    [
@@ -959,9 +912,7 @@ export default {
   "shot": "prop",
   "prop": {
    "t": "quote",
-   "text": "Later. Later. Later.",
-   "enter": 4,
-   "qv": 0
+   "text": "Later. Later. Later."
   },
   "cuts": [
    [
@@ -1003,9 +954,7 @@ export default {
    "d": 6,
    "stamp": "FEB 6",
    "from": 0,
-   "note": "solar eclipse · 2nd house",
-   "enter": 1,
-   "cv": 0
+   "note": "solar eclipse · 2nd house"
   },
   "cuts": [
    [
@@ -1041,9 +990,7 @@ export default {
    "t": "house",
    "n": 8,
    "p": "jupiter",
-   "sub": "trust · shared resources",
-   "enter": 4,
-   "hv": 1
+   "sub": "trust · shared resources"
   }
  },
  "cp6": {
@@ -1077,9 +1024,7 @@ export default {
    "t": "house",
    "n": 9,
    "p": "jupiter",
-   "sub": "travel · learning · belief",
-   "enter": 7,
-   "hv": 0
+   "sub": "travel · learning · belief"
   },
   "cuts": [
    [
@@ -1117,9 +1062,7 @@ export default {
   "shot": "prop",
   "prop": {
    "t": "quote",
-   "text": "Accepting help is abundance too.",
-   "enter": 2,
-   "qv": 1
+   "text": "Accepting help is abundance too."
   },
   "cuts": [
    [
@@ -1153,9 +1096,7 @@ export default {
   "shot": "prop",
   "prop": {
    "t": "quote",
-   "text": "Something was closing.",
-   "enter": 6,
-   "qv": 1
+   "text": "Something was closing."
   },
   "cuts": [
    [
@@ -1178,9 +1119,7 @@ export default {
    "d": 26,
    "stamp": "JUL 26",
    "from": 3,
-   "note": "Jupiter changes sign",
-   "enter": 2,
-   "cv": 0
+   "note": "Jupiter changes sign"
   },
   "cuts": [
    [
@@ -1200,8 +1139,7 @@ export default {
   "prop": {
    "t": "card",
    "text": "a new 12-year cycle",
-   "sub": "the seeds of your next years",
-   "enter": 6
+   "sub": "the seeds of your next years"
   },
   "cuts": [
    [
@@ -1265,9 +1203,7 @@ export default {
    "t": "house",
    "n": 12,
    "p": "jupiter",
-   "sub": "rest · endings",
-   "enter": 7,
-   "hv": 1
+   "sub": "rest · endings"
   },
   "cuts": [
    [
@@ -1305,9 +1241,7 @@ export default {
   "shot": "prop",
   "prop": {
    "t": "quote",
-   "text": "The first step is enough.",
-   "enter": 1,
-   "qv": 2
+   "text": "The first step is enough."
   },
   "cuts": [
    [
@@ -1326,9 +1260,7 @@ export default {
   "shot": "prop",
   "prop": {
    "t": "quote",
-   "text": "Nobody sees any of this.",
-   "enter": 3,
-   "qv": 0
+   "text": "Nobody sees any of this."
   },
   "cuts": [
    [
@@ -1368,9 +1300,7 @@ export default {
    "t": "house",
    "n": 9,
    "p": "jupiter",
-   "sub": "travel · learning · belief",
-   "enter": 4,
-   "hv": 2
+   "sub": "travel · learning · belief"
   },
   "cuts": [
    [
@@ -1391,9 +1321,7 @@ export default {
    "t": "house",
    "n": 10,
    "p": "jupiter",
-   "sub": "career · visibility · your name",
-   "enter": 5,
-   "hv": 0
+   "sub": "career · visibility · your name"
   }
  },
  "sa5": {
@@ -1470,9 +1398,7 @@ export default {
   "shot": "prop",
   "prop": {
    "t": "quote",
-   "text": "Being seen starts here.",
-   "enter": 7,
-   "qv": 2
+   "text": "Being seen starts here."
   },
   "cuts": [
    [
@@ -1506,9 +1432,7 @@ export default {
   "shot": "prop",
   "prop": {
    "t": "quote",
-   "text": "This place is safe.",
-   "enter": 1,
-   "qv": 0
+   "text": "This place is safe."
   },
   "cuts": [
    [
@@ -1529,9 +1453,7 @@ export default {
    "t": "house",
    "n": 11,
    "p": "saturn",
-   "sub": "friends · circle · wishes",
-   "enter": 7,
-   "hv": 2
+   "sub": "friends · circle · wishes"
   },
   "cuts": [
    [
@@ -1586,9 +1508,7 @@ export default {
    "t": "house",
    "n": 4,
    "p": "jupiter",
-   "sub": "home · family · roots",
-   "enter": 2,
-   "hv": 1
+   "sub": "home · family · roots"
   },
   "cuts": [
    [
@@ -1641,9 +1561,7 @@ export default {
   "shot": "prop",
   "prop": {
    "t": "quote",
-   "text": "A corner that's only yours.",
-   "enter": 7,
-   "qv": 1
+   "text": "A corner that's only yours."
   },
   "cuts": [
    [
@@ -1677,9 +1595,7 @@ export default {
   "shot": "prop",
   "prop": {
    "t": "quote",
-   "text": "Who do I walk with?",
-   "enter": 2,
-   "qv": 1
+   "text": "Who do I walk with?"
   },
   "cuts": [
    [
@@ -1702,9 +1618,7 @@ export default {
    "d": 6,
    "stamp": "FEB 6",
    "from": 0,
-   "note": "solar eclipse",
-   "enter": 7,
-   "cv": 2
+   "note": "solar eclipse"
   },
   "cuts": [
    [
@@ -1729,9 +1643,7 @@ export default {
    "t": "house",
    "n": 7,
    "p": "jupiter",
-   "sub": "partners · one-on-one",
-   "enter": 1,
-   "hv": 0
+   "sub": "partners · one-on-one"
   },
   "cuts": [
    [
@@ -1756,9 +1668,7 @@ export default {
    "t": "house",
    "n": 8,
    "p": "jupiter",
-   "sub": "trust · shared resources",
-   "enter": 3,
-   "hv": 1
+   "sub": "trust · shared resources"
   },
   "cuts": [
    [
@@ -1809,9 +1719,7 @@ export default {
    "t": "house",
    "n": 8,
    "p": "jupiter",
-   "sub": "trust · shared resources",
-   "enter": 1,
-   "hv": 2
+   "sub": "trust · shared resources"
   },
   "cuts": [
    [
@@ -1830,9 +1738,7 @@ export default {
   "shot": "prop",
   "prop": {
    "t": "quote",
-   "text": "I don't have to do this alone.",
-   "enter": 5,
-   "qv": 2
+   "text": "I don't have to do this alone."
   }
  },
  "pi1": {
@@ -1860,9 +1766,7 @@ export default {
   "shot": "prop",
   "prop": {
    "t": "quote",
-   "text": "Let something stay in my hands.",
-   "enter": 3,
-   "qv": 0
+   "text": "Let something stay in my hands."
   },
   "cuts": [
    [
@@ -1883,9 +1787,7 @@ export default {
    "t": "house",
    "n": 2,
    "p": "saturn",
-   "sub": "resources · self-worth",
-   "enter": 6,
-   "hv": 0
+   "sub": "resources · self-worth"
   },
   "cuts": [
    [
@@ -1940,9 +1842,7 @@ export default {
    "t": "house",
    "n": 7,
    "p": "jupiter",
-   "sub": "partners · one-on-one",
-   "enter": 0,
-   "hv": 2
+   "sub": "partners · one-on-one"
   },
   "cuts": [
    [
@@ -1965,9 +1865,7 @@ export default {
   "shot": "char",
   "prop": {
    "t": "quote",
-   "text": "Brick by brick.",
-   "enter": 2,
-   "qv": 2
+   "text": "Brick by brick."
   },
   "cuts": [
    [
@@ -2029,9 +1927,7 @@ export default {
    "d": 26,
    "stamp": "JUL 26",
    "from": 3,
-   "note": "Jupiter changes sign",
-   "enter": 1,
-   "cv": 1
+   "note": "Jupiter changes sign"
   },
   "cuts": [
    [
@@ -2054,9 +1950,7 @@ export default {
    "d": 2,
    "stamp": "AUG 2",
    "from": 4,
-   "note": "solar eclipse",
-   "enter": 7,
-   "cv": 2
+   "note": "solar eclipse"
   }
  },
  "le13": {
@@ -2069,9 +1963,7 @@ export default {
   "shot": "char",
   "prop": {
    "t": "quote",
-   "text": "Now it comes back.",
-   "enter": 6,
-   "qv": 0
+   "text": "Now it comes back."
   },
   "cuts": [
    [
@@ -2132,8 +2024,7 @@ export default {
   "plate": "close",
   "prop": {
    "t": "grid",
-   "pose": 4,
-   "enter": 2
+   "pose": 4
   },
   "cuts": [
    [
@@ -2177,9 +2068,7 @@ export default {
   "shot": "char",
   "prop": {
    "t": "quote",
-   "text": "Is it worth it?",
-   "enter": 6,
-   "qv": 1
+   "text": "Is it worth it?"
   },
   "cuts": [
    [
@@ -2204,9 +2093,7 @@ export default {
    "t": "house",
    "n": 10,
    "p": "jupiter",
-   "sub": "career · visibility · your name",
-   "enter": 2,
-   "hv": 1
+   "sub": "career · visibility · your name"
   },
   "cuts": [
    [
@@ -2246,9 +2133,7 @@ export default {
    "t": "house",
    "n": 11,
    "p": "jupiter",
-   "sub": "friends · circle · wishes",
-   "enter": 4,
-   "hv": 0
+   "sub": "friends · circle · wishes"
   },
   "cuts": [
    [
@@ -2290,9 +2175,7 @@ export default {
    "d": 2,
    "stamp": "SEP 2",
    "from": 5,
-   "note": "Mars arrives",
-   "enter": 6,
-   "cv": 0
+   "note": "Mars arrives"
   },
   "cuts": [
    [
@@ -2315,9 +2198,7 @@ export default {
   "shot": "prop",
   "prop": {
    "t": "quote",
-   "text": "No hiding. Walk in.",
-   "enter": 5,
-   "qv": 1
+   "text": "No hiding. Walk in."
   },
   "cuts": [
    [
@@ -2359,8 +2240,7 @@ export default {
   ],
   "prop": {
    "t": "grid",
-   "pose": 1,
-   "enter": 2
+   "pose": 1
   },
   "cuts": [
    [
@@ -2380,8 +2260,7 @@ export default {
    "t": "card",
    "text": "abundance",
    "sub": "sometimes it just means: enough",
-   "cx": 1,
-   "enter": 1
+   "cx": 1
   },
   "cuts": [
    [
@@ -2418,9 +2297,7 @@ export default {
    "d": 26,
    "stamp": "JUL 26",
    "from": 0,
-   "note": "Jupiter: Leo → Virgo",
-   "enter": 7,
-   "cv": 1
+   "note": "Jupiter: Leo → Virgo"
   },
   "cuts": [
    [
@@ -2440,8 +2317,7 @@ export default {
    "t": "card",
    "text": "two halves",
    "sub": "whose door opens when",
-   "cx": 1,
-   "enter": 5
+   "cx": 1
   },
   "cuts": [
    [
@@ -2465,8 +2341,7 @@ export default {
    "t": "card",
    "text": "Sun sign + rising sign",
    "sub": "listen for both",
-   "cx": 1,
-   "enter": 3
+   "cx": 1
   },
   "cuts": [
    [
@@ -2491,9 +2366,7 @@ export default {
    "d": 13,
    "stamp": "APR 13",
    "from": 0,
-   "note": "Jupiter turns forward",
-   "enter": 7,
-   "cv": 0
+   "note": "Jupiter turns forward"
   },
   "cuts": [
    [
@@ -2526,9 +2399,7 @@ export default {
    "d": 26,
    "stamp": "JUL 26",
    "from": 3,
-   "note": "the year turns",
-   "enter": 7,
-   "cv": 1
+   "note": "the year turns"
   },
   "cuts": [
    [
@@ -2544,8 +2415,7 @@ export default {
    "t": "card",
    "text": "loud → quiet",
    "sub": "Jupiter in Leo gives out loud · in Virgo, quietly",
-   "cx": 1,
-   "enter": 2
+   "cx": 1
   },
   "cuts": [
    [
@@ -2563,8 +2433,7 @@ export default {
   "plate": "turn",
   "prop": {
    "t": "like",
-   "text": "YOUR DOOR IS COMING",
-   "enter": 3
+   "text": "YOUR DOOR IS COMING"
   },
   "cuts": [
    [
@@ -2587,8 +2456,7 @@ export default {
   "prop": {
    "t": "card",
    "text": "a door · a person · enough",
-   "cx": 1,
-   "enter": 2
+   "cx": 1
   },
   "cuts": [
    [
@@ -2604,8 +2472,7 @@ export default {
    "t": "card",
    "text": "your sign + your month ↓",
    "sub": "come back when it arrives",
-   "cx": 1,
-   "enter": 5
+   "cx": 1
   },
   "cuts": [
    [
@@ -2619,8 +2486,7 @@ export default {
   "plate": "close",
   "prop": {
    "t": "like",
-   "text": "NEXT: GROWING IN 2027",
-   "enter": 4
+   "text": "NEXT: GROWING IN 2027"
   },
   "cuts": [
    [
@@ -2634,8 +2500,7 @@ export default {
   "plate": "close",
   "prop": {
    "t": "grid",
-   "pose": 5,
-   "enter": 2
+   "pose": 5
   }
  }
 };

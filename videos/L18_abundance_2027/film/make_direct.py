@@ -82,19 +82,7 @@ NOSIGN={
  'en4':dict(shot='wide',plate='close',prop={'t':'grid','pose':5})}
 D.update(NOSIGN)
 D['fi2']={'shot':'char','poses':[[0,5]],'cap':'two doors'}
-# variety: every prop gets its own entrance, and calendars / wheels / balloons rotate their inner animation (user: "animations all the same")
-import random
-rng=random.Random(18);last=-1;cnt={'cal':0,'house':0,'quote':0}
-for g in T:
-    v=D.get(g['id']);pr=v and v.get('prop')
-    if not pr: continue
-    e=rng.randrange(8)
-    while e==last: e=rng.randrange(8)
-    pr['enter']=last=e
-    ty=pr['t']
-    if ty=='cal': pr['cv']=[1,0,2,1,2,0][cnt['cal']%6];cnt['cal']+=1
-    if ty=='house': pr['hv']=[1,2,0,2,1,0][cnt['house']%6];cnt['house']+=1
-    if ty=='quote': pr['qv']=[1,2,0,2,0,1][cnt['quote']%6];cnt['quote']+=1
+# (animation variants tried 1 Jan; user did not like them -> L18 keeps the classic pop. Engine keeps enter/cv/hv/qv for later videos.)
 # rhythm: no shot held longer than ~5 s
 _ALT={'char':'close','close':'char','prop':'propw','wide':'zoom','center':'prop'};_cur,_last,_k=None,0.0,0
 for g in T:
