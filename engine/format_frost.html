@@ -1,0 +1,114 @@
+<!doctype html>
+<!-- PLAYFUL INTERACTION, FROSTED GLASS look (1 Oca 2027): a winter window at night, two tall frosted panes side by side,
+     city bokeh and glowing line-drawn objects behind them, seen only as blurred colour through the frost.
+     Each round the narrator names two options; as each word is spoken a clear circle melts open in that pane (the defrost)
+     and the object is seen sharp. Results: four melted circles (0–3 lefts) each with a number and one word.
+     script: kicker, pill, rounds [{id, q, l:[icon,label,word], r:[icon,label,word]}], results {id, cells [[num,word,line,seg]]}. -->
+<meta charset="utf-8">
+<style>
+@font-face{font-family:'Cin';src:url('../node_modules/@fontsource/cinzel/files/cinzel-latin-700-normal.woff2');font-weight:700}
+@font-face{font-family:'Ins';src:url('../node_modules/@fontsource/instrument-serif/files/instrument-serif-latin-400-italic.woff2');font-style:italic}
+@font-face{font-family:'Jo';src:url('../node_modules/@fontsource/jost/files/jost-latin-500-normal.woff2');font-weight:500}
+@font-face{font-family:'Jo';src:url('../node_modules/@fontsource/jost/files/jost-latin-700-normal.woff2');font-weight:700}
+*{margin:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#150829}
+svg{position:absolute;inset:0}
+.hd{position:absolute;left:60px;right:60px;top:70px;height:330px;text-align:center;color:#2d1150}
+.hd .k{font:700 30px Jo;letter-spacing:.34em;color:#4a2a7a}
+.hd .q{font:400 96px/1 Ins;font-style:italic;margin-top:26px;color:#2d1150}
+.hd .n{font:700 34px Cin;margin-top:22px;color:#6a3fa0;letter-spacing:.2em}
+.lb{position:absolute;width:486px;text-align:center;color:#fff;text-shadow:0 0 14px rgba(20,6,40,.9),0 2px 4px #150829}
+.lb .s{font:700 28px Jo;letter-spacing:.3em;color:#e9d6ff}
+.lb .w{font:700 58px Cin;margin-top:6px}
+.cell{position:absolute;width:420px;text-align:center;color:#fff;text-shadow:0 0 16px rgba(20,6,40,.95),0 2px 4px #150829}
+.cell .d{font:700 120px/1 Cin;color:#ffd38a}
+.cell .w{font:700 52px Cin;margin-top:2px}
+.cell .l{font:400 44px/1.05 Ins;font-style:italic;color:#ffe9c8;margin-top:6px}
+.cap{position:absolute;left:60px;right:60px;top:1672px;text-align:center;font:700 50px/1.1 Jo;color:#fff;text-shadow:0 0 18px #000,0 4px 10px #000}
+.cap span.off{opacity:.38}.cap span.on{color:#ffd38a}
+.pill{position:absolute;top:1806px;left:50%;transform:translateX(-50%);padding:12px 42px;border-radius:60px;background:rgba(240,232,255,.88);
+ font:700 38px Jo;color:#2d1150;white-space:nowrap;box-shadow:0 6px 24px rgba(0,0,0,.5)}
+</style>
+<body>
+<div id="cam" style="position:absolute;inset:0;transform-origin:0 0">
+<svg viewBox="0 0 1080 1920"><defs>
+ <filter id="blur" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="22" /></filter>
+ <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="7" result="b" /><feMerge><feMergeNode in="b" /><feMergeNode in="b" /><feMergeNode in="SourceGraphic" /></feMerge></filter>
+ <filter id="frost" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="7" /><feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 1.6 -.75" /></filter>
+ <filter id="soft" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="9" /></filter>
+ <clipPath id="panes"><rect x="40" y="450" width="486" height="1110" /><rect x="554" y="450" width="486" height="1110" /></clipPath>
+ <clipPath id="holes"></clipPath>
+ <radialGradient id="edge" cx=".5" cy=".5" r=".5"><stop offset=".82" stop-color="#fff" stop-opacity="0" /><stop offset="1" stop-color="#fff" stop-opacity=".55" /></radialGradient>
+</defs>
+<g id="scene0"></g>
+<g clip-path="url(#panes)"><use href="#scene0" filter="url(#blur)" /><rect width="1080" height="1920" fill="#efe6ff" opacity=".30" /><rect x="40" y="450" width="1000" height="1110" filter="url(#frost)" opacity=".5" /><g id="drips"></g></g>
+<g clip-path="url(#holes)"><use href="#scene0" /></g>
+<g id="rims"></g>
+<g id="frame"></g>
+</svg>
+<div class="hd"><div class="k" id="k"></div><div class="q" id="q"></div><div class="n" id="n"></div></div>
+<div id="labels"></div>
+</div>
+<div id="cap" class="cap"></div><div id="pill" class="pill"></div>
+<script>
+let TL,S;const $=id=>document.getElementById(id);
+const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)),ss=x=>{x=cl(x);return x*x*(3-2*x)};
+const rnd=i=>{const x=Math.sin(i*127.1+311.7)*43758.5453;return x-Math.floor(x)};
+const C={g:'#ffd38a',p:'#ff8be6',t:'#7ff3ff',w:'#fff4dc'};
+const st=(c,w=6)=>`fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round"`;
+const ICON={
+ sunrise:(x,y)=>`<path d="M${x-150} ${y+60}h300" ${st(C.p)} /><path d="M${x-90} ${y+60}a90 90 0 0 1 180 0" ${st(C.g,8)} />`+
+  [...Array(7)].map((_,i)=>{const a=Math.PI*(i/6);return `<path d="M${x-Math.cos(a)*115} ${y+60-Math.sin(a)*115}L${x-Math.cos(a)*160} ${y+60-Math.sin(a)*160}" ${st(C.g)} />`}).join('')+`<path d="M${x-110} ${y+100}h220M${x-70} ${y+135}h140" ${st(C.p,4)} />`,
+ midnight:(x,y)=>`<path d="M${x+20} ${y-150}a120 120 0 1 0 110 170a95 95 0 1 1 -110 -170z" ${st(C.t,7)} /><circle cx="${x-30}" cy="${y+10}" r="62" ${st(C.g,5)} /><path d="M${x-30} ${y+10}v-44M${x-30} ${y+10}v-2" ${st(C.g,6)} />`+
+  [...Array(5)].map((_,i)=>`<circle cx="${x-140+rnd(i+3)*280}" cy="${y-160+rnd(i+9)*80}" r="4" fill="${C.w}" />`).join(''),
+ door:(x,y)=>`<path d="M${x-90} ${y+150}V${y-150}h180v300" ${st(C.p,7)} /><path d="M${x-90} ${y-150}l70 30v300l-70 -30" ${st(C.g,6)} /><path d="M${x-20} ${y+180}l150 60h-300z" fill="${C.g}" opacity=".35" /><circle cx="${x-35}" cy="${y+10}" r="6" fill="${C.g}" />`,
+ window:(x,y)=>`<rect x="${x-110}" y="${y-140}" width="220" height="250" rx="10" fill="${C.g}" fill-opacity=".28" ${st(C.g,7).replace('fill="none" ','')} /><path d="M${x} ${y-140}v250M${x-110} ${y-15}h220" ${st(C.g,6)} /><path d="M${x-140} ${y+110}h280" ${st(C.p,7)} /><path d="M${x-150} ${y-165}l150 -70l150 70" ${st(C.t,6)} />`,
+ letter:(x,y)=>`<rect x="${x-140}" y="${y-90}" width="280" height="180" rx="8" ${st(C.w,6)} /><path d="M${x-140} ${y-90}l140 100l140 -100" ${st(C.w,6)} /><circle cx="${x}" cy="${y+16}" r="30" fill="${C.p}" /><path d="M${x-12} ${y+16}h24" ${st('#4a1240',4)} />`,
+ call:(x,y)=>`<rect x="${x-62}" y="${y-130}" width="124" height="250" rx="22" ${st(C.t,7)} /><path d="M${x-22} ${y+95}h44" ${st(C.t,5)} />`+
+  [0,1,2].map(i=>`<path d="M${x+85+i*28} ${y-95}a${60+i*28} ${60+i*28} 0 0 1 0 ${80+i*20}" ${st(C.g,5)} opacity="${1-i*.25}" /><path d="M${x-85-i*28} ${y-95}a${60+i*28} ${60+i*28} 0 0 0 0 ${80+i*20}" ${st(C.g,5)} opacity="${1-i*.25}" />`).join('')
+};
+const PX=[283,797],PY=900;
+const CELLS=[[283,760],[797,760],[283,1240],[797,1240]];
+let BOKEH='';
+function bokeh(){let s='<rect width="1080" height="1920" fill="#1f0b3a" /><rect y="1200" width="1080" height="720" fill="#2d1150" />';
+ // far skyline
+ s+='<path d="M0 1330h60v-90h70v50h90v-140h60v90h120v-60h80v130h90v-180h70v110h110v-70h90v140h90v-60h60v80V1920H0z" fill="#170828" />';
+ s+='<g filter="url(#soft)">';for(let i=0;i<60;i++){const x=rnd(i)*1080,y=650+rnd(i+40)*1000,r=14+rnd(i+80)*46,c=['#ff8be6','#7ff3ff','#ffd38a','#b48cff','#ff9d6b'][i%5];s+=`<circle cx="${x}" cy="${y}" r="${r}" fill="${c}" opacity="${.18+.35*rnd(i+5)}" />`}
+ s+='</g>';return s}
+function drips(){let s='';for(let i=0;i<16;i++){const x=60+rnd(i+200)*960,y=470+rnd(i+300)*300,h=180+rnd(i+400)*520;if(Math.abs(x-540)<30)continue;
+ s+=`<path d="M${x} ${y}v${h}" stroke="#fff" stroke-opacity=".28" stroke-width="${3+rnd(i)*3}" stroke-linecap="round" /><circle cx="${x}" cy="${y+h}" r="${5+rnd(i)*3}" fill="#fff" opacity=".35" />`}
+ for(let i=0;i<120;i++){const x=45+rnd(i+600)*990,y=460+rnd(i+700)*1090;s+=`<circle cx="${x}" cy="${y}" r="${1.5+rnd(i+800)*4}" fill="#fff" opacity="${.25+.3*rnd(i+900)}" />`}return s}
+function frame(){const f='#140726';let s=`<path d="M0 0H1080V1920H0Z M40 450V1560H526V450Z M554 450V1560H1040V450Z" fill="${f}" fill-rule="evenodd" />`;
+ s+=`<rect x="40" y="60" width="1000" height="350" rx="26" fill="#f1e8ff" opacity=".86" /><rect x="40" y="60" width="1000" height="350" rx="26" filter="url(#frost)" opacity=".35" />`;
+ s+=`<path d="M40 450h1000M40 1560h1000M540 450v1110" stroke="#2a1446" stroke-width="6" />`;
+ s+=`<rect x="0" y="1560" width="1080" height="80" fill="#24103e" /><rect x="0" y="1560" width="1080" height="8" fill="#4b2a78" />`;return s}
+function segAt(id){return TL.segments.find(s=>s.id===id)}
+function wordT(seg,w){const k=seg.words.findIndex(x=>x.w.toLowerCase().replace(/[^a-z]/g,'')===w);return k<0?seg.start:seg.words[k].t}
+window.init=async()=>{const v='../'+new URLSearchParams(location.search).get('v')+'/';TL=await(await fetch(v+'timeline.json')).json();S=await(await fetch(v+'script.json')).json();
+ await document.fonts.load('700 40px Cin');await document.fonts.load('italic 40px Ins');await document.fonts.load('700 40px Jo');await document.fonts.ready;
+ BOKEH=bokeh();$('drips').innerHTML=drips();$('frame').innerHTML=frame();$('k').innerHTML=S.kicker;$('pill').innerHTML=S.pill;};
+function words(seg,t,from,to){return seg.words.slice(from,to).map(w=>`<span class="${t>=w.t?'on':'off'}">${w.w}</span>`).join(' ')}
+window.setFrame=t=>{const D=TL.duration;let sc=BOKEH,holes='',rims='',lab='',q=S.hook_q,n='';
+ // which round?
+ let R=null,ri=-1;S.rounds.forEach((r,i)=>{const g=segAt(r.id);if(t>=g.start-.25)R=r,ri=i});
+ const res=segAt(S.results.id),inRes=t>=res.start-.25&&t<D-.55;
+ const drift=Math.sin(t*.6)*6;
+ if(inRes){q=S.results.q;n='';S.results.cells.forEach((c,i)=>{const g=segAt(c[3]),[x,y]=CELLS[i],a=ss((t-g.start+.1)/.45),r=200*a;
+   sc+=`<circle cx="${x}" cy="${y}" r="120" fill="${['#b48cff','#ff8be6','#7ff3ff','#ffd38a'][i]}" opacity=".55" />`;
+   if(r>2){holes+=`<circle cx="${x}" cy="${y}" r="${r}" />`;rims+=`<circle cx="${x}" cy="${y}" r="${r}" fill="url(#edge)" />`}
+   lab+=`<div class="cell" style="left:${x-210}px;top:${y-150}px;opacity:${(.35+.65*a).toFixed(2)}"><div class="d">${c[0]}</div><div class="w">${c[1]}</div><div class="l">${c[2]}</div></div>`})}
+ else if(R&&t<D-.55){const g=segAt(R.id);q=R.q;n=`ROUND ${ri+1} / ${S.rounds.length}`;
+  [R.l,R.r].forEach((o,j)=>{const x=PX[j],T=wordT(g,o[2]),a=ss((t-T+.05)/.5),r=230*a;
+   sc+=`<g filter="url(#glow)" transform="translate(0 ${drift*(j?-1:1)})">${ICON[o[0]](x,PY)}</g>`;
+   if(r>2){holes+=`<circle cx="${x}" cy="${PY+20}" r="${r}" />`;rims+=`<circle cx="${x}" cy="${PY+20}" r="${r}" fill="url(#edge)" />`}
+   lab+=`<div class="lb" style="left:${j?554:40}px;top:1290px;opacity:${(.45+.55*a).toFixed(2)}"><div class="s">${j?'RIGHT':'LEFT'}</div><div class="w">${o[1]}</div></div>`})}
+ else{ // hook / loop frame: both panes frosted with the first round's objects blurred behind
+  const r=S.rounds[0];[r.l,r.r].forEach((o,j)=>{sc+=`<g filter="url(#glow)">${ICON[o[0]](PX[j],PY)}</g>`;lab+=`<div class="lb" style="left:${j?554:40}px;top:1290px;opacity:.55"><div class="s">${j?'RIGHT':'LEFT'}</div><div class="w">?</div></div>`});}
+ $('scene0').innerHTML=sc;$('holes').innerHTML=holes;$('rims').innerHTML=rims;$('labels').innerHTML=lab;$('q').innerHTML=q;$('n').innerHTML=n||S.hook_n;
+ let cap='';const cur=TL.segments.find(x=>t>=x.start-.05&&t<=x.end+.3&&x.words&&x.words.length);
+ if(cur){let k=cur.words.findLastIndex(w=>t>=w.t);if(k<0)k=0;const s0=Math.floor(k/5)*5;cap=words(cur,t,s0,s0+5)}
+ const CAM=S.cam||{};let cs=[1,540,1000];for(const g of TL.segments)if(t>=g.start-.25&&CAM[g.id])cs=CAM[g.id];if(t>=D-.55)cs=[1,540,1000];
+ const [z,cx,cy]=cs;$('cam').style.transform=`translate(${540-cx*z}px,${1000-cy*z}px) scale(${z})`;
+ $('cap').innerHTML=cap;};
+</script>
+</body>

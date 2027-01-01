@@ -1,0 +1,284 @@
+{
+ "duration": 24.277,
+ "segments": [
+  {
+   "id": "hook",
+   "text": "Three choices. Don't think. Count your lefts, then comment the number.",
+   "start": 0.12,
+   "end": 4.5,
+   "words": [
+    {
+     "w": "Three",
+     "t": 0.12
+    },
+    {
+     "w": "choices.",
+     "t": 0.461
+    },
+    {
+     "w": "Don't",
+     "t": 1.045
+    },
+    {
+     "w": "think.",
+     "t": 1.385
+    },
+    {
+     "w": "Count",
+     "t": 1.872
+    },
+    {
+     "w": "your",
+     "t": 2.213
+    },
+    {
+     "w": "lefts,",
+     "t": 2.505
+    },
+    {
+     "w": "then",
+     "t": 2.991
+    },
+    {
+     "w": "comment",
+     "t": 3.283
+    },
+    {
+     "w": "the",
+     "t": 3.721
+    },
+    {
+     "w": "number.",
+     "t": 3.965
+    }
+   ]
+  },
+  {
+   "id": "r1",
+   "pre": 0.3,
+   "text": "Sunrise, or midnight?",
+   "start": 5.02,
+   "end": 6.446,
+   "words": [
+    {
+     "w": "Sunrise,",
+     "t": 5.02
+    },
+    {
+     "w": "or",
+     "t": 5.61
+    },
+    {
+     "w": "midnight?",
+     "t": 5.807
+    }
+   ]
+  },
+  {
+   "id": "r2",
+   "pre": 1.0,
+   "text": "An open door, or a lit window?",
+   "start": 7.666,
+   "end": 9.649,
+   "words": [
+    {
+     "w": "An",
+     "t": 7.666
+    },
+    {
+     "w": "open",
+     "t": 7.854
+    },
+    {
+     "w": "door,",
+     "t": 8.138
+    },
+    {
+     "w": "or",
+     "t": 8.563
+    },
+    {
+     "w": "a",
+     "t": 8.752
+    },
+    {
+     "w": "lit",
+     "t": 8.893
+    },
+    {
+     "w": "window?",
+     "t": 9.129
+    }
+   ]
+  },
+  {
+   "id": "r3",
+   "pre": 1.0,
+   "text": "A letter, or a call?",
+   "start": 10.869,
+   "end": 12.055,
+   "words": [
+    {
+     "w": "A",
+     "t": 10.869
+    },
+    {
+     "w": "letter,",
+     "t": 10.988
+    },
+    {
+     "w": "or",
+     "t": 11.423
+    },
+    {
+     "w": "a",
+     "t": 11.581
+    },
+    {
+     "w": "call?",
+     "t": 11.699
+    }
+   ]
+  },
+  {
+   "id": "m0",
+   "pre": 1.0,
+   "text": "Zero lefts. Soft. You stop proving.",
+   "start": 13.275,
+   "end": 16.045,
+   "words": [
+    {
+     "w": "Zero",
+     "t": 13.275
+    },
+    {
+     "w": "lefts.",
+     "t": 13.622
+    },
+    {
+     "w": "Soft.",
+     "t": 14.199
+    },
+    {
+     "w": "You",
+     "t": 14.718
+    },
+    {
+     "w": "stop",
+     "t": 15.007
+    },
+    {
+     "w": "proving.",
+     "t": 15.353
+    }
+   ]
+  },
+  {
+   "id": "m1",
+   "text": "One. Brave. You say it first.",
+   "start": 16.265,
+   "end": 18.205,
+   "words": [
+    {
+     "w": "One.",
+     "t": 16.265
+    },
+    {
+     "w": "Brave.",
+     "t": 16.635
+    },
+    {
+     "w": "You",
+     "t": 17.097
+    },
+    {
+     "w": "say",
+     "t": 17.327
+    },
+    {
+     "w": "it",
+     "t": 17.558
+    },
+    {
+     "w": "first.",
+     "t": 17.743
+    }
+   ]
+  },
+  {
+   "id": "m2",
+   "text": "Two. Home. Someone feels like it.",
+   "start": 18.425,
+   "end": 20.779,
+   "words": [
+    {
+     "w": "Two.",
+     "t": 18.425
+    },
+    {
+     "w": "Home.",
+     "t": 18.834
+    },
+    {
+     "w": "Someone",
+     "t": 19.295
+    },
+    {
+     "w": "feels",
+     "t": 19.755
+    },
+    {
+     "w": "like",
+     "t": 20.113
+    },
+    {
+     "w": "it.",
+     "t": 20.421
+    }
+   ]
+  },
+  {
+   "id": "m3",
+   "text": "Three. Begin. The first step is yours.",
+   "start": 20.999,
+   "end": 23.707,
+   "words": [
+    {
+     "w": "Three.",
+     "t": 20.999
+    },
+    {
+     "w": "Begin.",
+     "t": 21.52
+    },
+    {
+     "w": "The",
+     "t": 22.04
+    },
+    {
+     "w": "first",
+     "t": 22.301
+    },
+    {
+     "w": "step",
+     "t": 22.666
+    },
+    {
+     "w": "is",
+     "t": 22.978
+    },
+    {
+     "w": "yours.",
+     "t": 23.186
+    }
+   ]
+  }
+ ],
+ "look": "frosted-glass",
+ "style": "healing",
+ "format": "frost",
+ "layout": "this-or-that",
+ "kicker": "THIS OR THAT \u00b7 2027",
+ "ending": "loop",
+ "palette": "dusk"
+}

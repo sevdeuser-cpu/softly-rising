@@ -1,0 +1,28 @@
+{
+ "title": "Zodiac Signs Ranked: Who Keeps Their 2027 Promise (#1 Isn't Capricorn)",
+ "format": "mosaic", "look": "gold-mosaic", "skin": "byzantine tesserae wall, gold tile border", "world": "mosaic wall in raking light", "symbol": "tiles catching the light row by row",
+ "layout": "ranking",
+ "technique": "irregular mosaic tesserae (SVG), raking light sweep, gold glints per tile, stone-to-gold number tiles",
+ "palette": "royal", "ending": "loop", "style": "frost", "look_style": "frost",
+ "voice": "af_nicole:0.7,af_heart:0.3", "speed": 1.1,
+ "kicker": "ZODIAC SIGNS RANKED", "title": "Who keeps their<br><b>2027 promise</b>", "sub": "(#1 isn't Capricorn)", "pill": "did you keep last year's? 👀",
+ "gold": "Taurus",
+ "rows": [
+  ["12","♐","Sagittarius","won't promise, on purpose"],
+  ["11","♊","Gemini","makes ten, keeps one"],
+  ["10","♓","Pisces","dreams it all year"],
+  ["9","♎","Libra","still choosing which one"],
+  ["8","♈","Aries","fastest start, first stop"],
+  ["7","♒","Aquarius","rewrites the rules first"],
+  ["6","♌","Leo","keeps it if watched"],
+  ["5","♋","Cancer","keeps it for someone else"],
+  ["4","♏","Scorpio","keeps it in secret"],
+  ["3","♑","Capricorn","plans it, then doubts"],
+  ["2","♍","Virgo","has a list for it"],
+  ["1","♉","Taurus","once said, never dropped"]
+ ],
+ "segments": [
+  {"id": "hook", "text": "Everyone makes a promise today. Only a few carry it to December."},
+  {"id": "turn", "pre": 0.6, "text": "Number one never says it out loud. They just don't let go."}
+ ]
+}

@@ -1,0 +1,125 @@
+{
+ "duration": 9.951,
+ "segments": [
+  {
+   "id": "hook",
+   "text": "Everyone makes a promise today. Only a few carry it to December.",
+   "start": 0.12,
+   "end": 4.62,
+   "words": [
+    {
+     "w": "Everyone",
+     "t": 0.12
+    },
+    {
+     "w": "makes",
+     "t": 0.676
+    },
+    {
+     "w": "a",
+     "t": 1.064
+    },
+    {
+     "w": "promise",
+     "t": 1.231
+    },
+    {
+     "w": "today.",
+     "t": 1.731
+    },
+    {
+     "w": "Only",
+     "t": 2.287
+    },
+    {
+     "w": "a",
+     "t": 2.62
+    },
+    {
+     "w": "few",
+     "t": 2.787
+    },
+    {
+     "w": "carry",
+     "t": 3.064
+    },
+    {
+     "w": "it",
+     "t": 3.453
+    },
+    {
+     "w": "to",
+     "t": 3.675
+    },
+    {
+     "w": "December.",
+     "t": 3.898
+    }
+   ]
+  },
+  {
+   "id": "turn",
+   "pre": 0.6,
+   "text": "Number one never says it out loud. They just don't let go.",
+   "start": 5.44,
+   "end": 9.381,
+   "words": [
+    {
+     "w": "Number",
+     "t": 5.44
+    },
+    {
+     "w": "one",
+     "t": 5.86
+    },
+    {
+     "w": "never",
+     "t": 6.123
+    },
+    {
+     "w": "says",
+     "t": 6.491
+    },
+    {
+     "w": "it",
+     "t": 6.806
+    },
+    {
+     "w": "out",
+     "t": 7.016
+    },
+    {
+     "w": "loud.",
+     "t": 7.279
+    },
+    {
+     "w": "They",
+     "t": 7.752
+    },
+    {
+     "w": "just",
+     "t": 8.067
+    },
+    {
+     "w": "don't",
+     "t": 8.383
+    },
+    {
+     "w": "let",
+     "t": 8.75
+    },
+    {
+     "w": "go.",
+     "t": 9.013
+    }
+   ]
+  }
+ ],
+ "look": "gold-mosaic",
+ "style": "frost",
+ "format": "mosaic",
+ "layout": "ranking",
+ "kicker": "ZODIAC SIGNS RANKED",
+ "ending": "loop",
+ "palette": "royal"
+}

@@ -1,0 +1,166 @@
+{
+ "title": "This or That: Three Choices Give You Your Word for 2027",
+ "format": "frost",
+ "look": "frosted-glass",
+ "skin": "winter window, two frosted panes, defrost circles",
+ "world": "frosted window at night over city bokeh",
+ "symbol": "clear circles melting in the frost",
+ "layout": "this-or-that",
+ "kind": "playful",
+ "call": "start",
+ "technique": "blurred scene behind frost (SVG blur + turbulence), clear circles melt open on the spoken word, drips + droplets, glowing line icons",
+ "palette": "dusk",
+ "ending": "loop",
+ "style": "healing",
+ "look_style": "healing",
+ "voice": "af_nicole:0.7,af_heart:0.3",
+ "speed": 1.1,
+ "kicker": "THIS OR THAT · 2027",
+ "hook_q": "Don't think. Choose.",
+ "hook_n": "COUNT YOUR LEFTS",
+ "pill": "comment your number ❄️",
+ "rounds": [
+  {
+   "id": "r1",
+   "q": "Sunrise or midnight?",
+   "l": [
+    "sunrise",
+    "Sunrise",
+    "sunrise"
+   ],
+   "r": [
+    "midnight",
+    "Midnight",
+    "midnight"
+   ]
+  },
+  {
+   "id": "r2",
+   "q": "Open door or lit window?",
+   "l": [
+    "door",
+    "The door",
+    "door"
+   ],
+   "r": [
+    "window",
+    "The window",
+    "window"
+   ]
+  },
+  {
+   "id": "r3",
+   "q": "A letter or a call?",
+   "l": [
+    "letter",
+    "A letter",
+    "letter"
+   ],
+   "r": [
+    "call",
+    "A call",
+    "call"
+   ]
+  }
+ ],
+ "results": {
+  "id": "m0",
+  "q": "Your word for 2027",
+  "cells": [
+   [
+    "0",
+    "SOFT",
+    "you stop proving",
+    "m0"
+   ],
+   [
+    "1",
+    "BRAVE",
+    "you say it first",
+    "m1"
+   ],
+   [
+    "2",
+    "HOME",
+    "someone feels like it",
+    "m2"
+   ],
+   [
+    "3",
+    "BEGIN",
+    "the first step is yours",
+    "m3"
+   ]
+  ]
+ },
+ "segments": [
+  {
+   "id": "hook",
+   "text": "Three choices. Don't think. Count your lefts, then comment the number."
+  },
+  {
+   "id": "r1",
+   "pre": 0.3,
+   "text": "Sunrise, or midnight?"
+  },
+  {
+   "id": "r2",
+   "pre": 1.0,
+   "text": "An open door, or a lit window?"
+  },
+  {
+   "id": "r3",
+   "pre": 1.0,
+   "text": "A letter, or a call?"
+  },
+  {
+   "id": "m0",
+   "pre": 1.0,
+   "text": "Zero lefts. Soft. You stop proving."
+  },
+  {
+   "id": "m1",
+   "text": "One. Brave. You say it first."
+  },
+  {
+   "id": "m2",
+   "text": "Two. Home. Someone feels like it."
+  },
+  {
+   "id": "m3",
+   "text": "Three. Begin. The first step is yours."
+  }
+ ],
+ "cam": {
+  "hook": [
+   1,
+   540,
+   1000
+  ],
+  "r1": [
+   1.2,
+   540,
+   930
+  ],
+  "r2": [
+   1,
+   540,
+   1000
+  ],
+  "r3": [
+   1.16,
+   540,
+   930
+  ],
+  "m0": [
+   1,
+   540,
+   1000
+  ],
+  "m2": [
+   1.3,
+   540,
+   1250
+  ]
+ }
+}
