@@ -20,4 +20,4 @@ Heal. Glow. Rise.
 this or that, word of the year 2027, new year 2027, personality test, choose one, astrology shorts, zodiac, interactive shorts, 2027 energy, quick quiz
 
 ## Sabit yorum
-I got 2 — HOME 🏠 What's your number? And if you want your sign's love year, every sign is in "The Zodiac Signs Who Finally Win in Love in 2027 (#1 Isn't Libra)" on my channel.
+I got 2 — HOME 🏠 What's your number? And if you want your sign's love year, every sign is in "Who Finally Gets Real Love in 2027? (#1 Surprised Me) 💘" on my channel.

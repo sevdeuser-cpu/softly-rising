@@ -20,4 +20,4 @@ Heal. Glow. Rise.
 zodiac signs, each zodiac sign, new year's eve, leave it in 2026, 2027 astrology, zodiac shorts, astrology shorts, find your sign, new year 2027, zodiac memes
 
 ## Sabit yorum
-I'm leaving "carrying everyone" 🕯️ What's yours? If you want to know what 2027 brings your heart, every sign is in "The Zodiac Signs Who Finally Win in Love in 2027 (#1 Isn't Libra)" on my channel.
+I'm leaving "carrying everyone" 🕯️ What's yours? If you want to know what 2027 brings your heart, every sign is in "Who Finally Gets Real Love in 2027? (#1 Surprised Me) 💘" on my channel.
