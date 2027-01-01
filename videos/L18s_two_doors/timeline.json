@@ -1,0 +1,318 @@
+{
+ "duration": 29.811,
+ "segments": [
+  {
+   "id": "h1",
+   "text": "Twelve doors. Twelve signs. And 2027 only knocks on some of them.",
+   "pre": 0.3,
+   "start": 0.42,
+   "end": 6.838,
+   "words": [
+    {
+     "w": "Twelve",
+     "t": 0.42
+    },
+    {
+     "w": "doors.",
+     "t": 1.031
+    },
+    {
+     "w": "Twelve",
+     "t": 1.795
+    },
+    {
+     "w": "signs.",
+     "t": 2.407
+    },
+    {
+     "w": "And",
+     "t": 3.171
+    },
+    {
+     "w": "2027",
+     "t": 3.553
+    },
+    {
+     "w": "only",
+     "t": 4.011
+    },
+    {
+     "w": "knocks",
+     "t": 4.47
+    },
+    {
+     "w": "on",
+     "t": 5.081
+    },
+    {
+     "w": "some",
+     "t": 5.387
+    },
+    {
+     "w": "of",
+     "t": 5.845
+    },
+    {
+     "w": "them.",
+     "t": 6.151
+    }
+   ]
+  },
+  {
+   "id": "h2",
+   "text": "In January, the light finds six doors.",
+   "start": 7.058,
+   "end": 9.839,
+   "words": [
+    {
+     "w": "In",
+     "t": 7.058
+    },
+    {
+     "w": "January,",
+     "t": 7.281
+    },
+    {
+     "w": "the",
+     "t": 7.948
+    },
+    {
+     "w": "light",
+     "t": 8.226
+    },
+    {
+     "w": "finds",
+     "t": 8.615
+    },
+    {
+     "w": "six",
+     "t": 9.005
+    },
+    {
+     "w": "doors.",
+     "t": 9.283
+    }
+   ]
+  },
+  {
+   "id": "h3",
+   "text": "In July, it moves. Five new doors, and one it refuses to leave.",
+   "pre": 0.2,
+   "start": 10.259,
+   "end": 15.439,
+   "words": [
+    {
+     "w": "In",
+     "t": 10.259
+    },
+    {
+     "w": "July,",
+     "t": 10.503
+    },
+    {
+     "w": "it",
+     "t": 11.051
+    },
+    {
+     "w": "moves.",
+     "t": 11.295
+    },
+    {
+     "w": "Five",
+     "t": 11.904
+    },
+    {
+     "w": "new",
+     "t": 12.27
+    },
+    {
+     "w": "doors,",
+     "t": 12.575
+    },
+    {
+     "w": "and",
+     "t": 13.184
+    },
+    {
+     "w": "one",
+     "t": 13.489
+    },
+    {
+     "w": "it",
+     "t": 13.794
+    },
+    {
+     "w": "refuses",
+     "t": 14.037
+    },
+    {
+     "w": "to",
+     "t": 14.586
+    },
+    {
+     "w": "leave.",
+     "t": 14.83
+    }
+   ]
+  },
+  {
+   "id": "h4",
+   "text": "But look again. One door was glowing before the light ever came. And it never goes dark.",
+   "pre": 0.2,
+   "start": 15.859,
+   "end": 22.273,
+   "words": [
+    {
+     "w": "But",
+     "t": 15.859
+    },
+    {
+     "w": "look",
+     "t": 16.145
+    },
+    {
+     "w": "again.",
+     "t": 16.489
+    },
+    {
+     "w": "One",
+     "t": 17.061
+    },
+    {
+     "w": "door",
+     "t": 17.348
+    },
+    {
+     "w": "was",
+     "t": 17.691
+    },
+    {
+     "w": "glowing",
+     "t": 17.978
+    },
+    {
+     "w": "before",
+     "t": 18.493
+    },
+    {
+     "w": "the",
+     "t": 18.951
+    },
+    {
+     "w": "light",
+     "t": 19.238
+    },
+    {
+     "w": "ever",
+     "t": 19.638
+    },
+    {
+     "w": "came.",
+     "t": 19.982
+    },
+    {
+     "w": "And",
+     "t": 20.497
+    },
+    {
+     "w": "it",
+     "t": 20.784
+    },
+    {
+     "w": "never",
+     "t": 21.013
+    },
+    {
+     "w": "goes",
+     "t": 21.414
+    },
+    {
+     "w": "dark.",
+     "t": 21.757
+    }
+   ]
+  },
+  {
+   "id": "h5",
+   "text": "Guess whose door it is.",
+   "start": 22.493,
+   "end": 23.848,
+   "words": [
+    {
+     "w": "Guess",
+     "t": 22.493
+    },
+    {
+     "w": "whose",
+     "t": 22.799
+    },
+    {
+     "w": "door",
+     "t": 23.105
+    },
+    {
+     "w": "it",
+     "t": 23.367
+    },
+    {
+     "w": "is.",
+     "t": 23.542
+    }
+   ]
+  },
+  {
+   "id": "h6",
+   "text": "All twelve doors open in the full video on my channel.",
+   "start": 24.068,
+   "end": 27.991,
+   "words": [
+    {
+     "w": "All",
+     "t": 24.068
+    },
+    {
+     "w": "twelve",
+     "t": 24.357
+    },
+    {
+     "w": "doors",
+     "t": 24.818
+    },
+    {
+     "w": "open",
+     "t": 25.222
+    },
+    {
+     "w": "in",
+     "t": 25.568
+    },
+    {
+     "w": "the",
+     "t": 25.799
+    },
+    {
+     "w": "full",
+     "t": 26.087
+    },
+    {
+     "w": "video",
+     "t": 26.434
+    },
+    {
+     "w": "on",
+     "t": 26.837
+    },
+    {
+     "w": "my",
+     "t": 27.068
+    },
+    {
+     "w": "channel.",
+     "t": 27.299
+    }
+   ]
+  }
+ ],
+ "style": "moonlight",
+ "palette": "royal"
+}

@@ -1,0 +1,37 @@
+{
+ "voice": "af_nicole:0.7,af_heart:0.3",
+ "speed": 1.1,
+ "style": "moonlight",
+ "palette": "royal",
+ "gap": 0.22,
+ "tail": 1.6,
+ "segments": [
+  {
+   "id": "h1",
+   "text": "Twelve doors. Twelve signs. And 2027 only knocks on some of them.",
+   "pre": 0.3
+  },
+  {
+   "id": "h2",
+   "text": "In January, the light finds six doors."
+  },
+  {
+   "id": "h3",
+   "text": "In July, it moves. Five new doors, and one it refuses to leave.",
+   "pre": 0.2
+  },
+  {
+   "id": "h4",
+   "text": "But look again. One door was glowing before the light ever came. And it never goes dark.",
+   "pre": 0.2
+  },
+  {
+   "id": "h5",
+   "text": "Guess whose door it is."
+  },
+  {
+   "id": "h6",
+   "text": "All twelve doors open in the full video on my channel."
+  }
+ ]
+}
