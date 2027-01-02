@@ -29,13 +29,16 @@ const MIME = { '.html': 'text/html', '.js': 'text/javascript', '.json': 'applica
     for (const t of list.split(',').map(Number)) { await p.evaluate(t => window.setFrame(t), t); await p.waitForTimeout(60);
       await p.screenshot({ path: `${out}_${t}.jpg`, type: 'jpeg', quality: 85 }); }
   } else {
-    const fps = +(process.env.FPS || 30), N = Math.round(tl.duration * fps);
-    const ff = spawn('ffmpeg', ['-y', '-v', 'error', '-f', 'image2pipe', '-c:v', 'mjpeg', '-framerate', String(fps), '-i', '-',
+    const fps = +(process.env.FPS || 30), NT = Math.round(tl.duration * fps);
+    // F0/F1: render only frames [F0,F1) as a silent part (tools/render_par.sh runs several in parallel and adds the sound)
+    const F0 = +(process.env.F0 || 0), N = Math.min(NT, +(process.env.F1 || NT)), part = !!process.env.F1;
+    const ff = spawn('ffmpeg', part ? ['-y', '-v', 'error', '-f', 'image2pipe', '-c:v', 'mjpeg', '-framerate', String(fps), '-i', '-',
+      '-c:v', 'libx264', '-preset', 'medium', '-crf', '18', '-pix_fmt', 'yuv420p', out] : ['-y', '-v', 'error', '-f', 'image2pipe', '-c:v', 'mjpeg', '-framerate', String(fps), '-i', '-',
       '-i', path.join(vdir, 'mix.wav'), '-af', 'loudnorm=I=-14:TP=-1.5:LRA=11', '-c:v', 'libx264', '-preset', 'medium', '-crf', '18',
       '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '256k', '-ar', '48000', '-shortest', '-movflags', '+faststart', out], { stdio: ['pipe', 'inherit', 'inherit'] });
     const t0 = Date.now();
-    for (let i = 0; i < N; i++) {
-      if (i && i % 400 === 0) await reopen();   // low-memory PCs: a fresh browser gives its memory back
+    for (let i = F0; i < N; i++) {
+      if (i > F0 && (i - F0) % 400 === 0) await reopen();   // low-memory PCs: a fresh browser gives its memory back
       let buf;   // the browser can hang or be killed when memory runs out: reopen it and redo the same frame
       for (let tries = 0; ; tries++) {
         try { await limit(p.evaluate(t => window.setFrame(t), i / fps), 90000); buf = await p.screenshot({ type: 'jpeg', quality: 93, timeout: 60000 }); break; }
