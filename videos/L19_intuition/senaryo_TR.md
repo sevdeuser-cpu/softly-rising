@@ -1,4 +1,6 @@
-# L19 — "Galerideki Yabancı" (Türkçe senaryo, taslak v2 — hikâyeli)
+# L19 — "Galerideki Yabancı" (Türkçe senaryo)
+
+> **ONAYLI SON HÂL (2 Oca, rev 352) kullanıcının düzenlediği belgede:** https://claude.ai/artifact/8dhMz9gZ8zEsoMvHMs2qwF — kullanıcı düzenledi, 7 burç için 4 "ara" bölümü eklendi. İngilizce anlatım: `film/lines.txt`. Aşağıdaki v2 taslağı kayıt içindir.
 
 **Başlık önerisi:** 5 Zodiac Signs Who Read Your Intentions Before You Speak (#1 Never Says It Out Loud) 👁️
 **Süre hedefi:** ~13 dk · **Karakterler:** A takımı (12 burç) + yüzü hiç görünmeyen yabancı (siluet) · **Hareket dili:** odak ve mercek
