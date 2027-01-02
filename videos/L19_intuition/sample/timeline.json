@@ -1,136 +1,112 @@
 {
- "duration": 22.11,
+ "duration": 19.451,
  "segments": [
   {
    "id": "s1",
-   "text": "Some people walk into a room and know what's wrong before anyone says a word.",
+   "text": "Tonight, a stranger walks into a room of twelve signs.",
    "pre": 0.4,
    "start": 0.52,
-   "end": 5.749,
+   "end": 4.209,
    "words": [
     {
-     "w": "Some",
+     "w": "Tonight,",
      "t": 0.52
     },
     {
-     "w": "people",
-     "t": 0.85
+     "w": "a",
+     "t": 1.161
     },
     {
-     "w": "walk",
-     "t": 1.291
+     "w": "stranger",
+     "t": 1.322
+    },
+    {
+     "w": "walks",
+     "t": 1.856
     },
     {
      "w": "into",
-     "t": 1.621
+     "t": 2.231
     },
     {
      "w": "a",
-     "t": 1.951
+     "t": 2.551
     },
     {
      "w": "room",
-     "t": 2.116
+     "t": 2.712
     },
     {
-     "w": "and",
-     "t": 2.447
+     "w": "of",
+     "t": 3.033
     },
     {
-     "w": "know",
-     "t": 2.722
+     "w": "twelve",
+     "t": 3.246
     },
     {
-     "w": "what's",
-     "t": 3.052
-    },
-    {
-     "w": "wrong",
-     "t": 3.492
-    },
-    {
-     "w": "before",
-     "t": 3.878
-    },
-    {
-     "w": "anyone",
-     "t": 4.318
-    },
-    {
-     "w": "says",
-     "t": 4.758
-    },
-    {
-     "w": "a",
-     "t": 5.089
-    },
-    {
-     "w": "word.",
-     "t": 5.254
+     "w": "signs.",
+     "t": 3.674
     }
    ]
   },
   {
    "id": "s2",
-   "text": "You say you're fine. They heard that you weren't, before you finished the sentence.",
-   "start": 6.049,
-   "end": 11.462,
+   "text": "Five of them will know why he came, before he says a word.",
+   "start": 4.509,
+   "end": 8.446,
    "words": [
     {
-     "w": "You",
-     "t": 6.049
+     "w": "Five",
+     "t": 4.509
     },
     {
-     "w": "say",
-     "t": 6.31
+     "w": "of",
+     "t": 4.819
     },
     {
-     "w": "you're",
-     "t": 6.57
+     "w": "them",
+     "t": 5.027
     },
     {
-     "w": "fine.",
-     "t": 6.986
+     "w": "will",
+     "t": 5.337
     },
     {
-     "w": "They",
-     "t": 7.454
+     "w": "know",
+     "t": 5.648
     },
     {
-     "w": "heard",
-     "t": 7.767
+     "w": "why",
+     "t": 5.959
     },
     {
-     "w": "that",
-     "t": 8.131
+     "w": "he",
+     "t": 6.218
     },
     {
-     "w": "you",
-     "t": 8.443
-    },
-    {
-     "w": "weren't,",
-     "t": 8.703
+     "w": "came,",
+     "t": 6.425
     },
     {
      "w": "before",
-     "t": 9.328
+     "t": 6.892
     },
     {
-     "w": "you",
-     "t": 9.744
+     "w": "he",
+     "t": 7.306
     },
     {
-     "w": "finished",
-     "t": 10.005
+     "w": "says",
+     "t": 7.513
     },
     {
-     "w": "the",
-     "t": 10.525
+     "w": "a",
+     "t": 7.824
     },
     {
-     "w": "sentence.",
-     "t": 10.785
+     "w": "word.",
+     "t": 7.979
     }
    ]
   },
@@ -138,80 +114,88 @@
    "id": "s3",
    "text": "Number five. Libra.",
    "pre": 0.5,
-   "start": 12.262,
-   "end": 13.865,
+   "start": 9.246,
+   "end": 10.849,
    "words": [
     {
      "w": "Number",
-     "t": 12.262
+     "t": 9.246
     },
     {
      "w": "five.",
-     "t": 12.737
+     "t": 9.721
     },
     {
      "w": "Libra.",
-     "t": 13.271
+     "t": 10.255
     }
    ]
   },
   {
    "id": "s4",
-   "text": "Your smile doesn't reach your eyes. Libra notices, and gently changes the subject.",
-   "start": 14.165,
-   "end": 20.61,
+   "text": "He smiles at Leo, but the smile never reaches his eyes. Libra sees it first.",
+   "start": 11.149,
+   "end": 17.951,
    "words": [
     {
-     "w": "Your",
-     "t": 14.165
+     "w": "He",
+     "t": 11.149
     },
     {
-     "w": "smile",
-     "t": 14.544
+     "w": "smiles",
+     "t": 11.427
     },
     {
-     "w": "doesn't",
-     "t": 14.987
+     "w": "at",
+     "t": 11.982
     },
     {
-     "w": "reach",
-     "t": 15.555
+     "w": "Leo,",
+     "t": 12.26
     },
     {
-     "w": "your",
-     "t": 15.997
-    },
-    {
-     "w": "eyes.",
-     "t": 16.377
-    },
-    {
-     "w": "Libra",
-     "t": 16.945
-    },
-    {
-     "w": "notices,",
-     "t": 17.388
-    },
-    {
-     "w": "and",
-     "t": 18.146
-    },
-    {
-     "w": "gently",
-     "t": 18.462
-    },
-    {
-     "w": "changes",
-     "t": 18.967
+     "w": "but",
+     "t": 12.815
     },
     {
      "w": "the",
-     "t": 19.536
+     "t": 13.162
     },
     {
-     "w": "subject.",
-     "t": 19.852
+     "w": "smile",
+     "t": 13.509
+    },
+    {
+     "w": "never",
+     "t": 13.995
+    },
+    {
+     "w": "reaches",
+     "t": 14.481
+    },
+    {
+     "w": "his",
+     "t": 15.105
+    },
+    {
+     "w": "eyes.",
+     "t": 15.452
+    },
+    {
+     "w": "Libra",
+     "t": 16.077
+    },
+    {
+     "w": "sees",
+     "t": 16.563
+    },
+    {
+     "w": "it",
+     "t": 16.979
+    },
+    {
+     "w": "first.",
+     "t": 17.257
     }
    ]
   }

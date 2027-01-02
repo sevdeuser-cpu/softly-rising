@@ -8,12 +8,12 @@
  "segments": [
   {
    "id": "s1",
-   "text": "Some people walk into a room and know what's wrong before anyone says a word.",
+   "text": "Tonight, a stranger walks into a room of twelve signs.",
    "pre": 0.4
   },
   {
    "id": "s2",
-   "text": "You say you're fine. They heard that you weren't, before you finished the sentence."
+   "text": "Five of them will know why he came, before he says a word."
   },
   {
    "id": "s3",
@@ -22,7 +22,7 @@
   },
   {
    "id": "s4",
-   "text": "Your smile doesn't reach your eyes. Libra notices, and gently changes the subject."
+   "text": "He smiles at Leo, but the smile never reaches his eyes. Libra sees it first."
   }
  ],
  "cast": "b"
