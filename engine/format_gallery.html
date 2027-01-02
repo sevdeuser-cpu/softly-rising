@@ -88,8 +88,9 @@ window.init=async()=>{
   const P={rain:'g19_rainglass_2',rain3:'g19_rainglass_3',street:'g19_window_2',hall:'g19_gallery_4',room:'g19_gallery_3',outside:'g19_window_1',parcel:'g19_parcel_0',warm:'g19_window_5'};
   for(const k in P)IMG[k]=await load('/assets/photos/'+P[k]+'.jpg');
   const A='/videos/L13_january_2027/lit/lv_';
+  for(let i=1;i<=9;i++){const im=await load(A+'stranger'+i+'.png');if(im)IMG['stranger'+i]=fadeBottom(im)}
   for(const z of ZS)for(let i=1;i<=15;i++){const im=await load(A+z+i+'.png');if(im)IMG[z+i]=fadeBottom(im)}
-  IMG.c_aquarius=IMG.aquarius3;IMG.c_cancer=IMG.cancer3;IMG.c_scorpio=IMG.scorpio3;IMG.c_pisces=IMG.pisces3;IMG.c_libra=IMG.libra3;
+  IMG.c_aquarius=IMG.aquarius6;IMG.c_cancer=IMG.cancer6;IMG.c_scorpio=IMG.scorpio6;IMG.c_pisces=IMG.pisces6;IMG.c_libra=IMG.libra6;
   for(const f of['700 40px Cin','500 italic 40px CorI','600 40px Cor','500 40px Jost','40px Sym'])await document.fonts.load(f);
   GRAIN=document.createElement('canvas');GRAIN.width=480;GRAIN.height=270;const gg=GRAIN.getContext('2d'),id=gg.createImageData(480,270);
   for(let i=0;i<id.data.length;i+=4){const q=Math.random()*255;id.data[i]=id.data[i+1]=id.data[i+2]=q;id.data[i+3]=20}gg.putImageData(id,0,0);
@@ -101,9 +102,9 @@ function fadeBottom(im){const c=document.createElement('canvas');c.width=im.widt
   g.globalCompositeOperation='destination-in';const gr=g.createLinearGradient(0,im.height*.72,0,im.height);gr.addColorStop(0,'rgba(0,0,0,1)');gr.addColorStop(1,'rgba(0,0,0,0)');g.fillStyle=gr;g.fillRect(0,0,im.width,im.height);return c}
 // ---------- THE ROOM: the real gallery photo, all twelve signs standing in it at three depths ----------
 // world = screen at zoom 1. bg photo sits 100 px up (cover fit). d = depth (1 front … 3 back, wall = 4)
-const ROOM={sagittarius:{x:420,by:790,h:300,d:3,p:5},capricorn:{x:640,by:780,h:300,d:3,p:3},virgo:{x:1330,by:780,h:300,d:3,p:9},aquarius:{x:1560,by:790,h:300,d:3,p:3},
-  gemini:{x:250,by:930,h:430,d:2,p:8},taurus:{x:760,by:920,h:430,d:2,p:9},scorpio:{x:1180,by:915,h:430,d:2,p:3},libra:{x:1690,by:930,h:430,d:2,p:3},
-  aries:{x:180,by:1150,h:600,d:1,p:6},cancer:{x:650,by:1150,h:600,d:1,p:9},leo:{x:1130,by:1150,h:620,d:1,p:5},pisces:{x:1650,by:1150,h:600,d:1,p:5}};
+const ROOM={sagittarius:{x:430,by:700,h:320,d:3,p:9},capricorn:{x:660,by:690,h:320,d:3,p:6},virgo:{x:1340,by:690,h:320,d:3,p:9},aquarius:{x:1570,by:700,h:320,d:3,p:7},
+  gemini:{x:250,by:850,h:450,d:2,p:8},taurus:{x:770,by:840,h:450,d:2,p:9},scorpio:{x:1190,by:835,h:450,d:2,p:6},libra:{x:1690,by:850,h:450,d:2,p:9},
+  aries:{x:200,by:1060,h:620,d:1,p:6},cancer:{x:660,by:1060,h:620,d:1,p:9},leo:{x:1140,by:1060,h:640,d:1,p:12},pisces:{x:1640,by:1060,h:620,d:1,p:9}};
 const COVER={x:1165,y:500,w:118,h:150};   // the covered canvas on the lit end wall (world px)
 let CAM={x:960,y:540,z:1};
 const shot=z=>{const r=ROOM[z];return {x:r.x,y:r.by-r.h*.62,z:Math.min(3.2,650/r.h),fd:r.d}};
@@ -134,7 +135,13 @@ function room(t,c,o={}){const fd=c.fd??2,par=.78;
     if(sx+w/2<-50||sx-w/2>W+50)continue;const bl=Math.min(16,Math.abs(r.d-fd)*5.5),dim=o.focus&&o.focus!==z?.55:1;
     x.save();x.globalAlpha=a;x.filter=`${bl>.3?`blur(${bl}px) `:''}brightness(${dim*(1.05-(r.d-1)*.08)})`;x.drawImage(im,sx-w/2,sy-h,w,h);x.restore()}
   // warm haze at the floor, ties the crowd together
-  const fg=x.createLinearGradient(0,H*.72,0,H);fg.addColorStop(0,'rgba(20,8,14,0)');fg.addColorStop(1,'rgba(20,8,14,.55)');x.fillStyle=fg;x.fillRect(0,0,W,H)}
+  const fg=x.createLinearGradient(0,H*.72,0,H);fg.addColorStop(0,'rgba(20,8,14,0)');fg.addColorStop(1,'rgba(20,8,14,.35)');x.fillStyle=fg;x.fillRect(0,0,W,H)}
+function plaque(X,Y,t1,t2,k){if(k<=0)return;x.save();x.globalAlpha=cl(k*1.3);x.filter=k<1?`blur(${(1-k)*8}px)`:'none';x.translate(0,(1-k)*20);
+  x.fillStyle='rgba(246,236,218,.96)';x.shadowColor='rgba(0,0,0,.5)';x.shadowBlur=20;x.beginPath();x.roundRect(X,Y,360,120,6);x.fill();x.shadowBlur=0;
+  x.fillStyle='#2a1420';x.font='700 34px Cin';x.textAlign='left';x.fillText(t1,X+24,Y+50);x.font='500 italic 30px CorI';x.fillStyle='#7a3b5e';x.fillText(t2,X+24,Y+92);x.restore()}
+function beam(cx,cy,h,t,k){if(k<=0)return;x.save();x.globalCompositeOperation='screen';const g=x.createLinearGradient(0,0,0,cy+h*.6);g.addColorStop(0,`rgba(255,230,180,${.5*k})`);g.addColorStop(1,`rgba(255,230,180,${.05*k})`);
+  x.fillStyle=g;x.beginPath();x.moveTo(cx-h*.12,0);x.lineTo(cx+h*.12,0);x.lineTo(cx+h*.75,cy+h*.6);x.lineTo(cx-h*.75,cy+h*.6);x.fill();
+  for(let i=0;i<60;i++){const u=rnd(i),v=(rnd(i+40)+t*.05*(1+rnd(i+9)))%1,yy=v*(cy+h*.6),ww=h*.12+(h*.63)*yy/(cy+h*.6);x.fillStyle=`rgba(255,240,210,${.5*k*rnd(i+3)})`;x.beginPath();x.arc(cx+(u-.5)*2*ww,yy,1.5+rnd(i+7)*2.5,0,TAU);x.fill()}x.restore()}
 function glyphs(c,k){if(k<=0)return;x.save();x.font='44px Sym';x.textAlign='center';for(let i=0;i<12;i++){const z=ZS[i],r=ROOM[z],[sx,sy,sz]=toS(r.x,r.by-r.h*1.02,c,1),kk=ss(k*1.6-i*.05);
   x.globalAlpha=kk;x.fillStyle=ELC[i%4];x.shadowColor=ELC[i%4];x.shadowBlur=16;x.fillText(GL[i],sx,sy)}x.restore()}
 // ---------- drawn props ----------
@@ -277,7 +284,7 @@ function scene(t,g,id){const W_=(w,n)=>wT(g,w,n),E=(w,d=.6,n)=>ss((t-W_(w,n)+.1)
     const k=ss((t-wT(h2a,'stranger')+.2)/.8);
     if(k<1)plate(x,IMG.rain,t,mix(6,22,k),1.08);
     if(k>0){x.save();x.globalAlpha=k;streetView(t,1.1,960,636,mix(18,0,k));x.restore()}
-    stranger(mix(760,1010,ss((t-wT(h2a,'stranger'))/3)),905,330,5,k*.9);bokeh(t,.6*(1-k)+.15,1);vign();
+    {const sx=mix(760,980,ss((t-wT(h2a,'stranger'))/3));character(IMG.stranger6,sx,960,300,mix(6,1,k),k*.95)}bokeh(t,.6*(1-k)+.15,1);vign();
     ftext('TONIGHT',W/2,200,'700 110px Cin','#fff3dc',ss((t-wT(h2a,'tonight')+.1)/.4)*(1-ss((t-wT(h2a,'stranger'))/.4)),'center',6);
     const ka=ss((t-wT(h2a,'stranger'))/.4);ftext('A STRANGER',W/2,200,'700 110px Cin','#fff3dc',ka,'center',6);
     aperture(mix(760,1010,ss((t-wT(h2a,'stranger'))/3)),760,130,.6,t*.7,ka*(1-ss((t-wT(h2a,'twelve'))/.4)));
@@ -299,34 +306,42 @@ function scene(t,g,id){const W_=(w,n)=>wT(g,w,n),E=(w,d=.6,n)=>ss((t-W_(w,n)+.1)
   }
     return}
   GRADE=.22;
-  if(id==='g1'){const kl=E('leo',.7);const c=camMix({...WIDE,fd:2},{...shot('leo'),z:1.55,y:ROOM.leo.by-ROOM.leo.h*.55,x:ROOM.leo.x+260},ss((t-W_('leo')+.2)/1.2));
-    room(t,c,{focus:kl>.5?'leo':null,poses:{leo:5}});plateName('leo',1440,110,kl,'the host');
+  if(id==='g1'){const kl=E('leo',.7);const c=camMix({...WIDE,fd:2},{...shot('leo'),z:1.55,y:ROOM.leo.by-ROOM.leo.h*.55,x:ROOM.leo.x-330},ss((t-W_('leo')+.2)/1.2));
+    room(t,c,{focus:kl>.5?'leo':null,poses:{leo:12}});plateName('leo',1080,110,kl,'the host');
     const km=E('opening',.6);marquee(t,100,330,820,300,km);ftext('OPENING',510,450,'700 104px Cin','#fff3dc',km,'center',10);ftext('NIGHT',510,570,'700 104px Cin','#ffd58a',ss((t-W_('opening')-.25)/.6),'center',10);
     ftext('her very first exhibition',510,720,'500 italic 56px CorI','#ffc79a',E('first'))}
   else if(id==='g2'){const P1=bgShot(590,517,2.2),P2=bgShot(898,530,2.2),P3=bgShot(1588,487,2.0),CV=bgShot(COVER.x,COVER.y,3.0);
-    let c=camMix({...WIDE,fd:4},P1,ss((t-W_('walls')+.6)/1.2));c=camMix(c,P2,ss((t-W_('kept')+.2)/1.1));c=camMix(c,P3,ss((t-W_('years')+.1)/1.1));c=camMix(c,CV,ss((t-W_('all')+.1)/1.2));
-    const kc=ss((t-W_('covered')+.4)/1.1);room(t,c,{});
-    ftext('KEPT FOR YEARS',W/2,960,'700 66px Cin','#fff3dc',E('kept')*(1-E('all')),'center',8);
-    ftext('ALL BUT ONE',W/2,960,'700 84px Cin','#ffd58a',E('all')*(1-E('last')),'center',10);ftext('…under a cloth',W/2,960,'500 italic 62px CorI','#fff3dc',E('last'))}
+    const t1=W_('walls')-.6,t2=W_('kept')-.2,t3=W_('years')-.1,t4=W_('all')-.1;
+    let c=camMix({...WIDE,fd:4},P1,ss((t-t1)/.8));c=camMix(c,P2,ss((t-t2)/.7));c=camMix(c,P3,ss((t-t3)/.7));c=camMix(c,CV,ss((t-t4)/.9));
+    room(t,c,{});
+    for(const tt of [t1,t2,t3,t4])sweep(t,tt+.2,0,H);
+    // a museum label next to every painting she kept
+    plaque(W/2+230,H/2+40,'UNTITLED','oil on canvas · 2016',ss((t-t1-.6)/.4)*(1-ss((t-t2)/.3)));
+    plaque(W/2+230,H/2+40,'UNTITLED','oil on canvas · 2019',ss((t-t2-.5)/.4)*(1-ss((t-t3)/.3)));
+    plaque(W/2-590,H/2+40,'UNTITLED','oil on canvas · 2022',ss((t-t3-.5)/.4)*(1-ss((t-t4)/.3)));
+    const kb=ss((t-W_('covered')+.3)/.5);beam(W/2,H/2,460,t,kb);
+    plaque(W/2+280,H/2+60,'NO TITLE','unveiled at midnight',ss((t-W_('covered')-.2)/.5));
+    ftext('KEPT FOR YEARS',W/2,170,'700 66px Cin','#fff3dc',E('kept')*(1-E('all')),'center',8);
+    ftext('ALL BUT ONE',W/2,170,'700 96px Cin','#ffd58a',E('all')*(1-E('last')),'center',12);ftext('the last canvas, under a cloth',W/2,170,'500 italic 64px CorI','#fff3dc',E('last'))}
   else if(id==='g3'){const cut=W_('midnight')-.4,CV=bgShot(COVER.x,COVER.y,2.2);
     if(t<cut){const c=camMix({...shot('leo'),x:ROOM.leo.x,z:1.35,y:560,fd:1},CV,ss((t-W_('uncover'))/1.2));room(t,c,{poses:{leo:7},focus:'leo'});plateName('leo',120,110,ss((t-g.start)/.6));
       ftext('uncovers it at…',W/2,960,'500 italic 64px CorI','#ffc79a',E('uncover'))}
     else{const k=ss((t-cut)/.9),mm=mix(57,60,ss((t-cut)/(W_('midnight')-cut+.35)));
       if(t<W_('won')-.1){clockScene(t,mm>=59.999?12:11,mm%60,(mm*60)%60,mix(14,0,k));ftext('MIDNIGHT',W/2,H-110,'700 120px Cin','#fff3dc',E('midnight'),'center',14)}
-      else{const c=camMix(bgShot(COVER.x,COVER.y,3.2),{...WIDE,z:1.2,y:520,fd:3},ss((t-W_('everyone'))/1.4));room(t,c,{q:E('won',.6)});
+      else{const c=camMix(bgShot(COVER.x,COVER.y,3.2),{...WIDE,z:1.2,y:520,fd:3},ss((t-W_('everyone'))/1.4));room(t,c,{q:E('won',.6)});beam(W/2,H/2,460,t,1-ss((t-W_('everyone'))/1.2));
         ftext('WHAT IS UNDER THE CLOTH?',W/2,960,'700 62px Cin','#fff3dc',E('everyone'),'center',6)}}}
   else if(id==='g4'){const cut=W_('inside')-.25;
     if(t<cut){plate(x,IMG.rain3,t,mix(14,3,ss((t-g.start+.4)/1)),1.1);glassDrops(t);ftext('OUTSIDE',W/2,H/2-20,'700 130px Cin','#fff3dc',E('outside'),'center',14);ftext('the rain',W/2,H/2+90,'500 italic 70px CorI','#8fe0ff',E('raining'))}
-    else{const c=camMix({...WIDE,z:1.35,fd:1},WIDE,ss((t-cut)/2.2));room(t,c,{poses:{pisces:9}});glyphs(c,(t-W_('twelve'))/.9);
+    else{const c=camMix({...WIDE,z:1.35,fd:1},WIDE,ss((t-cut)/2.2));room(t,c,{});glyphs(c,(t-W_('twelve'))/.9);
       ftext('INSIDE · TWELVE SIGNS',W/2,150,'700 78px Cin','#fff3dc',E('twelve'),'center',8);ftext('one warm room',W/2,225,'500 italic 54px CorI','#ffd58a',E('warm'))}}
   else if(id==='g5'){const c=camMix(WIDE,{...shot('leo'),z:1.45,x:ROOM.leo.x-180,y:ROOM.leo.by-ROOM.leo.h*.55},ss((t-g.start)/1.5));
     room(t,c,{focus:'leo',poses:{leo:E('thanks')>.5?12:8,aries:E('introduces')>.5?8:6,gemini:E('jokes')>.5?12:8}});
     chip('ha ha ha!',ROOM.gemini.x+80,360,E('jokes'),'#ffb38a');chip('meet everyone →',560,520,E('introduces'),'#8fe0c8');chip('thank you!',560,680,E('thanks'),'#ffd58a')}
   else if(id==='g6'){const cut=W_('doorbell')-.3;
     if(t<cut){clockScene(t,10,44+(t-g.start)/30,((t-g.start)*1.0+40)%60,mix(12,0,ss((t-g.start+.3)/.7)));ftext('10:45 PM',W/2,H-100,'700 110px Cin','#fff3dc',E('quarter'),'center',10)}
-    else{const k=ss((t-cut)/(g.end-cut+.8)),m=streetView(t,mix(1.4,2.1,k),mix(960,840,k),mix(700,760,k),mix(10,0,ss((t-cut)/.6)));rainFx(t,.7);
-      const d=shopDoor(m,t,0);coatFigure(d.X0+d.w*1.2,d.Y1+d.h*.02,d.h*1.05,0,1,true);ring((d.X0+d.X1)/2,d.Y0+d.h*.4,t,cut+.25);
-      ftext('DING',470,780,'700 130px Cin','#ffd58a',ss((t-cut-.2)/.3),'center',16);ftext('the doorbell rings',470,880,'500 italic 58px CorI','#fff3dc',ss((t-cut-.4)/.4))}}
+    else{const k=ss((t-cut)/(g.end-cut+.8)),m=streetView(t,mix(2.2,2.6,k),mix(900,880,k),760,6);rainFx(t,.8);shopDoor(m,t,0,4);
+      x.fillStyle='rgba(8,2,16,.25)';x.fillRect(0,0,W,H);character(IMG.stranger4,mix(1300,1250,k),H+20,900,0,ss((t-cut)/.5));
+      ring(1500,520,t,cut+.35);ftext('DING',470,780,'700 130px Cin','#ffd58a',ss((t-cut-.2)/.3),'center',16);ftext('the doorbell rings',470,880,'500 italic 58px CorI','#fff3dc',ss((t-cut-.4)/.4))}}
   else if(id==='d1'||id==='d2'||id==='d3'){
     // one continuous shot outside the shop door, the camera behind the stranger's shoulder
     const d1=seg('d1'),d2=seg('d2'),d3=seg('d3'),T=(gg,w)=>wT(gg,w);
@@ -338,8 +353,8 @@ function scene(t,g,id){const W_=(w,n)=>wT(g,w,n),E=(w,d=.6,n)=>ss((t-W_(w,n)+.1)
     // Aries is INSIDE the doorway: the swinging door reveals him, he holds it, then steps aside out of the frame
     const d=shopDoor(m,t,o,0,(X0,Y0,w,h)=>{const im=sw>.5?IMG.aries12:(id==='d1'&&t<T(d1,'standing')?IMG.aries14:(id==='d2'?IMG.aries8:IMG.aries7));character(im,X0+w*.62-sw*w*.9,Y0+h+h*.02,h*.66,(id==='d1'?rack*4:0),ka*(1-ss((sw-.7)/.3)))});
     // the stranger: foreground, back to us; on "steps aside" he walks into the light
-    const walk=id==='d3'?ss((t-T(d3,'steps')-.3)/2.2):0,sx=mix(d.X1+380,(d.X0+d.X1)/2,walk),sh=mix(900,d.h*1.02,walk),sby=mix(H+200,d.Y1,walk);
-    coatFigure(sx,sby,sh,id==='d1'?mix(10,0,rack):0,1,true);
+    const walk=id==='d3'?ss((t-T(d3,'steps')-.3)/2.2):0,sx=mix(d.X1+420,(d.X0+d.X1)/2,walk),sh=mix(980,d.h*.9,walk),sby=mix(H+80,d.Y1,walk);
+    {const im=id==='d2'&&t>T(d2,'know')-.2?IMG.stranger6:(walk>0?IMG.stranger1:IMG.stranger9);x.save();x.translate(sx,0);x.scale(-1,1);character(im,0,sby+60,sh*.82,id==='d1'?mix(10,0,rack):0,1);x.restore()}
     {const sh=x.createLinearGradient(W*.55,0,W,0);sh.addColorStop(0,'rgba(12,4,22,0)');sh.addColorStop(1,'rgba(12,4,22,.7)');x.fillStyle=sh;x.fillRect(0,0,W,H)}
     plateName('aries',60,110,ka,id==='d3'?'first sight':'opens the door');
     if(id==='d1'){ftext('a wet coat',1540,300,'500 italic 64px CorI','#8fe0ff',E('wet'));

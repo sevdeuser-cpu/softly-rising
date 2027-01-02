@@ -164,6 +164,12 @@ def hook_sound(kind, fx):
     return fx
 
 
+def _script_key(tl, k):
+    d = tl.get("_dir")
+    try: return json.load(open(f"{d}/script.json")).get(k) if d else None
+    except Exception: return None
+
+
 def styled_layers(tl, total, n, P):
     music = np.zeros((n, 2)); fx = np.zeros((n, 2))
     segs = tl["segments"]
@@ -196,9 +202,15 @@ def styled_layers(tl, total, n, P):
             fx = place(fx, I.heartbeat(g * 0.45), t0); t0 += per
     fx = hook_sound(P["hook"], fx)
     inst, octv, accg = P["accent"]; k = 0
-    for s in segs[1:]:
+    soft = _script_key(tl, "cut_fx") == "varied"
+    for j, s in enumerate(segs[1:]):
         cut = s["start"] - 0.12
-        fx = cut_sound(P["cut"], fx, cut)
+        if soft:   # long videos: no repeating transition sound; a quiet, varied touch only on every third cut
+            if j % 3 == 0:
+                kind = ["healing", "moon", "dawn"][(j // 3) % 3]
+                fx = place(fx, cut_sound(kind, np.zeros_like(fx), cut) * .35, 0)
+        else:
+            fx = cut_sound(P["cut"], fx, cut)
         if s.get("day") or s.get("title"):
             ch = P["chords"][k % len(P["chords"])]
             f = sorted(ch)[-1 - (k % 2)] * (2 ** octv)
@@ -371,6 +383,7 @@ def music_box(total, seed=5):
 
 
 def build_styled(d, tl, voice, style):
+    tl["_dir"] = d
     total = tl["duration"]; n = int(total * SR); segs = tl["segments"]
     music = np.zeros((n, 2)); fx = np.zeros((n, 2))
     if style in PROFILES:   # look-style worlds (kalimba/rain, music box/waves…) also drive the format engines
