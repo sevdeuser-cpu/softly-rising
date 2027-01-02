@@ -1,0 +1,67 @@
+{
+ "voice": "af_nicole:0.7,af_heart:0.3",
+ "speed": 1.0,
+ "style": "cosmic",
+ "palette": "royal",
+ "gap": 0.35,
+ "tail": 1.5,
+ "segments": [
+  {
+   "id": "h1",
+   "text": "Some people read you before you say a word.",
+   "pre": 0.3
+  },
+  {
+   "id": "h2a",
+   "text": "Tonight, a stranger walks into a room of twelve signs."
+  },
+  {
+   "id": "h2b",
+   "text": "Five of them will know why he came, before he says a single word."
+  },
+  {
+   "id": "h3",
+   "text": "And the first one to know will never say it out loud."
+  },
+  {
+   "id": "g1",
+   "text": "Leo has a small gallery. Tonight is the opening of her very first exhibition.",
+   "pre": 1.2
+  },
+  {
+   "id": "g2",
+   "text": "On the walls hang the paintings she kept for years. All but one. The last canvas, at the very back, is covered with a cloth."
+  },
+  {
+   "id": "g3",
+   "text": "Leo says she will uncover it at midnight, and she won't tell anyone what it is. Everyone is waiting for it."
+  },
+  {
+   "id": "g4",
+   "text": "Outside, it is raining. Inside, twelve signs, glasses in hand, in the same warm room.",
+   "pre": 0.6
+  },
+  {
+   "id": "g5",
+   "text": "All night, Leo tells jokes, introduces everyone to everyone, and thanks every single guest."
+  },
+  {
+   "id": "g6",
+   "text": "It is a quarter to eleven. The doorbell rings."
+  },
+  {
+   "id": "d1",
+   "text": "Aries opens the door. Standing there is someone in a wet coat, holding a small parcel wrapped in brown paper.",
+   "pre": 0.6
+  },
+  {
+   "id": "d2",
+   "text": "\"We're closing,\" Aries says. The stranger says, \"I know.\" But he doesn't leave."
+  },
+  {
+   "id": "d3",
+   "text": "Aries decides about people on first sight. Either the door opens wide, or it closes. This time it doesn't close. Aries can't say why. Aries just steps aside."
+  }
+ ],
+ "cast": "a"
+}
