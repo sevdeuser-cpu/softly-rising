@@ -7,13 +7,21 @@
  "tail": 1.2,
  "segments": [
   {
+   "id": "s0",
+   "text": "Some people read you before you say a word.",
+   "pre": 0.3
+  },
+  {
    "id": "s1",
-   "text": "Tonight, a stranger walks into a room of twelve signs.",
-   "pre": 0.4
+   "text": "Tonight, a stranger walks into a room of twelve signs."
   },
   {
    "id": "s2",
-   "text": "Five of them will know why he came, before he says a word."
+   "text": "Five of them will know why he came."
+  },
+  {
+   "id": "s2b",
+   "text": "And the first one to know will never say it out loud."
   },
   {
    "id": "s3",
@@ -25,5 +33,5 @@
    "text": "He smiles at Leo, but the smile never reaches his eyes. Libra sees it first."
   }
  ],
- "cast": "b"
+ "cast": "a"
 }

@@ -1,112 +1,192 @@
 {
- "duration": 19.451,
+ "duration": 24.703,
  "segments": [
+  {
+   "id": "s0",
+   "text": "Some people read you before you say a word.",
+   "pre": 0.3,
+   "start": 0.42,
+   "end": 3.158,
+   "words": [
+    {
+     "w": "Some",
+     "t": 0.42
+    },
+    {
+     "w": "people",
+     "t": 0.719
+    },
+    {
+     "w": "read",
+     "t": 1.117
+    },
+    {
+     "w": "you",
+     "t": 1.416
+    },
+    {
+     "w": "before",
+     "t": 1.665
+    },
+    {
+     "w": "you",
+     "t": 2.063
+    },
+    {
+     "w": "say",
+     "t": 2.312
+    },
+    {
+     "w": "a",
+     "t": 2.561
+    },
+    {
+     "w": "word.",
+     "t": 2.71
+    }
+   ]
+  },
   {
    "id": "s1",
    "text": "Tonight, a stranger walks into a room of twelve signs.",
-   "pre": 0.4,
-   "start": 0.52,
-   "end": 4.209,
+   "start": 3.458,
+   "end": 7.147,
    "words": [
     {
      "w": "Tonight,",
-     "t": 0.52
+     "t": 3.458
     },
     {
      "w": "a",
-     "t": 1.161
+     "t": 4.1
     },
     {
      "w": "stranger",
-     "t": 1.322
+     "t": 4.26
     },
     {
      "w": "walks",
-     "t": 1.856
+     "t": 4.795
     },
     {
      "w": "into",
-     "t": 2.231
+     "t": 5.169
     },
     {
      "w": "a",
-     "t": 2.551
+     "t": 5.49
     },
     {
      "w": "room",
-     "t": 2.712
+     "t": 5.65
     },
     {
      "w": "of",
-     "t": 3.033
+     "t": 5.971
     },
     {
      "w": "twelve",
-     "t": 3.246
+     "t": 6.185
     },
     {
      "w": "signs.",
-     "t": 3.674
+     "t": 6.612
     }
    ]
   },
   {
    "id": "s2",
-   "text": "Five of them will know why he came, before he says a word.",
-   "start": 4.509,
-   "end": 8.446,
+   "text": "Five of them will know why he came.",
+   "start": 7.447,
+   "end": 9.727,
    "words": [
     {
      "w": "Five",
-     "t": 4.509
+     "t": 7.447
     },
     {
      "w": "of",
-     "t": 4.819
+     "t": 7.744
     },
     {
      "w": "them",
-     "t": 5.027
+     "t": 7.943
     },
     {
      "w": "will",
-     "t": 5.337
+     "t": 8.24
     },
     {
      "w": "know",
-     "t": 5.648
+     "t": 8.537
     },
     {
      "w": "why",
-     "t": 5.959
+     "t": 8.835
     },
     {
      "w": "he",
-     "t": 6.218
+     "t": 9.083
     },
     {
-     "w": "came,",
-     "t": 6.425
+     "w": "came.",
+     "t": 9.281
+    }
+   ]
+  },
+  {
+   "id": "s2b",
+   "text": "And the first one to know will never say it out loud.",
+   "start": 10.027,
+   "end": 13.698,
+   "words": [
+    {
+     "w": "And",
+     "t": 10.027
     },
     {
-     "w": "before",
-     "t": 6.892
+     "w": "the",
+     "t": 10.297
     },
     {
-     "w": "he",
-     "t": 7.306
+     "w": "first",
+     "t": 10.567
     },
     {
-     "w": "says",
-     "t": 7.513
+     "w": "one",
+     "t": 10.945
     },
     {
-     "w": "a",
-     "t": 7.824
+     "w": "to",
+     "t": 11.215
     },
     {
-     "w": "word.",
-     "t": 7.979
+     "w": "know",
+     "t": 11.43
+    },
+    {
+     "w": "will",
+     "t": 11.754
+    },
+    {
+     "w": "never",
+     "t": 12.078
+    },
+    {
+     "w": "say",
+     "t": 12.456
+    },
+    {
+     "w": "it",
+     "t": 12.726
+    },
+    {
+     "w": "out",
+     "t": 12.942
+    },
+    {
+     "w": "loud.",
+     "t": 13.212
     }
    ]
   },
@@ -114,88 +194,88 @@
    "id": "s3",
    "text": "Number five. Libra.",
    "pre": 0.5,
-   "start": 9.246,
-   "end": 10.849,
+   "start": 14.498,
+   "end": 16.101,
    "words": [
     {
      "w": "Number",
-     "t": 9.246
+     "t": 14.498
     },
     {
      "w": "five.",
-     "t": 9.721
+     "t": 14.973
     },
     {
      "w": "Libra.",
-     "t": 10.255
+     "t": 15.507
     }
    ]
   },
   {
    "id": "s4",
    "text": "He smiles at Leo, but the smile never reaches his eyes. Libra sees it first.",
-   "start": 11.149,
-   "end": 17.951,
+   "start": 16.401,
+   "end": 23.203,
    "words": [
     {
      "w": "He",
-     "t": 11.149
+     "t": 16.401
     },
     {
      "w": "smiles",
-     "t": 11.427
+     "t": 16.679
     },
     {
      "w": "at",
-     "t": 11.982
+     "t": 17.234
     },
     {
      "w": "Leo,",
-     "t": 12.26
+     "t": 17.512
     },
     {
      "w": "but",
-     "t": 12.815
+     "t": 18.067
     },
     {
      "w": "the",
-     "t": 13.162
+     "t": 18.414
     },
     {
      "w": "smile",
-     "t": 13.509
+     "t": 18.761
     },
     {
      "w": "never",
-     "t": 13.995
+     "t": 19.247
     },
     {
      "w": "reaches",
-     "t": 14.481
+     "t": 19.733
     },
     {
      "w": "his",
-     "t": 15.105
+     "t": 20.357
     },
     {
      "w": "eyes.",
-     "t": 15.452
+     "t": 20.704
     },
     {
      "w": "Libra",
-     "t": 16.077
+     "t": 21.329
     },
     {
      "w": "sees",
-     "t": 16.563
+     "t": 21.815
     },
     {
      "w": "it",
-     "t": 16.979
+     "t": 22.231
     },
     {
      "w": "first.",
-     "t": 17.257
+     "t": 22.509
     }
    ]
   }
