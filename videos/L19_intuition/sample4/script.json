@@ -1,0 +1,71 @@
+{
+ "voice": "af_nicole:0.7,af_heart:0.3",
+ "speed": 1.0,
+ "style": "cosmic",
+ "palette": "royal",
+ "gap": 0.22,
+ "tail": 1.2,
+ "cut_fx": "varied",
+ "segments": [
+  {
+   "id": "r0",
+   "text": "The stranger walks in, and for a moment the room goes quiet. Everyone starts reading him, each in their own way.",
+   "pre": 0.3
+  },
+  {
+   "id": "r1",
+   "text": "Taurus offers the tray. The stranger doesn't take anything. Taurus doesn't pull the tray back, just sets it down on the table. No rush. Taurus gives trust time before giving it at all, and never wants to get burned twice. That's the Taurus way."
+  },
+  {
+   "id": "r2",
+   "text": "Gemini asks three questions. Where did you come from? How do you know Leo? Do you know what's under that cloth? All three answers are short. Gemini reads people by talking, and notices the conversation keeps circling, so it never lands on one question."
+  },
+  {
+   "id": "r3",
+   "text": "Virgo looks at the wrapping paper. There is a faded logo on it, the gallery's old logo, the one nobody has used in years. Virgo sees the detail nobody else sees. This parcel wasn't wrapped today. \"The devil is in the details,\" Virgo says."
+  },
+  {
+   "id": "r4",
+   "text": "Sagittarius can't hold it in. \"You look like someone who came to apologize.\" The room freezes. Sagittarius says what they see, bluntly, quickly, sometimes too quickly. The stranger doesn't answer. But Sagittarius has caught something."
+  },
+  {
+   "id": "r5",
+   "text": "Capricorn checks the time. The stranger arrived as the crowd was thinning out, right before closing. Capricorn weighs people less by their words and more over time. Someone chose this hour so no one would see, Capricorn notes."
+  },
+  {
+   "id": "r6",
+   "text": "And Leo. Leo, who talked all night, hasn't said a word since the door opened."
+  },
+  {
+   "id": "r7",
+   "text": "So who in this room understood why the stranger came, before he said anything? Let's count down, from five."
+  },
+  {
+   "id": "li1",
+   "text": "The stranger turns to Leo and smiles. Everyone takes it as a good sign.",
+   "pre": 0.4
+  },
+  {
+   "id": "li2",
+   "text": "Number five. Libra doesn't think so. That smile never reached the eyes.",
+   "pre": 0.4
+  },
+  {
+   "id": "li3",
+   "text": "Libra is known as the sign that scans the emotional temperature of a room. Libra feels first who is at ease and who is not."
+  },
+  {
+   "id": "li4",
+   "text": "So what does Libra do? Nothing out loud. Libra simply invites everyone, politely, into the next room, where a new bottle has just been opened. The room empties. Leo and the stranger are left a little more alone."
+  },
+  {
+   "id": "li5",
+   "text": "To be honest, fifth place is the one everyone argues about. Some would put Virgo here. But very few signs catch the missing half of a smile that fast."
+  },
+  {
+   "id": "li6",
+   "text": "Libra, you feel everyone's discomfort. For once, give your own a turn too."
+  }
+ ],
+ "cast": "a"
+}

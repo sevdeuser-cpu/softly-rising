@@ -1,0 +1,1686 @@
+{
+ "duration": 185.424,
+ "segments": [
+  {
+   "id": "r0",
+   "text": "The stranger walks in, and for a moment the room goes quiet. Everyone starts reading him, each in their own way.",
+   "pre": 0.3,
+   "start": 0.42,
+   "end": 9.293,
+   "words": [
+    {
+     "w": "The",
+     "t": 0.42
+    },
+    {
+     "w": "stranger",
+     "t": 0.732
+    },
+    {
+     "w": "walks",
+     "t": 1.357
+    },
+    {
+     "w": "in,",
+     "t": 1.795
+    },
+    {
+     "w": "and",
+     "t": 2.232
+    },
+    {
+     "w": "for",
+     "t": 2.545
+    },
+    {
+     "w": "a",
+     "t": 2.857
+    },
+    {
+     "w": "moment",
+     "t": 3.044
+    },
+    {
+     "w": "the",
+     "t": 3.544
+    },
+    {
+     "w": "room",
+     "t": 3.857
+    },
+    {
+     "w": "goes",
+     "t": 4.232
+    },
+    {
+     "w": "quiet.",
+     "t": 4.607
+    },
+    {
+     "w": "Everyone",
+     "t": 5.231
+    },
+    {
+     "w": "starts",
+     "t": 5.856
+    },
+    {
+     "w": "reading",
+     "t": 6.356
+    },
+    {
+     "w": "him,",
+     "t": 6.919
+    },
+    {
+     "w": "each",
+     "t": 7.418
+    },
+    {
+     "w": "in",
+     "t": 7.793
+    },
+    {
+     "w": "their",
+     "t": 8.043
+    },
+    {
+     "w": "own",
+     "t": 8.481
+    },
+    {
+     "w": "way.",
+     "t": 8.793
+    }
+   ]
+  },
+  {
+   "id": "r1",
+   "text": "Taurus offers the tray. The stranger doesn't take anything. Taurus doesn't pull the tray back, just sets it down on the table. No rush. Taurus gives trust time before giving it at all, and never wants to get burned twice. That's the Taurus way.",
+   "start": 9.513,
+   "end": 29.416,
+   "words": [
+    {
+     "w": "Taurus",
+     "t": 9.513
+    },
+    {
+     "w": "offers",
+     "t": 10.035
+    },
+    {
+     "w": "the",
+     "t": 10.557
+    },
+    {
+     "w": "tray.",
+     "t": 10.883
+    },
+    {
+     "w": "The",
+     "t": 11.471
+    },
+    {
+     "w": "stranger",
+     "t": 11.797
+    },
+    {
+     "w": "doesn't",
+     "t": 12.45
+    },
+    {
+     "w": "take",
+     "t": 13.037
+    },
+    {
+     "w": "anything.",
+     "t": 13.428
+    },
+    {
+     "w": "Taurus",
+     "t": 14.277
+    },
+    {
+     "w": "doesn't",
+     "t": 14.799
+    },
+    {
+     "w": "pull",
+     "t": 15.386
+    },
+    {
+     "w": "the",
+     "t": 15.777
+    },
+    {
+     "w": "tray",
+     "t": 16.104
+    },
+    {
+     "w": "back,",
+     "t": 16.495
+    },
+    {
+     "w": "just",
+     "t": 17.083
+    },
+    {
+     "w": "sets",
+     "t": 17.474
+    },
+    {
+     "w": "it",
+     "t": 17.866
+    },
+    {
+     "w": "down",
+     "t": 18.127
+    },
+    {
+     "w": "on",
+     "t": 18.518
+    },
+    {
+     "w": "the",
+     "t": 18.779
+    },
+    {
+     "w": "table.",
+     "t": 19.105
+    },
+    {
+     "w": "No",
+     "t": 19.758
+    },
+    {
+     "w": "rush.",
+     "t": 20.019
+    },
+    {
+     "w": "Taurus",
+     "t": 20.606
+    },
+    {
+     "w": "gives",
+     "t": 21.128
+    },
+    {
+     "w": "trust",
+     "t": 21.585
+    },
+    {
+     "w": "time",
+     "t": 22.042
+    },
+    {
+     "w": "before",
+     "t": 22.433
+    },
+    {
+     "w": "giving",
+     "t": 22.955
+    },
+    {
+     "w": "it",
+     "t": 23.477
+    },
+    {
+     "w": "at",
+     "t": 23.739
+    },
+    {
+     "w": "all,",
+     "t": 24.0
+    },
+    {
+     "w": "and",
+     "t": 24.522
+    },
+    {
+     "w": "never",
+     "t": 24.848
+    },
+    {
+     "w": "wants",
+     "t": 25.305
+    },
+    {
+     "w": "to",
+     "t": 25.761
+    },
+    {
+     "w": "get",
+     "t": 26.022
+    },
+    {
+     "w": "burned",
+     "t": 26.349
+    },
+    {
+     "w": "twice.",
+     "t": 26.871
+    },
+    {
+     "w": "That's",
+     "t": 27.523
+    },
+    {
+     "w": "the",
+     "t": 28.045
+    },
+    {
+     "w": "Taurus",
+     "t": 28.372
+    },
+    {
+     "w": "way.",
+     "t": 28.894
+    }
+   ]
+  },
+  {
+   "id": "r2",
+   "text": "Gemini asks three questions. Where did you come from? How do you know Leo? Do you know what's under that cloth? All three answers are short. Gemini reads people by talking, and notices the conversation keeps circling, so it never lands on one question.",
+   "start": 29.636,
+   "end": 49.387,
+   "words": [
+    {
+     "w": "Gemini",
+     "t": 29.636
+    },
+    {
+     "w": "asks",
+     "t": 30.14
+    },
+    {
+     "w": "three",
+     "t": 30.519
+    },
+    {
+     "w": "questions.",
+     "t": 30.961
+    },
+    {
+     "w": "Where",
+     "t": 31.844
+    },
+    {
+     "w": "did",
+     "t": 32.286
+    },
+    {
+     "w": "you",
+     "t": 32.601
+    },
+    {
+     "w": "come",
+     "t": 32.917
+    },
+    {
+     "w": "from?",
+     "t": 33.296
+    },
+    {
+     "w": "How",
+     "t": 33.864
+    },
+    {
+     "w": "do",
+     "t": 34.179
+    },
+    {
+     "w": "you",
+     "t": 34.431
+    },
+    {
+     "w": "know",
+     "t": 34.747
+    },
+    {
+     "w": "Leo?",
+     "t": 35.126
+    },
+    {
+     "w": "Do",
+     "t": 35.63
+    },
+    {
+     "w": "you",
+     "t": 35.883
+    },
+    {
+     "w": "know",
+     "t": 36.198
+    },
+    {
+     "w": "what's",
+     "t": 36.577
+    },
+    {
+     "w": "under",
+     "t": 37.082
+    },
+    {
+     "w": "that",
+     "t": 37.523
+    },
+    {
+     "w": "cloth?",
+     "t": 37.902
+    },
+    {
+     "w": "All",
+     "t": 38.533
+    },
+    {
+     "w": "three",
+     "t": 38.849
+    },
+    {
+     "w": "answers",
+     "t": 39.29
+    },
+    {
+     "w": "are",
+     "t": 39.858
+    },
+    {
+     "w": "short.",
+     "t": 40.174
+    },
+    {
+     "w": "Gemini",
+     "t": 40.805
+    },
+    {
+     "w": "reads",
+     "t": 41.31
+    },
+    {
+     "w": "people",
+     "t": 41.751
+    },
+    {
+     "w": "by",
+     "t": 42.256
+    },
+    {
+     "w": "talking,",
+     "t": 42.509
+    },
+    {
+     "w": "and",
+     "t": 43.266
+    },
+    {
+     "w": "notices",
+     "t": 43.581
+    },
+    {
+     "w": "the",
+     "t": 44.149
+    },
+    {
+     "w": "conversation",
+     "t": 44.465
+    },
+    {
+     "w": "keeps",
+     "t": 45.348
+    },
+    {
+     "w": "circling,",
+     "t": 45.79
+    },
+    {
+     "w": "so",
+     "t": 46.61
+    },
+    {
+     "w": "it",
+     "t": 46.863
+    },
+    {
+     "w": "never",
+     "t": 47.115
+    },
+    {
+     "w": "lands",
+     "t": 47.557
+    },
+    {
+     "w": "on",
+     "t": 47.998
+    },
+    {
+     "w": "one",
+     "t": 48.251
+    },
+    {
+     "w": "question.",
+     "t": 48.566
+    }
+   ]
+  },
+  {
+   "id": "r3",
+   "text": "Virgo looks at the wrapping paper. There is a faded logo on it, the gallery's old logo, the one nobody has used in years. Virgo sees the detail nobody else sees. This parcel wasn't wrapped today. \"The devil is in the details,\" Virgo says.",
+   "start": 49.607,
+   "end": 69.602,
+   "words": [
+    {
+     "w": "Virgo",
+     "t": 49.607
+    },
+    {
+     "w": "looks",
+     "t": 50.083
+    },
+    {
+     "w": "at",
+     "t": 50.559
+    },
+    {
+     "w": "the",
+     "t": 50.831
+    },
+    {
+     "w": "wrapping",
+     "t": 51.171
+    },
+    {
+     "w": "paper.",
+     "t": 51.851
+    },
+    {
+     "w": "There",
+     "t": 52.531
+    },
+    {
+     "w": "is",
+     "t": 53.007
+    },
+    {
+     "w": "a",
+     "t": 53.279
+    },
+    {
+     "w": "faded",
+     "t": 53.483
+    },
+    {
+     "w": "logo",
+     "t": 53.959
+    },
+    {
+     "w": "on",
+     "t": 54.368
+    },
+    {
+     "w": "it,",
+     "t": 54.64
+    },
+    {
+     "w": "the",
+     "t": 55.116
+    },
+    {
+     "w": "gallery's",
+     "t": 55.456
+    },
+    {
+     "w": "old",
+     "t": 56.204
+    },
+    {
+     "w": "logo,",
+     "t": 56.544
+    },
+    {
+     "w": "the",
+     "t": 57.156
+    },
+    {
+     "w": "one",
+     "t": 57.496
+    },
+    {
+     "w": "nobody",
+     "t": 57.836
+    },
+    {
+     "w": "has",
+     "t": 58.38
+    },
+    {
+     "w": "used",
+     "t": 58.72
+    },
+    {
+     "w": "in",
+     "t": 59.128
+    },
+    {
+     "w": "years.",
+     "t": 59.4
+    },
+    {
+     "w": "Virgo",
+     "t": 60.08
+    },
+    {
+     "w": "sees",
+     "t": 60.557
+    },
+    {
+     "w": "the",
+     "t": 60.965
+    },
+    {
+     "w": "detail",
+     "t": 61.305
+    },
+    {
+     "w": "nobody",
+     "t": 61.849
+    },
+    {
+     "w": "else",
+     "t": 62.393
+    },
+    {
+     "w": "sees.",
+     "t": 62.801
+    },
+    {
+     "w": "This",
+     "t": 63.413
+    },
+    {
+     "w": "parcel",
+     "t": 63.821
+    },
+    {
+     "w": "wasn't",
+     "t": 64.365
+    },
+    {
+     "w": "wrapped",
+     "t": 64.909
+    },
+    {
+     "w": "today.",
+     "t": 65.521
+    },
+    {
+     "w": "\"The",
+     "t": 66.201
+    },
+    {
+     "w": "devil",
+     "t": 66.542
+    },
+    {
+     "w": "is",
+     "t": 67.018
+    },
+    {
+     "w": "in",
+     "t": 67.29
+    },
+    {
+     "w": "the",
+     "t": 67.562
+    },
+    {
+     "w": "details,\"",
+     "t": 67.902
+    },
+    {
+     "w": "Virgo",
+     "t": 68.514
+    },
+    {
+     "w": "says.",
+     "t": 68.99
+    }
+   ]
+  },
+  {
+   "id": "r4",
+   "text": "Sagittarius can't hold it in. \"You look like someone who came to apologize.\" The room freezes. Sagittarius says what they see, bluntly, quickly, sometimes too quickly. The stranger doesn't answer. But Sagittarius has caught something.",
+   "start": 69.822,
+   "end": 88.937,
+   "words": [
+    {
+     "w": "Sagittarius",
+     "t": 69.822
+    },
+    {
+     "w": "can't",
+     "t": 70.7
+    },
+    {
+     "w": "hold",
+     "t": 71.173
+    },
+    {
+     "w": "it",
+     "t": 71.578
+    },
+    {
+     "w": "in.",
+     "t": 71.848
+    },
+    {
+     "w": "\"You",
+     "t": 72.321
+    },
+    {
+     "w": "look",
+     "t": 72.659
+    },
+    {
+     "w": "like",
+     "t": 73.064
+    },
+    {
+     "w": "someone",
+     "t": 73.469
+    },
+    {
+     "w": "who",
+     "t": 74.077
+    },
+    {
+     "w": "came",
+     "t": 74.415
+    },
+    {
+     "w": "to",
+     "t": 74.82
+    },
+    {
+     "w": "apologize.\"",
+     "t": 75.091
+    },
+    {
+     "w": "The",
+     "t": 75.834
+    },
+    {
+     "w": "room",
+     "t": 76.171
+    },
+    {
+     "w": "freezes.",
+     "t": 76.577
+    },
+    {
+     "w": "Sagittarius",
+     "t": 77.387
+    },
+    {
+     "w": "says",
+     "t": 78.265
+    },
+    {
+     "w": "what",
+     "t": 78.67
+    },
+    {
+     "w": "they",
+     "t": 79.076
+    },
+    {
+     "w": "see,",
+     "t": 79.481
+    },
+    {
+     "w": "bluntly,",
+     "t": 80.021
+    },
+    {
+     "w": "quickly,",
+     "t": 80.832
+    },
+    {
+     "w": "sometimes",
+     "t": 81.642
+    },
+    {
+     "w": "too",
+     "t": 82.385
+    },
+    {
+     "w": "quickly.",
+     "t": 82.723
+    },
+    {
+     "w": "The",
+     "t": 83.534
+    },
+    {
+     "w": "stranger",
+     "t": 83.871
+    },
+    {
+     "w": "doesn't",
+     "t": 84.547
+    },
+    {
+     "w": "answer.",
+     "t": 85.155
+    },
+    {
+     "w": "But",
+     "t": 85.898
+    },
+    {
+     "w": "Sagittarius",
+     "t": 86.236
+    },
+    {
+     "w": "has",
+     "t": 87.114
+    },
+    {
+     "w": "caught",
+     "t": 87.451
+    },
+    {
+     "w": "something.",
+     "t": 87.992
+    }
+   ]
+  },
+  {
+   "id": "r5",
+   "text": "Capricorn checks the time. The stranger arrived as the crowd was thinning out, right before closing. Capricorn weighs people less by their words and more over time. Someone chose this hour so no one would see, Capricorn notes.",
+   "start": 89.157,
+   "end": 108.18,
+   "words": [
+    {
+     "w": "Capricorn",
+     "t": 89.157
+    },
+    {
+     "w": "checks",
+     "t": 89.913
+    },
+    {
+     "w": "the",
+     "t": 90.462
+    },
+    {
+     "w": "time.",
+     "t": 90.805
+    },
+    {
+     "w": "The",
+     "t": 91.424
+    },
+    {
+     "w": "stranger",
+     "t": 91.767
+    },
+    {
+     "w": "arrived",
+     "t": 92.454
+    },
+    {
+     "w": "as",
+     "t": 93.072
+    },
+    {
+     "w": "the",
+     "t": 93.346
+    },
+    {
+     "w": "crowd",
+     "t": 93.69
+    },
+    {
+     "w": "was",
+     "t": 94.17
+    },
+    {
+     "w": "thinning",
+     "t": 94.514
+    },
+    {
+     "w": "out,",
+     "t": 95.201
+    },
+    {
+     "w": "right",
+     "t": 95.75
+    },
+    {
+     "w": "before",
+     "t": 96.231
+    },
+    {
+     "w": "closing.",
+     "t": 96.78
+    },
+    {
+     "w": "Capricorn",
+     "t": 97.604
+    },
+    {
+     "w": "weighs",
+     "t": 98.359
+    },
+    {
+     "w": "people",
+     "t": 98.909
+    },
+    {
+     "w": "less",
+     "t": 99.458
+    },
+    {
+     "w": "by",
+     "t": 99.87
+    },
+    {
+     "w": "their",
+     "t": 100.145
+    },
+    {
+     "w": "words",
+     "t": 100.626
+    },
+    {
+     "w": "and",
+     "t": 101.106
+    },
+    {
+     "w": "more",
+     "t": 101.45
+    },
+    {
+     "w": "over",
+     "t": 101.862
+    },
+    {
+     "w": "time.",
+     "t": 102.274
+    },
+    {
+     "w": "Someone",
+     "t": 102.892
+    },
+    {
+     "w": "chose",
+     "t": 103.51
+    },
+    {
+     "w": "this",
+     "t": 103.991
+    },
+    {
+     "w": "hour",
+     "t": 104.403
+    },
+    {
+     "w": "so",
+     "t": 104.815
+    },
+    {
+     "w": "no",
+     "t": 105.089
+    },
+    {
+     "w": "one",
+     "t": 105.364
+    },
+    {
+     "w": "would",
+     "t": 105.708
+    },
+    {
+     "w": "see,",
+     "t": 106.188
+    },
+    {
+     "w": "Capricorn",
+     "t": 106.738
+    },
+    {
+     "w": "notes.",
+     "t": 107.493
+    }
+   ]
+  },
+  {
+   "id": "r6",
+   "text": "And Leo. Leo, who talked all night, hasn't said a word since the door opened.",
+   "start": 108.4,
+   "end": 114.514,
+   "words": [
+    {
+     "w": "And",
+     "t": 108.4
+    },
+    {
+     "w": "Leo.",
+     "t": 108.702
+    },
+    {
+     "w": "Leo,",
+     "t": 109.187
+    },
+    {
+     "w": "who",
+     "t": 109.671
+    },
+    {
+     "w": "talked",
+     "t": 109.974
+    },
+    {
+     "w": "all",
+     "t": 110.458
+    },
+    {
+     "w": "night,",
+     "t": 110.761
+    },
+    {
+     "w": "hasn't",
+     "t": 111.366
+    },
+    {
+     "w": "said",
+     "t": 111.85
+    },
+    {
+     "w": "a",
+     "t": 112.214
+    },
+    {
+     "w": "word",
+     "t": 112.395
+    },
+    {
+     "w": "since",
+     "t": 112.759
+    },
+    {
+     "w": "the",
+     "t": 113.182
+    },
+    {
+     "w": "door",
+     "t": 113.485
+    },
+    {
+     "w": "opened.",
+     "t": 113.848
+    }
+   ]
+  },
+  {
+   "id": "r7",
+   "text": "So who in this room understood why the stranger came, before he said anything? Let's count down, from five.",
+   "start": 114.734,
+   "end": 123.414,
+   "words": [
+    {
+     "w": "So",
+     "t": 114.734
+    },
+    {
+     "w": "who",
+     "t": 114.991
+    },
+    {
+     "w": "in",
+     "t": 115.313
+    },
+    {
+     "w": "this",
+     "t": 115.57
+    },
+    {
+     "w": "room",
+     "t": 115.956
+    },
+    {
+     "w": "understood",
+     "t": 116.342
+    },
+    {
+     "w": "why",
+     "t": 117.113
+    },
+    {
+     "w": "the",
+     "t": 117.435
+    },
+    {
+     "w": "stranger",
+     "t": 117.756
+    },
+    {
+     "w": "came,",
+     "t": 118.399
+    },
+    {
+     "w": "before",
+     "t": 118.978
+    },
+    {
+     "w": "he",
+     "t": 119.492
+    },
+    {
+     "w": "said",
+     "t": 119.749
+    },
+    {
+     "w": "anything?",
+     "t": 120.135
+    },
+    {
+     "w": "Let's",
+     "t": 120.971
+    },
+    {
+     "w": "count",
+     "t": 121.421
+    },
+    {
+     "w": "down,",
+     "t": 121.871
+    },
+    {
+     "w": "from",
+     "t": 122.45
+    },
+    {
+     "w": "five.",
+     "t": 122.835
+    }
+   ]
+  },
+  {
+   "id": "li1",
+   "text": "The stranger turns to Leo and smiles. Everyone takes it as a good sign.",
+   "pre": 0.4,
+   "start": 124.034,
+   "end": 129.868,
+   "words": [
+    {
+     "w": "The",
+     "t": 124.034
+    },
+    {
+     "w": "stranger",
+     "t": 124.358
+    },
+    {
+     "w": "turns",
+     "t": 125.006
+    },
+    {
+     "w": "to",
+     "t": 125.46
+    },
+    {
+     "w": "Leo",
+     "t": 125.72
+    },
+    {
+     "w": "and",
+     "t": 126.044
+    },
+    {
+     "w": "smiles.",
+     "t": 126.368
+    },
+    {
+     "w": "Everyone",
+     "t": 127.081
+    },
+    {
+     "w": "takes",
+     "t": 127.729
+    },
+    {
+     "w": "it",
+     "t": 128.183
+    },
+    {
+     "w": "as",
+     "t": 128.442
+    },
+    {
+     "w": "a",
+     "t": 128.701
+    },
+    {
+     "w": "good",
+     "t": 128.896
+    },
+    {
+     "w": "sign.",
+     "t": 129.285
+    }
+   ]
+  },
+  {
+   "id": "li2",
+   "text": "Number five. Libra doesn't think so. That smile never reached the eyes.",
+   "pre": 0.4,
+   "start": 130.488,
+   "end": 136.177,
+   "words": [
+    {
+     "w": "Number",
+     "t": 130.488
+    },
+    {
+     "w": "five.",
+     "t": 130.994
+    },
+    {
+     "w": "Libra",
+     "t": 131.563
+    },
+    {
+     "w": "doesn't",
+     "t": 132.005
+    },
+    {
+     "w": "think",
+     "t": 132.574
+    },
+    {
+     "w": "so.",
+     "t": 133.016
+    },
+    {
+     "w": "That",
+     "t": 133.459
+    },
+    {
+     "w": "smile",
+     "t": 133.838
+    },
+    {
+     "w": "never",
+     "t": 134.281
+    },
+    {
+     "w": "reached",
+     "t": 134.723
+    },
+    {
+     "w": "the",
+     "t": 135.292
+    },
+    {
+     "w": "eyes.",
+     "t": 135.608
+    }
+   ]
+  },
+  {
+   "id": "li3",
+   "text": "Libra is known as the sign that scans the emotional temperature of a room. Libra feels first who is at ease and who is not.",
+   "start": 136.397,
+   "end": 147.132,
+   "words": [
+    {
+     "w": "Libra",
+     "t": 136.397
+    },
+    {
+     "w": "is",
+     "t": 136.888
+    },
+    {
+     "w": "known",
+     "t": 137.169
+    },
+    {
+     "w": "as",
+     "t": 137.66
+    },
+    {
+     "w": "the",
+     "t": 137.94
+    },
+    {
+     "w": "sign",
+     "t": 138.291
+    },
+    {
+     "w": "that",
+     "t": 138.712
+    },
+    {
+     "w": "scans",
+     "t": 139.133
+    },
+    {
+     "w": "the",
+     "t": 139.624
+    },
+    {
+     "w": "emotional",
+     "t": 139.975
+    },
+    {
+     "w": "temperature",
+     "t": 140.747
+    },
+    {
+     "w": "of",
+     "t": 141.659
+    },
+    {
+     "w": "a",
+     "t": 141.94
+    },
+    {
+     "w": "room.",
+     "t": 142.15
+    },
+    {
+     "w": "Libra",
+     "t": 142.782
+    },
+    {
+     "w": "feels",
+     "t": 143.273
+    },
+    {
+     "w": "first",
+     "t": 143.764
+    },
+    {
+     "w": "who",
+     "t": 144.255
+    },
+    {
+     "w": "is",
+     "t": 144.606
+    },
+    {
+     "w": "at",
+     "t": 144.887
+    },
+    {
+     "w": "ease",
+     "t": 145.168
+    },
+    {
+     "w": "and",
+     "t": 145.589
+    },
+    {
+     "w": "who",
+     "t": 145.939
+    },
+    {
+     "w": "is",
+     "t": 146.29
+    },
+    {
+     "w": "not.",
+     "t": 146.571
+    }
+   ]
+  },
+  {
+   "id": "li4",
+   "text": "So what does Libra do? Nothing out loud. Libra simply invites everyone, politely, into the next room, where a new bottle has just been opened. The room empties. Leo and the stranger are left a little more alone.",
+   "start": 147.352,
+   "end": 165.115,
+   "words": [
+    {
+     "w": "So",
+     "t": 147.352
+    },
+    {
+     "w": "what",
+     "t": 147.619
+    },
+    {
+     "w": "does",
+     "t": 148.02
+    },
+    {
+     "w": "Libra",
+     "t": 148.421
+    },
+    {
+     "w": "do?",
+     "t": 148.888
+    },
+    {
+     "w": "Nothing",
+     "t": 149.356
+    },
+    {
+     "w": "out",
+     "t": 149.957
+    },
+    {
+     "w": "loud.",
+     "t": 150.291
+    },
+    {
+     "w": "Libra",
+     "t": 150.892
+    },
+    {
+     "w": "simply",
+     "t": 151.359
+    },
+    {
+     "w": "invites",
+     "t": 151.893
+    },
+    {
+     "w": "everyone,",
+     "t": 152.494
+    },
+    {
+     "w": "politely,",
+     "t": 153.362
+    },
+    {
+     "w": "into",
+     "t": 154.231
+    },
+    {
+     "w": "the",
+     "t": 154.631
+    },
+    {
+     "w": "next",
+     "t": 154.965
+    },
+    {
+     "w": "room,",
+     "t": 155.366
+    },
+    {
+     "w": "where",
+     "t": 155.967
+    },
+    {
+     "w": "a",
+     "t": 156.434
+    },
+    {
+     "w": "new",
+     "t": 156.635
+    },
+    {
+     "w": "bottle",
+     "t": 156.968
+    },
+    {
+     "w": "has",
+     "t": 157.503
+    },
+    {
+     "w": "just",
+     "t": 157.837
+    },
+    {
+     "w": "been",
+     "t": 158.237
+    },
+    {
+     "w": "opened.",
+     "t": 158.638
+    },
+    {
+     "w": "The",
+     "t": 159.372
+    },
+    {
+     "w": "room",
+     "t": 159.706
+    },
+    {
+     "w": "empties.",
+     "t": 160.107
+    },
+    {
+     "w": "Leo",
+     "t": 160.908
+    },
+    {
+     "w": "and",
+     "t": 161.242
+    },
+    {
+     "w": "the",
+     "t": 161.576
+    },
+    {
+     "w": "stranger",
+     "t": 161.91
+    },
+    {
+     "w": "are",
+     "t": 162.578
+    },
+    {
+     "w": "left",
+     "t": 162.912
+    },
+    {
+     "w": "a",
+     "t": 163.312
+    },
+    {
+     "w": "little",
+     "t": 163.513
+    },
+    {
+     "w": "more",
+     "t": 164.047
+    },
+    {
+     "w": "alone.",
+     "t": 164.448
+    }
+   ]
+  },
+  {
+   "id": "li5",
+   "text": "To be honest, fifth place is the one everyone argues about. Some would put Virgo here. But very few signs catch the missing half of a smile that fast.",
+   "start": 165.335,
+   "end": 178.058,
+   "words": [
+    {
+     "w": "To",
+     "t": 165.335
+    },
+    {
+     "w": "be",
+     "t": 165.606
+    },
+    {
+     "w": "honest,",
+     "t": 165.877
+    },
+    {
+     "w": "fifth",
+     "t": 166.621
+    },
+    {
+     "w": "place",
+     "t": 167.095
+    },
+    {
+     "w": "is",
+     "t": 167.569
+    },
+    {
+     "w": "the",
+     "t": 167.839
+    },
+    {
+     "w": "one",
+     "t": 168.178
+    },
+    {
+     "w": "everyone",
+     "t": 168.516
+    },
+    {
+     "w": "argues",
+     "t": 169.193
+    },
+    {
+     "w": "about.",
+     "t": 169.734
+    },
+    {
+     "w": "Some",
+     "t": 170.411
+    },
+    {
+     "w": "would",
+     "t": 170.817
+    },
+    {
+     "w": "put",
+     "t": 171.291
+    },
+    {
+     "w": "Virgo",
+     "t": 171.629
+    },
+    {
+     "w": "here.",
+     "t": 172.103
+    },
+    {
+     "w": "But",
+     "t": 172.712
+    },
+    {
+     "w": "very",
+     "t": 173.05
+    },
+    {
+     "w": "few",
+     "t": 173.456
+    },
+    {
+     "w": "signs",
+     "t": 173.795
+    },
+    {
+     "w": "catch",
+     "t": 174.268
+    },
+    {
+     "w": "the",
+     "t": 174.742
+    },
+    {
+     "w": "missing",
+     "t": 175.08
+    },
+    {
+     "w": "half",
+     "t": 175.69
+    },
+    {
+     "w": "of",
+     "t": 176.096
+    },
+    {
+     "w": "a",
+     "t": 176.366
+    },
+    {
+     "w": "smile",
+     "t": 176.569
+    },
+    {
+     "w": "that",
+     "t": 177.043
+    },
+    {
+     "w": "fast.",
+     "t": 177.449
+    }
+   ]
+  },
+  {
+   "id": "li6",
+   "text": "Libra, you feel everyone's discomfort. For once, give your own a turn too.",
+   "start": 178.278,
+   "end": 184.004,
+   "words": [
+    {
+     "w": "Libra,",
+     "t": 178.278
+    },
+    {
+     "w": "you",
+     "t": 178.875
+    },
+    {
+     "w": "feel",
+     "t": 179.173
+    },
+    {
+     "w": "everyone's",
+     "t": 179.531
+    },
+    {
+     "w": "discomfort.",
+     "t": 180.246
+    },
+    {
+     "w": "For",
+     "t": 181.141
+    },
+    {
+     "w": "once,",
+     "t": 181.439
+    },
+    {
+     "w": "give",
+     "t": 181.976
+    },
+    {
+     "w": "your",
+     "t": 182.334
+    },
+    {
+     "w": "own",
+     "t": 182.692
+    },
+    {
+     "w": "a",
+     "t": 182.99
+    },
+    {
+     "w": "turn",
+     "t": 183.169
+    },
+    {
+     "w": "too.",
+     "t": 183.527
+    }
+   ]
+  }
+ ],
+ "style": "cosmic",
+ "palette": "royal"
+}
