@@ -1,0 +1,29 @@
+{
+ "voice": "af_nicole:0.7,af_heart:0.3",
+ "speed": 1.0,
+ "style": "cosmic",
+ "palette": "royal",
+ "gap": 0.3,
+ "tail": 1.2,
+ "segments": [
+  {
+   "id": "s1",
+   "text": "Some people walk into a room and know what's wrong before anyone says a word.",
+   "pre": 0.4
+  },
+  {
+   "id": "s2",
+   "text": "You say you're fine. They heard that you weren't, before you finished the sentence."
+  },
+  {
+   "id": "s3",
+   "text": "Number five. Libra.",
+   "pre": 0.5
+  },
+  {
+   "id": "s4",
+   "text": "Your smile doesn't reach your eyes. Libra notices, and gently changes the subject."
+  }
+ ],
+ "cast": "b"
+}
