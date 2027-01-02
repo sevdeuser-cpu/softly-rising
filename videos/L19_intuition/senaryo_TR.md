@@ -96,3 +96,8 @@ Beşinci Terazi, yüzü okudu. Dördüncü Kova, kalıbı. Üçüncü Akrep, sak
 - Her burç özelliği `research.md`'deki en az iki kaynağa dayanır; "psişik/doğaüstü" dili yok.
 - L14 (akşam yemeği, kayıp mektup, hırsızlık) ile fark: suç yok, kimse suçlanmıyor, final bir barışma. L14 imgeleri (Akrep'in sessizliği masaya koyması, Balık'ın odanın ısısı, Başak'ın kuru ayakkabı, Yengeç'in mektubu) kullanılmadı.
 - Yabancının yüzü hiç gösterilmez; tablodaki çocuklar da yüzsüz silüet.
+
+## EK (2 Oca, kullanıcı): finalde gizemli ağabey sorusu
+fb — "Son bir gizem daha. Aslan'ın ağabeyi bize burcunu hiç söylemedi. Zili çalmadan önce pencerenin önünden üç kez geçti. Kimse görmesin diye kapanış saatinde geldi. Ve yıllarca, birlikte kırdıkları şeyin tıpatıp kopyasını taşıdı. Söyle bakalım: sence o hangi burç?"
+f2 — "Şimdi sıra sende. Senin burcun kaçıncıydı? Ve Aslan'ın ağabeyi hangi burç? İkisini de yorumlara yaz. Hepsini okuyacağım."
+(Eski f2'deki "birinin niyetini ilk ne zaman hissettin?" sorusu sabit yoruma taşınır.)
