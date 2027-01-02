@@ -1,0 +1,221 @@
+{
+ "duration": 22.11,
+ "segments": [
+  {
+   "id": "s1",
+   "text": "Some people walk into a room and know what's wrong before anyone says a word.",
+   "pre": 0.4,
+   "start": 0.52,
+   "end": 5.749,
+   "words": [
+    {
+     "w": "Some",
+     "t": 0.52
+    },
+    {
+     "w": "people",
+     "t": 0.85
+    },
+    {
+     "w": "walk",
+     "t": 1.291
+    },
+    {
+     "w": "into",
+     "t": 1.621
+    },
+    {
+     "w": "a",
+     "t": 1.951
+    },
+    {
+     "w": "room",
+     "t": 2.116
+    },
+    {
+     "w": "and",
+     "t": 2.447
+    },
+    {
+     "w": "know",
+     "t": 2.722
+    },
+    {
+     "w": "what's",
+     "t": 3.052
+    },
+    {
+     "w": "wrong",
+     "t": 3.492
+    },
+    {
+     "w": "before",
+     "t": 3.878
+    },
+    {
+     "w": "anyone",
+     "t": 4.318
+    },
+    {
+     "w": "says",
+     "t": 4.758
+    },
+    {
+     "w": "a",
+     "t": 5.089
+    },
+    {
+     "w": "word.",
+     "t": 5.254
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "text": "You say you're fine. They heard that you weren't, before you finished the sentence.",
+   "start": 6.049,
+   "end": 11.462,
+   "words": [
+    {
+     "w": "You",
+     "t": 6.049
+    },
+    {
+     "w": "say",
+     "t": 6.31
+    },
+    {
+     "w": "you're",
+     "t": 6.57
+    },
+    {
+     "w": "fine.",
+     "t": 6.986
+    },
+    {
+     "w": "They",
+     "t": 7.454
+    },
+    {
+     "w": "heard",
+     "t": 7.767
+    },
+    {
+     "w": "that",
+     "t": 8.131
+    },
+    {
+     "w": "you",
+     "t": 8.443
+    },
+    {
+     "w": "weren't,",
+     "t": 8.703
+    },
+    {
+     "w": "before",
+     "t": 9.328
+    },
+    {
+     "w": "you",
+     "t": 9.744
+    },
+    {
+     "w": "finished",
+     "t": 10.005
+    },
+    {
+     "w": "the",
+     "t": 10.525
+    },
+    {
+     "w": "sentence.",
+     "t": 10.785
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "text": "Number five. Libra.",
+   "pre": 0.5,
+   "start": 12.262,
+   "end": 13.865,
+   "words": [
+    {
+     "w": "Number",
+     "t": 12.262
+    },
+    {
+     "w": "five.",
+     "t": 12.737
+    },
+    {
+     "w": "Libra.",
+     "t": 13.271
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "text": "Your smile doesn't reach your eyes. Libra notices, and gently changes the subject.",
+   "start": 14.165,
+   "end": 20.61,
+   "words": [
+    {
+     "w": "Your",
+     "t": 14.165
+    },
+    {
+     "w": "smile",
+     "t": 14.544
+    },
+    {
+     "w": "doesn't",
+     "t": 14.987
+    },
+    {
+     "w": "reach",
+     "t": 15.555
+    },
+    {
+     "w": "your",
+     "t": 15.997
+    },
+    {
+     "w": "eyes.",
+     "t": 16.377
+    },
+    {
+     "w": "Libra",
+     "t": 16.945
+    },
+    {
+     "w": "notices,",
+     "t": 17.388
+    },
+    {
+     "w": "and",
+     "t": 18.146
+    },
+    {
+     "w": "gently",
+     "t": 18.462
+    },
+    {
+     "w": "changes",
+     "t": 18.967
+    },
+    {
+     "w": "the",
+     "t": 19.536
+    },
+    {
+     "w": "subject.",
+     "t": 19.852
+    }
+   ]
+  }
+ ],
+ "style": "cosmic",
+ "palette": "royal"
+}
