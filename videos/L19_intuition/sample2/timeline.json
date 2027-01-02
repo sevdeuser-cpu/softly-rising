@@ -1,0 +1,902 @@
+{
+ "duration": 97.481,
+ "segments": [
+  {
+   "id": "g1",
+   "text": "Leo has a small gallery. Tonight is the opening of her very first exhibition.",
+   "start": 0.12,
+   "end": 6.526,
+   "words": [
+    {
+     "w": "Leo",
+     "t": 0.12
+    },
+    {
+     "w": "has",
+     "t": 0.454
+    },
+    {
+     "w": "a",
+     "t": 0.787
+    },
+    {
+     "w": "small",
+     "t": 0.987
+    },
+    {
+     "w": "gallery.",
+     "t": 1.455
+    },
+    {
+     "w": "Tonight",
+     "t": 2.255
+    },
+    {
+     "w": "is",
+     "t": 2.856
+    },
+    {
+     "w": "the",
+     "t": 3.123
+    },
+    {
+     "w": "opening",
+     "t": 3.456
+    },
+    {
+     "w": "of",
+     "t": 4.057
+    },
+    {
+     "w": "her",
+     "t": 4.324
+    },
+    {
+     "w": "very",
+     "t": 4.658
+    },
+    {
+     "w": "first",
+     "t": 5.058
+    },
+    {
+     "w": "exhibition.",
+     "t": 5.525
+    }
+   ]
+  },
+  {
+   "id": "g2",
+   "text": "On the walls hang the paintings she kept for years. All but one. The last canvas, at the very back, is covered with a cloth.",
+   "start": 6.876,
+   "end": 16.722,
+   "words": [
+    {
+     "w": "On",
+     "t": 6.876
+    },
+    {
+     "w": "the",
+     "t": 7.122
+    },
+    {
+     "w": "walls",
+     "t": 7.43
+    },
+    {
+     "w": "hang",
+     "t": 7.861
+    },
+    {
+     "w": "the",
+     "t": 8.23
+    },
+    {
+     "w": "paintings",
+     "t": 8.538
+    },
+    {
+     "w": "she",
+     "t": 9.214
+    },
+    {
+     "w": "kept",
+     "t": 9.522
+    },
+    {
+     "w": "for",
+     "t": 9.891
+    },
+    {
+     "w": "years.",
+     "t": 10.199
+    },
+    {
+     "w": "All",
+     "t": 10.814
+    },
+    {
+     "w": "but",
+     "t": 11.122
+    },
+    {
+     "w": "one.",
+     "t": 11.43
+    },
+    {
+     "w": "The",
+     "t": 11.922
+    },
+    {
+     "w": "last",
+     "t": 12.23
+    },
+    {
+     "w": "canvas,",
+     "t": 12.599
+    },
+    {
+     "w": "at",
+     "t": 13.276
+    },
+    {
+     "w": "the",
+     "t": 13.522
+    },
+    {
+     "w": "very",
+     "t": 13.83
+    },
+    {
+     "w": "back,",
+     "t": 14.199
+    },
+    {
+     "w": "is",
+     "t": 14.753
+    },
+    {
+     "w": "covered",
+     "t": 14.999
+    },
+    {
+     "w": "with",
+     "t": 15.553
+    },
+    {
+     "w": "a",
+     "t": 15.922
+    },
+    {
+     "w": "cloth.",
+     "t": 16.107
+    }
+   ]
+  },
+  {
+   "id": "g3",
+   "text": "Leo says she will uncover it at midnight, and she won't tell anyone what it is. Everyone is waiting for it.",
+   "start": 17.072,
+   "end": 24.856,
+   "words": [
+    {
+     "w": "Leo",
+     "t": 17.072
+    },
+    {
+     "w": "says",
+     "t": 17.36
+    },
+    {
+     "w": "she",
+     "t": 17.706
+    },
+    {
+     "w": "will",
+     "t": 17.995
+    },
+    {
+     "w": "uncover",
+     "t": 18.341
+    },
+    {
+     "w": "it",
+     "t": 18.86
+    },
+    {
+     "w": "at",
+     "t": 19.09
+    },
+    {
+     "w": "midnight,",
+     "t": 19.321
+    },
+    {
+     "w": "and",
+     "t": 20.07
+    },
+    {
+     "w": "she",
+     "t": 20.359
+    },
+    {
+     "w": "won't",
+     "t": 20.647
+    },
+    {
+     "w": "tell",
+     "t": 21.051
+    },
+    {
+     "w": "anyone",
+     "t": 21.397
+    },
+    {
+     "w": "what",
+     "t": 21.858
+    },
+    {
+     "w": "it",
+     "t": 22.204
+    },
+    {
+     "w": "is.",
+     "t": 22.435
+    },
+    {
+     "w": "Everyone",
+     "t": 22.838
+    },
+    {
+     "w": "is",
+     "t": 23.415
+    },
+    {
+     "w": "waiting",
+     "t": 23.645
+    },
+    {
+     "w": "for",
+     "t": 24.164
+    },
+    {
+     "w": "it.",
+     "t": 24.453
+    }
+   ]
+  },
+  {
+   "id": "g4",
+   "text": "Outside, it is raining. Inside, twelve signs, glasses in hand, in the same warm room.",
+   "pre": 0.5,
+   "start": 25.706,
+   "end": 33.032,
+   "words": [
+    {
+     "w": "Outside,",
+     "t": 25.706
+    },
+    {
+     "w": "it",
+     "t": 26.484
+    },
+    {
+     "w": "is",
+     "t": 26.744
+    },
+    {
+     "w": "raining.",
+     "t": 27.003
+    },
+    {
+     "w": "Inside,",
+     "t": 27.781
+    },
+    {
+     "w": "twelve",
+     "t": 28.494
+    },
+    {
+     "w": "signs,",
+     "t": 29.013
+    },
+    {
+     "w": "glasses",
+     "t": 29.661
+    },
+    {
+     "w": "in",
+     "t": 30.244
+    },
+    {
+     "w": "hand,",
+     "t": 30.504
+    },
+    {
+     "w": "in",
+     "t": 31.087
+    },
+    {
+     "w": "the",
+     "t": 31.346
+    },
+    {
+     "w": "same",
+     "t": 31.671
+    },
+    {
+     "w": "warm",
+     "t": 32.06
+    },
+    {
+     "w": "room.",
+     "t": 32.449
+    }
+   ]
+  },
+  {
+   "id": "g5",
+   "text": "All night, Leo tells jokes, introduces everyone to everyone, and thanks every single guest.",
+   "start": 33.382,
+   "end": 40.668,
+   "words": [
+    {
+     "w": "All",
+     "t": 33.382
+    },
+    {
+     "w": "night,",
+     "t": 33.702
+    },
+    {
+     "w": "Leo",
+     "t": 34.341
+    },
+    {
+     "w": "tells",
+     "t": 34.66
+    },
+    {
+     "w": "jokes,",
+     "t": 35.108
+    },
+    {
+     "w": "introduces",
+     "t": 35.747
+    },
+    {
+     "w": "everyone",
+     "t": 36.514
+    },
+    {
+     "w": "to",
+     "t": 37.153
+    },
+    {
+     "w": "everyone,",
+     "t": 37.409
+    },
+    {
+     "w": "and",
+     "t": 38.239
+    },
+    {
+     "w": "thanks",
+     "t": 38.559
+    },
+    {
+     "w": "every",
+     "t": 39.07
+    },
+    {
+     "w": "single",
+     "t": 39.518
+    },
+    {
+     "w": "guest.",
+     "t": 40.029
+    }
+   ]
+  },
+  {
+   "id": "g6",
+   "text": "It is a quarter to eleven. The doorbell rings.",
+   "start": 41.018,
+   "end": 44.385,
+   "words": [
+    {
+     "w": "It",
+     "t": 41.018
+    },
+    {
+     "w": "is",
+     "t": 41.243
+    },
+    {
+     "w": "a",
+     "t": 41.467
+    },
+    {
+     "w": "quarter",
+     "t": 41.635
+    },
+    {
+     "w": "to",
+     "t": 42.14
+    },
+    {
+     "w": "eleven.",
+     "t": 42.365
+    },
+    {
+     "w": "The",
+     "t": 42.982
+    },
+    {
+     "w": "doorbell",
+     "t": 43.263
+    },
+    {
+     "w": "rings.",
+     "t": 43.824
+    }
+   ]
+  },
+  {
+   "id": "d1",
+   "text": "Aries opens the door. Standing there is someone in a wet coat, holding a small parcel wrapped in brown paper.",
+   "pre": 0.5,
+   "start": 45.235,
+   "end": 54.041,
+   "words": [
+    {
+     "w": "Aries",
+     "t": 45.235
+    },
+    {
+     "w": "opens",
+     "t": 45.688
+    },
+    {
+     "w": "the",
+     "t": 46.142
+    },
+    {
+     "w": "door.",
+     "t": 46.465
+    },
+    {
+     "w": "Standing",
+     "t": 47.048
+    },
+    {
+     "w": "there",
+     "t": 47.696
+    },
+    {
+     "w": "is",
+     "t": 48.149
+    },
+    {
+     "w": "someone",
+     "t": 48.408
+    },
+    {
+     "w": "in",
+     "t": 48.991
+    },
+    {
+     "w": "a",
+     "t": 49.25
+    },
+    {
+     "w": "wet",
+     "t": 49.444
+    },
+    {
+     "w": "coat,",
+     "t": 49.768
+    },
+    {
+     "w": "holding",
+     "t": 50.35
+    },
+    {
+     "w": "a",
+     "t": 50.933
+    },
+    {
+     "w": "small",
+     "t": 51.127
+    },
+    {
+     "w": "parcel",
+     "t": 51.581
+    },
+    {
+     "w": "wrapped",
+     "t": 52.099
+    },
+    {
+     "w": "in",
+     "t": 52.681
+    },
+    {
+     "w": "brown",
+     "t": 52.94
+    },
+    {
+     "w": "paper.",
+     "t": 53.394
+    }
+   ]
+  },
+  {
+   "id": "d2",
+   "text": "\"We're closing,\" Aries says. The stranger says, \"I know.\" But he doesn't leave.",
+   "start": 54.391,
+   "end": 60.392,
+   "words": [
+    {
+     "w": "\"We're",
+     "t": 54.391
+    },
+    {
+     "w": "closing,\"",
+     "t": 54.843
+    },
+    {
+     "w": "Aries",
+     "t": 55.424
+    },
+    {
+     "w": "says.",
+     "t": 55.875
+    },
+    {
+     "w": "The",
+     "t": 56.456
+    },
+    {
+     "w": "stranger",
+     "t": 56.779
+    },
+    {
+     "w": "says,",
+     "t": 57.424
+    },
+    {
+     "w": "\"I",
+     "t": 58.004
+    },
+    {
+     "w": "know.\"",
+     "t": 58.198
+    },
+    {
+     "w": "But",
+     "t": 58.585
+    },
+    {
+     "w": "he",
+     "t": 58.908
+    },
+    {
+     "w": "doesn't",
+     "t": 59.166
+    },
+    {
+     "w": "leave.",
+     "t": 59.747
+    }
+   ]
+  },
+  {
+   "id": "d3",
+   "text": "Aries decides about people on first sight. Either the door opens wide, or it closes. This time it doesn't close. Aries can't say why. Aries just steps aside.",
+   "start": 60.742,
+   "end": 74.879,
+   "words": [
+    {
+     "w": "Aries",
+     "t": 60.742
+    },
+    {
+     "w": "decides",
+     "t": 61.242
+    },
+    {
+     "w": "about",
+     "t": 61.884
+    },
+    {
+     "w": "people",
+     "t": 62.384
+    },
+    {
+     "w": "on",
+     "t": 62.955
+    },
+    {
+     "w": "first",
+     "t": 63.241
+    },
+    {
+     "w": "sight.",
+     "t": 63.741
+    },
+    {
+     "w": "Either",
+     "t": 64.455
+    },
+    {
+     "w": "the",
+     "t": 65.026
+    },
+    {
+     "w": "door",
+     "t": 65.383
+    },
+    {
+     "w": "opens",
+     "t": 65.811
+    },
+    {
+     "w": "wide,",
+     "t": 66.311
+    },
+    {
+     "w": "or",
+     "t": 66.953
+    },
+    {
+     "w": "it",
+     "t": 67.239
+    },
+    {
+     "w": "closes.",
+     "t": 67.525
+    },
+    {
+     "w": "This",
+     "t": 68.31
+    },
+    {
+     "w": "time",
+     "t": 68.738
+    },
+    {
+     "w": "it",
+     "t": 69.167
+    },
+    {
+     "w": "doesn't",
+     "t": 69.452
+    },
+    {
+     "w": "close.",
+     "t": 70.095
+    },
+    {
+     "w": "Aries",
+     "t": 70.809
+    },
+    {
+     "w": "can't",
+     "t": 71.309
+    },
+    {
+     "w": "say",
+     "t": 71.809
+    },
+    {
+     "w": "why.",
+     "t": 72.166
+    },
+    {
+     "w": "Aries",
+     "t": 72.737
+    },
+    {
+     "w": "just",
+     "t": 73.237
+    },
+    {
+     "w": "steps",
+     "t": 73.665
+    },
+    {
+     "w": "aside.",
+     "t": 74.165
+    }
+   ]
+  },
+  {
+   "id": "r1",
+   "text": "Taurus offers the tray. The stranger doesn't take anything. Taurus doesn't pull the tray back, just sets it down on the table. No rush. Taurus gives trust time before giving it at all, and never wants to get burned twice. That's the Taurus way.",
+   "pre": 0.5,
+   "start": 75.729,
+   "end": 95.631,
+   "words": [
+    {
+     "w": "Taurus",
+     "t": 75.729
+    },
+    {
+     "w": "offers",
+     "t": 76.251
+    },
+    {
+     "w": "the",
+     "t": 76.773
+    },
+    {
+     "w": "tray.",
+     "t": 77.099
+    },
+    {
+     "w": "The",
+     "t": 77.686
+    },
+    {
+     "w": "stranger",
+     "t": 78.013
+    },
+    {
+     "w": "doesn't",
+     "t": 78.665
+    },
+    {
+     "w": "take",
+     "t": 79.252
+    },
+    {
+     "w": "anything.",
+     "t": 79.644
+    },
+    {
+     "w": "Taurus",
+     "t": 80.492
+    },
+    {
+     "w": "doesn't",
+     "t": 81.014
+    },
+    {
+     "w": "pull",
+     "t": 81.602
+    },
+    {
+     "w": "the",
+     "t": 81.993
+    },
+    {
+     "w": "tray",
+     "t": 82.319
+    },
+    {
+     "w": "back,",
+     "t": 82.711
+    },
+    {
+     "w": "just",
+     "t": 83.298
+    },
+    {
+     "w": "sets",
+     "t": 83.69
+    },
+    {
+     "w": "it",
+     "t": 84.081
+    },
+    {
+     "w": "down",
+     "t": 84.342
+    },
+    {
+     "w": "on",
+     "t": 84.734
+    },
+    {
+     "w": "the",
+     "t": 84.995
+    },
+    {
+     "w": "table.",
+     "t": 85.321
+    },
+    {
+     "w": "No",
+     "t": 85.974
+    },
+    {
+     "w": "rush.",
+     "t": 86.235
+    },
+    {
+     "w": "Taurus",
+     "t": 86.822
+    },
+    {
+     "w": "gives",
+     "t": 87.344
+    },
+    {
+     "w": "trust",
+     "t": 87.801
+    },
+    {
+     "w": "time",
+     "t": 88.258
+    },
+    {
+     "w": "before",
+     "t": 88.649
+    },
+    {
+     "w": "giving",
+     "t": 89.171
+    },
+    {
+     "w": "it",
+     "t": 89.693
+    },
+    {
+     "w": "at",
+     "t": 89.954
+    },
+    {
+     "w": "all,",
+     "t": 90.215
+    },
+    {
+     "w": "and",
+     "t": 90.737
+    },
+    {
+     "w": "never",
+     "t": 91.063
+    },
+    {
+     "w": "wants",
+     "t": 91.52
+    },
+    {
+     "w": "to",
+     "t": 91.977
+    },
+    {
+     "w": "get",
+     "t": 92.238
+    },
+    {
+     "w": "burned",
+     "t": 92.564
+    },
+    {
+     "w": "twice.",
+     "t": 93.086
+    },
+    {
+     "w": "That's",
+     "t": 93.739
+    },
+    {
+     "w": "the",
+     "t": 94.261
+    },
+    {
+     "w": "Taurus",
+     "t": 94.587
+    },
+    {
+     "w": "way.",
+     "t": 95.109
+    }
+   ]
+  }
+ ],
+ "style": "cosmic",
+ "palette": "royal"
+}
