@@ -126,7 +126,7 @@ function wall(t,pan,blur=0){x.save();x.filter=blur>.3?`blur(${blur}px)`:'none';x
   x.fillStyle='rgba(255,200,140,.08)';for(let i=0;i<30;i++)x.fillRect(i*130,820,3,260);
   const PX=[300,900,1500];for(let i=0;i<3;i++){spot(PX[i]+210,70,620,780,.35);frame(PNT[i],PX[i],170,420,540)}
   spot(2370,40,760,820,.55);frame(null,2200,150,360,580);x.restore()}
-function coveredCanvas(t,pan,lift=0){x.save();x.translate(-pan,0);cloth(2200,150,360,580,t,lift);x.restore()}
+function coveredCanvas(t,pan,lift=0){x.save();x.translate(-pan,lift);cloth(2200,150,360,580,t);x.restore()}
 // a real clock, hands set to the exact time
 function clock(cx,cy,r,h,m,s,a=1){if(a<=0)return;x.save();x.globalAlpha=a;x.translate(cx,cy);
   x.shadowColor='rgba(0,0,0,.6)';x.shadowBlur=40;let gr=x.createLinearGradient(-r,-r,r,r);gr.addColorStop(0,'#f6d49a');gr.addColorStop(.5,'#9a6a2a');gr.addColorStop(1,'#f0c878');
@@ -148,19 +148,39 @@ function doorTex(){const c=document.createElement('canvas');c.width=400;c.height
   g.fillStyle='#e8bd6a';g.beginPath();g.arc(352,470,20,0,TAU);g.fill();g.fillStyle='#fff0c8';g.beginPath();g.arc(346,464,7,0,TAU);g.fill();
   g.fillStyle='#c9993e';g.fillRect(120,300,160,16);return c}
 // the stranger: long wet coat, hat, parcel held at the chest; street-blue rim light, warm front light
-function coatFigure(cx,by,h,blur,a){x.save();x.globalAlpha=a;x.filter=blur>.3?`blur(${blur}px)`:'none';const u=h/100;
+function coatFigure(cx,by,h,blur,a,back=false){x.save();x.globalAlpha=a;x.filter=blur>.3?`blur(${blur}px)`:'none';const u=h/100;
   const P=new Path2D();P.moveTo(cx-6*u,by-80*u);P.quadraticCurveTo(cx-17*u,by-78*u,cx-19*u,by-66*u);P.lineTo(cx-23*u,by);P.lineTo(cx+23*u,by);P.lineTo(cx+19*u,by-66*u);P.quadraticCurveTo(cx+17*u,by-78*u,cx+6*u,by-80*u);P.closePath();
   let gr=x.createLinearGradient(cx-20*u,0,cx+20*u,0);gr.addColorStop(0,'#2a1c30');gr.addColorStop(.5,'#3c2a3c');gr.addColorStop(1,'#1a1224');x.fillStyle=gr;x.fill(P);
   x.strokeStyle='rgba(140,220,255,.75)';x.lineWidth=2.2*u/3;x.stroke(P);
   x.strokeStyle='rgba(0,0,0,.35)';x.lineWidth=u*.6;x.beginPath();x.moveTo(cx,by-78*u);x.lineTo(cx+2*u,by);x.stroke();
-  x.fillStyle='#d9a98a';x.beginPath();x.ellipse(cx,by-86*u,6*u,7.5*u,0,0,TAU);x.fill();x.fillStyle='rgba(20,10,30,.55)';x.beginPath();x.ellipse(cx,by-84*u,6*u,6*u,0,0,TAU);x.fill();
-  x.fillStyle='#1a1020';x.beginPath();x.ellipse(cx,by-92*u,13*u,2.6*u,0,0,TAU);x.fill();x.beginPath();x.roundRect(cx-7*u,by-101*u,14*u,9*u,2*u);x.fill();
-  x.strokeStyle='rgba(140,220,255,.7)';x.lineWidth=u*.5;x.beginPath();x.ellipse(cx,by-92*u,13*u,2.6*u,0,Math.PI,TAU);x.stroke();
-  // parcel in both hands
+  x.fillStyle=back?'#1e1424':'#d9a98a';x.beginPath();x.ellipse(cx,by-86*u,6*u,7.5*u,0,0,TAU);x.fill();x.fillStyle='rgba(20,10,30,.55)';x.beginPath();x.ellipse(cx,by-84*u,6*u,6*u,0,0,TAU);x.fill();
+  x.strokeStyle='rgba(140,220,255,.7)';x.lineWidth=u*.5;x.beginPath();x.ellipse(cx,by-86*u,6*u,7.5*u,0,Math.PI*1.05,TAU*.98);x.stroke();
+  if(!back){
   x.fillStyle='#c08e56';x.fillRect(cx-9*u,by-56*u,18*u,13*u);x.strokeStyle='#f3e2c0';x.lineWidth=u*.6;x.beginPath();x.moveTo(cx,by-56*u);x.lineTo(cx,by-43*u);x.moveTo(cx-9*u,by-49.5*u);x.lineTo(cx+9*u,by-49.5*u);x.stroke();
-  x.fillStyle='#2a1c30';x.beginPath();x.ellipse(cx-10*u,by-48*u,3.5*u,5*u,0,0,TAU);x.ellipse(cx+10*u,by-48*u,3.5*u,5*u,0,0,TAU);x.fill();
+  x.fillStyle='#2a1c30';x.beginPath();x.ellipse(cx-10*u,by-48*u,3.5*u,5*u,0,0,TAU);x.ellipse(cx+10*u,by-48*u,3.5*u,5*u,0,0,TAU);x.fill();}
   x.fillStyle='rgba(180,230,255,.6)';for(let i=0;i<14;i++)x.fillRect(cx+(rnd(i)-.5)*36*u,by-rnd(i+4)*80*u,1.5,3*u);
   x.restore()}
+// ---------- the shop from the intro: street plate with the sign replaced, a drawn door in its doorway ----------
+const SD={x0:798,x1:868,y0:652,y1:888};   // doorway in photo pixels
+function streetView(t,zoom,fx,fy,blur){const im=IMG.street,s=zoom*Math.max(W/im.width,H/im.height),ox=W/2-fx*s+Math.sin(t*.07)*12,oy=H/2-fy*s+Math.cos(t*.05)*8;
+  x.save();x.filter=(blur>.3?`blur(${blur}px) `:'')+'saturate(1.3) brightness(1.15)';x.drawImage(im,ox,oy,im.width*s,im.height*s);x.restore();
+  // our own sign over the shop's name board
+  x.save();x.filter=blur>.3?`blur(${blur}px)`:'none';x.fillStyle='#1c0f18';x.fillRect(ox+915*s,oy+540*s,480*s,62*s);x.fillStyle='#f6d49a';x.font=`700 ${30*s}px Cin`;x.textAlign='center';
+  x.shadowColor='#ffcf6a';x.shadowBlur=10*s;x.fillText('LEO · GALLERY',ox+1155*s,oy+582*s);x.restore();
+  return {s,ox,oy,X:v=>ox+v*s,Y:v=>oy+v*s}}
+// door seen from the street: swings inward on a left hinge (o 0..1), warm light pours out
+function shopDoor(m,t,o,blur=0){const X0=m.X(SD.x0),X1=m.X(SD.x1),Y0=m.Y(SD.y0),Y1=m.Y(SD.y1),w=X1-X0,h=Y1-Y0;x.save();x.filter=blur>.3?`blur(${blur}px)`:'none';
+  x.save();x.beginPath();x.rect(X0,Y0,w,h);x.clip();const hi=IMG.hall,hs=h*1.15/hi.height;x.filter='saturate(1.3) brightness(1.25)';x.drawImage(hi,X0+w/2-hi.width*hs*.5,Y0-h*.08,hi.width*hs,hi.height*hs);x.restore();
+  if(o>0){x.save();x.globalCompositeOperation='screen';const lg=x.createLinearGradient(0,Y1,0,Y1+h*.5);lg.addColorStop(0,`rgba(255,200,130,${.55*o})`);lg.addColorStop(1,'rgba(255,200,130,0)');x.fillStyle=lg;
+    x.beginPath();x.moveTo(X0,Y1);x.lineTo(X1,Y1);x.lineTo(X1+w*.9*o,Y1+h*.5);x.lineTo(X0-w*.5*o,Y1+h*.5);x.fill();x.restore()}
+  const th=o*1.35,N=60;for(let i=0;i<N;i++){const u0=i/N,u1=(i+1)/N,a=X0+u0*w*Math.cos(th),b=X0+u1*w*Math.cos(th),sc=1-.3*u0*Math.sin(th),hh=h*sc;
+    x.globalAlpha=1;x.drawImage(DOOR,u0*400,0,400/N+.5,800,a,Y0+(h-hh)*.5,Math.max(1,b-a+.6),hh)}
+  if(o>0){x.fillStyle=`rgba(0,0,0,${.35*Math.sin(th)})`;x.fillRect(X0,Y0,w*Math.cos(th),h)}
+  x.restore();return {X0,X1,Y0,Y1,w,h}}
+function rainFx(t,a=1){x.save();x.globalAlpha=a;x.strokeStyle='rgba(200,225,255,.35)';x.lineWidth=2;for(let i=0;i<90;i++){const rx=rnd(i)*W,ry=((rnd(i+9)*H+t*1100)%(H+60))-30;x.beginPath();x.moveTo(rx,ry);x.lineTo(rx-7,ry+30);x.stroke()}x.restore()}
+function glassDrops(t){x.save();for(let i=0;i<34;i++){const sp=40+rnd(i+3)*160,px=rnd(i)*W,py=((rnd(i+7)*H+t*sp)%(H+100))-50,r=5+rnd(i+11)*9;
+  x.strokeStyle='rgba(255,255,255,.22)';x.lineWidth=r*.7;x.beginPath();x.moveTo(px,py-r*6);x.lineTo(px,py);x.stroke();
+  const g=x.createRadialGradient(px-r*.3,py-r*.3,1,px,py,r);g.addColorStop(0,'rgba(255,255,255,.75)');g.addColorStop(1,'rgba(255,255,255,.08)');x.fillStyle=g;x.beginPath();x.arc(px,py,r,0,TAU);x.fill()}x.restore()}
 // view from inside: dark entrance, door opening toward us on a left hinge (o 0..1)
 const DX=760,DY=190,DW=400,DH=800;
 function doorScene(t,o,opt={}){const blur=opt.blur||0;x.save();x.filter=blur>.3?`blur(${blur}px)`:'none';
@@ -215,7 +235,7 @@ function scene(t,g,id){const W_=(w,n)=>wT(g,w,n),E=(w,d=.6,n)=>ss((t-W_(w,n)+.1)
   }else if(id==='h2a'){ // rain, then the street; twelve sign lights glow in the windows
     const k=ss((t-wT(h2a,'stranger')+.2)/.8);
     if(k<1)plate(x,IMG.rain,t,mix(6,22,k),1.08);
-    if(k>0){x.save();x.globalAlpha=k;plate(x,IMG.street,t,mix(18,0,k),1.1);x.restore()}
+    if(k>0){x.save();x.globalAlpha=k;streetView(t,1.1,960,636,mix(18,0,k));x.restore()}
     stranger(mix(760,1010,ss((t-wT(h2a,'stranger'))/3)),905,330,5,k*.9);bokeh(t,.6*(1-k)+.15,1);vign();
     ftext('TONIGHT',W/2,200,'700 110px Cin','#fff3dc',ss((t-wT(h2a,'tonight')+.1)/.4)*(1-ss((t-wT(h2a,'stranger'))/.4)),'center',6);
     const ka=ss((t-wT(h2a,'stranger'))/.4);ftext('A STRANGER',W/2,200,'700 110px Cin','#fff3dc',ka,'center',6);
@@ -242,44 +262,53 @@ function scene(t,g,id){const W_=(w,n)=>wT(g,w,n),E=(w,d=.6,n)=>ss((t-W_(w,n)+.1)
     const km=E('opening',.6);marquee(t,120,360,820,300,km);ftext('OPENING',530,480,'700 104px Cin','#fff3dc',km,'center',10);ftext('NIGHT',530,600,'700 104px Cin','#ffd58a',ss((t-wT(g,'opening')-.25)/.6),'center',10);
     ftext('her very first exhibition',530,740,'500 italic 56px CorI','#ffc79a',E('first'))}
   else if(id==='g2'){const pan=mix(0,1600,ss((t-g.start)/(W_('very')-g.start)));wall(t,pan,mix(10,0,ss((t-g.start+.3)/.8)));
-    const kc=E('covered',.7),lift=0;if(t>W_('very')-1.2)coveredCanvas(t,pan,lift);else{x.save();x.translate(-pan,0);cloth(2200,150,360,580,t);x.restore()}
+    const kc=ss((t-W_('covered')+.5)/1.1);if(kc<1){x.save();x.translate(-pan,0);frame(PNT[2],2200,150,360,580);x.restore();ftext('?',2380-pan,520,'700 200px Cin','#fff3dc',0)}coveredCanvas(t,pan,-(1-kc)*820);
     ftext('KEPT FOR YEARS',W/2,980,'700 64px Cin','#fff3dc',E('kept')*(1-E('all')),'center',8);
     ftext('ALL BUT ONE',W/2,980,'700 80px Cin','#ffd58a',E('all')*(1-E('last')),'center',10);
-    const lk=E('covered',.6);loupe(()=>{wall(t,pan);coveredCanvas(t,pan)},2380-pan,430,200,1.35,lk);ftext('under a cloth',W/2,980,'500 italic 60px CorI','#fff3dc',E('last'))}
+    const lk=E('covered',.6);loupe(()=>{wall(t,pan);coveredCanvas(t,pan)},2380-pan,430,200,1.35,lk*kc);ftext('under a cloth',W/2,980,'500 italic 60px CorI','#fff3dc',E('last'))}
   else if(id==='g3'){const cut=W_('midnight')-.4;
     if(t<cut){wall(t,1600,4);coveredCanvas(t,1600);x.fillStyle='rgba(8,2,16,.25)';x.fillRect(0,0,W,H);const kl=ss((t-g.start)/.8);character(IMG.leo1,560,H+10,900,mix(12,0,kl),kl);plateName('leo',120,110,kl);
       ftext('uncovers it at…',1240,960,'500 italic 60px CorI','#ffc79a',E('uncover'))}
-    else{const k=ss((t-cut)/.9),sec=mix(52,60,ss((t-cut)/(W_('midnight')-cut+.2)));clockScene(t,sec>=60?12:11,sec>=60?0:59,sec%60,mix(14,0,k));
+    else{const k=ss((t-cut)/.9),mm=mix(57,60,ss((t-cut)/(W_('midnight')-cut+.35)));clockScene(t,mm>=59.999?12:11,mm%60,(mm*60)%60,mix(14,0,k));
       ftext('MIDNIGHT',W/2,H-110,'700 120px Cin','#fff3dc',E('midnight'),'center',14);
       const kq=E('won',.6);if(kq>0){x.save();x.globalAlpha=kq;x.fillStyle='rgba(8,2,16,.55)';x.fillRect(0,0,W,H);x.restore();wall(t,1600,0);x.save();x.globalAlpha=1-kq;x.restore();
         coveredCanvas(t,1600);const p=.5+.5*Math.sin(t*4);ftext('?',2380-1600,500,'700 260px Cin',`rgba(255,213,138,${.7+.3*p})`,kq);
         ftext('WHAT IS UNDER THE CLOTH?',W/2-300,980,'700 60px Cin','#fff3dc',E('everyone'),'center',6)}}}
   else if(id==='g4'){const cut=W_('inside')-.25;
-    if(t<cut){plate(x,IMG.rain3,t,mix(14,3,ss((t-g.start+.6)/1.2)),1.1);ftext('OUTSIDE',W/2,H/2-20,'700 130px Cin','#fff3dc',E('outside'),'center',14);ftext('the rain',W/2,H/2+90,'500 italic 70px CorI','#8fe0ff',E('raining'))}
+    if(t<cut){plate(x,IMG.rain3,t,mix(14,3,ss((t-g.start+.6)/1.2)),1.1);glassDrops(t);ftext('OUTSIDE',W/2,H/2-20,'700 130px Cin','#fff3dc',E('outside'),'center',14);ftext('the rain',W/2,H/2+90,'500 italic 70px CorI','#8fe0ff',E('raining'))}
     else{plate(x,IMG.hall,t,mix(22,10,ss((t-cut)/1)),1.12);x.fillStyle='rgba(8,2,16,.3)';x.fillRect(0,0,W,H);group(t,W_('twelve')-.2,1,0);
       ftext('INSIDE · TWELVE SIGNS',W/2,150,'700 78px Cin','#fff3dc',E('twelve'),'center',8);ftext('one warm room',W/2,225,'500 italic 54px CorI','#ffd58a',E('warm'))}}
   else if(id==='g5'){plate(x,IMG.hall,t,14,1.12);group(t,g.start-5,1,10);x.fillStyle='rgba(8,2,16,.4)';x.fillRect(0,0,W,H);
     const kl=ss((t-g.start)/.8);character(IMG.leo1,1060,H+10,960,mix(12,0,kl),kl);plateName('leo',1400,110,kl,'all night');
     chip('ha ha ha!',420,360,E('jokes'),'#ffb38a');chip('meet everyone →',440,520,E('introduces'),'#8fe0c8');chip('thank you!',400,680,E('thanks'),'#ffd58a')}
   else if(id==='g6'){const cut=W_('doorbell')-.3;
-    if(t<cut){clockScene(t,10,45,(t-g.start)*1.0%60,mix(12,0,ss((t-g.start+.3)/.7)));ftext('10:45 PM',W/2,H-100,'700 110px Cin','#fff3dc',E('quarter'),'center',10)}
-    else{doorScene(t,0,{blur:mix(10,0,ss((t-cut)/.6))});ring(DX+DW/2,DY+DH*.45,t,cut+.25);ftext('DING',DX+DW+250,430,'700 120px Cin','#ffd58a',ss((t-cut-.2)/.3),'center',16);
-      ftext('the doorbell rings',DX+DW+250,530,'500 italic 56px CorI','#fff3dc',ss((t-cut-.4)/.4))}}
-  else if(id==='d1'){const o=ss((t-W_('opens'))/1.6);
-    doorScene(t,o,{stranger:ss((t-W_('opens')-.5)/.9),sblur:mix(8,0,E('standing',1))});
-    const ka=E('aries',.7);character(IMG.aries3,330,H+10,860,mix(14,0,ka),ka);plateName('aries',60,110,ka,'opens the door');
-    ftext('a wet coat',DX+DW+300,420,'500 italic 60px CorI','#8fe0ff',E('wet'));
-    const lp=E('parcel',.6);loupe(()=>{const cx=DX+DW+300,cy=640;x.drawImage(IMG.parcel,cx-330,cy-220,660,440)},DX+DW+300,640,190,1,lp);ftext('brown paper',DX+DW+300,880,'700 52px Cin','#ffd58a',E('brown'),'center',6)}
-  else if(id==='d2'){doorScene(t,1,{stranger:1});character(IMG.aries3,330,H+10,860,0,1);
-    quote('“We’re closing.”',420,170,E('closing'));quote('“I know.”',DX+DW/2,150,E('know'),'#ffd58a');
-    ftext('BUT HE DOESN’T LEAVE',1540,640,'700 56px Cin','#fff3dc',E('doesn'),'center',6)}
-  else if(id==='d3'){const op=E('either',.8),shut=E('closes',.8)*.9,re=E('this',.9);let o=.55;o=mix(o,1,op);o=mix(o,.12,shut);o=mix(o,1,re);
-    const sw=E('steps',.9);doorScene(t,o,{stranger:1,sx:DX+DW/2+mix(0,-40,sw),sh:mix(700,780,sw)});
-    character(sw>.5?IMG.aries5:IMG.aries3,mix(330,200,sw),H+10,860,0,1);plateName('aries',60,110,1,'first sight');
-    ftext('OPEN WIDE',1560,380,'700 88px Cin','#9bd46a',op*(1-shut),'center',10);
-    ftext('OR CLOSE',1560,380,'700 88px Cin','#ff7a59',shut*(1-re),'center',10);
-    ftext('THIS TIME',1560,340,'700 80px Cin','#fff3dc',re,'center',10);ftext('it stays open',1560,430,'500 italic 64px CorI','#ffd58a',re);
-    ftext('Aries steps aside',1560,560,'500 italic 54px CorI','#fff3dc',sw)}}
+    if(t<cut){clockScene(t,10,44+(t-g.start)/30,((t-g.start)*1.0+40)%60,mix(12,0,ss((t-g.start+.3)/.7)));ftext('10:45 PM',W/2,H-100,'700 110px Cin','#fff3dc',E('quarter'),'center',10)}
+    else{const k=ss((t-cut)/(g.end-cut+.8)),m=streetView(t,mix(1.4,2.1,k),mix(960,840,k),mix(700,760,k),mix(10,0,ss((t-cut)/.6)));rainFx(t,.7);
+      const d=shopDoor(m,t,0);coatFigure(d.X0+d.w*1.2,d.Y1+d.h*.02,d.h*1.05,0,1,true);ring((d.X0+d.X1)/2,d.Y0+d.h*.4,t,cut+.25);
+      ftext('DING',470,780,'700 130px Cin','#ffd58a',ss((t-cut-.2)/.3),'center',16);ftext('the doorbell rings',470,880,'500 italic 58px CorI','#fff3dc',ss((t-cut-.4)/.4))}}
+  else if(id==='d1'||id==='d2'||id==='d3'){
+    // one continuous shot outside the shop door, the camera behind the stranger's shoulder
+    const d1=seg('d1'),d2=seg('d2'),d3=seg('d3'),T=(gg,w)=>wT(gg,w);
+    let o=ss((t-T(d1,'opens'))/1.6)*.75;
+    if(id==='d3'){o=mix(.75,1,ss((t-T(d3,'either')+.1)/.8));o=mix(o,.18,ss((t-T(d3,'closes')+.1)/.7));o=mix(o,1,ss((t-T(d3,'this')+.1)/.9))}
+    const push=ss((t-d1.start)/(d3.end-d1.start)),m=streetView(t,mix(2.5,3.1,push),833,mix(745,760,push),id==='d1'?mix(8,0,ss((t-d1.start+.4)/.8)):0);rainFx(t,.6);
+    const d=shopDoor(m,t,o);
+    const ka=ss((t-T(d1,'aries')-.5)/.7),sw=id==='d3'?ss((t-T(d3,'steps')+.1)/1.1):0;
+    const rack=id==='d1'?ss((t-T(d1,'standing')+.1)/.7):1;   // focus moves from Aries to the stranger
+    character(sw>.5?IMG.aries5:IMG.aries3,d.X0-250-sw*160,H+10,760,(id==='d1'?rack*5:0)+(1-ka)*14,ka);
+    // the stranger: foreground, back to us; on "steps aside" he walks into the light
+    const walk=id==='d3'?ss((t-T(d3,'steps')-.3)/2.2):0,sx=mix(d.X1+420,(d.X0+d.X1)/2,walk),sh=mix(900,d.h*1.02,walk),sby=mix(H+200,d.Y1,walk);
+    coatFigure(sx,sby,sh,id==='d1'?mix(10,0,rack):0,1-ss((walk-.85)/.15),true);
+    {const sh=x.createLinearGradient(W*.55,0,W,0);sh.addColorStop(0,'rgba(12,4,22,0)');sh.addColorStop(1,'rgba(12,4,22,.7)');x.fillStyle=sh;x.fillRect(0,0,W,H)}
+    plateName('aries',60,110,ka,id==='d3'?'first sight':'opens the door');
+    if(id==='d1'){ftext('a wet coat',1540,300,'500 italic 64px CorI','#8fe0ff',E('wet'));
+      const lp=E('parcel',.6);loupe(()=>{x.drawImage(IMG.parcel,1540-330,600-220,660,440)},1540,600,200,1,lp);ftext('brown paper',1540,860,'700 54px Cin','#ffd58a',E('brown'),'center',6)}
+    if(id==='d2'){quote('“We’re closing.”',d.X0-250,170,E('closing'));quote('“I know.”',1500,260,E('know'),'#ffd58a');
+      ftext('BUT HE DOESN’T LEAVE',1500,420,'700 56px Cin','#fff3dc',E('doesn'),'center',6)}
+    if(id==='d3'){const op=E('either',.8),shut=E('closes',.8),re=E('this',.9);
+      ftext('OPEN WIDE',1520,300,'700 88px Cin','#9bd46a',op*(1-shut),'center',10);ftext('OR CLOSE',1520,300,'700 88px Cin','#ff7a59',shut*(1-re),'center',10);
+      ftext('THIS TIME',1520,270,'700 80px Cin','#fff3dc',re*(1-sw),'center',10);ftext('it stays open',1520,360,'500 italic 64px CorI','#ffd58a',re*(1-sw));
+      ftext('Aries steps aside',1520,300,'500 italic 64px CorI','#fff3dc',sw)}}}
 window.setFrame=t=>{const g=segAt(t),id=g.id;x.fillStyle='#0c0416';x.fillRect(0,0,W,H);
   const p=cl((t-g.start)/Math.max(1,g.end-g.start)),z=1+.04*p;x.save();x.translate(W/2,H/2);x.scale(z,z);x.translate(-W/2,-H/2);scene(t,g,id);x.restore();
   const k=ss((t-g.start+(g.pre||0)*.6)/.55);if(k<1&&t>1){const sg=SNAP.getContext('2d');sg.clearRect(0,0,W,H);sg.drawImage(x.canvas,0,0);x.save();x.filter=`blur(${(1-k)*16}px)`;x.drawImage(SNAP,0,0);x.restore()}
