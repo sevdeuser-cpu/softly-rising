@@ -3,7 +3,7 @@
  "speed": 1.0,
  "style": "cosmic",
  "palette": "royal",
- "gap": 0.35,
+ "gap": 0.22,
  "tail": 1.5,
  "segments": [
   {
@@ -26,7 +26,7 @@
   {
    "id": "g1",
    "text": "Leo has a small gallery. Tonight is the opening of her very first exhibition.",
-   "pre": 1.2
+   "pre": 0.45
   },
   {
    "id": "g2",
@@ -39,7 +39,7 @@
   {
    "id": "g4",
    "text": "Outside, it is raining. Inside, twelve signs, glasses in hand, in the same warm room.",
-   "pre": 0.6
+   "pre": 0.35
   },
   {
    "id": "g5",
@@ -52,7 +52,7 @@
   {
    "id": "d1",
    "text": "Aries opens the door. Standing there is someone in a wet coat, holding a small parcel wrapped in brown paper.",
-   "pre": 0.6
+   "pre": 0.35
   },
   {
    "id": "d2",
