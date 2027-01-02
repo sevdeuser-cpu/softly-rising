@@ -1,0 +1,75 @@
+<!doctype html>
+<!-- ONE-SCREEN LIST, CARVED MARBLE look (2 Oca 2027): dark veined purple marble wall, a pale carved marble tablet as the title box
+     (dark engraved letters), twelve engraved plaques with gold-leaf numbers (12 -> 1, #1 at the bottom on a solid gold plate).
+     Everything is fully readable from frame 0. Motion: a slow raking light slides down the wall; the gold leaf in each number glints
+     as the light passes; dust drifts in the beam; the camera pushes in very slightly and returns for the loop.
+     script: kicker, title(<br>), sub, pill, gold (name of #1), rows [[no, glyph, name, line]] top to bottom. -->
+<meta charset="utf-8">
+<style>
+@font-face{font-family:Cin;src:url('../node_modules/@fontsource/cinzel/files/cinzel-latin-700-normal.woff2');font-weight:700}
+@font-face{font-family:Cor;src:url('../node_modules/@fontsource/cormorant-garamond/files/cormorant-garamond-latin-600-italic.woff2');font-style:italic}
+@font-face{font-family:Mar;src:url('../node_modules/@fontsource/marcellus/files/marcellus-latin-400-normal.woff2')}
+@font-face{font-family:Jo;src:url('../node_modules/@fontsource/jost/files/jost-latin-500-normal.woff2');font-weight:500}
+@font-face{font-family:Jo;src:url('../node_modules/@fontsource/jost/files/jost-latin-700-normal.woff2');font-weight:700}
+*{margin:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#140826;font-variant-emoji:text}
+#cam{position:absolute;inset:0;transform-origin:540px 900px}
+svg{position:absolute;left:0;top:0}
+.box{position:absolute;left:96px;width:888px;top:111px;height:298px;text-align:center;padding-top:26px;color:#2a1040}
+.k{font:700 30px Jo;letter-spacing:.32em;color:#6a4a80}.h{font:700 68px/1.06 Cin;margin-top:12px;text-shadow:0 1px 0 #fff,0 -1px 0 #8a7a96}
+.sb{font:italic 46px Cor;margin-top:6px;color:#5a3a70}
+.row{position:absolute;left:96px;width:888px;height:84px;display:flex;align-items:center;font-family:Mar}
+.n{width:86px;text-align:center;font:700 42px Cin;color:#d9b870}
+.nm{width:330px;font:700 35px Cin;color:#f4e6c4;white-space:nowrap}
+.ln{font-size:37px;color:#f1e2bd;white-space:nowrap}
+.row.gold .n,.row.gold .nm,.row.gold .ln{color:#2a1040}
+.cap{position:absolute;left:60px;right:60px;top:1668px;text-align:center;font:700 48px/1.1 Jo;color:#fff;text-shadow:0 0 18px #000,0 4px 10px #000}
+.cap span.off{opacity:.38}.cap span.on{color:#ffd38a}
+.pill{position:absolute;top:1800px;left:50%;transform:translateX(-50%);padding:14px 44px;border-radius:60px;background:#efe8f0;font:700 38px Jo;color:#2a1040;white-space:nowrap;box-shadow:0 6px 24px rgba(0,0,0,.6)}
+</style>
+<div id="cam">
+<div id="bgw" style="position:absolute;left:0;top:0;width:1080px;height:1920px;will-change:transform"></div>
+<svg width="1080" height="1920" id="fx"></svg>
+<div class="box"><div class="k" id="k"></div><div class="h" id="tt"></div><div class="sb" id="ts"></div></div>
+<div id="rows"></div>
+</div>
+<div class="cap" id="cap"></div>
+<div class="pill" id="pill"></div>
+<script>
+let TL,S;const BG=`<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920"><defs>
+ <filter id="m"><feTurbulence type="fractalNoise" baseFrequency=".004 .012" numOctaves="5" seed="7" /><feColorMatrix values="0 0 0 0 .16  0 0 0 0 .08  0 0 0 0 .26  0 0 0 -2.2 1.6" /></filter>
+ <filter id="v"><feTurbulence type="turbulence" baseFrequency=".003 .02" numOctaves="3" seed="3" /><feColorMatrix values="0 0 0 0 .85 0 0 0 0 .75 0 0 0 0 .95 -6 0 0 0 .9" /></filter>
+ <filter id="cm"><feTurbulence type="fractalNoise" baseFrequency=".01 .03" numOctaves="4" seed="11" /><feColorMatrix values="0 0 0 0 .62 0 0 0 0 .56 0 0 0 0 .66 0 0 0 -1.4 .9" /></filter>
+ <filter id="bl"><feGaussianBlur stdDeviation="40" /></filter>
+ <radialGradient id="lt" cx=".5" cy=".1" r=".95"><stop offset="0" stop-color="#fff3d8" stop-opacity=".22" /><stop offset="1" stop-color="#000" stop-opacity=".6" /></radialGradient>
+</defs>
+ <rect width="1080" height="1920" fill="#1c0c30" /><rect width="1080" height="1920" filter="url(#m)" /><rect width="1080" height="1920" filter="url(#v)" opacity=".3" /><rect width="1080" height="1920" fill="url(#lt)" />
+ <rect x="80" y="95" width="920" height="330" rx="10" fill="#efe8f0" /><rect x="80" y="95" width="920" height="330" rx="10" filter="url(#cm)" opacity=".5" />
+ <rect x="96" y="111" width="888" height="298" rx="6" fill="none" stroke="#8a7a96" stroke-width="3" /><rect x="80" y="420" width="920" height="10" rx="4" fill="#000" opacity=".35" />
+ PLAQ
+</svg>`;const $=id=>document.getElementById(id);
+const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)),ss=x=>{x=cl(x);return x*x*(3-2*x)};
+const rnd=i=>{const x=Math.sin(i*127.1+311.7)*43758.5453;return x-Math.floor(x)};
+const RY=i=>478+i*98;
+window.init=async()=>{const v='../'+new URLSearchParams(location.search).get('v')+'/';TL=await(await fetch(v+'timeline.json')).json();S=await(await fetch(v+'script.json')).json();
+ await document.fonts.load('700 40px Cin');await document.fonts.load('italic 40px Cor');await document.fonts.load('400 40px Mar');await document.fonts.load('700 40px Jo');await document.fonts.ready;
+ const PL=S.rows.map((r,i)=>r[2]===S.gold?`<rect x="96" y="${RY(i)}" width="888" height="84" rx="8" fill="#e9d29a" /><rect x="96" y="${RY(i)}" width="888" height="84" rx="8" fill="none" stroke="#fff3d0" stroke-width="2" />`
+  :`<rect x="96" y="${RY(i)}" width="888" height="84" rx="8" fill="#120720" opacity=".6" stroke="#d9b870" stroke-opacity=".28" stroke-width="2" /><rect x="98" y="${RY(i)+80}" width="884" height="3" fill="#fff" opacity=".06" />`).join('');
+ $('bgw').innerHTML=BG.replace('PLAQ',PL);
+ $('k').innerHTML=S.kicker;$('tt').innerHTML=S.title;$('ts').innerHTML=S.sub;$('pill').innerHTML=S.pill;
+ $('rows').innerHTML=S.rows.map((r,i)=>`<div class="row${r[2]===S.gold?' gold':''}" style="top:${RY(i)}px"><span class="n" id="n${i}">${r[0]}</span><span class="nm">${r[1]}\uFE0E ${r[2]}</span><span class="ln">${r[3]}</span></div>`).join('');};
+function words(seg,t,from,to){return seg.words.slice(from,to).map(w=>`<span class="${t>=w.t?'on':'off'}">${w.w}</span>`).join(' ')}
+window.setFrame=t=>{const D=TL.duration,back=1-ss((t-(D-.6))/.6),go=ss(t/(D-.6));
+ 
+ const by=260+go*1500;let g=`<ellipse cx="540" cy="${by}" rx="820" ry="190" fill="#fff1d6" opacity="${(.13*back).toFixed(3)}" filter="url(#bl)" />`;
+ for(let i=0;i<40;i++){const x=(rnd(i)*1080+t*(14+rnd(i+5)*22))%1080,y=(rnd(i+80)*1920-t*(8+rnd(i+3)*16)+1920)%1920,near=Math.exp(-(((y-by)/260)**2));
+  g+=`<circle cx="${x.toFixed(0)}" cy="${y.toFixed(0)}" r="${(1.2+rnd(i+9)*2.4).toFixed(1)}" fill="#fff3d8" opacity="${(.08+.6*near*back).toFixed(2)}" />`}
+ S.rows.forEach((r,i)=>{const gold=r[2]===S.gold,near=Math.exp(-(((RY(i)+42-by)/110)**2))*back;
+  $('n'+i).style.textShadow=gold?'none':`0 0 ${(4+22*near).toFixed(0)}px rgba(255,220,150,${(.25+.75*near).toFixed(2)})`;
+  $('n'+i).style.color=gold?'#2a1040':`color-mix(in srgb,#fff3c8 ${(100*near).toFixed(0)}%,#d9b870)`;
+  if(gold){const sh=((t*.9)%2.2)/2.2;g+=`<rect x="${96+sh*1000-140}" y="${RY(i)}" width="120" height="84" fill="#fff" opacity="${(.35*back).toFixed(2)}" transform="skewX(-20)" style="mix-blend-mode:screen" />`}});
+ $('fx').innerHTML=g;
+ let cap='';const cur=TL.segments.find(x=>t>=x.start-.05&&t<=x.end+.3&&x.words&&x.words.length);
+ if(cur){let k=cur.words.findLastIndex(w=>t>=w.t);if(k<0)k=0;const s0=Math.floor(k/5)*5;cap=words(cur,t,s0,s0+5)}
+ $('cap').innerHTML=cap;};
+</script>

@@ -1,0 +1,28 @@
+{
+ "title": "Zodiac Signs Ranked: Softest Under the Armor (#1 Isn't Cancer)",
+ "format": "marble", "look": "carved-marble", "skin": "veined purple marble wall, pale carved tablet, gold-leaf numbers", "world": "marble wall in raking light", "symbol": "gold leaf glinting as the light passes",
+ "layout": "ranking",
+ "technique": "SVG turbulence marble veins, engraved plaques, raking light + dust motes, slight camera push",
+ "palette": "royal", "ending": "loop", "style": "moonlight", "look_style": "moonlight",
+ "voice": "af_nicole:0.7,af_heart:0.3", "speed": 1.1,
+ "kicker": "ZODIAC SIGNS RANKED", "title": "Softest under<br>the armor", "sub": "(#1 isn't Cancer)", "pill": "where's your sign? 🗿",
+ "gold": "Capricorn",
+ "rows": [
+  ["12","♐","Sagittarius","laughs it off, cries later"],
+  ["11","♈","Aries","angry first, hurt after"],
+  ["10","♊","Gemini","jokes so no one asks"],
+  ["9","♌","Leo","shines so no one looks"],
+  ["8","♒","Aquarius","goes quiet, far away"],
+  ["7","♎","Libra","says \"it's fine\" twice"],
+  ["6","♉","Taurus","holds it for years"],
+  ["5","♍","Virgo","fixes everyone else first"],
+  ["4","♋","Cancer","cries, then cooks for you"],
+  ["3","♓","Pisces","feels your pain too"],
+  ["2","♏","Scorpio","one word and it's gone"],
+  ["1","♑","Capricorn","melts only when alone"]
+ ],
+ "segments": [
+  {"id": "hook", "text": "The hardest shell is hiding the softest heart."},
+  {"id": "turn", "pre": 2.4, "text": "Number one would never let you see it."}
+ ]
+}

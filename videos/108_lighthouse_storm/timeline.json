@@ -1,0 +1,161 @@
+{
+ "duration": 12.392,
+ "segments": [
+  {
+   "id": "hook",
+   "text": "A storm is coming. Find your boat.",
+   "start": 0.12,
+   "end": 2.504,
+   "words": [
+    {
+     "w": "A",
+     "t": 0.12
+    },
+    {
+     "w": "storm",
+     "t": 0.275
+    },
+    {
+     "w": "is",
+     "t": 0.638
+    },
+    {
+     "w": "coming.",
+     "t": 0.845
+    },
+    {
+     "w": "Find",
+     "t": 1.415
+    },
+    {
+     "w": "your",
+     "t": 1.726
+    },
+    {
+     "w": "boat.",
+     "t": 2.037
+    }
+   ]
+  },
+  {
+   "id": "fire",
+   "text": "The lighthouse wakes first.",
+   "start": 2.724,
+   "end": 4.288,
+   "words": [
+    {
+     "w": "The",
+     "t": 2.724
+    },
+    {
+     "w": "lighthouse",
+     "t": 2.954
+    },
+    {
+     "w": "wakes",
+     "t": 3.506
+    },
+    {
+     "w": "first.",
+     "t": 3.828
+    }
+   ]
+  },
+  {
+   "id": "light",
+   "text": "Its light finds every boat, one by one.",
+   "start": 4.508,
+   "end": 7.618,
+   "words": [
+    {
+     "w": "Its",
+     "t": 4.508
+    },
+    {
+     "w": "light",
+     "t": 4.807
+    },
+    {
+     "w": "finds",
+     "t": 5.226
+    },
+    {
+     "w": "every",
+     "t": 5.644
+    },
+    {
+     "w": "boat,",
+     "t": 6.063
+    },
+    {
+     "w": "one",
+     "t": 6.601
+    },
+    {
+     "w": "by",
+     "t": 6.9
+    },
+    {
+     "w": "one.",
+     "t": 7.139
+    }
+   ]
+  },
+  {
+   "id": "dawn",
+   "pre": 0.3,
+   "text": "By morning, all twelve were home. One had never left.",
+   "start": 8.138,
+   "end": 11.822,
+   "words": [
+    {
+     "w": "By",
+     "t": 8.138
+    },
+    {
+     "w": "morning,",
+     "t": 8.348
+    },
+    {
+     "w": "all",
+     "t": 8.98
+    },
+    {
+     "w": "twelve",
+     "t": 9.243
+    },
+    {
+     "w": "were",
+     "t": 9.664
+    },
+    {
+     "w": "home.",
+     "t": 9.98
+    },
+    {
+     "w": "One",
+     "t": 10.454
+    },
+    {
+     "w": "had",
+     "t": 10.717
+    },
+    {
+     "w": "never",
+     "t": 10.98
+    },
+    {
+     "w": "left.",
+     "t": 11.349
+    }
+   ]
+  }
+ ],
+ "look": "flat-vector-harbor",
+ "style": "ember",
+ "format": "lighthouse",
+ "layout": "story-grid",
+ "kicker": "A STORM IS COMING",
+ "ending": "loop",
+ "palette": "dusk"
+}

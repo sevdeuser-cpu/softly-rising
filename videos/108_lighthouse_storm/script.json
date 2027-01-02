@@ -1,0 +1,27 @@
+{
+ "title": "A Storm Hits the Harbor. Which Light Does Your Zodiac Sign Keep On?",
+ "format": "lighthouse", "look": "flat-vector-harbor", "skin": "night harbor, lighthouse, 12 boats with sign plates, rain, dawn", "world": "storm harbor lighthouse", "symbol": "lighthouse beam lighting boat lamps",
+ "layout": "story-grid",
+ "kind": "moving-story",
+ "technique": "flat vector SVG, camera push/pull between 4 shots, sweeping beam, rain, night-to-dawn",
+ "palette": "dusk", "ending": "loop", "style": "ember", "look_style": "ember",
+ "voice": "af_nicole:0.7,af_heart:0.3", "speed": 1.1,
+ "kicker": "A STORM IS COMING", "title": "Which light does<br>your sign keep on?",
+ "dawn_kicker": "MORNING", "dawn_title": "Every boat came home.<br>One never needed the light.",
+ "pill": "which boat was yours? ⛵",
+ "twist": "Capricorn",
+ "boats": [
+  ["Aries","♈","sails in first"],["Taurus","♉","drops anchor, waits"],
+  ["Gemini","♊","follows two lights"],["Cancer","♋","turns back for others"],
+  ["Leo","♌","lights their own"],["Virgo","♍","checked the map twice"],
+  ["Libra","♎","can't pick a harbor"],["Scorpio","♏","sails in the dark"],
+  ["Sagittarius","♐","heads for the storm"],["Aquarius","♒","finds a new route"],
+  ["Pisces","♓","follows the moon"],["Capricorn","♑","was home before it"]
+ ],
+ "segments": [
+  {"id": "hook", "text": "A storm is coming. Find your boat."},
+  {"id": "fire", "text": "The lighthouse wakes first."},
+  {"id": "light", "text": "Its light finds every boat, one by one."},
+  {"id": "dawn", "pre": 0.3, "text": "By morning, all twelve were home. One had never left."}
+ ]
+}

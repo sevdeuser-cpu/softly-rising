@@ -1,0 +1,88 @@
+<!doctype html>
+<!-- MOVING STORY SHORT, LIGHTHOUSE HARBOR (2 Oca 2027): flat-vector night harbor, 12 small boats each with a sign plate (readable from frame 0)
+     under a pale title box. Story: storm -> camera pushes in on the lighthouse as it wakes, rain starts -> camera pulls back over the boats while the
+     beam sweeps and lights each boat's lamp, its line appears -> dawn wide shot, every boat home, the twist boat plate turns gold. No characters.
+     script: kicker, title, dawn_kicker, dawn_title, pill, twist (name), boats [[name, glyph, line]] (12).
+     segments ids: hook, fire, light, dawn (camera keys follow segment starts). -->
+<meta charset="utf-8">
+<style>
+@font-face{font-family:Cin;src:url('../node_modules/@fontsource/cinzel/files/cinzel-latin-700-normal.woff2');font-weight:700}
+@font-face{font-family:Mar;src:url('../node_modules/@fontsource/marcellus/files/marcellus-latin-400-normal.woff2')}
+@font-face{font-family:Jo;src:url('../node_modules/@fontsource/jost/files/jost-latin-500-normal.woff2');font-weight:500}
+@font-face{font-family:Jo;src:url('../node_modules/@fontsource/jost/files/jost-latin-700-normal.woff2');font-weight:700}
+*{margin:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#0c0518;font-variant-emoji:text}
+svg{position:absolute;left:0;top:0}
+.box{position:absolute;left:90px;width:900px;top:110px;padding:26px 20px 30px;border-radius:18px;text-align:center;box-shadow:0 10px 40px rgba(0,0,0,.5)}
+.k{font:700 30px Jo;letter-spacing:.32em}.h{font:700 58px/1.1 Cin;margin-top:10px}
+.cap{position:absolute;left:60px;right:60px;top:450px;text-align:center;font:700 50px/1.1 Jo;color:#fff;text-shadow:0 0 18px #000,0 4px 12px #000}
+.cap span.off{opacity:.4}.cap span.on{color:#ffd38a}
+.pill{position:absolute;top:1790px;left:50%;transform:translateX(-50%);padding:14px 44px;border-radius:60px;background:#fff1dd;font:700 40px Jo;color:#3b1462;white-space:nowrap;box-shadow:0 6px 24px rgba(0,0,0,.6)}
+</style>
+<svg width="1080" height="1920"><defs>
+ <linearGradient id="skyN" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0c0518" /><stop offset=".7" stop-color="#2d1150" /><stop offset="1" stop-color="#4a2270" /></linearGradient>
+ <linearGradient id="skyD" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3b1462" /><stop offset=".65" stop-color="#b4577a" /><stop offset="1" stop-color="#ffc79a" /></linearGradient>
+ <linearGradient id="seaN" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#24104a" /><stop offset="1" stop-color="#0c0518" /></linearGradient>
+ <linearGradient id="seaD" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9a4a6a" /><stop offset="1" stop-color="#2a1545" /></linearGradient>
+ <linearGradient id="beam" x1="1" y1="0" x2="0" y2="0"><stop offset="0" stop-color="#ffe3a8" stop-opacity=".85" /><stop offset="1" stop-color="#ffe3a8" stop-opacity="0" /></linearGradient>
+ <filter id="gl"><feGaussianBlur stdDeviation="10" /></filter><filter id="gl2"><feGaussianBlur stdDeviation="28" /></filter>
+</defs><g id="world"></g></svg>
+<div class="box" id="box"><div class="k" id="k"></div><div class="h" id="tt"></div></div>
+<div class="cap" id="cap"></div>
+<div class="pill" id="pill"></div>
+<script>
+let TL,S,SEG={};const $=id=>document.getElementById(id);
+const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)),ss=x=>{x=cl(x);return x*x*(3-2*x)},mix=(a,b,k)=>a+(b-a)*k;
+const R=i=>{const x=Math.sin(i*99.13)*43758.5;return x-Math.floor(x)};
+const BX=i=>40+(i%2)*520,BY=i=>1010+Math.floor(i/2)*128;
+window.init=async()=>{const v='../'+new URLSearchParams(location.search).get('v')+'/';TL=await(await fetch(v+'timeline.json')).json();S=await(await fetch(v+'script.json')).json();
+ TL.segments.forEach(s=>SEG[s.id]=s);
+ await document.fonts.load('700 40px Cin');await document.fonts.load('400 40px Mar');await document.fonts.load('700 40px Jo');await document.fonts.ready;
+ $('pill').innerHTML=S.pill;};
+function words(seg,t,from,to){return seg.words.slice(from,to).map(w=>`<span class="${t>=w.t?'on':'off'}">${w.w}</span>`).join(' ')}
+const CAM={hook:[1,540,960],fire:[2.3,845,610],light:[1.08,535,1320],dawn:[1,540,960]};
+function cam(t){const ids=['hook','fire','light','dawn'];let c=CAM.hook;
+ for(let i=1;i<ids.length;i++){const s=SEG[ids[i]];if(!s)continue;const st=s.start-.35,k=ss((t-st)/.9);if(k>0){const a=c,b=CAM[ids[i]];c=[mix(a[0],b[0],k),mix(a[1],b[1],k),mix(a[2],b[2],k)]}}
+ // gentle drift inside each shot
+ return [c[0]*(1+.012*Math.sin(t*.7)),c[1]+6*Math.sin(t*.5),c[2]]}
+window.setFrame=t=>{const D=TL.duration;
+ const tF=SEG.fire.start,tL=SEG.light.start,tD=SEG.dawn.start,Lend=SEG.light.end;
+ const dawn=ss((t-tD+.4)/1.2),storm=ss((t-tF+.3)/.8)*(1-dawn),lampOn=ss((t-tF-.2)/.5);
+ const loop=ss((t-(D-.45))/.45);
+ let w=`<rect width="1080" height="1920" fill="url(#skyN)" /><rect width="1080" height="1920" fill="url(#skyD)" opacity="${dawn.toFixed(3)}" />`;
+ for(let i=0;i<90;i++)w+=`<circle cx="${(R(i)*1080).toFixed(0)}" cy="${(R(i+300)*900).toFixed(0)}" r="${(R(i+5)*2.4+.4).toFixed(1)}" fill="#fff" opacity="${((.25+.6*R(i+9))*(1-dawn*.85)*(1-storm*.6)).toFixed(2)}" />`;
+ if(dawn>0)w+=`<circle cx="300" cy="${(1010-100*dawn).toFixed(0)}" r="120" fill="#ffd9a8" opacity="${(.92*dawn).toFixed(2)}" /><circle cx="300" cy="${(1010-100*dawn).toFixed(0)}" r="260" fill="#ffc79a" opacity="${(.25*dawn).toFixed(2)}" filter="url(#gl2)" />`;
+ if(storm>0)w+=`<rect width="1080" height="960" fill="#0c0518" opacity="${(.35*storm).toFixed(2)}" />`;
+ w+=`<path d="M0 940 Q200 900 380 930 T760 920 L760 960 L0 960Z" fill="${dawn>.5?'#5e3a8e':'#1a0a2e'}" />`;
+ w+=`<rect y="960" width="1080" height="960" fill="url(#seaN)" /><rect y="960" width="1080" height="960" fill="url(#seaD)" opacity="${dawn.toFixed(3)}" />`;
+ for(let i=0;i<40;i++){const x=(R(i+20)*1080+t*(10+storm*40))%1100-20;w+=`<path d="M${x.toFixed(0)} ${(980+R(i+40)*920).toFixed(0)} q20 ${(-8-storm*8).toFixed(0)} 40 0 t40 0" stroke="#c9b3ff" stroke-opacity="${(.18+storm*.15).toFixed(2)}" fill="none" stroke-width="2" />`}
+ // beam
+ const sweep=cl((t-tL)/(Lend-tL+.2)),ang=t<tL?0:sweep;
+ if(lampOn>0&&dawn<1){const y1=mix(520,1100,ang),y2=mix(900,1800,ang);w+=`<path d="M910 676 L-200 ${y1.toFixed(0)} L-200 ${y2.toFixed(0)}Z" fill="url(#beam)" opacity="${(.5*lampOn*(1-dawn)).toFixed(2)}" />`}
+ // lighthouse
+ w+=`<path d="M840 960 L870 700 L950 700 L980 960Z" fill="#2a1545" stroke="#d9b870" stroke-width="3" /><path d="M858 780 L962 780 M852 860 L968 860" stroke="#d9b870" stroke-opacity=".5" stroke-width="3" />
+ <rect x="862" y="650" width="96" height="52" fill="#ffe3a8" opacity="${(.3+.7*lampOn).toFixed(2)}" /><path d="M850 652 L910 600 L970 652Z" fill="#2a1545" stroke="#d9b870" stroke-width="3" />`;
+ if(lampOn>0)w+=`<circle cx="910" cy="676" r="${(90*lampOn).toFixed(0)}" fill="#ffe3a8" opacity=".45" filter="url(#gl)" />`;
+ // boats
+ S.boats.forEach((b,i)=>{const x=BX(i),y=BY(i),tw=b[0]===S.twist;
+  const lit=tw?1:ss((t-(tL+.15+i*(Lend-tL-.3)/12))/.25),rock=Math.sin(t*(1.6+storm*1.4)+i)*(2+storm*4);
+  const lineA=tw?dawn:Math.max(lit,dawn),tall=lineA>.02;
+  w+=`<g transform="translate(${x},${(y+rock*.6).toFixed(1)}) rotate(${rock.toFixed(1)} 46 75)"><path d="M0 62 L92 62 L78 88 L14 88Z" fill="#2a1545" stroke="#d9b870" stroke-width="3" /><line x1="46" y1="62" x2="46" y2="14" stroke="#d9b870" stroke-width="3" />
+   <circle cx="46" cy="12" r="10" fill="${lit>.5?'#ffe3a8':'#6a4a80'}" />${lit>.02?`<circle cx="46" cy="12" r="30" fill="#ffe3a8" opacity="${(.45*lit).toFixed(2)}" filter="url(#gl)" />`:''}</g>`;
+  const gold=tw&&dawn>.5;
+  w+=`<rect x="${x+104}" y="${y+18}" width="380" height="${(64+22*lineA).toFixed(1)}" rx="20" fill="${gold?'#ffd38a':'#f4ecff'}" />
+   <text x="${x+122}" y="${y+60}" font-family="Cin" font-weight="700" font-size="32" fill="#2a1040">${b[1]}\uFE0E ${b[0]}</text>`;
+  if(tall)w+=`<text x="${x+122}" y="${y+94}" font-family="Mar" font-size="28" fill="#5a3a70" opacity="${lineA.toFixed(2)}">${b[2]}</text>`});
+ // rain
+ if(storm>.02)for(let i=0;i<150;i++){const x=(R(i)*1180+t*60)%1180-50,y=(R(i+70)*1920+t*1400)%1920;w+=`<line x1="${x.toFixed(0)}" y1="${y.toFixed(0)}" x2="${(x-14).toFixed(0)}" y2="${(y+46).toFixed(0)}" stroke="#d8c8ff" stroke-opacity="${(.4*storm).toFixed(2)}" stroke-width="2" />`}
+ const [z,cx,cy]=cam(t);
+ $('world').innerHTML=`<g transform="translate(${(540-cx*z).toFixed(1)},${(960-cy*z).toFixed(1)}) scale(${z.toFixed(4)})">${w}</g><rect width="1080" height="1920" fill="#0c0518" opacity="${(loop*.0).toFixed(2)}" />`;
+ // title box: storm title during hook, morning title during dawn
+ const hA=1-ss((t-tF+.5)/.4),dA=ss((t-tD-.1)/.5);const box=$('box');
+ if(dA>0){box.style.opacity=dA;box.style.background='#fff1dd';$('k').style.color='#8c3f5e';$('k').innerHTML=S.dawn_kicker;$('tt').style.color='#3b1462';$('tt').innerHTML=S.dawn_title}
+ else{box.style.opacity=hA;box.style.background='#f4ecff';$('k').style.color='#5e3a8e';$('k').innerHTML=S.kicker;$('tt').style.color='#2a1040';$('tt').innerHTML=S.title}
+ $('pill').style.opacity=ss((t-tD-.6)/.4);
+ let cap='';const cur=TL.segments.find(x=>t>=x.start-.05&&t<=x.end+.3&&x.words&&x.words.length);
+ if(cur&&cur.id!=='hook'&&cur.id!=='dawn'){let k=cur.words.findLastIndex(w=>t>=w.t);if(k<0)k=0;const s0=Math.floor(k/5)*5;cap=words(cur,t,s0,s0+5)}
+ $('cap').innerHTML=cap;};
+</script>

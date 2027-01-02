@@ -1,0 +1,93 @@
+{
+ "duration": 8.294,
+ "segments": [
+  {
+   "id": "hook",
+   "text": "The hardest shell is hiding the softest heart.",
+   "start": 0.12,
+   "end": 2.965,
+   "words": [
+    {
+     "w": "The",
+     "t": 0.12
+    },
+    {
+     "w": "hardest",
+     "t": 0.37
+    },
+    {
+     "w": "shell",
+     "t": 0.819
+    },
+    {
+     "w": "is",
+     "t": 1.168
+    },
+    {
+     "w": "hiding",
+     "t": 1.368
+    },
+    {
+     "w": "the",
+     "t": 1.767
+    },
+    {
+     "w": "softest",
+     "t": 2.017
+    },
+    {
+     "w": "heart.",
+     "t": 2.466
+    }
+   ]
+  },
+  {
+   "id": "turn",
+   "pre": 2.4,
+   "text": "Number one would never let you see it.",
+   "start": 5.585,
+   "end": 7.724,
+   "words": [
+    {
+     "w": "Number",
+     "t": 5.585
+    },
+    {
+     "w": "one",
+     "t": 5.934
+    },
+    {
+     "w": "would",
+     "t": 6.152
+    },
+    {
+     "w": "never",
+     "t": 6.458
+    },
+    {
+     "w": "let",
+     "t": 6.763
+    },
+    {
+     "w": "you",
+     "t": 6.982
+    },
+    {
+     "w": "see",
+     "t": 7.2
+    },
+    {
+     "w": "it.",
+     "t": 7.418
+    }
+   ]
+  }
+ ],
+ "look": "carved-marble",
+ "style": "moonlight",
+ "format": "marble",
+ "layout": "ranking",
+ "kicker": "ZODIAC SIGNS RANKED",
+ "ending": "loop",
+ "palette": "royal"
+}
