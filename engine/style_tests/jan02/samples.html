@@ -1,0 +1,85 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Cin;src:url('../../../node_modules/@fontsource/cinzel/files/cinzel-latin-700-normal.woff2');font-weight:700}
+@font-face{font-family:Cor;src:url('../../../node_modules/@fontsource/cormorant-garamond/files/cormorant-garamond-latin-600-italic.woff2');font-style:italic}
+@font-face{font-family:Mar;src:url('../../../node_modules/@fontsource/marcellus/files/marcellus-latin-400-normal.woff2')}
+@font-face{font-family:Jo;src:url('../../../node_modules/@fontsource/jost/files/jost-latin-500-normal.woff2');font-weight:500}
+@font-face{font-family:Jo;src:url('../../../node_modules/@fontsource/jost/files/jost-latin-700-normal.woff2');font-weight:700}
+html,body{margin:0;background:#000}#s{width:1080px;height:1920px;position:relative;overflow:hidden}
+svg{position:absolute;left:0;top:0}
+.t{position:absolute;left:0;width:1080px;text-align:center}
+.box{position:absolute;left:90px;width:900px;top:110px;padding:26px 20px 30px;border-radius:18px;text-align:center}
+.k{font:700 30px Jo;letter-spacing:.32em}.h{font:700 66px Cin;line-height:1.08;margin-top:10px}.sb{font:italic 44px Cor;margin-top:8px}
+.row{position:absolute;left:110px;width:860px;height:84px;display:flex;align-items:center;font-family:Mar}
+.pill{position:absolute;left:50%;transform:translateX(-50%);padding:16px 40px;border-radius:60px;font:500 38px Jo;white-space:nowrap}
+</style></head><body><div id="s"></div><script>
+const V=new URLSearchParams(location.search).get('v');const S=document.getElementById('s');
+const G={Aries:'♈',Taurus:'♉',Gemini:'♊',Cancer:'♋',Leo:'♌',Virgo:'♍',Libra:'♎',Scorpio:'♏',Sagittarius:'♐',Capricorn:'♑',Aquarius:'♒',Pisces:'♓'};
+const add=h=>S.insertAdjacentHTML('beforeend',h);
+function R(n){let x=Math.sin(n*99.13)*43758.5;return x-Math.floor(x)}
+if(V=='marble'){
+ add(`<svg width=1080 height=1920><defs><filter id=m><feTurbulence type=fractalNoise baseFrequency=".004 .012" numOctaves=5 seed=7/><feColorMatrix values="0 0 0 0 .16  0 0 0 0 .08  0 0 0 0 .26  0 0 0 -2.2 1.6"/></filter>
+ <filter id=v><feTurbulence type=turbulence baseFrequency=".003 .02" numOctaves=3 seed=3/><feColorMatrix values="0 0 0 0 .85 0 0 0 0 .75 0 0 0 0 .95 -6 0 0 0 .9"/></filter>
+ <filter id=cm><feTurbulence type=fractalNoise baseFrequency=".01 .03" numOctaves=4 seed=11/><feColorMatrix values="0 0 0 0 .62 0 0 0 0 .56 0 0 0 0 .66 0 0 0 -1.4 .9"/></filter>
+ <radialGradient id=lt cx=.5 cy=.12 r=.9><stop offset=0 stop-color="#fff3d8" stop-opacity=.35 /><stop offset=1 stop-color="#000" stop-opacity=.55 /></radialGradient></defs>
+ <rect width=1080 height=1920 fill="#1c0c30"/><rect width=1080 height=1920 filter="url(#m)"/><rect width=1080 height=1920 filter="url(#v)" opacity=.35 /><rect width=1080 height=1920 fill="url(#lt)"/>
+ <rect x=80 y=95 width=920 height=330 rx=10 fill="#efe8f0"/><rect x=80 y=95 width=920 height=330 rx=10 filter="url(#cm)" opacity=.55 /><rect x=96 y=111 width=888 height=298 rx=6 fill=none stroke="#8a7a96" stroke-width=3 />
+ ${[...Array(12)].map((_,i)=>`<rect x=96 y=${478+i*98} width=888 height=84 rx=8 fill="#120720" opacity=.55 stroke="#d9b870" stroke-opacity=${i==11?.9:.25} stroke-width=2 />`).join('')}
+ <rect x=96 y=${478+11*98} width=888 height=84 rx=8 fill="#e9d29a"/></svg>`);
+ add(`<div class=box style="color:#2a1040;top:118px"><div class=k style="color:#6a4a80">ZODIAC SIGNS RANKED</div><div class=h>Softest under<br>the armor</div><div class=sb style="color:#5a3a70">(#1 isn't Cancer)</div></div>`);
+ const rows=[['Sagittarius','laughs it off, cries later'],['Aries','angry first, hurt after'],['Gemini','jokes so no one asks'],['Leo','shines so no one looks'],['Aquarius','leaves the room in their head'],['Libra','says "it\'s fine" twice'],['Taurus','holds it for years'],['Virgo','fixes everyone else first'],['Cancer','cries, then cooks for you'],['Pisces','feels your pain too'],['Scorpio','one word and it\'s gone'],['Capricorn','melts only when alone']];
+ rows.forEach((r,i)=>{const gold=i==11;add(`<div class=row style="top:${478+i*98}px;color:${gold?'#2a1040':'#f1e2bd'}"><span style="font:700 40px Cin;width:76px;color:${gold?'#2a1040':'#d9b870'}">${12-i}</span><span style="font:700 34px Cin;width:330px">${G[r[0]]} ${r[0]}</span><span style="font-size:36px">${r[1]}</span></div>`)});
+ add(`<div class=pill style="top:1700px;background:#efe8f0;color:#2a1040">where's your sign? 🗿</div>`);
+}
+if(V=='amber'){
+ add(`<svg width=1080 height=1920><defs><radialGradient id=g cx=.5 cy=.35 r=.8><stop offset=0 stop-color="#8a3c1c"/><stop offset=.55 stop-color="#3a1436"/><stop offset=1 stop-color="#1a0a2e"/></radialGradient>
+ <linearGradient id=a x1=0 y1=0 x2=0 y2=1><stop offset=0 stop-color="#ffcf6e"/><stop offset=1 stop-color="#c8641e"/></linearGradient>
+ <linearGradient id=b x1=0 y1=0 x2=0 y2=1><stop offset=0 stop-color="#5e3a8e"/><stop offset=1 stop-color="#2d1150"/></linearGradient>
+ <filter id=bl><feGaussianBlur stdDeviation=30 /></filter></defs>
+ <rect width=1080 height=1920 fill="url(#g)"/>${[...Array(30)].map((_,i)=>`<circle cx=${R(i)*1080} cy=${R(i+50)*1920} r=${3+R(i+9)*6} fill="#ffd38a" opacity=${.15+R(i+3)*.4} />`).join('')}
+ <ellipse cx=300 cy=1100 rx=260 ry=600 fill="#ffb45a" opacity=.22 filter="url(#bl)"/>
+ ${[...Array(12)].map((_,i)=>`<rect x=80 y=${500+i*96} width=440 height=82 rx=14 fill="url(#a)" opacity=.93 /><rect x=92 y=${506+i*96} width=416 height=20 rx=8 fill="#fff" opacity=.28 /><rect x=560 y=${500+i*96} width=440 height=82 rx=14 fill="url(#b)" stroke="#b79ae0" stroke-opacity=.5 stroke-width=2 />`).join('')}</svg>`);
+ add(`<div class=box style="background:#ffe9bf;color:#3a1436"><div class=k style="color:#9a5a28">EACH ZODIAC SIGN</div><div class=h style="font-size:60px">Says sorry first<br><span style="font-size:44px">vs</span> never says it</div></div>`);
+ add(`<div class=t style="top:440px;font:700 30px Jo;letter-spacing:.2em;color:#ffe3a8"><span style="position:absolute;left:80px;width:440px">SORRY FIRST</span><span style="position:absolute;left:560px;width:440px">NEVER SAYS IT</span></div>`);
+ const L=['Pisces','Cancer','Libra','Taurus','Virgo','Gemini','Sagittarius','Aquarius','Leo','Aries','Capricorn','Scorpio'],Rr=[...L].reverse();
+ L.forEach((n,i)=>add(`<div class=row style="left:80px;width:440px;top:${500+i*96}px;font:700 34px Cin;color:#3a1436;justify-content:flex-start"><span style="width:70px;text-align:center">${i+1}</span>${G[n]} ${n}</div><div class=row style="left:560px;width:440px;top:${500+i*96}px;font:700 34px Cin;color:#f4e6ff;justify-content:flex-start"><span style="width:70px;text-align:center;color:#d9b870">${i+1}</span>${G[Rr[i]]} ${Rr[i]}</div>`));
+ add(`<div class=pill style="top:1690px;background:#ffe9bf;color:#3a1436">which side is yours? 🍯</div>`);
+}
+if(V=='planet'){
+ add(`<svg width=1080 height=1920><defs><radialGradient id=d cx=.5 cy=1 r=1.1><stop offset=0 stop-color="#3a1a66"/><stop offset=.6 stop-color="#170a30"/><stop offset=1 stop-color="#05030f"/></radialGradient></defs>
+ <rect width=1080 height=1920 fill="url(#d)"/>
+ ${[...Array(14)].map((_,i)=>`<path d="M${540+Math.cos(Math.PI+i*Math.PI/13)*1400} 1920 Q540 ${-300} ${540+Math.cos(Math.PI+i*Math.PI/13)*-1400} 1920" fill=none stroke="#7a5ab0" stroke-opacity=.18 />`).join('')}
+ ${[...Array(6)].map((_,i)=>`<ellipse cx=540 cy=1920 rx=${300+i*230} ry=${500+i*300} fill=none stroke="#7a5ab0" stroke-opacity=.15 />`).join('')}
+ ${[...Array(260)].map((_,i)=>`<circle cx=${R(i)*1080} cy=${R(i+400)*1920} r=${R(i+7)*2.6+.4} fill="#fff" opacity=${.3+R(i+2)*.7} />`).join('')}
+ <path d="M180 300 L260 360 L330 330 L420 410" stroke="#ffd38a" stroke-opacity=.5 fill=none stroke-width=2 /><path d="M700 260 L780 320 L860 300 L900 380" stroke="#ffd38a" stroke-opacity=.5 fill=none stroke-width=2 />
+ <ellipse cx=540 cy=1890 rx=200 ry=60 fill="#1a0a2e" stroke="#d9b870" stroke-width=3 /><circle cx=540 cy=1840 r=40 fill="#2d1150" stroke="#d9b870" stroke-width=3 />
+ ${[...Array(9)].map((_,i)=>`<rect x=80 y=${530+i*126} width=920 height=108 rx=54 fill="#0d0620" opacity=.75 stroke="#c9b3ff" stroke-opacity=.35 stroke-width=2 />`).join('')}</svg>`);
+ add(`<div class=box style="background:#e8e0ff;color:#1f0c3c"><div class=k style="color:#5e3a8e">FIND YOUR BIRTH DAY</div><div class=h style="font-size:60px">What your birth day<br>keeps quiet</div></div>`);
+ const D=[['1 · 10 · 19 · 28','you never ask for help'],['2 · 11 · 20 · 29','you feel it before they say it'],['3 · 12 · 21 · 30','you joke over the ache'],['4 · 13 · 22 · 31','you hold the whole floor up'],['5 · 14 · 23','you leave before you\'re left'],['6 · 15 · 24','you carry everyone home'],['7 · 16 · 25','you trust one person, slowly'],['8 · 17 · 26','you hide how tired you are'],['9 · 18 · 27','you let go last']];
+ D.forEach((d,i)=>add(`<div class=row style="left:80px;width:920px;top:${542+i*126}px"><span style="width:340px;text-align:center;font:700 36px Jo;color:#ffd38a;letter-spacing:.04em">${d[0]}</span><span style="font-size:38px;color:#f2eaff">${d[1]}</span></div>`));
+ add(`<div class=pill style="top:1700px;background:#e8e0ff;color:#1f0c3c">comment your day ✨</div>`);
+}
+if(V&&V.startsWith('story')){
+ const f=+V.slice(5),dawn=f==4;
+ const B=[['Aries','sails in first'],['Taurus','drops anchor, waits'],['Gemini','follows two lights'],['Cancer','turns back for others'],['Leo','lights their own'],['Virgo','checked the map twice'],['Libra','can\'t pick a harbor'],['Scorpio','sails in the dark'],['Sagittarius','heads for the storm'],['Aquarius','finds a new route'],['Pisces','follows the moon'],['Capricorn','was home before it']];
+ const lit=f>=3;
+ let w=`<defs><linearGradient id=sky x1=0 y1=0 x2=0 y2=1><stop offset=0 stop-color="${dawn?'#3b1462':'#0c0518'}"/><stop offset=.7 stop-color="${dawn?'#b4577a':'#2d1150'}"/><stop offset=1 stop-color="${dawn?'#ffc79a':'#4a2270'}"/></linearGradient>
+ <linearGradient id=sea x1=0 y1=0 x2=0 y2=1><stop offset=0 stop-color="${dawn?'#9a4a6a':'#24104a'}"/><stop offset=1 stop-color="#0c0518"/></linearGradient>
+ <linearGradient id=beam x1=1 y1=0 x2=0 y2=0><stop offset=0 stop-color="#ffe3a8" stop-opacity=.8 /><stop offset=1 stop-color="#ffe3a8" stop-opacity=0 /></linearGradient><filter id=gl><feGaussianBlur stdDeviation=10 /></filter></defs>
+ <rect width=1080 height=1920 fill="url(#sky)"/>${[...Array(90)].map((_,i)=>`<circle cx=${R(i)*1080} cy=${R(i+300)*900} r=${R(i+5)*2.4+.4} fill="#fff" opacity=${dawn?.12:.25+.6*R(i+9)} />`).join('')}
+ ${dawn?`<circle cx=300 cy=960 r=120 fill="#ffd9a8" opacity=.9 /><circle cx=300 cy=960 r=260 fill="#ffc79a" opacity=.25 filter="url(#gl)"/>`:''}
+ <path d="M0 940 Q200 900 380 930 T760 920 L760 960 L0 960Z" fill="${dawn?'#5e3a8e':'#1a0a2e'}"/>
+ <rect y=960 width=1080 height=960 fill="url(#sea)"/>${[...Array(40)].map((_,i)=>`<path d="M${R(i+20)*1080} ${980+R(i+40)*920} q20 -8 40 0 t40 0" stroke="#c9b3ff" stroke-opacity=.18 fill=none stroke-width=2 />`).join('')}
+ <path d="M840 960 L870 700 L950 700 L980 960Z" fill="#2a1545" stroke="#d9b870" stroke-width=3 /><rect x=862 y=650 width=96 height=52 fill="#ffe3a8" opacity=${f>=2?1:.3} /><path d="M850 652 L910 600 L970 652Z" fill="#2a1545" stroke="#d9b870" stroke-width=3 /><circle cx=910 cy=676 r=${f>=2?90:0} fill="#ffe3a8" opacity=.4 filter="url(#gl)"/>
+ ${f>=2&&!dawn?`<path d="M910 676 L-200 ${f==2?520:1250} L-200 ${f==2?900:1700}Z" fill="url(#beam)" opacity=.5 />`:''}
+ ${f==2||f==3?[...Array(140)].map((_,i)=>`<line x1=${R(i)*1180} y1=${R(i+70)*1920} x2=${R(i)*1180-14} y2=${R(i+70)*1920+46} stroke="#d8c8ff" stroke-opacity=.4 stroke-width=2 />`).join(''):''}
+ ${B.map((b,i)=>{const x=40+(i%2)*520,y=1010+Math.floor(i/2)*128;const on=lit||i==11;return `<g transform="translate(${x},${y})"><path d="M0 62 L92 62 L78 88 L14 88Z" fill="#2a1545" stroke="#d9b870" stroke-width=3 /><line x1=46 y1=62 x2=46 y2=14 stroke="#d9b870" stroke-width=3 /><circle cx=46 cy=12 r=10 fill="${on?'#ffe3a8':'#6a4a80'}"/>${on?`<circle cx=46 cy=12 r=30 fill="#ffe3a8" opacity=.45 filter="url(#gl)"/>`:''}
+ <rect x=104 y=18 width=380 height=${lit?86:64} rx=20 fill="${i==11&&f==4?'#ffd38a':'#f4ecff'}"/><text x=122 y=60 font-family=Cin font-weight=700 font-size=32 fill="#2a1040">${G[b[0]]} ${b[0]}</text>${lit?`<text x=122 y=94 font-family=Mar font-size=28 fill="#5a3a70">${b[1]}</text>`:''}</g>`}).join('')}`;
+ const cams={1:[1,540,960],2:[2.3,845,720],3:[1.18,540,1330],4:[1,540,960]};const [z,cx,cy]=cams[f];
+ add(`<svg width=1080 height=1920><g transform="translate(${540-cx*z},${960-cy*z}) scale(${z})">${w}</g></svg>`);
+ if(f==1)add(`<div class=box style="background:#f4ecff;color:#2a1040"><div class=k style="color:#5e3a8e">A STORM IS COMING</div><div class=h style="font-size:58px">Which light does<br>your sign keep on?</div></div>`);
+ if(f==2)add(`<div class=t style="top:1500px;font:italic 64px Cor;color:#fff;text-shadow:0 0 20px #000">The lighthouse wakes first…</div>`);
+ if(f==3)add(`<div class=t style="top:150px;font:italic 60px Cor;color:#fff;text-shadow:0 0 20px #000">…and every boat lights up.</div>`);
+ if(f==4)add(`<div class=box style="background:#fff1dd;color:#3b1462"><div class=k style="color:#8c3f5e">MORNING</div><div class=h style="font-size:54px">Every boat came home.<br>One never needed the light.</div></div><div class=pill style="top:1790px;background:#fff1dd;color:#3b1462">which boat was yours? ⛵</div>`);
+ add(`<div style="position:absolute;right:30px;top:30px;font:500 30px Jo;color:#fff;background:#0008;padding:6px 16px;border-radius:20px">sahne ${f}/4</div>`);
+}
+</script></body></html>
